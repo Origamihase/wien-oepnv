@@ -3,41 +3,41 @@
  "description": "Display-board tickers (stoerungkurz) of Wiener-Linien incidents WL marked resolved. src/providers/wl_resolved.py drops them while WL still sends them; key = name|start|title. owners: name|start of each ticker -> the incident its start dates, the ticker's title then and, for a ticker rewritten for a newer incident, that incident's begin (rewritten_starts).",
  "tickers": [],
  "owners": {
-  "R403-101|2026-11-28T15:38:27.000+0100": {
-   "incident": "I20261128-0031",
+  "R1559-160|2026-11-28T16:54:05.000+0100": {
+   "incident": "I20261128-0032",
    "title": "Fahrtbehinderung\nFalschparker"
   },
-  "R403-106|2026-11-28T15:35:56.000+0100": {
-   "incident": "I20261128-0031",
+  "R1562-160|2026-11-28T16:57:35.000+0100": {
+   "incident": "I20261128-0032",
    "title": "Fahrtbehinderung\nFalschparker"
   },
-  "R404-106|2026-11-28T15:35:56.000+0100": {
-   "incident": "I20261128-0031",
+  "R574-110|2026-11-28T16:54:35.000+0100": {
+   "incident": "I20261128-0032",
    "title": "Fahrtbehinderung\nFalschparker"
   },
-  "R404-111|2026-11-28T15:36:56.000+0100": {
-   "incident": "I20261128-0031",
-   "title": "Falschparker\nBetrieb ab Absberggasse"
-  },
-  "R405-106|2026-11-28T15:35:56.000+0100": {
-   "incident": "I20261128-0031",
+  "R574-160|2026-11-28T16:54:04.000+0100": {
+   "incident": "I20261128-0032",
    "title": "Fahrtbehinderung\nFalschparker"
   },
-  "R405-111|2026-11-28T15:36:56.000+0100": {
-   "incident": "I20261128-0031",
-   "title": "Falschparker\nBetrieb ab Absberggasse"
-  },
-  "R406-106|2026-11-28T15:35:56.000+0100": {
-   "incident": "I20261128-0031",
+  "R577-110|2026-11-28T16:54:35.000+0100": {
+   "incident": "I20261128-0032",
    "title": "Fahrtbehinderung\nFalschparker"
   },
-  "R406-111|2026-11-28T15:36:56.000+0100": {
-   "incident": "I20261128-0031",
-   "title": "Falschparker\nBetrieb ab Absberggasse"
+  "R577-160|2026-11-28T16:54:04.000+0100": {
+   "incident": "I20261128-0032",
+   "title": "Fahrtbehinderung\nFalschparker"
   },
-  "R423-101|2026-11-28T15:38:27.000+0100": {
-   "incident": "I20261128-0031",
-   "title": "Falschparker\nBetrieb ab Neilreichgasse"
+  "R578-110|2026-11-28T16:54:35.000+0100": {
+   "incident": "I20261128-0032",
+   "title": "Fahrtbehinderung\nFalschparker"
+  },
+  "R579-110|2026-11-28T16:54:35.000+0100": {
+   "incident": "I20261128-0032",
+   "title": "Fahrtbehinderung\nFalschparker"
+  },
+  "R581-110|2026-11-28T16:57:05.000+0100": {
+   "incident": "I20261128-0032",
+   "title": "Fahrtbehinderung\nFalschparker"
   }
  }
 }
