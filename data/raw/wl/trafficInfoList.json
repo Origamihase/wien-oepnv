@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261128-0034-F01, I20261128-0034-F02, I20261128-0022, I20261020-0029, I20260909-0007, I20260925-0011"
+    "trafficInfoNameList": "I20261128-0034-F01, I20261128-0035, I20261128-0037-F01, I20261128-0037-F02, I20261128-0022, I20261128-0036, I20261128-0038, I20261020-0029, I20260909-0007, I20260925-0011"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R293-474, R318-437, R2558-125, R1882-101, R1881-101, R1880-101, R1876-101, R1875-101, R1884-101, R1883-101, R2345-127, R2380-627, R2379-627, R2373-126, R2373-127, R2373-125, R2372-125, R2371-125, R2370-125, R2359-125, R2343-626, R2343-125, R2378-627, R401-101, R3886-480, R1974-466, R1199-205, R500-101, R3528-413, R3527-413, R3529-413, R688-413, R665-413, R664-413, R47-0, R17-0, R500-409, R556-109, R530-109, R526-109, R524-109, R531-109, R223-109, R143-109, R146-140, R187-140, R148-140, R147-140, R144-140, R143-140, R532-109, R533-109, R141-140, R521-109, R521-140, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R293-474, R318-437, R2558-125, R1881-101, R1880-101, R1876-101, R1875-101, R1884-101, R1883-101, R1882-101, R2371-125, R2370-125, R2359-125, R2343-626, R2343-125, R2380-627, R2345-127, R2378-627, R401-101, R2379-627, R2373-126, R2373-127, R2373-125, R2372-125, R3886-480, R1974-466, R1199-205, R500-101, R3527-413, R3528-413, R3529-413, R664-413, R665-413, R688-413, R47-0, R17-0, R556-109, R530-109, R526-109, R531-109, R524-109, R223-109, R143-109, R143-140, R144-140, R187-140, R147-140, R146-140, R148-140, R533-109, R532-109, R141-140, R521-109, R521-140, R150-140, R150-141, R148-141, R147-141, R146-141, R187-141, R1213-141, R1212-141, R188-141, R1213-140, R1212-140, R188-140, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -262,6 +262,95 @@
     "title": "9: Falschparker"
    },
    {
+    "alertCause": "accident",
+    "alertCauseId": 77,
+    "attributes": {
+     "relatedLineTypes": {
+      "63A": "ptBusCity"
+     }
+    },
+    "description": "Linie 63A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsunfall.",
+    "descriptionHTML": "<p>Linie 63A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Verkehrsunfall.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 63A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Verkehrsunfall.</p>",
+       "descriptionPlain": "Linie 63A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsunfall.",
+       "title": "63A: Verkehrsunfall"
+      }
+     }
+    ],
+    "name": "I20261128-0035",
+    "owner": "WL",
+    "parentName": "I20261128-0035",
+    "priority": "1",
+    "reasonId": 12,
+    "reasonName": "Verkehrsunfall",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "63A"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 463,
+      "lineName": "63A",
+      "vehicleType": "ptBusCity"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-11-28T18:33:00.000+0100",
+     "lastUpdate": "2026-11-28T18:33:00.000+0100",
+     "resume": "2026-11-28T18:33:00.000+0100",
+     "start": "2026-11-28T18:33:00.000+0100"
+    },
+    "title": "63A: Verkehrsunfall"
+   },
+   {
+    "alertCause": "vandalism",
+    "alertCauseId": 16,
+    "attributes": {
+     "relatedLineTypes": {
+      "5": "ptTram"
+     }
+    },
+    "description": "Linie 5:Unregelmäßige Intervalle in beiden Richtungen.Line 5:Delays in both directions.Grund: Verunreinigung.",
+    "descriptionHTML": "<p><strong>Linie 5:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br><strong>Line 5:</strong><br>Delays in both directions.</p><p>Grund: Verunreinigung.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p><strong>Linie 5:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br><strong>Line 5:</strong><br>Delays in both directions.</p><p>Grund: Verunreinigung.</p>",
+       "descriptionPlain": "Linie 5:Unregelmäßige Intervalle in beiden Richtungen.Line 5:Delays in both directions.Grund: Verunreinigung.",
+       "title": "5: Verunreinigung"
+      }
+     }
+    ],
+    "name": "I20261128-0036",
+    "owner": "WL",
+    "parentName": "I20261128-0036",
+    "priority": "1",
+    "reasonId": 36,
+    "reasonName": "Verunreinigung",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "5"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 105,
+      "lineName": "5",
+      "vehicleType": "ptTram"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-11-28T18:35:00.000+0100",
+     "lastUpdate": "2026-11-28T18:35:00.000+0100",
+     "start": "2026-11-28T18:33:00.000+0100"
+    },
+    "title": "5: Verunreinigung"
+   },
+   {
     "alertCause": "vehicle on the line",
     "alertCauseId": 71,
     "attributes": {
@@ -280,10 +369,10 @@
       }
      }
     ],
-    "location": "Herbeckstraße",
-    "name": "I20261128-0034-F02",
+    "location": "Währinger Straße 99",
+    "name": "I20261128-0037-F01",
     "owner": "WL",
-    "parentName": "I20261128-0034",
+    "parentName": "I20261128-0037",
     "priority": "1",
     "reasonId": 25,
     "reasonName": "Falschparker",
@@ -300,12 +389,103 @@
     ],
     "status": "active",
     "time": {
-     "created": "2026-11-28T18:22:00.000+0100",
-     "lastUpdate": "2026-11-28T18:22:00.000+0100",
-     "resume": "2026-11-28T18:22:00.000+0100",
-     "start": "2026-11-28T18:04:00.000+0100"
+     "created": "2026-11-28T18:52:00.000+0100",
+     "lastUpdate": "2026-11-28T18:52:00.000+0100",
+     "resume": "2026-11-28T18:52:00.000+0100",
+     "start": "2026-11-28T18:40:00.000+0100"
     },
     "title": "40: Falschparker"
+   },
+   {
+    "alertCause": "vehicle on the line",
+    "alertCauseId": 71,
+    "attributes": {
+     "relatedLineTypes": {
+      "41": "ptTram"
+     }
+    },
+    "description": "Linie 41: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 41: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 41: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 41: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "41: Falschparker"
+      }
+     }
+    ],
+    "location": "Währinger Straße 99",
+    "name": "I20261128-0037-F02",
+    "owner": "WL",
+    "parentName": "I20261128-0037",
+    "priority": "1",
+    "reasonId": 25,
+    "reasonName": "Falschparker",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "41"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 141,
+      "lineName": "41",
+      "vehicleType": "ptTram"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-11-28T18:52:00.000+0100",
+     "lastUpdate": "2026-11-28T18:52:00.000+0100",
+     "resume": "2026-11-28T18:52:00.000+0100",
+     "start": "2026-11-28T18:40:00.000+0100"
+    },
+    "title": "41: Falschparker"
+   },
+   {
+    "alertCause": "police activity",
+    "alertCauseId": 3,
+    "attributes": {
+     "relatedLineTypes": {
+      "26E": "ptTram"
+     }
+    },
+    "description": "Linie 26E: Unregelmäßige Intervalle in beiden Richtungen. Grund: Polizeieinsatz.",
+    "descriptionHTML": "<p>Linie 26E:<br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Polizeieinsatz.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 26E:<br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Polizeieinsatz.</p>",
+       "descriptionPlain": "Linie 26E: Unregelmäßige Intervalle in beiden Richtungen. Grund: Polizeieinsatz.",
+       "title": "26E: Polizeieinsatz"
+      }
+     }
+    ],
+    "name": "I20261128-0038",
+    "owner": "WL",
+    "parentName": "I20261128-0038",
+    "priority": "1",
+    "reasonId": 47,
+    "reasonName": "Polizeieinsatz",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "26E"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 626,
+      "lineName": "26E",
+      "vehicleType": "ptBus"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-11-28T18:54:00.000+0100",
+     "lastUpdate": "2026-11-28T18:55:00.000+0100",
+     "resume": "2026-11-28T18:54:00.000+0100",
+     "start": "2026-11-28T18:54:00.000+0100"
+    },
+    "title": "26E: Polizeieinsatz"
    },
    {
     "alertCause": "undefined alert cause",
@@ -329,6 +509,98 @@
      "start": "2026-11-28T04:45:21.000+0100"
     },
     "title": "Bauarbeiten\nBusse halten Pappenheimgasse 24-28"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nFalschparker",
+    "name": "R1212-140",
+    "owner": "WL",
+    "parentName": "R1212-140",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "40"
+    ],
+    "relatedStops": [
+     1212
+    ],
+    "time": {
+     "end": "2026-11-28T19:43:00.000+0100",
+     "start": "2026-11-28T18:44:12.000+0100"
+    },
+    "title": "Fahrtbehinderung\nFalschparker"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nFalschparker",
+    "name": "R1212-141",
+    "owner": "WL",
+    "parentName": "R1212-141",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "41"
+    ],
+    "relatedStops": [
+     1212
+    ],
+    "time": {
+     "end": "2026-11-28T19:43:00.000+0100",
+     "start": "2026-11-28T18:43:42.000+0100"
+    },
+    "title": "Fahrtbehinderung\nFalschparker"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nFalschparker",
+    "name": "R1213-140",
+    "owner": "WL",
+    "parentName": "R1213-140",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "40"
+    ],
+    "relatedStops": [
+     1213
+    ],
+    "time": {
+     "end": "2026-11-28T19:43:00.000+0100",
+     "start": "2026-11-28T18:44:12.000+0100"
+    },
+    "title": "Fahrtbehinderung\nFalschparker"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nFalschparker",
+    "name": "R1213-141",
+    "owner": "WL",
+    "parentName": "R1213-141",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "41"
+    ],
+    "relatedStops": [
+     1213
+    ],
+    "time": {
+     "end": "2026-11-28T19:43:00.000+0100",
+     "start": "2026-11-28T18:43:42.000+0100"
+    },
+    "title": "Fahrtbehinderung\nFalschparker"
    },
    {
     "alertCause": "undefined alert cause",
@@ -440,8 +712,31 @@
      146
     ],
     "time": {
-     "end": "2026-11-28T19:08:00.000+0100",
+     "end": "2026-11-28T19:42:00.000+0100",
      "start": "2026-11-28T18:08:43.000+0100"
+    },
+    "title": "Fahrtbehinderung\nFalschparker"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nFalschparker",
+    "name": "R146-141",
+    "owner": "WL",
+    "parentName": "R146-141",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "41"
+    ],
+    "relatedStops": [
+     146
+    ],
+    "time": {
+     "end": "2026-11-28T19:43:00.000+0100",
+     "start": "2026-11-28T18:43:16.000+0100"
     },
     "title": "Fahrtbehinderung\nFalschparker"
    },
@@ -463,8 +758,31 @@
      147
     ],
     "time": {
-     "end": "2026-11-28T19:08:00.000+0100",
+     "end": "2026-11-28T19:42:00.000+0100",
      "start": "2026-11-28T18:08:43.000+0100"
+    },
+    "title": "Fahrtbehinderung\nFalschparker"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nFalschparker",
+    "name": "R147-141",
+    "owner": "WL",
+    "parentName": "R147-141",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "41"
+    ],
+    "relatedStops": [
+     147
+    ],
+    "time": {
+     "end": "2026-11-28T19:43:00.000+0100",
+     "start": "2026-11-28T18:43:16.000+0100"
     },
     "title": "Fahrtbehinderung\nFalschparker"
    },
@@ -486,8 +804,77 @@
      148
     ],
     "time": {
-     "end": "2026-11-28T19:08:00.000+0100",
+     "end": "2026-11-28T19:42:00.000+0100",
      "start": "2026-11-28T18:08:43.000+0100"
+    },
+    "title": "Fahrtbehinderung\nFalschparker"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nFalschparker",
+    "name": "R148-141",
+    "owner": "WL",
+    "parentName": "R148-141",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "41"
+    ],
+    "relatedStops": [
+     148
+    ],
+    "time": {
+     "end": "2026-11-28T19:43:00.000+0100",
+     "start": "2026-11-28T18:43:16.000+0100"
+    },
+    "title": "Fahrtbehinderung\nFalschparker"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nFalschparker",
+    "name": "R150-140",
+    "owner": "WL",
+    "parentName": "R150-140",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "40"
+    ],
+    "relatedStops": [
+     150
+    ],
+    "time": {
+     "end": "2026-11-28T19:42:00.000+0100",
+     "start": "2026-11-28T18:43:16.000+0100"
+    },
+    "title": "Fahrtbehinderung\nFalschparker"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nFalschparker",
+    "name": "R150-141",
+    "owner": "WL",
+    "parentName": "R150-141",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "41"
+    ],
+    "relatedStops": [
+     150
+    ],
+    "time": {
+     "end": "2026-11-28T19:43:00.000+0100",
+     "start": "2026-11-28T18:43:16.000+0100"
     },
     "title": "Fahrtbehinderung\nFalschparker"
    },
@@ -529,8 +916,31 @@
      187
     ],
     "time": {
-     "end": "2026-11-28T19:08:00.000+0100",
+     "end": "2026-11-28T19:42:00.000+0100",
      "start": "2026-11-28T18:08:43.000+0100"
+    },
+    "title": "Fahrtbehinderung\nFalschparker"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nFalschparker",
+    "name": "R187-141",
+    "owner": "WL",
+    "parentName": "R187-141",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "41"
+    ],
+    "relatedStops": [
+     187
+    ],
+    "time": {
+     "end": "2026-11-28T19:43:00.000+0100",
+     "start": "2026-11-28T18:43:16.000+0100"
     },
     "title": "Fahrtbehinderung\nFalschparker"
    },
@@ -579,6 +989,52 @@
      "start": "2026-11-28T00:00:07.000+0100"
     },
     "title": "Gleisbauarbeiten\nKein Betrieb"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nFalschparker",
+    "name": "R188-140",
+    "owner": "WL",
+    "parentName": "R188-140",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "40"
+    ],
+    "relatedStops": [
+     188
+    ],
+    "time": {
+     "end": "2026-11-28T19:43:00.000+0100",
+     "start": "2026-11-28T18:44:16.000+0100"
+    },
+    "title": "Fahrtbehinderung\nFalschparker"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nFalschparker",
+    "name": "R188-141",
+    "owner": "WL",
+    "parentName": "R188-141",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "41"
+    ],
+    "relatedStops": [
+     188
+    ],
+    "time": {
+     "end": "2026-11-28T19:43:00.000+0100",
+     "start": "2026-11-28T18:43:46.000+0100"
+    },
+    "title": "Fahrtbehinderung\nFalschparker"
    },
    {
     "alertCause": "undefined alert cause",
@@ -1266,29 +1722,6 @@
      "start": "2026-11-28T05:00:22.000+0100"
     },
     "title": "Bhf. Hütteldorf\nÖBB-Ersatzbus für <80"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nVerkehrsunfall",
-    "name": "R500-409",
-    "owner": "WL",
-    "parentName": "R500-409",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "9A"
-    ],
-    "relatedStops": [
-     500
-    ],
-    "time": {
-     "end": "2026-11-28T18:35:00.000+0100",
-     "start": "2026-11-28T17:36:09.000+0100"
-    },
-    "title": "Fahrtbehinderung\nVerkehrsunfall"
    },
    {
     "alertCause": "undefined alert cause",
