@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261128-0028-F01, I20261128-0027-F01, I20261128-0030, I20261128-0022, I20261128-0026, I20261128-0031-F01, I20261128-0031-F02, I20261128-0031-F03, I20261020-0029, I20261128-0029-F02, I20260909-0007, I20260925-0011"
+    "trafficInfoNameList": "I20261128-0027-F01, I20261128-0030, I20261128-0022, I20261128-0031-F01, I20261128-0031-F02, I20261128-0031-F03, I20261020-0029, I20261128-0029-F02, I20261128-0028-F01, I20260909-0007, I20260925-0011"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R318-437, R293-474, R2558-125, R1882-101, R1876-101, R1875-101, R1884-101, R1883-101, R1880-101, R1881-101, R2373-127, R2372-125, R2371-125, R2370-125, R2359-125, R2343-626, R2343-125, R2378-627, R401-101, R2345-127, R2373-125, R2380-627, R2379-627, R2373-126, R3886-480, R1974-466, R1199-205, R500-101, R3527-413, R3528-413, R3529-413, R688-413, R665-413, R664-413, R17-0, R47-0, R403-106, R406-106, R405-106, R404-106, R406-111, R405-111, R404-111, R423-101, R403-101, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R318-437, R293-474, R2558-125, R1876-101, R1875-101, R1884-101, R1883-101, R1880-101, R1882-101, R1881-101, R2372-125, R2371-125, R2370-125, R2378-627, R2343-626, R2359-125, R401-101, R2345-127, R2380-627, R2379-627, R2373-126, R2373-127, R2373-125, R2343-125, R3886-480, R1974-466, R1199-205, R500-101, R3529-413, R3527-413, R3528-413, R688-413, R664-413, R665-413, R47-0, R17-0, R405-106, R406-106, R404-106, R403-106, R404-111, R406-111, R405-111, R423-101, R403-101, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -216,52 +216,6 @@
     "title": "22A: Verkehrsüberlastung"
    },
    {
-    "alertCause": "police activity",
-    "alertCauseId": 3,
-    "attributes": {
-     "relatedLineTypes": {
-      "18": "ptTram"
-     }
-    },
-    "description": "Linie 18: Unregelmäßige Intervalle in beiden Richtungen. Grund: Polizeieinsatz.",
-    "descriptionHTML": "<p><strong>Linie 18:</strong><br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Polizeieinsatz.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p><strong>Linie 18:</strong><br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Polizeieinsatz.</p>",
-       "descriptionPlain": "Linie 18: Unregelmäßige Intervalle in beiden Richtungen. Grund: Polizeieinsatz.",
-       "title": "18: Polizeieinsatz"
-      }
-     }
-    ],
-    "name": "I20261128-0026",
-    "owner": "WL",
-    "parentName": "I20261128-0026",
-    "priority": "1",
-    "reasonId": 47,
-    "reasonName": "Polizeieinsatz",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "18"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 118,
-      "lineName": "18",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-11-28T14:19:00.000+0100",
-     "end": "2026-11-28T16:25:00.000+0100",
-     "lastUpdate": "2026-11-28T15:06:00.000+0100",
-     "resume": "2026-11-28T14:18:00.000+0100",
-     "start": "2026-11-28T14:18:00.000+0100"
-    },
-    "title": "18: Polizeieinsatz"
-   },
-   {
     "alertCause": "accident",
     "alertCauseId": 77,
     "attributes": {
@@ -349,8 +303,8 @@
     "status": "active",
     "time": {
      "created": "2026-11-28T14:41:00.000+0100",
-     "lastUpdate": "2026-11-28T14:41:00.000+0100",
-     "resume": "2026-11-28T14:41:00.000+0100",
+     "end": "2026-11-28T16:33:00.000+0100",
+     "lastUpdate": "2026-11-28T16:21:00.000+0100",
      "start": "2026-11-28T14:36:00.000+0100"
     },
     "title": "48A: Polizeieinsatz"
