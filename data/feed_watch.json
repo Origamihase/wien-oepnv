@@ -1,12 +1,12 @@
 {
  "version": 1,
  "description": "Feed-Wächter (scripts/feed_watch.py): the rules the last Update run broke, with the state the next run needs. A finding is a note; the feed is never changed. See docs/reference/feed_watch.md.",
- "updated": "2026-11-28T20:30:46.412683+00:00",
- "built": "2026-11-28T21:30:40+01:00",
+ "updated": "2026-11-28T21:00:42.451540+00:00",
+ "built": "2026-11-28T22:00:36+01:00",
  "findings": [],
  "rules": {},
  "previous_feed": {
-  "built": "2026-11-28T21:30:40+01:00",
+  "built": "2026-11-28T22:00:36+01:00",
   "items": [
    {
     "title": "Wien Hauptbahnhof ↔ Gramatneusiedl",
@@ -23,10 +23,6 @@
    {
     "title": "1/2/71/D: Demonstration",
     "time_line": "Am So 29.11."
-   },
-   {
-    "title": "60A: Veranstaltung am 27. und 28.11.2026",
-    "time_line": "Heute"
    },
    {
     "title": "8A/58A/58B: Küniglberg, ORF-Zentrum",
@@ -47,31 +43,15 @@
    {
     "title": "52A/43B/52B: Ulmenstraße",
     "time_line": "Seit 23.11."
+   },
+   {
+    "title": "5A/N31: Obere Augartenstraße",
+    "time_line": "Bis 11.12."
    }
   ]
  },
  "seit_zu_frueh": [],
  "samples": [
-  {
-   "t": "2026-11-21T20:30:50.638015+00:00",
-   "raw": {
-    "wl-stoerungen": 43,
-    "wl-hinweise": 78,
-    "oebb": 162,
-    "baustellen-linien": 49,
-    "baustellen-punkte": 14
-   },
-   "discarded": {
-    "wl": 17,
-    "oebb": 138,
-    "baustellen": 60
-   },
-   "cache": {
-    "baustellen": 1,
-    "oebb": 10,
-    "wl": 86
-   }
-  },
   {
    "t": "2026-11-21T21:01:08.128130+00:00",
    "raw": {
@@ -6791,17 +6771,37 @@
     "oebb": 12,
     "wl": 81
    }
+  },
+  {
+   "t": "2026-11-28T21:00:42.451540+00:00",
+   "raw": {
+    "wl-stoerungen": 38,
+    "wl-hinweise": 81,
+    "oebb": 170,
+    "baustellen-linien": 45,
+    "baustellen-punkte": 10
+   },
+   "discarded": {
+    "wl": 16,
+    "oebb": 146,
+    "baustellen": 52
+   },
+   "cache": {
+    "baustellen": 1,
+    "oebb": 12,
+    "wl": 80
+   }
   }
  ],
  "fetch": {
   "wl": {
-   "last_ok": "2026-11-28T20:30:46.412683+00:00"
+   "last_ok": "2026-11-28T21:00:42.451540+00:00"
   },
   "oebb": {
-   "last_ok": "2026-11-28T20:30:46.412683+00:00"
+   "last_ok": "2026-11-28T21:00:42.451540+00:00"
   },
   "baustellen": {
-   "last_ok": "2026-11-28T20:30:46.412683+00:00"
+   "last_ok": "2026-11-28T21:00:42.451540+00:00"
   }
  }
 }
