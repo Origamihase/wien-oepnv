@@ -6,7 +6,7 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261128-0039, I20261128-0036, I20261020-0029, I20260909-0007, I20260925-0011"
+    "trafficInfoNameList": "I20261128-0041, I20261128-0039, I20261128-0036, I20261020-0029, I20260909-0007, I20260925-0011"
    },
    {
     "id": 3,
@@ -265,6 +265,51 @@
      "start": "2026-11-28T19:03:00.000+0100"
     },
     "title": "71, 2: Verkehrsüberlastung"
+   },
+   {
+    "alertCause": "defective vehicle",
+    "alertCauseId": 53,
+    "attributes": {
+     "relatedLineTypes": {
+      "12": "ptTram"
+     }
+    },
+    "description": "Linie 12:Unregelmäßige Intervalle in beiden Richtungen.. Grund: Schadhaftes Fahrzeug.",
+    "descriptionHTML": "<p><strong>Linie 12:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br>. <br><br>Grund: Schadhaftes Fahrzeug.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p><strong>Linie 12:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br>. <br><br>Grund: Schadhaftes Fahrzeug.</p>",
+       "descriptionPlain": "Linie 12:Unregelmäßige Intervalle in beiden Richtungen.. Grund: Schadhaftes Fahrzeug.",
+       "title": "12: Verspätungen"
+      }
+     }
+    ],
+    "name": "I20261128-0041",
+    "owner": "WL",
+    "parentName": "I20261128-0041",
+    "priority": "1",
+    "reasonId": 20,
+    "reasonName": "Schadhaftes Fahrzeug",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "12"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 112,
+      "lineName": "12",
+      "vehicleType": "ptTram"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-11-28T20:22:00.000+0100",
+     "lastUpdate": "2026-11-28T20:22:00.000+0100",
+     "resume": "2026-11-28T20:20:00.000+0100",
+     "start": "2026-11-28T20:20:00.000+0100"
+    },
+    "title": "12: Verspätungen"
    },
    {
     "alertCause": "undefined alert cause",
