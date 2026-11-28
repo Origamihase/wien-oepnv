@@ -1,7 +1,36 @@
 {
  "version": 1,
  "description": "Display-board tickers (stoerungkurz) of Wiener-Linien incidents WL marked resolved. src/providers/wl_resolved.py drops them while WL still sends them; key = name|start|title. owners: name|start of each ticker -> the incident its start dates, the ticker's title then and, for a ticker rewritten for a newer incident, that incident's begin (rewritten_starts).",
- "tickers": [],
+ "tickers": [
+  {
+   "key": "R1212-140|2026-11-28T18:44:12.000+0100|Fahrtbehinderung\nFalschparker",
+   "name": "R1212-140",
+   "title": "Fahrtbehinderung\nFalschparker",
+   "end": "2026-11-28T19:43:00.000+0100",
+   "incident": "I20261128-0037-F01"
+  },
+  {
+   "key": "R1213-140|2026-11-28T18:44:12.000+0100|Fahrtbehinderung\nFalschparker",
+   "name": "R1213-140",
+   "title": "Fahrtbehinderung\nFalschparker",
+   "end": "2026-11-28T19:43:00.000+0100",
+   "incident": "I20261128-0037-F01"
+  },
+  {
+   "key": "R150-140|2026-11-28T18:43:16.000+0100|Fahrtbehinderung\nFalschparker",
+   "name": "R150-140",
+   "title": "Fahrtbehinderung\nFalschparker",
+   "end": "2026-11-28T19:42:00.000+0100",
+   "incident": "I20261128-0037-F01"
+  },
+  {
+   "key": "R188-140|2026-11-28T18:44:16.000+0100|Fahrtbehinderung\nFalschparker",
+   "name": "R188-140",
+   "title": "Fahrtbehinderung\nFalschparker",
+   "end": "2026-11-28T19:43:00.000+0100",
+   "incident": "I20261128-0037-F01"
+  }
+ ],
  "owners": {
   "R1212-140|2026-11-28T18:44:12.000+0100": {
    "incident": "I20261128-0037",
@@ -17,22 +46,6 @@
   },
   "R1213-141|2026-11-28T18:43:42.000+0100": {
    "incident": "I20261128-0037",
-   "title": "Fahrtbehinderung\nFalschparker"
-  },
-  "R141-140|2026-11-28T18:12:13.000+0100": {
-   "incident": "I20261128-0034",
-   "title": "Falschparker\nBetrieb ab Gersthof"
-  },
-  "R143-109|2026-11-28T18:06:43.000+0100": {
-   "incident": "I20261128-0034",
-   "title": "Falschparker\nBetrieb ab Sommarugagasse bei Linie 42"
-  },
-  "R143-140|2026-11-28T18:08:43.000+0100": {
-   "incident": "I20261128-0034",
-   "title": "Fahrtbehinderung\nFalschparker"
-  },
-  "R144-140|2026-11-28T18:08:43.000+0100": {
-   "incident": "I20261128-0034",
    "title": "Fahrtbehinderung\nFalschparker"
   },
   "R146-140|2026-11-28T18:08:43.000+0100": {
@@ -81,46 +94,6 @@
   },
   "R188-141|2026-11-28T18:43:46.000+0100": {
    "incident": "I20261128-0037",
-   "title": "Fahrtbehinderung\nFalschparker"
-  },
-  "R223-109|2026-11-28T18:06:43.000+0100": {
-   "incident": "I20261128-0034",
-   "title": "Fahrtbehinderung\nFalschparker"
-  },
-  "R521-109|2026-11-28T18:17:43.000+0100": {
-   "incident": "I20261128-0034",
-   "title": "Fahrtbehinderung\nFalschparker"
-  },
-  "R521-140|2026-11-28T18:18:43.000+0100": {
-   "incident": "I20261128-0034",
-   "title": "Falschparker\nUmleitung nach Pötzleinsdorf"
-  },
-  "R524-109|2026-11-28T18:06:42.000+0100": {
-   "incident": "I20261128-0034",
-   "title": "Fahrtbehinderung\nFalschparker"
-  },
-  "R526-109|2026-11-28T18:06:42.000+0100": {
-   "incident": "I20261128-0034",
-   "title": "Fahrtbehinderung\nFalschparker"
-  },
-  "R530-109|2026-11-28T18:06:42.000+0100": {
-   "incident": "I20261128-0034",
-   "title": "Fahrtbehinderung\nFalschparker"
-  },
-  "R531-109|2026-11-28T18:06:42.000+0100": {
-   "incident": "I20261128-0034",
-   "title": "Fahrtbehinderung\nFalschparker"
-  },
-  "R532-109|2026-11-28T18:10:42.000+0100": {
-   "incident": "I20261128-0034",
-   "title": "Fahrtbehinderung\nFalschparker"
-  },
-  "R533-109|2026-11-28T18:10:42.000+0100": {
-   "incident": "I20261128-0034",
-   "title": "Fahrtbehinderung\nFalschparker"
-  },
-  "R556-109|2026-11-28T18:06:41.000+0100": {
-   "incident": "I20261128-0034",
    "title": "Fahrtbehinderung\nFalschparker"
   }
  }
