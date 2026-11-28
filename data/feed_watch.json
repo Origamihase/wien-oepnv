@@ -1,20 +1,16 @@
 {
  "version": 1,
  "description": "Feed-Wächter (scripts/feed_watch.py): the rules the last Update run broke, with the state the next run needs. A finding is a note; the feed is never changed. See docs/reference/feed_watch.md.",
- "updated": "2026-11-28T19:31:02.008311+00:00",
- "built": "2026-11-28T20:30:47+01:00",
+ "updated": "2026-11-28T20:00:44.594806+00:00",
+ "built": "2026-11-28T21:00:36+01:00",
  "findings": [],
  "rules": {},
  "previous_feed": {
-  "built": "2026-11-28T20:30:47+01:00",
+  "built": "2026-11-28T21:00:36+01:00",
   "items": [
    {
     "title": "12: Verspätungen",
     "time_line": "Seit 20:20"
-   },
-   {
-    "title": "2/71: Verkehrsüberlastung",
-    "time_line": "Seit 19:03"
    },
    {
     "title": "5: Verunreinigung",
@@ -47,6 +43,10 @@
    {
     "title": "48A: Klinik Penzing",
     "time_line": "Bis 17.12."
+   },
+   {
+    "title": "48A: Neubaugasse, Burggasse",
+    "time_line": "Ab Mo 30.11."
    }
   ]
  },
@@ -6771,17 +6771,37 @@
     "oebb": 12,
     "wl": 84
    }
+  },
+  {
+   "t": "2026-11-28T20:00:44.594806+00:00",
+   "raw": {
+    "wl-stoerungen": 40,
+    "wl-hinweise": 82,
+    "oebb": 170,
+    "baustellen-linien": 45,
+    "baustellen-punkte": 10
+   },
+   "discarded": {
+    "wl": 16,
+    "oebb": 146,
+    "baustellen": 52
+   },
+   "cache": {
+    "baustellen": 1,
+    "oebb": 12,
+    "wl": 83
+   }
   }
  ],
  "fetch": {
   "wl": {
-   "last_ok": "2026-11-28T19:31:02.008311+00:00"
+   "last_ok": "2026-11-28T20:00:44.594806+00:00"
   },
   "oebb": {
-   "last_ok": "2026-11-28T19:31:02.008311+00:00"
+   "last_ok": "2026-11-28T20:00:44.594806+00:00"
   },
   "baustellen": {
-   "last_ok": "2026-11-28T19:31:02.008311+00:00"
+   "last_ok": "2026-11-28T20:00:44.594806+00:00"
   }
  }
 }
