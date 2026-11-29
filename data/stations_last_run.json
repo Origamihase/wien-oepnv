@@ -2,38 +2,38 @@
   "diff": {
     "added": 0,
     "coord_shifted": 0,
-    "removed": 1,
-    "renamed": 0
+    "removed": 0,
+    "renamed": 2
   },
   "polygon_vertices": 5637,
   "stations": {
     "after": 2243,
-    "before": 2244,
-    "delta": -1
+    "before": 2243,
+    "delta": 0
   },
   "sub_scripts": [
     {
-      "duration_s": 8.91,
+      "duration_s": 15.78,
       "exit_code": 0,
       "name": "update_station_directory.py"
     },
     {
-      "duration_s": 28.14,
+      "duration_s": 25.28,
       "exit_code": 0,
       "name": "update_wl_stations.py"
     },
     {
-      "duration_s": 10.53,
+      "duration_s": 17.06,
       "exit_code": 0,
       "name": "enrich_station_aliases.py"
     },
     {
-      "duration_s": 0.72,
+      "duration_s": 1.12,
       "exit_code": 0,
       "name": "apply_station_overrides.py"
     }
   ],
-  "timestamp": "2026-11-22T07:47:55+00:00",
+  "timestamp": "2026-11-29T08:20:57+00:00",
   "validation": {
     "alias_collision_issues": 1,
     "alias_issues": 0,
