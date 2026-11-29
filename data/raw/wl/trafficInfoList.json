@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261129-0020-F01, I20261129-0022, I20261020-0029, I20260909-0007, I20260925-0011"
+    "trafficInfoNameList": "I20261129-0024, I20261129-0020-F01, I20261129-0022, I20261129-0023-F01, I20261020-0029, I20260909-0007, I20260925-0011"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R1876-101, R3886-480, R1880-101, R1881-101, R1882-101, R1883-101, R1884-101, R1875-101, R318-437, R293-474, R2345-127, R2380-627, R2379-627, R2373-126, R2373-127, R2373-125, R2372-125, R2371-125, R2370-125, R2359-125, R2343-626, R2343-125, R2378-627, R401-101, R2558-125, R1974-466, R1199-205, R500-101, R1223-138, R1221-138, R216-138, R215-138, R1215-138, R1217-138, R1216-138, R1214-138, R2964-138, R1224-138, R1225-138, R1226-138, R1227-138, R2985-138, R208-138, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R1880-101, R3886-480, R1876-101, R1875-101, R1884-101, R1883-101, R1882-101, R1881-101, R318-437, R293-474, R2371-125, R2373-125, R2373-127, R2373-126, R2379-627, R2380-627, R2345-127, R2370-125, R2359-125, R2343-626, R2343-125, R2378-627, R2372-125, R401-101, R2558-125, R1974-466, R1199-205, R500-101, R14-171, R15-171, R17-171, R18-171, R19-171, R13-171, R81-171, R81-136, R14-136, R13-136, R418-469, R739-469, R3369-469, R3370-469, R2144-469, R47-0, R17-0, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -262,6 +262,101 @@
     "title": "9: Verspätungen"
    },
    {
+    "alertCause": "accident",
+    "alertCauseId": 77,
+    "attributes": {
+     "relatedLineTypes": {
+      "71": "ptTram"
+     }
+    },
+    "description": "Linie 71: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 71: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 71: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 71: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "71: Verkehrsunfall"
+      }
+     }
+    ],
+    "name": "I20261129-0023-F01",
+    "owner": "WL",
+    "parentName": "I20261129-0023",
+    "priority": "1",
+    "reasonId": 12,
+    "reasonName": "Verkehrsunfall",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "71"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 171,
+      "lineName": "71",
+      "vehicleType": "ptTram"
+     }
+    ],
+    "relatedStops": [
+     105
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-11-29T14:55:00.000+0100",
+     "lastUpdate": "2026-11-29T14:55:00.000+0100",
+     "resume": "2026-11-29T14:55:00.000+0100",
+     "start": "2026-11-29T14:51:00.000+0100"
+    },
+    "title": "71: Verkehrsunfall"
+   },
+   {
+    "alertCause": "defective vehicle",
+    "alertCauseId": 53,
+    "attributes": {
+     "relatedLineTypes": {
+      "69A": "ptBusCity"
+     }
+    },
+    "description": "Linie 69A: Fahrtbehinderung in beiden Richtunngen. Voraussichtliche Dauer: 15:05 Uhr. Grund: Schadhafter PKW im Haltestellenbereich Pretschgasse.",
+    "descriptionHTML": "<p>Linie 69A:<br>Fahrtbehinderung in beiden Richtunngen.</p><p>Voraussichtliche Dauer: 15:05 Uhr.</p><p>Grund: Schadhafter PKW im Haltestellenbereich Pretschgasse.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 69A:<br>Fahrtbehinderung in beiden Richtunngen.</p><p>Voraussichtliche Dauer: 15:05 Uhr.</p><p>Grund: Schadhafter PKW im Haltestellenbereich Pretschgasse.</p>",
+       "descriptionPlain": "Linie 69A: Fahrtbehinderung in beiden Richtunngen. Voraussichtliche Dauer: 15:05 Uhr. Grund: Schadhafter PKW im Haltestellenbereich Pretschgasse.",
+       "title": "69A: Schadhafter PKW"
+      }
+     }
+    ],
+    "name": "I20261129-0024",
+    "owner": "WL",
+    "parentName": "I20261129-0024",
+    "priority": "1",
+    "reasonId": 18,
+    "reasonName": "Schadhafter PKW",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "69A"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 469,
+      "lineName": "69A",
+      "vehicleType": "ptBusCity"
+     }
+    ],
+    "relatedStops": [
+     745
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-11-29T14:58:00.000+0100",
+     "lastUpdate": "2026-11-29T14:58:00.000+0100",
+     "start": "2026-11-29T14:58:00.000+0100"
+    },
+    "title": "69A: Schadhafter PKW"
+   },
+   {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
     "description": "Bauarbeiten\nBusse halten Pappenheimgasse 24-28",
@@ -288,22 +383,22 @@
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
     "description": "Fahrtbehinderung\nVerkehrsunfall",
-    "name": "R1214-138",
+    "name": "R13-136",
     "owner": "WL",
-    "parentName": "R1214-138",
+    "parentName": "R13-136",
     "priority": "1",
     "reasonId": 0,
     "reasonName": "undefined",
     "refTrafficInfoCategoryId": 3,
     "relatedLines": [
-     "38"
+     "D"
     ],
     "relatedStops": [
-     1214
+     13
     ],
     "time": {
-     "end": "2026-11-29T14:37:00.000+0100",
-     "start": "2026-11-29T13:37:57.000+0100"
+     "end": "2026-11-29T15:54:00.000+0100",
+     "start": "2026-11-29T14:55:05.000+0100"
     },
     "title": "Fahrtbehinderung\nVerkehrsunfall"
    },
@@ -311,22 +406,22 @@
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
     "description": "Fahrtbehinderung\nVerkehrsunfall",
-    "name": "R1215-138",
+    "name": "R13-171",
     "owner": "WL",
-    "parentName": "R1215-138",
+    "parentName": "R13-171",
     "priority": "1",
     "reasonId": 0,
     "reasonName": "undefined",
     "refTrafficInfoCategoryId": 3,
     "relatedLines": [
-     "38"
+     "71"
     ],
     "relatedStops": [
-     1215
+     13
     ],
     "time": {
-     "end": "2026-11-29T14:37:00.000+0100",
-     "start": "2026-11-29T13:37:57.000+0100"
+     "end": "2026-11-29T15:52:00.000+0100",
+     "start": "2026-11-29T14:53:05.000+0100"
     },
     "title": "Fahrtbehinderung\nVerkehrsunfall"
    },
@@ -334,22 +429,22 @@
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
     "description": "Fahrtbehinderung\nVerkehrsunfall",
-    "name": "R1216-138",
+    "name": "R14-136",
     "owner": "WL",
-    "parentName": "R1216-138",
+    "parentName": "R14-136",
     "priority": "1",
     "reasonId": 0,
     "reasonName": "undefined",
     "refTrafficInfoCategoryId": 3,
     "relatedLines": [
-     "38"
+     "D"
     ],
     "relatedStops": [
-     1216
+     14
     ],
     "time": {
-     "end": "2026-11-29T14:37:00.000+0100",
-     "start": "2026-11-29T13:37:57.000+0100"
+     "end": "2026-11-29T15:54:00.000+0100",
+     "start": "2026-11-29T14:55:05.000+0100"
     },
     "title": "Fahrtbehinderung\nVerkehrsunfall"
    },
@@ -357,162 +452,113 @@
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
     "description": "Fahrtbehinderung\nVerkehrsunfall",
-    "name": "R1217-138",
+    "name": "R14-171",
     "owner": "WL",
-    "parentName": "R1217-138",
+    "parentName": "R14-171",
     "priority": "1",
     "reasonId": 0,
     "reasonName": "undefined",
     "refTrafficInfoCategoryId": 3,
     "relatedLines": [
-     "38"
+     "71"
     ],
     "relatedStops": [
-     1217
+     14
     ],
     "time": {
-     "end": "2026-11-29T14:37:00.000+0100",
-     "start": "2026-11-29T13:37:57.000+0100"
+     "end": "2026-11-29T15:52:00.000+0100",
+     "start": "2026-11-29T14:53:05.000+0100"
     },
     "title": "Fahrtbehinderung\nVerkehrsunfall"
    },
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Verkehrsunfall\nBetrieb ab Nußdorfer Straße U ",
-    "name": "R1221-138",
+    "description": "Fahrtbehinderung\nVerkehrsunfall",
+    "name": "R15-171",
     "owner": "WL",
-    "parentName": "R1221-138",
+    "parentName": "R15-171",
     "priority": "1",
     "reasonId": 0,
     "reasonName": "undefined",
     "refTrafficInfoCategoryId": 3,
     "relatedLines": [
-     "38"
+     "71"
     ],
     "relatedStops": [
-     1221
+     15
     ],
     "time": {
-     "end": "2026-11-29T14:37:00.000+0100",
-     "start": "2026-11-29T13:33:27.000+0100"
+     "end": "2026-11-29T15:52:00.000+0100",
+     "start": "2026-11-29T14:53:05.000+0100"
     },
-    "title": "Verkehrsunfall\nBetrieb ab Nußdorfer Straße U "
+    "title": "Fahrtbehinderung\nVerkehrsunfall"
    },
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Verkehrsunfall\nBetrieb ab Nußdorfer Straße U ",
-    "name": "R1223-138",
+    "description": "Haltestelle\naufgelassen!\n\nStop closed!",
+    "name": "R17-0",
     "owner": "WL",
-    "parentName": "R1223-138",
+    "parentName": "R17-0",
     "priority": "1",
     "reasonId": 0,
     "reasonName": "undefined",
     "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "38"
-    ],
     "relatedStops": [
-     1223
+     17
     ],
     "time": {
-     "end": "2026-11-29T14:37:00.000+0100",
-     "start": "2026-11-29T13:33:27.000+0100"
+     "end": "2026-11-29T22:30:00.000+0100",
+     "start": "2026-11-29T15:00:06.000+0100"
     },
-    "title": "Verkehrsunfall\nBetrieb ab Nußdorfer Straße U "
+    "title": "Haltestelle\naufgelassen!\n\nStop closed!"
    },
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Verkehrsunfall\nBetrieb ab Nußdorfer Straße U ",
-    "name": "R1224-138",
+    "description": "Fahrtbehinderung\nVerkehrsunfall",
+    "name": "R17-171",
     "owner": "WL",
-    "parentName": "R1224-138",
+    "parentName": "R17-171",
     "priority": "1",
     "reasonId": 0,
     "reasonName": "undefined",
     "refTrafficInfoCategoryId": 3,
     "relatedLines": [
-     "38"
+     "71"
     ],
     "relatedStops": [
-     1224
+     17
     ],
     "time": {
-     "end": "2026-11-29T14:37:00.000+0100",
-     "start": "2026-11-29T13:38:27.000+0100"
+     "end": "2026-11-29T15:52:00.000+0100",
+     "start": "2026-11-29T14:53:05.000+0100"
     },
-    "title": "Verkehrsunfall\nBetrieb ab Nußdorfer Straße U "
+    "title": "Fahrtbehinderung\nVerkehrsunfall"
    },
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Verkehrsunfall\nBetrieb ab Nußdorfer Straße U ",
-    "name": "R1225-138",
+    "description": "Fahrtbehinderung\nVerkehrsunfall",
+    "name": "R18-171",
     "owner": "WL",
-    "parentName": "R1225-138",
+    "parentName": "R18-171",
     "priority": "1",
     "reasonId": 0,
     "reasonName": "undefined",
     "refTrafficInfoCategoryId": 3,
     "relatedLines": [
-     "38"
+     "71"
     ],
     "relatedStops": [
-     1225
+     18
     ],
     "time": {
-     "end": "2026-11-29T14:37:00.000+0100",
-     "start": "2026-11-29T13:38:27.000+0100"
+     "end": "2026-11-29T15:52:00.000+0100",
+     "start": "2026-11-29T14:53:05.000+0100"
     },
-    "title": "Verkehrsunfall\nBetrieb ab Nußdorfer Straße U "
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Verkehrsunfall\nBetrieb ab Nußdorfer Straße U ",
-    "name": "R1226-138",
-    "owner": "WL",
-    "parentName": "R1226-138",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "38"
-    ],
-    "relatedStops": [
-     1226
-    ],
-    "time": {
-     "end": "2026-11-29T14:37:00.000+0100",
-     "start": "2026-11-29T13:38:27.000+0100"
-    },
-    "title": "Verkehrsunfall\nBetrieb ab Nußdorfer Straße U "
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Verkehrsunfall\nBetrieb ab Nußdorfer Straße U ",
-    "name": "R1227-138",
-    "owner": "WL",
-    "parentName": "R1227-138",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "38"
-    ],
-    "relatedStops": [
-     1227
-    ],
-    "time": {
-     "end": "2026-11-29T14:37:00.000+0100",
-     "start": "2026-11-29T13:38:27.000+0100"
-    },
-    "title": "Verkehrsunfall\nBetrieb ab Nußdorfer Straße U "
+    "title": "Fahrtbehinderung\nVerkehrsunfall"
    },
    {
     "alertCause": "undefined alert cause",
@@ -678,6 +724,29 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nVerkehrsunfall",
+    "name": "R19-171",
+    "owner": "WL",
+    "parentName": "R19-171",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "71"
+    ],
+    "relatedStops": [
+     19
+    ],
+    "time": {
+     "end": "2026-11-29T15:52:00.000+0100",
+     "start": "2026-11-29T14:53:05.000+0100"
+    },
+    "title": "Fahrtbehinderung\nVerkehrsunfall"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
     "description": "Bauarbeiten\nBusse halten Salvatorianerplatz",
     "name": "R1974-466",
     "owner": "WL",
@@ -701,71 +770,25 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Verkehrsunfall\nZüge halten Währinger Gürtel 164",
-    "name": "R208-138",
+    "description": "Fahrtbehinderung\nFalschparker",
+    "name": "R2144-469",
     "owner": "WL",
-    "parentName": "R208-138",
+    "parentName": "R2144-469",
     "priority": "1",
     "reasonId": 0,
     "reasonName": "undefined",
     "refTrafficInfoCategoryId": 3,
     "relatedLines": [
-     "38"
+     "69A"
     ],
     "relatedStops": [
-     208
+     2144
     ],
     "time": {
-     "end": "2026-11-29T14:38:00.000+0100",
-     "start": "2026-11-29T13:45:27.000+0100"
+     "end": "2026-11-29T15:58:00.000+0100",
+     "start": "2026-11-29T14:59:06.000+0100"
     },
-    "title": "Verkehrsunfall\nZüge halten Währinger Gürtel 164"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nVerkehrsunfall",
-    "name": "R215-138",
-    "owner": "WL",
-    "parentName": "R215-138",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "38"
-    ],
-    "relatedStops": [
-     215
-    ],
-    "time": {
-     "end": "2026-11-29T14:37:00.000+0100",
-     "start": "2026-11-29T13:37:56.000+0100"
-    },
-    "title": "Fahrtbehinderung\nVerkehrsunfall"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nVerkehrsunfall",
-    "name": "R216-138",
-    "owner": "WL",
-    "parentName": "R216-138",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "38"
-    ],
-    "relatedStops": [
-     216
-    ],
-    "time": {
-     "end": "2026-11-29T14:37:00.000+0100",
-     "start": "2026-11-29T13:37:56.000+0100"
-    },
-    "title": "Fahrtbehinderung\nVerkehrsunfall"
+    "title": "Fahrtbehinderung\nFalschparker"
    },
    {
     "alertCause": "undefined alert cause",
@@ -1115,52 +1138,6 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nVerkehrsunfall",
-    "name": "R2964-138",
-    "owner": "WL",
-    "parentName": "R2964-138",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "38"
-    ],
-    "relatedStops": [
-     2964
-    ],
-    "time": {
-     "end": "2026-11-29T14:37:00.000+0100",
-     "start": "2026-11-29T13:38:00.000+0100"
-    },
-    "title": "Fahrtbehinderung\nVerkehrsunfall"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Verkehrsunfall\nBetrieb ab Nußdorfer Straße U ",
-    "name": "R2985-138",
-    "owner": "WL",
-    "parentName": "R2985-138",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "38"
-    ],
-    "relatedStops": [
-     2985
-    ],
-    "time": {
-     "end": "2026-11-29T14:37:00.000+0100",
-     "start": "2026-11-29T13:38:30.000+0100"
-    },
-    "title": "Verkehrsunfall\nBetrieb ab Nußdorfer Straße U "
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
     "description": "Bauarbeiten\nBusse halten Pasettistraße vor Hellwagstraße (bei Linie 5A)",
     "name": "R318-437",
     "owner": "WL",
@@ -1180,6 +1157,52 @@
      "start": "2026-11-29T00:00:16.000+0100"
     },
     "title": "Bauarbeiten\nBusse halten Pasettistraße vor Hellwagstraße (bei Linie 5A)"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nFalschparker",
+    "name": "R3369-469",
+    "owner": "WL",
+    "parentName": "R3369-469",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "69A"
+    ],
+    "relatedStops": [
+     3369
+    ],
+    "time": {
+     "end": "2026-11-29T15:58:00.000+0100",
+     "start": "2026-11-29T14:58:37.000+0100"
+    },
+    "title": "Fahrtbehinderung\nFalschparker"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nFalschparker",
+    "name": "R3370-469",
+    "owner": "WL",
+    "parentName": "R3370-469",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "69A"
+    ],
+    "relatedStops": [
+     3370
+    ],
+    "time": {
+     "end": "2026-11-29T15:58:00.000+0100",
+     "start": "2026-11-29T14:58:37.000+0100"
+    },
+    "title": "Fahrtbehinderung\nFalschparker"
    },
    {
     "alertCause": "undefined alert cause",
@@ -1230,6 +1253,49 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nFalschparker",
+    "name": "R418-469",
+    "owner": "WL",
+    "parentName": "R418-469",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "69A"
+    ],
+    "relatedStops": [
+     418
+    ],
+    "time": {
+     "end": "2026-11-29T15:58:00.000+0100",
+     "start": "2026-11-29T14:58:34.000+0100"
+    },
+    "title": "Fahrtbehinderung\nFalschparker"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Haltestelle\naufgelassen!\n\nStop closed!",
+    "name": "R47-0",
+    "owner": "WL",
+    "parentName": "R47-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     47
+    ],
+    "time": {
+     "end": "2026-11-29T22:30:00.000+0100",
+     "start": "2026-11-29T15:00:06.000+0100"
+    },
+    "title": "Haltestelle\naufgelassen!\n\nStop closed!"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
     "description": "Bhf. Hütteldorf\nÖBB-Ersatzbus für <80",
     "name": "R500-101",
     "owner": "WL",
@@ -1249,6 +1315,75 @@
      "start": "2026-11-29T05:00:04.000+0100"
     },
     "title": "Bhf. Hütteldorf\nÖBB-Ersatzbus für <80"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nFalschparker",
+    "name": "R739-469",
+    "owner": "WL",
+    "parentName": "R739-469",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "69A"
+    ],
+    "relatedStops": [
+     739
+    ],
+    "time": {
+     "end": "2026-11-29T15:58:00.000+0100",
+     "start": "2026-11-29T14:58:35.000+0100"
+    },
+    "title": "Fahrtbehinderung\nFalschparker"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nVerkehrsunfall",
+    "name": "R81-136",
+    "owner": "WL",
+    "parentName": "R81-136",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "D"
+    ],
+    "relatedStops": [
+     81
+    ],
+    "time": {
+     "end": "2026-11-29T15:54:00.000+0100",
+     "start": "2026-11-29T14:55:05.000+0100"
+    },
+    "title": "Fahrtbehinderung\nVerkehrsunfall"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nVerkehrsunfall",
+    "name": "R81-171",
+    "owner": "WL",
+    "parentName": "R81-171",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "71"
+    ],
+    "relatedStops": [
+     81
+    ],
+    "time": {
+     "end": "2026-11-29T15:52:00.000+0100",
+     "start": "2026-11-29T14:53:05.000+0100"
+    },
+    "title": "Fahrtbehinderung\nVerkehrsunfall"
    },
    {
     "alertCause": "undefined alert cause",
