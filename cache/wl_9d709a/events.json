@@ -878,22 +878,6 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
-    "title": "2: Verspätungen",
-    "description": "Linie 2:Unregelmäßige Intervalle in beiden Richtungen.Grund: Schadhaftes Fahrzeug.",
-    "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "02eba5a10b6bfbc053ab8e3cd1f9dabf24000400cc5596a3921352c78e6875e3",
-    "pubDate": "2026-11-29T08:35:00+01:00",
-    "starts_at": "2026-11-29T08:35:00+01:00",
-    "ends_at": null,
-    "_identity": "wl|störung|L=2|D=2026-11-29|TK=2 verspätungen",
-    "_wl_ids": [
-      "I20261129-0012"
-    ],
-    "_incident_start": "2026-11-29T08:35:00+01:00"
-  },
-  {
-    "source": "Wiener Linien",
-    "category": "Störung",
     "title": "37A: Busse halten Pasettistraße vor Hellwagstraße (bei Linie 5A)",
     "description": "Bauarbeiten\nBusse halten Pasettistraße vor Hellwagstraße (bei Linie 5A)",
     "link": "https://www.wienerlinien.at/betriebsinfo",
@@ -906,18 +890,18 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
-    "title": "49: Falschparker",
-    "description": "Linie 49: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "title": "50A: Falschparker",
+    "description": "Linie 50A: Fahrtbehinderung in Richtung Bahnhof Hütteldorf S U. Voraussichtliche Dauer: 10:40 Uhr. Grund: Falschparker im Bereich Wolfgang-Pauli-Gasse.",
     "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "df54e3c8a25aa21b3f9620a91ff36eb8c77c2432a7f39bb7ab7692e16e0467d4",
-    "pubDate": "2026-11-29T08:28:00+01:00",
-    "starts_at": "2026-11-29T08:28:00+01:00",
+    "guid": "d8237ec6ad4aa37e360bd01d080083b93bf5aad5bba8399c6b4e72de49b31dd8",
+    "pubDate": "2026-11-29T10:20:00+01:00",
+    "starts_at": "2026-11-29T10:20:00+01:00",
     "ends_at": null,
-    "_identity": "wl|störung|L=49|D=2026-11-29|TK=falschparker",
+    "_identity": "wl|störung|L=50A|D=2026-11-29|TK=falschparker",
     "_wl_ids": [
-      "I20261129-0011"
+      "I20261129-0016"
     ],
-    "_incident_start": "2026-11-29T08:28:00+01:00"
+    "_incident_start": "2026-11-29T10:20:00+01:00"
   },
   {
     "source": "Wiener Linien",
@@ -970,6 +954,22 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
+    "title": "D: Fahrtbehinderung wegen Feuerwehreinsatz",
+    "description": "Linie D: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "9d8f985bc8579e324b3ff7171376491cc6897d598e2c963ea5326ebed6084769",
+    "pubDate": "2026-11-29T10:03:00+01:00",
+    "starts_at": "2026-11-29T10:09:36+01:00",
+    "ends_at": null,
+    "_identity": "wl|störung|L=D|D=2026-11-29|TK=feuerwehreinsatz",
+    "_wl_ids": [
+      "I20261129-0014"
+    ],
+    "_incident_start": "2026-11-29T10:03:00+01:00"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
     "title": "U3: Schadhaftes Fahrzeug",
     "description": "Linie U3: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
     "link": "https://www.wienerlinien.at/betriebsinfo",
@@ -982,6 +982,22 @@
       "I20261129-0013"
     ],
     "_incident_start": "2026-11-29T09:56:00+01:00"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
+    "title": "U4: Schadhaftes Fahrzeug",
+    "description": "Linie U4: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "5cd408f9640b7dfe2cf96f4adf196c7bf0b0ab497bc00d676505750e30ef6bf4",
+    "pubDate": "2026-11-29T10:05:00+01:00",
+    "starts_at": "2026-11-29T10:05:00+01:00",
+    "ends_at": null,
+    "_identity": "wl|störung|L=U4|D=2026-11-29|TK=u4 schadhaftes fahrzeug",
+    "_wl_ids": [
+      "I20261129-0015"
+    ],
+    "_incident_start": "2026-11-29T10:05:00+01:00"
   },
   {
     "source": "Wiener Linien",
