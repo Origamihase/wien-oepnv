@@ -1,37 +1,73 @@
 {
  "version": 1,
  "description": "Display-board tickers (stoerungkurz) of Wiener-Linien incidents WL marked resolved. src/providers/wl_resolved.py drops them while WL still sends them; key = name|start|title. owners: name|start of each ticker -> the incident its start dates, the ticker's title then and, for a ticker rewritten for a newer incident, that incident's begin (rewritten_starts).",
- "tickers": [],
+ "tickers": [
+  {
+   "key": "R364-105|2026-11-29T16:18:12.000+0100|Fahrtbehinderung\nwegen Rettungseinsatz",
+   "name": "R364-105",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz",
+   "end": "2026-11-29T17:17:00.000+0100",
+   "incident": "I20261129-0029"
+  },
+  {
+   "key": "R367-105|2026-11-29T16:18:12.000+0100|Fahrtbehinderung\nwegen Rettungseinsatz",
+   "name": "R367-105",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz",
+   "end": "2026-11-29T17:17:00.000+0100",
+   "incident": "I20261129-0029"
+  },
+  {
+   "key": "R370-105|2026-11-29T16:18:12.000+0100|Fahrtbehinderung\nwegen Rettungseinsatz",
+   "name": "R370-105",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz",
+   "end": "2026-11-29T17:17:00.000+0100",
+   "incident": "I20261129-0029"
+  },
+  {
+   "key": "R374-105|2026-11-29T16:18:12.000+0100|Fahrtbehinderung\nwegen Rettungseinsatz",
+   "name": "R374-105",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz",
+   "end": "2026-11-29T17:17:00.000+0100",
+   "incident": "I20261129-0029"
+  },
+  {
+   "key": "R375-105|2026-11-29T16:18:12.000+0100|Fahrtbehinderung\nwegen Rettungseinsatz",
+   "name": "R375-105",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz",
+   "end": "2026-11-29T17:17:00.000+0100",
+   "incident": "I20261129-0029"
+  },
+  {
+   "key": "R377-105|2026-11-29T16:18:12.000+0100|Fahrtbehinderung\nwegen Rettungseinsatz",
+   "name": "R377-105",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz",
+   "end": "2026-11-29T17:17:00.000+0100",
+   "incident": "I20261129-0029"
+  },
+  {
+   "key": "R379-105|2026-11-29T16:25:13.000+0100|Fahrtbehinderung\nwegen Rettungseinsatz",
+   "name": "R379-105",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz",
+   "end": "2026-11-29T17:24:00.000+0100",
+   "incident": "I20261129-0029"
+  },
+  {
+   "key": "R380-105|2026-11-29T16:25:13.000+0100|Fahrtbehinderung\nwegen Rettungseinsatz",
+   "name": "R380-105",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz",
+   "end": "2026-11-29T17:24:00.000+0100",
+   "incident": "I20261129-0029"
+  },
+  {
+   "key": "R381-105|2026-11-29T16:25:13.000+0100|Fahrtbehinderung\nwegen Rettungseinsatz",
+   "name": "R381-105",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz",
+   "end": "2026-11-29T17:24:00.000+0100",
+   "incident": "I20261129-0029"
+  }
+ ],
  "owners": {
   "R1559-160|2026-11-29T15:38:41.000+0100": {
-   "incident": "I20261129-0026",
-   "title": "Fahrtbehinderung\nFalschparker"
-  },
-  "R1629-160|2026-11-29T15:28:09.000+0100": {
-   "incident": "I20261129-0026",
-   "title": "Fahrtbehinderung\nFalschparker"
-  },
-  "R1630-160|2026-11-29T15:28:09.000+0100": {
-   "incident": "I20261129-0026",
-   "title": "Fahrtbehinderung\nFalschparker"
-  },
-  "R1631-160|2026-11-29T15:28:09.000+0100": {
-   "incident": "I20261129-0026",
-   "title": "Fahrtbehinderung\nFalschparker"
-  },
-  "R1632-160|2026-11-29T15:28:09.000+0100": {
-   "incident": "I20261129-0026",
-   "title": "Fahrtbehinderung\nFalschparker"
-  },
-  "R1633-160|2026-11-29T15:28:09.000+0100": {
-   "incident": "I20261129-0026",
-   "title": "Fahrtbehinderung\nFalschparker"
-  },
-  "R1634-160|2026-11-29T15:28:09.000+0100": {
-   "incident": "I20261129-0026",
-   "title": "Fahrtbehinderung\nFalschparker"
-  },
-  "R1636-160|2026-11-29T15:28:09.000+0100": {
    "incident": "I20261129-0026",
    "title": "Fahrtbehinderung\nFalschparker"
   },
@@ -42,6 +78,42 @@
   "R1639-160|2026-11-29T15:33:40.000+0100": {
    "incident": "I20261129-0026",
    "title": "Fahrtbehinderung\nFalschparker"
+  },
+  "R364-105|2026-11-29T16:18:12.000+0100": {
+   "incident": "I20261129-0029",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  },
+  "R367-105|2026-11-29T16:18:12.000+0100": {
+   "incident": "I20261129-0029",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  },
+  "R370-105|2026-11-29T16:18:12.000+0100": {
+   "incident": "I20261129-0029",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  },
+  "R374-105|2026-11-29T16:18:12.000+0100": {
+   "incident": "I20261129-0029",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  },
+  "R375-105|2026-11-29T16:18:12.000+0100": {
+   "incident": "I20261129-0029",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  },
+  "R377-105|2026-11-29T16:18:12.000+0100": {
+   "incident": "I20261129-0029",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  },
+  "R379-105|2026-11-29T16:25:13.000+0100": {
+   "incident": "I20261129-0029",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  },
+  "R380-105|2026-11-29T16:25:13.000+0100": {
+   "incident": "I20261129-0029",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  },
+  "R381-105|2026-11-29T16:25:13.000+0100": {
+   "incident": "I20261129-0029",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
   },
   "R574-160|2026-11-29T15:33:38.000+0100": {
    "incident": "I20261129-0026",
