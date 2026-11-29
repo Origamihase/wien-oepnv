@@ -1,13 +1,17 @@
 {
  "version": 1,
  "description": "Feed-Wächter (scripts/feed_watch.py): the rules the last Update run broke, with the state the next run needs. A finding is a note; the feed is never changed. See docs/reference/feed_watch.md.",
- "updated": "2026-11-29T02:30:57.353385+00:00",
- "built": "2026-11-29T03:30:49+01:00",
+ "updated": "2026-11-29T03:00:41.659009+00:00",
+ "built": "2026-11-29T04:00:30+01:00",
  "findings": [],
  "rules": {},
  "previous_feed": {
-  "built": "2026-11-29T03:30:49+01:00",
+  "built": "2026-11-29T04:00:30+01:00",
   "items": [
+   {
+    "title": "U6: Polizeieinsatz",
+    "time_line": "Seit 03:58"
+   },
    {
     "title": "Wien Hauptbahnhof ↔ Gramatneusiedl",
     "time_line": "Bis Mo 30.11."
@@ -43,10 +47,6 @@
    {
     "title": "52A/43B/52B: Ulmenstraße",
     "time_line": "Seit 23.11."
-   },
-   {
-    "title": "5A/N31: Obere Augartenstraße",
-    "time_line": "Bis 11.12."
    }
   ]
  },
@@ -6771,17 +6771,37 @@
     "oebb": 12,
     "wl": 85
    }
+  },
+  {
+   "t": "2026-11-29T03:00:41.659009+00:00",
+   "raw": {
+    "wl-stoerungen": 44,
+    "wl-hinweise": 84,
+    "oebb": 169,
+    "baustellen-linien": 45,
+    "baustellen-punkte": 10
+   },
+   "discarded": {
+    "wl": 18,
+    "oebb": 145,
+    "baustellen": 52
+   },
+   "cache": {
+    "baustellen": 1,
+    "oebb": 12,
+    "wl": 86
+   }
   }
  ],
  "fetch": {
   "wl": {
-   "last_ok": "2026-11-29T02:30:57.353385+00:00"
+   "last_ok": "2026-11-29T03:00:41.659009+00:00"
   },
   "oebb": {
-   "last_ok": "2026-11-29T02:30:57.353385+00:00"
+   "last_ok": "2026-11-29T03:00:41.659009+00:00"
   },
   "baustellen": {
-   "last_ok": "2026-11-29T02:30:57.353385+00:00"
+   "last_ok": "2026-11-29T03:00:41.659009+00:00"
   }
  }
 }
