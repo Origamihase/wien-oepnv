@@ -1,13 +1,17 @@
 {
  "version": 1,
  "description": "Feed-Wächter (scripts/feed_watch.py): the rules the last Update run broke, with the state the next run needs. A finding is a note; the feed is never changed. See docs/reference/feed_watch.md.",
- "updated": "2026-11-29T08:30:42.444829+00:00",
- "built": "2026-11-29T09:30:34+01:00",
+ "updated": "2026-11-29T09:00:39.432964+00:00",
+ "built": "2026-11-29T10:00:28+01:00",
  "findings": [],
  "rules": {},
  "previous_feed": {
-  "built": "2026-11-29T09:30:34+01:00",
+  "built": "2026-11-29T10:00:28+01:00",
   "items": [
+   {
+    "title": "U3: Schadhaftes Fahrzeug",
+    "time_line": "Seit 09:56"
+   },
    {
     "title": "2: Verspätungen",
     "time_line": "Seit 08:35"
@@ -43,35 +47,11 @@
    {
     "title": "48A: Neubaugasse, Burggasse",
     "time_line": "Ab Mo 30.11."
-   },
-   {
-    "title": "68A: Geänderte Linienführung",
-    "time_line": "Seit 23.11."
    }
   ]
  },
  "seit_zu_frueh": [],
  "samples": [
-  {
-   "t": "2026-11-22T08:30:48.403078+00:00",
-   "raw": {
-    "wl-stoerungen": 37,
-    "wl-hinweise": 88,
-    "oebb": 157,
-    "baustellen-linien": 49,
-    "baustellen-punkte": 14
-   },
-   "discarded": {
-    "wl": 23,
-    "oebb": 134,
-    "baustellen": 60
-   },
-   "cache": {
-    "baustellen": 1,
-    "oebb": 10,
-    "wl": 81
-   }
-  },
   {
    "t": "2026-11-22T09:00:46.893328+00:00",
    "raw": {
@@ -6791,17 +6771,37 @@
     "oebb": 12,
     "wl": 81
    }
+  },
+  {
+   "t": "2026-11-29T09:00:39.432964+00:00",
+   "raw": {
+    "wl-stoerungen": 39,
+    "wl-hinweise": 87,
+    "oebb": 170,
+    "baustellen-linien": 45,
+    "baustellen-punkte": 10
+   },
+   "discarded": {
+    "wl": 18,
+    "oebb": 146,
+    "baustellen": 52
+   },
+   "cache": {
+    "baustellen": 1,
+    "oebb": 12,
+    "wl": 82
+   }
   }
  ],
  "fetch": {
   "wl": {
-   "last_ok": "2026-11-29T08:30:42.444829+00:00"
+   "last_ok": "2026-11-29T09:00:39.432964+00:00"
   },
   "oebb": {
-   "last_ok": "2026-11-29T08:30:42.444829+00:00"
+   "last_ok": "2026-11-29T09:00:39.432964+00:00"
   },
   "baustellen": {
-   "last_ok": "2026-11-29T08:30:42.444829+00:00"
+   "last_ok": "2026-11-29T09:00:39.432964+00:00"
   }
  }
 }
