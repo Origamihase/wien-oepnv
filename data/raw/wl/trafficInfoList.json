@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261129-0014-F01, I20261129-0015, I20261020-0029, I20261129-0013, I20261129-0016, I20260909-0007, I20260925-0011"
+    "trafficInfoNameList": "I20261129-0014-F01, I20261129-0016-F01, I20261129-0015, I20261020-0029, I20261129-0013, I20260909-0007, I20260925-0011"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R1881-101, R1882-101, R1880-101, R3886-480, R1876-101, R1875-101, R1884-101, R1883-101, R293-474, R318-437, R401-101, R2558-125, R2378-627, R2343-125, R2343-626, R2359-125, R2370-125, R2371-125, R2372-125, R2373-125, R2373-127, R2373-126, R2379-627, R2380-627, R2345-127, R1974-466, R1199-205, R500-101, R13-136, R81-136, R15-136, R14-136, R19-136, R18-136, R121-136, R120-136, R119-136, R118-136, R117-136, R116-136, R115-136, R17-136, R123-136, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R3886-480, R1880-101, R1881-101, R1882-101, R1883-101, R1884-101, R1875-101, R1876-101, R293-474, R318-437, R401-101, R2380-627, R2379-627, R2373-126, R2373-127, R2373-125, R2372-125, R2371-125, R2370-125, R2359-125, R2343-626, R2343-125, R2378-627, R2558-125, R2345-127, R1974-466, R1199-205, R500-101, R81-136, R15-136, R14-136, R13-136, R121-136, R120-136, R119-136, R19-136, R117-136, R116-136, R115-136, R118-136, R18-136, R17-136, R123-136, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -316,19 +316,19 @@
       "50A": "ptBusCity"
      }
     },
-    "description": "Linie 50A: Fahrtbehinderung in Richtung Bahnhof Hütteldorf S U. Voraussichtliche Dauer: 10:40 Uhr. Grund: Falschparker im Bereich Wolfgang-Pauli-Gasse.",
-    "descriptionHTML": "<p>Linie 50A:<br>Fahrtbehinderung in Richtung Bahnhof Hütteldorf S U.</p><p>Voraussichtliche Dauer: 10:40 Uhr.</p><p>Grund: Falschparker im Bereich Wolfgang-Pauli-Gasse.</p>",
+    "description": "Linie 50A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 50A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p>Linie 50A:<br>Fahrtbehinderung in Richtung Bahnhof Hütteldorf S U.</p><p>Voraussichtliche Dauer: 10:40 Uhr.</p><p>Grund: Falschparker im Bereich Wolfgang-Pauli-Gasse.</p>",
-       "descriptionPlain": "Linie 50A: Fahrtbehinderung in Richtung Bahnhof Hütteldorf S U. Voraussichtliche Dauer: 10:40 Uhr. Grund: Falschparker im Bereich Wolfgang-Pauli-Gasse.",
+       "descriptionHtml": "<p>Linie 50A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 50A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
        "title": "50A: Falschparker"
       }
      }
     ],
     "location": "Wolfgang-Pauli-Gasse",
-    "name": "I20261129-0016",
+    "name": "I20261129-0016-F01",
     "owner": "WL",
     "parentName": "I20261129-0016",
     "priority": "1",
@@ -347,8 +347,9 @@
     ],
     "status": "active",
     "time": {
-     "created": "2026-11-29T10:20:00.000+0100",
-     "lastUpdate": "2026-11-29T10:20:00.000+0100",
+     "created": "2026-11-29T10:40:00.000+0100",
+     "lastUpdate": "2026-11-29T10:40:00.000+0100",
+     "resume": "2026-11-29T10:40:00.000+0100",
      "start": "2026-11-29T10:20:00.000+0100"
     },
     "title": "50A: Falschparker"
