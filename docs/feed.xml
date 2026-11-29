@@ -8,22 +8,48 @@
     <atom:link rel="self" type="application/rss+xml" href="https://origamihase.github.io/wien-oepnv/feed.xml" />
     <language>de</language>
     <copyright>Inoffizielles Projekt ohne Verbindung zu Wiener Linien, ÖBB, Stadt Wien und VOR/VAO; maßgeblich sind die verlinkten Originalmeldungen. Code: MIT-Lizenz. Die Meldungstexte bleiben bei ihren Quellen und sind für den Feed gekürzt und bearbeitet: Wiener Linien und Stadt Wien – data.wien.gv.at (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/), ÖBB (© ÖBB, keine offene Lizenz). GeoRSS-Koordinaten: Datenquelle: ÖBB-Infrastruktur AG (https://infrastruktur.oebb.at/de/; GeoNetz, CC BY 3.0 AT, https://creativecommons.org/licenses/by/3.0/at/deed.de), Wiener Linien (OGD-Haltestellen) und Stadt Wien – data.wien.gv.at (CC BY 4.0). Stammstrecken-Daten: Grundlage ist der VAO-„Start“-Zugang der Verkehrsauskunft Österreich VAO GmbH. Details: https://github.com/Origamihase/wien-oepnv/blob/main/NOTICE.md</copyright>
-    <lastBuildDate>Sun, 29 Nov 2026 23:30:35 +0100</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 00:01:00 +0100</lastBuildDate>
     <ttl>15</ttl>
     <item>
-      <title><![CDATA[Wien Hauptbahnhof ↔ Gramatneusiedl]]></title>
-      <link>https://fahrplan.oebb.at/bin/help.exe/dn?L=vs_scotty&amp;tpl=showmap_external&amp;</link>
-      <guid isPermaLink="false">https://fahrplan.oebb.at/bin/query.exe/dn?ujm=1&amp;mapType=TRACKINFO&amp;906928</guid>
-      <pubDate>Wed, 16 Sep 2026 08:51:40 +0200</pubDate>
-      <source url="https://fahrplan.oebb.at/bin/help.exe/dn?L=vs_scotty&amp;tpl=showmap_external&amp;">ÖBB</source>
+      <title><![CDATA[66A: Rettungseinsatz]]></title>
+      <link>https://www.wienerlinien.at/betriebsinfo</link>
+      <guid isPermaLink="false">2be107df443404dfd7763972ed03f089ed27efef3882059c9e0f9e78ee115107</guid>
+      <pubDate>Sun, 29 Nov 2026 23:31:00 +0100</pubDate>
+      <source url="https://www.wienerlinien.at/betriebsinfo">Wiener Linien</source>
       <enclosure url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" length="281823" type="image/jpeg" />
       <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
-      <ext:first_seen>Mon, 24 Aug 2026 13:00:55 +0200</ext:first_seen>
-      <ext:starts_at>Sat, 31 Oct 2026 00:00:00 +0100</ext:starts_at>
-      <ext:ends_at>Mon, 30 Nov 2026 23:59:59 +0100</ext:ends_at>
-      <georss:line>48.185201 16.376296 48.034917 16.491315</georss:line>
-      <description>Wegen Bauarbeiten können keine Nahverkehrszüge fahren: jeweils von Samstag 23:15 Uhr bis Sonntag 04:40 Uhr und von Sonntag 23:15 Uhr bis Montag 04:40 Uhr. [Bis Mo 30.11.]</description>
-      <content:encoded><![CDATA[Wegen Bauarbeiten können keine Nahverkehrszüge fahren: jeweils von Samstag 23:15 Uhr bis Sonntag 04:40 Uhr und von Sonntag 23:15 Uhr bis Montag 04:40 Uhr.<br/>[Bis Mo 30.11.]]]></content:encoded>
+      <ext:first_seen>Sun, 29 Nov 2026 23:31:00 +0100</ext:first_seen>
+      <ext:starts_at>Sun, 29 Nov 2026 23:31:00 +0100</ext:starts_at>
+      <description>Unregelmäßige Intervalle in beiden Richtungen. Grund: Rettungseinsatz. [Seit 29.11.]</description>
+      <content:encoded><![CDATA[Unregelmäßige Intervalle in beiden Richtungen. Grund: Rettungseinsatz.<br/>[Seit 29.11.]]]></content:encoded>
+    </item>
+    <item>
+      <title><![CDATA[29B/N25: Bauarbeiten]]></title>
+      <link>https://www.wienerlinien.at/betriebsinfo</link>
+      <guid isPermaLink="false">65e35dd3532761a3eedc8c90943a3f24a56db24839a5d10fbcd8d29e321fba7b</guid>
+      <pubDate>Thu, 26 Nov 2026 11:31:00 +0100</pubDate>
+      <source url="https://www.wienerlinien.at/betriebsinfo">Wiener Linien</source>
+      <enclosure url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" length="281823" type="image/jpeg" />
+      <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
+      <ext:first_seen>Fri, 27 Nov 2026 00:00:59 +0100</ext:first_seen>
+      <ext:starts_at>Mon, 30 Nov 2026 00:00:00 +0100</ext:starts_at>
+      <ext:ends_at>Sat, 12 Dec 2026 23:59:00 +0100</ext:ends_at>
+      <description>Wegen Bauarbeiten im Bereich Adolf-Loos-Gasse werden die Busse der Linien 29B und N25 umgeleitet. [Bis 12.12.]</description>
+      <content:encoded><![CDATA[Wegen Bauarbeiten im Bereich Adolf-Loos-Gasse werden die Busse der Linien 29B und N25 umgeleitet.<br/>[Bis 12.12.]]]></content:encoded>
+    </item>
+    <item>
+      <title><![CDATA[48A: Neubaugasse, Burggasse]]></title>
+      <link>https://www.wienerlinien.at/betriebsinfo</link>
+      <guid isPermaLink="false">b53b6820c5479c3303c7ff13431e06896828ef239e7315d0dd2720ea40384e43</guid>
+      <pubDate>Mon, 23 Nov 2026 14:13:00 +0100</pubDate>
+      <source url="https://www.wienerlinien.at/betriebsinfo">Wiener Linien</source>
+      <enclosure url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" length="281823" type="image/jpeg" />
+      <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
+      <ext:first_seen>Mon, 23 Nov 2026 14:13:00 +0100</ext:first_seen>
+      <ext:starts_at>Mon, 30 Nov 2026 00:00:00 +0100</ext:starts_at>
+      <georss:point>48.204260 16.348952</georss:point>
+      <description>Burggasse vor Neubaugasse → Burggasse 69. Haltestellenverlegung der Linie 48A in Richtung Parlament, Volkstheater. Grund: Adaptierung des Haltestellenbereichs. [Seit heute]</description>
+      <content:encoded><![CDATA[Burggasse vor Neubaugasse → Burggasse 69. Haltestellenverlegung der Linie 48A in Richtung Parlament, Volkstheater. Grund: Adaptierung des Haltestellenbereichs.<br/>[Seit heute]]]></content:encoded>
     </item>
     <item>
       <title><![CDATA[1A/2A/3A/13A: Weihnachtseinkaufstage 2026]]></title>
@@ -38,20 +64,6 @@
       <ext:ends_at>Sat, 19 Dec 2026 23:59:00 +0100</ext:ends_at>
       <description>An den Samstagen vor Weihnachten sowie am 8. Dezember kommt es zu Linien- und Intervallanpassungen im Netz. [Bis 19.12.]</description>
       <content:encoded><![CDATA[An den Samstagen vor Weihnachten sowie am 8. Dezember kommt es zu Linien- und Intervallanpassungen im Netz.<br/>[Bis 19.12.]]]></content:encoded>
-    </item>
-    <item>
-      <title><![CDATA[29B/N25: Bauarbeiten]]></title>
-      <link>https://www.wienerlinien.at/betriebsinfo</link>
-      <guid isPermaLink="false">65e35dd3532761a3eedc8c90943a3f24a56db24839a5d10fbcd8d29e321fba7b</guid>
-      <pubDate>Thu, 26 Nov 2026 11:31:00 +0100</pubDate>
-      <source url="https://www.wienerlinien.at/betriebsinfo">Wiener Linien</source>
-      <enclosure url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" length="281823" type="image/jpeg" />
-      <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
-      <ext:first_seen>Fri, 27 Nov 2026 00:00:59 +0100</ext:first_seen>
-      <ext:starts_at>Mon, 30 Nov 2026 00:00:00 +0100</ext:starts_at>
-      <ext:ends_at>Sat, 12 Dec 2026 23:59:00 +0100</ext:ends_at>
-      <description>Wegen Bauarbeiten im Bereich Adolf-Loos-Gasse werden die Busse der Linien 29B und N25 umgeleitet. [Ab Mo 30.11. bis 12.12.]</description>
-      <content:encoded><![CDATA[Wegen Bauarbeiten im Bereich Adolf-Loos-Gasse werden die Busse der Linien 29B und N25 umgeleitet.<br/>[Ab Mo 30.11. bis 12.12.]]]></content:encoded>
     </item>
     <item>
       <title><![CDATA[8A/58A/58B: Küniglberg, ORF-Zentrum]]></title>
@@ -81,20 +93,6 @@
       <georss:point>48.205224 16.272424</georss:point>
       <description>Sanatoriumstraße 2 → Sanatoriumstraße 2 vor Krankenhauseinfahrt. Haltestellenverlegung der Linie 48A in Richtung Klinik Penzing. Grund: Straßenbau. [Bis 17.12.]</description>
       <content:encoded><![CDATA[Sanatoriumstraße 2 → Sanatoriumstraße 2 vor Krankenhauseinfahrt. Haltestellenverlegung der Linie 48A in Richtung Klinik Penzing. Grund: Straßenbau.<br/>[Bis 17.12.]]]></content:encoded>
-    </item>
-    <item>
-      <title><![CDATA[48A: Neubaugasse, Burggasse]]></title>
-      <link>https://www.wienerlinien.at/betriebsinfo</link>
-      <guid isPermaLink="false">b53b6820c5479c3303c7ff13431e06896828ef239e7315d0dd2720ea40384e43</guid>
-      <pubDate>Mon, 23 Nov 2026 14:13:00 +0100</pubDate>
-      <source url="https://www.wienerlinien.at/betriebsinfo">Wiener Linien</source>
-      <enclosure url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" length="281823" type="image/jpeg" />
-      <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
-      <ext:first_seen>Mon, 23 Nov 2026 14:13:00 +0100</ext:first_seen>
-      <ext:starts_at>Mon, 30 Nov 2026 00:00:00 +0100</ext:starts_at>
-      <georss:point>48.204260 16.348952</georss:point>
-      <description>Burggasse vor Neubaugasse → Burggasse 69. Haltestellenverlegung der Linie 48A in Richtung Parlament, Volkstheater. Grund: Adaptierung des Haltestellenbereichs. [Ab Mo 30.11.]</description>
-      <content:encoded><![CDATA[Burggasse vor Neubaugasse → Burggasse 69. Haltestellenverlegung der Linie 48A in Richtung Parlament, Volkstheater. Grund: Adaptierung des Haltestellenbereichs.<br/>[Ab Mo 30.11.]]]></content:encoded>
     </item>
     <item>
       <title><![CDATA[68A: Geänderte Linienführung]]></title>
