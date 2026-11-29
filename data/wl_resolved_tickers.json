@@ -3,17 +3,9 @@
  "description": "Display-board tickers (stoerungkurz) of Wiener-Linien incidents WL marked resolved. src/providers/wl_resolved.py drops them while WL still sends them; key = name|start|title. owners: name|start of each ticker -> the incident its start dates, the ticker's title then and, for a ticker rewritten for a newer incident, that incident's begin (rewritten_starts).",
  "tickers": [],
  "owners": {
-  "R13-171|2026-11-29T14:53:05.000+0100": {
-   "incident": "I20261129-0023",
-   "title": "Fahrtbehinderung\nVerkehrsunfall"
-  },
-  "R14-171|2026-11-29T14:53:05.000+0100": {
-   "incident": "I20261129-0023",
-   "title": "Fahrtbehinderung\nVerkehrsunfall"
-  },
-  "R15-171|2026-11-29T14:53:05.000+0100": {
-   "incident": "I20261129-0023",
-   "title": "Fahrtbehinderung\nVerkehrsunfall"
+  "R1559-160|2026-11-29T15:38:41.000+0100": {
+   "incident": "I20261129-0026",
+   "title": "Fahrtbehinderung\nFalschparker"
   },
   "R1629-160|2026-11-29T15:28:09.000+0100": {
    "incident": "I20261129-0026",
@@ -43,41 +35,21 @@
    "incident": "I20261129-0026",
    "title": "Fahrtbehinderung\nFalschparker"
   },
-  "R17-171|2026-11-29T14:53:05.000+0100": {
-   "incident": "I20261129-0023",
-   "title": "Fahrtbehinderung\nVerkehrsunfall"
-  },
-  "R18-171|2026-11-29T14:53:05.000+0100": {
-   "incident": "I20261129-0023",
-   "title": "Fahrtbehinderung\nVerkehrsunfall"
-  },
-  "R19-171|2026-11-29T14:53:05.000+0100": {
-   "incident": "I20261129-0023",
-   "title": "Fahrtbehinderung\nVerkehrsunfall"
-  },
-  "R2144-469|2026-11-29T14:59:06.000+0100": {
-   "incident": "I20261129-0024",
+  "R1638-160|2026-11-29T15:33:40.000+0100": {
+   "incident": "I20261129-0026",
    "title": "Fahrtbehinderung\nFalschparker"
   },
-  "R3369-469|2026-11-29T14:58:37.000+0100": {
-   "incident": "I20261129-0024",
+  "R1639-160|2026-11-29T15:33:40.000+0100": {
+   "incident": "I20261129-0026",
    "title": "Fahrtbehinderung\nFalschparker"
   },
-  "R3370-469|2026-11-29T14:58:37.000+0100": {
-   "incident": "I20261129-0024",
+  "R574-160|2026-11-29T15:33:38.000+0100": {
+   "incident": "I20261129-0026",
    "title": "Fahrtbehinderung\nFalschparker"
   },
-  "R418-469|2026-11-29T14:58:34.000+0100": {
-   "incident": "I20261129-0024",
+  "R577-160|2026-11-29T15:38:39.000+0100": {
+   "incident": "I20261129-0026",
    "title": "Fahrtbehinderung\nFalschparker"
-  },
-  "R739-469|2026-11-29T14:58:35.000+0100": {
-   "incident": "I20261129-0024",
-   "title": "Fahrtbehinderung\nFalschparker"
-  },
-  "R81-171|2026-11-29T14:53:05.000+0100": {
-   "incident": "I20261129-0023",
-   "title": "Fahrtbehinderung\nVerkehrsunfall"
   }
  }
 }

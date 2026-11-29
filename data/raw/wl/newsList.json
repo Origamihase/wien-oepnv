@@ -13,7 +13,7 @@
     "name": "aufzugsservice",
     "refPoiCategoryGroupId": -1,
     "title": "Aufzugsservice",
-    "trafficInfoNameList": "ftazW_212, ftazW_593, ftazW_594, ftazW_1016949, ftazW_1353814, ftazW_1032037, ftazW_444, ftazW_1031289, ftazW_1353815, ftazW_1017115, ftazW_445, ftazW_262, ftazW_1017116, ftazW_211, ftazW_1016957, ftazW_1031290, ftazW_263, ftazW_769, ftazW_1351714, ftazW_264, ftazW_770, ftazW_1351716"
+    "trafficInfoNameList": "ftazW_212, ftazW_1016948, ftazW_593, ftazW_594, ftazW_1016949, ftazW_1353814, ftazW_1032037, ftazW_444, ftazW_1031289, ftazW_1353815, ftazW_1017115, ftazW_445, ftazW_262, ftazW_1017116, ftazW_211, ftazW_1016957, ftazW_1031290, ftazW_263, ftazW_769, ftazW_1351714, ftazW_264, ftazW_770, ftazW_1351716"
    }
   ],
   "poiCategoryGroups": [
@@ -3059,6 +3059,45 @@
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
     "attributes": {
+     "ausBis": "30.11.2026 00:45",
+     "ausVon": "29.11.2026 20:45",
+     "location": "U1 Bahnsteig Richtung Leopoldau - Zwischengeschoss Zugang U2 - Ausgang Lassallestraße",
+     "rbls": [
+      4117
+     ],
+     "reason": "",
+     "relatedLines": [
+      "U1",
+      "U2"
+     ],
+     "station": "Praterstern",
+     "status": "geplante Wartung",
+     "towards": "U1 Leopoldau"
+    },
+    "description": "U1 Bahnsteig Richtung Leopoldau - Zwischengeschoss Zugang U2 - Ausgang Lassallestraße",
+    "elevatorId": "PR 01",
+    "name": "ftazW_1016948",
+    "parentName": "ftazW_1016948",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refPoiCategoryId": -1,
+    "relatedLines": [
+     "U1",
+     "U2"
+    ],
+    "relatedStops": [
+     4117
+    ],
+    "time": {
+     "end": "2026-11-30T00:45:00.000+0100",
+     "start": "2026-11-29T20:45:00.000+0100"
+    },
+    "title": "Praterstern"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "attributes": {
      "ausBis": "30.11.2026 05:15",
      "ausVon": "30.11.2026 01:15",
      "location": "U1 Bahnsteig Richtung Oberlaa - Zwischengeschoss Zugang U2 - Ausgang Lassallestraße",
@@ -3067,8 +3106,8 @@
      ],
      "reason": "",
      "relatedLines": [
-      "U2",
-      "U1"
+      "U1",
+      "U2"
      ],
      "station": "Praterstern",
      "status": "geplante Wartung",
@@ -3082,8 +3121,8 @@
     "reasonName": "undefined",
     "refPoiCategoryId": -1,
     "relatedLines": [
-     "U2",
-     "U1"
+     "U1",
+     "U2"
     ],
     "relatedStops": [
      4112
