@@ -6,7 +6,7 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261129-0026-F01, I20261129-0030, I20261129-0031, I20261020-0029, I20261129-0027-F02, I20261129-0027-F04, I20261129-0029-F01, I20260909-0007, I20260925-0011"
+    "trafficInfoNameList": "I20261129-0032, I20261129-0030, I20261020-0029, I20261129-0027-F02, I20261129-0029-F01, I20260909-0007, I20260925-0011"
    },
    {
     "id": 3,
@@ -171,52 +171,6 @@
     "title": "1: Gleisbauarbeiten"
    },
    {
-    "alertCause": "vehicle on the line",
-    "alertCauseId": 71,
-    "attributes": {
-     "relatedLineTypes": {
-      "60": "ptTram"
-     }
-    },
-    "description": "Linie 60: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 60: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 60: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 60: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "60: Falschparker"
-      }
-     }
-    ],
-    "location": "Speisinger Straße 215",
-    "name": "I20261129-0026-F01",
-    "owner": "WL",
-    "parentName": "I20261129-0026",
-    "priority": "1",
-    "reasonId": 25,
-    "reasonName": "Falschparker",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "60"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 160,
-      "lineName": "60",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-11-29T15:43:00.000+0100",
-     "lastUpdate": "2026-11-29T15:43:00.000+0100",
-     "resume": "2026-11-29T15:43:00.000+0100",
-     "start": "2026-11-29T15:29:00.000+0100"
-    },
-    "title": "60: Falschparker"
-   },
-   {
     "alertCause": "demonstration",
     "alertCauseId": 122,
     "attributes": {
@@ -260,51 +214,6 @@
      "start": "2026-11-29T15:41:00.000+0100"
     },
     "title": "2: Demonstration"
-   },
-   {
-    "alertCause": "demonstration",
-    "alertCauseId": 122,
-    "attributes": {
-     "relatedLineTypes": {
-      "D": "ptTram"
-     }
-    },
-    "description": "Linie D: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie D: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie D: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie D: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "D: Demonstration"
-      }
-     }
-    ],
-    "name": "I20261129-0027-F04",
-    "owner": "WL",
-    "parentName": "I20261129-0027",
-    "priority": "1",
-    "reasonId": 22,
-    "reasonName": "Demonstration",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "D"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 136,
-      "lineName": "D",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-11-29T16:05:00.000+0100",
-     "lastUpdate": "2026-11-29T16:05:00.000+0100",
-     "resume": "2026-11-29T16:05:00.000+0100",
-     "start": "2026-11-29T15:41:00.000+0100"
-    },
-    "title": "D: Demonstration"
    },
    {
     "alertCause": "emergency medical services",
@@ -400,49 +309,49 @@
     "title": "35A: Verspätungen"
    },
    {
-    "alertCause": "vehicle on the line",
-    "alertCauseId": 71,
+    "alertCause": "defective vehicle",
+    "alertCauseId": 53,
     "attributes": {
      "relatedLineTypes": {
-      "D": "ptTram"
+      "U4": "ptMetro"
      }
     },
-    "description": "Linie D: Fahrtbehinderung in Richtung Nußdorf, Beethovengang. Line D: Disruption towards Nußdorf, Beethovengang. Voraussichtliche Dauer: 17:55 Uhr. Grund: Falschparker im Bereich Greinergasse.",
-    "descriptionHTML": "<p>Linie D:<br>Fahrtbehinderung in Richtung Nußdorf, Beethovengang.<br>Line D:<br>Disruption towards Nußdorf, Beethovengang.</p><p>Voraussichtliche Dauer: 17:55 Uhr.</p><p>Grund: Falschparker im Bereich Greinergasse.</p>",
+    "description": "Linie U4: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
+    "descriptionHTML": "<p>Linie U4:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Schadhaftes Fahrzeug.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p>Linie D:<br>Fahrtbehinderung in Richtung Nußdorf, Beethovengang.<br>Line D:<br>Disruption towards Nußdorf, Beethovengang.</p><p>Voraussichtliche Dauer: 17:55 Uhr.</p><p>Grund: Falschparker im Bereich Greinergasse.</p>",
-       "descriptionPlain": "Linie D: Fahrtbehinderung in Richtung Nußdorf, Beethovengang. Line D: Disruption towards Nußdorf, Beethovengang. Voraussichtliche Dauer: 17:55 Uhr. Grund: Falschparker im Bereich Greinergasse.",
-       "title": "D: Falschparker"
+       "descriptionHtml": "<p>Linie U4:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Schadhaftes Fahrzeug.</p>",
+       "descriptionPlain": "Linie U4: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
+       "title": "U4: Verspätungen"
       }
      }
     ],
-    "location": "Greinergasse",
-    "name": "I20261129-0031",
+    "name": "I20261129-0032",
     "owner": "WL",
-    "parentName": "I20261129-0031",
+    "parentName": "I20261129-0032",
     "priority": "1",
-    "reasonId": 25,
-    "reasonName": "Falschparker",
+    "reasonId": 20,
+    "reasonName": "Schadhaftes Fahrzeug",
     "refTrafficInfoCategoryId": 2,
     "relatedLines": [
-     "D"
+     "U4"
     ],
     "relatedLinesDetails": [
      {
-      "lineId": 136,
-      "lineName": "D",
-      "vehicleType": "ptTram"
+      "lineId": 304,
+      "lineName": "U4",
+      "vehicleType": "ptMetro"
      }
     ],
     "status": "active",
     "time": {
-     "created": "2026-11-29T17:28:00.000+0100",
-     "lastUpdate": "2026-11-29T17:28:00.000+0100",
-     "start": "2026-11-29T17:27:00.000+0100"
+     "created": "2026-11-29T17:57:00.000+0100",
+     "lastUpdate": "2026-11-29T17:57:00.000+0100",
+     "resume": "2026-11-29T17:57:00.000+0100",
+     "start": "2026-11-29T17:57:00.000+0100"
     },
-    "title": "D: Falschparker"
+    "title": "U4: Verspätungen"
    },
    {
     "alertCause": "undefined alert cause",
