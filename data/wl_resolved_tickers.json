@@ -2,5 +2,66 @@
  "version": 1,
  "description": "Display-board tickers (stoerungkurz) of Wiener-Linien incidents WL marked resolved. src/providers/wl_resolved.py drops them while WL still sends them; key = name|start|title. owners: name|start of each ticker -> the incident its start dates, the ticker's title then and, for a ticker rewritten for a newer incident, that incident's begin (rewritten_starts).",
  "tickers": [],
- "owners": {}
+ "owners": {
+  "R1214-138|2026-11-29T13:37:57.000+0100": {
+   "incident": "I20261129-0020",
+   "title": "Fahrtbehinderung\nVerkehrsunfall"
+  },
+  "R1215-138|2026-11-29T13:37:57.000+0100": {
+   "incident": "I20261129-0020",
+   "title": "Fahrtbehinderung\nVerkehrsunfall"
+  },
+  "R1216-138|2026-11-29T13:37:57.000+0100": {
+   "incident": "I20261129-0020",
+   "title": "Fahrtbehinderung\nVerkehrsunfall"
+  },
+  "R1217-138|2026-11-29T13:37:57.000+0100": {
+   "incident": "I20261129-0020",
+   "title": "Fahrtbehinderung\nVerkehrsunfall"
+  },
+  "R1221-138|2026-11-29T13:33:27.000+0100": {
+   "incident": "I20261129-0020",
+   "title": "Verkehrsunfall\nBetrieb ab Nußdorfer Straße U "
+  },
+  "R1223-138|2026-11-29T13:33:27.000+0100": {
+   "incident": "I20261129-0020",
+   "title": "Verkehrsunfall\nBetrieb ab Nußdorfer Straße U "
+  },
+  "R1224-138|2026-11-29T13:38:27.000+0100": {
+   "incident": "I20261129-0020",
+   "title": "Verkehrsunfall\nBetrieb ab Nußdorfer Straße U "
+  },
+  "R1225-138|2026-11-29T13:38:27.000+0100": {
+   "incident": "I20261129-0020",
+   "title": "Verkehrsunfall\nBetrieb ab Nußdorfer Straße U "
+  },
+  "R1226-138|2026-11-29T13:38:27.000+0100": {
+   "incident": "I20261129-0020",
+   "title": "Verkehrsunfall\nBetrieb ab Nußdorfer Straße U "
+  },
+  "R1227-138|2026-11-29T13:38:27.000+0100": {
+   "incident": "I20261129-0020",
+   "title": "Verkehrsunfall\nBetrieb ab Nußdorfer Straße U "
+  },
+  "R208-138|2026-11-29T13:45:27.000+0100": {
+   "incident": "I20261129-0020",
+   "title": "Verkehrsunfall\nZüge halten Währinger Gürtel 164"
+  },
+  "R215-138|2026-11-29T13:37:56.000+0100": {
+   "incident": "I20261129-0020",
+   "title": "Fahrtbehinderung\nVerkehrsunfall"
+  },
+  "R216-138|2026-11-29T13:37:56.000+0100": {
+   "incident": "I20261129-0020",
+   "title": "Fahrtbehinderung\nVerkehrsunfall"
+  },
+  "R2964-138|2026-11-29T13:38:00.000+0100": {
+   "incident": "I20261129-0020",
+   "title": "Fahrtbehinderung\nVerkehrsunfall"
+  },
+  "R2985-138|2026-11-29T13:38:30.000+0100": {
+   "incident": "I20261129-0020",
+   "title": "Verkehrsunfall\nBetrieb ab Nußdorfer Straße U "
+  }
+ }
 }
