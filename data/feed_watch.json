@@ -1,28 +1,28 @@
 {
  "version": 1,
  "description": "Feed-Wächter (scripts/feed_watch.py): the rules the last Update run broke, with the state the next run needs. A finding is a note; the feed is never changed. See docs/reference/feed_watch.md.",
- "updated": "2026-11-29T19:30:49.616903+00:00",
- "built": "2026-11-29T20:30:40+01:00",
+ "updated": "2026-11-29T20:00:55.747284+00:00",
+ "built": "2026-11-29T21:00:43+01:00",
  "findings": [],
  "rules": {},
  "previous_feed": {
-  "built": "2026-11-29T20:30:40+01:00",
+  "built": "2026-11-29T21:00:43+01:00",
   "items": [
    {
-    "title": "49: Verkehrsunfall",
-    "time_line": "Seit 19:51"
+    "title": "1: Falschparker",
+    "time_line": "Seit 20:38"
    },
    {
-    "title": "18/62: Polizeieinsatz",
-    "time_line": "Seit 19:39"
+    "title": "6/11: Falschparker",
+    "time_line": "Seit 20:35"
+   },
+   {
+    "title": "25: Rettungseinsatz",
+    "time_line": "Seit 20:30"
    },
    {
     "title": "U1: Rettungseinsatz",
     "time_line": "Seit 19:36"
-   },
-   {
-    "title": "O: Feuerwehreinsatz",
-    "time_line": "Seit 19:31"
    },
    {
     "title": "Wien Hauptbahnhof ↔ Gramatneusiedl",
@@ -52,26 +52,6 @@
  },
  "seit_zu_frueh": [],
  "samples": [
-  {
-   "t": "2026-11-22T20:00:49.579188+00:00",
-   "raw": {
-    "wl-stoerungen": 39,
-    "wl-hinweise": 85,
-    "oebb": 157,
-    "baustellen-linien": 49,
-    "baustellen-punkte": 14
-   },
-   "discarded": {
-    "wl": 21,
-    "oebb": 134,
-    "baustellen": 60
-   },
-   "cache": {
-    "baustellen": 1,
-    "oebb": 10,
-    "wl": 82
-   }
-  },
   {
    "t": "2026-11-22T20:30:40.840282+00:00",
    "raw": {
@@ -6771,17 +6751,37 @@
     "oebb": 12,
     "wl": 84
    }
+  },
+  {
+   "t": "2026-11-29T20:00:55.747284+00:00",
+   "raw": {
+    "wl-stoerungen": 66,
+    "wl-hinweise": 83,
+    "oebb": 169,
+    "baustellen-linien": 45,
+    "baustellen-punkte": 10
+   },
+   "discarded": {
+    "wl": 18,
+    "oebb": 145,
+    "baustellen": 52
+   },
+   "cache": {
+    "baustellen": 1,
+    "oebb": 12,
+    "wl": 86
+   }
   }
  ],
  "fetch": {
   "wl": {
-   "last_ok": "2026-11-29T19:30:49.616903+00:00"
+   "last_ok": "2026-11-29T20:00:55.747284+00:00"
   },
   "oebb": {
-   "last_ok": "2026-11-29T19:30:49.616903+00:00"
+   "last_ok": "2026-11-29T20:00:55.747284+00:00"
   },
   "baustellen": {
-   "last_ok": "2026-11-29T19:30:49.616903+00:00"
+   "last_ok": "2026-11-29T20:00:55.747284+00:00"
   }
  }
 }

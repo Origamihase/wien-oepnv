@@ -3,93 +3,97 @@
  "description": "Display-board tickers (stoerungkurz) of Wiener-Linien incidents WL marked resolved. src/providers/wl_resolved.py drops them while WL still sends them; key = name|start|title. owners: name|start of each ticker -> the incident its start dates, the ticker's title then and, for a ticker rewritten for a newer incident, that incident's begin (rewritten_starts).",
  "tickers": [],
  "owners": {
-  "R1925-170|2026-11-29T19:32:33.000+0100": {
-   "incident": "I20261129-0037",
-   "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz"
+  "R1006-125|2026-11-29T20:30:38.000+0100": {
+   "incident": "I20261129-0041",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
   },
-  "R1926-170|2026-11-29T19:32:33.000+0100": {
-   "incident": "I20261129-0037",
-   "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz"
+  "R1007-125|2026-11-29T20:36:08.000+0100": {
+   "incident": "I20261129-0041",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
   },
-  "R1930-170|2026-11-29T19:33:33.000+0100": {
-   "incident": "I20261129-0037",
-   "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz"
+  "R1008-125|2026-11-29T20:36:08.000+0100": {
+   "incident": "I20261129-0041",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
   },
-  "R1931-170|2026-11-29T19:33:33.000+0100": {
-   "incident": "I20261129-0037",
-   "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz"
+  "R1011-125|2026-11-29T20:44:39.000+0100": {
+   "incident": "I20261129-0041",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
   },
-  "R2645-170|2026-11-29T19:32:33.000+0100": {
-   "incident": "I20261129-0037",
-   "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz"
+  "R1933-111|2026-11-29T20:42:40.000+0100": {
+   "incident": "I20261129-0042",
+   "title": "Falschparker\nUmleitung über Hauptbahnhof zur Absberggasse"
   },
-  "R299-170|2026-11-29T19:33:32.000+0100": {
-   "incident": "I20261129-0037",
-   "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz"
+  "R2009-111|2026-11-29T20:35:40.000+0100": {
+   "incident": "I20261129-0042",
+   "title": "Fahrtbehinderung\nFalschparker"
   },
-  "R337-170|2026-11-29T19:32:32.000+0100": {
-   "incident": "I20261129-0037",
-   "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz"
+  "R2023-111|2026-11-29T20:35:40.000+0100": {
+   "incident": "I20261129-0042",
+   "title": "Fahrtbehinderung\nFalschparker"
   },
-  "R339-170|2026-11-29T19:32:32.000+0100": {
-   "incident": "I20261129-0037",
-   "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz"
+  "R2024-111|2026-11-29T20:35:40.000+0100": {
+   "incident": "I20261129-0042",
+   "title": "Fahrtbehinderung\nFalschparker"
   },
-  "R340-170|2026-11-29T19:32:32.000+0100": {
-   "incident": "I20261129-0037",
-   "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz"
+  "R2243-101|2026-11-29T20:43:40.000+0100": {
+   "incident": "I20261129-0042",
+   "title": "Falschparker\nBetrieb ab Quellenplatz"
   },
-  "R341-170|2026-11-29T19:32:32.000+0100": {
-   "incident": "I20261129-0037",
-   "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz"
+  "R2376-125|2026-11-29T20:30:37.000+0100": {
+   "incident": "I20261129-0041",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
   },
-  "R343-170|2026-11-29T19:32:32.000+0100": {
-   "incident": "I20261129-0037",
-   "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz"
+  "R2377-125|2026-11-29T20:30:37.000+0100": {
+   "incident": "I20261129-0041",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
   },
-  "R427-118|2026-11-29T19:42:02.000+0100": {
-   "incident": "I20261129-0039",
-   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+  "R2566-125|2026-11-29T20:30:39.000+0100": {
+   "incident": "I20261129-0041",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
   },
-  "R428-118|2026-11-29T19:42:02.000+0100": {
-   "incident": "I20261129-0039",
-   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+  "R403-101|2026-11-29T20:44:08.000+0100": {
+   "incident": "I20261129-0042",
+   "title": "Fahrtbehinderung\nFalschparker"
   },
-  "R429-118|2026-11-29T19:42:02.000+0100": {
-   "incident": "I20261129-0039",
-   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+  "R403-106|2026-11-29T20:37:07.000+0100": {
+   "incident": "I20261129-0042",
+   "title": "Falschparker\nUmleitung über Hauptbahnhof zur Absberggasse"
   },
-  "R430-118|2026-11-29T19:42:02.000+0100": {
-   "incident": "I20261129-0039",
-   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+  "R404-106|2026-11-29T20:37:07.000+0100": {
+   "incident": "I20261129-0042",
+   "title": "Falschparker\nBetrieb ab Absberggasse"
   },
-  "R481-118|2026-11-29T19:42:02.000+0100": {
-   "incident": "I20261129-0039",
-   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+  "R404-111|2026-11-29T20:35:37.000+0100": {
+   "incident": "I20261129-0042",
+   "title": "Falschparker\nBetrieb ab Absberggasse"
   },
-  "R483-118|2026-11-29T19:42:02.000+0100": {
-   "incident": "I20261129-0039",
-   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+  "R405-106|2026-11-29T20:37:07.000+0100": {
+   "incident": "I20261129-0042",
+   "title": "Falschparker\nBetrieb ab Absberggasse"
   },
-  "R848-118|2026-11-29T19:42:03.000+0100": {
-   "incident": "I20261129-0039",
-   "title": "Polizeieinsatz\nBetrieb ab Matzleinsdorfer Platz"
+  "R405-111|2026-11-29T20:35:37.000+0100": {
+   "incident": "I20261129-0042",
+   "title": "Falschparker\nBetrieb ab Absberggasse"
   },
-  "R848-162|2026-11-29T19:48:03.000+0100": {
-   "incident": "I20261129-0039",
-   "title": "Polizeieinsatz\nBetrieb ab Matzleinsdorfer Platz"
+  "R406-106|2026-11-29T20:37:07.000+0100": {
+   "incident": "I20261129-0042",
+   "title": "Falschparker\nBetrieb ab Absberggasse"
   },
-  "R849-118|2026-11-29T19:42:03.000+0100": {
-   "incident": "I20261129-0039",
-   "title": "Polizeieinsatz\nBetrieb ab Matzleinsdorfer Platz"
+  "R406-111|2026-11-29T20:35:37.000+0100": {
+   "incident": "I20261129-0042",
+   "title": "Falschparker\nBetrieb ab Absberggasse"
   },
-  "R849-162|2026-11-29T19:48:03.000+0100": {
-   "incident": "I20261129-0039",
-   "title": "Polizeieinsatz\nBetrieb ab Matzleinsdorfer Platz"
+  "R408-111|2026-11-29T20:35:37.000+0100": {
+   "incident": "I20261129-0042",
+   "title": "Fahrtbehinderung\nFalschparker"
   },
-  "R851-118|2026-11-29T19:42:03.000+0100": {
-   "incident": "I20261129-0039",
-   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+  "R409-111|2026-11-29T20:35:37.000+0100": {
+   "incident": "I20261129-0042",
+   "title": "Fahrtbehinderung\nFalschparker"
+  },
+  "R880-125|2026-11-29T20:30:38.000+0100": {
+   "incident": "I20261129-0041",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
   }
  }
 }
