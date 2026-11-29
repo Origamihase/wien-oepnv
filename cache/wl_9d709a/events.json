@@ -896,7 +896,7 @@
     "guid": "31f255c87f5a1575177df04a76beabf6426a71727ee2fef75eb69ab752e4775f",
     "pubDate": "2026-11-29T13:32:00+01:00",
     "starts_at": "2026-11-29T13:32:00+01:00",
-    "ends_at": null,
+    "ends_at": "2026-11-29T15:40:00+01:00",
     "_identity": "wl|störung|L=38|D=2026-11-29|TK=38 verkehrsunfall",
     "_wl_ids": [
       "I20261129-0020"
@@ -918,6 +918,22 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
+    "title": "60: Fahrtbehinderung Falschparker",
+    "description": "Linie 60: Fahrtbehinderung in Richtung Westbahnhof S U. Voraussichtliche Dauer: 15:55 Uhr. Grund: Falschparker im Bereich Speisinger Straße 215.",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "0c6fac2a8f34464f42aa5982eb08b79eef732903ec1dc89348c10739df0b8093",
+    "pubDate": "2026-11-29T15:28:09+01:00",
+    "starts_at": "2026-11-29T15:29:00+01:00",
+    "ends_at": null,
+    "_identity": "wl|störung|L=60|D=2026-11-29|TK=falschparker",
+    "_wl_ids": [
+      "I20261129-0026"
+    ],
+    "_incident_start": "2026-11-29T15:29:00+01:00"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
     "title": "66A: Busse halten Salvatorianerplatz",
     "description": "Bauarbeiten\nBusse halten Salvatorianerplatz",
     "link": "https://www.wienerlinien.at/betriebsinfo",
@@ -931,7 +947,7 @@
     "source": "Wiener Linien",
     "category": "Störung",
     "title": "69A: Schadhafter PKW",
-    "description": "Linie 69A: Fahrtbehinderung in beiden Richtunngen. Voraussichtliche Dauer: 15:05 Uhr. Grund: Schadhafter PKW im Haltestellenbereich Pretschgasse.",
+    "description": "Linie 69A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
     "link": "https://www.wienerlinien.at/betriebsinfo",
     "guid": "91e57db7e1588b92a4d25927780f3a66539dccf3fe37c61cd0fd6bba36231ef7",
     "pubDate": "2026-11-29T14:58:00+01:00",
@@ -1010,22 +1026,6 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
-    "title": "9: Verspätungen",
-    "description": "Linie 9: Unregelmäßige Intervalle in beiden Richtungen. Line 9: Delays in both directions. Grund: Schadhaftes Fahrzeug.",
-    "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "31a26903d85084ee959631a5114ee24e12feca42c93cb008a7a19a3e9dad3628",
-    "pubDate": "2026-11-29T14:21:00+01:00",
-    "starts_at": "2026-11-29T14:21:00+01:00",
-    "ends_at": null,
-    "_identity": "wl|störung|L=9|D=2026-11-29|TK=9 verspätungen",
-    "_wl_ids": [
-      "I20261129-0022"
-    ],
-    "_incident_start": "2026-11-29T14:21:00+01:00"
-  },
-  {
-    "source": "Wiener Linien",
-    "category": "Störung",
     "title": "D: Fahrtbehinderung Verkehrsunfall",
     "description": "Fahrtbehinderung\nVerkehrsunfall",
     "link": "https://www.wienerlinien.at/betriebsinfo",
@@ -1034,6 +1034,22 @@
     "starts_at": "2026-11-29T14:55:05+01:00",
     "ends_at": "2026-11-29T15:54:00+01:00",
     "_identity": "wl|störung|L=D|D=2026-11-29|TK=fahrtbehinderung verkehrsunfall"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
+    "title": "U3: Verunreinigung",
+    "description": "Linie U3: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verunreinigung.",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "dab653cb7d1e9fa892720640dfc104f15c3333766d48f43a94a5949ecee6dfe6",
+    "pubDate": "2026-11-29T15:26:00+01:00",
+    "starts_at": "2026-11-29T15:26:00+01:00",
+    "ends_at": null,
+    "_identity": "wl|störung|L=U3|D=2026-11-29|TK=u3 verunreinigung",
+    "_wl_ids": [
+      "I20261129-0025"
+    ],
+    "_incident_start": "2026-11-29T15:26:00+01:00"
   },
   {
     "source": "Wiener Linien",

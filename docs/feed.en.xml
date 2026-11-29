@@ -8,10 +8,36 @@
     <atom:link rel="self" type="application/rss+xml" href="https://origamihase.github.io/wien-oepnv/feed.en.xml" />
     <language>en</language>
     <copyright>Unofficial project, not affiliated with Wiener Linien, ÖBB, the City of Vienna or VOR/VAO; the linked original notices are authoritative. Code: MIT licence. Notice texts remain with their sources and are shortened, edited and machine-translated for this feed: Wiener Linien and City of Vienna – data.wien.gv.at (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/), ÖBB (© ÖBB, not openly licensed). GeoRSS coordinates: Datenquelle: ÖBB-Infrastruktur AG (https://infrastruktur.oebb.at/de/; GeoNetz, CC BY 3.0 AT, https://creativecommons.org/licenses/by/3.0/at/deed.de), Wiener Linien (OGD stops) and City of Vienna – data.wien.gv.at (CC BY 4.0). S-Bahn trunk-line data: based on the VAO “Start” access of Verkehrsauskunft Österreich VAO GmbH. Details: https://github.com/Origamihase/wien-oepnv/blob/main/NOTICE.md</copyright>
-    <lastBuildDate>Sun, 29 Nov 2026 15:00:51 +0100</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 15:30:36 +0100</lastBuildDate>
     <ttl>15</ttl>
     <item>
-      <title><![CDATA[69A: Defective car]]></title>
+      <title><![CDATA[60: Illegally parked vehicle]]></title>
+      <link>https://www.wienerlinien.at/betriebsinfo</link>
+      <guid isPermaLink="false">0c6fac2a8f34464f42aa5982eb08b79eef732903ec1dc89348c10739df0b8093</guid>
+      <pubDate>Sun, 29 Nov 2026 15:28:09 +0100</pubDate>
+      <source url="https://www.wienerlinien.at/betriebsinfo">Wiener Linien</source>
+      <enclosure url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" length="281823" type="image/jpeg" />
+      <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
+      <ext:first_seen>Sun, 29 Nov 2026 15:28:09 +0100</ext:first_seen>
+      <ext:starts_at>Sun, 29 Nov 2026 15:29:00 +0100</ext:starts_at>
+      <description>Service obstruction towards Westbahnhof. Expected until 15:55. Reason: illegally parked vehicle in the area of Speisinger Straße 215. [Since 15:28]</description>
+      <content:encoded><![CDATA[Service obstruction towards Westbahnhof. Expected until 15:55. Reason: illegally parked vehicle in the area of Speisinger Straße 215.<br/>[Since 15:28]]]></content:encoded>
+    </item>
+    <item>
+      <title><![CDATA[U3: Contamination]]></title>
+      <link>https://www.wienerlinien.at/betriebsinfo</link>
+      <guid isPermaLink="false">dab653cb7d1e9fa892720640dfc104f15c3333766d48f43a94a5949ecee6dfe6</guid>
+      <pubDate>Sun, 29 Nov 2026 15:26:00 +0100</pubDate>
+      <source url="https://www.wienerlinien.at/betriebsinfo">Wiener Linien</source>
+      <enclosure url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" length="281823" type="image/jpeg" />
+      <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
+      <ext:first_seen>Sun, 29 Nov 2026 15:26:00 +0100</ext:first_seen>
+      <ext:starts_at>Sun, 29 Nov 2026 15:26:00 +0100</ext:starts_at>
+      <description>Irregular intervals in both directions. Reason: contamination. [Since 15:26]</description>
+      <content:encoded><![CDATA[Irregular intervals in both directions. Reason: contamination.<br/>[Since 15:26]]]></content:encoded>
+    </item>
+    <item>
+      <title><![CDATA[69A: Illegally parked vehicle, defective car]]></title>
       <link>https://www.wienerlinien.at/betriebsinfo</link>
       <guid isPermaLink="false">91e57db7e1588b92a4d25927780f3a66539dccf3fe37c61cd0fd6bba36231ef7</guid>
       <pubDate>Sun, 29 Nov 2026 14:58:00 +0100</pubDate>
@@ -19,9 +45,9 @@
       <enclosure url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" length="281823" type="image/jpeg" />
       <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
       <ext:first_seen>Sun, 29 Nov 2026 14:58:00 +0100</ext:first_seen>
-      <ext:starts_at>Sun, 29 Nov 2026 14:58:00 +0100</ext:starts_at>
-      <description>Service obstruction in both directions. Expected until 15:05. Reason: defective car in the stop area of Pretschgasse. [Since 14:58]</description>
-      <content:encoded><![CDATA[Service obstruction in both directions. Expected until 15:05. Reason: defective car in the stop area of Pretschgasse.<br/>[Since 14:58]]]></content:encoded>
+      <ext:starts_at>Sun, 29 Nov 2026 14:59:06 +0100</ext:starts_at>
+      <description>Illegally parked vehicle: service obstruction. [Since 14:58]</description>
+      <content:encoded><![CDATA[Illegally parked vehicle: service obstruction.<br/>[Since 14:58]]]></content:encoded>
     </item>
     <item>
       <title><![CDATA[D: Traffic accident]]></title>
@@ -51,19 +77,6 @@
       <content:encoded><![CDATA[After a service obstruction, there are irregular intervals.<br/>[Since 14:51]]]></content:encoded>
     </item>
     <item>
-      <title><![CDATA[9: Delays]]></title>
-      <link>https://www.wienerlinien.at/betriebsinfo</link>
-      <guid isPermaLink="false">31a26903d85084ee959631a5114ee24e12feca42c93cb008a7a19a3e9dad3628</guid>
-      <pubDate>Sun, 29 Nov 2026 14:21:00 +0100</pubDate>
-      <source url="https://www.wienerlinien.at/betriebsinfo">Wiener Linien</source>
-      <enclosure url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" length="281823" type="image/jpeg" />
-      <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
-      <ext:first_seen>Sun, 29 Nov 2026 14:21:00 +0100</ext:first_seen>
-      <ext:starts_at>Sun, 29 Nov 2026 14:21:00 +0100</ext:starts_at>
-      <description>Irregular intervals in both directions. Line 9: Delays in both directions. [Since 14:21]</description>
-      <content:encoded><![CDATA[Irregular intervals in both directions. Line 9: Delays in both directions.<br/>[Since 14:21]]]></content:encoded>
-    </item>
-    <item>
       <title><![CDATA[38: Traffic accident]]></title>
       <link>https://www.wienerlinien.at/betriebsinfo</link>
       <guid isPermaLink="false">31f255c87f5a1575177df04a76beabf6426a71727ee2fef75eb69ab752e4775f</guid>
@@ -73,6 +86,7 @@
       <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
       <ext:first_seen>Sun, 29 Nov 2026 13:32:00 +0100</ext:first_seen>
       <ext:starts_at>Sun, 29 Nov 2026 13:32:00 +0100</ext:starts_at>
+      <ext:ends_at>Sun, 29 Nov 2026 15:40:00 +0100</ext:ends_at>
       <description>After a service obstruction, there are irregular intervals. [Since 13:32]</description>
       <content:encoded><![CDATA[After a service obstruction, there are irregular intervals.<br/>[Since 13:32]]]></content:encoded>
     </item>
@@ -132,20 +146,6 @@
       <ext:ends_at>Sat, 12 Dec 2026 23:59:00 +0100</ext:ends_at>
       <description>Due to construction works in the area of Adolf-Loos-Gasse, the buses of lines 29B and N25 are redirected. [From Mon 30.11. until 12.12.]</description>
       <content:encoded><![CDATA[Due to construction works in the area of Adolf-Loos-Gasse, the buses of lines 29B and N25 are redirected.<br/>[From Mon 30.11. until 12.12.]]]></content:encoded>
-    </item>
-    <item>
-      <title><![CDATA[8A/58A/58B: Küniglberg, ORF-Zentrum]]></title>
-      <link>https://www.wienerlinien.at/betriebsinfo</link>
-      <guid isPermaLink="false">eb3e0204c1e47064e1548cf951957b36dcb1e8a69712b8b05d9fe73587d0b033</guid>
-      <pubDate>Mon, 23 Nov 2026 10:57:00 +0100</pubDate>
-      <source url="https://www.wienerlinien.at/betriebsinfo">Wiener Linien</source>
-      <enclosure url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" length="281823" type="image/jpeg" />
-      <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
-      <ext:first_seen>Mon, 23 Nov 2026 10:57:00 +0100</ext:first_seen>
-      <ext:starts_at>Wed, 25 Nov 2026 00:00:00 +0100</ext:starts_at>
-      <georss:point>48.175514 16.291612</georss:point>
-      <description>Verbindungsfahrbahn zwischen Würzburggasse und Küniglberggasse → Küniglberggasse 1-3, temporary stop. Stop relocation of lines 8A, 58A and 58B. … [Since 25.11.]</description>
-      <content:encoded><![CDATA[Verbindungsfahrbahn zwischen Würzburggasse und Küniglberggasse → Küniglberggasse 1-3, temporary stop. Stop relocation of lines 8A, 58A and 58B. …<br/>[Since 25.11.]]]></content:encoded>
     </item>
   </channel>
 </rss>
