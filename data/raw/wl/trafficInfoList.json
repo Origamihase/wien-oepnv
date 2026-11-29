@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261129-0019, I20261129-0020-F01, I20261020-0029, I20260909-0007, I20260925-0011"
+    "trafficInfoNameList": "I20261129-0020-F01, I20261129-0022, I20261020-0029, I20260909-0007, I20260925-0011"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R1884-101, R1883-101, R1875-101, R3886-480, R1876-101, R1880-101, R1881-101, R1882-101, R293-474, R318-437, R401-101, R2558-125, R2378-627, R2343-125, R2343-626, R2359-125, R2370-125, R2371-125, R2372-125, R2373-125, R2373-127, R2373-126, R2379-627, R2380-627, R2345-127, R1974-466, R1199-205, R500-101, R1221-138, R1223-138, R216-138, R215-138, R1216-138, R1214-138, R1215-138, R1217-138, R2964-138, R1224-138, R1225-138, R1226-138, R1227-138, R2985-138, R208-138, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R1876-101, R3886-480, R1880-101, R1881-101, R1882-101, R1883-101, R1884-101, R1875-101, R318-437, R293-474, R2345-127, R2380-627, R2379-627, R2373-126, R2373-127, R2373-125, R2372-125, R2371-125, R2370-125, R2359-125, R2343-626, R2343-125, R2378-627, R401-101, R2558-125, R1974-466, R1199-205, R500-101, R1223-138, R1221-138, R216-138, R215-138, R1215-138, R1217-138, R1216-138, R1214-138, R2964-138, R1224-138, R1225-138, R1226-138, R1227-138, R2985-138, R208-138, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -171,51 +171,6 @@
     "title": "1: Gleisbauarbeiten"
    },
    {
-    "alertCause": "defective vehicle",
-    "alertCauseId": 53,
-    "attributes": {
-     "relatedLineTypes": {
-      "71": "ptTram"
-     }
-    },
-    "description": "Linie 71: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
-    "descriptionHTML": "<p>Linie 71:<br>Unregelmäßige Intervalle in beiden Richtungen.</p><p>Grund: Schadhaftes Fahrzeug.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 71:<br>Unregelmäßige Intervalle in beiden Richtungen.</p><p>Grund: Schadhaftes Fahrzeug.</p>",
-       "descriptionPlain": "Linie 71: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
-       "title": "71: Verspätungen"
-      }
-     }
-    ],
-    "name": "I20261129-0019",
-    "owner": "WL",
-    "parentName": "I20261129-0019",
-    "priority": "1",
-    "reasonId": 20,
-    "reasonName": "Schadhaftes Fahrzeug",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "71"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 171,
-      "lineName": "71",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-11-29T13:26:00.000+0100",
-     "lastUpdate": "2026-11-29T13:26:00.000+0100",
-     "resume": "2026-11-29T13:25:00.000+0100",
-     "start": "2026-11-29T13:25:00.000+0100"
-    },
-    "title": "71: Verspätungen"
-   },
-   {
     "alertCause": "accident",
     "alertCauseId": 77,
     "attributes": {
@@ -260,6 +215,51 @@
      "start": "2026-11-29T13:32:00.000+0100"
     },
     "title": "38: Verkehrsunfall"
+   },
+   {
+    "alertCause": "defective vehicle",
+    "alertCauseId": 53,
+    "attributes": {
+     "relatedLineTypes": {
+      "9": "ptTram"
+     }
+    },
+    "description": "Linie 9: Unregelmäßige Intervalle in beiden Richtungen. Line 9: Delays in both directions. Grund: Schadhaftes Fahrzeug.",
+    "descriptionHTML": "<p><strong>Linie 9:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br><strong>Line 9:</strong><br>Delays in both directions.</p><p>Grund: Schadhaftes Fahrzeug.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p><strong>Linie 9:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br><strong>Line 9:</strong><br>Delays in both directions.</p><p>Grund: Schadhaftes Fahrzeug.</p>",
+       "descriptionPlain": "Linie 9: Unregelmäßige Intervalle in beiden Richtungen. Line 9: Delays in both directions. Grund: Schadhaftes Fahrzeug.",
+       "title": "9: Verspätungen"
+      }
+     }
+    ],
+    "name": "I20261129-0022",
+    "owner": "WL",
+    "parentName": "I20261129-0022",
+    "priority": "1",
+    "reasonId": 20,
+    "reasonName": "Schadhaftes Fahrzeug",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "9"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 109,
+      "lineName": "9",
+      "vehicleType": "ptTram"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-11-29T14:21:00.000+0100",
+     "lastUpdate": "2026-11-29T14:21:00.000+0100",
+     "resume": "2026-11-29T14:21:00.000+0100",
+     "start": "2026-11-29T14:21:00.000+0100"
+    },
+    "title": "9: Verspätungen"
    },
    {
     "alertCause": "undefined alert cause",
