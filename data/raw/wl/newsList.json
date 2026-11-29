@@ -13,7 +13,7 @@
     "name": "aufzugsservice",
     "refPoiCategoryGroupId": -1,
     "title": "Aufzugsservice",
-    "trafficInfoNameList": "ftazW_212, ftazW_1016948, ftazW_593, ftazW_594, ftazW_1016949, ftazW_1353814, ftazW_1032037, ftazW_444, ftazW_1031289, ftazW_1353815, ftazW_1017115, ftazW_445, ftazW_262, ftazW_1017116, ftazW_211, ftazW_1016957, ftazW_1031290"
+    "trafficInfoNameList": "ftazW_212, ftazW_1016948, ftazW_593, ftazW_594, ftazW_1016949, ftazW_1353814, ftazW_1032037, ftazW_444, ftazW_1031289, ftazW_1353815, ftazW_1017115, ftazW_445, ftazW_262, ftazW_1017116, ftazW_211, ftazW_1016957, ftazW_1031290, ftazW_263, ftazW_769, ftazW_1351714"
    }
   ],
   "poiCategoryGroups": [
@@ -3067,8 +3067,8 @@
      ],
      "reason": "",
      "relatedLines": [
-      "U2",
-      "U1"
+      "U1",
+      "U2"
      ],
      "station": "Praterstern",
      "status": "geplante Wartung",
@@ -3082,8 +3082,8 @@
     "reasonName": "undefined",
     "refPoiCategoryId": -1,
     "relatedLines": [
-     "U2",
-     "U1"
+     "U1",
+     "U2"
     ],
     "relatedStops": [
      4117
@@ -3106,8 +3106,8 @@
      ],
      "reason": "",
      "relatedLines": [
-      "U2",
-      "U1"
+      "U1",
+      "U2"
      ],
      "station": "Praterstern",
      "status": "geplante Wartung",
@@ -3121,8 +3121,8 @@
     "reasonName": "undefined",
     "refPoiCategoryId": -1,
     "relatedLines": [
-     "U2",
-     "U1"
+     "U1",
+     "U2"
     ],
     "relatedStops": [
      4112
@@ -3371,6 +3371,45 @@
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
     "attributes": {
+     "ausBis": "02.12.2026 00:45",
+     "ausVon": "01.12.2026 20:45",
+     "location": "beide Fahrtrichtungen - Ausgang Alaudagasse",
+     "rbls": [
+      4136,
+      4131
+     ],
+     "reason": "",
+     "relatedLines": [
+      "U1"
+     ],
+     "station": "Alaudagasse",
+     "status": "geplante Wartung",
+     "towards": "U1 beide Richtungen"
+    },
+    "description": "beide Fahrtrichtungen - Ausgang Alaudagasse",
+    "elevatorId": "AL 01",
+    "name": "ftazW_1351714",
+    "parentName": "ftazW_1351714",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refPoiCategoryId": -1,
+    "relatedLines": [
+     "U1"
+    ],
+    "relatedStops": [
+     4136,
+     4131
+    ],
+    "time": {
+     "end": "2026-12-02T00:45:00.000+0100",
+     "start": "2026-12-01T20:45:00.000+0100"
+    },
+    "title": "Alaudagasse"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "attributes": {
      "ausBis": "30.11.2026 05:15",
      "ausVon": "30.11.2026 01:15",
      "location": "Ausgang Schedifkaplatz - Zwischengeschoß Zugang ÖBB",
@@ -3540,6 +3579,33 @@
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
     "attributes": {
+     "ausBis": "02.12.2026 00:45",
+     "ausVon": "01.12.2026 20:45",
+     "location": "Zwischengeschoss Zugang U3, U4 und ÖBB Bahnsteige - Ausgang Landstraßer Hauptstraße",
+     "rbls": [],
+     "reason": "",
+     "relatedLines": [],
+     "station": "Landstraße",
+     "status": "geplante Wartung",
+     "towards": ""
+    },
+    "description": "Zwischengeschoss Zugang U3, U4 und ÖBB Bahnsteige - Ausgang Landstraßer Hauptstraße",
+    "elevatorId": "LA 02",
+    "name": "ftazW_263",
+    "parentName": "ftazW_263",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refPoiCategoryId": -1,
+    "time": {
+     "end": "2026-12-02T00:45:00.000+0100",
+     "start": "2026-12-01T20:45:00.000+0100"
+    },
+    "title": "Landstraße"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "attributes": {
      "ausBis": "01.12.2026 00:45",
      "ausVon": "30.11.2026 20:45",
      "location": "U3 Mittelbahnsteig - Passage Aufgang Hütteldorfer Straße",
@@ -3680,6 +3746,43 @@
      "start": "2026-11-30T01:15:00.000+0100"
     },
     "title": "Hietzing"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "attributes": {
+     "ausBis": "02.12.2026 00:45",
+     "ausVon": "01.12.2026 20:45",
+     "location": "U1 Bahnsteig Richtung Leopoldau - Ausgang Radingerstraße",
+     "rbls": [
+      4119
+     ],
+     "reason": "",
+     "relatedLines": [
+      "U1"
+     ],
+     "station": "Vorgartenstraße",
+     "status": "geplante Wartung",
+     "towards": "U1 Leopoldau"
+    },
+    "description": "U1 Bahnsteig Richtung Leopoldau - Ausgang Radingerstraße",
+    "elevatorId": "VS 01",
+    "name": "ftazW_769",
+    "parentName": "ftazW_769",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refPoiCategoryId": -1,
+    "relatedLines": [
+     "U1"
+    ],
+    "relatedStops": [
+     4119
+    ],
+    "time": {
+     "end": "2026-12-02T00:45:00.000+0100",
+     "start": "2026-12-01T20:45:00.000+0100"
+    },
+    "title": "Vorgartenstraße"
    }
   ]
  },
