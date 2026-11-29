@@ -55,7 +55,7 @@
     },
     "total": 2001
   },
-  "generated_at": "2026-11-29T05:00:38+01:00",
+  "generated_at": "2026-11-29T05:30:51+01:00",
   "schema_version": 1,
   "stammstrecke": {
     "avg_delay_minutes": 0.87,
@@ -104,7 +104,7 @@
         "Meidling": {
           "last_seen": "2026-11-29T04:55:00+01:00",
           "peer_rows_since": 0,
-          "rows_in_window": 1220
+          "rows_in_window": 1219
         },
         "Praterstern": {
           "last_seen": "2026-08-14T13:57:00+02:00",
@@ -114,7 +114,7 @@
       },
       "peer_rows_required": 6,
       "poll": {
-        "last_success": "2026-11-29T05:00:33+01:00",
+        "last_success": "2026-11-29T05:30:42+01:00",
         "stale_hours": 3.0
       },
       "silence_hours": 1.0,
@@ -122,7 +122,7 @@
     },
     "live": {
       "avg_delay_minutes": 0.0,
-      "observations": 2,
+      "observations": 1,
       "window_minutes": 60
     },
     "max_delay_minutes": 203.0,
@@ -137,7 +137,7 @@
       "02": 40,
       "03": 29,
       "04": 96,
-      "05": 172,
+      "05": 174,
       "06": 191,
       "07": 220,
       "08": 319,
@@ -160,7 +160,7 @@
     "by_provider": {
       "Stadt Wien – Baustellen": 180,
       "VOR/VAO": 13,
-      "Wiener Linien": 5695,
+      "Wiener Linien": 5697,
       "ÖBB": 352
     },
     "by_weekday": {
@@ -170,9 +170,9 @@
       "Mi": 894,
       "Mo": 832,
       "Sa": 796,
-      "So": 671
+      "So": 673
     },
-    "total": 6240
+    "total": 6242
   },
   "year": 2026
 }
