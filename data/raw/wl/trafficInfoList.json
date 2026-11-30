@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261130-0038-F01, I20261130-0039-F01, I20261130-0040, I20261130-0041, I20261020-0029, I20260909-0007, I20260925-0011"
+    "trafficInfoNameList": "I20261130-0039-F01, I20261130-0041-F01, I20261130-0041-F02, I20261130-0040, I20261020-0029, I20260909-0007, I20260925-0011"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R1883-101, R1875-101, R1876-101, R2379-627, R2380-627, R2345-127, R2378-627, R2343-125, R2343-626, R1880-101, R1881-101, R1882-101, R1884-101, R2359-125, R2370-125, R2371-125, R2372-125, R2373-125, R2373-127, R2373-126, R2558-125, R318-437, R401-101, R293-474, R3886-480, R1974-466, R1199-205, R500-101, R578-152, R579-152, R1537-152, R1538-152, R1539-152, R1542-152, R5611-160, R1611-160, R1610-160, R1537-160, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R1883-101, R1875-101, R1876-101, R2373-127, R2373-126, R2379-627, R2380-627, R2345-127, R2378-627, R1880-101, R1881-101, R1882-101, R1884-101, R2343-125, R2343-626, R2359-125, R2370-125, R2371-125, R2372-125, R2373-125, R2558-125, R401-101, R293-474, R318-437, R3886-480, R1974-466, R1199-205, R500-101, R578-152, R579-152, R1537-152, R1538-152, R1539-152, R1542-152, R5611-160, R1611-160, R1610-160, R1537-160, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -171,54 +171,6 @@
     "title": "1: Gleisbauarbeiten"
    },
    {
-    "alertCause": "defective vehicle",
-    "alertCauseId": 53,
-    "attributes": {
-     "relatedLineTypes": {
-      "25": "ptTram"
-     }
-    },
-    "description": "Linie 25: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 25: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 25: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 25: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "25: Schadhaftes Fahrzeug"
-      }
-     }
-    ],
-    "name": "I20261130-0038-F01",
-    "owner": "WL",
-    "parentName": "I20261130-0038",
-    "priority": "1",
-    "reasonId": 20,
-    "reasonName": "Schadhaftes Fahrzeug",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "25"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 125,
-      "lineName": "25",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "relatedStops": [
-     2634
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-11-30T20:43:00.000+0100",
-     "end": "2026-11-30T22:02:00.000+0100",
-     "lastUpdate": "2026-11-30T21:06:00.000+0100",
-     "start": "2026-11-30T20:12:00.000+0100"
-    },
-    "title": "25: Schadhaftes Fahrzeug"
-   },
-   {
     "alertCause": "miscellaneous",
     "alertCauseId": 137,
     "attributes": {
@@ -316,22 +268,21 @@
     "alertCauseId": 14,
     "attributes": {
      "relatedLineTypes": {
-      "52": "ptTram",
-      "60": "ptTram"
+      "52": "ptTram"
      }
     },
-    "description": "Linie 52:Fahrtbehinderung in Richtung Baumgarten.Linie 60:Fahrtbehinderung in Richtung Rodaun.Voraussichtliche Dauer: 22:30 Uhr.Grund: Rettungseinsatz im Haltestellenbereich Winckelmannstraße.",
-    "descriptionHTML": "<p>Linie 52:<br>Fahrtbehinderung in Richtung Baumgarten.<br><br>Linie 60:<br>Fahrtbehinderung in Richtung Rodaun.<br></p><p>Voraussichtliche Dauer: 22:30 Uhr.</p><p>Grund: Rettungseinsatz im Haltestellenbereich Winckelmannstraße.</p>",
+    "description": "Linie 52: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 52: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p>Linie 52:<br>Fahrtbehinderung in Richtung Baumgarten.<br><br>Linie 60:<br>Fahrtbehinderung in Richtung Rodaun.<br></p><p>Voraussichtliche Dauer: 22:30 Uhr.</p><p>Grund: Rettungseinsatz im Haltestellenbereich Winckelmannstraße.</p>",
-       "descriptionPlain": "Linie 52:Fahrtbehinderung in Richtung Baumgarten.Linie 60:Fahrtbehinderung in Richtung Rodaun.Voraussichtliche Dauer: 22:30 Uhr.Grund: Rettungseinsatz im Haltestellenbereich Winckelmannstraße.",
-       "title": "52, 60: Rettungseinsatz"
+       "descriptionHtml": "<p>Linie 52: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 52: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "52: Rettungseinsatz"
       }
      }
     ],
-    "name": "I20261130-0041",
+    "name": "I20261130-0041-F01",
     "owner": "WL",
     "parentName": "I20261130-0041",
     "priority": "1",
@@ -339,15 +290,57 @@
     "reasonName": "Rettungseinsatz",
     "refTrafficInfoCategoryId": 2,
     "relatedLines": [
-     "52",
-     "60"
+     "52"
     ],
     "relatedLinesDetails": [
      {
       "lineId": 152,
       "lineName": "52",
       "vehicleType": "ptTram"
-     },
+     }
+    ],
+    "relatedStops": [
+     1536
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-11-30T22:07:00.000+0100",
+     "lastUpdate": "2026-11-30T22:07:00.000+0100",
+     "resume": "2026-11-30T22:07:00.000+0100",
+     "start": "2026-11-30T21:53:00.000+0100"
+    },
+    "title": "52: Rettungseinsatz"
+   },
+   {
+    "alertCause": "emergency medical services",
+    "alertCauseId": 14,
+    "attributes": {
+     "relatedLineTypes": {
+      "60": "ptTram"
+     }
+    },
+    "description": "Linie 60: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 60: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 60: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 60: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "60: Rettungseinsatz"
+      }
+     }
+    ],
+    "name": "I20261130-0041-F02",
+    "owner": "WL",
+    "parentName": "I20261130-0041",
+    "priority": "1",
+    "reasonId": 9,
+    "reasonName": "Rettungseinsatz",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "60"
+    ],
+    "relatedLinesDetails": [
      {
       "lineId": 160,
       "lineName": "60",
@@ -359,11 +352,12 @@
     ],
     "status": "active",
     "time": {
-     "created": "2026-11-30T21:55:00.000+0100",
-     "lastUpdate": "2026-11-30T21:55:00.000+0100",
+     "created": "2026-11-30T22:07:00.000+0100",
+     "lastUpdate": "2026-11-30T22:07:00.000+0100",
+     "resume": "2026-11-30T22:07:00.000+0100",
      "start": "2026-11-30T21:53:00.000+0100"
     },
-    "title": "52, 60: Rettungseinsatz"
+    "title": "60: Rettungseinsatz"
    },
    {
     "alertCause": "undefined alert cause",
