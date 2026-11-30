@@ -8,7 +8,7 @@
     <atom:link rel="self" type="application/rss+xml" href="https://origamihase.github.io/wien-oepnv/feed.en.xml" />
     <language>en</language>
     <copyright>Unofficial project, not affiliated with Wiener Linien, ÖBB, the City of Vienna or VOR/VAO; the linked original notices are authoritative. Code: MIT licence. Notice texts remain with their sources and are shortened, edited and machine-translated for this feed: Wiener Linien and City of Vienna – data.wien.gv.at (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/), ÖBB (© ÖBB, not openly licensed). GeoRSS coordinates: Datenquelle: ÖBB-Infrastruktur AG (https://infrastruktur.oebb.at/de/; GeoNetz, CC BY 3.0 AT, https://creativecommons.org/licenses/by/3.0/at/deed.de), Wiener Linien (OGD stops) and City of Vienna – data.wien.gv.at (CC BY 4.0). S-Bahn trunk-line data: based on the VAO “Start” access of Verkehrsauskunft Österreich VAO GmbH. Details: https://github.com/Origamihase/wien-oepnv/blob/main/NOTICE.md</copyright>
-    <lastBuildDate>Mon, 30 Nov 2026 20:30:42 +0100</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 21:00:36 +0100</lastBuildDate>
     <ttl>15</ttl>
     <item>
       <title><![CDATA[26: Defective train]]></title>
@@ -25,7 +25,7 @@
       <content:encoded><![CDATA[Service obstruction defective train. Trains stop in Tokiostraße.<br/>[Since 20:20]]]></content:encoded>
     </item>
     <item>
-      <title><![CDATA[25: Defective vehicle]]></title>
+      <title><![CDATA[25: Defective train]]></title>
       <link>https://www.wienerlinien.at/betriebsinfo</link>
       <guid isPermaLink="false">76ec352854b559b2d1c07ec729df49b28debe6671b359e8312bc178e8f701468</guid>
       <pubDate>Mon, 30 Nov 2026 20:12:00 +0100</pubDate>
@@ -34,8 +34,8 @@
       <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
       <ext:first_seen>Mon, 30 Nov 2026 20:12:00 +0100</ext:first_seen>
       <ext:starts_at>Mon, 30 Nov 2026 20:12:00 +0100</ext:starts_at>
-      <description>No service between Kagran and Donauspital; service from Stadlau. [Since 20:12]</description>
-      <content:encoded><![CDATA[No service between Kagran and Donauspital; service from Stadlau.<br/>[Since 20:12]]]></content:encoded>
+      <description>Service from Stadlau, Kagran. Replacement bus 26E stops at Karl-Waldbrunner-Platz before Schloßhofer Straße; trains stop at Donaufelder Straße 175-177. [Since 20:12]</description>
+      <content:encoded><![CDATA[Service from Stadlau, Kagran. Replacement bus 26E stops at Karl-Waldbrunner-Platz before Schloßhofer Straße; trains stop at Donaufelder Straße 175-177.<br/>[Since 20:12]]]></content:encoded>
     </item>
     <item>
       <title><![CDATA[U6: Service disruption]]></title>
@@ -51,7 +51,7 @@
       <content:encoded><![CDATA[Line U6:irregular intervals in both directions. Reason: service disruption.<br/>[Since 19:23]]]></content:encoded>
     </item>
     <item>
-      <title><![CDATA[1: Power failure, damaged overhead line]]></title>
+      <title><![CDATA[1: Damaged overhead line]]></title>
       <link>https://www.wienerlinien.at/betriebsinfo</link>
       <guid isPermaLink="false">0ab8c0801bf043482820932a286f9e7499ff070911a45b9d6fbb3b1c06e0ab18</guid>
       <pubDate>Mon, 30 Nov 2026 18:47:00 +0100</pubDate>
@@ -59,9 +59,9 @@
       <enclosure url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" length="281823" type="image/jpeg" />
       <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
       <ext:first_seen>Mon, 30 Nov 2026 18:47:00 +0100</ext:first_seen>
-      <ext:starts_at>Mon, 30 Nov 2026 18:50:08 +0100</ext:starts_at>
-      <description>Power failure: service obstruction; service from Radetzkyplatz. [Since 18:47]</description>
-      <content:encoded><![CDATA[Power failure: service obstruction; service from Radetzkyplatz.<br/>[Since 18:47]]]></content:encoded>
+      <ext:starts_at>Mon, 30 Nov 2026 18:47:00 +0100</ext:starts_at>
+      <description>After a service obstruction, there are irregular intervals. [Since 18:47]</description>
+      <content:encoded><![CDATA[After a service obstruction, there are irregular intervals.<br/>[Since 18:47]]]></content:encoded>
     </item>
     <item>
       <title><![CDATA[U1: Defective vehicle]]></title>

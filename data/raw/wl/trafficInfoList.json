@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261130-0035-F01, I20261130-0038, I20261130-0034-F01, I20261020-0029, I20261130-0037, I20260909-0007, I20260925-0011"
+    "trafficInfoNameList": "I20261130-0035-F01, I20261130-0034-F01, I20261130-0038-F01, I20261020-0029, I20261130-0037, I20260909-0007, I20260925-0011"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R2373-126, R2372-125, R2373-125, R2373-127, R2379-627, R2378-627, R2343-125, R2343-626, R2359-125, R1876-101, R1875-101, R1884-101, R1883-101, R1882-101, R1881-101, R1880-101, R2345-127, R2380-627, R2370-125, R2371-125, R293-474, R318-437, R401-101, R2558-125, R3886-480, R1974-466, R1199-205, R500-101, R165-101, R172-101, R1011-125, R1008-125, R1007-125, R1006-125, R880-125, R2374-126, R2556-126, R2375-126, R2558-126, R2634-126, R3191-126, R3068-126, R1010-125, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R2372-125, R2373-127, R2370-125, R2371-125, R2373-125, R1876-101, R1875-101, R2378-627, R2343-125, R2343-626, R2359-125, R1884-101, R1883-101, R1882-101, R1881-101, R1880-101, R2345-127, R2380-627, R2379-627, R2373-126, R293-474, R318-437, R401-101, R2558-125, R3886-480, R1974-466, R1199-205, R500-101, R1011-125, R1008-125, R1007-125, R880-125, R1006-125, R2374-126, R2558-126, R2556-126, R2375-126, R3068-126, R3191-126, R2634-126, R1010-125, R1015-125, R1021-125, R1012-125, R966-125, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -319,18 +319,18 @@
       "25": "ptTram"
      }
     },
-    "description": "Linie 25: Kein Betrieb zwischen Kagran U und Donauspital U. Voraussichtliche Dauer: 21:00 Uhr. Grund: Schadhaftes Fahrzeug im Haltestellenbereich Kagran U.",
-    "descriptionHTML": "<p>Linie 25:<br>Kein Betrieb zwischen Kagran U und Donauspital U.</p><p>Voraussichtliche Dauer: 21:00 Uhr.</p><p>Grund: Schadhaftes Fahrzeug im Haltestellenbereich Kagran U.</p>",
+    "description": "Linie 25: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 25: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p>Linie 25:<br>Kein Betrieb zwischen Kagran U und Donauspital U.</p><p>Voraussichtliche Dauer: 21:00 Uhr.</p><p>Grund: Schadhaftes Fahrzeug im Haltestellenbereich Kagran U.</p>",
-       "descriptionPlain": "Linie 25: Kein Betrieb zwischen Kagran U und Donauspital U. Voraussichtliche Dauer: 21:00 Uhr. Grund: Schadhaftes Fahrzeug im Haltestellenbereich Kagran U.",
+       "descriptionHtml": "<p>Linie 25: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 25: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
        "title": "25: Schadhaftes Fahrzeug"
       }
      }
     ],
-    "name": "I20261130-0038",
+    "name": "I20261130-0038-F01",
     "owner": "WL",
     "parentName": "I20261130-0038",
     "priority": "1",
@@ -352,8 +352,9 @@
     ],
     "status": "active",
     "time": {
-     "created": "2026-11-30T20:14:00.000+0100",
-     "lastUpdate": "2026-11-30T20:29:00.000+0100",
+     "created": "2026-11-30T20:43:00.000+0100",
+     "lastUpdate": "2026-11-30T20:43:00.000+0100",
+     "resume": "2026-11-30T20:43:00.000+0100",
      "start": "2026-11-30T20:12:00.000+0100"
     },
     "title": "25: Schadhaftes Fahrzeug"
@@ -476,6 +477,75 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
+    "description": "Schadhafter Zug\nBetrieb ab Kagran",
+    "name": "R1012-125",
+    "owner": "WL",
+    "parentName": "R1012-125",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "25"
+    ],
+    "relatedStops": [
+     1012
+    ],
+    "time": {
+     "end": "2026-11-30T21:30:00.000+0100",
+     "start": "2026-11-30T20:30:49.000+0100"
+    },
+    "title": "Schadhafter Zug\nBetrieb ab Kagran"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Schadhafter Zug\nBetrieb ab Kagran",
+    "name": "R1015-125",
+    "owner": "WL",
+    "parentName": "R1015-125",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "25"
+    ],
+    "relatedStops": [
+     1015
+    ],
+    "time": {
+     "end": "2026-11-30T21:30:00.000+0100",
+     "start": "2026-11-30T20:30:49.000+0100"
+    },
+    "title": "Schadhafter Zug\nBetrieb ab Kagran"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Schadhafter Zug\nBetrieb ab Kagran",
+    "name": "R1021-125",
+    "owner": "WL",
+    "parentName": "R1021-125",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "25"
+    ],
+    "relatedStops": [
+     1021
+    ],
+    "time": {
+     "end": "2026-11-30T21:30:00.000+0100",
+     "start": "2026-11-30T20:30:49.000+0100"
+    },
+    "title": "Schadhafter Zug\nBetrieb ab Kagran"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
     "description": "Bauarbeiten\nBusse halten Pappenheimgasse 24-28",
     "name": "R1199-205",
     "owner": "WL",
@@ -495,52 +565,6 @@
      "start": "2026-11-30T04:45:15.000+0100"
     },
     "title": "Bauarbeiten\nBusse halten Pappenheimgasse 24-28"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nStromstörung",
-    "name": "R165-101",
-    "owner": "WL",
-    "parentName": "R165-101",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "1"
-    ],
-    "relatedStops": [
-     165
-    ],
-    "time": {
-     "end": "2026-11-30T20:45:00.000+0100",
-     "start": "2026-11-30T18:50:08.000+0100"
-    },
-    "title": "Fahrtbehinderung\nStromstörung"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Stromstörung\nBetrieb ab Radetzkyplatz",
-    "name": "R172-101",
-    "owner": "WL",
-    "parentName": "R172-101",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "1"
-    ],
-    "relatedStops": [
-     172
-    ],
-    "time": {
-     "end": "2026-11-30T21:00:00.000+0100",
-     "start": "2026-11-30T18:52:09.000+0100"
-    },
-    "title": "Stromstörung\nBetrieb ab Radetzkyplatz"
    },
    {
     "alertCause": "undefined alert cause",
@@ -1346,6 +1370,29 @@
      "start": "2026-11-30T20:19:18.000+0100"
     },
     "title": "Schadhafter Zug\nBetrieb ab Stadlau"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Schadhafter Zug\nBetrieb ab Kagran",
+    "name": "R966-125",
+    "owner": "WL",
+    "parentName": "R966-125",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "25"
+    ],
+    "relatedStops": [
+     966
+    ],
+    "time": {
+     "end": "2026-11-30T21:30:00.000+0100",
+     "start": "2026-11-30T20:30:49.000+0100"
+    },
+    "title": "Schadhafter Zug\nBetrieb ab Kagran"
    },
    {
     "alertCause": "undefined alert cause",
