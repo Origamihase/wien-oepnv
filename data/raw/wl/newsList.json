@@ -13,7 +13,7 @@
     "name": "aufzugsservice",
     "refPoiCategoryGroupId": -1,
     "title": "Aufzugsservice",
-    "trafficInfoNameList": "ftazW_1032037, ftazW_444, ftazW_1031289, ftazW_1353815, ftazW_1017115, ftazW_262, ftazW_1017116, ftazW_211, ftazW_1016957, ftazW_1031290, ftazW_263, ftazW_769, ftazW_1351714, ftazW_264, ftazW_770, ftazW_1351716, ftazW_1016493, ftazW_239, ftazW_1016567, ftazW_510"
+    "trafficInfoNameList": "ftazW_1032037, ftazW_444, ftazW_1031289, ftazW_1353815, ftazW_1017115, ftazW_445, ftazW_262, ftazW_1017116, ftazW_211, ftazW_1016957, ftazW_1031290, ftazW_263, ftazW_769, ftazW_1351714, ftazW_264, ftazW_770, ftazW_1351716, ftazW_1016493, ftazW_239, ftazW_1016567, ftazW_510"
    }
   ],
   "poiCategoryGroups": [
@@ -3464,8 +3464,8 @@
      ],
      "reason": "",
      "relatedLines": [
-      "U6",
-      "U4"
+      "U4",
+      "U6"
      ],
      "station": "Längenfeldgasse",
      "status": "geplante Wartung",
@@ -3479,8 +3479,8 @@
     "reasonName": "undefined",
     "refPoiCategoryId": -1,
     "relatedLines": [
-     "U6",
-     "U4"
+     "U4",
+     "U6"
     ],
     "relatedStops": [
      4437,
@@ -3637,6 +3637,38 @@
     "time": {
      "end": "2026-12-01T00:45:00.000+0100",
      "start": "2026-11-30T20:45:00.000+0100"
+    },
+    "title": "Johnstraße"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "attributes": {
+     "ausBis": "01.12.2026 05:15",
+     "ausVon": "01.12.2026 01:15",
+     "location": "Passage - Zwischengeschoss Zugang Meiselmarkt - Ausgang Hütteldorfer Straße",
+     "rbls": [],
+     "reason": "",
+     "relatedLines": [
+      "U3"
+     ],
+     "station": "Johnstraße",
+     "status": "geplante Wartung",
+     "towards": ""
+    },
+    "description": "Passage - Zwischengeschoss Zugang Meiselmarkt - Ausgang Hütteldorfer Straße",
+    "elevatorId": "JO 04",
+    "name": "ftazW_445",
+    "parentName": "ftazW_445",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refPoiCategoryId": -1,
+    "relatedLines": [
+     "U3"
+    ],
+    "time": {
+     "end": "2026-12-01T05:15:00.000+0100",
+     "start": "2026-12-01T01:15:00.000+0100"
     },
     "title": "Johnstraße"
    },
