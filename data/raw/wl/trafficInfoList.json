@@ -6,7 +6,7 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261130-0024-F01, I20261130-0035-F01, I20261130-0034-F01, I20261130-0032-F01, I20261020-0029, I20261130-0032-F02, I20261130-0037, I20261130-0036-F01, I20260909-0007, I20260925-0011"
+    "trafficInfoNameList": "I20261130-0035-F01, I20261130-0034-F01, I20261020-0029, I20261130-0037, I20260909-0007, I20260925-0011"
    },
    {
     "id": 3,
@@ -171,144 +171,6 @@
     "title": "1: Gleisbauarbeiten"
    },
    {
-    "alertCause": "fire",
-    "alertCauseId": 5,
-    "attributes": {
-     "relatedLineTypes": {
-      "46": "ptTram"
-     }
-    },
-    "description": "Linie 46: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 46: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 46: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 46: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "46: Feuerwehreinsatz"
-      }
-     }
-    ],
-    "location": "Thaliastraße 124",
-    "name": "I20261130-0024-F01",
-    "owner": "WL",
-    "parentName": "I20261130-0024",
-    "priority": "1",
-    "reasonId": 11,
-    "reasonName": "Feuerwehreinsatz",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "46"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 146,
-      "lineName": "46",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-11-30T16:49:00.000+0100",
-     "lastUpdate": "2026-11-30T16:49:00.000+0100",
-     "resume": "2026-11-30T16:49:00.000+0100",
-     "start": "2026-11-30T15:07:00.000+0100"
-    },
-    "title": "46: Feuerwehreinsatz"
-   },
-   {
-    "alertCause": "vehicle on the line",
-    "alertCauseId": 71,
-    "attributes": {
-     "relatedLineTypes": {
-      "9": "ptTram"
-     }
-    },
-    "description": "Linie 9: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 9: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 9: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 9: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "9: Falschparker"
-      }
-     }
-    ],
-    "location": "Salierigasse",
-    "name": "I20261130-0032-F01",
-    "owner": "WL",
-    "parentName": "I20261130-0032",
-    "priority": "1",
-    "reasonId": 25,
-    "reasonName": "Falschparker",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "9"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 109,
-      "lineName": "9",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-11-30T18:11:00.000+0100",
-     "lastUpdate": "2026-11-30T18:11:00.000+0100",
-     "resume": "2026-11-30T18:11:00.000+0100",
-     "start": "2026-11-30T17:47:00.000+0100"
-    },
-    "title": "9: Falschparker"
-   },
-   {
-    "alertCause": "vehicle on the line",
-    "alertCauseId": 71,
-    "attributes": {
-     "relatedLineTypes": {
-      "40": "ptTram"
-     }
-    },
-    "description": "Linie 40: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 40: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 40: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 40: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "40: Falschparker"
-      }
-     }
-    ],
-    "location": "Salierigasse",
-    "name": "I20261130-0032-F02",
-    "owner": "WL",
-    "parentName": "I20261130-0032",
-    "priority": "1",
-    "reasonId": 25,
-    "reasonName": "Falschparker",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "40"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 140,
-      "lineName": "40",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-11-30T18:11:00.000+0100",
-     "lastUpdate": "2026-11-30T18:11:00.000+0100",
-     "resume": "2026-11-30T18:11:00.000+0100",
-     "start": "2026-11-30T17:47:00.000+0100"
-    },
-    "title": "40: Falschparker"
-   },
-   {
     "alertCause": "defective vehicle",
     "alertCauseId": 53,
     "attributes": {
@@ -403,52 +265,6 @@
      "start": "2026-11-30T18:47:00.000+0100"
     },
     "title": "1: Beschädigte Oberleitung"
-   },
-   {
-    "alertCause": "police activity",
-    "alertCauseId": 3,
-    "attributes": {
-     "relatedLineTypes": {
-      "9A": "ptBusCity"
-     }
-    },
-    "description": "Linie 9A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 9A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 9A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 9A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "9A: Polizeieinsatz"
-      }
-     }
-    ],
-    "location": "Rauchgasse",
-    "name": "I20261130-0036-F01",
-    "owner": "WL",
-    "parentName": "I20261130-0036",
-    "priority": "1",
-    "reasonId": 47,
-    "reasonName": "Polizeieinsatz",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "9A"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 409,
-      "lineName": "9A",
-      "vehicleType": "ptBusCity"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-11-30T19:25:00.000+0100",
-     "lastUpdate": "2026-11-30T19:25:00.000+0100",
-     "resume": "2026-11-30T19:25:00.000+0100",
-     "start": "2026-11-30T19:17:00.000+0100"
-    },
-    "title": "9A: Polizeieinsatz"
    },
    {
     "alertCause": "miscellaneous",
