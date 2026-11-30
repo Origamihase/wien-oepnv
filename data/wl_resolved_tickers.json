@@ -3,25 +3,45 @@
  "description": "Display-board tickers (stoerungkurz) of Wiener-Linien incidents WL marked resolved. src/providers/wl_resolved.py drops them while WL still sends them; key = name|start|title. owners: name|start of each ticker -> the incident its start dates, the ticker's title then and, for a ticker rewritten for a newer incident, that incident's begin (rewritten_starts).",
  "tickers": [],
  "owners": {
-  "R1006-125|2026-11-30T20:19:18.000+0100": {
-   "incident": "I20261130-0038",
-   "title": "Schadhafter Zug\nBetrieb ab Stadlau"
+  "R1537-152|2026-11-30T21:56:57.000+0100": {
+   "incident": "I20261130-0041",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
   },
-  "R1007-125|2026-11-30T20:19:18.000+0100": {
-   "incident": "I20261130-0038",
-   "title": "Schadhafter Zug\nBetrieb ab Stadlau"
+  "R1537-160|2026-11-30T21:57:57.000+0100": {
+   "incident": "I20261130-0041",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
   },
-  "R1008-125|2026-11-30T20:19:18.000+0100": {
-   "incident": "I20261130-0038",
-   "title": "Schadhafter Zug\nBetrieb ab Stadlau"
+  "R1538-152|2026-11-30T21:56:57.000+0100": {
+   "incident": "I20261130-0041",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
   },
-  "R1010-125|2026-11-30T20:30:19.000+0100": {
-   "incident": "I20261130-0038",
-   "title": "Schadhafter Zug\nBetrieb ab Stadlau"
+  "R1539-152|2026-11-30T21:56:57.000+0100": {
+   "incident": "I20261130-0041",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
   },
-  "R880-125|2026-11-30T20:19:18.000+0100": {
-   "incident": "I20261130-0038",
-   "title": "Schadhafter Zug\nBetrieb ab Stadlau"
+  "R1542-152|2026-11-30T21:56:57.000+0100": {
+   "incident": "I20261130-0041",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  },
+  "R1610-160|2026-11-30T21:57:57.000+0100": {
+   "incident": "I20261130-0041",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  },
+  "R1611-160|2026-11-30T21:57:57.000+0100": {
+   "incident": "I20261130-0041",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  },
+  "R5611-160|2026-11-30T21:57:55.000+0100": {
+   "incident": "I20261130-0041",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  },
+  "R578-152|2026-11-30T21:56:55.000+0100": {
+   "incident": "I20261130-0041",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  },
+  "R579-152|2026-11-30T21:56:55.000+0100": {
+   "incident": "I20261130-0041",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
   }
  }
 }
