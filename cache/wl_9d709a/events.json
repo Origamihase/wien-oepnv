@@ -866,6 +866,22 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
+    "title": "28A: Fremder Verkehrsunfall",
+    "description": "Linie 28A: Fahrtbehinderung in Richtung Breitenlee, Schule. Voraussichtliche Dauer: 01:25 Uhr. Grund: Fremder Verkehrsunfall im Bereich Leopoldauer Platz.",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "b56d9dc3e666a206b702a4ebc1ea36f8ff96b01584f20b8213950da0cf40d129",
+    "pubDate": "2026-11-30T00:53:00+01:00",
+    "starts_at": "2026-11-30T00:53:00+01:00",
+    "ends_at": null,
+    "_identity": "wl|störung|L=28A|D=2026-11-30|TK=28a fremder verkehrsunfall",
+    "_wl_ids": [
+      "I20261130-0001"
+    ],
+    "_incident_start": "2026-11-30T00:53:00+01:00"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
     "title": "37A: Busse halten Pasettistraße vor Hellwagstraße (bei Linie 5A)",
     "description": "Bauarbeiten\nBusse halten Pasettistraße vor Hellwagstraße (bei Linie 5A)",
     "link": "https://www.wienerlinien.at/betriebsinfo",
@@ -874,18 +890,6 @@
     "starts_at": "2026-11-30T00:00:28+01:00",
     "ends_at": "2026-11-30T23:59:59+01:00",
     "_identity": "wl|störung|L=37A|D=2026-11-30|TK=busse halten pasettistrasse vor hellwagstrasse bei linie 5a"
-  },
-  {
-    "source": "Wiener Linien",
-    "category": "Störung",
-    "title": "66A: Busse halten Salvatorianerplatz",
-    "description": "Bauarbeiten\nBusse halten Salvatorianerplatz",
-    "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "f420c43dafa493d7cd5e855cdebe7e0afc8fe4ff957d33772f0fd3916247a417",
-    "pubDate": "2026-11-29T04:40:04+01:00",
-    "starts_at": "2026-11-29T04:40:04+01:00",
-    "ends_at": "2026-11-30T01:00:00+01:00",
-    "_identity": "wl|störung|L=66A|D=2026-11-29|TK=busse halten salvatorianerplatz"
   },
   {
     "source": "Wiener Linien",
@@ -910,6 +914,66 @@
     "starts_at": "2026-11-30T00:00:29+01:00",
     "ends_at": "2026-11-30T23:59:59+01:00",
     "_identity": "wl|störung|L=80A|D=2026-11-30|TK=betrieb ab vivariumstrasse 2"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
+    "title": "N66: Busse halten Salvatorianerplatz",
+    "description": "Bauarbeiten\nBusse halten Salvatorianerplatz",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "24aa68a100b6cf9da31697ad90c76566903c00e84cace4ff88a183b77a6b231c",
+    "pubDate": "2026-11-30T01:00:05+01:00",
+    "starts_at": "2026-11-30T01:00:05+01:00",
+    "ends_at": "2026-11-30T04:20:00+01:00",
+    "_identity": "wl|störung|L=N66|D=2026-11-30|TK=busse halten salvatorianerplatz"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
+    "title": "N6: Busse halten Neilreichgasse 20-22",
+    "description": "Bauarbeiten Busse halten Neilreichgasse 20-22",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "65ba91c9ad3212cf9699f4930b16f23c05c678ab5cf7575ab4e562f2f003cfbc",
+    "pubDate": "2026-11-30T00:55:03+01:00",
+    "starts_at": "2026-11-30T00:55:03+01:00",
+    "ends_at": "2026-11-30T05:05:00+01:00",
+    "_identity": "wl|störung|L=N6|D=2026-11-30|TK=busse halten neilreichgasse 20 22"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
+    "title": "N6: Busse halten Quellenstraße 189",
+    "description": "Bauarbeiten\nBusse halten Quellenstraße 189",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "702d63d7625c3038f025628d02f9115371cb86897a042af3fea6ba3fa90b5500",
+    "pubDate": "2026-11-30T00:54:03+01:00",
+    "starts_at": "2026-11-30T00:54:03+01:00",
+    "ends_at": "2026-11-30T05:04:00+01:00",
+    "_identity": "wl|störung|L=N6|D=2026-11-30|TK=busse halten quellenstrasse 189"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
+    "title": "N8: Busse halten Aßmayergasse 48 bei Linie 59A",
+    "description": "Gleisbauarbeiten\nBusse halten Aßmayergasse 48 bei Linie 59A",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "637f1a6ac83241b370a1aaf6804c2955c70ae12c21c23052d06685192de2962d",
+    "pubDate": "2026-11-30T00:45:04+01:00",
+    "starts_at": "2026-11-30T00:45:04+01:00",
+    "ends_at": "2026-11-30T04:45:00+01:00",
+    "_identity": "wl|störung|L=N8|D=2026-11-30|TK=busse halten assmayergasse 48 bei linie 59a"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
+    "title": "N8: Busse halten Aßmayergasse nach Flurschützstraße bei Linie 59A",
+    "description": "Gleisbauarbeiten\nBusse halten Aßmayergasse nach Flurschützstraße bei Linie 59A",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "10b9a6d53b42f1dead1c688ecfaaf4e6a3c8058ce9e29c10c1d6b71e47353c17",
+    "pubDate": "2026-11-30T00:45:04+01:00",
+    "starts_at": "2026-11-30T00:45:04+01:00",
+    "ends_at": "2026-11-30T05:15:00+01:00",
+    "_identity": "wl|störung|L=N8|D=2026-11-30|TK=busse halten assmayergasse nach flurschützstrasse bei linie 59a"
   },
   {
     "source": "Wiener Linien",
