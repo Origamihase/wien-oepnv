@@ -13,7 +13,7 @@
     "name": "aufzugsservice",
     "refPoiCategoryGroupId": -1,
     "title": "Aufzugsservice",
-    "trafficInfoNameList": "ftazW_1032037, ftazW_444, ftazW_1031289, ftazW_1353815, ftazW_1017115, ftazW_445, ftazW_262, ftazW_1017116, ftazW_211, ftazW_1016957, ftazW_1031290, ftazW_263, ftazW_769, ftazW_1351714, ftazW_264, ftazW_770, ftazW_1351716, ftazW_1016493, ftazW_239, ftazW_1016567, ftazW_510"
+    "trafficInfoNameList": "ftazW_1032037, ftazW_444, ftazW_1031289, ftazW_1353815, ftazW_1017115, ftazW_445, ftazW_262, ftazW_1017116, ftazW_211, ftazW_1016957, ftazW_1031290, ftazW_263, ftazW_769, ftazW_1351714, ftazW_264, ftazW_770, ftazW_1351716, ftazW_1016493, ftazW_239, ftazW_1016567, ftazW_510, ftazW_240, ftazW_1031895, ftazW_1351715, ftazW_511"
    }
   ],
   "poiCategoryGroups": [
@@ -3236,6 +3236,45 @@
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
     "attributes": {
+     "ausBis": "03.12.2026 05:15",
+     "ausVon": "03.12.2026 01:15",
+     "location": "18 Bahnsteig Richtung Burggasse - Passage",
+     "rbls": [
+      833
+     ],
+     "reason": "",
+     "relatedLines": [
+      "U1",
+      "18"
+     ],
+     "station": "Südtiroler Platz-Hauptbahnhof",
+     "status": "geplante Wartung",
+     "towards": "18 Schlachthausgasse"
+    },
+    "description": "18 Bahnsteig Richtung Burggasse - Passage",
+    "elevatorId": "SL 04",
+    "name": "ftazW_1031895",
+    "parentName": "ftazW_1031895",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refPoiCategoryId": -1,
+    "relatedLines": [
+     "U1",
+     "18"
+    ],
+    "relatedStops": [
+     833
+    ],
+    "time": {
+     "end": "2026-12-03T05:15:00.000+0100",
+     "start": "2026-12-03T01:15:00.000+0100"
+    },
+    "title": "Südtiroler Platz-Hauptbahnhof"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "attributes": {
      "ausBis": "01.12.2026 00:45",
      "ausVon": "30.11.2026 20:45",
      "location": "U4 Mittelbahnsteig - Ausgang Gigergasse",
@@ -3307,6 +3346,45 @@
     "time": {
      "end": "2026-12-02T00:45:00.000+0100",
      "start": "2026-12-01T20:45:00.000+0100"
+    },
+    "title": "Alaudagasse"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "attributes": {
+     "ausBis": "03.12.2026 05:15",
+     "ausVon": "03.12.2026 01:15",
+     "location": "beide Fahrtrichtungen - Ausgang Alaudagasse",
+     "rbls": [
+      4136,
+      4131
+     ],
+     "reason": "",
+     "relatedLines": [
+      "U1"
+     ],
+     "station": "Alaudagasse",
+     "status": "geplante Wartung",
+     "towards": "U1 beide Richtungen"
+    },
+    "description": "beide Fahrtrichtungen - Ausgang Alaudagasse",
+    "elevatorId": "AL 02",
+    "name": "ftazW_1351715",
+    "parentName": "ftazW_1351715",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refPoiCategoryId": -1,
+    "relatedLines": [
+     "U1"
+    ],
+    "relatedStops": [
+     4136,
+     4131
+    ],
+    "time": {
+     "end": "2026-12-03T05:15:00.000+0100",
+     "start": "2026-12-03T01:15:00.000+0100"
     },
     "title": "Alaudagasse"
    },
@@ -3426,8 +3504,8 @@
      ],
      "reason": "",
      "relatedLines": [
-      "U4",
-      "U6"
+      "U6",
+      "U4"
      ],
      "station": "Längenfeldgasse",
      "status": "geplante Wartung",
@@ -3441,8 +3519,8 @@
     "reasonName": "undefined",
     "refPoiCategoryId": -1,
     "relatedLines": [
-     "U4",
-     "U6"
+     "U6",
+     "U4"
     ],
     "relatedStops": [
      4437,
@@ -3451,6 +3529,47 @@
     "time": {
      "end": "2026-12-03T00:45:00.000+0100",
      "start": "2026-12-02T20:45:00.000+0100"
+    },
+    "title": "Längenfeldgasse"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "attributes": {
+     "ausBis": "03.12.2026 05:15",
+     "ausVon": "03.12.2026 01:15",
+     "location": "U4 Bahnsteig Richtung Hütteldorf, U6 Bahnsteig Richtung Siebenhirten - Ausgang Storchensteg/Gierstergasse",
+     "rbls": [
+      4438,
+      4612
+     ],
+     "reason": "",
+     "relatedLines": [
+      "U6",
+      "U4"
+     ],
+     "station": "Längenfeldgasse",
+     "status": "geplante Wartung",
+     "towards": "U4 Hütteldorf, U6 Siebenhirten"
+    },
+    "description": "U4 Bahnsteig Richtung Hütteldorf, U6 Bahnsteig Richtung Siebenhirten - Ausgang Storchensteg/Gierstergasse",
+    "elevatorId": "LE 02",
+    "name": "ftazW_240",
+    "parentName": "ftazW_240",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refPoiCategoryId": -1,
+    "relatedLines": [
+     "U6",
+     "U4"
+    ],
+    "relatedStops": [
+     4438,
+     4612
+    ],
+    "time": {
+     "end": "2026-12-03T05:15:00.000+0100",
+     "start": "2026-12-03T01:15:00.000+0100"
     },
     "title": "Längenfeldgasse"
    },
@@ -3670,6 +3789,45 @@
     "time": {
      "end": "2026-12-03T00:45:00.000+0100",
      "start": "2026-12-02T20:45:00.000+0100"
+    },
+    "title": "Dresdner Straße"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "attributes": {
+     "ausBis": "03.12.2026 05:15",
+     "ausVon": "03.12.2026 01:15",
+     "location": "U6 Mittelbahnsteig - Ausgang Dresdner Straße",
+     "rbls": [
+      4642,
+      4649
+     ],
+     "reason": "",
+     "relatedLines": [
+      "U6"
+     ],
+     "station": "Dresdner Straße",
+     "status": "geplante Wartung",
+     "towards": "U6 beide Richtungen"
+    },
+    "description": "U6 Mittelbahnsteig - Ausgang Dresdner Straße",
+    "elevatorId": "DS 02",
+    "name": "ftazW_511",
+    "parentName": "ftazW_511",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refPoiCategoryId": -1,
+    "relatedLines": [
+     "U6"
+    ],
+    "relatedStops": [
+     4642,
+     4649
+    ],
+    "time": {
+     "end": "2026-12-03T05:15:00.000+0100",
+     "start": "2026-12-03T01:15:00.000+0100"
     },
     "title": "Dresdner Straße"
    },
