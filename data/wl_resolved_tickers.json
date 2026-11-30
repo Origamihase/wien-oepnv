@@ -2,5 +2,46 @@
  "version": 1,
  "description": "Display-board tickers (stoerungkurz) of Wiener-Linien incidents WL marked resolved. src/providers/wl_resolved.py drops them while WL still sends them; key = name|start|title. owners: name|start of each ticker -> the incident its start dates, the ticker's title then and, for a ticker rewritten for a newer incident, that incident's begin (rewritten_starts).",
  "tickers": [],
- "owners": {}
+ "owners": {
+  "R1356-143|2026-11-30T06:33:25.000+0100": {
+   "incident": "I20261130-0004",
+   "title": "Fahrtbehinderung\nSchadhafter Zug"
+  },
+  "R1357-143|2026-11-30T06:33:25.000+0100": {
+   "incident": "I20261130-0004",
+   "title": "Fahrtbehinderung\nSchadhafter Zug"
+  },
+  "R230-143|2026-11-30T06:33:25.000+0100": {
+   "incident": "I20261130-0004",
+   "title": "Fahrtbehinderung\nSchadhafter Zug"
+  },
+  "R231-143|2026-11-30T06:33:25.000+0100": {
+   "incident": "I20261130-0004",
+   "title": "Fahrtbehinderung\nSchadhafter Zug"
+  },
+  "R232-143|2026-11-30T06:33:25.000+0100": {
+   "incident": "I20261130-0004",
+   "title": "Fahrtbehinderung\nSchadhafter Zug"
+  },
+  "R233-143|2026-11-30T06:33:25.000+0100": {
+   "incident": "I20261130-0004",
+   "title": "Fahrtbehinderung\nSchadhafter Zug"
+  },
+  "R234-143|2026-11-30T06:33:25.000+0100": {
+   "incident": "I20261130-0004",
+   "title": "Fahrtbehinderung\nSchadhafter Zug"
+  },
+  "R235-143|2026-11-30T06:33:25.000+0100": {
+   "incident": "I20261130-0004",
+   "title": "Fahrtbehinderung\nSchadhafter Zug"
+  },
+  "R236-143|2026-11-30T06:33:25.000+0100": {
+   "incident": "I20261130-0004",
+   "title": "Fahrtbehinderung\nSchadhafter Zug"
+  },
+  "R237-143|2026-11-30T06:33:25.000+0100": {
+   "incident": "I20261130-0004",
+   "title": "Fahrtbehinderung\nSchadhafter Zug"
+  }
+ }
 }
