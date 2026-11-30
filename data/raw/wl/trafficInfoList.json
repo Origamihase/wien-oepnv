@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261130-0018, I20261130-0014, I20261130-0017, I20261020-0029, I20260909-0007, I20260925-0011"
+    "trafficInfoNameList": "I20261130-0018-F01, I20261130-0019, I20261130-0014, I20261130-0020, I20261020-0029, I20260909-0007, I20260925-0011"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R1880-101, R1881-101, R1875-101, R2378-627, R2343-125, R2343-626, R2359-125, R2370-125, R2371-125, R2372-125, R2373-125, R2373-127, R2373-126, R2379-627, R2380-627, R2345-127, R1884-101, R1883-101, R1876-101, R1882-101, R401-101, R293-474, R2558-125, R318-437, R3886-480, R1974-466, R1199-205, R500-101, R521-109, R552-109, R143-109, R550-109, R526-109, R524-109, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R1882-101, R1884-101, R1880-101, R1881-101, R1883-101, R2378-627, R2343-125, R2343-626, R2359-125, R2370-125, R2371-125, R2372-125, R2373-125, R2373-127, R2373-126, R2379-627, R2380-627, R2345-127, R1876-101, R1875-101, R293-474, R318-437, R401-101, R2558-125, R3886-480, R1974-466, R1199-205, R500-101, R521-109, R552-109, R143-109, R550-109, R526-109, R524-109, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -216,54 +216,6 @@
     "title": "U6: Betriebsstörung"
    },
    {
-    "alertCause": "defective vehicle",
-    "alertCauseId": 53,
-    "attributes": {
-     "relatedLineTypes": {
-      "52A": "ptBusCity"
-     }
-    },
-    "description": "Linie 52A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug im Haltestellenbereich Bhf. Hütteldorf S U.",
-    "descriptionHTML": "<p>Linie 52A:<br>Unregelmäßige Intervalle in beiden Richtungen.</p><p>Grund: Schadhaftes Fahrzeug im Haltestellenbereich Bhf. Hütteldorf S U.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 52A:<br>Unregelmäßige Intervalle in beiden Richtungen.</p><p>Grund: Schadhaftes Fahrzeug im Haltestellenbereich Bhf. Hütteldorf S U.</p>",
-       "descriptionPlain": "Linie 52A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug im Haltestellenbereich Bhf. Hütteldorf S U.",
-       "title": "52A: Schadhaftes Fahrzeug"
-      }
-     }
-    ],
-    "name": "I20261130-0017",
-    "owner": "WL",
-    "parentName": "I20261130-0017",
-    "priority": "1",
-    "reasonId": 20,
-    "reasonName": "Schadhaftes Fahrzeug",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "52A"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 452,
-      "lineName": "52A",
-      "vehicleType": "ptBusCity"
-     }
-    ],
-    "relatedStops": [
-     3283
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-11-30T12:51:00.000+0100",
-     "end": "2026-11-30T14:00:00.000+0100",
-     "lastUpdate": "2026-11-30T12:51:00.000+0100",
-     "start": "2026-11-30T12:50:00.000+0100"
-    },
-    "title": "52A: Schadhaftes Fahrzeug"
-   },
-   {
     "alertCause": "vehicle on the line",
     "alertCauseId": 71,
     "attributes": {
@@ -271,19 +223,19 @@
       "9": "ptTram"
      }
     },
-    "description": "Linie 9: Betrieb nur zwischen Westbahnhof S U und Rosensteingasse. Weiterfahrt bis Hernals, Wattgasse. Voraussichtliche Dauer: 13:55 Uhr. Grund: Falschparker im Bereich Hormayrgasse.",
-    "descriptionHTML": "<p><strong>Linie 9:</strong><br>Betrieb nur zwischen Westbahnhof S U und Rosensteingasse.<br>Weiterfahrt bis Hernals, Wattgasse.</p><p>Voraussichtliche Dauer: 13:55 Uhr.</p><p>Grund: Falschparker im Bereich Hormayrgasse.</p>",
+    "description": "Linie 9: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 9: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p><strong>Linie 9:</strong><br>Betrieb nur zwischen Westbahnhof S U und Rosensteingasse.<br>Weiterfahrt bis Hernals, Wattgasse.</p><p>Voraussichtliche Dauer: 13:55 Uhr.</p><p>Grund: Falschparker im Bereich Hormayrgasse.</p>",
-       "descriptionPlain": "Linie 9: Betrieb nur zwischen Westbahnhof S U und Rosensteingasse. Weiterfahrt bis Hernals, Wattgasse. Voraussichtliche Dauer: 13:55 Uhr. Grund: Falschparker im Bereich Hormayrgasse.",
+       "descriptionHtml": "<p>Linie 9: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 9: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
        "title": "9: Falschparker"
       }
      }
     ],
     "location": "Hormayrgasse",
-    "name": "I20261130-0018",
+    "name": "I20261130-0018-F01",
     "owner": "WL",
     "parentName": "I20261130-0018",
     "priority": "1",
@@ -302,11 +254,105 @@
     ],
     "status": "active",
     "time": {
-     "created": "2026-11-30T13:24:00.000+0100",
-     "lastUpdate": "2026-11-30T13:24:00.000+0100",
+     "created": "2026-11-30T13:37:00.000+0100",
+     "end": "2026-11-30T14:05:00.000+0100",
+     "lastUpdate": "2026-11-30T13:52:00.000+0100",
      "start": "2026-11-30T13:19:00.000+0100"
     },
     "title": "9: Falschparker"
+   },
+   {
+    "alertCause": "defective vehicle",
+    "alertCauseId": 53,
+    "attributes": {
+     "relatedLineTypes": {
+      "U4": "ptMetro"
+     }
+    },
+    "description": "Linie U4: Unregelmäßige Intervalle in beiden Richtungen. Line U4: Delays in both directions. Grund: Schadhaftes Fahrzeug.",
+    "descriptionHTML": "<p>Linie U4:<br>Unregelmäßige Intervalle in beiden Richtungen.<br>Line U4:<br>Delays in both directions. <br><br>Grund: Schadhaftes Fahrzeug.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie U4:<br>Unregelmäßige Intervalle in beiden Richtungen.<br>Line U4:<br>Delays in both directions. <br><br>Grund: Schadhaftes Fahrzeug.</p>",
+       "descriptionPlain": "Linie U4: Unregelmäßige Intervalle in beiden Richtungen. Line U4: Delays in both directions. Grund: Schadhaftes Fahrzeug.",
+       "title": "U4: Schadhaftes Fahrzeug"
+      }
+     }
+    ],
+    "name": "I20261130-0019",
+    "owner": "WL",
+    "parentName": "I20261130-0019",
+    "priority": "1",
+    "reasonId": 20,
+    "reasonName": "Schadhaftes Fahrzeug",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "U4"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 304,
+      "lineName": "U4",
+      "vehicleType": "ptMetro"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-11-30T13:41:00.000+0100",
+     "lastUpdate": "2026-11-30T13:41:00.000+0100",
+     "resume": "2026-11-30T13:41:00.000+0100",
+     "start": "2026-11-30T13:41:00.000+0100"
+    },
+    "title": "U4: Schadhaftes Fahrzeug"
+   },
+   {
+    "alertCause": "emergency medical services",
+    "alertCauseId": 14,
+    "attributes": {
+     "relatedLineTypes": {
+      "U1": "ptMetro"
+     }
+    },
+    "description": "Linie U1: Unregelmäßige Intervalle in Richtung Leopoldau S U. Line U1: Delays towards Leopoldau S U. Grund: Rettungseinsatz.",
+    "descriptionHTML": "<p>Linie U1:<br>Unregelmäßige Intervalle in Richtung Leopoldau S U.<br>Line U1:<br>Delays towards Leopoldau S U. <br><br>Grund: Rettungseinsatz.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie U1:<br>Unregelmäßige Intervalle in Richtung Leopoldau S U.<br>Line U1:<br>Delays towards Leopoldau S U. <br><br>Grund: Rettungseinsatz.</p>",
+       "descriptionPlain": "Linie U1: Unregelmäßige Intervalle in Richtung Leopoldau S U. Line U1: Delays towards Leopoldau S U. Grund: Rettungseinsatz.",
+       "title": "U1: Rettungseinsatz"
+      }
+     }
+    ],
+    "name": "I20261130-0020",
+    "owner": "WL",
+    "parentName": "I20261130-0020",
+    "priority": "1",
+    "reasonId": 9,
+    "reasonName": "Rettungseinsatz",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "U1"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 301,
+      "lineName": "U1",
+      "vehicleType": "ptMetro"
+     }
+    ],
+    "relatedStops": [
+     4109
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-11-30T13:48:00.000+0100",
+     "lastUpdate": "2026-11-30T13:48:00.000+0100",
+     "resume": "2026-11-30T13:46:00.000+0100",
+     "start": "2026-11-30T13:46:00.000+0100"
+    },
+    "title": "U1: Rettungseinsatz"
    },
    {
     "alertCause": "undefined alert cause",
