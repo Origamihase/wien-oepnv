@@ -1,23 +1,19 @@
 {
  "version": 1,
  "description": "Feed-Wächter (scripts/feed_watch.py): the rules the last Update run broke, with the state the next run needs. A finding is a note; the feed is never changed. See docs/reference/feed_watch.md.",
- "updated": "2026-11-30T17:30:51.993716+00:00",
- "built": "2026-11-30T18:30:41+01:00",
+ "updated": "2026-11-30T18:01:04.025832+00:00",
+ "built": "2026-11-30T19:00:50+01:00",
  "findings": [],
  "rules": {},
  "previous_feed": {
-  "built": "2026-11-30T18:30:41+01:00",
+  "built": "2026-11-30T19:00:50+01:00",
   "items": [
    {
-    "title": "48A: Verkehrsüberlastung",
-    "time_line": "Seit 18:19"
+    "title": "1: Beschädigte Oberleitung",
+    "time_line": "Seit 18:47"
    },
    {
-    "title": "40: Falschparker",
-    "time_line": "Seit 17:47"
-   },
-   {
-    "title": "9: Falschparker",
+    "title": "9/40: Falschparker",
     "time_line": "Seit 17:47"
    },
    {
@@ -25,12 +21,8 @@
     "time_line": "Seit 17:02"
    },
    {
-    "title": "31A: Verkehrsüberlastung",
-    "time_line": "Seit 16:57"
-   },
-   {
     "title": "U1: Schadhaftes Fahrzeug",
-    "time_line": "Seit 15:57"
+    "time_line": "Seit 18:43"
    },
    {
     "title": "6: Rettungseinsatz",
@@ -47,51 +39,19 @@
    {
     "title": "1A/2A/3A/13A: Weihnachtseinkaufstage 2026",
     "time_line": "Bis 19.12."
+   },
+   {
+    "title": "48A: Klinik Penzing",
+    "time_line": "Bis 17.12."
+   },
+   {
+    "title": "8A/58A/58B: Küniglberg, ORF-Zentrum",
+    "time_line": "Bis Mi 02.12."
    }
   ]
  },
  "seit_zu_frueh": [],
  "samples": [
-  {
-   "t": "2026-11-23T17:31:03.870249+00:00",
-   "raw": {
-    "wl-stoerungen": 49,
-    "wl-hinweise": 92,
-    "oebb": 164,
-    "baustellen-linien": 48,
-    "baustellen-punkte": 13
-   },
-   "discarded": {
-    "wl": 23,
-    "oebb": 140,
-    "baustellen": 58
-   },
-   "cache": {
-    "baustellen": 1,
-    "oebb": 10,
-    "wl": 86
-   }
-  },
-  {
-   "t": "2026-11-23T18:01:00.710387+00:00",
-   "raw": {
-    "wl-stoerungen": 49,
-    "wl-hinweise": 93,
-    "oebb": 164,
-    "baustellen-linien": 48,
-    "baustellen-punkte": 13
-   },
-   "discarded": {
-    "wl": 23,
-    "oebb": 140,
-    "baustellen": 58
-   },
-   "cache": {
-    "baustellen": 1,
-    "oebb": 10,
-    "wl": 87
-   }
-  },
   {
    "t": "2026-11-23T18:30:48.440621+00:00",
    "raw": {
@@ -6791,17 +6751,37 @@
     "oebb": 13,
     "wl": 83
    }
+  },
+  {
+   "t": "2026-11-30T18:01:04.025832+00:00",
+   "raw": {
+    "wl-stoerungen": 46,
+    "wl-hinweise": 86,
+    "oebb": 179,
+    "baustellen-linien": 44,
+    "baustellen-punkte": 10
+   },
+   "discarded": {
+    "wl": 20,
+    "oebb": 156,
+    "baustellen": 51
+   },
+   "cache": {
+    "baustellen": 1,
+    "oebb": 13,
+    "wl": 84
+   }
   }
  ],
  "fetch": {
   "wl": {
-   "last_ok": "2026-11-30T17:30:51.993716+00:00"
+   "last_ok": "2026-11-30T18:01:04.025832+00:00"
   },
   "oebb": {
-   "last_ok": "2026-11-30T17:30:51.993716+00:00"
+   "last_ok": "2026-11-30T18:01:04.025832+00:00"
   },
   "baustellen": {
-   "last_ok": "2026-11-30T17:30:51.993716+00:00"
+   "last_ok": "2026-11-30T18:01:04.025832+00:00"
   }
  }
 }
