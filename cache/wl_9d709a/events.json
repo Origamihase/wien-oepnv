@@ -866,22 +866,6 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
-    "title": "28A: Fremder Verkehrsunfall",
-    "description": "Linie 28A: Fahrtbehinderung in Richtung Breitenlee, Schule. Voraussichtliche Dauer: 01:25 Uhr. Grund: Fremder Verkehrsunfall im Bereich Leopoldauer Platz.",
-    "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "b56d9dc3e666a206b702a4ebc1ea36f8ff96b01584f20b8213950da0cf40d129",
-    "pubDate": "2026-11-30T00:53:00+01:00",
-    "starts_at": "2026-11-30T00:53:00+01:00",
-    "ends_at": null,
-    "_identity": "wl|störung|L=28A|D=2026-11-30|TK=28a fremder verkehrsunfall",
-    "_wl_ids": [
-      "I20261130-0001"
-    ],
-    "_incident_start": "2026-11-30T00:53:00+01:00"
-  },
-  {
-    "source": "Wiener Linien",
-    "category": "Störung",
     "title": "37A: Busse halten Pasettistraße vor Hellwagstraße (bei Linie 5A)",
     "description": "Bauarbeiten\nBusse halten Pasettistraße vor Hellwagstraße (bei Linie 5A)",
     "link": "https://www.wienerlinien.at/betriebsinfo",
@@ -914,6 +898,42 @@
     "starts_at": "2026-11-30T00:00:29+01:00",
     "ends_at": "2026-11-30T23:59:59+01:00",
     "_identity": "wl|störung|L=80A|D=2026-11-30|TK=betrieb ab vivariumstrasse 2"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
+    "title": "N20: Busse halten auf der Hauptfahrbahn",
+    "description": "Gleisbauarbeiten\nBusse halten auf der Hauptfahrbahn",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "2465b8f495aa09c30a1900425c8f402136474c4599d6f3677d4f46d051c9c4ae",
+    "pubDate": "2026-11-30T01:16:04+01:00",
+    "starts_at": "2026-11-30T01:16:04+01:00",
+    "ends_at": "2026-11-30T04:52:00+01:00",
+    "_identity": "wl|störung|L=N20|D=2026-11-30|TK=busse halten auf der hauptfahrbahn"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
+    "title": "N20: Busse halten Bessemerstraße 1-3",
+    "description": "Gleisbauarbeiten\nBusse halten Bessemerstraße 1-3",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "f3142d4f32419f4772ec66186ea9d3101fb32548016973434774ef3660ca4236",
+    "pubDate": "2026-11-30T01:30:05+01:00",
+    "starts_at": "2026-11-30T01:30:05+01:00",
+    "ends_at": "2026-11-30T04:35:00+01:00",
+    "_identity": "wl|störung|L=N20|D=2026-11-30|TK=busse halten bessemerstrasse 1 3"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
+    "title": "N20: Busse halten Donaufelder Straße 40-42",
+    "description": "Bauarbeiten\nBusse halten Donaufelder Straße 40-42",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "fbb2a8ec5e05f8147afc547298621b5aa410a4dd847efd2a4b79524c0dfd7460",
+    "pubDate": "2026-11-30T01:10:03+01:00",
+    "starts_at": "2026-11-30T01:10:03+01:00",
+    "ends_at": "2026-11-30T04:50:00+01:00",
+    "_identity": "wl|störung|L=N20|D=2026-11-30|TK=busse halten donaufelder strasse 40 42"
   },
   {
     "source": "Wiener Linien",
