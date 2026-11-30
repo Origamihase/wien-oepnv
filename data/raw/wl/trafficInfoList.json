@@ -6,7 +6,7 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261130-0003, I20261130-0007, I20261130-0008, I20261130-0009, I20261020-0029, I20260909-0007, I20260925-0011"
+    "trafficInfoNameList": "I20261130-0003, I20261130-0009, I20261020-0029, I20260909-0007, I20260925-0011"
    },
    {
     "id": 3,
@@ -220,98 +220,6 @@
     "alertCauseId": 53,
     "attributes": {
      "relatedLineTypes": {
-      "U1": "ptMetro"
-     }
-    },
-    "description": "Linie U1: Unregelmäßige Intervalle in beiden Richtungen. Line U1: Delays in both directions. Grund: Schadhaftes Fahrzeug.",
-    "descriptionHTML": "<p>Linie U1:<br>Unregelmäßige Intervalle in beiden Richtungen.<br>Line U1:<br>Delays in both directions. <br><br>Grund: Schadhaftes Fahrzeug.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie U1:<br>Unregelmäßige Intervalle in beiden Richtungen.<br>Line U1:<br>Delays in both directions. <br><br>Grund: Schadhaftes Fahrzeug.</p>",
-       "descriptionPlain": "Linie U1: Unregelmäßige Intervalle in beiden Richtungen. Line U1: Delays in both directions. Grund: Schadhaftes Fahrzeug.",
-       "title": "U1: Schadhaftes Fahrzeug"
-      }
-     }
-    ],
-    "name": "I20261130-0007",
-    "owner": "WL",
-    "parentName": "I20261130-0007",
-    "priority": "1",
-    "reasonId": 20,
-    "reasonName": "Schadhaftes Fahrzeug",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "U1"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 301,
-      "lineName": "U1",
-      "vehicleType": "ptMetro"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-11-30T07:40:00.000+0100",
-     "lastUpdate": "2026-11-30T07:40:00.000+0100",
-     "resume": "2026-11-30T07:39:00.000+0100",
-     "start": "2026-11-30T07:39:00.000+0100"
-    },
-    "title": "U1: Schadhaftes Fahrzeug"
-   },
-   {
-    "alertCause": "emergency medical services",
-    "alertCauseId": 14,
-    "attributes": {
-     "relatedLineTypes": {
-      "63A": "ptBusCity"
-     }
-    },
-    "description": "Linie 63A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Rettungseinsatz im Haltestellenbereich Graf-Seilern-Gasse.",
-    "descriptionHTML": "<p>Linie 63A:<br>Unregelmäßige Intervalle in beiden Richtungen.</p><p>Grund: Rettungseinsatz im Haltestellenbereich Graf-Seilern-Gasse.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 63A:<br>Unregelmäßige Intervalle in beiden Richtungen.</p><p>Grund: Rettungseinsatz im Haltestellenbereich Graf-Seilern-Gasse.</p>",
-       "descriptionPlain": "Linie 63A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Rettungseinsatz im Haltestellenbereich Graf-Seilern-Gasse.",
-       "title": "63A: Rettungseinsatz"
-      }
-     }
-    ],
-    "name": "I20261130-0008",
-    "owner": "WL",
-    "parentName": "I20261130-0008",
-    "priority": "1",
-    "reasonId": 9,
-    "reasonName": "Rettungseinsatz",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "63A"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 463,
-      "lineName": "63A",
-      "vehicleType": "ptBusCity"
-     }
-    ],
-    "relatedStops": [
-     1774
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-11-30T08:14:00.000+0100",
-     "lastUpdate": "2026-11-30T08:14:00.000+0100",
-     "start": "2026-11-30T08:13:00.000+0100"
-    },
-    "title": "63A: Rettungseinsatz"
-   },
-   {
-    "alertCause": "defective vehicle",
-    "alertCauseId": 53,
-    "attributes": {
-     "relatedLineTypes": {
       "U3": "ptMetro"
      }
     },
@@ -343,10 +251,11 @@
       "vehicleType": "ptMetro"
      }
     ],
-    "status": "active",
+    "status": "resolved",
     "time": {
      "created": "2026-11-30T08:27:00.000+0100",
-     "lastUpdate": "2026-11-30T08:27:00.000+0100",
+     "end": "2026-11-30T09:30:00.000+0100",
+     "lastUpdate": "2026-11-30T09:30:00.000+0100",
      "resume": "2026-11-30T08:26:00.000+0100",
      "start": "2026-11-30T08:26:00.000+0100"
     },
