@@ -631,7 +631,7 @@
     "source": "Wiener Linien",
     "category": "Störung",
     "title": "1: Beschädigte Oberleitung",
-    "description": "Linie 1: Betrieb nur zwischen Reumannplatz U und Radetzkyplatz. Weiterfahrt zum Praterstern S U. Voraussichtliche Dauer: 19:30 Uhr. Grund: Beschädigte Oberleitung im Haltestellenbereich Hetzgasse.",
+    "description": "Linie 1: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
     "link": "https://www.wienerlinien.at/betriebsinfo",
     "guid": "0ab8c0801bf043482820932a286f9e7499ff070911a45b9d6fbb3b1c06e0ab18",
     "pubDate": "2026-11-30T18:47:00+01:00",
@@ -938,22 +938,6 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
-    "title": "6: Rettungseinsatz",
-    "description": "Linie 6: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "4644464f47eb90a718b9b2e586a96c5f50e6b9f45d44d41c1ba62910a698bbc4",
-    "pubDate": "2026-11-30T15:32:00+01:00",
-    "starts_at": "2026-11-30T15:32:00+01:00",
-    "ends_at": null,
-    "_identity": "wl|störung|L=6|D=2026-11-30|TK=rettungseinsatz",
-    "_wl_ids": [
-      "I20261130-0025"
-    ],
-    "_incident_start": "2026-11-30T15:32:00+01:00"
-  },
-  {
-    "source": "Wiener Linien",
-    "category": "Störung",
     "title": "74A: Einstieg Leberstraße vor S-Bahn-Gebäude",
     "description": "Bauarbeiten\nEinstieg Leberstraße vor S-Bahn-Gebäude",
     "link": "https://www.wienerlinien.at/betriebsinfo",
@@ -978,6 +962,22 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
+    "title": "9A: Polizeieinsatz",
+    "description": "Linie 9A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "91d6dc7b1f80ff68ba071c4ad6428b07de3c98c9fa44dc7addc96704620e4b7f",
+    "pubDate": "2026-11-30T19:17:00+01:00",
+    "starts_at": "2026-11-30T19:17:00+01:00",
+    "ends_at": null,
+    "_identity": "wl|störung|L=9A|D=2026-11-30|TK=polizeieinsatz",
+    "_wl_ids": [
+      "I20261130-0036"
+    ],
+    "_incident_start": "2026-11-30T19:17:00+01:00"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
     "title": "9: Falschparker",
     "description": "Linie 9: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
     "link": "https://www.wienerlinien.at/betriebsinfo",
@@ -995,7 +995,7 @@
     "source": "Wiener Linien",
     "category": "Störung",
     "title": "U1: Schadhaftes Fahrzeug",
-    "description": "Linie U1:Fahrtbehinderung in Richtung Leopoldau S U.Voraussichtliche Dauer: 19:15 Uhr.Grund: Schadhaftes Fahrzeug im Haltestellenbereich Rennbahnweg.",
+    "description": "Linie U1: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
     "link": "https://www.wienerlinien.at/betriebsinfo",
     "guid": "0c795d72d38d86de68cac97683c0dde7ede32198c79705a36abe49edf678d2c7",
     "pubDate": "2026-11-30T18:43:00+01:00",
@@ -1010,18 +1010,18 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
-    "title": "U3: Schadhaftes Fahrzeug",
-    "description": "Linie U3: Unregelmäßige Intervalle in Richtung Ottakring. Line U3: Delays towards Ottakring. Grund: Schadhaftes Fahrzeug.",
+    "title": "U6: Betriebsstörung",
+    "description": "Linie U6:Unregelmäßige Intervalle in beiden Richtungen.Grund: Betriebsstörung.",
     "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "8e76790224576dfdae9b3e9aecc059199c8985a83a797cc102d6a192509bdbc3",
-    "pubDate": "2026-11-30T17:02:00+01:00",
-    "starts_at": "2026-11-30T17:02:00+01:00",
+    "guid": "8436d7c372e35f229b7350ebb6a7860314ebdfa557555003150b65e6c0800f22",
+    "pubDate": "2026-11-30T19:23:00+01:00",
+    "starts_at": "2026-11-30T19:23:00+01:00",
     "ends_at": null,
-    "_identity": "wl|störung|L=U3|D=2026-11-30|TK=u3 schadhaftes fahrzeug",
+    "_identity": "wl|störung|L=U6|D=2026-11-30|TK=u6 betriebsstörung",
     "_wl_ids": [
-      "I20261130-0030"
+      "I20261130-0037"
     ],
-    "_incident_start": "2026-11-30T17:02:00+01:00"
+    "_incident_start": "2026-11-30T19:23:00+01:00"
   },
   {
     "source": "Wiener Linien",
