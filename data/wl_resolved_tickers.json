@@ -3,87 +3,97 @@
  "description": "Display-board tickers (stoerungkurz) of Wiener-Linien incidents WL marked resolved. src/providers/wl_resolved.py drops them while WL still sends them; key = name|start|title. owners: name|start of each ticker -> the incident its start dates, the ticker's title then and, for a ticker rewritten for a newer incident, that incident's begin (rewritten_starts).",
  "tickers": [],
  "owners": {
-  "R1212-142|2026-11-30T14:18:10.000+0100": {
-   "incident": "I20261130-0021",
-   "title": "Fahrtbehinderung\nFalschparker"
+  "R1376-146|2026-11-30T15:28:19.000+0100": {
+   "incident": "I20261130-0024",
+   "title": "Feuerwehreinsatz\nBetrieb ab Maroltingergasse"
   },
-  "R1213-142|2026-11-30T14:18:10.000+0100": {
-   "incident": "I20261130-0021",
-   "title": "Fahrtbehinderung\nFalschparker"
+  "R1377-146|2026-11-30T15:28:19.000+0100": {
+   "incident": "I20261130-0024",
+   "title": "Feuerwehreinsatz\nBetrieb ab Maroltingergasse"
   },
-  "R1336-142|2026-11-30T14:18:12.000+0100": {
-   "incident": "I20261130-0021",
-   "title": "Fahrtbehinderung\nFalschparker"
+  "R1378-146|2026-11-30T15:28:19.000+0100": {
+   "incident": "I20261130-0024",
+   "title": "Feuerwehreinsatz\nBetrieb ab Maroltingergasse"
   },
-  "R1338-142|2026-11-30T14:18:12.000+0100": {
-   "incident": "I20261130-0021",
-   "title": "Fahrtbehinderung\nFalschparker"
+  "R1379-146|2026-11-30T15:28:19.000+0100": {
+   "incident": "I20261130-0024",
+   "title": "Feuerwehreinsatz\nBetrieb ab Maroltingergasse"
   },
-  "R1342-142|2026-11-30T14:05:41.000+0100": {
-   "incident": "I20261130-0021",
-   "title": "Fahrtbehinderung\nFalschparker"
+  "R1380-146|2026-11-30T15:28:19.000+0100": {
+   "incident": "I20261130-0024",
+   "title": "Feuerwehreinsatz\nBetrieb ab Maroltingergasse"
   },
-  "R143-109|2026-11-30T13:23:06.000+0100": {
-   "incident": "I20261130-0021",
-   "title": "Falschparker\nBetrieb ab Rosensteingasse",
-   "begin": "2026-11-30T14:04:00+01:00"
+  "R1381-146|2026-11-30T15:28:19.000+0100": {
+   "incident": "I20261130-0024",
+   "title": "Feuerwehreinsatz\nBetrieb ab Maroltingergasse"
   },
-  "R148-142|2026-11-30T14:05:39.000+0100": {
-   "incident": "I20261130-0021",
-   "title": "Fahrtbehinderung\nFalschparker"
+  "R1382-146|2026-11-30T15:28:19.000+0100": {
+   "incident": "I20261130-0024",
+   "title": "Feuerwehreinsatz\nBetrieb ab Maroltingergasse"
   },
-  "R150-142|2026-11-30T14:05:39.000+0100": {
-   "incident": "I20261130-0021",
-   "title": "Fahrtbehinderung\nFalschparker"
+  "R1383-146|2026-11-30T15:28:19.000+0100": {
+   "incident": "I20261130-0024",
+   "title": "Feuerwehreinsatz\nBetrieb ab Maroltingergasse"
   },
-  "R188-142|2026-11-30T14:18:11.000+0100": {
-   "incident": "I20261130-0021",
-   "title": "Fahrtbehinderung\nFalschparker"
+  "R1384-146|2026-11-30T15:10:17.000+0100": {
+   "incident": "I20261130-0024",
+   "title": "Feuerwehreinsatz\nBetrieb ab Maroltingergasse"
   },
-  "R223-109|2026-11-30T14:07:39.000+0100": {
-   "incident": "I20261130-0021",
-   "title": "Fahrtbehinderung\nFalschparker"
+  "R1385-146|2026-11-30T15:10:17.000+0100": {
+   "incident": "I20261130-0024",
+   "title": "Feuerwehreinsatz\nZüge halten bei Linie 44"
   },
-  "R493-142|2026-11-30T14:05:38.000+0100": {
-   "incident": "I20261130-0021",
-   "title": "Fahrtbehinderung\nFalschparker"
+  "R1386-146|2026-11-30T15:17:48.000+0100": {
+   "incident": "I20261130-0024",
+   "title": "Feuerwehreinsatz\nBetrieb ab Maroltingergasse"
   },
-  "R521-109|2026-11-30T13:23:04.000+0100": {
-   "incident": "I20261130-0021",
-   "title": "Fahrtbehinderung\nFalschparker",
-   "begin": "2026-11-30T14:04:00+01:00"
+  "R1387-146|2026-11-30T15:26:49.000+0100": {
+   "incident": "I20261130-0024",
+   "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz"
   },
-  "R524-109|2026-11-30T13:26:35.000+0100": {
-   "incident": "I20261130-0021",
-   "title": "Falschparker\nBetrieb ab Rosensteingasse",
-   "begin": "2026-11-30T14:04:00+01:00"
+  "R1388-146|2026-11-30T15:26:49.000+0100": {
+   "incident": "I20261130-0024",
+   "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz"
   },
-  "R526-109|2026-11-30T13:26:35.000+0100": {
-   "incident": "I20261130-0021",
-   "title": "Falschparker\nBetrieb ab Rosensteingasse",
-   "begin": "2026-11-30T14:04:00+01:00"
+  "R1389-146|2026-11-30T15:26:49.000+0100": {
+   "incident": "I20261130-0024",
+   "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz"
   },
-  "R530-109|2026-11-30T14:07:38.000+0100": {
-   "incident": "I20261130-0021",
-   "title": "Fahrtbehinderung\nFalschparker"
+  "R1390-146|2026-11-30T15:26:49.000+0100": {
+   "incident": "I20261130-0024",
+   "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz"
   },
-  "R531-109|2026-11-30T14:07:38.000+0100": {
-   "incident": "I20261130-0021",
-   "title": "Fahrtbehinderung\nFalschparker"
+  "R1391-146|2026-11-30T15:26:49.000+0100": {
+   "incident": "I20261130-0024",
+   "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz"
   },
-  "R550-109|2026-11-30T13:25:34.000+0100": {
-   "incident": "I20261130-0021",
-   "title": "Fahrtbehinderung\nFalschparker",
-   "begin": "2026-11-30T14:04:00+01:00"
+  "R1392-146|2026-11-30T15:26:49.000+0100": {
+   "incident": "I20261130-0024",
+   "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz"
   },
-  "R552-109|2026-11-30T13:23:04.000+0100": {
-   "incident": "I20261130-0021",
-   "title": "Fahrtbehinderung\nFalschparker",
-   "begin": "2026-11-30T14:04:00+01:00"
+  "R1393-146|2026-11-30T15:26:49.000+0100": {
+   "incident": "I20261130-0024",
+   "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz"
   },
-  "R556-109|2026-11-30T14:07:38.000+0100": {
-   "incident": "I20261130-0021",
-   "title": "Fahrtbehinderung\nFalschparker"
+  "R1394-146|2026-11-30T15:26:48.000+0100": {
+   "incident": "I20261130-0024",
+   "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz"
+  },
+  "R564-146|2026-11-30T15:10:14.000+0100": {
+   "incident": "I20261130-0024",
+   "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz"
+  },
+  "R565-146|2026-11-30T15:18:15.000+0100": {
+   "incident": "I20261130-0024",
+   "title": "Feuerwehreinsatz\nBetrieb ab Maroltingergasse"
+  },
+  "R585-146|2026-11-30T15:18:15.000+0100": {
+   "incident": "I20261130-0024",
+   "title": "Feuerwehreinsatz\nBetrieb ab Maroltingergasse"
+  },
+  "R586-146|2026-11-30T15:21:45.000+0100": {
+   "incident": "I20261130-0024",
+   "title": "Feuerwehreinsatz\nZüge halten bei Linie 44"
   }
  }
 }
