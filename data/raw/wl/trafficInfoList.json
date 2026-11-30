@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261130-0024-F01, I20261130-0025-F01, I20261130-0025-F02, I20261130-0029-F01, I20261130-0029-F02, I20261130-0019, I20261130-0026, I20261130-0027-F01, I20261130-0028-F01, I20261130-0028-F02, I20261130-0028, I20261020-0029, I20260909-0007, I20260925-0011"
+    "trafficInfoNameList": "I20261130-0024-F01, I20261130-0030, I20261130-0025-F01, I20261130-0025-F02, I20261130-0029-F01, I20261130-0029-F02, I20261130-0019, I20261130-0031-F01, I20261130-0026, I20261130-0027-F01, I20261130-0028-F01, I20261020-0029, I20260909-0007, I20260925-0011"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R2370-125, R2378-627, R2343-125, R2343-626, R2359-125, R2373-127, R2373-125, R2372-125, R2371-125, R1876-101, R1875-101, R1884-101, R1883-101, R1882-101, R1881-101, R1880-101, R2345-127, R2380-627, R2379-627, R2373-126, R293-474, R318-437, R401-101, R2558-125, R3886-480, R1974-466, R1199-205, R500-101, R564-146, R1385-146, R1384-146, R1394-146, R1388-146, R1392-146, R1391-146, R1393-146, R1390-146, R1389-146, R1387-146, R1383-146, R1381-146, R1380-146, R1379-146, R1378-146, R1377-146, R1376-146, R1382-146, R2299-171, R2027-171, R2026-171, R4732-171, R4732-111, R2299-111, R2026-111, R2027-111, R2032-171, R2680-171, R2031-171, R2300-171, R2312-171, R4733-171, R2032-111, R2031-111, R2680-111, R2312-111, R2974-111, R4733-111, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R2373-125, R2343-125, R2343-626, R2359-125, R1883-101, R1882-101, R1881-101, R1880-101, R2345-127, R2380-627, R2379-627, R2373-126, R2370-125, R2371-125, R2372-125, R2373-127, R2378-627, R1876-101, R1875-101, R1884-101, R293-474, R2558-125, R318-437, R401-101, R3886-480, R1974-466, R1199-205, R500-101, R564-146, R1384-146, R1385-146, R1394-146, R1390-146, R1387-146, R1388-146, R1389-146, R1391-146, R1392-146, R1393-146, R1376-146, R1377-146, R1378-146, R1379-146, R1380-146, R1383-146, R1381-146, R1382-146, R2026-171, R2299-171, R2027-171, R4732-171, R4732-111, R2027-111, R2299-111, R2026-111, R2031-171, R2032-171, R2680-171, R2312-171, R2300-171, R4733-171, R2680-111, R2031-111, R2032-111, R2312-111, R2974-111, R4733-111, R209-137, R201-137, R203-137, R207-137, R208-137, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -451,60 +451,6 @@
     "alertCauseId": 77,
     "attributes": {
      "relatedLineTypes": {
-      "11": "ptTram",
-      "71": "ptTram"
-     }
-    },
-    "description": "Linie 11: Betrieb nur zwischen Otto-Probst-Platz und Fickeysstraße. Linie 71: Betrieb nur zwischen Schottenring U und Fickeysstraße. Voraussichtliche Dauer: 17:15 Uhr. Grund: Verkehrsunfall im Bereich Simmeringer Hauptstraße.",
-    "descriptionHTML": "<p>Linie 11:<br>Betrieb nur zwischen Otto-Probst-Platz und Fickeysstraße.<br>Linie 71:<br>Betrieb nur zwischen Schottenring U und Fickeysstraße.</p><p>Voraussichtliche Dauer: 17:15 Uhr.</p><p>Grund: Verkehrsunfall im Bereich Simmeringer Hauptstraße.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 11:<br>Betrieb nur zwischen Otto-Probst-Platz und Fickeysstraße.<br>Linie 71:<br>Betrieb nur zwischen Schottenring U und Fickeysstraße.</p><p>Voraussichtliche Dauer: 17:15 Uhr.</p><p>Grund: Verkehrsunfall im Bereich Simmeringer Hauptstraße.</p>",
-       "descriptionPlain": "Linie 11: Betrieb nur zwischen Otto-Probst-Platz und Fickeysstraße. Linie 71: Betrieb nur zwischen Schottenring U und Fickeysstraße. Voraussichtliche Dauer: 17:15 Uhr. Grund: Verkehrsunfall im Bereich Simmeringer Hauptstraße.",
-       "title": "11, 71: Verkehrsunfall"
-      }
-     }
-    ],
-    "location": "Simmeringer Hauptstraße",
-    "name": "I20261130-0028",
-    "owner": "WL",
-    "parentName": "I20261130-0028",
-    "priority": "1",
-    "reasonId": 12,
-    "reasonName": "Verkehrsunfall",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "11",
-     "71"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 111,
-      "lineName": "11",
-      "vehicleType": "ptTram"
-     },
-     {
-      "lineId": 171,
-      "lineName": "71",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "status": "resolved",
-    "time": {
-     "created": "2026-11-30T16:45:00.000+0100",
-     "end": "2026-11-30T16:58:00.000+0100",
-     "lastUpdate": "2026-11-30T16:58:00.000+0100",
-     "resume": "2026-11-30T16:58:00.000+0100",
-     "start": "2026-11-30T16:44:00.000+0100"
-    },
-    "title": "11, 71: Verkehrsunfall"
-   },
-   {
-    "alertCause": "accident",
-    "alertCauseId": 77,
-    "attributes": {
-     "relatedLineTypes": {
       "11": "ptTram"
      }
     },
@@ -545,52 +491,6 @@
      "start": "2026-11-30T16:44:00.000+0100"
     },
     "title": "11: Verkehrsunfall"
-   },
-   {
-    "alertCause": "accident",
-    "alertCauseId": 77,
-    "attributes": {
-     "relatedLineTypes": {
-      "71": "ptTram"
-     }
-    },
-    "description": "Linie 71: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 71: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 71: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 71: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "71: Verkehrsunfall"
-      }
-     }
-    ],
-    "location": "Simmeringer Hauptstraße",
-    "name": "I20261130-0028-F02",
-    "owner": "WL",
-    "parentName": "I20261130-0028",
-    "priority": "1",
-    "reasonId": 12,
-    "reasonName": "Verkehrsunfall",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "71"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 171,
-      "lineName": "71",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-11-30T16:58:00.000+0100",
-     "lastUpdate": "2026-11-30T16:58:00.000+0100",
-     "resume": "2026-11-30T16:58:00.000+0100",
-     "start": "2026-11-30T16:44:00.000+0100"
-    },
-    "title": "71: Verkehrsunfall"
    },
    {
     "alertCause": "heavy traffic",
@@ -687,6 +587,100 @@
      "start": "2026-11-30T16:57:00.000+0100"
     },
     "title": "31A: Verkehrsüberlastung"
+   },
+   {
+    "alertCause": "defective vehicle",
+    "alertCauseId": 53,
+    "attributes": {
+     "relatedLineTypes": {
+      "U3": "ptMetro"
+     }
+    },
+    "description": "Linie U3: Unregelmäßige Intervalle in Richtung Ottakring. Line U3: Delays towards Ottakring. Grund: Schadhaftes Fahrzeug.",
+    "descriptionHTML": "<p>Linie U3:<br>Unregelmäßige Intervalle in Richtung Ottakring.<br>Line U3:<br>Delays towards Ottakring. <br><br>Grund: Schadhaftes Fahrzeug.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie U3:<br>Unregelmäßige Intervalle in Richtung Ottakring.<br>Line U3:<br>Delays towards Ottakring. <br><br>Grund: Schadhaftes Fahrzeug.</p>",
+       "descriptionPlain": "Linie U3: Unregelmäßige Intervalle in Richtung Ottakring. Line U3: Delays towards Ottakring. Grund: Schadhaftes Fahrzeug.",
+       "title": "U3: Schadhaftes Fahrzeug"
+      }
+     }
+    ],
+    "name": "I20261130-0030",
+    "owner": "WL",
+    "parentName": "I20261130-0030",
+    "priority": "1",
+    "reasonId": 20,
+    "reasonName": "Schadhaftes Fahrzeug",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "U3"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 303,
+      "lineName": "U3",
+      "vehicleType": "ptMetro"
+     }
+    ],
+    "relatedStops": [
+     4931
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-11-30T17:02:00.000+0100",
+     "lastUpdate": "2026-11-30T17:02:00.000+0100",
+     "resume": "2026-11-30T17:02:00.000+0100",
+     "start": "2026-11-30T17:02:00.000+0100"
+    },
+    "title": "U3: Schadhaftes Fahrzeug"
+   },
+   {
+    "alertCause": "vehicle on the line",
+    "alertCauseId": 71,
+    "attributes": {
+     "relatedLineTypes": {
+      "37": "ptTram"
+     }
+    },
+    "description": "Linie 37: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 37: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 37: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 37: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "37: Falschparker"
+      }
+     }
+    ],
+    "location": "Geweygasse",
+    "name": "I20261130-0031-F01",
+    "owner": "WL",
+    "parentName": "I20261130-0031",
+    "priority": "1",
+    "reasonId": 25,
+    "reasonName": "Falschparker",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "37"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 137,
+      "lineName": "37",
+      "vehicleType": "ptTram"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-11-30T17:18:00.000+0100",
+     "lastUpdate": "2026-11-30T17:18:00.000+0100",
+     "resume": "2026-11-30T17:18:00.000+0100",
+     "start": "2026-11-30T17:03:00.000+0100"
+    },
+    "title": "37: Falschparker"
    },
    {
     "alertCause": "undefined alert cause",
@@ -1312,6 +1306,29 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nFalschparker",
+    "name": "R201-137",
+    "owner": "WL",
+    "parentName": "R201-137",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "37"
+    ],
+    "relatedStops": [
+     201
+    ],
+    "time": {
+     "end": "2026-11-30T18:05:00.000+0100",
+     "start": "2026-11-30T17:05:58.000+0100"
+    },
+    "title": "Fahrtbehinderung\nFalschparker"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
     "description": "Fahrtbehinderung\nVerkehrsunfall",
     "name": "R2026-111",
     "owner": "WL",
@@ -1404,6 +1421,29 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nFalschparker",
+    "name": "R203-137",
+    "owner": "WL",
+    "parentName": "R203-137",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "37"
+    ],
+    "relatedStops": [
+     203
+    ],
+    "time": {
+     "end": "2026-11-30T18:05:00.000+0100",
+     "start": "2026-11-30T17:05:58.000+0100"
+    },
+    "title": "Fahrtbehinderung\nFalschparker"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
     "description": "Verkehrsunfall\nBetrieb ab Fickeysstraße",
     "name": "R2031-111",
     "owner": "WL",
@@ -1492,6 +1532,75 @@
      "start": "2026-11-30T16:52:57.000+0100"
     },
     "title": "Verkehrsunfall\nBetrieb ab Fickeysstraße"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nFalschparker",
+    "name": "R207-137",
+    "owner": "WL",
+    "parentName": "R207-137",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "37"
+    ],
+    "relatedStops": [
+     207
+    ],
+    "time": {
+     "end": "2026-11-30T18:05:00.000+0100",
+     "start": "2026-11-30T17:05:58.000+0100"
+    },
+    "title": "Fahrtbehinderung\nFalschparker"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nFalschparker",
+    "name": "R208-137",
+    "owner": "WL",
+    "parentName": "R208-137",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "37"
+    ],
+    "relatedStops": [
+     208
+    ],
+    "time": {
+     "end": "2026-11-30T18:05:00.000+0100",
+     "start": "2026-11-30T17:05:58.000+0100"
+    },
+    "title": "Fahrtbehinderung\nFalschparker"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nFalschparker",
+    "name": "R209-137",
+    "owner": "WL",
+    "parentName": "R209-137",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "37"
+    ],
+    "relatedStops": [
+     209
+    ],
+    "time": {
+     "end": "2026-11-30T18:05:00.000+0100",
+     "start": "2026-11-30T17:05:58.000+0100"
+    },
+    "title": "Fahrtbehinderung\nFalschparker"
    },
    {
     "alertCause": "undefined alert cause",

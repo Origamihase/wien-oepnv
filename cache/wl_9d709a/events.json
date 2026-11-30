@@ -242,18 +242,6 @@
   {
     "source": "Wiener Linien",
     "category": "Hinweis",
-    "title": "48A: Neubaugasse, Burggasse",
-    "description": "<p><strong><u>Haltestellenverlegung der Linie 48A in Richtung Parlament, U Volkstheater</u></strong></p><p><strong><u>Haltestelle:</u></strong> Neubaugasse, Burggasse</p><p><strong><u>Von:</u></strong> Burggasse vor Neubaugasse</p><p><strong><u>Nach:</u></strong> Burggasse 69</p><p><strong><u>Dauer:</u></strong> Ab 30. November 2026, etwa 07:00 Uhr, für etwa zwei Wochen</p><p><strong><u>Grund:</u></strong> Adaptierung des Haltestellenbereichs</p>",
-    "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "b53b6820c5479c3303c7ff13431e06896828ef239e7315d0dd2720ea40384e43",
-    "pubDate": "2026-11-23T14:13:00+01:00",
-    "starts_at": "2026-11-30T00:00:00+01:00",
-    "ends_at": null,
-    "_identity": "wl|hinweis|L=48A|D=2026-11-30|TK=48a neubaugasse burggasse"
-  },
-  {
-    "source": "Wiener Linien",
-    "category": "Hinweis",
     "title": "49A/50B: Hüttergasse",
     "description": "<p class=\"MsoNormal\"><strong><u><span style=\"font-size: 12.0pt; line-height: 107%; font-family: 'Segoe UI',sans-serif;\">Haltestellenverlegung der Linien 49A und 50B in Richtung Wolfersberg bzw. Auhof</span></u></strong></p> <p class=\"MsoNormal\"><strong><u><span style=\"font-size: 12.0pt; line-height: 107%; font-family: 'Segoe UI',sans-serif;\">Haltestelle:</span></u></strong><span style=\"font-size: 12.0pt; line-height: 107%; font-family: 'Segoe UI',sans-serif;\"> H&uuml;ttergasse</span></p> <p class=\"MsoNormal\"><span style=\"font-size: 12.0pt; line-height: 107%; font-family: 'Segoe UI',sans-serif;\"><strong style=\"font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif; font-size: medium;\"><u><span style=\"font-size: 12.0pt; line-height: 107%; font-family: 'Segoe UI',sans-serif;\">Von:</span></u></strong><span style=\"font-size: 12.0pt; line-height: 107%; font-family: 'Segoe UI',sans-serif;\"> Anzengruberstra&szlig;e gegen&uuml;ber 77a</span></span></p> <p class=\"MsoNormal\"><strong><u><span style=\"font-size: 12.0pt; line-height: 107%; font-family: 'Segoe UI',sans-serif;\">Nach:</span></u></strong> <span style=\"font-family: 'Segoe UI', sans-serif; font-size: 16px;\">H&uuml;ttergasse 6A-6B</span></p> <p class=\"MsoNormal\"><strong><u><span style=\"font-size: 12.0pt; line-height: 107%; font-family: 'Segoe UI',sans-serif;\">Dauer:</span></u></strong><span style=\"font-size: 12.0pt; line-height: 107%; font-family: 'Segoe UI',sans-serif;\"> Ab 31. August 2026, etwa 08:00 Uhr, Dauer unbekannt</span></p> <p class=\"MsoNormal\"><strong><u><span style=\"font-size: 12.0pt; line-height: 107%; font-family: 'Segoe UI',sans-serif;\">Grund:</span></u></strong><span style=\"font-size: 12.0pt; line-height: 107%; font-family: 'Segoe UI',sans-serif;\"> Rohrleitungsarbeiten</span></p>",
     "link": "https://www.wienerlinien.at/betriebsinfo",
@@ -918,6 +906,22 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
+    "title": "37: Fahrtbehinderung Falschparker",
+    "description": "Linie 37: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "34fe70062a4c511a8923f4e42a1fb39cc7788c496f3c9af7f97e66d332f7277f",
+    "pubDate": "2026-11-30T17:03:00+01:00",
+    "starts_at": "2026-11-30T17:05:58+01:00",
+    "ends_at": null,
+    "_identity": "wl|störung|L=37|D=2026-11-30|TK=falschparker",
+    "_wl_ids": [
+      "I20261130-0031"
+    ],
+    "_incident_start": "2026-11-30T17:03:00+01:00"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
     "title": "44: Feuerwehreinsatz",
     "description": "Linie 44: Unregelmäßige Intervalle in beiden Richtungen. Line 44: Delays in both directions. Grund: Feuerwehreinsatz.",
     "link": "https://www.wienerlinien.at/betriebsinfo",
@@ -990,22 +994,6 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
-    "title": "71: Verkehrsunfall",
-    "description": "Linie 71: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "2caeb4baf3b29e0e30d9eeefd3e4438d2d58294d03eb90f5e10bc6f2d98754f7",
-    "pubDate": "2026-11-30T16:44:00+01:00",
-    "starts_at": "2026-11-30T16:44:00+01:00",
-    "ends_at": null,
-    "_identity": "wl|störung|L=71|D=2026-11-30|TK=71 verkehrsunfall",
-    "_wl_ids": [
-      "I20261130-0028"
-    ],
-    "_incident_start": "2026-11-30T16:44:00+01:00"
-  },
-  {
-    "source": "Wiener Linien",
-    "category": "Störung",
     "title": "74A: Einstieg Leberstraße vor S-Bahn-Gebäude",
     "description": "Bauarbeiten\nEinstieg Leberstraße vor S-Bahn-Gebäude",
     "link": "https://www.wienerlinien.at/betriebsinfo",
@@ -1042,6 +1030,22 @@
       "I20261130-0027"
     ],
     "_incident_start": "2026-11-30T15:57:00+01:00"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
+    "title": "U3: Schadhaftes Fahrzeug",
+    "description": "Linie U3: Unregelmäßige Intervalle in Richtung Ottakring. Line U3: Delays towards Ottakring. Grund: Schadhaftes Fahrzeug.",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "8e76790224576dfdae9b3e9aecc059199c8985a83a797cc102d6a192509bdbc3",
+    "pubDate": "2026-11-30T17:02:00+01:00",
+    "starts_at": "2026-11-30T17:02:00+01:00",
+    "ends_at": null,
+    "_identity": "wl|störung|L=U3|D=2026-11-30|TK=u3 schadhaftes fahrzeug",
+    "_wl_ids": [
+      "I20261130-0030"
+    ],
+    "_incident_start": "2026-11-30T17:02:00+01:00"
   },
   {
     "source": "Wiener Linien",
