@@ -1,8 +1,193 @@
 {
  "version": 1,
  "description": "Display-board tickers (stoerungkurz) of Wiener-Linien incidents WL marked resolved. src/providers/wl_resolved.py drops them while WL still sends them; key = name|start|title. owners: name|start of each ticker -> the incident its start dates, the ticker's title then and, for a ticker rewritten for a newer incident, that incident's begin (rewritten_starts).",
- "tickers": [],
+ "tickers": [
+  {
+   "key": "R396-106|2026-11-30T15:41:47.000+0100|Rettungseinsatz\nBetrieb ab Eichenstraße",
+   "name": "R396-106",
+   "title": "Rettungseinsatz\nBetrieb ab Eichenstraße",
+   "end": "2026-11-30T16:40:00.000+0100",
+   "incident": "I20261130-0025"
+  },
+  {
+   "key": "R396-118|2026-11-30T15:41:47.000+0100|Rettungseinsatz\nBetrieb ab Eichenstraße",
+   "name": "R396-118",
+   "title": "Rettungseinsatz\nBetrieb ab Eichenstraße",
+   "end": "2026-11-30T16:41:00.000+0100",
+   "incident": "I20261130-0025"
+  },
+  {
+   "key": "R397-106|2026-11-30T15:41:47.000+0100|Rettungseinsatz\nBetrieb ab Eichenstraße",
+   "name": "R397-106",
+   "title": "Rettungseinsatz\nBetrieb ab Eichenstraße",
+   "end": "2026-11-30T16:40:00.000+0100",
+   "incident": "I20261130-0025"
+  },
+  {
+   "key": "R397-118|2026-11-30T15:41:47.000+0100|Rettungseinsatz\nBetrieb ab Eichenstraße",
+   "name": "R397-118",
+   "title": "Rettungseinsatz\nBetrieb ab Eichenstraße",
+   "end": "2026-11-30T16:41:00.000+0100",
+   "incident": "I20261130-0025"
+  },
+  {
+   "key": "R398-106|2026-11-30T15:41:47.000+0100|Rettungseinsatz\nBetrieb ab Eichenstraße",
+   "name": "R398-106",
+   "title": "Rettungseinsatz\nBetrieb ab Eichenstraße",
+   "end": "2026-11-30T16:40:00.000+0100",
+   "incident": "I20261130-0025"
+  },
+  {
+   "key": "R398-118|2026-11-30T15:41:47.000+0100|Rettungseinsatz\nBetrieb ab Eichenstraße",
+   "name": "R398-118",
+   "title": "Rettungseinsatz\nBetrieb ab Eichenstraße",
+   "end": "2026-11-30T16:41:00.000+0100",
+   "incident": "I20261130-0025"
+  },
+  {
+   "key": "R428-106|2026-11-30T15:35:17.000+0100|Fahrtbehinderung\nwegen Rettungseinsatz",
+   "name": "R428-106",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz",
+   "end": "2026-11-30T16:34:00.000+0100",
+   "incident": "I20261130-0025"
+  },
+  {
+   "key": "R428-118|2026-11-30T15:35:47.000+0100|Fahrtbehinderung\nwegen Rettungseinsatz",
+   "name": "R428-118",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz",
+   "end": "2026-11-30T16:35:00.000+0100",
+   "incident": "I20261130-0025"
+  },
+  {
+   "key": "R429-106|2026-11-30T15:35:17.000+0100|Fahrtbehinderung\nwegen Rettungseinsatz",
+   "name": "R429-106",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz",
+   "end": "2026-11-30T16:34:00.000+0100",
+   "incident": "I20261130-0025"
+  },
+  {
+   "key": "R429-118|2026-11-30T15:35:47.000+0100|Fahrtbehinderung\nwegen Rettungseinsatz",
+   "name": "R429-118",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz",
+   "end": "2026-11-30T16:35:00.000+0100",
+   "incident": "I20261130-0025"
+  },
+  {
+   "key": "R430-106|2026-11-30T15:35:17.000+0100|Fahrtbehinderung\nwegen Rettungseinsatz",
+   "name": "R430-106",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz",
+   "end": "2026-11-30T16:34:00.000+0100",
+   "incident": "I20261130-0025"
+  },
+  {
+   "key": "R430-118|2026-11-30T15:35:47.000+0100|Fahrtbehinderung\nwegen Rettungseinsatz",
+   "name": "R430-118",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz",
+   "end": "2026-11-30T16:35:00.000+0100",
+   "incident": "I20261130-0025"
+  },
+  {
+   "key": "R461-106|2026-11-30T15:41:47.000+0100|Rettungseinsatz\nBetrieb ab Eichenstraße",
+   "name": "R461-106",
+   "title": "Rettungseinsatz\nBetrieb ab Eichenstraße",
+   "end": "2026-11-30T16:40:00.000+0100",
+   "incident": "I20261130-0025"
+  },
+  {
+   "key": "R462-106|2026-11-30T15:41:47.000+0100|Rettungseinsatz\nBetrieb ab Eichenstraße",
+   "name": "R462-106",
+   "title": "Rettungseinsatz\nBetrieb ab Eichenstraße",
+   "end": "2026-11-30T16:40:00.000+0100",
+   "incident": "I20261130-0025"
+  },
+  {
+   "key": "R462-118|2026-11-30T15:41:47.000+0100|Rettungseinsatz\nBetrieb ab Eichenstraße",
+   "name": "R462-118",
+   "title": "Rettungseinsatz\nBetrieb ab Eichenstraße",
+   "end": "2026-11-30T16:41:00.000+0100",
+   "incident": "I20261130-0025"
+  },
+  {
+   "key": "R464-106|2026-11-30T15:41:47.000+0100|Rettungseinsatz\nBetrieb ab Eichenstraße",
+   "name": "R464-106",
+   "title": "Rettungseinsatz\nBetrieb ab Eichenstraße",
+   "end": "2026-11-30T16:40:00.000+0100",
+   "incident": "I20261130-0025"
+  },
+  {
+   "key": "R464-118|2026-11-30T15:41:47.000+0100|Rettungseinsatz\nBetrieb ab Eichenstraße",
+   "name": "R464-118",
+   "title": "Rettungseinsatz\nBetrieb ab Eichenstraße",
+   "end": "2026-11-30T16:41:00.000+0100",
+   "incident": "I20261130-0025"
+  },
+  {
+   "key": "R481-106|2026-11-30T15:35:17.000+0100|Fahrtbehinderung\nwegen Rettungseinsatz",
+   "name": "R481-106",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz",
+   "end": "2026-11-30T16:34:00.000+0100",
+   "incident": "I20261130-0025"
+  },
+  {
+   "key": "R481-118|2026-11-30T15:35:47.000+0100|Fahrtbehinderung\nwegen Rettungseinsatz",
+   "name": "R481-118",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz",
+   "end": "2026-11-30T16:35:00.000+0100",
+   "incident": "I20261130-0025"
+  },
+  {
+   "key": "R482-106|2026-11-30T15:41:47.000+0100|Rettungseinsatz\nBetrieb ab Eichenstraße",
+   "name": "R482-106",
+   "title": "Rettungseinsatz\nBetrieb ab Eichenstraße",
+   "end": "2026-11-30T16:40:00.000+0100",
+   "incident": "I20261130-0025"
+  },
+  {
+   "key": "R482-118|2026-11-30T15:41:47.000+0100|Rettungseinsatz\nBetrieb ab Eichenstraße",
+   "name": "R482-118",
+   "title": "Rettungseinsatz\nBetrieb ab Eichenstraße",
+   "end": "2026-11-30T16:41:00.000+0100",
+   "incident": "I20261130-0025"
+  },
+  {
+   "key": "R483-106|2026-11-30T15:35:17.000+0100|Fahrtbehinderung\nwegen Rettungseinsatz",
+   "name": "R483-106",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz",
+   "end": "2026-11-30T16:34:00.000+0100",
+   "incident": "I20261130-0025"
+  },
+  {
+   "key": "R483-118|2026-11-30T15:35:47.000+0100|Fahrtbehinderung\nwegen Rettungseinsatz",
+   "name": "R483-118",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz",
+   "end": "2026-11-30T16:35:00.000+0100",
+   "incident": "I20261130-0025"
+  },
+  {
+   "key": "R508-118|2026-11-30T15:41:47.000+0100|Rettungseinsatz\nBetrieb ab Eichenstraße",
+   "name": "R508-118",
+   "title": "Rettungseinsatz\nBetrieb ab Eichenstraße",
+   "end": "2026-11-30T16:41:00.000+0100",
+   "incident": "I20261130-0025"
+  }
+ ],
  "owners": {
+  "R1345-144|2026-11-30T15:47:21.000+0100": {
+   "incident": "I20261130-0026",
+   "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz"
+  },
+  "R1371-144|2026-11-30T15:47:21.000+0100": {
+   "incident": "I20261130-0026",
+   "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz"
+  },
+  "R1372-144|2026-11-30T15:47:21.000+0100": {
+   "incident": "I20261130-0026",
+   "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz"
+  },
+  "R1373-144|2026-11-30T15:47:21.000+0100": {
+   "incident": "I20261130-0026",
+   "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz"
+  },
   "R1376-146|2026-11-30T15:28:19.000+0100": {
    "incident": "I20261130-0024",
    "title": "Feuerwehreinsatz\nBetrieb ab Maroltingergasse"
@@ -78,6 +263,118 @@
   "R1394-146|2026-11-30T15:26:48.000+0100": {
    "incident": "I20261130-0024",
    "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz"
+  },
+  "R236-144|2026-11-30T15:47:19.000+0100": {
+   "incident": "I20261130-0026",
+   "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz"
+  },
+  "R237-144|2026-11-30T15:47:19.000+0100": {
+   "incident": "I20261130-0026",
+   "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz"
+  },
+  "R245-144|2026-11-30T15:47:19.000+0100": {
+   "incident": "I20261130-0026",
+   "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz"
+  },
+  "R246-144|2026-11-30T15:47:19.000+0100": {
+   "incident": "I20261130-0026",
+   "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz"
+  },
+  "R396-106|2026-11-30T15:41:47.000+0100": {
+   "incident": "I20261130-0025",
+   "title": "Rettungseinsatz\nBetrieb ab Eichenstraße"
+  },
+  "R396-118|2026-11-30T15:41:47.000+0100": {
+   "incident": "I20261130-0025",
+   "title": "Rettungseinsatz\nBetrieb ab Eichenstraße"
+  },
+  "R397-106|2026-11-30T15:41:47.000+0100": {
+   "incident": "I20261130-0025",
+   "title": "Rettungseinsatz\nBetrieb ab Eichenstraße"
+  },
+  "R397-118|2026-11-30T15:41:47.000+0100": {
+   "incident": "I20261130-0025",
+   "title": "Rettungseinsatz\nBetrieb ab Eichenstraße"
+  },
+  "R398-106|2026-11-30T15:41:47.000+0100": {
+   "incident": "I20261130-0025",
+   "title": "Rettungseinsatz\nBetrieb ab Eichenstraße"
+  },
+  "R398-118|2026-11-30T15:41:47.000+0100": {
+   "incident": "I20261130-0025",
+   "title": "Rettungseinsatz\nBetrieb ab Eichenstraße"
+  },
+  "R428-106|2026-11-30T15:35:17.000+0100": {
+   "incident": "I20261130-0025",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  },
+  "R428-118|2026-11-30T15:35:47.000+0100": {
+   "incident": "I20261130-0025",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  },
+  "R429-106|2026-11-30T15:35:17.000+0100": {
+   "incident": "I20261130-0025",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  },
+  "R429-118|2026-11-30T15:35:47.000+0100": {
+   "incident": "I20261130-0025",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  },
+  "R430-106|2026-11-30T15:35:17.000+0100": {
+   "incident": "I20261130-0025",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  },
+  "R430-118|2026-11-30T15:35:47.000+0100": {
+   "incident": "I20261130-0025",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  },
+  "R461-106|2026-11-30T15:41:47.000+0100": {
+   "incident": "I20261130-0025",
+   "title": "Rettungseinsatz\nBetrieb ab Eichenstraße"
+  },
+  "R462-106|2026-11-30T15:41:47.000+0100": {
+   "incident": "I20261130-0025",
+   "title": "Rettungseinsatz\nBetrieb ab Eichenstraße"
+  },
+  "R462-118|2026-11-30T15:41:47.000+0100": {
+   "incident": "I20261130-0025",
+   "title": "Rettungseinsatz\nBetrieb ab Eichenstraße"
+  },
+  "R464-106|2026-11-30T15:41:47.000+0100": {
+   "incident": "I20261130-0025",
+   "title": "Rettungseinsatz\nBetrieb ab Eichenstraße"
+  },
+  "R464-118|2026-11-30T15:41:47.000+0100": {
+   "incident": "I20261130-0025",
+   "title": "Rettungseinsatz\nBetrieb ab Eichenstraße"
+  },
+  "R481-106|2026-11-30T15:35:17.000+0100": {
+   "incident": "I20261130-0025",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  },
+  "R481-118|2026-11-30T15:35:47.000+0100": {
+   "incident": "I20261130-0025",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  },
+  "R482-106|2026-11-30T15:41:47.000+0100": {
+   "incident": "I20261130-0025",
+   "title": "Rettungseinsatz\nBetrieb ab Eichenstraße"
+  },
+  "R482-118|2026-11-30T15:41:47.000+0100": {
+   "incident": "I20261130-0025",
+   "title": "Rettungseinsatz\nBetrieb ab Eichenstraße"
+  },
+  "R483-106|2026-11-30T15:35:17.000+0100": {
+   "incident": "I20261130-0025",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  },
+  "R483-118|2026-11-30T15:35:47.000+0100": {
+   "incident": "I20261130-0025",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  },
+  "R508-118|2026-11-30T15:41:47.000+0100": {
+   "incident": "I20261130-0025",
+   "title": "Rettungseinsatz\nBetrieb ab Eichenstraße"
   },
   "R564-146|2026-11-30T15:10:14.000+0100": {
    "incident": "I20261130-0024",

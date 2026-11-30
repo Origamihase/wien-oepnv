@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261130-0023-F01, I20261130-0024, I20261130-0019, I20261130-0020, I20261020-0029, I20260909-0007, I20260925-0011"
+    "trafficInfoNameList": "I20261130-0023-F01, I20261130-0027, I20261130-0024, I20261130-0025-F01, I20261130-0025-F02, I20261130-0025, I20261130-0019, I20261130-0026, I20261020-0029, I20260909-0007, I20260925-0011"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R1882-101, R2373-125, R2373-127, R2373-126, R2379-627, R2380-627, R2345-127, R1876-101, R1875-101, R1884-101, R1883-101, R1880-101, R1881-101, R2378-627, R2343-125, R2343-626, R2359-125, R2370-125, R2371-125, R2372-125, R2558-125, R401-101, R318-437, R293-474, R3886-480, R1974-466, R1199-205, R500-101, R564-146, R1384-146, R1385-146, R1386-146, R565-146, R585-146, R586-146, R1394-146, R1388-146, R1389-146, R1390-146, R1391-146, R1392-146, R1387-146, R1393-146, R1382-146, R1380-146, R1381-146, R1379-146, R1378-146, R1377-146, R1376-146, R1383-146, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R2373-126, R2373-127, R2373-125, R2372-125, R2371-125, R2370-125, R1876-101, R1875-101, R2378-627, R2343-125, R2343-626, R2359-125, R1884-101, R1883-101, R1882-101, R1881-101, R1880-101, R2345-127, R2380-627, R2379-627, R2558-125, R293-474, R318-437, R401-101, R3886-480, R1974-466, R1199-205, R500-101, R564-146, R1384-146, R1385-146, R1386-146, R565-146, R585-146, R586-146, R1394-146, R1392-146, R1391-146, R1390-146, R1389-146, R1388-146, R1387-146, R1393-146, R1382-146, R1376-146, R1377-146, R1378-146, R1379-146, R1380-146, R1381-146, R1383-146, R428-106, R481-106, R429-106, R430-106, R483-106, R430-118, R483-118, R428-118, R429-118, R481-118, R398-106, R482-106, R462-106, R464-106, R461-106, R397-106, R396-106, R464-118, R482-118, R396-118, R397-118, R398-118, R462-118, R508-118, R245-144, R246-144, R236-144, R237-144, R1345-144, R1372-144, R1373-144, R1371-144, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -216,54 +216,6 @@
     "title": "U4: Schadhaftes Fahrzeug"
    },
    {
-    "alertCause": "emergency medical services",
-    "alertCauseId": 14,
-    "attributes": {
-     "relatedLineTypes": {
-      "U1": "ptMetro"
-     }
-    },
-    "description": "Linie U1: Unregelmäßige Intervalle in Richtung Leopoldau S U. Line U1: Delays towards Leopoldau S U. Grund: Rettungseinsatz.",
-    "descriptionHTML": "<p>Linie U1:<br>Unregelmäßige Intervalle in Richtung Leopoldau S U.<br>Line U1:<br>Delays towards Leopoldau S U. <br><br>Grund: Rettungseinsatz.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie U1:<br>Unregelmäßige Intervalle in Richtung Leopoldau S U.<br>Line U1:<br>Delays towards Leopoldau S U. <br><br>Grund: Rettungseinsatz.</p>",
-       "descriptionPlain": "Linie U1: Unregelmäßige Intervalle in Richtung Leopoldau S U. Line U1: Delays towards Leopoldau S U. Grund: Rettungseinsatz.",
-       "title": "U1: Rettungseinsatz"
-      }
-     }
-    ],
-    "name": "I20261130-0020",
-    "owner": "WL",
-    "parentName": "I20261130-0020",
-    "priority": "1",
-    "reasonId": 9,
-    "reasonName": "Rettungseinsatz",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "U1"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 301,
-      "lineName": "U1",
-      "vehicleType": "ptMetro"
-     }
-    ],
-    "relatedStops": [
-     4109
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-11-30T13:48:00.000+0100",
-     "lastUpdate": "2026-11-30T13:48:00.000+0100",
-     "resume": "2026-11-30T13:46:00.000+0100",
-     "start": "2026-11-30T13:46:00.000+0100"
-    },
-    "title": "U1: Rettungseinsatz"
-   },
-   {
     "alertCause": "miscellaneous",
     "alertCauseId": 137,
     "attributes": {
@@ -317,13 +269,13 @@
       "46": "ptTram"
      }
     },
-    "description": "Linie 46: Umleitung in beiden Richtungen zwischen Parlament, U Volkstheater und Maroltingergasse über die Strecke der Linien 2 und 44. Voraussichtliche Dauer: 15:45 Uhr. Grund: Feuerwehreinsatz im Bereich Thaliastraße 124.",
-    "descriptionHTML": "<p>Linie 46:<br>Umleitung in beiden Richtungen <br>zwischen Parlament, U Volkstheater und Maroltingergasse <br>über die Strecke der Linien 2 und 44.</p><p>Voraussichtliche Dauer: 15:45 Uhr.</p><p>Grund: Feuerwehreinsatz im Bereich Thaliastraße 124.</p>",
+    "description": "Linie 46: Umleitung in beiden Richtungen zwischen Parlament, U Volkstheater und Maroltingergasse über die Strecke der Linien 2 und 44. Voraussichtliche Dauer: 18:00 Uhr. Grund: Feuerwehreinsatz im Bereich Thaliastraße 124.",
+    "descriptionHTML": "<p>Linie 46:<br>Umleitung in beiden Richtungen <br>zwischen Parlament, U Volkstheater und Maroltingergasse <br>über die Strecke der Linien 2 und 44.</p><p>Voraussichtliche Dauer: 18:00 Uhr.</p><p>Grund: Feuerwehreinsatz im Bereich Thaliastraße 124.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p>Linie 46:<br>Umleitung in beiden Richtungen <br>zwischen Parlament, U Volkstheater und Maroltingergasse <br>über die Strecke der Linien 2 und 44.</p><p>Voraussichtliche Dauer: 15:45 Uhr.</p><p>Grund: Feuerwehreinsatz im Bereich Thaliastraße 124.</p>",
-       "descriptionPlain": "Linie 46: Umleitung in beiden Richtungen zwischen Parlament, U Volkstheater und Maroltingergasse über die Strecke der Linien 2 und 44. Voraussichtliche Dauer: 15:45 Uhr. Grund: Feuerwehreinsatz im Bereich Thaliastraße 124.",
+       "descriptionHtml": "<p>Linie 46:<br>Umleitung in beiden Richtungen <br>zwischen Parlament, U Volkstheater und Maroltingergasse <br>über die Strecke der Linien 2 und 44.</p><p>Voraussichtliche Dauer: 18:00 Uhr.</p><p>Grund: Feuerwehreinsatz im Bereich Thaliastraße 124.</p>",
+       "descriptionPlain": "Linie 46: Umleitung in beiden Richtungen zwischen Parlament, U Volkstheater und Maroltingergasse über die Strecke der Linien 2 und 44. Voraussichtliche Dauer: 18:00 Uhr. Grund: Feuerwehreinsatz im Bereich Thaliastraße 124.",
        "title": "46: Feuerwehreinsatz"
       }
      }
@@ -349,10 +301,248 @@
     "status": "active",
     "time": {
      "created": "2026-11-30T15:09:00.000+0100",
-     "lastUpdate": "2026-11-30T15:12:00.000+0100",
+     "lastUpdate": "2026-11-30T15:39:00.000+0100",
      "start": "2026-11-30T15:07:00.000+0100"
     },
     "title": "46: Feuerwehreinsatz"
+   },
+   {
+    "alertCause": "emergency medical services",
+    "alertCauseId": 14,
+    "attributes": {
+     "relatedLineTypes": {
+      "18": "ptTram",
+      "6": "ptTram"
+     }
+    },
+    "description": "Linie 6: Betrieb nur zwischen Geiereckstraße und Eichenstraße. Weiterfahrt bis Bahnhof Meidling S U, Dörfelstraße. Linie 18: Betrieb nur zwischen Stadion U und Eichenstraße. Weiterfahrt bis Bahnhof Meidling S U, Dörfelstraße. Voraussichtliche Dauer: 16:15 Uhr. Grund: Rettungseinsatz im Bereich Gumpendorfer Straße.",
+    "descriptionHTML": "<p><strong>Linie 6:</strong><br>Betrieb nur zwischen Geiereckstraße und Eichenstraße.<br>Weiterfahrt bis Bahnhof Meidling S U, Dörfelstraße.<br><strong>Linie 18:</strong><br>Betrieb nur zwischen Stadion U und Eichenstraße.<br>Weiterfahrt bis Bahnhof Meidling S U, Dörfelstraße.</p><p>Voraussichtliche Dauer: 16:15 Uhr.</p><p>Grund: Rettungseinsatz im Bereich Gumpendorfer Straße.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p><strong>Linie 6:</strong><br>Betrieb nur zwischen Geiereckstraße und Eichenstraße.<br>Weiterfahrt bis Bahnhof Meidling S U, Dörfelstraße.<br><strong>Linie 18:</strong><br>Betrieb nur zwischen Stadion U und Eichenstraße.<br>Weiterfahrt bis Bahnhof Meidling S U, Dörfelstraße.</p><p>Voraussichtliche Dauer: 16:15 Uhr.</p><p>Grund: Rettungseinsatz im Bereich Gumpendorfer Straße.</p>",
+       "descriptionPlain": "Linie 6: Betrieb nur zwischen Geiereckstraße und Eichenstraße. Weiterfahrt bis Bahnhof Meidling S U, Dörfelstraße. Linie 18: Betrieb nur zwischen Stadion U und Eichenstraße. Weiterfahrt bis Bahnhof Meidling S U, Dörfelstraße. Voraussichtliche Dauer: 16:15 Uhr. Grund: Rettungseinsatz im Bereich Gumpendorfer Straße.",
+       "title": "6, 18: Rettungseinsatz"
+      }
+     }
+    ],
+    "location": "Gumpendorfer Straße",
+    "name": "I20261130-0025",
+    "owner": "WL",
+    "parentName": "I20261130-0025",
+    "priority": "1",
+    "reasonId": 9,
+    "reasonName": "Rettungseinsatz",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "6",
+     "18"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 106,
+      "lineName": "6",
+      "vehicleType": "ptTram"
+     },
+     {
+      "lineId": 118,
+      "lineName": "18",
+      "vehicleType": "ptTram"
+     }
+    ],
+    "status": "resolved",
+    "time": {
+     "created": "2026-11-30T15:35:00.000+0100",
+     "end": "2026-11-30T15:58:00.000+0100",
+     "lastUpdate": "2026-11-30T15:58:00.000+0100",
+     "resume": "2026-11-30T15:58:00.000+0100",
+     "start": "2026-11-30T15:32:00.000+0100"
+    },
+    "title": "6, 18: Rettungseinsatz"
+   },
+   {
+    "alertCause": "emergency medical services",
+    "alertCauseId": 14,
+    "attributes": {
+     "relatedLineTypes": {
+      "6": "ptTram"
+     }
+    },
+    "description": "Linie 6: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 6: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 6: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 6: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "6: Rettungseinsatz"
+      }
+     }
+    ],
+    "location": "Gumpendorfer Straße",
+    "name": "I20261130-0025-F01",
+    "owner": "WL",
+    "parentName": "I20261130-0025",
+    "priority": "1",
+    "reasonId": 9,
+    "reasonName": "Rettungseinsatz",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "6"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 106,
+      "lineName": "6",
+      "vehicleType": "ptTram"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-11-30T15:58:00.000+0100",
+     "lastUpdate": "2026-11-30T15:58:00.000+0100",
+     "resume": "2026-11-30T15:58:00.000+0100",
+     "start": "2026-11-30T15:32:00.000+0100"
+    },
+    "title": "6: Rettungseinsatz"
+   },
+   {
+    "alertCause": "emergency medical services",
+    "alertCauseId": 14,
+    "attributes": {
+     "relatedLineTypes": {
+      "18": "ptTram"
+     }
+    },
+    "description": "Linie 18: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 18: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 18: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 18: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "18: Rettungseinsatz"
+      }
+     }
+    ],
+    "location": "Gumpendorfer Straße",
+    "name": "I20261130-0025-F02",
+    "owner": "WL",
+    "parentName": "I20261130-0025",
+    "priority": "1",
+    "reasonId": 9,
+    "reasonName": "Rettungseinsatz",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "18"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 118,
+      "lineName": "18",
+      "vehicleType": "ptTram"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-11-30T15:58:00.000+0100",
+     "lastUpdate": "2026-11-30T15:58:00.000+0100",
+     "resume": "2026-11-30T15:58:00.000+0100",
+     "start": "2026-11-30T15:32:00.000+0100"
+    },
+    "title": "18: Rettungseinsatz"
+   },
+   {
+    "alertCause": "fire",
+    "alertCauseId": 5,
+    "attributes": {
+     "relatedLineTypes": {
+      "44": "ptTram"
+     }
+    },
+    "description": "Linie 44: Unregelmäßige Intervalle in beiden Richtungen. Line 44: Delays in both directions. Grund: Feuerwehreinsatz.",
+    "descriptionHTML": "<p>Linie 44:<br>Unregelmäßige Intervalle in beiden Richtungen.<br>Line 44:<br>Delays in both directions. <br><br>Grund: Feuerwehreinsatz.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 44:<br>Unregelmäßige Intervalle in beiden Richtungen.<br>Line 44:<br>Delays in both directions. <br><br>Grund: Feuerwehreinsatz.</p>",
+       "descriptionPlain": "Linie 44: Unregelmäßige Intervalle in beiden Richtungen. Line 44: Delays in both directions. Grund: Feuerwehreinsatz.",
+       "title": "44: Feuerwehreinsatz"
+      }
+     }
+    ],
+    "name": "I20261130-0026",
+    "owner": "WL",
+    "parentName": "I20261130-0026",
+    "priority": "1",
+    "reasonId": 11,
+    "reasonName": "Feuerwehreinsatz",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "44"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 144,
+      "lineName": "44",
+      "vehicleType": "ptTram"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-11-30T15:46:00.000+0100",
+     "lastUpdate": "2026-11-30T15:46:00.000+0100",
+     "resume": "2026-11-30T15:46:00.000+0100",
+     "start": "2026-11-30T15:46:00.000+0100"
+    },
+    "title": "44: Feuerwehreinsatz"
+   },
+   {
+    "alertCause": "defective vehicle",
+    "alertCauseId": 53,
+    "attributes": {
+     "relatedLineTypes": {
+      "U1": "ptMetro"
+     }
+    },
+    "description": "Linie U1: Fahrtbehinderung in Richtung Leopoldau S U. Line U1: Disruption towards Leopoldau S U. Voraussichtliche Dauer: 16:10 Uhr. Grund: Schadhaftes Fahrzeug im Haltestellenbereich Stephansplatz.",
+    "descriptionHTML": "<p>Linie U1:<br>Fahrtbehinderung in Richtung Leopoldau S U.<br>Line U1:<br>Disruption towards Leopoldau S U.</p><p>Voraussichtliche Dauer: 16:10 Uhr.</p><p>Grund: Schadhaftes Fahrzeug im Haltestellenbereich Stephansplatz.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie U1:<br>Fahrtbehinderung in Richtung Leopoldau S U.<br>Line U1:<br>Disruption towards Leopoldau S U.</p><p>Voraussichtliche Dauer: 16:10 Uhr.</p><p>Grund: Schadhaftes Fahrzeug im Haltestellenbereich Stephansplatz.</p>",
+       "descriptionPlain": "Linie U1: Fahrtbehinderung in Richtung Leopoldau S U. Line U1: Disruption towards Leopoldau S U. Voraussichtliche Dauer: 16:10 Uhr. Grund: Schadhaftes Fahrzeug im Haltestellenbereich Stephansplatz.",
+       "title": "U1: Schadhaftes Fahrzeug"
+      }
+     }
+    ],
+    "name": "I20261130-0027",
+    "owner": "WL",
+    "parentName": "I20261130-0027",
+    "priority": "1",
+    "reasonId": 20,
+    "reasonName": "Schadhaftes Fahrzeug",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "U1"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 301,
+      "lineName": "U1",
+      "vehicleType": "ptMetro"
+     }
+    ],
+    "relatedStops": [
+     4111
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-11-30T15:58:00.000+0100",
+     "lastUpdate": "2026-11-30T15:58:00.000+0100",
+     "start": "2026-11-30T15:57:00.000+0100"
+    },
+    "title": "U1: Schadhaftes Fahrzeug"
    },
    {
     "alertCause": "undefined alert cause",
@@ -380,6 +570,98 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Feuerwehreinsatz",
+    "name": "R1345-144",
+    "owner": "WL",
+    "parentName": "R1345-144",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "44"
+    ],
+    "relatedStops": [
+     1345
+    ],
+    "time": {
+     "end": "2026-11-30T16:46:00.000+0100",
+     "start": "2026-11-30T15:47:21.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Feuerwehreinsatz",
+    "name": "R1371-144",
+    "owner": "WL",
+    "parentName": "R1371-144",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "44"
+    ],
+    "relatedStops": [
+     1371
+    ],
+    "time": {
+     "end": "2026-11-30T16:46:00.000+0100",
+     "start": "2026-11-30T15:47:21.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Feuerwehreinsatz",
+    "name": "R1372-144",
+    "owner": "WL",
+    "parentName": "R1372-144",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "44"
+    ],
+    "relatedStops": [
+     1372
+    ],
+    "time": {
+     "end": "2026-11-30T16:46:00.000+0100",
+     "start": "2026-11-30T15:47:21.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Feuerwehreinsatz",
+    "name": "R1373-144",
+    "owner": "WL",
+    "parentName": "R1373-144",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "44"
+    ],
+    "relatedStops": [
+     1373
+    ],
+    "time": {
+     "end": "2026-11-30T16:46:00.000+0100",
+     "start": "2026-11-30T15:47:21.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
     "description": "Feuerwehreinsatz\nBetrieb ab Maroltingergasse",
     "name": "R1376-146",
     "owner": "WL",
@@ -395,7 +677,7 @@
      1376
     ],
     "time": {
-     "end": "2026-11-30T16:27:00.000+0100",
+     "end": "2026-11-30T18:00:00.000+0100",
      "start": "2026-11-30T15:28:19.000+0100"
     },
     "title": "Feuerwehreinsatz\nBetrieb ab Maroltingergasse"
@@ -418,7 +700,7 @@
      1377
     ],
     "time": {
-     "end": "2026-11-30T16:27:00.000+0100",
+     "end": "2026-11-30T18:00:00.000+0100",
      "start": "2026-11-30T15:28:19.000+0100"
     },
     "title": "Feuerwehreinsatz\nBetrieb ab Maroltingergasse"
@@ -441,7 +723,7 @@
      1378
     ],
     "time": {
-     "end": "2026-11-30T16:27:00.000+0100",
+     "end": "2026-11-30T18:00:00.000+0100",
      "start": "2026-11-30T15:28:19.000+0100"
     },
     "title": "Feuerwehreinsatz\nBetrieb ab Maroltingergasse"
@@ -464,7 +746,7 @@
      1379
     ],
     "time": {
-     "end": "2026-11-30T16:27:00.000+0100",
+     "end": "2026-11-30T18:00:00.000+0100",
      "start": "2026-11-30T15:28:19.000+0100"
     },
     "title": "Feuerwehreinsatz\nBetrieb ab Maroltingergasse"
@@ -487,7 +769,7 @@
      1380
     ],
     "time": {
-     "end": "2026-11-30T16:27:00.000+0100",
+     "end": "2026-11-30T18:00:00.000+0100",
      "start": "2026-11-30T15:28:19.000+0100"
     },
     "title": "Feuerwehreinsatz\nBetrieb ab Maroltingergasse"
@@ -510,7 +792,7 @@
      1381
     ],
     "time": {
-     "end": "2026-11-30T16:27:00.000+0100",
+     "end": "2026-11-30T18:00:00.000+0100",
      "start": "2026-11-30T15:28:19.000+0100"
     },
     "title": "Feuerwehreinsatz\nBetrieb ab Maroltingergasse"
@@ -533,7 +815,7 @@
      1382
     ],
     "time": {
-     "end": "2026-11-30T16:27:00.000+0100",
+     "end": "2026-11-30T18:00:00.000+0100",
      "start": "2026-11-30T15:28:19.000+0100"
     },
     "title": "Feuerwehreinsatz\nBetrieb ab Maroltingergasse"
@@ -556,7 +838,7 @@
      1383
     ],
     "time": {
-     "end": "2026-11-30T16:27:00.000+0100",
+     "end": "2026-11-30T18:00:00.000+0100",
      "start": "2026-11-30T15:28:19.000+0100"
     },
     "title": "Feuerwehreinsatz\nBetrieb ab Maroltingergasse"
@@ -579,7 +861,7 @@
      1384
     ],
     "time": {
-     "end": "2026-11-30T16:27:00.000+0100",
+     "end": "2026-11-30T18:00:00.000+0100",
      "start": "2026-11-30T15:10:17.000+0100"
     },
     "title": "Feuerwehreinsatz\nBetrieb ab Maroltingergasse"
@@ -602,7 +884,7 @@
      1385
     ],
     "time": {
-     "end": "2026-11-30T16:28:00.000+0100",
+     "end": "2026-11-30T18:00:00.000+0100",
      "start": "2026-11-30T15:10:17.000+0100"
     },
     "title": "Feuerwehreinsatz\nZüge halten bei Linie 44"
@@ -648,7 +930,7 @@
      1387
     ],
     "time": {
-     "end": "2026-11-30T16:26:00.000+0100",
+     "end": "2026-11-30T18:00:00.000+0100",
      "start": "2026-11-30T15:26:49.000+0100"
     },
     "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz"
@@ -671,7 +953,7 @@
      1388
     ],
     "time": {
-     "end": "2026-11-30T16:26:00.000+0100",
+     "end": "2026-11-30T18:00:00.000+0100",
      "start": "2026-11-30T15:26:49.000+0100"
     },
     "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz"
@@ -694,7 +976,7 @@
      1389
     ],
     "time": {
-     "end": "2026-11-30T16:26:00.000+0100",
+     "end": "2026-11-30T18:00:00.000+0100",
      "start": "2026-11-30T15:26:49.000+0100"
     },
     "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz"
@@ -717,7 +999,7 @@
      1390
     ],
     "time": {
-     "end": "2026-11-30T16:26:00.000+0100",
+     "end": "2026-11-30T18:00:00.000+0100",
      "start": "2026-11-30T15:26:49.000+0100"
     },
     "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz"
@@ -740,7 +1022,7 @@
      1391
     ],
     "time": {
-     "end": "2026-11-30T16:26:00.000+0100",
+     "end": "2026-11-30T18:00:00.000+0100",
      "start": "2026-11-30T15:26:49.000+0100"
     },
     "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz"
@@ -763,7 +1045,7 @@
      1392
     ],
     "time": {
-     "end": "2026-11-30T16:26:00.000+0100",
+     "end": "2026-11-30T18:00:00.000+0100",
      "start": "2026-11-30T15:26:49.000+0100"
     },
     "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz"
@@ -786,7 +1068,7 @@
      1393
     ],
     "time": {
-     "end": "2026-11-30T16:26:00.000+0100",
+     "end": "2026-11-30T18:00:00.000+0100",
      "start": "2026-11-30T15:26:49.000+0100"
     },
     "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz"
@@ -809,7 +1091,7 @@
      1394
     ],
     "time": {
-     "end": "2026-11-30T16:26:00.000+0100",
+     "end": "2026-11-30T18:00:00.000+0100",
      "start": "2026-11-30T15:26:48.000+0100"
     },
     "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz"
@@ -1093,6 +1375,52 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Feuerwehreinsatz",
+    "name": "R236-144",
+    "owner": "WL",
+    "parentName": "R236-144",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "44"
+    ],
+    "relatedStops": [
+     236
+    ],
+    "time": {
+     "end": "2026-11-30T16:46:00.000+0100",
+     "start": "2026-11-30T15:47:19.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Feuerwehreinsatz",
+    "name": "R237-144",
+    "owner": "WL",
+    "parentName": "R237-144",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "44"
+    ],
+    "relatedStops": [
+     237
+    ],
+    "time": {
+     "end": "2026-11-30T16:46:00.000+0100",
+     "start": "2026-11-30T15:47:19.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
     "description": "Linien 25 und 26\nBetrieb ab Josef-Baumann-Gasse",
     "name": "R2370-125",
     "owner": "WL",
@@ -1300,6 +1628,52 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Feuerwehreinsatz",
+    "name": "R245-144",
+    "owner": "WL",
+    "parentName": "R245-144",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "44"
+    ],
+    "relatedStops": [
+     245
+    ],
+    "time": {
+     "end": "2026-11-30T16:46:00.000+0100",
+     "start": "2026-11-30T15:47:19.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Feuerwehreinsatz",
+    "name": "R246-144",
+    "owner": "WL",
+    "parentName": "R246-144",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "44"
+    ],
+    "relatedStops": [
+     246
+    ],
+    "time": {
+     "end": "2026-11-30T16:46:00.000+0100",
+     "start": "2026-11-30T15:47:19.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
     "description": "Gleisbauarbeiten\nLinie 26E hält Donaufelder Straße 148",
     "name": "R2558-125",
     "owner": "WL",
@@ -1392,6 +1766,144 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
+    "description": "Rettungseinsatz\nBetrieb ab Eichenstraße",
+    "name": "R396-106",
+    "owner": "WL",
+    "parentName": "R396-106",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "6"
+    ],
+    "relatedStops": [
+     396
+    ],
+    "time": {
+     "end": "2026-11-30T16:40:00.000+0100",
+     "start": "2026-11-30T15:41:47.000+0100"
+    },
+    "title": "Rettungseinsatz\nBetrieb ab Eichenstraße"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Rettungseinsatz\nBetrieb ab Eichenstraße",
+    "name": "R396-118",
+    "owner": "WL",
+    "parentName": "R396-118",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "18"
+    ],
+    "relatedStops": [
+     396
+    ],
+    "time": {
+     "end": "2026-11-30T16:41:00.000+0100",
+     "start": "2026-11-30T15:41:47.000+0100"
+    },
+    "title": "Rettungseinsatz\nBetrieb ab Eichenstraße"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Rettungseinsatz\nBetrieb ab Eichenstraße",
+    "name": "R397-106",
+    "owner": "WL",
+    "parentName": "R397-106",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "6"
+    ],
+    "relatedStops": [
+     397
+    ],
+    "time": {
+     "end": "2026-11-30T16:40:00.000+0100",
+     "start": "2026-11-30T15:41:47.000+0100"
+    },
+    "title": "Rettungseinsatz\nBetrieb ab Eichenstraße"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Rettungseinsatz\nBetrieb ab Eichenstraße",
+    "name": "R397-118",
+    "owner": "WL",
+    "parentName": "R397-118",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "18"
+    ],
+    "relatedStops": [
+     397
+    ],
+    "time": {
+     "end": "2026-11-30T16:41:00.000+0100",
+     "start": "2026-11-30T15:41:47.000+0100"
+    },
+    "title": "Rettungseinsatz\nBetrieb ab Eichenstraße"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Rettungseinsatz\nBetrieb ab Eichenstraße",
+    "name": "R398-106",
+    "owner": "WL",
+    "parentName": "R398-106",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "6"
+    ],
+    "relatedStops": [
+     398
+    ],
+    "time": {
+     "end": "2026-11-30T16:40:00.000+0100",
+     "start": "2026-11-30T15:41:47.000+0100"
+    },
+    "title": "Rettungseinsatz\nBetrieb ab Eichenstraße"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Rettungseinsatz\nBetrieb ab Eichenstraße",
+    "name": "R398-118",
+    "owner": "WL",
+    "parentName": "R398-118",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "18"
+    ],
+    "relatedStops": [
+     398
+    ],
+    "time": {
+     "end": "2026-11-30T16:41:00.000+0100",
+     "start": "2026-11-30T15:41:47.000+0100"
+    },
+    "title": "Rettungseinsatz\nBetrieb ab Eichenstraße"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
     "description": "Gleisbauarbeiten\nUmleitung zum Reumannplatz >",
     "name": "R401-101",
     "owner": "WL",
@@ -1411,6 +1923,397 @@
      "start": "2026-11-30T00:00:28.000+0100"
     },
     "title": "Gleisbauarbeiten\nUmleitung zum Reumannplatz >"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
+    "name": "R428-106",
+    "owner": "WL",
+    "parentName": "R428-106",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "6"
+    ],
+    "relatedStops": [
+     428
+    ],
+    "time": {
+     "end": "2026-11-30T16:34:00.000+0100",
+     "start": "2026-11-30T15:35:17.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
+    "name": "R428-118",
+    "owner": "WL",
+    "parentName": "R428-118",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "18"
+    ],
+    "relatedStops": [
+     428
+    ],
+    "time": {
+     "end": "2026-11-30T16:35:00.000+0100",
+     "start": "2026-11-30T15:35:47.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
+    "name": "R429-106",
+    "owner": "WL",
+    "parentName": "R429-106",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "6"
+    ],
+    "relatedStops": [
+     429
+    ],
+    "time": {
+     "end": "2026-11-30T16:34:00.000+0100",
+     "start": "2026-11-30T15:35:17.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
+    "name": "R429-118",
+    "owner": "WL",
+    "parentName": "R429-118",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "18"
+    ],
+    "relatedStops": [
+     429
+    ],
+    "time": {
+     "end": "2026-11-30T16:35:00.000+0100",
+     "start": "2026-11-30T15:35:47.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
+    "name": "R430-106",
+    "owner": "WL",
+    "parentName": "R430-106",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "6"
+    ],
+    "relatedStops": [
+     430
+    ],
+    "time": {
+     "end": "2026-11-30T16:34:00.000+0100",
+     "start": "2026-11-30T15:35:17.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
+    "name": "R430-118",
+    "owner": "WL",
+    "parentName": "R430-118",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "18"
+    ],
+    "relatedStops": [
+     430
+    ],
+    "time": {
+     "end": "2026-11-30T16:35:00.000+0100",
+     "start": "2026-11-30T15:35:47.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Rettungseinsatz\nBetrieb ab Eichenstraße",
+    "name": "R461-106",
+    "owner": "WL",
+    "parentName": "R461-106",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "6"
+    ],
+    "relatedStops": [
+     461
+    ],
+    "time": {
+     "end": "2026-11-30T16:40:00.000+0100",
+     "start": "2026-11-30T15:41:47.000+0100"
+    },
+    "title": "Rettungseinsatz\nBetrieb ab Eichenstraße"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Rettungseinsatz\nBetrieb ab Eichenstraße",
+    "name": "R462-106",
+    "owner": "WL",
+    "parentName": "R462-106",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "6"
+    ],
+    "relatedStops": [
+     462
+    ],
+    "time": {
+     "end": "2026-11-30T16:40:00.000+0100",
+     "start": "2026-11-30T15:41:47.000+0100"
+    },
+    "title": "Rettungseinsatz\nBetrieb ab Eichenstraße"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Rettungseinsatz\nBetrieb ab Eichenstraße",
+    "name": "R462-118",
+    "owner": "WL",
+    "parentName": "R462-118",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "18"
+    ],
+    "relatedStops": [
+     462
+    ],
+    "time": {
+     "end": "2026-11-30T16:41:00.000+0100",
+     "start": "2026-11-30T15:41:47.000+0100"
+    },
+    "title": "Rettungseinsatz\nBetrieb ab Eichenstraße"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Rettungseinsatz\nBetrieb ab Eichenstraße",
+    "name": "R464-106",
+    "owner": "WL",
+    "parentName": "R464-106",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "6"
+    ],
+    "relatedStops": [
+     464
+    ],
+    "time": {
+     "end": "2026-11-30T16:40:00.000+0100",
+     "start": "2026-11-30T15:41:47.000+0100"
+    },
+    "title": "Rettungseinsatz\nBetrieb ab Eichenstraße"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Rettungseinsatz\nBetrieb ab Eichenstraße",
+    "name": "R464-118",
+    "owner": "WL",
+    "parentName": "R464-118",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "18"
+    ],
+    "relatedStops": [
+     464
+    ],
+    "time": {
+     "end": "2026-11-30T16:41:00.000+0100",
+     "start": "2026-11-30T15:41:47.000+0100"
+    },
+    "title": "Rettungseinsatz\nBetrieb ab Eichenstraße"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
+    "name": "R481-106",
+    "owner": "WL",
+    "parentName": "R481-106",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "6"
+    ],
+    "relatedStops": [
+     481
+    ],
+    "time": {
+     "end": "2026-11-30T16:34:00.000+0100",
+     "start": "2026-11-30T15:35:17.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
+    "name": "R481-118",
+    "owner": "WL",
+    "parentName": "R481-118",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "18"
+    ],
+    "relatedStops": [
+     481
+    ],
+    "time": {
+     "end": "2026-11-30T16:35:00.000+0100",
+     "start": "2026-11-30T15:35:47.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Rettungseinsatz\nBetrieb ab Eichenstraße",
+    "name": "R482-106",
+    "owner": "WL",
+    "parentName": "R482-106",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "6"
+    ],
+    "relatedStops": [
+     482
+    ],
+    "time": {
+     "end": "2026-11-30T16:40:00.000+0100",
+     "start": "2026-11-30T15:41:47.000+0100"
+    },
+    "title": "Rettungseinsatz\nBetrieb ab Eichenstraße"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Rettungseinsatz\nBetrieb ab Eichenstraße",
+    "name": "R482-118",
+    "owner": "WL",
+    "parentName": "R482-118",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "18"
+    ],
+    "relatedStops": [
+     482
+    ],
+    "time": {
+     "end": "2026-11-30T16:41:00.000+0100",
+     "start": "2026-11-30T15:41:47.000+0100"
+    },
+    "title": "Rettungseinsatz\nBetrieb ab Eichenstraße"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
+    "name": "R483-106",
+    "owner": "WL",
+    "parentName": "R483-106",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "6"
+    ],
+    "relatedStops": [
+     483
+    ],
+    "time": {
+     "end": "2026-11-30T16:34:00.000+0100",
+     "start": "2026-11-30T15:35:17.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
+    "name": "R483-118",
+    "owner": "WL",
+    "parentName": "R483-118",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "18"
+    ],
+    "relatedStops": [
+     483
+    ],
+    "time": {
+     "end": "2026-11-30T16:35:00.000+0100",
+     "start": "2026-11-30T15:35:47.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
    },
    {
     "alertCause": "undefined alert cause",
@@ -1438,6 +2341,29 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
+    "description": "Rettungseinsatz\nBetrieb ab Eichenstraße",
+    "name": "R508-118",
+    "owner": "WL",
+    "parentName": "R508-118",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "18"
+    ],
+    "relatedStops": [
+     508
+    ],
+    "time": {
+     "end": "2026-11-30T16:41:00.000+0100",
+     "start": "2026-11-30T15:41:47.000+0100"
+    },
+    "title": "Rettungseinsatz\nBetrieb ab Eichenstraße"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
     "description": "Fahrtbehinderung\nwegen Feuerwehreinsatz",
     "name": "R564-146",
     "owner": "WL",
@@ -1453,7 +2379,7 @@
      564
     ],
     "time": {
-     "end": "2026-11-30T16:09:00.000+0100",
+     "end": "2026-11-30T18:00:00.000+0100",
      "start": "2026-11-30T15:10:14.000+0100"
     },
     "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz"
