@@ -3,6 +3,26 @@
  "description": "Display-board tickers (stoerungkurz) of Wiener-Linien incidents WL marked resolved. src/providers/wl_resolved.py drops them while WL still sends them; key = name|start|title. owners: name|start of each ticker -> the incident its start dates, the ticker's title then and, for a ticker rewritten for a newer incident, that incident's begin (rewritten_starts).",
  "tickers": [],
  "owners": {
+  "R1006-125|2026-11-30T20:19:18.000+0100": {
+   "incident": "I20261130-0038",
+   "title": "Schadhafter Zug\nBetrieb ab Stadlau"
+  },
+  "R1007-125|2026-11-30T20:19:18.000+0100": {
+   "incident": "I20261130-0038",
+   "title": "Schadhafter Zug\nBetrieb ab Stadlau"
+  },
+  "R1008-125|2026-11-30T20:19:18.000+0100": {
+   "incident": "I20261130-0038",
+   "title": "Schadhafter Zug\nBetrieb ab Stadlau"
+  },
+  "R1010-125|2026-11-30T20:30:19.000+0100": {
+   "incident": "I20261130-0038",
+   "title": "Schadhafter Zug\nBetrieb ab Stadlau"
+  },
+  "R1011-125|2026-11-30T20:19:18.000+0100": {
+   "incident": "I20261130-0038",
+   "title": "Fahrtbehinderung\nSchadhafter Zug"
+  },
   "R165-101|2026-11-30T18:50:08.000+0100": {
    "incident": "I20261130-0035",
    "title": "Fahrtbehinderung\nStromstörung"
@@ -10,6 +30,10 @@
   "R172-101|2026-11-30T18:52:09.000+0100": {
    "incident": "I20261130-0035",
    "title": "Stromstörung\nBetrieb ab Radetzkyplatz"
+  },
+  "R880-125|2026-11-30T20:19:18.000+0100": {
+   "incident": "I20261130-0038",
+   "title": "Schadhafter Zug\nBetrieb ab Stadlau"
   }
  }
 }
