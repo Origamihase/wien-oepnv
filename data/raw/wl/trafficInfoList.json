@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261130-0019, I20261130-0021-F01, I20261130-0021-F02, I20261130-0014, I20261130-0020, I20261020-0029, I20260909-0007, I20260925-0011"
+    "trafficInfoNameList": "I20261130-0023-F01, I20261130-0019, I20261130-0021-F01, I20261130-0021-F02, I20261130-0020, I20261020-0029, I20260909-0007, I20260925-0011"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R1881-101, R2380-627, R2345-127, R1882-101, R1880-101, R1876-101, R1875-101, R1884-101, R1883-101, R2378-627, R2343-125, R2343-626, R2359-125, R2370-125, R2371-125, R2372-125, R2373-125, R2373-127, R2373-126, R2379-627, R293-474, R318-437, R401-101, R2558-125, R3886-480, R1974-466, R1199-205, R500-101, R552-109, R521-109, R143-109, R550-109, R526-109, R524-109, R493-142, R150-142, R148-142, R1342-142, R530-109, R531-109, R556-109, R223-109, R1213-142, R1212-142, R188-142, R1338-142, R1336-142, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R1876-101, R2373-127, R2373-126, R2379-627, R2380-627, R2345-127, R1880-101, R1881-101, R1882-101, R1883-101, R1884-101, R1875-101, R2378-627, R2343-125, R2343-626, R2359-125, R2370-125, R2371-125, R2372-125, R2373-125, R2558-125, R293-474, R318-437, R401-101, R3886-480, R1974-466, R1199-205, R500-101, R521-109, R552-109, R143-109, R550-109, R524-109, R526-109, R493-142, R150-142, R148-142, R1342-142, R556-109, R530-109, R531-109, R223-109, R1212-142, R1213-142, R188-142, R1336-142, R1338-142, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -169,51 +169,6 @@
      "start": "2026-10-20T11:58:00.000+0200"
     },
     "title": "1: Gleisbauarbeiten"
-   },
-   {
-    "alertCause": "miscellaneous",
-    "alertCauseId": 137,
-    "attributes": {
-     "relatedLineTypes": {
-      "U6": "ptMetro"
-     }
-    },
-    "description": "Linie U6: Unregelmäßige Intervalle in Richtung Siebenhirten. Line U6: Delays towards Siebenhirten. Grund: Betriebsstörung.",
-    "descriptionHTML": "<p>Linie U6:<br>Unregelmäßige Intervalle in Richtung Siebenhirten.<br>Line U6:<br>Delays towards Siebenhirten. <br><br>Grund: Betriebsstörung.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie U6:<br>Unregelmäßige Intervalle in Richtung Siebenhirten.<br>Line U6:<br>Delays towards Siebenhirten. <br><br>Grund: Betriebsstörung.</p>",
-       "descriptionPlain": "Linie U6: Unregelmäßige Intervalle in Richtung Siebenhirten. Line U6: Delays towards Siebenhirten. Grund: Betriebsstörung.",
-       "title": "U6: Betriebsstörung"
-      }
-     }
-    ],
-    "name": "I20261130-0014",
-    "owner": "WL",
-    "parentName": "I20261130-0014",
-    "priority": "1",
-    "reasonId": 14,
-    "reasonName": "Betriebsstörung",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "U6"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 306,
-      "lineName": "U6",
-      "vehicleType": "ptMetro"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-11-30T11:03:00.000+0100",
-     "lastUpdate": "2026-11-30T11:03:00.000+0100",
-     "resume": "2026-11-30T10:59:00.000+0100",
-     "start": "2026-11-30T10:59:00.000+0100"
-    },
-    "title": "U6: Betriebsstörung"
    },
    {
     "alertCause": "defective vehicle",
@@ -399,6 +354,52 @@
      "start": "2026-11-30T14:04:00.000+0100"
     },
     "title": "9: Falschparker"
+   },
+   {
+    "alertCause": "miscellaneous",
+    "alertCauseId": 137,
+    "attributes": {
+     "relatedLineTypes": {
+      "U6": "ptMetro"
+     }
+    },
+    "description": "Linie U6: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie U6: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie U6: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie U6: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "U6: Betriebsstörung"
+      }
+     }
+    ],
+    "location": "Alterlaa",
+    "name": "I20261130-0023-F01",
+    "owner": "WL",
+    "parentName": "I20261130-0023",
+    "priority": "1",
+    "reasonId": 14,
+    "reasonName": "Betriebsstörung",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "U6"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 306,
+      "lineName": "U6",
+      "vehicleType": "ptMetro"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-11-30T14:45:00.000+0100",
+     "lastUpdate": "2026-11-30T14:45:00.000+0100",
+     "resume": "2026-11-30T14:45:00.000+0100",
+     "start": "2026-11-30T14:43:00.000+0100"
+    },
+    "title": "U6: Betriebsstörung"
    },
    {
     "alertCause": "undefined alert cause",
