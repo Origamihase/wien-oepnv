@@ -1,260 +1,23 @@
 {
  "version": 1,
  "description": "Display-board tickers (stoerungkurz) of Wiener-Linien incidents WL marked resolved. src/providers/wl_resolved.py drops them while WL still sends them; key = name|start|title. owners: name|start of each ticker -> the incident its start dates, the ticker's title then and, for a ticker rewritten for a newer incident, that incident's begin (rewritten_starts).",
- "tickers": [
-  {
-   "key": "R2026-111|2026-11-30T16:47:57.000+0100|Fahrtbehinderung\nVerkehrsunfall",
-   "name": "R2026-111",
-   "title": "Fahrtbehinderung\nVerkehrsunfall",
-   "end": "2026-11-30T17:47:00.000+0100",
-   "incident": "I20261130-0028"
-  },
-  {
-   "key": "R2026-171|2026-11-30T16:46:57.000+0100|Fahrtbehinderung\nVerkehrsunfall",
-   "name": "R2026-171",
-   "title": "Fahrtbehinderung\nVerkehrsunfall",
-   "end": "2026-11-30T17:46:00.000+0100",
-   "incident": "I20261130-0028"
-  },
-  {
-   "key": "R2027-111|2026-11-30T16:47:57.000+0100|Fahrtbehinderung\nVerkehrsunfall",
-   "name": "R2027-111",
-   "title": "Fahrtbehinderung\nVerkehrsunfall",
-   "end": "2026-11-30T17:47:00.000+0100",
-   "incident": "I20261130-0028"
-  },
-  {
-   "key": "R2027-171|2026-11-30T16:46:57.000+0100|Fahrtbehinderung\nVerkehrsunfall",
-   "name": "R2027-171",
-   "title": "Fahrtbehinderung\nVerkehrsunfall",
-   "end": "2026-11-30T17:46:00.000+0100",
-   "incident": "I20261130-0028"
-  },
-  {
-   "key": "R2031-111|2026-11-30T16:53:27.000+0100|Verkehrsunfall\nBetrieb ab Fickeysstraße",
-   "name": "R2031-111",
-   "title": "Verkehrsunfall\nBetrieb ab Fickeysstraße",
-   "end": "2026-11-30T17:53:00.000+0100",
-   "incident": "I20261130-0028"
-  },
-  {
-   "key": "R2031-171|2026-11-30T16:52:57.000+0100|Verkehrsunfall\nBetrieb ab Fickeysstraße",
-   "name": "R2031-171",
-   "title": "Verkehrsunfall\nBetrieb ab Fickeysstraße",
-   "end": "2026-11-30T17:52:00.000+0100",
-   "incident": "I20261130-0028"
-  },
-  {
-   "key": "R2032-111|2026-11-30T16:53:27.000+0100|Verkehrsunfall\nBetrieb ab Fickeysstraße",
-   "name": "R2032-111",
-   "title": "Verkehrsunfall\nBetrieb ab Fickeysstraße",
-   "end": "2026-11-30T17:53:00.000+0100",
-   "incident": "I20261130-0028"
-  },
-  {
-   "key": "R2032-171|2026-11-30T16:52:57.000+0100|Verkehrsunfall\nBetrieb ab Fickeysstraße",
-   "name": "R2032-171",
-   "title": "Verkehrsunfall\nBetrieb ab Fickeysstraße",
-   "end": "2026-11-30T17:52:00.000+0100",
-   "incident": "I20261130-0028"
-  },
-  {
-   "key": "R2299-111|2026-11-30T16:47:57.000+0100|Fahrtbehinderung\nVerkehrsunfall",
-   "name": "R2299-111",
-   "title": "Fahrtbehinderung\nVerkehrsunfall",
-   "end": "2026-11-30T17:47:00.000+0100",
-   "incident": "I20261130-0028"
-  },
-  {
-   "key": "R2299-171|2026-11-30T16:46:57.000+0100|Fahrtbehinderung\nVerkehrsunfall",
-   "name": "R2299-171",
-   "title": "Fahrtbehinderung\nVerkehrsunfall",
-   "end": "2026-11-30T17:46:00.000+0100",
-   "incident": "I20261130-0028"
-  },
-  {
-   "key": "R2300-171|2026-11-30T16:52:58.000+0100|Verkehrsunfall\nBetrieb ab Fickeysstraße",
-   "name": "R2300-171",
-   "title": "Verkehrsunfall\nBetrieb ab Fickeysstraße",
-   "end": "2026-11-30T17:52:00.000+0100",
-   "incident": "I20261130-0028"
-  },
-  {
-   "key": "R2312-111|2026-11-30T16:53:28.000+0100|Verkehrsunfall\nBetrieb ab Fickeysstraße",
-   "name": "R2312-111",
-   "title": "Verkehrsunfall\nBetrieb ab Fickeysstraße",
-   "end": "2026-11-30T17:53:00.000+0100",
-   "incident": "I20261130-0028"
-  },
-  {
-   "key": "R2312-171|2026-11-30T16:52:58.000+0100|Verkehrsunfall\nBetrieb ab Fickeysstraße",
-   "name": "R2312-171",
-   "title": "Verkehrsunfall\nBetrieb ab Fickeysstraße",
-   "end": "2026-11-30T17:52:00.000+0100",
-   "incident": "I20261130-0028"
-  },
-  {
-   "key": "R2680-111|2026-11-30T16:53:27.000+0100|Verkehrsunfall\nBetrieb ab Fickeysstraße",
-   "name": "R2680-111",
-   "title": "Verkehrsunfall\nBetrieb ab Fickeysstraße",
-   "end": "2026-11-30T17:53:00.000+0100",
-   "incident": "I20261130-0028"
-  },
-  {
-   "key": "R2680-171|2026-11-30T16:52:57.000+0100|Verkehrsunfall\nBetrieb ab Fickeysstraße",
-   "name": "R2680-171",
-   "title": "Verkehrsunfall\nBetrieb ab Fickeysstraße",
-   "end": "2026-11-30T17:52:00.000+0100",
-   "incident": "I20261130-0028"
-  },
-  {
-   "key": "R2974-111|2026-11-30T16:53:28.000+0100|Verkehrsunfall\nBetrieb ab Fickeysstraße",
-   "name": "R2974-111",
-   "title": "Verkehrsunfall\nBetrieb ab Fickeysstraße",
-   "end": "2026-11-30T17:53:00.000+0100",
-   "incident": "I20261130-0028"
-  },
-  {
-   "key": "R4732-111|2026-11-30T16:47:29.000+0100|Fahrtbehinderung\nVerkehrsunfall",
-   "name": "R4732-111",
-   "title": "Fahrtbehinderung\nVerkehrsunfall",
-   "end": "2026-11-30T17:47:00.000+0100",
-   "incident": "I20261130-0028"
-  },
-  {
-   "key": "R4732-171|2026-11-30T16:46:59.000+0100|Fahrtbehinderung\nVerkehrsunfall",
-   "name": "R4732-171",
-   "title": "Fahrtbehinderung\nVerkehrsunfall",
-   "end": "2026-11-30T17:46:00.000+0100",
-   "incident": "I20261130-0028"
-  },
-  {
-   "key": "R4733-111|2026-11-30T16:53:29.000+0100|Verkehrsunfall\nBetrieb ab Fickeysstraße",
-   "name": "R4733-111",
-   "title": "Verkehrsunfall\nBetrieb ab Fickeysstraße",
-   "end": "2026-11-30T17:53:00.000+0100",
-   "incident": "I20261130-0028"
-  },
-  {
-   "key": "R4733-171|2026-11-30T16:52:59.000+0100|Verkehrsunfall\nBetrieb ab Fickeysstraße",
-   "name": "R4733-171",
-   "title": "Verkehrsunfall\nBetrieb ab Fickeysstraße",
-   "end": "2026-11-30T17:52:00.000+0100",
-   "incident": "I20261130-0028"
-  }
- ],
+ "tickers": [],
  "owners": {
-  "R1376-146|2026-11-30T15:28:19.000+0100": {
-   "incident": "I20261130-0024",
-   "title": "Feuerwehreinsatz\nBetrieb ab Maroltingergasse"
+  "R141-140|2026-11-30T17:55:33.000+0100": {
+   "incident": "I20261130-0032",
+   "title": "Falschparker\nBetrieb ab Gersthof"
   },
-  "R1377-146|2026-11-30T15:28:19.000+0100": {
-   "incident": "I20261130-0024",
-   "title": "Feuerwehreinsatz\nBetrieb ab Maroltingergasse"
-  },
-  "R1378-146|2026-11-30T15:28:19.000+0100": {
-   "incident": "I20261130-0024",
-   "title": "Feuerwehreinsatz\nBetrieb ab Maroltingergasse"
-  },
-  "R1379-146|2026-11-30T15:28:19.000+0100": {
-   "incident": "I20261130-0024",
-   "title": "Feuerwehreinsatz\nBetrieb ab Maroltingergasse"
-  },
-  "R1380-146|2026-11-30T15:28:19.000+0100": {
-   "incident": "I20261130-0024",
-   "title": "Feuerwehreinsatz\nBetrieb ab Maroltingergasse"
-  },
-  "R1381-146|2026-11-30T15:28:19.000+0100": {
-   "incident": "I20261130-0024",
-   "title": "Feuerwehreinsatz\nBetrieb ab Maroltingergasse"
-  },
-  "R1382-146|2026-11-30T15:28:19.000+0100": {
-   "incident": "I20261130-0024",
-   "title": "Feuerwehreinsatz\nBetrieb ab Maroltingergasse"
-  },
-  "R1383-146|2026-11-30T15:28:19.000+0100": {
-   "incident": "I20261130-0024",
-   "title": "Feuerwehreinsatz\nBetrieb ab Maroltingergasse"
-  },
-  "R1384-146|2026-11-30T15:10:17.000+0100": {
-   "incident": "I20261130-0024",
-   "title": "Feuerwehreinsatz\nBetrieb ab Maroltingergasse"
-  },
-  "R1385-146|2026-11-30T15:10:17.000+0100": {
-   "incident": "I20261130-0024",
-   "title": "Feuerwehreinsatz\nZüge halten bei Linie 44"
-  },
-  "R1387-146|2026-11-30T15:26:49.000+0100": {
-   "incident": "I20261130-0024",
-   "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz"
-  },
-  "R1388-146|2026-11-30T15:26:49.000+0100": {
-   "incident": "I20261130-0024",
-   "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz"
-  },
-  "R1389-146|2026-11-30T15:26:49.000+0100": {
-   "incident": "I20261130-0024",
-   "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz"
-  },
-  "R1390-146|2026-11-30T15:26:49.000+0100": {
-   "incident": "I20261130-0024",
-   "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz"
-  },
-  "R1391-146|2026-11-30T15:26:49.000+0100": {
-   "incident": "I20261130-0024",
-   "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz"
-  },
-  "R1392-146|2026-11-30T15:26:49.000+0100": {
-   "incident": "I20261130-0024",
-   "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz"
-  },
-  "R1393-146|2026-11-30T15:26:49.000+0100": {
-   "incident": "I20261130-0024",
-   "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz"
-  },
-  "R1394-146|2026-11-30T15:26:48.000+0100": {
-   "incident": "I20261130-0024",
-   "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz"
+  "R143-109|2026-11-30T17:56:03.000+0100": {
+   "incident": "I20261130-0032",
+   "title": "Falschparker\nBetrieb ab Sommarugagasse"
   },
   "R201-137|2026-11-30T17:05:58.000+0100": {
    "incident": "I20261130-0031",
    "title": "Fahrtbehinderung\nFalschparker"
   },
-  "R2026-111|2026-11-30T16:47:57.000+0100": {
-   "incident": "I20261130-0028",
-   "title": "Fahrtbehinderung\nVerkehrsunfall"
-  },
-  "R2026-171|2026-11-30T16:46:57.000+0100": {
-   "incident": "I20261130-0028",
-   "title": "Fahrtbehinderung\nVerkehrsunfall"
-  },
-  "R2027-111|2026-11-30T16:47:57.000+0100": {
-   "incident": "I20261130-0028",
-   "title": "Fahrtbehinderung\nVerkehrsunfall"
-  },
-  "R2027-171|2026-11-30T16:46:57.000+0100": {
-   "incident": "I20261130-0028",
-   "title": "Fahrtbehinderung\nVerkehrsunfall"
-  },
   "R203-137|2026-11-30T17:05:58.000+0100": {
    "incident": "I20261130-0031",
    "title": "Fahrtbehinderung\nFalschparker"
-  },
-  "R2031-111|2026-11-30T16:53:27.000+0100": {
-   "incident": "I20261130-0028",
-   "title": "Verkehrsunfall\nBetrieb ab Fickeysstraße"
-  },
-  "R2031-171|2026-11-30T16:52:57.000+0100": {
-   "incident": "I20261130-0028",
-   "title": "Verkehrsunfall\nBetrieb ab Fickeysstraße"
-  },
-  "R2032-111|2026-11-30T16:53:27.000+0100": {
-   "incident": "I20261130-0028",
-   "title": "Verkehrsunfall\nBetrieb ab Fickeysstraße"
-  },
-  "R2032-171|2026-11-30T16:52:57.000+0100": {
-   "incident": "I20261130-0028",
-   "title": "Verkehrsunfall\nBetrieb ab Fickeysstraße"
   },
   "R207-137|2026-11-30T17:05:58.000+0100": {
    "incident": "I20261130-0031",
@@ -268,57 +31,9 @@
    "incident": "I20261130-0031",
    "title": "Fahrtbehinderung\nFalschparker"
   },
-  "R2299-111|2026-11-30T16:47:57.000+0100": {
-   "incident": "I20261130-0028",
-   "title": "Fahrtbehinderung\nVerkehrsunfall"
-  },
-  "R2299-171|2026-11-30T16:46:57.000+0100": {
-   "incident": "I20261130-0028",
-   "title": "Fahrtbehinderung\nVerkehrsunfall"
-  },
-  "R2300-171|2026-11-30T16:52:58.000+0100": {
-   "incident": "I20261130-0028",
-   "title": "Verkehrsunfall\nBetrieb ab Fickeysstraße"
-  },
-  "R2312-111|2026-11-30T16:53:28.000+0100": {
-   "incident": "I20261130-0028",
-   "title": "Verkehrsunfall\nBetrieb ab Fickeysstraße"
-  },
-  "R2312-171|2026-11-30T16:52:58.000+0100": {
-   "incident": "I20261130-0028",
-   "title": "Verkehrsunfall\nBetrieb ab Fickeysstraße"
-  },
-  "R2680-111|2026-11-30T16:53:27.000+0100": {
-   "incident": "I20261130-0028",
-   "title": "Verkehrsunfall\nBetrieb ab Fickeysstraße"
-  },
-  "R2680-171|2026-11-30T16:52:57.000+0100": {
-   "incident": "I20261130-0028",
-   "title": "Verkehrsunfall\nBetrieb ab Fickeysstraße"
-  },
-  "R2974-111|2026-11-30T16:53:28.000+0100": {
-   "incident": "I20261130-0028",
-   "title": "Verkehrsunfall\nBetrieb ab Fickeysstraße"
-  },
-  "R4732-111|2026-11-30T16:47:29.000+0100": {
-   "incident": "I20261130-0028",
-   "title": "Fahrtbehinderung\nVerkehrsunfall"
-  },
-  "R4732-171|2026-11-30T16:46:59.000+0100": {
-   "incident": "I20261130-0028",
-   "title": "Fahrtbehinderung\nVerkehrsunfall"
-  },
-  "R4733-111|2026-11-30T16:53:29.000+0100": {
-   "incident": "I20261130-0028",
-   "title": "Verkehrsunfall\nBetrieb ab Fickeysstraße"
-  },
-  "R4733-171|2026-11-30T16:52:59.000+0100": {
-   "incident": "I20261130-0028",
-   "title": "Verkehrsunfall\nBetrieb ab Fickeysstraße"
-  },
-  "R564-146|2026-11-30T15:10:14.000+0100": {
-   "incident": "I20261130-0024",
-   "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz"
+  "R521-109|2026-11-30T17:56:31.000+0100": {
+   "incident": "I20261130-0032",
+   "title": "Fahrtbehinderung\nFalschparker"
   }
  }
 }
