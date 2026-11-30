@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261130-0023-F01, I20261130-0027, I20261130-0024, I20261130-0025-F01, I20261130-0025-F02, I20261130-0025, I20261130-0019, I20261130-0026, I20261020-0029, I20260909-0007, I20260925-0011"
+    "trafficInfoNameList": "I20261130-0023-F01, I20261130-0024, I20261130-0025-F01, I20261130-0025-F02, I20261130-0019, I20261130-0026, I20261130-0027-F01, I20261020-0029, I20260909-0007, I20260925-0011"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R2373-126, R2373-127, R2373-125, R2372-125, R2371-125, R2370-125, R1876-101, R1875-101, R2378-627, R2343-125, R2343-626, R2359-125, R1884-101, R1883-101, R1882-101, R1881-101, R1880-101, R2345-127, R2380-627, R2379-627, R2558-125, R293-474, R318-437, R401-101, R3886-480, R1974-466, R1199-205, R500-101, R564-146, R1384-146, R1385-146, R1386-146, R565-146, R585-146, R586-146, R1394-146, R1392-146, R1391-146, R1390-146, R1389-146, R1388-146, R1387-146, R1393-146, R1382-146, R1376-146, R1377-146, R1378-146, R1379-146, R1380-146, R1381-146, R1383-146, R428-106, R481-106, R429-106, R430-106, R483-106, R430-118, R483-118, R428-118, R429-118, R481-118, R398-106, R482-106, R462-106, R464-106, R461-106, R397-106, R396-106, R464-118, R482-118, R396-118, R397-118, R398-118, R462-118, R508-118, R245-144, R246-144, R236-144, R237-144, R1345-144, R1372-144, R1373-144, R1371-144, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R2370-125, R2372-125, R2373-125, R2373-127, R2373-126, R2379-627, R2380-627, R2345-127, R1876-101, R1875-101, R1884-101, R2378-627, R2343-125, R2343-626, R2359-125, R1883-101, R1882-101, R1881-101, R1880-101, R2371-125, R401-101, R2558-125, R293-474, R318-437, R3886-480, R1974-466, R1199-205, R500-101, R564-146, R1384-146, R1385-146, R1394-146, R1392-146, R1391-146, R1390-146, R1393-146, R1388-146, R1387-146, R1389-146, R1382-146, R1376-146, R1377-146, R1378-146, R1379-146, R1380-146, R1381-146, R1383-146, R481-106, R483-106, R428-106, R429-106, R430-106, R430-118, R483-118, R428-118, R429-118, R481-118, R397-106, R482-106, R464-106, R461-106, R398-106, R462-106, R396-106, R396-118, R508-118, R482-118, R464-118, R462-118, R398-118, R397-118, R237-144, R236-144, R246-144, R245-144, R1345-144, R1372-144, R1373-144, R1371-144, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -311,60 +311,6 @@
     "alertCauseId": 14,
     "attributes": {
      "relatedLineTypes": {
-      "18": "ptTram",
-      "6": "ptTram"
-     }
-    },
-    "description": "Linie 6: Betrieb nur zwischen Geiereckstraße und Eichenstraße. Weiterfahrt bis Bahnhof Meidling S U, Dörfelstraße. Linie 18: Betrieb nur zwischen Stadion U und Eichenstraße. Weiterfahrt bis Bahnhof Meidling S U, Dörfelstraße. Voraussichtliche Dauer: 16:15 Uhr. Grund: Rettungseinsatz im Bereich Gumpendorfer Straße.",
-    "descriptionHTML": "<p><strong>Linie 6:</strong><br>Betrieb nur zwischen Geiereckstraße und Eichenstraße.<br>Weiterfahrt bis Bahnhof Meidling S U, Dörfelstraße.<br><strong>Linie 18:</strong><br>Betrieb nur zwischen Stadion U und Eichenstraße.<br>Weiterfahrt bis Bahnhof Meidling S U, Dörfelstraße.</p><p>Voraussichtliche Dauer: 16:15 Uhr.</p><p>Grund: Rettungseinsatz im Bereich Gumpendorfer Straße.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p><strong>Linie 6:</strong><br>Betrieb nur zwischen Geiereckstraße und Eichenstraße.<br>Weiterfahrt bis Bahnhof Meidling S U, Dörfelstraße.<br><strong>Linie 18:</strong><br>Betrieb nur zwischen Stadion U und Eichenstraße.<br>Weiterfahrt bis Bahnhof Meidling S U, Dörfelstraße.</p><p>Voraussichtliche Dauer: 16:15 Uhr.</p><p>Grund: Rettungseinsatz im Bereich Gumpendorfer Straße.</p>",
-       "descriptionPlain": "Linie 6: Betrieb nur zwischen Geiereckstraße und Eichenstraße. Weiterfahrt bis Bahnhof Meidling S U, Dörfelstraße. Linie 18: Betrieb nur zwischen Stadion U und Eichenstraße. Weiterfahrt bis Bahnhof Meidling S U, Dörfelstraße. Voraussichtliche Dauer: 16:15 Uhr. Grund: Rettungseinsatz im Bereich Gumpendorfer Straße.",
-       "title": "6, 18: Rettungseinsatz"
-      }
-     }
-    ],
-    "location": "Gumpendorfer Straße",
-    "name": "I20261130-0025",
-    "owner": "WL",
-    "parentName": "I20261130-0025",
-    "priority": "1",
-    "reasonId": 9,
-    "reasonName": "Rettungseinsatz",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "6",
-     "18"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 106,
-      "lineName": "6",
-      "vehicleType": "ptTram"
-     },
-     {
-      "lineId": 118,
-      "lineName": "18",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "status": "resolved",
-    "time": {
-     "created": "2026-11-30T15:35:00.000+0100",
-     "end": "2026-11-30T15:58:00.000+0100",
-     "lastUpdate": "2026-11-30T15:58:00.000+0100",
-     "resume": "2026-11-30T15:58:00.000+0100",
-     "start": "2026-11-30T15:32:00.000+0100"
-    },
-    "title": "6, 18: Rettungseinsatz"
-   },
-   {
-    "alertCause": "emergency medical services",
-    "alertCauseId": 14,
-    "attributes": {
-     "relatedLineTypes": {
       "6": "ptTram"
      }
     },
@@ -505,18 +451,18 @@
       "U1": "ptMetro"
      }
     },
-    "description": "Linie U1: Fahrtbehinderung in Richtung Leopoldau S U. Line U1: Disruption towards Leopoldau S U. Voraussichtliche Dauer: 16:10 Uhr. Grund: Schadhaftes Fahrzeug im Haltestellenbereich Stephansplatz.",
-    "descriptionHTML": "<p>Linie U1:<br>Fahrtbehinderung in Richtung Leopoldau S U.<br>Line U1:<br>Disruption towards Leopoldau S U.</p><p>Voraussichtliche Dauer: 16:10 Uhr.</p><p>Grund: Schadhaftes Fahrzeug im Haltestellenbereich Stephansplatz.</p>",
+    "description": "Linie U1: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie U1: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p>Linie U1:<br>Fahrtbehinderung in Richtung Leopoldau S U.<br>Line U1:<br>Disruption towards Leopoldau S U.</p><p>Voraussichtliche Dauer: 16:10 Uhr.</p><p>Grund: Schadhaftes Fahrzeug im Haltestellenbereich Stephansplatz.</p>",
-       "descriptionPlain": "Linie U1: Fahrtbehinderung in Richtung Leopoldau S U. Line U1: Disruption towards Leopoldau S U. Voraussichtliche Dauer: 16:10 Uhr. Grund: Schadhaftes Fahrzeug im Haltestellenbereich Stephansplatz.",
+       "descriptionHtml": "<p>Linie U1: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie U1: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
        "title": "U1: Schadhaftes Fahrzeug"
       }
      }
     ],
-    "name": "I20261130-0027",
+    "name": "I20261130-0027-F01",
     "owner": "WL",
     "parentName": "I20261130-0027",
     "priority": "1",
@@ -538,8 +484,9 @@
     ],
     "status": "active",
     "time": {
-     "created": "2026-11-30T15:58:00.000+0100",
-     "lastUpdate": "2026-11-30T15:58:00.000+0100",
+     "created": "2026-11-30T16:01:00.000+0100",
+     "lastUpdate": "2026-11-30T16:01:00.000+0100",
+     "resume": "2026-11-30T16:01:00.000+0100",
      "start": "2026-11-30T15:57:00.000+0100"
     },
     "title": "U1: Schadhaftes Fahrzeug"
@@ -888,29 +835,6 @@
      "start": "2026-11-30T15:10:17.000+0100"
     },
     "title": "Feuerwehreinsatz\nZüge halten bei Linie 44"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Feuerwehreinsatz\nBetrieb ab Maroltingergasse",
-    "name": "R1386-146",
-    "owner": "WL",
-    "parentName": "R1386-146",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "46"
-    ],
-    "relatedStops": [
-     1386
-    ],
-    "time": {
-     "end": "2026-11-30T16:17:00.000+0100",
-     "start": "2026-11-30T15:17:48.000+0100"
-    },
-    "title": "Feuerwehreinsatz\nBetrieb ab Maroltingergasse"
    },
    {
     "alertCause": "undefined alert cause",
@@ -2383,75 +2307,6 @@
      "start": "2026-11-30T15:10:14.000+0100"
     },
     "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Feuerwehreinsatz\nBetrieb ab Maroltingergasse",
-    "name": "R565-146",
-    "owner": "WL",
-    "parentName": "R565-146",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "46"
-    ],
-    "relatedStops": [
-     565
-    ],
-    "time": {
-     "end": "2026-11-30T16:17:00.000+0100",
-     "start": "2026-11-30T15:18:15.000+0100"
-    },
-    "title": "Feuerwehreinsatz\nBetrieb ab Maroltingergasse"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Feuerwehreinsatz\nBetrieb ab Maroltingergasse",
-    "name": "R585-146",
-    "owner": "WL",
-    "parentName": "R585-146",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "46"
-    ],
-    "relatedStops": [
-     585
-    ],
-    "time": {
-     "end": "2026-11-30T16:17:00.000+0100",
-     "start": "2026-11-30T15:18:15.000+0100"
-    },
-    "title": "Feuerwehreinsatz\nBetrieb ab Maroltingergasse"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Feuerwehreinsatz\nZüge halten bei Linie 44",
-    "name": "R586-146",
-    "owner": "WL",
-    "parentName": "R586-146",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "46"
-    ],
-    "relatedStops": [
-     586
-    ],
-    "time": {
-     "end": "2026-11-30T16:17:00.000+0100",
-     "start": "2026-11-30T15:21:45.000+0100"
-    },
-    "title": "Feuerwehreinsatz\nZüge halten bei Linie 44"
    },
    {
     "alertCause": "undefined alert cause",
