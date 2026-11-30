@@ -603,7 +603,7 @@
     "source": "Wiener Linien",
     "category": "Hinweis",
     "title": "U6: Neue Donau, kein Halt Richtung Floridsdorf",
-    "description": "<h2>Bahnsteigsanierung</h2><p>Wegen Sanierung des Bahnsteigs hält die Linie U6 die Station Neue Donau U nur in Richtung Siebenhirten U ein.<br>Sie erreichen die Station Neue Donau mit der U6 von Floridsdorf.</p><p><span><strong><u>Zeitraum:</u></strong></span><br>Montag, 14. September 2026 bis Mitte März 2027.</p><p><span style=\"color: black;\">Im Zuge der laufenden Arbeiten wurde zusätzlicher Sanierungsbedarf an der Bausubstanz festgestellt. Die dafür notwendigen Maßnahmen werden direkt im Rahmen des laufenden Projekts umgesetzt. Dadurch ist eine zeitliche Anpassung der einseitigen Bahnsteigsperren bei der U6-Neue Donau notwendig. Die Sperre des Bahnsteigs Richtung Floridsdorf dauert bis Mitte März 2027. Im Anschluss wird der Bahnsteig Richtung Siebenhirten gesperrt. Die Station bleibt so immer über eine Fahrtrichtung erreichbar. Ab Ende Juni 2027 steht die Station wieder uneingeschränkt zur Verfügung.</span></p><p><span><strong><u>Maßnahmen:</u></strong></span><br>Die Station Neue Donau U wird in Richtung Floridsdorf U durchfahren.</p><p><span><strong><u>Ersatz:</u></strong></span><br>Aus Richtung Siebenhirten U kommend fahren Sie weiter bis Floridsdorf U und ab dort mit dem nächsten Zug zurück zur Station Neue Donau U.</p><p><span><strong><u>Hinweis:</u></strong></span><br>Fallweise ist ein eingleisiger Betrieb in der Station Neue Donau U ab 22:00 Uhr notwendig. Die Station Neue Donau U wird dann in beiden Richtungen eingehalten.</p>",
+    "description": "<h2><span style=\"color: black;\">Bahnsteigsanierung</span></h2><p><span style=\"color: black;\">Wegen Sanierung des Bahnsteigs hält die Linie U6 die Station Neue Donau U nur in Richtung Siebenhirten U ein.<br>Sie erreichen die Station Neue Donau mit der U6 von Floridsdorf.</span></p><p><span style=\"color: black;\"><strong><u>Zeitraum:</u></strong><br>Montag, 14. September 2026 bis Mitte März 2027.</span></p><p><span style=\"color: black;\">Im Zuge der laufenden Arbeiten wurde zusätzlicher Sanierungsbedarf an der Bausubstanz festgestellt. Die dafür notwendigen Maßnahmen werden direkt im Rahmen des laufenden Projekts umgesetzt. Dadurch ist eine zeitliche Anpassung der einseitigen Bahnsteigsperren bei der U6-Neue Donau notwendig. Die Sperre des Bahnsteigs Richtung Floridsdorf dauert bis Mitte März 2027. Im Anschluss wird der Bahnsteig Richtung Siebenhirten gesperrt. Die Station bleibt so immer über eine Fahrtrichtung erreichbar. Ab Ende Juni 2027 steht die Station wieder uneingeschränkt zur Verfügung.</span></p><p><span style=\"color: black;\"><strong><u>Maßnahmen:</u></strong><br>Die Station Neue Donau U wird in Richtung Floridsdorf U durchfahren.</span></p><p><span style=\"color: black;\"><strong><u>Ersatz:</u></strong><br>Aus Richtung Siebenhirten U kommend fahren Sie weiter bis Floridsdorf U und ab dort mit dem nächsten Zug zurück zur Station Neue Donau U.</span></p><p><span style=\"color: black;\"><strong><u>Hinweis:</u></strong><br>Fallweise ist ein eingleisiger Betrieb in der Station Neue Donau U ab 22:00 Uhr notwendig. Die Station Neue Donau U wird dann in beiden Richtungen eingehalten.</span></p>",
     "link": "https://www.wienerlinien.at/betriebsinfo",
     "guid": "747d54fbd4c0aad685b21596a0c44cb67d41165e556ee43b1bc3e8636920f551",
     "pubDate": "2026-08-13T12:00:00+02:00",
@@ -854,6 +854,50 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
+    "title": "3A: Schadhafter PKW",
+    "description": "Linie 3A: Betrieb nur zwischen Schottenring U und Stephansplatz U. Voraussichtliche Dauer: 12:50 Uhr. Grund: Schadhafter PKW im Bereich Wollzeile.",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "cb3fb5e42798df7b21d53f3a42288fe4a6cb5374cdd7eac50bfb462c040dad2d",
+    "pubDate": "2026-11-30T12:20:00+01:00",
+    "starts_at": "2026-11-30T12:20:00+01:00",
+    "ends_at": null,
+    "_identity": "wl|störung|L=3A|D=2026-11-30|TK=3a schadhafter pkw",
+    "_wl_ids": [
+      "I20261130-0016"
+    ],
+    "_incident_start": "2026-11-30T12:20:00+01:00"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
+    "title": "3A: Fahrtbehinderung Schadhafter Pkw",
+    "description": "Fahrtbehinderung\nSchadhafter Pkw",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "58596a13cd02f5e8a512871da52bb04904ab1376674d22a9a1b8b3c9024a0bd0",
+    "pubDate": "2026-11-30T12:26:01+01:00",
+    "starts_at": "2026-11-30T12:26:01+01:00",
+    "ends_at": "2026-11-30T13:24:00+01:00",
+    "_identity": "wl|störung|L=3A|D=2026-11-30|TK=fahrtbehinderung schadhafter pkw"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
+    "title": "49: Fahrtbehinderung wegen Rettungseinsatz",
+    "description": "Linie 49: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "cf8f02a0c1ead56a53f8dbdae00bb44eef624b39e9c526ac826dbb03b67ee34a",
+    "pubDate": "2026-11-30T12:14:00+01:00",
+    "starts_at": "2026-11-30T12:17:00+01:00",
+    "ends_at": null,
+    "_identity": "wl|störung|L=49|D=2026-11-30|TK=rettungseinsatz",
+    "_wl_ids": [
+      "I20261130-0015"
+    ],
+    "_incident_start": "2026-11-30T12:14:00+01:00"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
     "title": "5B: Busse halten Pappenheimgasse 24-28",
     "description": "Bauarbeiten\nBusse halten Pappenheimgasse 24-28",
     "link": "https://www.wienerlinien.at/betriebsinfo",
@@ -898,22 +942,6 @@
     "starts_at": "2026-11-30T00:00:29+01:00",
     "ends_at": "2026-11-30T23:59:59+01:00",
     "_identity": "wl|störung|L=80A|D=2026-11-30|TK=betrieb ab vivariumstrasse 2"
-  },
-  {
-    "source": "Wiener Linien",
-    "category": "Störung",
-    "title": "U3: Schadhaftes Fahrzeug",
-    "description": "Linie U3: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "8e76790224576dfdae9b3e9aecc059199c8985a83a797cc102d6a192509bdbc3",
-    "pubDate": "2026-11-30T10:26:00+01:00",
-    "starts_at": "2026-11-30T10:26:00+01:00",
-    "ends_at": null,
-    "_identity": "wl|störung|L=U3|D=2026-11-30|TK=u3 schadhaftes fahrzeug",
-    "_wl_ids": [
-      "I20261130-0010"
-    ],
-    "_incident_start": "2026-11-30T10:26:00+01:00"
   },
   {
     "source": "Wiener Linien",
