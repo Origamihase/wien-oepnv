@@ -8,7 +8,7 @@
     <atom:link rel="self" type="application/rss+xml" href="https://origamihase.github.io/wien-oepnv/feed.xml" />
     <language>de</language>
     <copyright>Inoffizielles Projekt ohne Verbindung zu Wiener Linien, ÖBB, Stadt Wien und VOR/VAO; maßgeblich sind die verlinkten Originalmeldungen. Code: MIT-Lizenz. Die Meldungstexte bleiben bei ihren Quellen und sind für den Feed gekürzt und bearbeitet: Wiener Linien und Stadt Wien – data.wien.gv.at (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/), ÖBB (© ÖBB, keine offene Lizenz). GeoRSS-Koordinaten: Datenquelle: ÖBB-Infrastruktur AG (https://infrastruktur.oebb.at/de/; GeoNetz, CC BY 3.0 AT, https://creativecommons.org/licenses/by/3.0/at/deed.de), Wiener Linien (OGD-Haltestellen) und Stadt Wien – data.wien.gv.at (CC BY 4.0). Stammstrecken-Daten: Grundlage ist der VAO-„Start“-Zugang der Verkehrsauskunft Österreich VAO GmbH. Details: https://github.com/Origamihase/wien-oepnv/blob/main/NOTICE.md</copyright>
-    <lastBuildDate>Tue, 01 Dec 2026 18:00:52 +0100</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 18:30:47 +0100</lastBuildDate>
     <ttl>15</ttl>
     <item>
       <title><![CDATA[Flughafen Wien]]></title>
@@ -92,6 +92,20 @@
       <content:encoded><![CDATA[Züge halten bei Linie 40. Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.<br/>[Seit 17:39]]]></content:encoded>
     </item>
     <item>
+      <title><![CDATA[37: Falschparker]]></title>
+      <link>https://www.wienerlinien.at/betriebsinfo</link>
+      <guid isPermaLink="false">34fe70062a4c511a8923f4e42a1fb39cc7788c496f3c9af7f97e66d332f7277f</guid>
+      <pubDate>Tue, 01 Dec 2026 18:12:34 +0100</pubDate>
+      <source url="https://www.wienerlinien.at/betriebsinfo">Wiener Linien</source>
+      <enclosure url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" length="281823" type="image/jpeg" />
+      <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
+      <ext:first_seen>Tue, 01 Dec 2026 16:36:00 +0100</ext:first_seen>
+      <ext:starts_at>Tue, 01 Dec 2026 18:12:34 +0100</ext:starts_at>
+      <ext:ends_at>Tue, 01 Dec 2026 19:12:00 +0100</ext:ends_at>
+      <description>Fahrtbehinderung. [Seit 18:12]</description>
+      <content:encoded><![CDATA[Fahrtbehinderung.<br/>[Seit 18:12]]]></content:encoded>
+    </item>
+    <item>
       <title><![CDATA[49: Gleisschaden]]></title>
       <link>https://www.wienerlinien.at/betriebsinfo</link>
       <guid isPermaLink="false">7e01fc848976d0d587e141957de9da7afd74e084db6077e61c5f28daaa72b86e</guid>
@@ -133,20 +147,6 @@
       <ext:ends_at>Wed, 02 Dec 2026 08:30:00 +0100</ext:ends_at>
       <description>Wegen Bauarbeiten im Bereich Adolf-Loos-Gasse werden die Busse der Linien 29B und N25 umgeleitet. [Bis Mi 02.12.]</description>
       <content:encoded><![CDATA[Wegen Bauarbeiten im Bereich Adolf-Loos-Gasse werden die Busse der Linien 29B und N25 umgeleitet.<br/>[Bis Mi 02.12.]]]></content:encoded>
-    </item>
-    <item>
-      <title><![CDATA[1A/2A/3A/13A: Weihnachtseinkaufstage 2026]]></title>
-      <link>https://www.wienerlinien.at/betriebsinfo</link>
-      <guid isPermaLink="false">54250045568ba6372ffa5afbce409bc57aa1fc0e12bad9ebcb94794122b19614</guid>
-      <pubDate>Sun, 15 Nov 2026 00:00:00 +0100</pubDate>
-      <source url="https://www.wienerlinien.at/betriebsinfo">Wiener Linien</source>
-      <enclosure url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" length="281823" type="image/jpeg" />
-      <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
-      <ext:first_seen>Fri, 27 Nov 2026 00:00:59 +0100</ext:first_seen>
-      <ext:starts_at>Sat, 28 Nov 2026 00:00:00 +0100</ext:starts_at>
-      <ext:ends_at>Sat, 19 Dec 2026 23:59:00 +0100</ext:ends_at>
-      <description>An den Samstagen vor Weihnachten sowie am 8. Dezember kommt es zu Linien- und Intervallanpassungen im Netz. [Bis 19.12.]</description>
-      <content:encoded><![CDATA[An den Samstagen vor Weihnachten sowie am 8. Dezember kommt es zu Linien- und Intervallanpassungen im Netz.<br/>[Bis 19.12.]]]></content:encoded>
     </item>
   </channel>
 </rss>

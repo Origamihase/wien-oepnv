@@ -1,12 +1,12 @@
 {
  "version": 1,
  "description": "Feed-Wächter (scripts/feed_watch.py): the rules the last Update run broke, with the state the next run needs. A finding is a note; the feed is never changed. See docs/reference/feed_watch.md.",
- "updated": "2026-12-01T17:01:09.940774+00:00",
- "built": "2026-12-01T18:00:52+01:00",
+ "updated": "2026-12-01T17:31:02.079397+00:00",
+ "built": "2026-12-01T18:30:47+01:00",
  "findings": [],
  "rules": {},
  "previous_feed": {
-  "built": "2026-12-01T18:00:52+01:00",
+  "built": "2026-12-01T18:30:47+01:00",
   "items": [
    {
     "title": "Flughafen Wien",
@@ -33,6 +33,10 @@
     "time_line": "Seit 17:39"
    },
    {
+    "title": "37: Falschparker",
+    "time_line": "Seit 18:12"
+   },
+   {
     "title": "49: Gleisschaden",
     "time_line": "Seit 11:19"
    },
@@ -43,10 +47,6 @@
    {
     "title": "29B/N25: Bauarbeiten",
     "time_line": "Bis Mi 02.12."
-   },
-   {
-    "title": "1A/2A/3A/13A: Weihnachtseinkaufstage 2026",
-    "time_line": "Bis 19.12."
    }
   ]
  },
@@ -6771,17 +6771,39 @@
     "oebb": 12,
     "wl": 81
    }
+  },
+  {
+   "t": "2026-12-01T17:31:02.079397+00:00",
+   "raw": {
+    "wl-stoerungen": 64,
+    "wl-hinweise": 84,
+    "oebb": 174,
+    "baustellen-linien": 42,
+    "baustellen-punkte": 10
+   },
+   "discarded": {
+    "wl": 20,
+    "oebb": 152,
+    "baustellen": 49
+   },
+   "cache": {
+    "baustellen": 1,
+    "oebb": 12,
+    "wl": 81
+   }
   }
  ],
  "fetch": {
   "wl": {
-   "last_ok": "2026-12-01T17:01:09.940774+00:00"
+   "last_ok": "2026-12-01T17:31:02.079397+00:00"
   },
   "oebb": {
-   "last_ok": "2026-12-01T17:01:09.940774+00:00"
+   "last_ok": "2026-12-01T17:01:09.940774+00:00",
+   "last_exit": 1,
+   "failing_since": "2026-12-01T17:31:02.079397+00:00"
   },
   "baustellen": {
-   "last_ok": "2026-12-01T17:01:09.940774+00:00"
+   "last_ok": "2026-12-01T17:31:02.079397+00:00"
   }
  }
 }
