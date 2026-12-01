@@ -13,7 +13,7 @@
     "name": "aufzugsservice",
     "refPoiCategoryGroupId": -1,
     "title": "Aufzugsservice",
-    "trafficInfoNameList": "ftazW_147, ftazW_114, ftazW_146, ftazW_45, ftazW_263, ftazW_769, ftazW_1351714, ftazW_264, ftazW_770, ftazW_1351716, ftazW_1016493, ftazW_239, ftazW_1016567, ftazW_510, ftazW_240, ftazW_1031895, ftazW_1351715, ftazW_511, ftazW_1018067, ftazW_1031299, ftazW_574, ftazW_508, ftazW_509, ftazW_1031897, ftazW_1018068, ftazW_575, ftazW_1351709"
+    "trafficInfoNameList": "ftazW_263, ftazW_769, ftazW_1351714, ftazW_264, ftazW_770, ftazW_1351716, ftazW_1016493, ftazW_239, ftazW_1016567, ftazW_510, ftazW_240, ftazW_1031895, ftazW_1351715, ftazW_511, ftazW_1018067, ftazW_1031299, ftazW_574, ftazW_508, ftazW_509, ftazW_1031897, ftazW_1018068, ftazW_575, ftazW_1351709"
    }
   ],
   "poiCategoryGroups": [
@@ -2921,7 +2921,7 @@
     "attributes": {
      "ausBis": "04.12.2026 00:45",
      "ausVon": "03.12.2026 20:45",
-     "location": "Ausgang Favoritenstraße - 18 Bahnsteig Richtung Schlachthausgasse - Passage",
+     "location": "18 Bahnsteig Richtung Schlachthausgasse - Passage - Ausgang Favoritenstraße",
      "rbls": [
       847
      ],
@@ -2934,7 +2934,7 @@
      "status": "geplante Wartung",
      "towards": "18 Burggasse-Stadthalle"
     },
-    "description": "Ausgang Favoritenstraße - 18 Bahnsteig Richtung Schlachthausgasse - Passage",
+    "description": "18 Bahnsteig Richtung Schlachthausgasse - Passage - Ausgang Favoritenstraße",
     "elevatorId": "SL 05",
     "name": "ftazW_1031299",
     "parentName": "ftazW_1031299",
@@ -2960,7 +2960,7 @@
     "attributes": {
      "ausBis": "03.12.2026 05:15",
      "ausVon": "03.12.2026 01:15",
-     "location": "Passage - 18 Bahnsteig Richtung Burggasse",
+     "location": "18 Bahnsteig Richtung Burggasse - Passage",
      "rbls": [
       833
      ],
@@ -2973,7 +2973,7 @@
      "status": "geplante Wartung",
      "towards": "18 Schlachthausgasse"
     },
-    "description": "Passage - 18 Bahnsteig Richtung Burggasse",
+    "description": "18 Bahnsteig Richtung Burggasse - Passage",
     "elevatorId": "SL 04",
     "name": "ftazW_1031895",
     "parentName": "ftazW_1031895",
@@ -3026,45 +3026,6 @@
      "start": "2026-12-04T01:15:00.000+0100"
     },
     "title": "Südtiroler Platz-Hauptbahnhof"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "attributes": {
-     "ausBis": "01.12.2026 17:00",
-     "ausVon": "01.12.2026 07:00",
-     "location": "U1 Mittelbahnsteig - Zwischengeschoss Zugang U4",
-     "rbls": [
-      4113,
-      4116
-     ],
-     "reason": "",
-     "relatedLines": [
-      "U1"
-     ],
-     "station": "Schwedenplatz",
-     "status": "geplante Wartung",
-     "towards": "U1 beide Richtungen"
-    },
-    "description": "U1 Mittelbahnsteig - Zwischengeschoss Zugang U4",
-    "elevatorId": "SP 03",
-    "name": "ftazW_114",
-    "parentName": "ftazW_114",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refPoiCategoryId": -1,
-    "relatedLines": [
-     "U1"
-    ],
-    "relatedStops": [
-     4113,
-     4116
-    ],
-    "time": {
-     "end": "2026-12-01T17:00:00.000+0100",
-     "start": "2026-12-01T07:00:00.000+0100"
-    },
-    "title": "Schwedenplatz"
    },
    {
     "alertCause": "undefined alert cause",
@@ -3226,84 +3187,6 @@
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
     "attributes": {
-     "ausBis": "01.12.2026 17:00",
-     "ausVon": "01.12.2026 07:00",
-     "location": "U3 Mittelbahnsteig - Ausgang Hainburger Straße",
-     "rbls": [
-      4914,
-      4903
-     ],
-     "reason": "",
-     "relatedLines": [
-      "U3"
-     ],
-     "station": "Rochusgasse",
-     "status": "geplante Wartung",
-     "towards": "U3 beide Richtungen"
-    },
-    "description": "U3 Mittelbahnsteig - Ausgang Hainburger Straße",
-    "elevatorId": "RG 01",
-    "name": "ftazW_146",
-    "parentName": "ftazW_146",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refPoiCategoryId": -1,
-    "relatedLines": [
-     "U3"
-    ],
-    "relatedStops": [
-     4914,
-     4903
-    ],
-    "time": {
-     "end": "2026-12-01T17:00:00.000+0100",
-     "start": "2026-12-01T07:00:00.000+0100"
-    },
-    "title": "Rochusgasse"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "attributes": {
-     "ausBis": "01.12.2026 17:00",
-     "ausVon": "01.12.2026 07:00",
-     "location": "U3 Mittelbahnsteig - Ausgang Rochusmarkt",
-     "rbls": [
-      4914,
-      4903
-     ],
-     "reason": "",
-     "relatedLines": [
-      "U3"
-     ],
-     "station": "Rochusgasse",
-     "status": "geplante Wartung",
-     "towards": "U3 beide Richtungen"
-    },
-    "description": "U3 Mittelbahnsteig - Ausgang Rochusmarkt",
-    "elevatorId": "RG 02",
-    "name": "ftazW_147",
-    "parentName": "ftazW_147",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refPoiCategoryId": -1,
-    "relatedLines": [
-     "U3"
-    ],
-    "relatedStops": [
-     4914,
-     4903
-    ],
-    "time": {
-     "end": "2026-12-01T17:00:00.000+0100",
-     "start": "2026-12-01T07:00:00.000+0100"
-    },
-    "title": "Rochusgasse"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "attributes": {
      "ausBis": "03.12.2026 00:45",
      "ausVon": "02.12.2026 20:45",
      "location": "U4 Bahnsteig Richtung Heiligenstadt, U6 Bahnsteig Richtung Floridsdorf - Ausgang Storchensteg/Gierstergasse",
@@ -3449,45 +3332,6 @@
      "start": "2026-12-02T01:15:00.000+0100"
     },
     "title": "Landstraße"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "attributes": {
-     "ausBis": "01.12.2026 17:00",
-     "ausVon": "01.12.2026 07:00",
-     "location": "U3 Mittelbahnsteig - Ausgang Keinergasse",
-     "rbls": [
-      4915,
-      4902
-     ],
-     "reason": "",
-     "relatedLines": [
-      "U3"
-     ],
-     "station": "Kardinal-Nagl-Platz",
-     "status": "geplante Wartung",
-     "towards": "U3 beide Richtungen"
-    },
-    "description": "U3 Mittelbahnsteig - Ausgang Keinergasse",
-    "elevatorId": "KN 01",
-    "name": "ftazW_45",
-    "parentName": "ftazW_45",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refPoiCategoryId": -1,
-    "relatedLines": [
-     "U3"
-    ],
-    "relatedStops": [
-     4915,
-     4902
-    ],
-    "time": {
-     "end": "2026-12-01T17:00:00.000+0100",
-     "start": "2026-12-01T07:00:00.000+0100"
-    },
-    "title": "Kardinal-Nagl-Platz"
    },
    {
     "alertCause": "undefined alert cause",

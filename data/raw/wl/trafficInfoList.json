@@ -6,7 +6,7 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261201-0002, I20261201-0004-F01, I20261201-0004, I20261201-0003, I20261020-0029, I20260909-0007, I20260925-0011"
+    "trafficInfoNameList": "I20261201-0002, I20261201-0004-F01, I20261020-0029, I20261201-0003-F01, I20260909-0007, I20260925-0011"
    },
    {
     "id": 3,
@@ -223,19 +223,19 @@
       "70A": "ptBusCity"
      }
     },
-    "description": "Die Linie 70A fährt derzeit nur zwischen Oberlaa U und Unterlaa, Stadtgrenze. Voraussichtliche Dauer: 07:15 Uhr. Grund: Fremder Verkehrsunfall im Bereich Klederinger Straße.",
-    "descriptionHTML": "<p>Die Linie 70A fährt derzeit nur zwischen Oberlaa U und Unterlaa, Stadtgrenze.</p><p>Voraussichtliche Dauer: 07:15 Uhr.</p><p>Grund: Fremder Verkehrsunfall im Bereich Klederinger Straße.</p>",
+    "description": "Linie 70A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 70A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p>Die Linie 70A fährt derzeit nur zwischen Oberlaa U und Unterlaa, Stadtgrenze.</p><p>Voraussichtliche Dauer: 07:15 Uhr.</p><p>Grund: Fremder Verkehrsunfall im Bereich Klederinger Straße.</p>",
-       "descriptionPlain": "Die Linie 70A fährt derzeit nur zwischen Oberlaa U und Unterlaa, Stadtgrenze. Voraussichtliche Dauer: 07:15 Uhr. Grund: Fremder Verkehrsunfall im Bereich Klederinger Straße.",
+       "descriptionHtml": "<p>Linie 70A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 70A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
        "title": "70A: Fremder Verkehrsunfall"
       }
      }
     ],
     "location": "Klederinger Straße",
-    "name": "I20261201-0003",
+    "name": "I20261201-0003-F01",
     "owner": "WL",
     "parentName": "I20261201-0003",
     "priority": "1",
@@ -254,58 +254,12 @@
     ],
     "status": "active",
     "time": {
-     "created": "2026-12-01T06:42:00.000+0100",
-     "lastUpdate": "2026-12-01T07:00:00.000+0100",
+     "created": "2026-12-01T07:06:00.000+0100",
+     "lastUpdate": "2026-12-01T07:06:00.000+0100",
+     "resume": "2026-12-01T07:06:00.000+0100",
      "start": "2026-12-01T06:41:00.000+0100"
     },
     "title": "70A: Fremder Verkehrsunfall"
-   },
-   {
-    "alertCause": "vehicle on the line",
-    "alertCauseId": 71,
-    "attributes": {
-     "relatedLineTypes": {
-      "52": "ptTram"
-     }
-    },
-    "description": "Linie 52: Betrieb nur zwischen Westbahnhof S U und Reinlgasse. Weiterfahrt über die Linie 10 bis Joachimsthalerplatz. Ersatz: Linie 49. Voraussichtliche Dauer: 07:15 Uhr. Grund: Falschparker im Bereich Linzer Straße # Diesterweggasse.",
-    "descriptionHTML": "<p>Linie 52:<br>Betrieb nur zwischen Westbahnhof S U und Reinlgasse.<br>Weiterfahrt über die Linie 10 bis Joachimsthalerplatz.</p><p>Ersatz: Linie 49.</p><p>Voraussichtliche Dauer: 07:15 Uhr.</p><p>Grund: Falschparker im Bereich Linzer Straße # Diesterweggasse.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 52:<br>Betrieb nur zwischen Westbahnhof S U und Reinlgasse.<br>Weiterfahrt über die Linie 10 bis Joachimsthalerplatz.</p><p>Ersatz: Linie 49.</p><p>Voraussichtliche Dauer: 07:15 Uhr.</p><p>Grund: Falschparker im Bereich Linzer Straße # Diesterweggasse.</p>",
-       "descriptionPlain": "Linie 52: Betrieb nur zwischen Westbahnhof S U und Reinlgasse. Weiterfahrt über die Linie 10 bis Joachimsthalerplatz. Ersatz: Linie 49. Voraussichtliche Dauer: 07:15 Uhr. Grund: Falschparker im Bereich Linzer Straße # Diesterweggasse.",
-       "title": "52: Falschparker"
-      }
-     }
-    ],
-    "location": "Linzer Straße / Diesterweggasse",
-    "name": "I20261201-0004",
-    "owner": "WL",
-    "parentName": "I20261201-0004",
-    "priority": "1",
-    "reasonId": 25,
-    "reasonName": "Falschparker",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "52"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 152,
-      "lineName": "52",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "status": "resolved",
-    "time": {
-     "created": "2026-12-01T06:46:00.000+0100",
-     "end": "2026-12-01T06:58:00.000+0100",
-     "lastUpdate": "2026-12-01T06:58:00.000+0100",
-     "resume": "2026-12-01T06:58:00.000+0100",
-     "start": "2026-12-01T06:44:00.000+0100"
-    },
-    "title": "52: Falschparker"
    },
    {
     "alertCause": "vehicle on the line",
