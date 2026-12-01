@@ -8,8 +8,34 @@
     <atom:link rel="self" type="application/rss+xml" href="https://origamihase.github.io/wien-oepnv/feed.xml" />
     <language>de</language>
     <copyright>Inoffizielles Projekt ohne Verbindung zu Wiener Linien, ÖBB, Stadt Wien und VOR/VAO; maßgeblich sind die verlinkten Originalmeldungen. Code: MIT-Lizenz. Die Meldungstexte bleiben bei ihren Quellen und sind für den Feed gekürzt und bearbeitet: Wiener Linien und Stadt Wien – data.wien.gv.at (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/), ÖBB (© ÖBB, keine offene Lizenz). GeoRSS-Koordinaten: Datenquelle: ÖBB-Infrastruktur AG (https://infrastruktur.oebb.at/de/; GeoNetz, CC BY 3.0 AT, https://creativecommons.org/licenses/by/3.0/at/deed.de), Wiener Linien (OGD-Haltestellen) und Stadt Wien – data.wien.gv.at (CC BY 4.0). Stammstrecken-Daten: Grundlage ist der VAO-„Start“-Zugang der Verkehrsauskunft Österreich VAO GmbH. Details: https://github.com/Origamihase/wien-oepnv/blob/main/NOTICE.md</copyright>
-    <lastBuildDate>Tue, 01 Dec 2026 13:30:42 +0100</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 14:00:57 +0100</lastBuildDate>
     <ttl>15</ttl>
+    <item>
+      <title><![CDATA[U1: Schadhaftes Fahrzeug]]></title>
+      <link>https://www.wienerlinien.at/betriebsinfo</link>
+      <guid isPermaLink="false">0c795d72d38d86de68cac97683c0dde7ede32198c79705a36abe49edf678d2c7</guid>
+      <pubDate>Tue, 01 Dec 2026 13:42:00 +0100</pubDate>
+      <source url="https://www.wienerlinien.at/betriebsinfo">Wiener Linien</source>
+      <enclosure url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" length="281823" type="image/jpeg" />
+      <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
+      <ext:first_seen>Tue, 01 Dec 2026 13:42:00 +0100</ext:first_seen>
+      <ext:starts_at>Tue, 01 Dec 2026 13:42:00 +0100</ext:starts_at>
+      <description>Linie U1:Betrieb nur zwischen Oberlaa und Aderklaaer Straße. Voraussichtlich bis 14:15 Uhr. Grund: Schadhaftes Fahrzeug im Haltestellenbereich Großfeldsiedlung. [Seit 13:42]</description>
+      <content:encoded><![CDATA[Linie U1:Betrieb nur zwischen Oberlaa und Aderklaaer Straße. Voraussichtlich bis 14:15 Uhr. Grund: Schadhaftes Fahrzeug im Haltestellenbereich Großfeldsiedlung.<br/>[Seit 13:42]]]></content:encoded>
+    </item>
+    <item>
+      <title><![CDATA[52: Fremder Verkehrsunfall]]></title>
+      <link>https://www.wienerlinien.at/betriebsinfo</link>
+      <guid isPermaLink="false">52c789db382cb49a6e2eac079afa08539e2ef98ff2d4b2d80e7db0784ba36dcb</guid>
+      <pubDate>Tue, 01 Dec 2026 13:40:00 +0100</pubDate>
+      <source url="https://www.wienerlinien.at/betriebsinfo">Wiener Linien</source>
+      <enclosure url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" length="281823" type="image/jpeg" />
+      <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
+      <ext:first_seen>Tue, 01 Dec 2026 13:40:00 +0100</ext:first_seen>
+      <ext:starts_at>Tue, 01 Dec 2026 13:40:00 +0100</ext:starts_at>
+      <description>Betrieb ab Reinlgasse. [Seit 13:40]</description>
+      <content:encoded><![CDATA[Betrieb ab Reinlgasse.<br/>[Seit 13:40]]]></content:encoded>
+    </item>
     <item>
       <title><![CDATA[U2: Schadhaftes Fahrzeug]]></title>
       <link>https://www.wienerlinien.at/betriebsinfo</link>
@@ -20,6 +46,7 @@
       <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
       <ext:first_seen>Tue, 01 Dec 2026 13:11:00 +0100</ext:first_seen>
       <ext:starts_at>Tue, 01 Dec 2026 13:11:00 +0100</ext:starts_at>
+      <ext:ends_at>Tue, 01 Dec 2026 14:10:00 +0100</ext:ends_at>
       <description>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen. [Seit 13:11]</description>
       <content:encoded><![CDATA[Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.<br/>[Seit 13:11]]]></content:encoded>
     </item>
@@ -49,19 +76,6 @@
       <ext:ends_at>Tue, 01 Dec 2026 14:01:00 +0100</ext:ends_at>
       <description>Fahrtbehinderung. [Seit 13:02]</description>
       <content:encoded><![CDATA[Fahrtbehinderung.<br/>[Seit 13:02]]]></content:encoded>
-    </item>
-    <item>
-      <title><![CDATA[U1: Verspätungen]]></title>
-      <link>https://www.wienerlinien.at/betriebsinfo</link>
-      <guid isPermaLink="false">7eae744fbeb95dced662f8a7c2e8b5356f7b551a99bbc6a607f3b57c8b7b9f42</guid>
-      <pubDate>Tue, 01 Dec 2026 13:00:00 +0100</pubDate>
-      <source url="https://www.wienerlinien.at/betriebsinfo">Wiener Linien</source>
-      <enclosure url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" length="281823" type="image/jpeg" />
-      <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
-      <ext:first_seen>Tue, 01 Dec 2026 13:00:00 +0100</ext:first_seen>
-      <ext:starts_at>Tue, 01 Dec 2026 13:00:00 +0100</ext:starts_at>
-      <description>Linie U1:Unregelmäßige Intervalle in beiden Richtungen. Grund: Betriebsstörung. [Seit 13:00]</description>
-      <content:encoded><![CDATA[Linie U1:Unregelmäßige Intervalle in beiden Richtungen. Grund: Betriebsstörung.<br/>[Seit 13:00]]]></content:encoded>
     </item>
     <item>
       <title><![CDATA[49: Gleisschaden]]></title>
@@ -134,21 +148,6 @@
       <georss:point>48.192626 16.354477</georss:point>
       <description>Linke Wienzeile 106-108 nach Hofmühlgasse → Linke Wienzeile 110. Haltestellenverlegung der Linien 12A und 14A in Richtung Schmelz, Gablenzgasse bzw. Reumannplatz. … [Am Mi 02.12.]</description>
       <content:encoded><![CDATA[Linke Wienzeile 106-108 nach Hofmühlgasse → Linke Wienzeile 110. Haltestellenverlegung der Linien 12A und 14A in Richtung Schmelz, Gablenzgasse bzw. Reumannplatz. …<br/>[Am Mi 02.12.]]]></content:encoded>
-    </item>
-    <item>
-      <title><![CDATA[8A/58A/58B: Küniglberg, ORF-Zentrum]]></title>
-      <link>https://www.wienerlinien.at/betriebsinfo</link>
-      <guid isPermaLink="false">613fea096460636fe1b5f5b69e58dee4da92849c47bc56d6abd1024677bac387</guid>
-      <pubDate>Mon, 23 Nov 2026 10:57:00 +0100</pubDate>
-      <source url="https://www.wienerlinien.at/betriebsinfo">Wiener Linien</source>
-      <enclosure url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" length="281823" type="image/jpeg" />
-      <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
-      <ext:first_seen>Mon, 23 Nov 2026 10:57:00 +0100</ext:first_seen>
-      <ext:starts_at>Wed, 25 Nov 2026 00:00:00 +0100</ext:starts_at>
-      <ext:ends_at>Wed, 02 Dec 2026 07:00:00 +0100</ext:ends_at>
-      <georss:point>48.175514 16.291612</georss:point>
-      <description>Verbindungsfahrbahn zwischen Würzburggasse und Küniglberggasse → Küniglberggasse 1-3, provisorische Haltestelle. Haltestellenverlegung der Linien 8A, 58A und 58B. … [Bis Mi 02.12.]</description>
-      <content:encoded><![CDATA[Verbindungsfahrbahn zwischen Würzburggasse und Küniglberggasse → Küniglberggasse 1-3, provisorische Haltestelle. Haltestellenverlegung der Linien 8A, 58A und 58B. …<br/>[Bis Mi 02.12.]]]></content:encoded>
     </item>
   </channel>
 </rss>
