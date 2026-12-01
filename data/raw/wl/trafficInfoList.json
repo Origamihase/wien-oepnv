@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261201-0011-F01, I20261201-0012, I20261201-0009-F01, I20261020-0029, I20260909-0007, I20260925-0011"
+    "trafficInfoNameList": "I20261201-0011-F01, I20261201-0014-F01, I20261201-0012-F01, I20261201-0012, I20261201-0013-F01, I20261020-0029, I20260909-0007, I20260925-0011"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R2378-627, R2343-125, R2343-626, R2359-125, R2345-127, R2380-627, R1880-101, R1881-101, R1882-101, R1883-101, R1884-101, R1875-101, R1876-101, R2370-125, R2371-125, R2372-125, R2373-125, R2373-127, R2373-126, R2379-627, R401-101, R293-474, R318-437, R2558-125, R3886-480, R1974-466, R1199-205, R111-136, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R2373-126, R2379-627, R2380-627, R1881-101, R1880-101, R1883-101, R1882-101, R2370-125, R2371-125, R2372-125, R2373-125, R2373-127, R2378-627, R2343-125, R2343-626, R2359-125, R2345-127, R1876-101, R1875-101, R1884-101, R318-437, R401-101, R2558-125, R293-474, R3886-480, R1974-466, R1199-205, R1539-152, R1540-152, R1541-152, R1542-152, R1543-152, R1465-152, R1554-152, R1555-152, R1556-152, R1553-152, R1552-152, R1551-152, R1558-152, R1454-149, R1456-149, R1457-149, R1458-149, R1455-149, R1452-149, R3375-149, R1468-149, R1467-149, R1466-149, R1465-149, R1464-149, R1462-149, R1469-149, R1463-149, R3376-149, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -171,52 +171,6 @@
     "title": "1: Gleisbauarbeiten"
    },
    {
-    "alertCause": "vehicle on the line",
-    "alertCauseId": 71,
-    "attributes": {
-     "relatedLineTypes": {
-      "60": "ptTram"
-     }
-    },
-    "description": "Linie 60: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 60: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 60: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 60: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "60: Falschparker"
-      }
-     }
-    ],
-    "location": "Geßlgasse",
-    "name": "I20261201-0009-F01",
-    "owner": "WL",
-    "parentName": "I20261201-0009",
-    "priority": "1",
-    "reasonId": 25,
-    "reasonName": "Falschparker",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "60"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 160,
-      "lineName": "60",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-01T09:58:00.000+0100",
-     "end": "2026-12-01T11:05:00.000+0100",
-     "lastUpdate": "2026-12-01T10:54:00.000+0100",
-     "start": "2026-12-01T09:29:00.000+0100"
-    },
-    "title": "60: Falschparker"
-   },
-   {
     "alertCause": "defective vehicle",
     "alertCauseId": 53,
     "attributes": {
@@ -270,13 +224,13 @@
       "52": "ptTram"
      }
     },
-    "description": "Linie 52:Unregelmäßige Intervalle in beiden Richtungen.Grund: Gleisschaden.",
-    "descriptionHTML": "<p>Linie 52:<br>Unregelmäßige Intervalle in beiden Richtungen.<br><br>Grund: Gleisschaden.</p>",
+    "description": "Linie 52: Betrieb nur zwischen Westbahnhof S U und Reinlgasse. Weiterfahrt über die Linie 10 bis Joachimsthalerplatz. Voraussichtliche Dauer: 11:30 Uhr. Grund: Gleisschaden im Haltestellenbereich Baumgarten.",
+    "descriptionHTML": "<p>Linie 52:<br>Betrieb nur zwischen Westbahnhof S U und Reinlgasse.<br>Weiterfahrt über die Linie 10 bis Joachimsthalerplatz.</p><p>Voraussichtliche Dauer: 11:30 Uhr.</p><p>Grund: Gleisschaden im Haltestellenbereich Baumgarten.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p>Linie 52:<br>Unregelmäßige Intervalle in beiden Richtungen.<br><br>Grund: Gleisschaden.</p>",
-       "descriptionPlain": "Linie 52:Unregelmäßige Intervalle in beiden Richtungen.Grund: Gleisschaden.",
+       "descriptionHtml": "<p>Linie 52:<br>Betrieb nur zwischen Westbahnhof S U und Reinlgasse.<br>Weiterfahrt über die Linie 10 bis Joachimsthalerplatz.</p><p>Voraussichtliche Dauer: 11:30 Uhr.</p><p>Grund: Gleisschaden im Haltestellenbereich Baumgarten.</p>",
+       "descriptionPlain": "Linie 52: Betrieb nur zwischen Westbahnhof S U und Reinlgasse. Weiterfahrt über die Linie 10 bis Joachimsthalerplatz. Voraussichtliche Dauer: 11:30 Uhr. Grund: Gleisschaden im Haltestellenbereich Baumgarten.",
        "title": "52: Gleisschaden"
       }
      }
@@ -301,37 +255,157 @@
     "relatedStops": [
      1545
     ],
-    "status": "active",
+    "status": "resolved",
     "time": {
      "created": "2026-12-01T10:53:00.000+0100",
-     "lastUpdate": "2026-12-01T10:53:00.000+0100",
-     "resume": "2026-12-01T10:49:00.000+0100",
+     "end": "2026-12-01T11:29:00.000+0100",
+     "lastUpdate": "2026-12-01T11:29:00.000+0100",
+     "resume": "2026-12-01T11:29:00.000+0100",
      "start": "2026-12-01T10:49:00.000+0100"
     },
     "title": "52: Gleisschaden"
    },
    {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Falschparker\nUmleitung über 18+71",
-    "name": "R111-136",
+    "alertCause": "roadway damage",
+    "alertCauseId": 67,
+    "attributes": {
+     "relatedLineTypes": {
+      "52": "ptTram"
+     }
+    },
+    "description": "Linie 52: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 52: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 52: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 52: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "52: Gleisschaden"
+      }
+     }
+    ],
+    "name": "I20261201-0012-F01",
     "owner": "WL",
-    "parentName": "R111-136",
+    "parentName": "I20261201-0012",
     "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
+    "reasonId": 28,
+    "reasonName": "Gleisschaden",
+    "refTrafficInfoCategoryId": 2,
     "relatedLines": [
-     "D"
+     "52"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 152,
+      "lineName": "52",
+      "vehicleType": "ptTram"
+     }
     ],
     "relatedStops": [
-     111
+     1545
     ],
+    "status": "active",
     "time": {
-     "end": "2026-12-01T11:05:00.000+0100",
-     "start": "2026-12-01T10:06:48.000+0100"
+     "created": "2026-12-01T11:29:00.000+0100",
+     "lastUpdate": "2026-12-01T11:29:00.000+0100",
+     "resume": "2026-12-01T11:29:00.000+0100",
+     "start": "2026-12-01T10:49:00.000+0100"
     },
-    "title": "Falschparker\nUmleitung über 18+71"
+    "title": "52: Gleisschaden"
+   },
+   {
+    "alertCause": "vehicle on the line",
+    "alertCauseId": 71,
+    "attributes": {
+     "relatedLineTypes": {
+      "42": "ptTram"
+     }
+    },
+    "description": "Linie 42: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 42: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 42: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 42: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "42: Falschparker"
+      }
+     }
+    ],
+    "location": "Kreuzgasse 29",
+    "name": "I20261201-0013-F01",
+    "owner": "WL",
+    "parentName": "I20261201-0013",
+    "priority": "1",
+    "reasonId": 25,
+    "reasonName": "Falschparker",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "42"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 142,
+      "lineName": "42",
+      "vehicleType": "ptTram"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-01T11:06:00.000+0100",
+     "lastUpdate": "2026-12-01T11:06:00.000+0100",
+     "resume": "2026-12-01T11:06:00.000+0100",
+     "start": "2026-12-01T11:04:00.000+0100"
+    },
+    "title": "42: Falschparker"
+   },
+   {
+    "alertCause": "roadway damage",
+    "alertCauseId": 67,
+    "attributes": {
+     "relatedLineTypes": {
+      "49": "ptTram"
+     }
+    },
+    "description": "Linie 49: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 49: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 49: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 49: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "49: Gleisschaden"
+      }
+     }
+    ],
+    "name": "I20261201-0014-F01",
+    "owner": "WL",
+    "parentName": "I20261201-0014",
+    "priority": "1",
+    "reasonId": 28,
+    "reasonName": "Gleisschaden",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "49"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 149,
+      "lineName": "49",
+      "vehicleType": "ptTram"
+     }
+    ],
+    "relatedStops": [
+     1458
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-01T11:22:00.000+0100",
+     "lastUpdate": "2026-12-01T11:22:00.000+0100",
+     "resume": "2026-12-01T11:22:00.000+0100",
+     "start": "2026-12-01T11:19:00.000+0100"
+    },
+    "title": "49: Gleisschaden"
    },
    {
     "alertCause": "undefined alert cause",
@@ -355,6 +429,627 @@
      "start": "2026-12-01T04:45:18.000+0100"
     },
     "title": "Bauarbeiten\nBusse halten Pappenheimgasse 24-28"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nGleisschaden",
+    "name": "R1452-149",
+    "owner": "WL",
+    "parentName": "R1452-149",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "49"
+    ],
+    "relatedStops": [
+     1452
+    ],
+    "time": {
+     "end": "2026-12-01T12:21:00.000+0100",
+     "start": "2026-12-01T11:21:58.000+0100"
+    },
+    "title": "Fahrtbehinderung\nGleisschaden"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nGleisschaden",
+    "name": "R1454-149",
+    "owner": "WL",
+    "parentName": "R1454-149",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "49"
+    ],
+    "relatedStops": [
+     1454
+    ],
+    "time": {
+     "end": "2026-12-01T12:21:00.000+0100",
+     "start": "2026-12-01T11:21:58.000+0100"
+    },
+    "title": "Fahrtbehinderung\nGleisschaden"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nGleisschaden",
+    "name": "R1455-149",
+    "owner": "WL",
+    "parentName": "R1455-149",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "49"
+    ],
+    "relatedStops": [
+     1455
+    ],
+    "time": {
+     "end": "2026-12-01T12:21:00.000+0100",
+     "start": "2026-12-01T11:21:58.000+0100"
+    },
+    "title": "Fahrtbehinderung\nGleisschaden"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nGleisschaden",
+    "name": "R1456-149",
+    "owner": "WL",
+    "parentName": "R1456-149",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "49"
+    ],
+    "relatedStops": [
+     1456
+    ],
+    "time": {
+     "end": "2026-12-01T12:21:00.000+0100",
+     "start": "2026-12-01T11:21:58.000+0100"
+    },
+    "title": "Fahrtbehinderung\nGleisschaden"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nGleisschaden",
+    "name": "R1457-149",
+    "owner": "WL",
+    "parentName": "R1457-149",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "49"
+    ],
+    "relatedStops": [
+     1457
+    ],
+    "time": {
+     "end": "2026-12-01T12:21:00.000+0100",
+     "start": "2026-12-01T11:21:58.000+0100"
+    },
+    "title": "Fahrtbehinderung\nGleisschaden"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nGleisschaden",
+    "name": "R1458-149",
+    "owner": "WL",
+    "parentName": "R1458-149",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "49"
+    ],
+    "relatedStops": [
+     1458
+    ],
+    "time": {
+     "end": "2026-12-01T12:21:00.000+0100",
+     "start": "2026-12-01T11:21:58.000+0100"
+    },
+    "title": "Fahrtbehinderung\nGleisschaden"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Gleisschaden\nBetrieb ab Breitensee",
+    "name": "R1462-149",
+    "owner": "WL",
+    "parentName": "R1462-149",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "49"
+    ],
+    "relatedStops": [
+     1462
+    ],
+    "time": {
+     "end": "2026-12-01T22:15:00.000+0100",
+     "start": "2026-12-01T11:22:28.000+0100"
+    },
+    "title": "Gleisschaden\nBetrieb ab Breitensee"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Gleisschaden\nBetrieb ab Breitensee",
+    "name": "R1463-149",
+    "owner": "WL",
+    "parentName": "R1463-149",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "49"
+    ],
+    "relatedStops": [
+     1463
+    ],
+    "time": {
+     "end": "2026-12-01T22:15:00.000+0100",
+     "start": "2026-12-01T11:22:28.000+0100"
+    },
+    "title": "Gleisschaden\nBetrieb ab Breitensee"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Gleisschaden\nBetrieb ab Breitensee",
+    "name": "R1464-149",
+    "owner": "WL",
+    "parentName": "R1464-149",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "49"
+    ],
+    "relatedStops": [
+     1464
+    ],
+    "time": {
+     "end": "2026-12-01T22:15:00.000+0100",
+     "start": "2026-12-01T11:22:28.000+0100"
+    },
+    "title": "Gleisschaden\nBetrieb ab Breitensee"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Gleisschaden\nBetrieb ab Breitensee",
+    "name": "R1465-149",
+    "owner": "WL",
+    "parentName": "R1465-149",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "49"
+    ],
+    "relatedStops": [
+     1465
+    ],
+    "time": {
+     "end": "2026-12-01T22:15:00.000+0100",
+     "start": "2026-12-01T11:22:28.000+0100"
+    },
+    "title": "Gleisschaden\nBetrieb ab Breitensee"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Gleisschaden\nBetrieb ab Reinlgasse",
+    "name": "R1465-152",
+    "owner": "WL",
+    "parentName": "R1465-152",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "52"
+    ],
+    "relatedStops": [
+     1465
+    ],
+    "time": {
+     "end": "2026-12-01T12:08:00.000+0100",
+     "start": "2026-12-01T11:04:56.000+0100"
+    },
+    "title": "Gleisschaden\nBetrieb ab Reinlgasse"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Gleisschaden\nBetrieb ab Breitensee",
+    "name": "R1466-149",
+    "owner": "WL",
+    "parentName": "R1466-149",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "49"
+    ],
+    "relatedStops": [
+     1466
+    ],
+    "time": {
+     "end": "2026-12-01T22:15:00.000+0100",
+     "start": "2026-12-01T11:22:28.000+0100"
+    },
+    "title": "Gleisschaden\nBetrieb ab Breitensee"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Gleisschaden\nBetrieb ab Breitensee",
+    "name": "R1467-149",
+    "owner": "WL",
+    "parentName": "R1467-149",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "49"
+    ],
+    "relatedStops": [
+     1467
+    ],
+    "time": {
+     "end": "2026-12-01T22:15:00.000+0100",
+     "start": "2026-12-01T11:22:28.000+0100"
+    },
+    "title": "Gleisschaden\nBetrieb ab Breitensee"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Gleisschaden\nBetrieb ab Breitensee",
+    "name": "R1468-149",
+    "owner": "WL",
+    "parentName": "R1468-149",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "49"
+    ],
+    "relatedStops": [
+     1468
+    ],
+    "time": {
+     "end": "2026-12-01T22:15:00.000+0100",
+     "start": "2026-12-01T11:22:28.000+0100"
+    },
+    "title": "Gleisschaden\nBetrieb ab Breitensee"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Gleisschaden\nBetrieb ab Breitensee",
+    "name": "R1469-149",
+    "owner": "WL",
+    "parentName": "R1469-149",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "49"
+    ],
+    "relatedStops": [
+     1469
+    ],
+    "time": {
+     "end": "2026-12-01T22:15:00.000+0100",
+     "start": "2026-12-01T11:22:28.000+0100"
+    },
+    "title": "Gleisschaden\nBetrieb ab Breitensee"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nGleisschaden",
+    "name": "R1539-152",
+    "owner": "WL",
+    "parentName": "R1539-152",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "52"
+    ],
+    "relatedStops": [
+     1539
+    ],
+    "time": {
+     "end": "2026-12-01T22:45:00.000+0100",
+     "start": "2026-12-01T11:03:54.000+0100"
+    },
+    "title": "Fahrtbehinderung\nGleisschaden"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nGleisschaden",
+    "name": "R1540-152",
+    "owner": "WL",
+    "parentName": "R1540-152",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "52"
+    ],
+    "relatedStops": [
+     1540
+    ],
+    "time": {
+     "end": "2026-12-01T22:45:00.000+0100",
+     "start": "2026-12-01T11:03:54.000+0100"
+    },
+    "title": "Fahrtbehinderung\nGleisschaden"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nGleisschaden",
+    "name": "R1541-152",
+    "owner": "WL",
+    "parentName": "R1541-152",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "52"
+    ],
+    "relatedStops": [
+     1541
+    ],
+    "time": {
+     "end": "2026-12-01T22:45:00.000+0100",
+     "start": "2026-12-01T11:03:54.000+0100"
+    },
+    "title": "Fahrtbehinderung\nGleisschaden"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nGleisschaden",
+    "name": "R1542-152",
+    "owner": "WL",
+    "parentName": "R1542-152",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "52"
+    ],
+    "relatedStops": [
+     1542
+    ],
+    "time": {
+     "end": "2026-12-01T22:45:00.000+0100",
+     "start": "2026-12-01T11:03:54.000+0100"
+    },
+    "title": "Fahrtbehinderung\nGleisschaden"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nGleisschaden",
+    "name": "R1543-152",
+    "owner": "WL",
+    "parentName": "R1543-152",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "52"
+    ],
+    "relatedStops": [
+     1543
+    ],
+    "time": {
+     "end": "2026-12-01T22:45:00.000+0100",
+     "start": "2026-12-01T11:03:54.000+0100"
+    },
+    "title": "Fahrtbehinderung\nGleisschaden"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Gleisschaden\nBetrieb ab Reinlgasse",
+    "name": "R1551-152",
+    "owner": "WL",
+    "parentName": "R1551-152",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "52"
+    ],
+    "relatedStops": [
+     1551
+    ],
+    "time": {
+     "end": "2026-12-01T12:08:00.000+0100",
+     "start": "2026-12-01T11:05:24.000+0100"
+    },
+    "title": "Gleisschaden\nBetrieb ab Reinlgasse"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Gleisschaden\nBetrieb ab Reinlgasse",
+    "name": "R1552-152",
+    "owner": "WL",
+    "parentName": "R1552-152",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "52"
+    ],
+    "relatedStops": [
+     1552
+    ],
+    "time": {
+     "end": "2026-12-01T12:08:00.000+0100",
+     "start": "2026-12-01T11:05:24.000+0100"
+    },
+    "title": "Gleisschaden\nBetrieb ab Reinlgasse"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Gleisschaden\nBetrieb ab Reinlgasse",
+    "name": "R1553-152",
+    "owner": "WL",
+    "parentName": "R1553-152",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "52"
+    ],
+    "relatedStops": [
+     1553
+    ],
+    "time": {
+     "end": "2026-12-01T12:08:00.000+0100",
+     "start": "2026-12-01T11:05:24.000+0100"
+    },
+    "title": "Gleisschaden\nBetrieb ab Reinlgasse"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Gleisschaden\nBetrieb ab Reinlgasse",
+    "name": "R1554-152",
+    "owner": "WL",
+    "parentName": "R1554-152",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "52"
+    ],
+    "relatedStops": [
+     1554
+    ],
+    "time": {
+     "end": "2026-12-01T12:08:00.000+0100",
+     "start": "2026-12-01T11:05:24.000+0100"
+    },
+    "title": "Gleisschaden\nBetrieb ab Reinlgasse"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Gleisschaden\nBetrieb ab Reinlgasse",
+    "name": "R1555-152",
+    "owner": "WL",
+    "parentName": "R1555-152",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "52"
+    ],
+    "relatedStops": [
+     1555
+    ],
+    "time": {
+     "end": "2026-12-01T12:08:00.000+0100",
+     "start": "2026-12-01T11:05:24.000+0100"
+    },
+    "title": "Gleisschaden\nBetrieb ab Reinlgasse"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Gleisschaden\nBetrieb ab Reinlgasse",
+    "name": "R1556-152",
+    "owner": "WL",
+    "parentName": "R1556-152",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "52"
+    ],
+    "relatedStops": [
+     1556
+    ],
+    "time": {
+     "end": "2026-12-01T12:08:00.000+0100",
+     "start": "2026-12-01T11:05:24.000+0100"
+    },
+    "title": "Gleisschaden\nBetrieb ab Reinlgasse"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Gleisschaden\nZüge halten bei Linie 10",
+    "name": "R1558-152",
+    "owner": "WL",
+    "parentName": "R1558-152",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "52"
+    ],
+    "relatedStops": [
+     1558
+    ],
+    "time": {
+     "end": "2026-12-01T22:30:00.000+0100",
+     "start": "2026-12-01T11:05:54.000+0100"
+    },
+    "title": "Gleisschaden\nZüge halten bei Linie 10"
    },
    {
     "alertCause": "undefined alert cause",
@@ -907,6 +1602,52 @@
      "start": "2026-11-30T00:00:28.000+0100"
     },
     "title": "Bauarbeiten\nBusse halten Pasettistraße vor Hellwagstraße (bei Linie 5A)"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nGleisschaden",
+    "name": "R3375-149",
+    "owner": "WL",
+    "parentName": "R3375-149",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "49"
+    ],
+    "relatedStops": [
+     3375
+    ],
+    "time": {
+     "end": "2026-12-01T12:21:00.000+0100",
+     "start": "2026-12-01T11:21:59.000+0100"
+    },
+    "title": "Fahrtbehinderung\nGleisschaden"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Gleisschaden\nBetrieb ab Breitensee",
+    "name": "R3376-149",
+    "owner": "WL",
+    "parentName": "R3376-149",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "49"
+    ],
+    "relatedStops": [
+     3376
+    ],
+    "time": {
+     "end": "2026-12-01T22:15:00.000+0100",
+     "start": "2026-12-01T11:22:29.000+0100"
+    },
+    "title": "Gleisschaden\nBetrieb ab Breitensee"
    },
    {
     "alertCause": "undefined alert cause",
