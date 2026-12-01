@@ -2,5 +2,22 @@
  "version": 1,
  "description": "Display-board tickers (stoerungkurz) of Wiener-Linien incidents WL marked resolved. src/providers/wl_resolved.py drops them while WL still sends them; key = name|start|title. owners: name|start of each ticker -> the incident its start dates, the ticker's title then and, for a ticker rewritten for a newer incident, that incident's begin (rewritten_starts).",
  "tickers": [],
- "owners": {}
+ "owners": {
+  "R1371-144|2026-12-01T08:50:42.000+0100": {
+   "incident": "I20261201-0007",
+   "title": "Fahrtbehinderung\nFalschparker"
+  },
+  "R1373-144|2026-12-01T08:50:42.000+0100": {
+   "incident": "I20261201-0007",
+   "title": "Fahrtbehinderung\nFalschparker"
+  },
+  "R245-144|2026-12-01T08:51:10.000+0100": {
+   "incident": "I20261201-0007",
+   "title": "Fahrtbehinderung\nFalschparker"
+  },
+  "R246-144|2026-12-01T08:51:10.000+0100": {
+   "incident": "I20261201-0007",
+   "title": "Fahrtbehinderung\nFalschparker"
+  }
+ }
 }
