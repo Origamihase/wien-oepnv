@@ -6,7 +6,7 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261201-0004-F01, I20261201-0005, I20261020-0029, I20260909-0007, I20260925-0011"
+    "trafficInfoNameList": "I20261201-0004-F01, I20261020-0029, I20261201-0006, I20260909-0007, I20260925-0011"
    },
    {
     "id": 3,
@@ -217,49 +217,49 @@
     "title": "52: Falschparker"
    },
    {
-    "alertCause": "defective vehicle",
-    "alertCauseId": 53,
+    "alertCause": "heavy traffic",
+    "alertCauseId": 60,
     "attributes": {
      "relatedLineTypes": {
-      "U1": "ptMetro"
+      "94A": "ptBusCity"
      }
     },
-    "description": "Linie U1: Unregelmäßige Intervalle in beiden Richtungen. Line U1: Delays in both directions. Grund: Schadhaftes Fahrzeug.",
-    "descriptionHTML": "<p>Linie U1:<br>Unregelmäßige Intervalle in beiden Richtungen.<br>Line U1:<br>Delays in both directions. <br><br>Grund: Schadhaftes Fahrzeug.</p>",
+    "description": "Linie 94A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsüberlastung.",
+    "descriptionHTML": "<p>Linie 94A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Verkehrsüberlastung.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p>Linie U1:<br>Unregelmäßige Intervalle in beiden Richtungen.<br>Line U1:<br>Delays in both directions. <br><br>Grund: Schadhaftes Fahrzeug.</p>",
-       "descriptionPlain": "Linie U1: Unregelmäßige Intervalle in beiden Richtungen. Line U1: Delays in both directions. Grund: Schadhaftes Fahrzeug.",
-       "title": "U1: Verspätungen"
+       "descriptionHtml": "<p>Linie 94A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Verkehrsüberlastung.</p>",
+       "descriptionPlain": "Linie 94A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsüberlastung.",
+       "title": "94A: Verkehrsüberlastung"
       }
      }
     ],
-    "name": "I20261201-0005",
+    "name": "I20261201-0006",
     "owner": "WL",
-    "parentName": "I20261201-0005",
+    "parentName": "I20261201-0006",
     "priority": "1",
-    "reasonId": 20,
-    "reasonName": "Schadhaftes Fahrzeug",
+    "reasonId": 46,
+    "reasonName": "Verkehrsüberlastung",
     "refTrafficInfoCategoryId": 2,
     "relatedLines": [
-     "U1"
+     "94A"
     ],
     "relatedLinesDetails": [
      {
-      "lineId": 301,
-      "lineName": "U1",
-      "vehicleType": "ptMetro"
+      "lineId": 494,
+      "lineName": "94A",
+      "vehicleType": "ptBusCity"
      }
     ],
     "status": "active",
     "time": {
-     "created": "2026-12-01T07:54:00.000+0100",
-     "lastUpdate": "2026-12-01T07:54:00.000+0100",
-     "resume": "2026-12-01T07:54:00.000+0100",
-     "start": "2026-12-01T07:54:00.000+0100"
+     "created": "2026-12-01T08:03:00.000+0100",
+     "lastUpdate": "2026-12-01T08:03:00.000+0100",
+     "resume": "2026-12-01T08:02:00.000+0100",
+     "start": "2026-12-01T08:02:00.000+0100"
     },
-    "title": "U1: Verspätungen"
+    "title": "94A: Verkehrsüberlastung"
    },
    {
     "alertCause": "undefined alert cause",
