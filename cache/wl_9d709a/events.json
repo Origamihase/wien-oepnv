@@ -578,22 +578,6 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
-    "title": "13A: Falschparker",
-    "description": "Linie 13A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "abd7013f396c98ff91e5b8d63339a5b8519457bc53d3feaf1a6969c91967d81d",
-    "pubDate": "2026-12-01T14:50:00+01:00",
-    "starts_at": "2026-12-01T14:50:00+01:00",
-    "ends_at": null,
-    "_identity": "wl|störung|L=13A|D=2026-12-01|TK=falschparker",
-    "_wl_ids": [
-      "I20261201-0030"
-    ],
-    "_incident_start": "2026-12-01T14:50:00+01:00"
-  },
-  {
-    "source": "Wiener Linien",
-    "category": "Störung",
     "title": "18: Haltestelle Stadionbrücke im Rahmen des Straßenbahn-Neubaus der Linie 18 aufgelassen. Bitte auf nahegelegene Haltestellen ausweichen.",
     "description": "Haltestelle Stadionbrücke im Rahmen des Straßenbahn-Neubaus der Linie 18 aufgelassen. Bitte auf nahegelegene Haltestellen ausweichen.",
     "link": "https://www.wienerlinien.at/betriebsinfo",
@@ -716,7 +700,7 @@
     "guid": "76ec352854b559b2d1c07ec729df49b28debe6671b359e8312bc178e8f701468",
     "pubDate": "2026-12-01T14:45:00+01:00",
     "starts_at": "2026-12-01T14:45:00+01:00",
-    "ends_at": null,
+    "ends_at": "2026-12-01T16:35:00+01:00",
     "_identity": "wl|störung|L=25|D=2026-12-01|TK=25 schadhaftes fahrzeug",
     "_wl_ids": [
       "I20261201-0029"
@@ -838,6 +822,22 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
+    "title": "44: Rettungseinsatz",
+    "description": "Linie 44:Unregelmäßige Intervalle in beiden Richtungen Grund: Rettungseinsatz.",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "c14ad7374d16f14cd0154afd971ba66872a46e7f70c45ab6156ec3ada2b6a22a",
+    "pubDate": "2026-12-01T16:25:00+01:00",
+    "starts_at": "2026-12-01T16:25:00+01:00",
+    "ends_at": null,
+    "_identity": "wl|störung|L=44|D=2026-12-01|TK=rettungseinsatz",
+    "_wl_ids": [
+      "I20261201-0034"
+    ],
+    "_incident_start": "2026-12-01T16:25:00+01:00"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
     "title": "49: Gleisschaden Betrieb ab Breitensee",
     "description": "Gleisschaden\nBetrieb ab Breitensee",
     "link": "https://www.wienerlinien.at/betriebsinfo",
@@ -883,11 +883,12 @@
     "link": "https://www.wienerlinien.at/betriebsinfo",
     "guid": "0c6fac2a8f34464f42aa5982eb08b79eef732903ec1dc89348c10739df0b8093",
     "pubDate": "2026-12-01T14:31:00+01:00",
-    "starts_at": "2026-12-01T14:31:00+01:00",
+    "starts_at": "2026-12-01T16:22:00+01:00",
     "ends_at": null,
     "_identity": "wl|störung|L=60|D=2026-12-01|TK=falschparker",
     "_wl_ids": [
-      "I20261201-0027"
+      "I20261201-0027",
+      "I20261201-0033"
     ],
     "_incident_start": "2026-12-01T14:31:00+01:00"
   },
@@ -930,18 +931,18 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
-    "title": "9: Falschparker Betrieb ab Rosensteingasse",
-    "description": "Linie 9: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "title": "9: Falschparker",
+    "description": "Linie 9: Fahrtbehinderung in Richtung Gersthof S. Voraussichtliche Dauer: 17:00 Uhr. Grund: Falschparker im Bereich Hormayrgasse.",
     "link": "https://www.wienerlinien.at/betriebsinfo",
     "guid": "abc04ceb8ce4222ae87d913017de666c1c7b4270cf4d71087618d14cd9b72386",
-    "pubDate": "2026-12-01T15:03:00+01:00",
-    "starts_at": "2026-12-01T15:13:19+01:00",
+    "pubDate": "2026-12-01T16:28:00+01:00",
+    "starts_at": "2026-12-01T16:28:00+01:00",
     "ends_at": null,
     "_identity": "wl|störung|L=9|D=2026-12-01|TK=falschparker",
     "_wl_ids": [
-      "I20261201-0031"
+      "I20261201-0035"
     ],
-    "_incident_start": "2026-12-01T15:03:00+01:00"
+    "_incident_start": "2026-12-01T16:28:00+01:00"
   },
   {
     "source": "Wiener Linien",
