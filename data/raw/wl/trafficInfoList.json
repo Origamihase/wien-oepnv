@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261201-0053, I20261020-0029, I20260909-0007, I20260925-0011"
+    "trafficInfoNameList": "I20261201-0054-F01, I20260925-0011, I20260909-0007, I20261020-0029"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R1880-101, R2378-627, R2343-125, R2343-626, R2359-125, R2345-127, R2380-627, R1876-101, R1875-101, R1884-101, R1883-101, R1882-101, R1881-101, R2370-125, R2371-125, R2372-125, R2373-125, R2373-127, R2373-126, R2379-627, R293-474, R318-437, R401-101, R2558-125, R3886-480, R1974-466, R1199-205, R1543-152, R1469-149, R1468-149, R1467-149, R1466-149, R1465-149, R1464-149, R1463-149, R1462-149, R3376-149, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R1876-101, R1882-101, R1883-101, R1884-101, R1875-101, R2378-627, R2343-125, R2343-626, R2359-125, R2345-127, R2370-125, R2371-125, R2372-125, R2373-125, R2373-127, R2373-126, R2379-627, R2380-627, R1880-101, R1881-101, R293-474, R2558-125, R401-101, R318-437, R3886-480, R1974-466, R1199-205, R1543-152, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -171,30 +171,30 @@
     "title": "1: Gleisbauarbeiten"
    },
    {
-    "alertCause": "emergency medical services",
-    "alertCauseId": 14,
+    "alertCause": "miscellaneous",
+    "alertCauseId": 137,
     "attributes": {
      "relatedLineTypes": {
       "U2": "ptMetro"
      }
     },
-    "description": "Linie U2: Betrieb zwischen den Stationen Donaustadtbrücke und Donaumarina in beiden Richtungen über Gleis 2. Voraussichtliche Dauer: 22:20 Uhr. Grund: Rettungseinsatz im Haltestellenbereich Donaustadtbrücke.",
-    "descriptionHTML": "<p>Linie U2:<br>Betrieb zwischen den Stationen Donaustadtbrücke und Donaumarina in beiden Richtungen über Gleis 2.</p><p>Voraussichtliche Dauer: 22:20 Uhr.</p><p>Grund: Rettungseinsatz im Haltestellenbereich Donaustadtbrücke.</p>",
+    "description": "Linie U2: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie U2: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p>Linie U2:<br>Betrieb zwischen den Stationen Donaustadtbrücke und Donaumarina in beiden Richtungen über Gleis 2.</p><p>Voraussichtliche Dauer: 22:20 Uhr.</p><p>Grund: Rettungseinsatz im Haltestellenbereich Donaustadtbrücke.</p>",
-       "descriptionPlain": "Linie U2: Betrieb zwischen den Stationen Donaustadtbrücke und Donaumarina in beiden Richtungen über Gleis 2. Voraussichtliche Dauer: 22:20 Uhr. Grund: Rettungseinsatz im Haltestellenbereich Donaustadtbrücke.",
-       "title": "U2: Rettungseinsatz"
+       "descriptionHtml": "<p>Linie U2: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie U2: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "U2: Betriebsstörung"
       }
      }
     ],
-    "name": "I20261201-0053",
+    "name": "I20261201-0054-F01",
     "owner": "WL",
-    "parentName": "I20261201-0053",
+    "parentName": "I20261201-0054",
     "priority": "1",
-    "reasonId": 9,
-    "reasonName": "Rettungseinsatz",
+    "reasonId": 14,
+    "reasonName": "Betriebsstörung",
     "refTrafficInfoCategoryId": 2,
     "relatedLines": [
      "U2"
@@ -207,15 +207,16 @@
      }
     ],
     "relatedStops": [
-     4256
+     4213
     ],
     "status": "active",
     "time": {
-     "created": "2026-12-01T21:55:00.000+0100",
-     "lastUpdate": "2026-12-01T21:55:00.000+0100",
-     "start": "2026-12-01T21:53:00.000+0100"
+     "created": "2026-12-01T22:15:00.000+0100",
+     "lastUpdate": "2026-12-01T22:15:00.000+0100",
+     "resume": "2026-12-01T22:15:00.000+0100",
+     "start": "2026-12-01T21:56:00.000+0100"
     },
-    "title": "U2: Rettungseinsatz"
+    "title": "U2: Betriebsstörung"
    },
    {
     "alertCause": "undefined alert cause",
@@ -239,190 +240,6 @@
      "start": "2026-12-01T04:45:18.000+0100"
     },
     "title": "Bauarbeiten\nBusse halten Pappenheimgasse 24-28"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Gleisschaden\nBetrieb ab Breitensee",
-    "name": "R1462-149",
-    "owner": "WL",
-    "parentName": "R1462-149",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "49"
-    ],
-    "relatedStops": [
-     1462
-    ],
-    "time": {
-     "end": "2026-12-01T22:15:00.000+0100",
-     "start": "2026-12-01T11:22:28.000+0100"
-    },
-    "title": "Gleisschaden\nBetrieb ab Breitensee"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Gleisschaden\nBetrieb ab Breitensee",
-    "name": "R1463-149",
-    "owner": "WL",
-    "parentName": "R1463-149",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "49"
-    ],
-    "relatedStops": [
-     1463
-    ],
-    "time": {
-     "end": "2026-12-01T22:15:00.000+0100",
-     "start": "2026-12-01T11:22:28.000+0100"
-    },
-    "title": "Gleisschaden\nBetrieb ab Breitensee"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Gleisschaden\nBetrieb ab Breitensee",
-    "name": "R1464-149",
-    "owner": "WL",
-    "parentName": "R1464-149",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "49"
-    ],
-    "relatedStops": [
-     1464
-    ],
-    "time": {
-     "end": "2026-12-01T22:15:00.000+0100",
-     "start": "2026-12-01T11:22:28.000+0100"
-    },
-    "title": "Gleisschaden\nBetrieb ab Breitensee"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Gleisschaden\nBetrieb ab Breitensee",
-    "name": "R1465-149",
-    "owner": "WL",
-    "parentName": "R1465-149",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "49"
-    ],
-    "relatedStops": [
-     1465
-    ],
-    "time": {
-     "end": "2026-12-01T22:15:00.000+0100",
-     "start": "2026-12-01T11:22:28.000+0100"
-    },
-    "title": "Gleisschaden\nBetrieb ab Breitensee"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Gleisschaden\nBetrieb ab Breitensee",
-    "name": "R1466-149",
-    "owner": "WL",
-    "parentName": "R1466-149",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "49"
-    ],
-    "relatedStops": [
-     1466
-    ],
-    "time": {
-     "end": "2026-12-01T22:15:00.000+0100",
-     "start": "2026-12-01T11:22:28.000+0100"
-    },
-    "title": "Gleisschaden\nBetrieb ab Breitensee"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Gleisschaden\nBetrieb ab Breitensee",
-    "name": "R1467-149",
-    "owner": "WL",
-    "parentName": "R1467-149",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "49"
-    ],
-    "relatedStops": [
-     1467
-    ],
-    "time": {
-     "end": "2026-12-01T22:15:00.000+0100",
-     "start": "2026-12-01T11:22:28.000+0100"
-    },
-    "title": "Gleisschaden\nBetrieb ab Breitensee"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Gleisschaden\nBetrieb ab Breitensee",
-    "name": "R1468-149",
-    "owner": "WL",
-    "parentName": "R1468-149",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "49"
-    ],
-    "relatedStops": [
-     1468
-    ],
-    "time": {
-     "end": "2026-12-01T22:15:00.000+0100",
-     "start": "2026-12-01T11:22:28.000+0100"
-    },
-    "title": "Gleisschaden\nBetrieb ab Breitensee"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Gleisschaden\nBetrieb ab Breitensee",
-    "name": "R1469-149",
-    "owner": "WL",
-    "parentName": "R1469-149",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "49"
-    ],
-    "relatedStops": [
-     1469
-    ],
-    "time": {
-     "end": "2026-12-01T22:15:00.000+0100",
-     "start": "2026-12-01T11:22:28.000+0100"
-    },
-    "title": "Gleisschaden\nBetrieb ab Breitensee"
    },
    {
     "alertCause": "undefined alert cause",
@@ -998,29 +815,6 @@
      "start": "2026-11-30T00:00:28.000+0100"
     },
     "title": "Bauarbeiten\nBusse halten Pasettistraße vor Hellwagstraße (bei Linie 5A)"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Gleisschaden\nBetrieb ab Breitensee",
-    "name": "R3376-149",
-    "owner": "WL",
-    "parentName": "R3376-149",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "49"
-    ],
-    "relatedStops": [
-     3376
-    ],
-    "time": {
-     "end": "2026-12-01T22:15:00.000+0100",
-     "start": "2026-12-01T11:22:29.000+0100"
-    },
-    "title": "Gleisschaden\nBetrieb ab Breitensee"
    },
    {
     "alertCause": "undefined alert cause",
