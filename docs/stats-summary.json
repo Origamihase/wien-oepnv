@@ -2,7 +2,7 @@
   "archive_years": [],
   "ausfaelle": {
     "by_direction": {
-      "Meidling": 1093,
+      "Meidling": 1094,
       "Praterstern": 911
     },
     "by_hour": {
@@ -11,7 +11,7 @@
       "02": 3,
       "03": 1,
       "04": 38,
-      "05": 77,
+      "05": 78,
       "06": 89,
       "07": 119,
       "08": 147,
@@ -32,7 +32,7 @@
       "23": 87
     },
     "by_line": {
-      "CJX9": 441,
+      "CJX9": 442,
       "R3": 22,
       "R4": 1,
       "REX1": 156,
@@ -45,7 +45,7 @@
       "S4": 149
     },
     "by_weekday": {
-      "Di": 301,
+      "Di": 302,
       "Do": 340,
       "Fr": 403,
       "Mi": 321,
@@ -53,9 +53,9 @@
       "Sa": 162,
       "So": 175
     },
-    "total": 2004
+    "total": 2005
   },
-  "generated_at": "2026-12-01T05:00:40+01:00",
+  "generated_at": "2026-12-01T05:30:46+01:00",
   "schema_version": 1,
   "stammstrecke": {
     "avg_delay_minutes": 0.87,
@@ -114,7 +114,7 @@
       },
       "peer_rows_required": 6,
       "poll": {
-        "last_success": "2026-12-01T05:00:35+01:00",
+        "last_success": "2026-12-01T05:30:40+01:00",
         "stale_hours": 3.0
       },
       "silence_hours": 1.0,
@@ -122,7 +122,7 @@
     },
     "live": {
       "avg_delay_minutes": 0.0,
-      "observations": 2,
+      "observations": 1,
       "window_minutes": 60
     },
     "max_delay_minutes": 203.0,
