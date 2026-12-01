@@ -8,7 +8,7 @@
     <atom:link rel="self" type="application/rss+xml" href="https://origamihase.github.io/wien-oepnv/feed.en.xml" />
     <language>en</language>
     <copyright>Unofficial project, not affiliated with Wiener Linien, ÖBB, the City of Vienna or VOR/VAO; the linked original notices are authoritative. Code: MIT licence. Notice texts remain with their sources and are shortened, edited and machine-translated for this feed: Wiener Linien and City of Vienna – data.wien.gv.at (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/), ÖBB (© ÖBB, not openly licensed). GeoRSS coordinates: Datenquelle: ÖBB-Infrastruktur AG (https://infrastruktur.oebb.at/de/; GeoNetz, CC BY 3.0 AT, https://creativecommons.org/licenses/by/3.0/at/deed.de), Wiener Linien (OGD stops) and City of Vienna – data.wien.gv.at (CC BY 4.0). S-Bahn trunk-line data: based on the VAO “Start” access of Verkehrsauskunft Österreich VAO GmbH. Details: https://github.com/Origamihase/wien-oepnv/blob/main/NOTICE.md</copyright>
-    <lastBuildDate>Tue, 01 Dec 2026 20:30:43 +0100</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 21:00:47 +0100</lastBuildDate>
     <ttl>15</ttl>
     <item>
       <title><![CDATA[U2: Service disruption]]></title>
@@ -24,20 +24,6 @@
       <content:encoded><![CDATA[The U2 line currently runs between the stations Karlsplatz and Museumsquartier in both directions on track 1 and therefore runs irregularly.<br/>[Since 20:12]]]></content:encoded>
     </item>
     <item>
-      <title><![CDATA[66A: Rescue operation]]></title>
-      <link>https://www.wienerlinien.at/betriebsinfo</link>
-      <guid isPermaLink="false">2be107df443404dfd7763972ed03f089ed27efef3882059c9e0f9e78ee115107</guid>
-      <pubDate>Tue, 01 Dec 2026 19:33:00 +0100</pubDate>
-      <source url="https://www.wienerlinien.at/betriebsinfo">Wiener Linien</source>
-      <enclosure url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" length="281823" type="image/jpeg" />
-      <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
-      <ext:first_seen>Tue, 01 Dec 2026 19:33:00 +0100</ext:first_seen>
-      <ext:starts_at>Tue, 01 Dec 2026 19:34:47 +0100</ext:starts_at>
-      <ext:ends_at>Tue, 01 Dec 2026 20:34:00 +0100</ext:ends_at>
-      <description>Service obstruction. [Since 19:33]</description>
-      <content:encoded><![CDATA[Service obstruction.<br/>[Since 19:33]]]></content:encoded>
-    </item>
-    <item>
       <title><![CDATA[14A: Illegally parked vehicle]]></title>
       <link>https://www.wienerlinien.at/betriebsinfo</link>
       <guid isPermaLink="false">e94432c96ceb2bf714fdb2aeb039719615f03e39a59552cafb0d232ee11539fc</guid>
@@ -46,35 +32,9 @@
       <enclosure url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" length="281823" type="image/jpeg" />
       <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
       <ext:first_seen>Tue, 01 Dec 2026 19:24:00 +0100</ext:first_seen>
-      <ext:starts_at>Tue, 01 Dec 2026 19:41:46 +0100</ext:starts_at>
+      <ext:starts_at>Tue, 01 Dec 2026 19:24:00 +0100</ext:starts_at>
       <description>After a service obstruction, there are irregular intervals. [Since 19:24]</description>
       <content:encoded><![CDATA[After a service obstruction, there are irregular intervals.<br/>[Since 19:24]]]></content:encoded>
-    </item>
-    <item>
-      <title><![CDATA[U6: Police operation]]></title>
-      <link>https://www.wienerlinien.at/betriebsinfo</link>
-      <guid isPermaLink="false">2b04e3e4c6e529165b35d8767e8c3d7174a5f1193f3ad3e7d30bf4b0c7b6cfab</guid>
-      <pubDate>Tue, 01 Dec 2026 18:33:00 +0100</pubDate>
-      <source url="https://www.wienerlinien.at/betriebsinfo">Wiener Linien</source>
-      <enclosure url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" length="281823" type="image/jpeg" />
-      <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
-      <ext:first_seen>Tue, 01 Dec 2026 18:33:00 +0100</ext:first_seen>
-      <ext:starts_at>Tue, 01 Dec 2026 18:33:00 +0100</ext:starts_at>
-      <description>Irregular intervals towards Siebenhirten. Reason: police operation. [Since 18:33]</description>
-      <content:encoded><![CDATA[Irregular intervals towards Siebenhirten. Reason: police operation.<br/>[Since 18:33]]]></content:encoded>
-    </item>
-    <item>
-      <title><![CDATA[U1: Delays]]></title>
-      <link>https://www.wienerlinien.at/betriebsinfo</link>
-      <guid isPermaLink="false">7eae744fbeb95dced662f8a7c2e8b5356f7b551a99bbc6a607f3b57c8b7b9f42</guid>
-      <pubDate>Tue, 01 Dec 2026 16:45:00 +0100</pubDate>
-      <source url="https://www.wienerlinien.at/betriebsinfo">Wiener Linien</source>
-      <enclosure url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" length="281823" type="image/jpeg" />
-      <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
-      <ext:first_seen>Tue, 01 Dec 2026 16:45:00 +0100</ext:first_seen>
-      <ext:starts_at>Tue, 01 Dec 2026 16:45:00 +0100</ext:starts_at>
-      <description>Irregular intervals in both directions. Reason: defective vehicle. [Since 16:45]</description>
-      <content:encoded><![CDATA[Irregular intervals in both directions. Reason: defective vehicle.<br/>[Since 16:45]]]></content:encoded>
     </item>
     <item>
       <title><![CDATA[49: Track damage]]></title>
@@ -147,6 +107,50 @@
       <georss:point>48.205224 16.272424</georss:point>
       <description>Sanatoriumstraße 2 → Sanatoriumstraße 2 before Krankenhauseinfahrt. Stop relocation of line 48A towards Klinik Penzing. Reason: roadworks. [Until 17.12.]</description>
       <content:encoded><![CDATA[Sanatoriumstraße 2 → Sanatoriumstraße 2 before Krankenhauseinfahrt. Stop relocation of line 48A towards Klinik Penzing. Reason: roadworks.<br/>[Until 17.12.]]]></content:encoded>
+    </item>
+    <item>
+      <title><![CDATA[12A/14A: Pilgramgasse]]></title>
+      <link>https://www.wienerlinien.at/betriebsinfo</link>
+      <guid isPermaLink="false">721b3d16a1af645be1d24427c62ee0cf72a1589e4ab16465f23aca5e11f61164</guid>
+      <pubDate>Tue, 24 Nov 2026 13:33:00 +0100</pubDate>
+      <source url="https://www.wienerlinien.at/betriebsinfo">Wiener Linien</source>
+      <enclosure url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" length="281823" type="image/jpeg" />
+      <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
+      <ext:first_seen>Tue, 24 Nov 2026 13:33:00 +0100</ext:first_seen>
+      <ext:starts_at>Wed, 02 Dec 2026 00:00:00 +0100</ext:starts_at>
+      <ext:ends_at>Wed, 02 Dec 2026 17:00:00 +0100</ext:ends_at>
+      <georss:point>48.192626 16.354477</georss:point>
+      <description>Linke Wienzeile 106-108 after Hofmühlgasse → Linke Wienzeile 110. Stop relocation of lines 12A and 14A towards Schmelz, Gablenzgasse or Reumannplatz. … [On Wed 02.12.]</description>
+      <content:encoded><![CDATA[Linke Wienzeile 106-108 after Hofmühlgasse → Linke Wienzeile 110. Stop relocation of lines 12A and 14A towards Schmelz, Gablenzgasse or Reumannplatz. …<br/>[On Wed 02.12.]]]></content:encoded>
+    </item>
+    <item>
+      <title><![CDATA[8A/58A/58B: Küniglberg, ORF-Zentrum]]></title>
+      <link>https://www.wienerlinien.at/betriebsinfo</link>
+      <guid isPermaLink="false">613fea096460636fe1b5f5b69e58dee4da92849c47bc56d6abd1024677bac387</guid>
+      <pubDate>Mon, 23 Nov 2026 10:57:00 +0100</pubDate>
+      <source url="https://www.wienerlinien.at/betriebsinfo">Wiener Linien</source>
+      <enclosure url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" length="281823" type="image/jpeg" />
+      <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
+      <ext:first_seen>Mon, 23 Nov 2026 10:57:00 +0100</ext:first_seen>
+      <ext:starts_at>Wed, 25 Nov 2026 00:00:00 +0100</ext:starts_at>
+      <ext:ends_at>Wed, 02 Dec 2026 07:00:00 +0100</ext:ends_at>
+      <georss:point>48.175514 16.291612</georss:point>
+      <description>Verbindungsfahrbahn zwischen Würzburggasse und Küniglberggasse → Küniglberggasse 1-3, temporary stop. Stop relocation of lines 8A, 58A and 58B. … [Until Wed 02.12.]</description>
+      <content:encoded><![CDATA[Verbindungsfahrbahn zwischen Würzburggasse und Küniglberggasse → Küniglberggasse 1-3, temporary stop. Stop relocation of lines 8A, 58A and 58B. …<br/>[Until Wed 02.12.]]]></content:encoded>
+    </item>
+    <item>
+      <title><![CDATA[52A/43B/52B: Ulmenstraße]]></title>
+      <link>https://www.wienerlinien.at/betriebsinfo</link>
+      <guid isPermaLink="false">c3374c59195b6311aa06b44b63f1c26904cf31748794260c7925796afeac897e</guid>
+      <pubDate>Wed, 18 Nov 2026 14:22:00 +0100</pubDate>
+      <source url="https://www.wienerlinien.at/betriebsinfo">Wiener Linien</source>
+      <enclosure url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" length="281823" type="image/jpeg" />
+      <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
+      <ext:first_seen>Wed, 18 Nov 2026 14:22:00 +0100</ext:first_seen>
+      <ext:starts_at>Mon, 23 Nov 2026 00:00:00 +0100</ext:starts_at>
+      <georss:point>48.216239 16.249050</georss:point>
+      <description>Hüttelbergstraße opposite 117 → Hüttelbergstraße opposite 105-109. Stop relocation of lines 43B towards Neustift, Agnesgasse, 52A towards Jägerwaldsiedlung … [Since 23.11.]</description>
+      <content:encoded><![CDATA[Hüttelbergstraße opposite 117 → Hüttelbergstraße opposite 105-109. Stop relocation of lines 43B towards Neustift, Agnesgasse, 52A towards Jägerwaldsiedlung …<br/>[Since 23.11.]]]></content:encoded>
     </item>
   </channel>
 </rss>
