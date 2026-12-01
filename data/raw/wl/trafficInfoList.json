@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261201-0040-F01, I20261201-0040-F02, I20261201-0038, I20261201-0039, I20261020-0029, I20260909-0007, I20260925-0011"
+    "trafficInfoNameList": "I20261201-0040-F02, I20261201-0038, I20261201-0042, I20261201-0043, I20261020-0029, I20261201-0044, I20260909-0007, I20260925-0011"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R2379-627, R1880-101, R2380-627, R2370-125, R2371-125, R2372-125, R2373-125, R2373-127, R2373-126, R1876-101, R2378-627, R2343-125, R1875-101, R2343-626, R2359-125, R2345-127, R1884-101, R1883-101, R1882-101, R1881-101, R401-101, R293-474, R318-437, R2558-125, R3886-480, R1974-466, R1199-205, R1543-152, R1462-149, R1463-149, R1464-149, R1465-149, R1466-149, R1467-149, R1468-149, R1469-149, R3376-149, R193-0, R192-0, R1311-0, R1310-0, R191-0, R190-0, R189-0, R177-0, R193-141, R207-137, R208-137, R211-137, R209-137, R206-137, R210-137, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R1880-101, R2343-125, R2343-626, R2359-125, R2345-127, R2370-125, R2371-125, R2372-125, R2373-125, R2373-127, R2373-126, R2379-627, R2380-627, R2378-627, R1881-101, R1882-101, R1883-101, R1884-101, R1875-101, R1876-101, R293-474, R401-101, R2558-125, R318-437, R3886-480, R1974-466, R1199-205, R1543-152, R1463-149, R1464-149, R1465-149, R1466-149, R1467-149, R1468-149, R1469-149, R1462-149, R3376-149, R211-137, R210-137, R207-137, R208-137, R209-137, R206-137, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -216,97 +216,6 @@
     "title": "U1: Verspätungen"
    },
    {
-    "alertCause": "accident",
-    "alertCauseId": 77,
-    "attributes": {
-     "relatedLineTypes": {
-      "52": "ptTram"
-     }
-    },
-    "description": "Linie 52:Fahrtbehinderung in Richtung Westbahnhof S U.Voraussichtliche Dauer: 17:45 Uhr.Grund: Verkehrsunfall im Bereich Linzer Straße 233.",
-    "descriptionHTML": "<p>Linie 52:<br>Fahrtbehinderung in Richtung Westbahnhof S U.<br></p><p>Voraussichtliche Dauer: 17:45 Uhr.</p><p>Grund: Verkehrsunfall im Bereich Linzer Straße 233.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 52:<br>Fahrtbehinderung in Richtung Westbahnhof S U.<br></p><p>Voraussichtliche Dauer: 17:45 Uhr.</p><p>Grund: Verkehrsunfall im Bereich Linzer Straße 233.</p>",
-       "descriptionPlain": "Linie 52:Fahrtbehinderung in Richtung Westbahnhof S U.Voraussichtliche Dauer: 17:45 Uhr.Grund: Verkehrsunfall im Bereich Linzer Straße 233.",
-       "title": "52: Verkehrsunfall"
-      }
-     }
-    ],
-    "location": "Linzer Straße 233",
-    "name": "I20261201-0039",
-    "owner": "WL",
-    "parentName": "I20261201-0039",
-    "priority": "1",
-    "reasonId": 12,
-    "reasonName": "Verkehrsunfall",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "52"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 152,
-      "lineName": "52",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-01T17:15:00.000+0100",
-     "lastUpdate": "2026-12-01T17:15:00.000+0100",
-     "start": "2026-12-01T17:13:00.000+0100"
-    },
-    "title": "52: Verkehrsunfall"
-   },
-   {
-    "alertCause": "vehicle on the line",
-    "alertCauseId": 71,
-    "attributes": {
-     "relatedLineTypes": {
-      "40": "ptTram"
-     }
-    },
-    "description": "Linie 40: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 40: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 40: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 40: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "40: Falschparker"
-      }
-     }
-    ],
-    "location": "Währinger Straße 156",
-    "name": "I20261201-0040-F01",
-    "owner": "WL",
-    "parentName": "I20261201-0040",
-    "priority": "1",
-    "reasonId": 25,
-    "reasonName": "Falschparker",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "40"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 140,
-      "lineName": "40",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-01T17:57:00.000+0100",
-     "lastUpdate": "2026-12-01T17:57:00.000+0100",
-     "resume": "2026-12-01T17:57:00.000+0100",
-     "start": "2026-12-01T17:39:00.000+0100"
-    },
-    "title": "40: Falschparker"
-   },
-   {
     "alertCause": "vehicle on the line",
     "alertCauseId": 71,
     "attributes": {
@@ -346,11 +255,146 @@
     "status": "active",
     "time": {
      "created": "2026-12-01T17:57:00.000+0100",
-     "lastUpdate": "2026-12-01T17:57:00.000+0100",
-     "resume": "2026-12-01T17:57:00.000+0100",
+     "end": "2026-12-01T19:15:00.000+0100",
+     "lastUpdate": "2026-12-01T18:40:00.000+0100",
      "start": "2026-12-01T17:39:00.000+0100"
     },
     "title": "41: Falschparker"
+   },
+   {
+    "alertCause": "police activity",
+    "alertCauseId": 3,
+    "attributes": {
+     "relatedLineTypes": {
+      "U6": "ptMetro"
+     }
+    },
+    "description": "Linie U6: Unregelmäßige Intervalle in Richtung Siebenhirten. Grund: Polizeieinsatz.",
+    "descriptionHTML": "<p><strong>Linie U6:</strong><br>Unregelmäßige Intervalle in Richtung Siebenhirten.<br> <br><br>Grund: Polizeieinsatz.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p><strong>Linie U6:</strong><br>Unregelmäßige Intervalle in Richtung Siebenhirten.<br> <br><br>Grund: Polizeieinsatz.</p>",
+       "descriptionPlain": "Linie U6: Unregelmäßige Intervalle in Richtung Siebenhirten. Grund: Polizeieinsatz.",
+       "title": "U6: Polizeieinsatz"
+      }
+     }
+    ],
+    "name": "I20261201-0042",
+    "owner": "WL",
+    "parentName": "I20261201-0042",
+    "priority": "1",
+    "reasonId": 47,
+    "reasonName": "Polizeieinsatz",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "U6"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 306,
+      "lineName": "U6",
+      "vehicleType": "ptMetro"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-01T18:34:00.000+0100",
+     "lastUpdate": "2026-12-01T18:34:00.000+0100",
+     "resume": "2026-12-01T18:33:00.000+0100",
+     "start": "2026-12-01T18:33:00.000+0100"
+    },
+    "title": "U6: Polizeieinsatz"
+   },
+   {
+    "alertCause": "heavy traffic",
+    "alertCauseId": 60,
+    "attributes": {
+     "relatedLineTypes": {
+      "26A": "ptBusCity"
+     }
+    },
+    "description": "Linie 26A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsüberlastung.",
+    "descriptionHTML": "<p>Linie 26A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Verkehrsüberlastung.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 26A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Verkehrsüberlastung.</p>",
+       "descriptionPlain": "Linie 26A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsüberlastung.",
+       "title": "26A: Verkehrsüberlastung"
+      }
+     }
+    ],
+    "name": "I20261201-0043",
+    "owner": "WL",
+    "parentName": "I20261201-0043",
+    "priority": "1",
+    "reasonId": 46,
+    "reasonName": "Verkehrsüberlastung",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "26A"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 426,
+      "lineName": "26A",
+      "vehicleType": "ptBusCity"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-01T18:53:00.000+0100",
+     "lastUpdate": "2026-12-01T18:53:00.000+0100",
+     "resume": "2026-12-01T18:52:00.000+0100",
+     "start": "2026-12-01T18:52:00.000+0100"
+    },
+    "title": "26A: Verkehrsüberlastung"
+   },
+   {
+    "alertCause": "heavy traffic",
+    "alertCauseId": 60,
+    "attributes": {
+     "relatedLineTypes": {
+      "94A": "ptBusCity"
+     }
+    },
+    "description": "Linie 94A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsüberlastung.",
+    "descriptionHTML": "<p>Linie 94A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Verkehrsüberlastung.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 94A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Verkehrsüberlastung.</p>",
+       "descriptionPlain": "Linie 94A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsüberlastung.",
+       "title": "94A: Verkehrsüberlastung"
+      }
+     }
+    ],
+    "name": "I20261201-0044",
+    "owner": "WL",
+    "parentName": "I20261201-0044",
+    "priority": "1",
+    "reasonId": 46,
+    "reasonName": "Verkehrsüberlastung",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "94A"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 494,
+      "lineName": "94A",
+      "vehicleType": "ptBusCity"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-01T18:53:00.000+0100",
+     "lastUpdate": "2026-12-01T18:53:00.000+0100",
+     "resume": "2026-12-01T18:53:00.000+0100",
+     "start": "2026-12-01T18:53:00.000+0100"
+    },
+    "title": "94A: Verkehrsüberlastung"
    },
    {
     "alertCause": "undefined alert cause",
@@ -374,46 +418,6 @@
      "start": "2026-12-01T04:45:18.000+0100"
     },
     "title": "Bauarbeiten\nBusse halten Pappenheimgasse 24-28"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nFalschparker",
-    "name": "R1310-0",
-    "owner": "WL",
-    "parentName": "R1310-0",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedStops": [
-     1310
-    ],
-    "time": {
-     "end": "2026-12-01T18:40:00.000+0100",
-     "start": "2026-12-01T17:41:06.000+0100"
-    },
-    "title": "Fahrtbehinderung\nFalschparker"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nFalschparker",
-    "name": "R1311-0",
-    "owner": "WL",
-    "parentName": "R1311-0",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedStops": [
-     1311
-    ],
-    "time": {
-     "end": "2026-12-01T18:40:00.000+0100",
-     "start": "2026-12-01T17:41:06.000+0100"
-    },
-    "title": "Fahrtbehinderung\nFalschparker"
    },
    {
     "alertCause": "undefined alert cause",
@@ -625,26 +629,6 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Falschparker\nUmleitung bis Gersthof über Linie 42 und 9.\n\n",
-    "name": "R177-0",
-    "owner": "WL",
-    "parentName": "R177-0",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedStops": [
-     177
-    ],
-    "time": {
-     "end": "2026-12-01T18:43:00.000+0100",
-     "start": "2026-12-01T17:44:01.000+0100"
-    },
-    "title": "Falschparker\nUmleitung bis Gersthof über Linie 42 und 9.\n\n"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
     "description": "Gleisbauarbeiten\nKein Betrieb",
     "name": "R1875-101",
     "owner": "WL",
@@ -802,129 +786,6 @@
      "start": "2026-11-30T00:00:27.000+0100"
     },
     "title": "Gleisbauarbeiten\nZüge halten Quellenstraße 156 (Linie 6)"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Falschparker\nUmleitung bis Gersthof über Linie 42 und 9.\n\n",
-    "name": "R189-0",
-    "owner": "WL",
-    "parentName": "R189-0",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedStops": [
-     189
-    ],
-    "time": {
-     "end": "2026-12-01T18:43:00.000+0100",
-     "start": "2026-12-01T17:44:01.000+0100"
-    },
-    "title": "Falschparker\nUmleitung bis Gersthof über Linie 42 und 9.\n\n"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Falschparker\nUmleitung bis Gersthof über Linie 42 und 9.\n\n",
-    "name": "R190-0",
-    "owner": "WL",
-    "parentName": "R190-0",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedStops": [
-     190
-    ],
-    "time": {
-     "end": "2026-12-01T18:43:00.000+0100",
-     "start": "2026-12-01T17:44:01.000+0100"
-    },
-    "title": "Falschparker\nUmleitung bis Gersthof über Linie 42 und 9.\n\n"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Falschparker\nUmleitung bis Gersthof über Linie 42 und 9.\n\n",
-    "name": "R191-0",
-    "owner": "WL",
-    "parentName": "R191-0",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedStops": [
-     191
-    ],
-    "time": {
-     "end": "2026-12-01T18:43:00.000+0100",
-     "start": "2026-12-01T17:44:01.000+0100"
-    },
-    "title": "Falschparker\nUmleitung bis Gersthof über Linie 42 und 9.\n\n"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Falschparker\nUmleitung bis Gersthof S über Linien 42 und 9\n\n",
-    "name": "R192-0",
-    "owner": "WL",
-    "parentName": "R192-0",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedStops": [
-     192
-    ],
-    "time": {
-     "end": "2026-12-01T18:44:00.000+0100",
-     "start": "2026-12-01T17:41:01.000+0100"
-    },
-    "title": "Falschparker\nUmleitung bis Gersthof S über Linien 42 und 9\n\n"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nFalschparker",
-    "name": "R193-0",
-    "owner": "WL",
-    "parentName": "R193-0",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedStops": [
-     193
-    ],
-    "time": {
-     "end": "2026-12-01T18:40:00.000+0100",
-     "start": "2026-12-01T17:41:01.000+0100"
-    },
-    "title": "Fahrtbehinderung\nFalschparker"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Falschparker\nZüge halten bei Linie 40",
-    "name": "R193-141",
-    "owner": "WL",
-    "parentName": "R193-141",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "41"
-    ],
-    "relatedStops": [
-     193
-    ],
-    "time": {
-     "end": "2026-12-01T18:44:00.000+0100",
-     "start": "2026-12-01T17:45:01.000+0100"
-    },
-    "title": "Falschparker\nZüge halten bei Linie 40"
    },
    {
     "alertCause": "undefined alert cause",
