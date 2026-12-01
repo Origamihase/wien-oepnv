@@ -8,8 +8,21 @@
     <atom:link rel="self" type="application/rss+xml" href="https://origamihase.github.io/wien-oepnv/feed.en.xml" />
     <language>en</language>
     <copyright>Unofficial project, not affiliated with Wiener Linien, ÖBB, the City of Vienna or VOR/VAO; the linked original notices are authoritative. Code: MIT licence. Notice texts remain with their sources and are shortened, edited and machine-translated for this feed: Wiener Linien and City of Vienna – data.wien.gv.at (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/), ÖBB (© ÖBB, not openly licensed). GeoRSS coordinates: Datenquelle: ÖBB-Infrastruktur AG (https://infrastruktur.oebb.at/de/; GeoNetz, CC BY 3.0 AT, https://creativecommons.org/licenses/by/3.0/at/deed.de), Wiener Linien (OGD stops) and City of Vienna – data.wien.gv.at (CC BY 4.0). S-Bahn trunk-line data: based on the VAO “Start” access of Verkehrsauskunft Österreich VAO GmbH. Details: https://github.com/Origamihase/wien-oepnv/blob/main/NOTICE.md</copyright>
-    <lastBuildDate>Tue, 01 Dec 2026 17:00:52 +0100</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 17:30:41 +0100</lastBuildDate>
     <ttl>15</ttl>
+    <item>
+      <title><![CDATA[52: Traffic accident]]></title>
+      <link>https://www.wienerlinien.at/betriebsinfo</link>
+      <guid isPermaLink="false">01c1edad0db092aed085d667951c6be88cf791b9631f3f4007cfee702ab02beb</guid>
+      <pubDate>Tue, 01 Dec 2026 17:13:00 +0100</pubDate>
+      <source url="https://www.wienerlinien.at/betriebsinfo">Wiener Linien</source>
+      <enclosure url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" length="281823" type="image/jpeg" />
+      <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
+      <ext:first_seen>Tue, 01 Dec 2026 17:13:00 +0100</ext:first_seen>
+      <ext:starts_at>Tue, 01 Dec 2026 17:13:00 +0100</ext:starts_at>
+      <description>Line 52:service obstruction towards Westbahnhof. Expected until 17:45. Reason: traffic accident in the area of Linzer Straße 233. [Since 17:13]</description>
+      <content:encoded><![CDATA[Line 52:service obstruction towards Westbahnhof. Expected until 17:45. Reason: traffic accident in the area of Linzer Straße 233.<br/>[Since 17:13]]]></content:encoded>
+    </item>
     <item>
       <title><![CDATA[U1: Delays]]></title>
       <link>https://www.wienerlinien.at/betriebsinfo</link>
@@ -133,21 +146,6 @@
       <georss:point>48.205224 16.272424</georss:point>
       <description>Sanatoriumstraße 2 → Sanatoriumstraße 2 before Krankenhauseinfahrt. Stop relocation of line 48A towards Klinik Penzing. Reason: roadworks. [Until 17.12.]</description>
       <content:encoded><![CDATA[Sanatoriumstraße 2 → Sanatoriumstraße 2 before Krankenhauseinfahrt. Stop relocation of line 48A towards Klinik Penzing. Reason: roadworks.<br/>[Until 17.12.]]]></content:encoded>
-    </item>
-    <item>
-      <title><![CDATA[12A/14A: Pilgramgasse]]></title>
-      <link>https://www.wienerlinien.at/betriebsinfo</link>
-      <guid isPermaLink="false">721b3d16a1af645be1d24427c62ee0cf72a1589e4ab16465f23aca5e11f61164</guid>
-      <pubDate>Tue, 24 Nov 2026 13:33:00 +0100</pubDate>
-      <source url="https://www.wienerlinien.at/betriebsinfo">Wiener Linien</source>
-      <enclosure url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" length="281823" type="image/jpeg" />
-      <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
-      <ext:first_seen>Tue, 24 Nov 2026 13:33:00 +0100</ext:first_seen>
-      <ext:starts_at>Wed, 02 Dec 2026 00:00:00 +0100</ext:starts_at>
-      <ext:ends_at>Wed, 02 Dec 2026 17:00:00 +0100</ext:ends_at>
-      <georss:point>48.192626 16.354477</georss:point>
-      <description>Linke Wienzeile 106-108 after Hofmühlgasse → Linke Wienzeile 110. Stop relocation of lines 12A and 14A towards Schmelz, Gablenzgasse or Reumannplatz. … [On Wed 02.12.]</description>
-      <content:encoded><![CDATA[Linke Wienzeile 106-108 after Hofmühlgasse → Linke Wienzeile 110. Stop relocation of lines 12A and 14A towards Schmelz, Gablenzgasse or Reumannplatz. …<br/>[On Wed 02.12.]]]></content:encoded>
     </item>
   </channel>
 </rss>
