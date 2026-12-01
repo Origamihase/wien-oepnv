@@ -13,7 +13,7 @@
     "name": "aufzugsservice",
     "refPoiCategoryGroupId": -1,
     "title": "Aufzugsservice",
-    "trafficInfoNameList": "ftazW_263, ftazW_769, ftazW_1351714, ftazW_264, ftazW_770, ftazW_1351716, ftazW_1016493, ftazW_239, ftazW_1016567, ftazW_510, ftazW_240, ftazW_1031895, ftazW_1351715, ftazW_511, ftazW_1018067, ftazW_1031299, ftazW_574, ftazW_508, ftazW_509, ftazW_1031897, ftazW_1018068, ftazW_575, ftazW_1351709"
+    "trafficInfoNameList": "ftazW_263, ftazW_769, ftazW_1351714, ftazW_264, ftazW_770, ftazW_1351716, ftazW_1016493, ftazW_239, ftazW_1016567, ftazW_510, ftazW_240, ftazW_1031895, ftazW_1351715, ftazW_511, ftazW_1018067, ftazW_1031299, ftazW_574, ftazW_508, ftazW_509, ftazW_1031897, ftazW_575, ftazW_1351709"
    }
   ],
   "poiCategoryGroups": [
@@ -2911,43 +2911,6 @@
     "time": {
      "end": "2026-12-04T00:45:00.000+0100",
      "start": "2026-12-03T20:45:00.000+0100"
-    },
-    "title": "Stadion"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "attributes": {
-     "ausBis": "04.12.2026 05:15",
-     "ausVon": "04.12.2026 01:15",
-     "location": "U2 Bahnsteig Richtung Seestadt - Ausgang Stadion",
-     "rbls": [
-      4266
-     ],
-     "reason": "",
-     "relatedLines": [
-      "U2"
-     ],
-     "station": "Stadion",
-     "status": "geplante Wartung",
-     "towards": "U2 Seestadt"
-    },
-    "description": "U2 Bahnsteig Richtung Seestadt - Ausgang Stadion",
-    "elevatorId": "SW 04",
-    "name": "ftazW_1018068",
-    "parentName": "ftazW_1018068",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refPoiCategoryId": -1,
-    "relatedLines": [
-     "U2"
-    ],
-    "relatedStops": [
-     4266
-    ],
-    "time": {
-     "end": "2026-12-04T05:15:00.000+0100",
-     "start": "2026-12-04T01:15:00.000+0100"
     },
     "title": "Stadion"
    },
