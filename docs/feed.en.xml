@@ -8,8 +8,23 @@
     <atom:link rel="self" type="application/rss+xml" href="https://origamihase.github.io/wien-oepnv/feed.en.xml" />
     <language>en</language>
     <copyright>Unofficial project, not affiliated with Wiener Linien, ÖBB, the City of Vienna or VOR/VAO; the linked original notices are authoritative. Code: MIT licence. Notice texts remain with their sources and are shortened, edited and machine-translated for this feed: Wiener Linien and City of Vienna – data.wien.gv.at (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/), ÖBB (© ÖBB, not openly licensed). GeoRSS coordinates: Datenquelle: ÖBB-Infrastruktur AG (https://infrastruktur.oebb.at/de/; GeoNetz, CC BY 3.0 AT, https://creativecommons.org/licenses/by/3.0/at/deed.de), Wiener Linien (OGD stops) and City of Vienna – data.wien.gv.at (CC BY 4.0). S-Bahn trunk-line data: based on the VAO “Start” access of Verkehrsauskunft Österreich VAO GmbH. Details: https://github.com/Origamihase/wien-oepnv/blob/main/NOTICE.md</copyright>
-    <lastBuildDate>Tue, 01 Dec 2026 23:30:41 +0100</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 00:00:44 +0100</lastBuildDate>
     <ttl>15</ttl>
+    <item>
+      <title><![CDATA[12A/14A: Pilgramgasse]]></title>
+      <link>https://www.wienerlinien.at/betriebsinfo</link>
+      <guid isPermaLink="false">721b3d16a1af645be1d24427c62ee0cf72a1589e4ab16465f23aca5e11f61164</guid>
+      <pubDate>Tue, 24 Nov 2026 13:33:00 +0100</pubDate>
+      <source url="https://www.wienerlinien.at/betriebsinfo">Wiener Linien</source>
+      <enclosure url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" length="281823" type="image/jpeg" />
+      <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
+      <ext:first_seen>Tue, 24 Nov 2026 13:33:00 +0100</ext:first_seen>
+      <ext:starts_at>Wed, 02 Dec 2026 00:00:00 +0100</ext:starts_at>
+      <ext:ends_at>Wed, 02 Dec 2026 17:00:00 +0100</ext:ends_at>
+      <georss:point>48.192626 16.354477</georss:point>
+      <description>Linke Wienzeile 106-108 after Hofmühlgasse → Linke Wienzeile 110. Stop relocation of lines 12A and 14A towards Schmelz, Gablenzgasse or Reumannplatz. … [Today]</description>
+      <content:encoded><![CDATA[Linke Wienzeile 106-108 after Hofmühlgasse → Linke Wienzeile 110. Stop relocation of lines 12A and 14A towards Schmelz, Gablenzgasse or Reumannplatz. …<br/>[Today]]]></content:encoded>
+    </item>
     <item>
       <title><![CDATA[38A: Oberer Reisenbergweg]]></title>
       <link>https://www.wienerlinien.at/betriebsinfo</link>
@@ -22,8 +37,22 @@
       <ext:starts_at>Tue, 01 Dec 2026 16:31:00 +0100</ext:starts_at>
       <ext:ends_at>Wed, 02 Dec 2026 05:00:00 +0100</ext:ends_at>
       <georss:point>48.259425 16.335738</georss:point>
-      <description>Cobenzlgasse 58 → Cobenzlgasse 62. Stop relocation of line 38A towards Kahlenberg. Reason: gas pipe fracture. [Until Wed 02.12.]</description>
-      <content:encoded><![CDATA[Cobenzlgasse 58 → Cobenzlgasse 62. Stop relocation of line 38A towards Kahlenberg. Reason: gas pipe fracture.<br/>[Until Wed 02.12.]]]></content:encoded>
+      <description>Cobenzlgasse 58 → Cobenzlgasse 62. Stop relocation of line 38A towards Kahlenberg. Reason: gas pipe fracture. [Today]</description>
+      <content:encoded><![CDATA[Cobenzlgasse 58 → Cobenzlgasse 62. Stop relocation of line 38A towards Kahlenberg. Reason: gas pipe fracture.<br/>[Today]]]></content:encoded>
+    </item>
+    <item>
+      <title><![CDATA[41AR: Stop relocation]]></title>
+      <link>https://www.wienerlinien.at/betriebsinfo</link>
+      <guid isPermaLink="false">e1d6924507561f4c4dac79cf53684daa40f81a8eca47dd7367151202a32389ae</guid>
+      <pubDate>Tue, 01 Dec 2026 15:01:00 +0100</pubDate>
+      <source url="https://www.wienerlinien.at/betriebsinfo">Wiener Linien</source>
+      <enclosure url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" length="281823" type="image/jpeg" />
+      <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
+      <ext:first_seen>Tue, 01 Dec 2026 15:01:00 +0100</ext:first_seen>
+      <ext:starts_at>Thu, 03 Dec 2026 00:00:00 +0100</ext:starts_at>
+      <ext:ends_at>Fri, 04 Dec 2026 01:00:00 +0100</ext:ends_at>
+      <description>Stop closure of the call bus line 41A in both directions. Stop: Khevenhüllerstraße. Reason: diversion over Starkfriedgasse due to construction works. [From Thu 03.12. until Fri 04.12.]</description>
+      <content:encoded><![CDATA[Stop closure of the call bus line 41A in both directions. Stop: Khevenhüllerstraße. Reason: diversion over Starkfriedgasse due to construction works.<br/>[From Thu 03.12. until Fri 04.12.]]]></content:encoded>
     </item>
     <item>
       <title><![CDATA[29B/N25: Construction works]]></title>
@@ -36,8 +65,8 @@
       <ext:first_seen>Fri, 27 Nov 2026 00:00:59 +0100</ext:first_seen>
       <ext:starts_at>Mon, 30 Nov 2026 00:00:00 +0100</ext:starts_at>
       <ext:ends_at>Wed, 02 Dec 2026 08:30:00 +0100</ext:ends_at>
-      <description>Due to construction works in the area of Adolf-Loos-Gasse, the buses of lines 29B and N25 are redirected. [Until Wed 02.12.]</description>
-      <content:encoded><![CDATA[Due to construction works in the area of Adolf-Loos-Gasse, the buses of lines 29B and N25 are redirected.<br/>[Until Wed 02.12.]]]></content:encoded>
+      <description>Due to construction works in the area of Adolf-Loos-Gasse, the buses of lines 29B and N25 are redirected. [Today]</description>
+      <content:encoded><![CDATA[Due to construction works in the area of Adolf-Loos-Gasse, the buses of lines 29B and N25 are redirected.<br/>[Today]]]></content:encoded>
     </item>
     <item>
       <title><![CDATA[1A/2A/3A/13A: Christmas shopping days 2026]]></title>
@@ -69,19 +98,19 @@
       <content:encoded><![CDATA[Sanatoriumstraße 2 → Sanatoriumstraße 2 before Krankenhauseinfahrt. Stop relocation of line 48A towards Klinik Penzing. Reason: roadworks.<br/>[Until 17.12.]]]></content:encoded>
     </item>
     <item>
-      <title><![CDATA[12A/14A: Pilgramgasse]]></title>
+      <title><![CDATA[34A/N29/N31: Floridsdorf]]></title>
       <link>https://www.wienerlinien.at/betriebsinfo</link>
-      <guid isPermaLink="false">721b3d16a1af645be1d24427c62ee0cf72a1589e4ab16465f23aca5e11f61164</guid>
-      <pubDate>Tue, 24 Nov 2026 13:33:00 +0100</pubDate>
+      <guid isPermaLink="false">11b1d5127850eb1667337f0f492aa67159fe6fedfcec067a57e20c711e33a516</guid>
+      <pubDate>Mon, 23 Nov 2026 14:46:00 +0100</pubDate>
       <source url="https://www.wienerlinien.at/betriebsinfo">Wiener Linien</source>
       <enclosure url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" length="281823" type="image/jpeg" />
       <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
-      <ext:first_seen>Tue, 24 Nov 2026 13:33:00 +0100</ext:first_seen>
-      <ext:starts_at>Wed, 02 Dec 2026 00:00:00 +0100</ext:starts_at>
-      <ext:ends_at>Wed, 02 Dec 2026 17:00:00 +0100</ext:ends_at>
-      <georss:point>48.192626 16.354477</georss:point>
-      <description>Linke Wienzeile 106-108 after Hofmühlgasse → Linke Wienzeile 110. Stop relocation of lines 12A and 14A towards Schmelz, Gablenzgasse or Reumannplatz. … [On Wed 02.12.]</description>
-      <content:encoded><![CDATA[Linke Wienzeile 106-108 after Hofmühlgasse → Linke Wienzeile 110. Stop relocation of lines 12A and 14A towards Schmelz, Gablenzgasse or Reumannplatz. …<br/>[On Wed 02.12.]]]></content:encoded>
+      <ext:first_seen>Mon, 23 Nov 2026 14:46:00 +0100</ext:first_seen>
+      <ext:starts_at>Thu, 03 Dec 2026 00:00:00 +0100</ext:starts_at>
+      <ext:ends_at>Fri, 04 Dec 2026 06:00:00 +0100</ext:ends_at>
+      <georss:point>48.256794 16.400300</georss:point>
+      <description>Franz-Jonas-Platz 5-6 → Franz-Jonas-Platz 7-8 (Endhaltestelle Linie 34A). Stop relocation of lines 34A, N29 and N31 towards Bhf. Strebersdorf, Wittelsbachstraße … [From Thu 03.12. until Fri 04.12.]</description>
+      <content:encoded><![CDATA[Franz-Jonas-Platz 5-6 → Franz-Jonas-Platz 7-8 (Endhaltestelle Linie 34A). Stop relocation of lines 34A, N29 and N31 towards Bhf. Strebersdorf, Wittelsbachstraße …<br/>[From Thu 03.12. until Fri 04.12.]]]></content:encoded>
     </item>
     <item>
       <title><![CDATA[8A/58A/58B: Küniglberg, ORF-Zentrum]]></title>
@@ -95,8 +124,8 @@
       <ext:starts_at>Wed, 25 Nov 2026 00:00:00 +0100</ext:starts_at>
       <ext:ends_at>Wed, 02 Dec 2026 07:00:00 +0100</ext:ends_at>
       <georss:point>48.175514 16.291612</georss:point>
-      <description>Verbindungsfahrbahn zwischen Würzburggasse und Küniglberggasse → Küniglberggasse 1-3, temporary stop. Stop relocation of lines 8A, 58A and 58B. … [Until Wed 02.12.]</description>
-      <content:encoded><![CDATA[Verbindungsfahrbahn zwischen Würzburggasse und Küniglberggasse → Küniglberggasse 1-3, temporary stop. Stop relocation of lines 8A, 58A and 58B. …<br/>[Until Wed 02.12.]]]></content:encoded>
+      <description>Verbindungsfahrbahn zwischen Würzburggasse und Küniglberggasse → Küniglberggasse 1-3, temporary stop. Stop relocation of lines 8A, 58A and 58B. … [Today]</description>
+      <content:encoded><![CDATA[Verbindungsfahrbahn zwischen Würzburggasse und Küniglberggasse → Küniglberggasse 1-3, temporary stop. Stop relocation of lines 8A, 58A and 58B. …<br/>[Today]]]></content:encoded>
     </item>
     <item>
       <title><![CDATA[52A/43B/52B: Ulmenstraße]]></title>
@@ -126,34 +155,6 @@
       <georss:point>48.222757 16.375308</georss:point>
       <description>Untere Augartenstraße 40 → Obere Augartenstraße 42. Stop relocation of lines 5A and N31 towards Griegstraße and Stammersdorf respectively. [Until 11.12.]</description>
       <content:encoded><![CDATA[Untere Augartenstraße 40 → Obere Augartenstraße 42. Stop relocation of lines 5A and N31 towards Griegstraße and Stammersdorf respectively.<br/>[Until 11.12.]]]></content:encoded>
-    </item>
-    <item>
-      <title><![CDATA[74A: Rabengasse]]></title>
-      <link>https://www.wienerlinien.at/betriebsinfo</link>
-      <guid isPermaLink="false">a283d0e2e437795796c0e7a743565b30ce8fddbc07070af76ea09899ed55a1e7</guid>
-      <pubDate>Wed, 11 Nov 2026 15:24:00 +0100</pubDate>
-      <source url="https://www.wienerlinien.at/betriebsinfo">Wiener Linien</source>
-      <enclosure url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" length="281823" type="image/jpeg" />
-      <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
-      <ext:first_seen>Wed, 11 Nov 2026 15:24:00 +0100</ext:first_seen>
-      <ext:starts_at>Mon, 16 Nov 2026 00:00:00 +0100</ext:starts_at>
-      <georss:point>48.194051 16.397614</georss:point>
-      <description>Landstraßer Hauptstraße 140 -144 → Landstraßer Hauptstraße opposite 146. Stop relocation of line 74A towards St. Marx. Reason: roadworks. [Since 16.11.]</description>
-      <content:encoded><![CDATA[Landstraßer Hauptstraße 140 -144 → Landstraßer Hauptstraße opposite 146. Stop relocation of line 74A towards St. Marx. Reason: roadworks.<br/>[Since 16.11.]]]></content:encoded>
-    </item>
-    <item>
-      <title><![CDATA[98A: Arztgasse]]></title>
-      <link>https://www.wienerlinien.at/betriebsinfo</link>
-      <guid isPermaLink="false">0f48935e95b229ada01317d43dcef5fe0ca4a5664a8658d1c728212fe235fb80</guid>
-      <pubDate>Wed, 11 Nov 2026 10:22:00 +0100</pubDate>
-      <source url="https://www.wienerlinien.at/betriebsinfo">Wiener Linien</source>
-      <enclosure url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" length="281823" type="image/jpeg" />
-      <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
-      <ext:first_seen>Wed, 11 Nov 2026 10:22:00 +0100</ext:first_seen>
-      <ext:starts_at>Mon, 16 Nov 2026 00:00:00 +0100</ext:starts_at>
-      <georss:point>48.208780 16.510505</georss:point>
-      <description>Lannesstraße before Arztgasse → Arztgasse 107 - 109. Stop relocation of line 98A towards Aspernstraße. Reason: conversion of the stop. [Since 16.11.]</description>
-      <content:encoded><![CDATA[Lannesstraße before Arztgasse → Arztgasse 107 - 109. Stop relocation of line 98A towards Aspernstraße. Reason: conversion of the stop.<br/>[Since 16.11.]]]></content:encoded>
     </item>
   </channel>
 </rss>
