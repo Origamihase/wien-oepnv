@@ -8,33 +8,46 @@
     <atom:link rel="self" type="application/rss+xml" href="https://origamihase.github.io/wien-oepnv/feed.xml" />
     <language>de</language>
     <copyright>Inoffizielles Projekt ohne Verbindung zu Wiener Linien, ÖBB, Stadt Wien und VOR/VAO; maßgeblich sind die verlinkten Originalmeldungen. Code: MIT-Lizenz. Die Meldungstexte bleiben bei ihren Quellen und sind für den Feed gekürzt und bearbeitet: Wiener Linien und Stadt Wien – data.wien.gv.at (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/), ÖBB (© ÖBB, keine offene Lizenz). GeoRSS-Koordinaten: Datenquelle: ÖBB-Infrastruktur AG (https://infrastruktur.oebb.at/de/; GeoNetz, CC BY 3.0 AT, https://creativecommons.org/licenses/by/3.0/at/deed.de), Wiener Linien (OGD-Haltestellen) und Stadt Wien – data.wien.gv.at (CC BY 4.0). Stammstrecken-Daten: Grundlage ist der VAO-„Start“-Zugang der Verkehrsauskunft Österreich VAO GmbH. Details: https://github.com/Origamihase/wien-oepnv/blob/main/NOTICE.md</copyright>
-    <lastBuildDate>Tue, 01 Dec 2026 16:30:46 +0100</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 17:00:52 +0100</lastBuildDate>
     <ttl>15</ttl>
     <item>
-      <title><![CDATA[44: Rettungseinsatz]]></title>
+      <title><![CDATA[U1: Verspätungen]]></title>
       <link>https://www.wienerlinien.at/betriebsinfo</link>
-      <guid isPermaLink="false">c14ad7374d16f14cd0154afd971ba66872a46e7f70c45ab6156ec3ada2b6a22a</guid>
-      <pubDate>Tue, 01 Dec 2026 16:25:00 +0100</pubDate>
+      <guid isPermaLink="false">7eae744fbeb95dced662f8a7c2e8b5356f7b551a99bbc6a607f3b57c8b7b9f42</guid>
+      <pubDate>Tue, 01 Dec 2026 16:45:00 +0100</pubDate>
       <source url="https://www.wienerlinien.at/betriebsinfo">Wiener Linien</source>
       <enclosure url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" length="281823" type="image/jpeg" />
       <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
-      <ext:first_seen>Tue, 01 Dec 2026 16:25:00 +0100</ext:first_seen>
-      <ext:starts_at>Tue, 01 Dec 2026 16:25:00 +0100</ext:starts_at>
-      <description>Linie 44:Unregelmäßige Intervalle in beiden Richtungen Grund: Rettungseinsatz. [Seit 16:25]</description>
-      <content:encoded><![CDATA[Linie 44:Unregelmäßige Intervalle in beiden Richtungen Grund: Rettungseinsatz.<br/>[Seit 16:25]]]></content:encoded>
+      <ext:first_seen>Tue, 01 Dec 2026 16:45:00 +0100</ext:first_seen>
+      <ext:starts_at>Tue, 01 Dec 2026 16:45:00 +0100</ext:starts_at>
+      <description>Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug. [Seit 16:45]</description>
+      <content:encoded><![CDATA[Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.<br/>[Seit 16:45]]]></content:encoded>
     </item>
     <item>
-      <title><![CDATA[58A: Rettungseinsatz]]></title>
+      <title><![CDATA[40/41: Falschparker]]></title>
       <link>https://www.wienerlinien.at/betriebsinfo</link>
-      <guid isPermaLink="false">1ac01349b5411a6b669edd7e3597aefcba45f1e3e624e307398c7afd9d88ae2f</guid>
-      <pubDate>Tue, 01 Dec 2026 15:44:00 +0100</pubDate>
+      <guid isPermaLink="false">0b0aa3f3299c601e02b8ec8ee4e302f584612836c1e6bb3a6dcd683a3abc5919</guid>
+      <pubDate>Tue, 01 Dec 2026 16:39:00 +0100</pubDate>
       <source url="https://www.wienerlinien.at/betriebsinfo">Wiener Linien</source>
       <enclosure url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" length="281823" type="image/jpeg" />
       <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
-      <ext:first_seen>Tue, 01 Dec 2026 16:00:48 +0100</ext:first_seen>
-      <ext:starts_at>Tue, 01 Dec 2026 15:44:00 +0100</ext:starts_at>
-      <description>Unregelmäßige Intervalle in beiden Richtungen. Grund: Rettungseinsatz. [Seit 15:44]</description>
-      <content:encoded><![CDATA[Unregelmäßige Intervalle in beiden Richtungen. Grund: Rettungseinsatz.<br/>[Seit 15:44]]]></content:encoded>
+      <ext:first_seen>Tue, 01 Dec 2026 16:39:00 +0100</ext:first_seen>
+      <ext:starts_at>Tue, 01 Dec 2026 16:39:00 +0100</ext:starts_at>
+      <description>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen. [Seit 16:39]</description>
+      <content:encoded><![CDATA[Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.<br/>[Seit 16:39]]]></content:encoded>
+    </item>
+    <item>
+      <title><![CDATA[37: Falschparker]]></title>
+      <link>https://www.wienerlinien.at/betriebsinfo</link>
+      <guid isPermaLink="false">34fe70062a4c511a8923f4e42a1fb39cc7788c496f3c9af7f97e66d332f7277f</guid>
+      <pubDate>Tue, 01 Dec 2026 16:36:00 +0100</pubDate>
+      <source url="https://www.wienerlinien.at/betriebsinfo">Wiener Linien</source>
+      <enclosure url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" length="281823" type="image/jpeg" />
+      <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
+      <ext:first_seen>Tue, 01 Dec 2026 16:36:00 +0100</ext:first_seen>
+      <ext:starts_at>Tue, 01 Dec 2026 16:36:00 +0100</ext:starts_at>
+      <description>Linie 37:Unregelmäßige Intervalle in beiden Richtungen. Grund: Falschparker. [Seit 16:36]</description>
+      <content:encoded><![CDATA[Linie 37:Unregelmäßige Intervalle in beiden Richtungen. Grund: Falschparker.<br/>[Seit 16:36]]]></content:encoded>
     </item>
     <item>
       <title><![CDATA[9: Falschparker]]></title>
@@ -45,36 +58,9 @@
       <enclosure url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" length="281823" type="image/jpeg" />
       <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
       <ext:first_seen>Tue, 01 Dec 2026 15:03:00 +0100</ext:first_seen>
-      <ext:starts_at>Tue, 01 Dec 2026 16:28:00 +0100</ext:starts_at>
-      <description>Fahrtbehinderung in Richtung Gersthof. Voraussichtlich bis 17:00 Uhr. Grund: Falschparker im Bereich Hormayrgasse. [Seit 16:28]</description>
-      <content:encoded><![CDATA[Fahrtbehinderung in Richtung Gersthof. Voraussichtlich bis 17:00 Uhr. Grund: Falschparker im Bereich Hormayrgasse.<br/>[Seit 16:28]]]></content:encoded>
-    </item>
-    <item>
-      <title><![CDATA[25: Schadhaftes Fahrzeug]]></title>
-      <link>https://www.wienerlinien.at/betriebsinfo</link>
-      <guid isPermaLink="false">7c5ca1cde42eb7177fa98bdeccfc34d94bc5f2e63c05e008a3e5268b80203cdf</guid>
-      <pubDate>Tue, 01 Dec 2026 14:40:45 +0100</pubDate>
-      <source url="https://www.wienerlinien.at/betriebsinfo">Wiener Linien</source>
-      <enclosure url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" length="281823" type="image/jpeg" />
-      <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
-      <ext:first_seen>Tue, 01 Dec 2026 14:40:45 +0100</ext:first_seen>
-      <ext:starts_at>Tue, 01 Dec 2026 14:45:00 +0100</ext:starts_at>
-      <ext:ends_at>Tue, 01 Dec 2026 16:35:00 +0100</ext:ends_at>
-      <description>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen. Ersatzbus 26E hält Karl-Waldbrunner-Platz vor Schloßhofer Straße; Züge halten Donaufelder Straße 175-177. [Seit 14:40]</description>
-      <content:encoded><![CDATA[Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen. Ersatzbus 26E hält Karl-Waldbrunner-Platz vor Schloßhofer Straße; Züge halten Donaufelder Straße 175-177.<br/>[Seit 14:40]]]></content:encoded>
-    </item>
-    <item>
-      <title><![CDATA[60: Falschparker]]></title>
-      <link>https://www.wienerlinien.at/betriebsinfo</link>
-      <guid isPermaLink="false">0c6fac2a8f34464f42aa5982eb08b79eef732903ec1dc89348c10739df0b8093</guid>
-      <pubDate>Tue, 01 Dec 2026 14:31:00 +0100</pubDate>
-      <source url="https://www.wienerlinien.at/betriebsinfo">Wiener Linien</source>
-      <enclosure url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" length="281823" type="image/jpeg" />
-      <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
-      <ext:first_seen>Tue, 01 Dec 2026 14:31:00 +0100</ext:first_seen>
-      <ext:starts_at>Tue, 01 Dec 2026 16:22:00 +0100</ext:starts_at>
-      <description>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen. [Seit 14:31]</description>
-      <content:encoded><![CDATA[Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.<br/>[Seit 14:31]]]></content:encoded>
+      <ext:starts_at>Tue, 01 Dec 2026 16:36:25 +0100</ext:starts_at>
+      <description>Betrieb ab Rosensteingasse. Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen. [Seit 16:28]</description>
+      <content:encoded><![CDATA[Betrieb ab Rosensteingasse. Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.<br/>[Seit 16:28]]]></content:encoded>
     </item>
     <item>
       <title><![CDATA[49: Gleisschaden]]></title>
@@ -89,6 +75,21 @@
       <ext:ends_at>Tue, 01 Dec 2026 22:15:00 +0100</ext:ends_at>
       <description>Betrieb ab Breitensee. [Seit 11:19]</description>
       <content:encoded><![CDATA[Betrieb ab Breitensee.<br/>[Seit 11:19]]]></content:encoded>
+    </item>
+    <item>
+      <title><![CDATA[38A: Oberer Reisenbergweg]]></title>
+      <link>https://www.wienerlinien.at/betriebsinfo</link>
+      <guid isPermaLink="false">3fee6367d9e02a60d11e9f8b3b1a84031267f7bf05b7e103d54f9096d1d76e97</guid>
+      <pubDate>Tue, 01 Dec 2026 16:31:00 +0100</pubDate>
+      <source url="https://www.wienerlinien.at/betriebsinfo">Wiener Linien</source>
+      <enclosure url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" length="281823" type="image/jpeg" />
+      <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
+      <ext:first_seen>Tue, 01 Dec 2026 16:31:00 +0100</ext:first_seen>
+      <ext:starts_at>Tue, 01 Dec 2026 16:31:00 +0100</ext:starts_at>
+      <ext:ends_at>Wed, 02 Dec 2026 05:00:00 +0100</ext:ends_at>
+      <georss:point>48.259425 16.335738</georss:point>
+      <description>Cobenzlgasse 58 → Cobenzlgasse 62. Haltestellenverlegung der Linie 38A in Richtung Kahlenberg. Grund: Gasrohrbruch. [Bis Mi 02.12.]</description>
+      <content:encoded><![CDATA[Cobenzlgasse 58 → Cobenzlgasse 62. Haltestellenverlegung der Linie 38A in Richtung Kahlenberg. Grund: Gasrohrbruch.<br/>[Bis Mi 02.12.]]]></content:encoded>
     </item>
     <item>
       <title><![CDATA[29B/N25: Bauarbeiten]]></title>

@@ -6,7 +6,7 @@
     "name": "aktuelles",
     "refPoiCategoryGroupId": 61,
     "title": "Aktuelles",
-    "trafficInfoNameList": "N20260209-0049, N20260209-3802, N20260209-4915, N20260209-4985, N20260211-5254, N20260210-5248, N20260223-5335, N20260224-5338, N20260325-5566, N20260513-5839, N20260610-5908, N20260610-5910, N20260610-5909, N20260623-5935, N20260625-5942, N20260702-5991, N20260813-6092, N20260808-6083, N20260808-6084, N20260817-6129, N20260820-6141, N20260821-6143, N20260825-6151, N20260831-6164, N20260831-6162, N20260831-6161, N20260908-6177, N20260916-6187, N20260918-6191, N20260923-6203, N20261006-6258, N20261007-6260, N20261009-6270, N20261021-0001, N20261023-0001, N20261104-0002, N20261104-0004, N20261105-0002, N20261106-0002, N20261111-0001, N20261111-0003, N20261111-0004, N20261111-0005, N20261111-0007, N20261012-6272, N20261118-0003, N20261118-0004, N20261119-0001, N20261120-0001, N20261123-0001, N20261123-0002, N20261123-0003, N20261123-0005, N20261124-0001, N20261124-0002, N20261126-0001, N20261130-0002, N20261130-0001, N20261201-0001, N20261201-0005"
+    "trafficInfoNameList": "N20260209-0049, N20260209-3802, N20260209-4915, N20260209-4985, N20260211-5254, N20260210-5248, N20260223-5335, N20260224-5338, N20260325-5566, N20260513-5839, N20260610-5908, N20260610-5910, N20260610-5909, N20260623-5935, N20260625-5942, N20260702-5991, N20260813-6092, N20260808-6083, N20260808-6084, N20260817-6129, N20260820-6141, N20260821-6143, N20260825-6151, N20260831-6164, N20260831-6162, N20260831-6161, N20260908-6177, N20260916-6187, N20260918-6191, N20260923-6203, N20261006-6258, N20261007-6260, N20261009-6270, N20261021-0001, N20261023-0001, N20261104-0002, N20261104-0004, N20261105-0002, N20261106-0002, N20261111-0001, N20261111-0003, N20261111-0004, N20261111-0005, N20261111-0007, N20261012-6272, N20261118-0003, N20261118-0004, N20261119-0001, N20261120-0001, N20261123-0001, N20261123-0002, N20261123-0003, N20261123-0005, N20261124-0001, N20261124-0002, N20261126-0001, N20261130-0002, N20261130-0001, N20261201-0001, N20261201-0005, N20261201-0006"
    },
    {
     "id": -1,
@@ -2845,6 +2845,49 @@
      "validFrom": "2026-12-01T15:01:00.000+0100"
     },
     "title": "Rufbus 41A: Haltestellenverlegung"
+   },
+   {
+    "alertCause": "unknown",
+    "alertCauseId": 0,
+    "description": "<p><strong><u>Haltestellenverlegung der Linie 38A in Richtung Kahlenberg</u></strong></p><p><strong><u>Haltestelle:</u></strong> Oberer Reisenbergweg</p><p><strong><u>Von:</u></strong> Cobenzlgasse 58</p><p><strong><u>Nach:</u></strong> Cobenzlgasse 62</p><p><strong><u>Dauer:</u></strong> 01. Dezember 2026, 16:30 Uhr, voraussichtlich bis Betriebsschluss.</p><p><strong><u>Grund:</u></strong> Gasrohrbruch</p>",
+    "id": "N20261201-0006",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p><strong><u>Haltestellenverlegung der Linie 38A in Richtung Kahlenberg</u></strong></p><p><strong><u>Haltestelle:</u></strong> Oberer Reisenbergweg</p><p><strong><u>Von:</u></strong> Cobenzlgasse 58</p><p><strong><u>Nach:</u></strong> Cobenzlgasse 62</p><p><strong><u>Dauer:</u></strong> 01. Dezember 2026, 16:30 Uhr, voraussichtlich bis Betriebsschluss.</p><p><strong><u>Grund:</u></strong> Gasrohrbruch</p>",
+       "descriptionPlain": "Haltestellenverlegung der Linie 38A in Richtung Kahlenberg Haltestelle: Oberer Reisenbergweg Von: Cobenzlgasse 58 Nach: Cobenzlgasse 62 Dauer: 01. Dezember 2026, 16:30 Uhr, voraussichtlich bis Betriebsschluss. Grund: Gasrohrbruch",
+       "title": "38A: Oberer Reisenbergweg"
+      }
+     }
+    ],
+    "location": {
+     "properties": {
+      "attributes": {},
+      "coordName": "WGS84",
+      "type": "news"
+     },
+     "type": "Feature"
+    },
+    "name": "N20261201-0006",
+    "reasonId": 223,
+    "reasonName": "Haltestellenverlegung",
+    "refPoiCategoryId": 13296,
+    "relatedLines": [
+     "38A"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 438,
+      "lineName": "38A",
+      "vehicleType": "ptBusCity"
+     }
+    ],
+    "time": {
+     "end": "2026-12-02T05:00:00.000+0100",
+     "start": "2026-12-01T16:31:00.000+0100",
+     "validFrom": "2026-12-01T16:31:00.000+0100"
+    },
+    "title": "38A: Oberer Reisenbergweg"
    },
    {
     "alertCause": "undefined alert cause",
