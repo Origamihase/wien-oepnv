@@ -6,7 +6,7 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261201-0052, I20261020-0029, I20260909-0007, I20260925-0011"
+    "trafficInfoNameList": "I20261201-0053, I20261020-0029, I20260909-0007, I20260925-0011"
    },
    {
     "id": 3,
@@ -171,30 +171,30 @@
     "title": "1: Gleisbauarbeiten"
    },
    {
-    "alertCause": "miscellaneous",
-    "alertCauseId": 137,
+    "alertCause": "emergency medical services",
+    "alertCauseId": 14,
     "attributes": {
      "relatedLineTypes": {
       "U2": "ptMetro"
      }
     },
-    "description": "Die Linie U2 fährt derzeit zwischen den Stationen Karlsplatz und Museumsquartier in beiden Richtungen über Gleis 1 und fährt daher unregelmäßig. Voraussichtliche Dauer: 22:00 Uhr. Grund: Betriebsstörung im Haltestellenbereich Karlsplatz.",
-    "descriptionHTML": "<p>Die Linie U2 fährt derzeit zwischen den Stationen Karlsplatz und Museumsquartier in beiden Richtungen über Gleis 1 und fährt daher unregelmäßig.</p><p>Voraussichtliche Dauer: 22:00 Uhr.</p><p>Grund: Betriebsstörung im Haltestellenbereich Karlsplatz.</p>",
+    "description": "Linie U2: Betrieb zwischen den Stationen Donaustadtbrücke und Donaumarina in beiden Richtungen über Gleis 2. Voraussichtliche Dauer: 22:20 Uhr. Grund: Rettungseinsatz im Haltestellenbereich Donaustadtbrücke.",
+    "descriptionHTML": "<p>Linie U2:<br>Betrieb zwischen den Stationen Donaustadtbrücke und Donaumarina in beiden Richtungen über Gleis 2.</p><p>Voraussichtliche Dauer: 22:20 Uhr.</p><p>Grund: Rettungseinsatz im Haltestellenbereich Donaustadtbrücke.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p>Die Linie U2 fährt derzeit zwischen den Stationen Karlsplatz und Museumsquartier in beiden Richtungen über Gleis 1 und fährt daher unregelmäßig.</p><p>Voraussichtliche Dauer: 22:00 Uhr.</p><p>Grund: Betriebsstörung im Haltestellenbereich Karlsplatz.</p>",
-       "descriptionPlain": "Die Linie U2 fährt derzeit zwischen den Stationen Karlsplatz und Museumsquartier in beiden Richtungen über Gleis 1 und fährt daher unregelmäßig. Voraussichtliche Dauer: 22:00 Uhr. Grund: Betriebsstörung im Haltestellenbereich Karlsplatz.",
-       "title": "U2: Betriebsstörung"
+       "descriptionHtml": "<p>Linie U2:<br>Betrieb zwischen den Stationen Donaustadtbrücke und Donaumarina in beiden Richtungen über Gleis 2.</p><p>Voraussichtliche Dauer: 22:20 Uhr.</p><p>Grund: Rettungseinsatz im Haltestellenbereich Donaustadtbrücke.</p>",
+       "descriptionPlain": "Linie U2: Betrieb zwischen den Stationen Donaustadtbrücke und Donaumarina in beiden Richtungen über Gleis 2. Voraussichtliche Dauer: 22:20 Uhr. Grund: Rettungseinsatz im Haltestellenbereich Donaustadtbrücke.",
+       "title": "U2: Rettungseinsatz"
       }
      }
     ],
-    "name": "I20261201-0052",
+    "name": "I20261201-0053",
     "owner": "WL",
-    "parentName": "I20261201-0052",
+    "parentName": "I20261201-0053",
     "priority": "1",
-    "reasonId": 14,
-    "reasonName": "Betriebsstörung",
+    "reasonId": 9,
+    "reasonName": "Rettungseinsatz",
     "refTrafficInfoCategoryId": 2,
     "relatedLines": [
      "U2"
@@ -207,15 +207,15 @@
      }
     ],
     "relatedStops": [
-     4213
+     4256
     ],
     "status": "active",
     "time": {
-     "created": "2026-12-01T20:28:00.000+0100",
-     "lastUpdate": "2026-12-01T21:07:00.000+0100",
-     "start": "2026-12-01T20:27:00.000+0100"
+     "created": "2026-12-01T21:55:00.000+0100",
+     "lastUpdate": "2026-12-01T21:55:00.000+0100",
+     "start": "2026-12-01T21:53:00.000+0100"
     },
-    "title": "U2: Betriebsstörung"
+    "title": "U2: Rettungseinsatz"
    },
    {
     "alertCause": "undefined alert cause",
