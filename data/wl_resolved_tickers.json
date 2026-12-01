@@ -1,41 +1,6 @@
 {
  "version": 1,
  "description": "Display-board tickers (stoerungkurz) of Wiener-Linien incidents WL marked resolved. src/providers/wl_resolved.py drops them while WL still sends them; key = name|start|title. owners: name|start of each ticker -> the incident its start dates, the ticker's title then and, for a ticker rewritten for a newer incident, that incident's begin (rewritten_starts).",
- "tickers": [
-  {
-   "key": "R1539-152|2026-12-01T06:43:58.000+0100|Fahrtbehinderung\nFalschparker",
-   "name": "R1539-152",
-   "title": "Fahrtbehinderung\nFalschparker",
-   "end": "2026-12-01T07:43:00.000+0100",
-   "incident": "I20261201-0004"
-  },
-  {
-   "key": "R1542-152|2026-12-01T06:43:58.000+0100|Fahrtbehinderung\nFalschparker",
-   "name": "R1542-152",
-   "title": "Fahrtbehinderung\nFalschparker",
-   "end": "2026-12-01T07:43:00.000+0100",
-   "incident": "I20261201-0004"
-  },
-  {
-   "key": "R579-152|2026-12-01T06:48:00.000+0100|Falschparker\nUmleitung zum Joachimsthalerplatz",
-   "name": "R579-152",
-   "title": "Falschparker\nUmleitung zum Joachimsthalerplatz",
-   "end": "2026-12-01T07:47:00.000+0100",
-   "incident": "I20261201-0004"
-  }
- ],
- "owners": {
-  "R1539-152|2026-12-01T06:43:58.000+0100": {
-   "incident": "I20261201-0004",
-   "title": "Fahrtbehinderung\nFalschparker"
-  },
-  "R1542-152|2026-12-01T06:43:58.000+0100": {
-   "incident": "I20261201-0004",
-   "title": "Fahrtbehinderung\nFalschparker"
-  },
-  "R579-152|2026-12-01T06:48:00.000+0100": {
-   "incident": "I20261201-0004",
-   "title": "Falschparker\nUmleitung zum Joachimsthalerplatz"
-  }
- }
+ "tickers": [],
+ "owners": {}
 }
