@@ -3,13 +3,6 @@
  "description": "Display-board tickers (stoerungkurz) of Wiener-Linien incidents WL marked resolved. src/providers/wl_resolved.py drops them while WL still sends them; key = name|start|title. owners: name|start of each ticker -> the incident its start dates, the ticker's title then and, for a ticker rewritten for a newer incident, that incident's begin (rewritten_starts).",
  "tickers": [
   {
-   "key": "R1465-152|2026-12-01T11:04:56.000+0100|Gleisschaden\nBetrieb ab Reinlgasse",
-   "name": "R1465-152",
-   "title": "Gleisschaden\nBetrieb ab Reinlgasse",
-   "end": "2026-12-01T12:08:00.000+0100",
-   "incident": "I20261201-0012"
-  },
-  {
    "key": "R1539-152|2026-12-01T11:03:54.000+0100|Fahrtbehinderung\nGleisschaden",
    "name": "R1539-152",
    "title": "Fahrtbehinderung\nGleisschaden",
@@ -45,48 +38,6 @@
    "incident": "I20261201-0012"
   },
   {
-   "key": "R1551-152|2026-12-01T11:05:24.000+0100|Gleisschaden\nBetrieb ab Reinlgasse",
-   "name": "R1551-152",
-   "title": "Gleisschaden\nBetrieb ab Reinlgasse",
-   "end": "2026-12-01T12:08:00.000+0100",
-   "incident": "I20261201-0012"
-  },
-  {
-   "key": "R1552-152|2026-12-01T11:05:24.000+0100|Gleisschaden\nBetrieb ab Reinlgasse",
-   "name": "R1552-152",
-   "title": "Gleisschaden\nBetrieb ab Reinlgasse",
-   "end": "2026-12-01T12:08:00.000+0100",
-   "incident": "I20261201-0012"
-  },
-  {
-   "key": "R1553-152|2026-12-01T11:05:24.000+0100|Gleisschaden\nBetrieb ab Reinlgasse",
-   "name": "R1553-152",
-   "title": "Gleisschaden\nBetrieb ab Reinlgasse",
-   "end": "2026-12-01T12:08:00.000+0100",
-   "incident": "I20261201-0012"
-  },
-  {
-   "key": "R1554-152|2026-12-01T11:05:24.000+0100|Gleisschaden\nBetrieb ab Reinlgasse",
-   "name": "R1554-152",
-   "title": "Gleisschaden\nBetrieb ab Reinlgasse",
-   "end": "2026-12-01T12:08:00.000+0100",
-   "incident": "I20261201-0012"
-  },
-  {
-   "key": "R1555-152|2026-12-01T11:05:24.000+0100|Gleisschaden\nBetrieb ab Reinlgasse",
-   "name": "R1555-152",
-   "title": "Gleisschaden\nBetrieb ab Reinlgasse",
-   "end": "2026-12-01T12:08:00.000+0100",
-   "incident": "I20261201-0012"
-  },
-  {
-   "key": "R1556-152|2026-12-01T11:05:24.000+0100|Gleisschaden\nBetrieb ab Reinlgasse",
-   "name": "R1556-152",
-   "title": "Gleisschaden\nBetrieb ab Reinlgasse",
-   "end": "2026-12-01T12:08:00.000+0100",
-   "incident": "I20261201-0012"
-  },
-  {
    "key": "R1558-152|2026-12-01T11:05:54.000+0100|Gleisschaden\nZüge halten bei Linie 10",
    "name": "R1558-152",
    "title": "Gleisschaden\nZüge halten bei Linie 10",
@@ -95,30 +46,6 @@
   }
  ],
  "owners": {
-  "R1452-149|2026-12-01T11:21:58.000+0100": {
-   "incident": "I20261201-0014",
-   "title": "Fahrtbehinderung\nGleisschaden"
-  },
-  "R1454-149|2026-12-01T11:21:58.000+0100": {
-   "incident": "I20261201-0014",
-   "title": "Fahrtbehinderung\nGleisschaden"
-  },
-  "R1455-149|2026-12-01T11:21:58.000+0100": {
-   "incident": "I20261201-0014",
-   "title": "Fahrtbehinderung\nGleisschaden"
-  },
-  "R1456-149|2026-12-01T11:21:58.000+0100": {
-   "incident": "I20261201-0014",
-   "title": "Fahrtbehinderung\nGleisschaden"
-  },
-  "R1457-149|2026-12-01T11:21:58.000+0100": {
-   "incident": "I20261201-0014",
-   "title": "Fahrtbehinderung\nGleisschaden"
-  },
-  "R1458-149|2026-12-01T11:21:58.000+0100": {
-   "incident": "I20261201-0014",
-   "title": "Fahrtbehinderung\nGleisschaden"
-  },
   "R1462-149|2026-12-01T11:22:28.000+0100": {
    "incident": "I20261201-0014",
    "title": "Gleisschaden\nBetrieb ab Breitensee"
@@ -134,10 +61,6 @@
   "R1465-149|2026-12-01T11:22:28.000+0100": {
    "incident": "I20261201-0014",
    "title": "Gleisschaden\nBetrieb ab Breitensee"
-  },
-  "R1465-152|2026-12-01T11:04:56.000+0100": {
-   "incident": "I20261201-0012",
-   "title": "Gleisschaden\nBetrieb ab Reinlgasse"
   },
   "R1466-149|2026-12-01T11:22:28.000+0100": {
    "incident": "I20261201-0014",
@@ -183,30 +106,6 @@
    "incident": "I20261201-0012",
    "title": "Fahrtbehinderung\nGleisschaden"
   },
-  "R1551-152|2026-12-01T11:05:24.000+0100": {
-   "incident": "I20261201-0012",
-   "title": "Gleisschaden\nBetrieb ab Reinlgasse"
-  },
-  "R1552-152|2026-12-01T11:05:24.000+0100": {
-   "incident": "I20261201-0012",
-   "title": "Gleisschaden\nBetrieb ab Reinlgasse"
-  },
-  "R1553-152|2026-12-01T11:05:24.000+0100": {
-   "incident": "I20261201-0012",
-   "title": "Gleisschaden\nBetrieb ab Reinlgasse"
-  },
-  "R1554-152|2026-12-01T11:05:24.000+0100": {
-   "incident": "I20261201-0012",
-   "title": "Gleisschaden\nBetrieb ab Reinlgasse"
-  },
-  "R1555-152|2026-12-01T11:05:24.000+0100": {
-   "incident": "I20261201-0012",
-   "title": "Gleisschaden\nBetrieb ab Reinlgasse"
-  },
-  "R1556-152|2026-12-01T11:05:24.000+0100": {
-   "incident": "I20261201-0012",
-   "title": "Gleisschaden\nBetrieb ab Reinlgasse"
-  },
   "R1558-152|2026-12-01T11:05:54.000+0100": {
    "incident": "I20261201-0012",
    "title": "Gleisschaden\nZüge halten bei Linie 10"
@@ -230,10 +129,6 @@
   "R211-137|2026-12-01T11:52:58.000+0100": {
    "incident": "I20261201-0015",
    "title": "Fahrtbehinderung\nFalschparker"
-  },
-  "R3375-149|2026-12-01T11:21:59.000+0100": {
-   "incident": "I20261201-0014",
-   "title": "Fahrtbehinderung\nGleisschaden"
   },
   "R3376-149|2026-12-01T11:22:29.000+0100": {
    "incident": "I20261201-0014",
