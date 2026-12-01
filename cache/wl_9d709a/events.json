@@ -566,6 +566,22 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
+    "title": "13A: Fahrtbehinderung Falschparker",
+    "description": "Linie 13A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "abd7013f396c98ff91e5b8d63339a5b8519457bc53d3feaf1a6969c91967d81d",
+    "pubDate": "2026-12-01T14:50:00+01:00",
+    "starts_at": "2026-12-01T14:52:17+01:00",
+    "ends_at": null,
+    "_identity": "wl|störung|L=13A|D=2026-12-01|TK=falschparker",
+    "_wl_ids": [
+      "I20261201-0030"
+    ],
+    "_incident_start": "2026-12-01T14:50:00+01:00"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
     "title": "18: Haltestelle Stadionbrücke im Rahmen des Straßenbahn-Neubaus der Linie 18 aufgelassen. Bitte auf nahegelegene Haltestellen ausweichen.",
     "description": "Haltestelle Stadionbrücke im Rahmen des Straßenbahn-Neubaus der Linie 18 aufgelassen. Bitte auf nahegelegene Haltestellen ausweichen.",
     "link": "https://www.wienerlinien.at/betriebsinfo",
@@ -574,6 +590,22 @@
     "starts_at": "2026-07-13T14:07:00+02:00",
     "ends_at": "2026-12-31T14:07:00+01:00",
     "_identity": "wl|störung|L=18|D=2026-07-13|TK=haltestelle stadionbrücke im rahmen des strassenbahn neubaus der linie 18 aufgelassen bitte auf nahegelegene haltestellen ausweichen"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
+    "title": "1A: Herabstürzende Gebäudeteile",
+    "description": "Linie 1A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "af49ba51478fd2a0289c86f7bb4fdb3c83eb24a2e2a70af5ee2c6e8d8e987448",
+    "pubDate": "2026-12-01T14:36:00+01:00",
+    "starts_at": "2026-12-01T14:36:00+01:00",
+    "ends_at": null,
+    "_identity": "wl|störung|L=1A|D=2026-12-01|TK=1a herabstürzende gebäudeteile",
+    "_wl_ids": [
+      "I20261201-0028"
+    ],
+    "_incident_start": "2026-12-01T14:36:00+01:00"
   },
   {
     "source": "Wiener Linien",
@@ -698,18 +730,54 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
-    "title": "26A: Rettungseinsatz",
-    "description": "Linie 26A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Rettungseinsatz.",
+    "title": "25: Schadhaftes Fahrzeug",
+    "description": "Linie 25: Kein Betrieb zwischen Kagran U und Donauspital U. Voraussichtliche Dauer: 15:15 Uhr. Grund: Schadhaftes Fahrzeug im Haltestellenbereich Kagran U.",
     "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "0245b6164e8aeaf5bf219cd1cff1358fe2406e2c522e5ac88f5e5fc5c5e87abe",
-    "pubDate": "2026-12-01T13:08:00+01:00",
-    "starts_at": "2026-12-01T13:08:00+01:00",
+    "guid": "76ec352854b559b2d1c07ec729df49b28debe6671b359e8312bc178e8f701468",
+    "pubDate": "2026-12-01T14:45:00+01:00",
+    "starts_at": "2026-12-01T14:45:00+01:00",
     "ends_at": null,
-    "_identity": "wl|störung|L=26A|D=2026-12-01|TK=rettungseinsatz",
+    "_identity": "wl|störung|L=25|D=2026-12-01|TK=25 schadhaftes fahrzeug",
     "_wl_ids": [
-      "I20261201-0020"
+      "I20261201-0029"
     ],
-    "_incident_start": "2026-12-01T13:08:00+01:00"
+    "_incident_start": "2026-12-01T14:45:00+01:00"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
+    "title": "25: Fahrtbehinderung Schadhafter Zug",
+    "description": "Fahrtbehinderung\nSchadhafter Zug",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "abc260bf756a8d0275a4ce51c5b124812c4c380b787e4c627f39df2747b1c157",
+    "pubDate": "2026-12-01T14:40:46+01:00",
+    "starts_at": "2026-12-01T14:40:46+01:00",
+    "ends_at": "2026-12-01T15:40:00+01:00",
+    "_identity": "wl|störung|L=25|D=2026-12-01|TK=fahrtbehinderung schadhafter zug"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
+    "title": "25: Schadhafter Zug Betrieb ab Donauspital",
+    "description": "Schadhafter Zug\nBetrieb ab Donauspital",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "7c5ca1cde42eb7177fa98bdeccfc34d94bc5f2e63c05e008a3e5268b80203cdf",
+    "pubDate": "2026-12-01T14:40:45+01:00",
+    "starts_at": "2026-12-01T14:40:47+01:00",
+    "ends_at": "2026-12-01T15:46:00+01:00",
+    "_identity": "wl|störung|L=25|D=2026-12-01|TK=schadhafter zug betrieb ab donauspital"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
+    "title": "25: Schadhafter Zug Betrieb ab Kagran",
+    "description": "Schadhafter Zug\nBetrieb ab Kagran",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "034925fef1aa3638e7a6aa672cab9e7459748a47ef84c27b3354b1a6cd706c87",
+    "pubDate": "2026-12-01T14:48:47+01:00",
+    "starts_at": "2026-12-01T14:48:47+01:00",
+    "ends_at": "2026-12-01T15:47:00+01:00",
+    "_identity": "wl|störung|L=25|D=2026-12-01|TK=schadhafter zug betrieb ab kagran"
   },
   {
     "source": "Wiener Linien",
@@ -870,30 +938,6 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
-    "title": "52: Fahrtbehinderung Fremder Verkehrsunfall",
-    "description": "Fahrtbehinderung\nFremder Verkehrsunfall",
-    "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "e757b5f53350489b6cc9d28e997a7328f3f09aafedfcb922dac191bb8cf7ab33",
-    "pubDate": "2026-12-01T13:40:00+01:00",
-    "starts_at": "2026-12-01T13:40:00+01:00",
-    "ends_at": "2026-12-01T14:47:00+01:00",
-    "_identity": "wl|störung|L=52|D=2026-12-01|TK=fahrtbehinderung fremder verkehrsunfall"
-  },
-  {
-    "source": "Wiener Linien",
-    "category": "Störung",
-    "title": "52: Fremdunfall Betrieb ab Reinlgasse",
-    "description": "Fremdunfall\nBetrieb ab Reinlgasse",
-    "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "588752b84c10a9f2d130dbffbc24f3de377ff8d58418b4dc107f031457c052d1",
-    "pubDate": "2026-12-01T13:45:39+01:00",
-    "starts_at": "2026-12-01T13:48:42+01:00",
-    "ends_at": "2026-12-01T14:47:00+01:00",
-    "_identity": "wl|störung|L=52|D=2026-12-01|TK=fremdunfall betrieb ab reinlgasse"
-  },
-  {
-    "source": "Wiener Linien",
-    "category": "Störung",
     "title": "5B: Busse halten Pappenheimgasse 24-28",
     "description": "Bauarbeiten\nBusse halten Pappenheimgasse 24-28",
     "link": "https://www.wienerlinien.at/betriebsinfo",
@@ -902,6 +946,38 @@
     "starts_at": "2026-12-01T04:45:18+01:00",
     "ends_at": "2026-12-01T23:59:59+01:00",
     "_identity": "wl|störung|L=5B|D=2026-12-01|TK=busse halten pappenheimgasse 24 28"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
+    "title": "5: Gegenstände auf der Fahrbahn",
+    "description": "Linie 5: Unregelmäßige Intervalle in beiden Richtungen. Grund: Gegenstände auf der Fahrbahn.",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "648e4a3836799b49fac30c5a344b49839ea6c32fe8306bdaf0489be9fefe99cf",
+    "pubDate": "2026-12-01T14:29:00+01:00",
+    "starts_at": "2026-12-01T14:29:00+01:00",
+    "ends_at": "2026-12-01T15:05:00+01:00",
+    "_identity": "wl|störung|L=5|D=2026-12-01|TK=5 gegenstände auf der fahrbahn",
+    "_wl_ids": [
+      "I20261201-0026"
+    ],
+    "_incident_start": "2026-12-01T14:29:00+01:00"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
+    "title": "60: Fahrtbehinderung Falschparker",
+    "description": "Linie 60: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "0c6fac2a8f34464f42aa5982eb08b79eef732903ec1dc89348c10739df0b8093",
+    "pubDate": "2026-12-01T14:31:00+01:00",
+    "starts_at": "2026-12-01T14:50:46+01:00",
+    "ends_at": null,
+    "_identity": "wl|störung|L=60|D=2026-12-01|TK=falschparker",
+    "_wl_ids": [
+      "I20261201-0027"
+    ],
+    "_incident_start": "2026-12-01T14:31:00+01:00"
   },
   {
     "source": "Wiener Linien",

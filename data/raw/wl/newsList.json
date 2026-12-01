@@ -2770,7 +2770,7 @@
       "de": {
        "descriptionHtml": "<p>Wegen des hohen Fahrgastaufkommens in Zusammenhang mit einer Veranstaltung können die Klapprampen der U-Bahnzüge der Linie U4 nicht ausgefahren werden. Bitte achten Sie beim Ein- und Aussteigen besonders auf den Spalt zwischen Zug und Bahnsteig.</p><p>Due to the high number of passengers attending an event, the folding ramps on line U3 underground trains cannot be deployed. Please mind the gap between the platform and the train when boarding or alighting.</p><p>Zeitraum | Duration:<br>05.12.2026, 20:30 - 05.12.2026, 23:00.</p>",
        "descriptionPlain": "Wegen des hohen Fahrgastaufkommens in Zusammenhang mit einer Veranstaltung können die Klapprampen der U-Bahnzüge der Linie U4 nicht ausgefahren werden. Bitte achten Sie beim Ein- und Aussteigen besonders auf den Spalt zwischen Zug und Bahnsteig. Due to the high number of passengers attending an event, the folding ramps on line U3 underground trains cannot be deployed. Please mind the gap between the platform and the train when boarding or alighting. Zeitraum | Duration: 05.12.2026, 20:30 - 05.12.2026, 23:00.",
-       "title": ": Klapprampensperre"
+       "title": "U4: Klapprampensperre"
       }
      }
     ],
@@ -2787,14 +2787,21 @@
     "reasonName": "Klapprampensperre",
     "refPoiCategoryId": 13296,
     "relatedLines": [
-     ""
+     "U4"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 304,
+      "lineName": "U4",
+      "vehicleType": "ptMetro"
+     }
     ],
     "time": {
      "end": "2026-12-05T23:00:00.000+0100",
      "start": "2026-12-01T07:34:00.000+0100",
      "validFrom": "2026-12-03T07:34:00.000+0100"
     },
-    "title": ": Klapprampensperre"
+    "title": "U4: Klapprampensperre"
    },
    {
     "alertCause": "undefined alert cause",
@@ -3232,8 +3239,8 @@
      ],
      "reason": "",
      "relatedLines": [
-      "U4",
-      "U6"
+      "U6",
+      "U4"
      ],
      "station": "Längenfeldgasse",
      "status": "geplante Wartung",
@@ -3247,8 +3254,8 @@
     "reasonName": "undefined",
     "refPoiCategoryId": -1,
     "relatedLines": [
-     "U4",
-     "U6"
+     "U6",
+     "U4"
     ],
     "relatedStops": [
      4437,
@@ -3273,8 +3280,8 @@
      ],
      "reason": "",
      "relatedLines": [
-      "U4",
-      "U6"
+      "U6",
+      "U4"
      ],
      "station": "Längenfeldgasse",
      "status": "geplante Wartung",
@@ -3288,8 +3295,8 @@
     "reasonName": "undefined",
     "refPoiCategoryId": -1,
     "relatedLines": [
-     "U4",
-     "U6"
+     "U6",
+     "U4"
     ],
     "relatedStops": [
      4438,

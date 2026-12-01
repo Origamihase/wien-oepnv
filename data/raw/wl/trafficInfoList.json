@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261201-0025, I20261201-0024, I20261201-0023-F01, I20261201-0022-F01, I20261020-0029, I20261201-0020, I20260909-0007, I20260925-0011"
+    "trafficInfoNameList": "I20261201-0029, I20261201-0026, I20261201-0025, I20261201-0024, I20261201-0023-F01, I20261201-0027-F01, I20261201-0022-F01, I20261201-0028-F01, I20261020-0029, I20261201-0030-F01, I20260909-0007, I20260925-0011"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R2373-125, R2373-126, R2373-127, R2370-125, R2371-125, R2372-125, R1876-101, R1875-101, R1884-101, R1883-101, R1882-101, R1881-101, R1880-101, R2380-627, R2378-627, R2343-125, R2343-626, R2359-125, R2345-127, R2379-627, R293-474, R318-437, R401-101, R2558-125, R3886-480, R1974-466, R1199-205, R1541-152, R1542-152, R1539-152, R1540-152, R1543-152, R1558-152, R1469-149, R1466-149, R1462-149, R1463-149, R1464-149, R1465-149, R1467-149, R1468-149, R3376-149, R1557-152, R1556-152, R1555-152, R1554-152, R1553-152, R1551-152, R1552-152, R1465-152, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R2378-627, R2345-127, R2359-125, R2343-626, R2343-125, R1876-101, R1875-101, R1884-101, R1883-101, R1882-101, R1881-101, R1880-101, R2380-627, R2379-627, R2373-126, R2373-127, R2373-125, R2372-125, R2371-125, R2370-125, R293-474, R318-437, R401-101, R2558-125, R3886-480, R1974-466, R1199-205, R1543-152, R1468-149, R1469-149, R1462-149, R1463-149, R1464-149, R1465-149, R1466-149, R1467-149, R3376-149, R1606-160, R1627-160, R1628-160, R1629-160, R1607-160, R1626-160, R1625-160, R893-125, R894-125, R880-125, R1011-125, R1009-125, R1005-125, R1006-125, R1007-125, R1008-125, R1010-125, R2601-125, R1012-125, R1013-125, R1021-125, R1630-160, R1633-160, R1632-160, R1631-160, R1634-160, R697-413, R693-413, R696-413, R698-413, R695-413, R694-413, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -169,51 +169,6 @@
      "start": "2026-10-20T11:58:00.000+0200"
     },
     "title": "1: Gleisbauarbeiten"
-   },
-   {
-    "alertCause": "emergency medical services",
-    "alertCauseId": 14,
-    "attributes": {
-     "relatedLineTypes": {
-      "26A": "ptBusCity"
-     }
-    },
-    "description": "Linie 26A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Rettungseinsatz.",
-    "descriptionHTML": "<p>Linie 26A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Rettungseinsatz.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 26A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Rettungseinsatz.</p>",
-       "descriptionPlain": "Linie 26A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Rettungseinsatz.",
-       "title": "26A: Rettungseinsatz"
-      }
-     }
-    ],
-    "name": "I20261201-0020",
-    "owner": "WL",
-    "parentName": "I20261201-0020",
-    "priority": "1",
-    "reasonId": 9,
-    "reasonName": "Rettungseinsatz",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "26A"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 426,
-      "lineName": "26A",
-      "vehicleType": "ptBusCity"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-01T13:09:00.000+0100",
-     "lastUpdate": "2026-12-01T13:09:00.000+0100",
-     "resume": "2026-12-01T13:08:00.000+0100",
-     "start": "2026-12-01T13:08:00.000+0100"
-    },
-    "title": "26A: Rettungseinsatz"
    },
    {
     "alertCause": "accident",
@@ -404,6 +359,467 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
+    "attributes": {
+     "relatedLineTypes": {
+      "5": "ptTram"
+     }
+    },
+    "description": "Linie 5: Unregelmäßige Intervalle in beiden Richtungen. Grund: Gegenstände auf der Fahrbahn.",
+    "descriptionHTML": "<p><strong>Linie 5:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Gegenstände auf der Fahrbahn.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p><strong>Linie 5:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Gegenstände auf der Fahrbahn.</p>",
+       "descriptionPlain": "Linie 5: Unregelmäßige Intervalle in beiden Richtungen. Grund: Gegenstände auf der Fahrbahn.",
+       "title": "5: Gegenstände auf der Fahrbahn"
+      }
+     }
+    ],
+    "name": "I20261201-0026",
+    "owner": "WL",
+    "parentName": "I20261201-0026",
+    "priority": "1",
+    "reasonId": 86,
+    "reasonName": "Gegenstände auf der Fahrbahn",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "5"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 105,
+      "lineName": "5",
+      "vehicleType": "ptTram"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-01T14:31:00.000+0100",
+     "end": "2026-12-01T15:05:00.000+0100",
+     "lastUpdate": "2026-12-01T14:55:00.000+0100",
+     "resume": "2026-12-01T14:29:00.000+0100",
+     "start": "2026-12-01T14:29:00.000+0100"
+    },
+    "title": "5: Gegenstände auf der Fahrbahn"
+   },
+   {
+    "alertCause": "vehicle on the line",
+    "alertCauseId": 71,
+    "attributes": {
+     "relatedLineTypes": {
+      "60": "ptTram"
+     }
+    },
+    "description": "Linie 60: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 60: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 60: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 60: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "60: Falschparker"
+      }
+     }
+    ],
+    "location": "Geßlgasse",
+    "name": "I20261201-0027-F01",
+    "owner": "WL",
+    "parentName": "I20261201-0027",
+    "priority": "1",
+    "reasonId": 25,
+    "reasonName": "Falschparker",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "60"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 160,
+      "lineName": "60",
+      "vehicleType": "ptTram"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-01T14:53:00.000+0100",
+     "lastUpdate": "2026-12-01T14:53:00.000+0100",
+     "resume": "2026-12-01T14:53:00.000+0100",
+     "start": "2026-12-01T14:31:00.000+0100"
+    },
+    "title": "60: Falschparker"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "attributes": {
+     "relatedLineTypes": {
+      "1A": "ptBusCity"
+     }
+    },
+    "description": "Linie 1A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 1A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 1A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 1A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "1A: Herabstürzende Gebäudeteile"
+      }
+     }
+    ],
+    "location": "Habsburgergasse",
+    "name": "I20261201-0028-F01",
+    "owner": "WL",
+    "parentName": "I20261201-0028",
+    "priority": "1",
+    "reasonId": 91,
+    "reasonName": "Herabstürzende Gebäudeteile",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "1A"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 401,
+      "lineName": "1A",
+      "vehicleType": "ptBusCity"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-01T14:41:00.000+0100",
+     "lastUpdate": "2026-12-01T14:41:00.000+0100",
+     "resume": "2026-12-01T14:41:00.000+0100",
+     "start": "2026-12-01T14:36:00.000+0100"
+    },
+    "title": "1A: Herabstürzende Gebäudeteile"
+   },
+   {
+    "alertCause": "defective vehicle",
+    "alertCauseId": 53,
+    "attributes": {
+     "relatedLineTypes": {
+      "25": "ptTram"
+     }
+    },
+    "description": "Linie 25: Kein Betrieb zwischen Kagran U und Donauspital U. Voraussichtliche Dauer: 15:15 Uhr. Grund: Schadhaftes Fahrzeug im Haltestellenbereich Kagran U.",
+    "descriptionHTML": "<p>Linie 25:<br>Kein Betrieb zwischen Kagran U und Donauspital U.</p><p>Voraussichtliche Dauer: 15:15 Uhr.</p><p>Grund: Schadhaftes Fahrzeug im Haltestellenbereich Kagran U.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 25:<br>Kein Betrieb zwischen Kagran U und Donauspital U.</p><p>Voraussichtliche Dauer: 15:15 Uhr.</p><p>Grund: Schadhaftes Fahrzeug im Haltestellenbereich Kagran U.</p>",
+       "descriptionPlain": "Linie 25: Kein Betrieb zwischen Kagran U und Donauspital U. Voraussichtliche Dauer: 15:15 Uhr. Grund: Schadhaftes Fahrzeug im Haltestellenbereich Kagran U.",
+       "title": "25: Schadhaftes Fahrzeug"
+      }
+     }
+    ],
+    "name": "I20261201-0029",
+    "owner": "WL",
+    "parentName": "I20261201-0029",
+    "priority": "1",
+    "reasonId": 20,
+    "reasonName": "Schadhaftes Fahrzeug",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "25"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 125,
+      "lineName": "25",
+      "vehicleType": "ptTram"
+     }
+    ],
+    "relatedStops": [
+     2634
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-01T14:46:00.000+0100",
+     "lastUpdate": "2026-12-01T14:46:00.000+0100",
+     "start": "2026-12-01T14:45:00.000+0100"
+    },
+    "title": "25: Schadhaftes Fahrzeug"
+   },
+   {
+    "alertCause": "vehicle on the line",
+    "alertCauseId": 71,
+    "attributes": {
+     "relatedLineTypes": {
+      "13A": "ptBusCity"
+     }
+    },
+    "description": "Linie 13A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 13A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 13A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 13A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "13A: Falschparker"
+      }
+     }
+    ],
+    "location": "Weyringergasse 28",
+    "name": "I20261201-0030-F01",
+    "owner": "WL",
+    "parentName": "I20261201-0030",
+    "priority": "1",
+    "reasonId": 25,
+    "reasonName": "Falschparker",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "13A"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 413,
+      "lineName": "13A",
+      "vehicleType": "ptBusCity"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-01T14:53:00.000+0100",
+     "lastUpdate": "2026-12-01T14:53:00.000+0100",
+     "resume": "2026-12-01T14:53:00.000+0100",
+     "start": "2026-12-01T14:50:00.000+0100"
+    },
+    "title": "13A: Falschparker"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Schadhafter Zug\nBetrieb ab Donauspital",
+    "name": "R1005-125",
+    "owner": "WL",
+    "parentName": "R1005-125",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "25"
+    ],
+    "relatedStops": [
+     1005
+    ],
+    "time": {
+     "end": "2026-12-01T15:46:00.000+0100",
+     "start": "2026-12-01T14:40:46.000+0100"
+    },
+    "title": "Schadhafter Zug\nBetrieb ab Donauspital"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Schadhafter Zug\nBetrieb ab Donauspital",
+    "name": "R1006-125",
+    "owner": "WL",
+    "parentName": "R1006-125",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "25"
+    ],
+    "relatedStops": [
+     1006
+    ],
+    "time": {
+     "end": "2026-12-01T15:46:00.000+0100",
+     "start": "2026-12-01T14:40:46.000+0100"
+    },
+    "title": "Schadhafter Zug\nBetrieb ab Donauspital"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Schadhafter Zug\nBetrieb ab Donauspital",
+    "name": "R1007-125",
+    "owner": "WL",
+    "parentName": "R1007-125",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "25"
+    ],
+    "relatedStops": [
+     1007
+    ],
+    "time": {
+     "end": "2026-12-01T15:46:00.000+0100",
+     "start": "2026-12-01T14:40:46.000+0100"
+    },
+    "title": "Schadhafter Zug\nBetrieb ab Donauspital"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Schadhafter Zug\nBetrieb ab Donauspital",
+    "name": "R1008-125",
+    "owner": "WL",
+    "parentName": "R1008-125",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "25"
+    ],
+    "relatedStops": [
+     1008
+    ],
+    "time": {
+     "end": "2026-12-01T15:46:00.000+0100",
+     "start": "2026-12-01T14:40:46.000+0100"
+    },
+    "title": "Schadhafter Zug\nBetrieb ab Donauspital"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Schadhafter Zug\nBetrieb ab Donauspital",
+    "name": "R1009-125",
+    "owner": "WL",
+    "parentName": "R1009-125",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "25"
+    ],
+    "relatedStops": [
+     1009
+    ],
+    "time": {
+     "end": "2026-12-01T15:46:00.000+0100",
+     "start": "2026-12-01T14:40:46.000+0100"
+    },
+    "title": "Schadhafter Zug\nBetrieb ab Donauspital"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Schadhafter Zug\nBetrieb ab Donauspital",
+    "name": "R1010-125",
+    "owner": "WL",
+    "parentName": "R1010-125",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "25"
+    ],
+    "relatedStops": [
+     1010
+    ],
+    "time": {
+     "end": "2026-12-01T15:46:00.000+0100",
+     "start": "2026-12-01T14:40:46.000+0100"
+    },
+    "title": "Schadhafter Zug\nBetrieb ab Donauspital"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nSchadhafter Zug",
+    "name": "R1011-125",
+    "owner": "WL",
+    "parentName": "R1011-125",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "25"
+    ],
+    "relatedStops": [
+     1011
+    ],
+    "time": {
+     "end": "2026-12-01T15:40:00.000+0100",
+     "start": "2026-12-01T14:40:46.000+0100"
+    },
+    "title": "Fahrtbehinderung\nSchadhafter Zug"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Schadhafter Zug\nBetrieb ab Kagran",
+    "name": "R1012-125",
+    "owner": "WL",
+    "parentName": "R1012-125",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "25"
+    ],
+    "relatedStops": [
+     1012
+    ],
+    "time": {
+     "end": "2026-12-01T15:47:00.000+0100",
+     "start": "2026-12-01T14:48:47.000+0100"
+    },
+    "title": "Schadhafter Zug\nBetrieb ab Kagran"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Schadhafter Zug\nBetrieb ab Kagran",
+    "name": "R1013-125",
+    "owner": "WL",
+    "parentName": "R1013-125",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "25"
+    ],
+    "relatedStops": [
+     1013
+    ],
+    "time": {
+     "end": "2026-12-01T15:47:00.000+0100",
+     "start": "2026-12-01T14:48:47.000+0100"
+    },
+    "title": "Schadhafter Zug\nBetrieb ab Kagran"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Schadhafter Zug\nBetrieb ab Kagran",
+    "name": "R1021-125",
+    "owner": "WL",
+    "parentName": "R1021-125",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "25"
+    ],
+    "relatedStops": [
+     1021
+    ],
+    "time": {
+     "end": "2026-12-01T15:47:00.000+0100",
+     "start": "2026-12-01T14:48:47.000+0100"
+    },
+    "title": "Schadhafter Zug\nBetrieb ab Kagran"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
     "description": "Bauarbeiten\nBusse halten Pappenheimgasse 24-28",
     "name": "R1199-205",
     "owner": "WL",
@@ -519,29 +935,6 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Fremdunfall\nBetrieb ab Reinlgasse",
-    "name": "R1465-152",
-    "owner": "WL",
-    "parentName": "R1465-152",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "52"
-    ],
-    "relatedStops": [
-     1465
-    ],
-    "time": {
-     "end": "2026-12-01T14:47:00.000+0100",
-     "start": "2026-12-01T13:48:42.000+0100"
-    },
-    "title": "Fremdunfall\nBetrieb ab Reinlgasse"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
     "description": "Gleisschaden\nBetrieb ab Breitensee",
     "name": "R1466-149",
     "owner": "WL",
@@ -634,98 +1027,6 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nFremder Verkehrsunfall",
-    "name": "R1539-152",
-    "owner": "WL",
-    "parentName": "R1539-152",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "52"
-    ],
-    "relatedStops": [
-     1539
-    ],
-    "time": {
-     "end": "2026-12-01T14:47:00.000+0100",
-     "start": "2026-12-01T11:03:54.000+0100"
-    },
-    "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nFremder Verkehrsunfall",
-    "name": "R1540-152",
-    "owner": "WL",
-    "parentName": "R1540-152",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "52"
-    ],
-    "relatedStops": [
-     1540
-    ],
-    "time": {
-     "end": "2026-12-01T14:47:00.000+0100",
-     "start": "2026-12-01T11:03:54.000+0100"
-    },
-    "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nFremder Verkehrsunfall",
-    "name": "R1541-152",
-    "owner": "WL",
-    "parentName": "R1541-152",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "52"
-    ],
-    "relatedStops": [
-     1541
-    ],
-    "time": {
-     "end": "2026-12-01T14:47:00.000+0100",
-     "start": "2026-12-01T11:03:54.000+0100"
-    },
-    "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nFremder Verkehrsunfall",
-    "name": "R1542-152",
-    "owner": "WL",
-    "parentName": "R1542-152",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "52"
-    ],
-    "relatedStops": [
-     1542
-    ],
-    "time": {
-     "end": "2026-12-01T14:47:00.000+0100",
-     "start": "2026-12-01T11:03:54.000+0100"
-    },
-    "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
     "description": "Fahrtbehinderung\nGleisschaden",
     "name": "R1543-152",
     "owner": "WL",
@@ -749,186 +1050,278 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Fremdunfall\nBetrieb ab Reinlgasse",
-    "name": "R1551-152",
+    "description": "Fahrtbehinderung\nFalschparker",
+    "name": "R1606-160",
     "owner": "WL",
-    "parentName": "R1551-152",
+    "parentName": "R1606-160",
     "priority": "1",
     "reasonId": 0,
     "reasonName": "undefined",
     "refTrafficInfoCategoryId": 3,
     "relatedLines": [
-     "52"
+     "60"
     ],
     "relatedStops": [
-     1551
+     1606
     ],
     "time": {
-     "end": "2026-12-01T14:47:00.000+0100",
-     "start": "2026-12-01T13:48:40.000+0100"
+     "end": "2026-12-01T15:32:00.000+0100",
+     "start": "2026-12-01T14:33:14.000+0100"
     },
-    "title": "Fremdunfall\nBetrieb ab Reinlgasse"
+    "title": "Fahrtbehinderung\nFalschparker"
    },
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Fremdunfall\nBetrieb ab Reinlgasse",
-    "name": "R1552-152",
+    "description": "Fahrtbehinderung\nFalschparker",
+    "name": "R1607-160",
     "owner": "WL",
-    "parentName": "R1552-152",
+    "parentName": "R1607-160",
     "priority": "1",
     "reasonId": 0,
     "reasonName": "undefined",
     "refTrafficInfoCategoryId": 3,
     "relatedLines": [
-     "52"
+     "60"
     ],
     "relatedStops": [
-     1552
+     1607
     ],
     "time": {
-     "end": "2026-12-01T14:47:00.000+0100",
-     "start": "2026-12-01T13:48:40.000+0100"
+     "end": "2026-12-01T15:35:00.000+0100",
+     "start": "2026-12-01T14:35:44.000+0100"
     },
-    "title": "Fremdunfall\nBetrieb ab Reinlgasse"
+    "title": "Fahrtbehinderung\nFalschparker"
    },
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Fremdunfall\nBetrieb ab Reinlgasse",
-    "name": "R1553-152",
+    "description": "Fahrtbehinderung\nFalschparker",
+    "name": "R1625-160",
     "owner": "WL",
-    "parentName": "R1553-152",
+    "parentName": "R1625-160",
     "priority": "1",
     "reasonId": 0,
     "reasonName": "undefined",
     "refTrafficInfoCategoryId": 3,
     "relatedLines": [
-     "52"
+     "60"
     ],
     "relatedStops": [
-     1553
+     1625
     ],
     "time": {
-     "end": "2026-12-01T14:47:00.000+0100",
-     "start": "2026-12-01T13:45:39.000+0100"
+     "end": "2026-12-01T15:35:00.000+0100",
+     "start": "2026-12-01T14:35:44.000+0100"
     },
-    "title": "Fremdunfall\nBetrieb ab Reinlgasse"
+    "title": "Fahrtbehinderung\nFalschparker"
    },
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Fremdunfall\nBetrieb ab Reinlgasse",
-    "name": "R1554-152",
+    "description": "Fahrtbehinderung\nFalschparker",
+    "name": "R1626-160",
     "owner": "WL",
-    "parentName": "R1554-152",
+    "parentName": "R1626-160",
     "priority": "1",
     "reasonId": 0,
     "reasonName": "undefined",
     "refTrafficInfoCategoryId": 3,
     "relatedLines": [
-     "52"
+     "60"
     ],
     "relatedStops": [
-     1554
+     1626
     ],
     "time": {
-     "end": "2026-12-01T14:47:00.000+0100",
-     "start": "2026-12-01T13:45:39.000+0100"
+     "end": "2026-12-01T15:35:00.000+0100",
+     "start": "2026-12-01T14:35:44.000+0100"
     },
-    "title": "Fremdunfall\nBetrieb ab Reinlgasse"
+    "title": "Fahrtbehinderung\nFalschparker"
    },
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Fremdunfall\nBetrieb ab Reinlgasse",
-    "name": "R1555-152",
+    "description": "Fahrtbehinderung\nFalschparker",
+    "name": "R1627-160",
     "owner": "WL",
-    "parentName": "R1555-152",
+    "parentName": "R1627-160",
     "priority": "1",
     "reasonId": 0,
     "reasonName": "undefined",
     "refTrafficInfoCategoryId": 3,
     "relatedLines": [
-     "52"
+     "60"
     ],
     "relatedStops": [
-     1555
+     1627
     ],
     "time": {
-     "end": "2026-12-01T14:47:00.000+0100",
-     "start": "2026-12-01T13:45:39.000+0100"
+     "end": "2026-12-01T15:35:00.000+0100",
+     "start": "2026-12-01T14:35:44.000+0100"
     },
-    "title": "Fremdunfall\nBetrieb ab Reinlgasse"
+    "title": "Fahrtbehinderung\nFalschparker"
    },
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Fremdunfall\nBetrieb ab Reinlgasse",
-    "name": "R1556-152",
+    "description": "Fahrtbehinderung\nFalschparker",
+    "name": "R1628-160",
     "owner": "WL",
-    "parentName": "R1556-152",
+    "parentName": "R1628-160",
     "priority": "1",
     "reasonId": 0,
     "reasonName": "undefined",
     "refTrafficInfoCategoryId": 3,
     "relatedLines": [
-     "52"
+     "60"
     ],
     "relatedStops": [
-     1556
+     1628
     ],
     "time": {
-     "end": "2026-12-01T14:47:00.000+0100",
-     "start": "2026-12-01T13:45:39.000+0100"
+     "end": "2026-12-01T15:35:00.000+0100",
+     "start": "2026-12-01T14:35:44.000+0100"
     },
-    "title": "Fremdunfall\nBetrieb ab Reinlgasse"
+    "title": "Fahrtbehinderung\nFalschparker"
    },
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Fremdunfall\nBetrieb ab Reinlgasse",
-    "name": "R1557-152",
+    "description": "Fahrtbehinderung\nFalschparker",
+    "name": "R1629-160",
     "owner": "WL",
-    "parentName": "R1557-152",
+    "parentName": "R1629-160",
     "priority": "1",
     "reasonId": 0,
     "reasonName": "undefined",
     "refTrafficInfoCategoryId": 3,
     "relatedLines": [
-     "52"
+     "60"
     ],
     "relatedStops": [
-     1557
+     1629
     ],
     "time": {
-     "end": "2026-12-01T14:47:00.000+0100",
-     "start": "2026-12-01T13:45:39.000+0100"
+     "end": "2026-12-01T15:35:00.000+0100",
+     "start": "2026-12-01T14:35:44.000+0100"
     },
-    "title": "Fremdunfall\nBetrieb ab Reinlgasse"
+    "title": "Fahrtbehinderung\nFalschparker"
    },
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nFremder Verkehrsunfall",
-    "name": "R1558-152",
+    "description": "Fahrtbehinderung\nFalschparker",
+    "name": "R1630-160",
     "owner": "WL",
-    "parentName": "R1558-152",
+    "parentName": "R1630-160",
     "priority": "1",
     "reasonId": 0,
     "reasonName": "undefined",
     "refTrafficInfoCategoryId": 3,
     "relatedLines": [
-     "52"
+     "60"
     ],
     "relatedStops": [
-     1558
+     1630
     ],
     "time": {
-     "end": "2026-12-01T14:45:00.000+0100",
-     "start": "2026-12-01T11:05:54.000+0100"
+     "end": "2026-12-01T15:50:00.000+0100",
+     "start": "2026-12-01T14:50:46.000+0100"
     },
-    "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
+    "title": "Fahrtbehinderung\nFalschparker"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nFalschparker",
+    "name": "R1631-160",
+    "owner": "WL",
+    "parentName": "R1631-160",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "60"
+    ],
+    "relatedStops": [
+     1631
+    ],
+    "time": {
+     "end": "2026-12-01T15:50:00.000+0100",
+     "start": "2026-12-01T14:50:46.000+0100"
+    },
+    "title": "Fahrtbehinderung\nFalschparker"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nFalschparker",
+    "name": "R1632-160",
+    "owner": "WL",
+    "parentName": "R1632-160",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "60"
+    ],
+    "relatedStops": [
+     1632
+    ],
+    "time": {
+     "end": "2026-12-01T15:50:00.000+0100",
+     "start": "2026-12-01T14:50:46.000+0100"
+    },
+    "title": "Fahrtbehinderung\nFalschparker"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nFalschparker",
+    "name": "R1633-160",
+    "owner": "WL",
+    "parentName": "R1633-160",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "60"
+    ],
+    "relatedStops": [
+     1633
+    ],
+    "time": {
+     "end": "2026-12-01T15:50:00.000+0100",
+     "start": "2026-12-01T14:50:46.000+0100"
+    },
+    "title": "Fahrtbehinderung\nFalschparker"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nFalschparker",
+    "name": "R1634-160",
+    "owner": "WL",
+    "parentName": "R1634-160",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "60"
+    ],
+    "relatedStops": [
+     1634
+    ],
+    "time": {
+     "end": "2026-12-01T15:50:00.000+0100",
+     "start": "2026-12-01T14:50:46.000+0100"
+    },
+    "title": "Fahrtbehinderung\nFalschparker"
    },
    {
     "alertCause": "undefined alert cause",
@@ -1439,6 +1832,29 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
+    "description": "Schadhafter Zug\nBetrieb ab Donauspital",
+    "name": "R2601-125",
+    "owner": "WL",
+    "parentName": "R2601-125",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "25"
+    ],
+    "relatedStops": [
+     2601
+    ],
+    "time": {
+     "end": "2026-12-01T15:46:00.000+0100",
+     "start": "2026-12-01T14:40:47.000+0100"
+    },
+    "title": "Schadhafter Zug\nBetrieb ab Donauspital"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
     "description": "Bauarbeiten\nEinstieg Leberstraße vor S-Bahn-Gebäude",
     "name": "R293-474",
     "owner": "WL",
@@ -1550,6 +1966,213 @@
      "start": "2026-11-30T00:00:28.000+0100"
     },
     "title": "Gleisbauarbeiten\nUmleitung zum Reumannplatz >"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nFalschparker",
+    "name": "R693-413",
+    "owner": "WL",
+    "parentName": "R693-413",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "13A"
+    ],
+    "relatedStops": [
+     693
+    ],
+    "time": {
+     "end": "2026-12-01T15:51:00.000+0100",
+     "start": "2026-12-01T14:52:17.000+0100"
+    },
+    "title": "Fahrtbehinderung\nFalschparker"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nFalschparker",
+    "name": "R694-413",
+    "owner": "WL",
+    "parentName": "R694-413",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "13A"
+    ],
+    "relatedStops": [
+     694
+    ],
+    "time": {
+     "end": "2026-12-01T15:51:00.000+0100",
+     "start": "2026-12-01T14:52:17.000+0100"
+    },
+    "title": "Fahrtbehinderung\nFalschparker"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nFalschparker",
+    "name": "R695-413",
+    "owner": "WL",
+    "parentName": "R695-413",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "13A"
+    ],
+    "relatedStops": [
+     695
+    ],
+    "time": {
+     "end": "2026-12-01T15:51:00.000+0100",
+     "start": "2026-12-01T14:52:17.000+0100"
+    },
+    "title": "Fahrtbehinderung\nFalschparker"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nFalschparker",
+    "name": "R696-413",
+    "owner": "WL",
+    "parentName": "R696-413",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "13A"
+    ],
+    "relatedStops": [
+     696
+    ],
+    "time": {
+     "end": "2026-12-01T15:51:00.000+0100",
+     "start": "2026-12-01T14:52:17.000+0100"
+    },
+    "title": "Fahrtbehinderung\nFalschparker"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nFalschparker",
+    "name": "R697-413",
+    "owner": "WL",
+    "parentName": "R697-413",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "13A"
+    ],
+    "relatedStops": [
+     697
+    ],
+    "time": {
+     "end": "2026-12-01T15:51:00.000+0100",
+     "start": "2026-12-01T14:52:17.000+0100"
+    },
+    "title": "Fahrtbehinderung\nFalschparker"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nFalschparker",
+    "name": "R698-413",
+    "owner": "WL",
+    "parentName": "R698-413",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "13A"
+    ],
+    "relatedStops": [
+     698
+    ],
+    "time": {
+     "end": "2026-12-01T15:51:00.000+0100",
+     "start": "2026-12-01T14:52:17.000+0100"
+    },
+    "title": "Fahrtbehinderung\nFalschparker"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Schadhafter Zug\nBetrieb ab Donauspital",
+    "name": "R880-125",
+    "owner": "WL",
+    "parentName": "R880-125",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "25"
+    ],
+    "relatedStops": [
+     880
+    ],
+    "time": {
+     "end": "2026-12-01T15:46:00.000+0100",
+     "start": "2026-12-01T14:40:45.000+0100"
+    },
+    "title": "Schadhafter Zug\nBetrieb ab Donauspital"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Schadhafter Zug\nBetrieb ab Donauspital",
+    "name": "R893-125",
+    "owner": "WL",
+    "parentName": "R893-125",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "25"
+    ],
+    "relatedStops": [
+     893
+    ],
+    "time": {
+     "end": "2026-12-01T15:46:00.000+0100",
+     "start": "2026-12-01T14:40:45.000+0100"
+    },
+    "title": "Schadhafter Zug\nBetrieb ab Donauspital"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Schadhafter Zug\nBetrieb ab Donauspital",
+    "name": "R894-125",
+    "owner": "WL",
+    "parentName": "R894-125",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "25"
+    ],
+    "relatedStops": [
+     894
+    ],
+    "time": {
+     "end": "2026-12-01T15:46:00.000+0100",
+     "start": "2026-12-01T14:40:45.000+0100"
+    },
+    "title": "Schadhafter Zug\nBetrieb ab Donauspital"
    },
    {
     "alertCause": "undefined alert cause",
