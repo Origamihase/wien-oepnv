@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261202-0008, I20261202-0016, I20261202-0019, I20261202-0022, I20261202-0024, I20261202-0025, I20260925-0011, I20261202-0005-F01, I20260909-0007, I20261202-0010, I20261202-0011-F01, I20261202-0014, I20261202-0017, I20261202-0020, I20261202-0023, I20261202-0007, I20261202-0012-F01, I20261020-0029, I20261202-0015, I20261202-0018, I20261202-0021, I20261202-0004"
+    "trafficInfoNameList": "I20261202-0026, I20261202-0008, I20261202-0010, I20261202-0015, I20261202-0023, I20261202-0027, I20261202-0012-F01, I20261202-0016, I20261202-0020, I20261202-0024, I20261202-0025-F01, I20261202-0025-F02, I20261202-0025-F03, I20261202-0025-F04, I20261202-0025-F05, I20261202-0019, I20261202-0017, I20261202-0021, I20261202-0005-F01, I20261020-0029, I20261202-0007, I20261202-0011-F01, I20261202-0014, I20261202-0018, I20261202-0022, I20260909-0007, I20260925-0011"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R293-474, R318-437, R2380-627, R2379-627, R2373-126, R2373-127, R2373-125, R2372-125, R2371-125, R2343-125, R2345-127, R2343-626, R2370-125, R1880-101, R1881-101, R1882-101, R1883-101, R1884-101, R1875-101, R1876-101, R2359-125, R2378-627, R401-101, R2558-125, R3886-480, R1974-466, R1199-205, R224-143, R1351-143, R1350-143, R1349-143, R1348-143, R1355-143, R1354-143, R1353-143, R1357-143, R1356-143, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R318-437, R293-474, R2371-125, R1880-101, R1881-101, R1882-101, R1883-101, R1884-101, R1875-101, R1876-101, R2378-627, R2343-125, R2343-626, R2359-125, R2370-125, R2372-125, R2373-125, R2373-127, R2373-126, R2379-627, R2380-627, R2345-127, R401-101, R3886-480, R2558-125, R1974-466, R1199-205, R1349-143, R1350-143, R1351-143, R224-143, R1348-143, R1355-143, R1354-143, R1353-143, R1356-143, R1357-143, R1212-0, R1213-0, R150-0, R188-0, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -169,52 +169,6 @@
      "start": "2026-10-20T11:58:00.000+0200"
     },
     "title": "1: Gleisbauarbeiten"
-   },
-   {
-    "alertCause": "accident",
-    "alertCauseId": 77,
-    "attributes": {
-     "relatedLineTypes": {
-      "70A": "ptBusCity"
-     }
-    },
-    "description": "Linie 70A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsunfall.",
-    "descriptionHTML": "<p>Linie 70A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Verkehrsunfall.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 70A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Verkehrsunfall.</p>",
-       "descriptionPlain": "Linie 70A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsunfall.",
-       "title": "70A: Verkehrsunfall"
-      }
-     }
-    ],
-    "name": "I20261202-0004",
-    "owner": "WL",
-    "parentName": "I20261202-0004",
-    "priority": "1",
-    "reasonId": 12,
-    "reasonName": "Verkehrsunfall",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "70A"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 470,
-      "lineName": "70A",
-      "vehicleType": "ptBusCity"
-     }
-    ],
-    "status": "resolved",
-    "time": {
-     "created": "2026-12-02T06:21:00.000+0100",
-     "end": "2026-12-02T08:58:00.000+0100",
-     "lastUpdate": "2026-12-02T08:58:00.000+0100",
-     "resume": "2026-12-02T06:20:00.000+0100",
-     "start": "2026-12-02T06:20:00.000+0100"
-    },
-    "title": "70A: Verkehrsunfall"
    },
    {
     "alertCause": "emergency medical services",
@@ -733,13 +687,13 @@
       "43": "ptTram"
      }
     },
-    "description": "Linie 43: Betrieb nur zwischen Schottentor U und Hernals, Wattgasse. Ersatz: Linien 2, 10, 44A und die S-Bahn. Voraussichtliche Dauer: Nicht absehbar. Grund: Gleisschaden im Bereich Hernalser Hauptstraße # Pretschgasse.",
-    "descriptionHTML": "<p>Linie 43:<br>Betrieb nur zwischen Schottentor U und Hernals, Wattgasse.</p><p>Ersatz: Linien 2, 10, 44A und die S-Bahn.</p><p>Voraussichtliche Dauer: Nicht absehbar.</p><p>Grund: Gleisschaden im Bereich Hernalser Hauptstraße # Pretschgasse.</p>",
+    "description": "Linie 43: Betrieb nur zwischen Schottentor U und Hernals, Wattgasse. Ersatz: Linien 2, 10, 44A und die S-Bahn. Voraussichtliche Dauer: 11:30 Uhr. Grund: Gleisschaden im Bereich Hernalser Hauptstraße # Pretschgasse.",
+    "descriptionHTML": "<p>Linie 43:<br>Betrieb nur zwischen Schottentor U und Hernals, Wattgasse.</p><p>Ersatz: Linien 2, 10, 44A und die S-Bahn.</p><p>Voraussichtliche Dauer: 11:30 Uhr.</p><p>Grund: Gleisschaden im Bereich Hernalser Hauptstraße # Pretschgasse.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p>Linie 43:<br>Betrieb nur zwischen Schottentor U und Hernals, Wattgasse.</p><p>Ersatz: Linien 2, 10, 44A und die S-Bahn.</p><p>Voraussichtliche Dauer: Nicht absehbar.</p><p>Grund: Gleisschaden im Bereich Hernalser Hauptstraße # Pretschgasse.</p>",
-       "descriptionPlain": "Linie 43: Betrieb nur zwischen Schottentor U und Hernals, Wattgasse. Ersatz: Linien 2, 10, 44A und die S-Bahn. Voraussichtliche Dauer: Nicht absehbar. Grund: Gleisschaden im Bereich Hernalser Hauptstraße # Pretschgasse.",
+       "descriptionHtml": "<p>Linie 43:<br>Betrieb nur zwischen Schottentor U und Hernals, Wattgasse.</p><p>Ersatz: Linien 2, 10, 44A und die S-Bahn.</p><p>Voraussichtliche Dauer: 11:30 Uhr.</p><p>Grund: Gleisschaden im Bereich Hernalser Hauptstraße # Pretschgasse.</p>",
+       "descriptionPlain": "Linie 43: Betrieb nur zwischen Schottentor U und Hernals, Wattgasse. Ersatz: Linien 2, 10, 44A und die S-Bahn. Voraussichtliche Dauer: 11:30 Uhr. Grund: Gleisschaden im Bereich Hernalser Hauptstraße # Pretschgasse.",
        "title": "43: Gleisschaden"
       }
      }
@@ -765,7 +719,7 @@
     "status": "active",
     "time": {
      "created": "2026-12-02T08:10:00.000+0100",
-     "lastUpdate": "2026-12-02T08:10:00.000+0100",
+     "lastUpdate": "2026-12-02T09:21:00.000+0100",
      "start": "2026-12-02T08:06:00.000+0100"
     },
     "title": "43: Gleisschaden"
@@ -1003,26 +957,22 @@
     "alertCauseId": 77,
     "attributes": {
      "relatedLineTypes": {
-      "37": "ptTram",
-      "38": "ptTram",
-      "40": "ptTram",
-      "41": "ptTram",
-      "42": "ptTram"
+      "37": "ptTram"
      }
     },
-    "description": "Linie 37:Fahrtbehinderung in Richtung Schottentor U.Linie 38:Fahrtbehinderung in Richtung Schottentor U.Linie 40:Fahrtbehinderung in Richtung Schottentor U.Linie 41:Fahrtbehinderung in Richtung Schottentor U.Linie 42:Fahrtbehinderung in Richtung Schottentor U.Voraussichtliche Dauer: 09:10 Uhr.Grund: Verkehrsunfall im Bereich Währinger Straße 28.",
-    "descriptionHTML": "<p><strong>Linie 37:</strong><br>Fahrtbehinderung in Richtung Schottentor U.<br><br><strong>Linie 38:</strong><br>Fahrtbehinderung in Richtung Schottentor U.<br><br><strong>Linie 40:</strong><br>Fahrtbehinderung in Richtung Schottentor U.<br><br><strong>Linie 41:</strong><br>Fahrtbehinderung in Richtung Schottentor U.<br><br>Linie 42:<br>Fahrtbehinderung in Richtung Schottentor U.</p><p>Voraussichtliche Dauer: 09:10 Uhr.</p><p>Grund: Verkehrsunfall im Bereich Währinger Straße 28.</p>",
+    "description": "Linie 37: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 37: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p><strong>Linie 37:</strong><br>Fahrtbehinderung in Richtung Schottentor U.<br><br><strong>Linie 38:</strong><br>Fahrtbehinderung in Richtung Schottentor U.<br><br><strong>Linie 40:</strong><br>Fahrtbehinderung in Richtung Schottentor U.<br><br><strong>Linie 41:</strong><br>Fahrtbehinderung in Richtung Schottentor U.<br><br>Linie 42:<br>Fahrtbehinderung in Richtung Schottentor U.</p><p>Voraussichtliche Dauer: 09:10 Uhr.</p><p>Grund: Verkehrsunfall im Bereich Währinger Straße 28.</p>",
-       "descriptionPlain": "Linie 37:Fahrtbehinderung in Richtung Schottentor U.Linie 38:Fahrtbehinderung in Richtung Schottentor U.Linie 40:Fahrtbehinderung in Richtung Schottentor U.Linie 41:Fahrtbehinderung in Richtung Schottentor U.Linie 42:Fahrtbehinderung in Richtung Schottentor U.Voraussichtliche Dauer: 09:10 Uhr.Grund: Verkehrsunfall im Bereich Währinger Straße 28.",
-       "title": "37, 38, 40, 41, 42: Verkehrsunfall"
+       "descriptionHtml": "<p>Linie 37: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 37: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "37: Verkehrsunfall"
       }
      }
     ],
     "location": "Währinger Straße 28",
-    "name": "I20261202-0025",
+    "name": "I20261202-0025-F01",
     "owner": "WL",
     "parentName": "I20261202-0025",
     "priority": "1",
@@ -1030,33 +980,193 @@
     "reasonName": "Verkehrsunfall",
     "refTrafficInfoCategoryId": 2,
     "relatedLines": [
-     "37",
-     "38",
-     "40",
-     "41",
-     "42"
+     "37"
     ],
     "relatedLinesDetails": [
      {
       "lineId": 137,
       "lineName": "37",
       "vehicleType": "ptTram"
-     },
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-02T09:04:00.000+0100",
+     "lastUpdate": "2026-12-02T09:04:00.000+0100",
+     "resume": "2026-12-02T09:04:00.000+0100",
+     "start": "2026-12-02T08:59:00.000+0100"
+    },
+    "title": "37: Verkehrsunfall"
+   },
+   {
+    "alertCause": "accident",
+    "alertCauseId": 77,
+    "attributes": {
+     "relatedLineTypes": {
+      "38": "ptTram"
+     }
+    },
+    "description": "Linie 38: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 38: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 38: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 38: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "38: Verkehrsunfall"
+      }
+     }
+    ],
+    "location": "Währinger Straße 28",
+    "name": "I20261202-0025-F02",
+    "owner": "WL",
+    "parentName": "I20261202-0025",
+    "priority": "1",
+    "reasonId": 12,
+    "reasonName": "Verkehrsunfall",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "38"
+    ],
+    "relatedLinesDetails": [
      {
       "lineId": 138,
       "lineName": "38",
       "vehicleType": "ptTram"
-     },
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-02T09:04:00.000+0100",
+     "lastUpdate": "2026-12-02T09:04:00.000+0100",
+     "resume": "2026-12-02T09:04:00.000+0100",
+     "start": "2026-12-02T08:59:00.000+0100"
+    },
+    "title": "38: Verkehrsunfall"
+   },
+   {
+    "alertCause": "accident",
+    "alertCauseId": 77,
+    "attributes": {
+     "relatedLineTypes": {
+      "40": "ptTram"
+     }
+    },
+    "description": "Linie 40: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 40: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 40: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 40: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "40: Verkehrsunfall"
+      }
+     }
+    ],
+    "location": "Währinger Straße 28",
+    "name": "I20261202-0025-F03",
+    "owner": "WL",
+    "parentName": "I20261202-0025",
+    "priority": "1",
+    "reasonId": 12,
+    "reasonName": "Verkehrsunfall",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "40"
+    ],
+    "relatedLinesDetails": [
      {
       "lineId": 140,
       "lineName": "40",
       "vehicleType": "ptTram"
-     },
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-02T09:04:00.000+0100",
+     "lastUpdate": "2026-12-02T09:04:00.000+0100",
+     "resume": "2026-12-02T09:04:00.000+0100",
+     "start": "2026-12-02T08:59:00.000+0100"
+    },
+    "title": "40: Verkehrsunfall"
+   },
+   {
+    "alertCause": "accident",
+    "alertCauseId": 77,
+    "attributes": {
+     "relatedLineTypes": {
+      "41": "ptTram"
+     }
+    },
+    "description": "Linie 41: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 41: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 41: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 41: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "41: Verkehrsunfall"
+      }
+     }
+    ],
+    "location": "Währinger Straße 28",
+    "name": "I20261202-0025-F04",
+    "owner": "WL",
+    "parentName": "I20261202-0025",
+    "priority": "1",
+    "reasonId": 12,
+    "reasonName": "Verkehrsunfall",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "41"
+    ],
+    "relatedLinesDetails": [
      {
       "lineId": 141,
       "lineName": "41",
       "vehicleType": "ptTram"
-     },
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-02T09:04:00.000+0100",
+     "lastUpdate": "2026-12-02T09:04:00.000+0100",
+     "resume": "2026-12-02T09:04:00.000+0100",
+     "start": "2026-12-02T08:59:00.000+0100"
+    },
+    "title": "41: Verkehrsunfall"
+   },
+   {
+    "alertCause": "accident",
+    "alertCauseId": 77,
+    "attributes": {
+     "relatedLineTypes": {
+      "42": "ptTram"
+     }
+    },
+    "description": "Linie 42: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 42: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 42: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 42: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "42: Verkehrsunfall"
+      }
+     }
+    ],
+    "location": "Währinger Straße 28",
+    "name": "I20261202-0025-F05",
+    "owner": "WL",
+    "parentName": "I20261202-0025",
+    "priority": "1",
+    "reasonId": 12,
+    "reasonName": "Verkehrsunfall",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "42"
+    ],
+    "relatedLinesDetails": [
      {
       "lineId": 142,
       "lineName": "42",
@@ -1065,11 +1175,102 @@
     ],
     "status": "active",
     "time": {
-     "created": "2026-12-02T09:00:00.000+0100",
-     "lastUpdate": "2026-12-02T09:00:00.000+0100",
+     "created": "2026-12-02T09:04:00.000+0100",
+     "lastUpdate": "2026-12-02T09:04:00.000+0100",
+     "resume": "2026-12-02T09:04:00.000+0100",
      "start": "2026-12-02T08:59:00.000+0100"
     },
-    "title": "37, 38, 40, 41, 42: Verkehrsunfall"
+    "title": "42: Verkehrsunfall"
+   },
+   {
+    "alertCause": "defective vehicle",
+    "alertCauseId": 53,
+    "attributes": {
+     "relatedLineTypes": {
+      "U1": "ptMetro"
+     }
+    },
+    "description": "Linie U1: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
+    "descriptionHTML": "<p><strong>Linie U1:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Schadhaftes Fahrzeug.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p><strong>Linie U1:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Schadhaftes Fahrzeug.</p>",
+       "descriptionPlain": "Linie U1: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
+       "title": "U1: Verspätungen"
+      }
+     }
+    ],
+    "name": "I20261202-0026",
+    "owner": "WL",
+    "parentName": "I20261202-0026",
+    "priority": "1",
+    "reasonId": 20,
+    "reasonName": "Schadhaftes Fahrzeug",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "U1"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 301,
+      "lineName": "U1",
+      "vehicleType": "ptMetro"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-02T09:16:00.000+0100",
+     "lastUpdate": "2026-12-02T09:16:00.000+0100",
+     "resume": "2026-12-02T09:16:00.000+0100",
+     "start": "2026-12-02T09:16:00.000+0100"
+    },
+    "title": "U1: Verspätungen"
+   },
+   {
+    "alertCause": "defective vehicle",
+    "alertCauseId": 53,
+    "attributes": {
+     "relatedLineTypes": {
+      "U3": "ptMetro"
+     }
+    },
+    "description": "Linie U3: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
+    "descriptionHTML": "<p><strong>Linie U3:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Schadhaftes Fahrzeug.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p><strong>Linie U3:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Schadhaftes Fahrzeug.</p>",
+       "descriptionPlain": "Linie U3: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
+       "title": "U3: Verspätungen"
+      }
+     }
+    ],
+    "name": "I20261202-0027",
+    "owner": "WL",
+    "parentName": "I20261202-0027",
+    "priority": "1",
+    "reasonId": 20,
+    "reasonName": "Schadhaftes Fahrzeug",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "U3"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 303,
+      "lineName": "U3",
+      "vehicleType": "ptMetro"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-02T09:20:00.000+0100",
+     "lastUpdate": "2026-12-02T09:20:00.000+0100",
+     "resume": "2026-12-02T09:19:00.000+0100",
+     "start": "2026-12-02T09:19:00.000+0100"
+    },
+    "title": "U3: Verspätungen"
    },
    {
     "alertCause": "undefined alert cause",
@@ -1093,6 +1294,46 @@
      "start": "2026-12-02T04:45:27.000+0100"
     },
     "title": "Bauarbeiten\nBusse halten Pappenheimgasse 24-28"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nVerkehrsunfall",
+    "name": "R1212-0",
+    "owner": "WL",
+    "parentName": "R1212-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     1212
+    ],
+    "time": {
+     "end": "2026-12-02T10:03:00.000+0100",
+     "start": "2026-12-02T09:03:21.000+0100"
+    },
+    "title": "Fahrtbehinderung\nVerkehrsunfall"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nVerkehrsunfall",
+    "name": "R1213-0",
+    "owner": "WL",
+    "parentName": "R1213-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     1213
+    ],
+    "time": {
+     "end": "2026-12-02T10:03:00.000+0100",
+     "start": "2026-12-02T09:03:21.000+0100"
+    },
+    "title": "Fahrtbehinderung\nVerkehrsunfall"
    },
    {
     "alertCause": "undefined alert cause",
@@ -1304,6 +1545,26 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nVerkehrsunfall",
+    "name": "R150-0",
+    "owner": "WL",
+    "parentName": "R150-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     150
+    ],
+    "time": {
+     "end": "2026-12-02T10:03:00.000+0100",
+     "start": "2026-12-02T09:03:22.000+0100"
+    },
+    "title": "Fahrtbehinderung\nVerkehrsunfall"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
     "description": "Gleisbauarbeiten\nKein Betrieb",
     "name": "R1875-101",
     "owner": "WL",
@@ -1346,6 +1607,26 @@
      "start": "2026-12-02T00:00:12.000+0100"
     },
     "title": "Gleisbauarbeiten\nKein Betrieb"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nVerkehrsunfall",
+    "name": "R188-0",
+    "owner": "WL",
+    "parentName": "R188-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     188
+    ],
+    "time": {
+     "end": "2026-12-02T10:03:00.000+0100",
+     "start": "2026-12-02T09:03:22.000+0100"
+    },
+    "title": "Fahrtbehinderung\nVerkehrsunfall"
    },
    {
     "alertCause": "undefined alert cause",
