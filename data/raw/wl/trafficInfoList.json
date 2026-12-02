@@ -6,7 +6,7 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261202-0072-F01, I20261020-0029, I20260909-0007, I20260925-0011"
+    "trafficInfoNameList": "I20261202-0073-F01, I20261020-0029, I20260909-0007, I20260925-0011"
    },
    {
     "id": 3,
@@ -171,52 +171,52 @@
     "title": "1: Gleisbauarbeiten"
    },
    {
-    "alertCause": "emergency medical services",
-    "alertCauseId": 14,
+    "alertCause": "police activity",
+    "alertCauseId": 3,
     "attributes": {
      "relatedLineTypes": {
-      "31": "ptTram"
+      "U6": "ptMetro"
      }
     },
-    "description": "Linie 31: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 31: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "description": "Linie U6: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie U6: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p>Linie 31: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 31: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "31: Rettungseinsatz"
+       "descriptionHtml": "<p>Linie U6: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie U6: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "U6: Polizeieinsatz"
       }
      }
     ],
-    "name": "I20261202-0072-F01",
+    "name": "I20261202-0073-F01",
     "owner": "WL",
-    "parentName": "I20261202-0072",
+    "parentName": "I20261202-0073",
     "priority": "1",
-    "reasonId": 9,
-    "reasonName": "Rettungseinsatz",
+    "reasonId": 47,
+    "reasonName": "Polizeieinsatz",
     "refTrafficInfoCategoryId": 2,
     "relatedLines": [
-     "31"
+     "U6"
     ],
     "relatedLinesDetails": [
      {
-      "lineId": 131,
-      "lineName": "31",
-      "vehicleType": "ptTram"
+      "lineId": 306,
+      "lineName": "U6",
+      "vehicleType": "ptMetro"
      }
     ],
     "relatedStops": [
-     2160
+     4621
     ],
     "status": "active",
     "time": {
-     "created": "2026-12-02T22:34:00.000+0100",
-     "lastUpdate": "2026-12-02T22:34:00.000+0100",
-     "resume": "2026-12-02T22:34:00.000+0100",
-     "start": "2026-12-02T22:25:00.000+0100"
+     "created": "2026-12-02T23:25:00.000+0100",
+     "end": "2026-12-02T23:50:00.000+0100",
+     "lastUpdate": "2026-12-02T23:27:00.000+0100",
+     "start": "2026-12-02T23:24:00.000+0100"
     },
-    "title": "31: Rettungseinsatz"
+    "title": "U6: Polizeieinsatz"
    },
    {
     "alertCause": "undefined alert cause",
