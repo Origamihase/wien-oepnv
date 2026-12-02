@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261202-0044-F01, I20261202-0045, I20261202-0043-F01, I20261202-0042-F01, I20261202-0042-F02, I20261020-0029, I20260909-0007, I20260925-0011"
+    "trafficInfoNameList": "I20260909-0007, I20260925-0011, I20261020-0029, I20261202-0043-F01, I20261202-0044-F01, I20261202-0046"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R293-474, R318-437, R1882-101, R1880-101, R1881-101, R2345-127, R2380-627, R1884-101, R1883-101, R2343-626, R2343-125, R2378-627, R1876-101, R1875-101, R2379-627, R2373-126, R2373-127, R2373-125, R2372-125, R2371-125, R2370-125, R2359-125, R401-101, R3886-480, R2558-125, R1974-466, R1199-205, R224-143, R1349-143, R1350-143, R1351-143, R1348-143, R1353-143, R1355-143, R1354-143, R1357-143, R1356-143, R150-142, R1212-142, R1213-142, R188-142, R189-140, R189-141, R1336-142, R143-109, R524-109, R526-109, R223-109, R98-136, R121-136, R123-136, R124-136, R125-136, R126-136, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R318-437, R293-474, R2371-125, R1880-101, R1881-101, R1882-101, R1883-101, R1884-101, R1875-101, R1876-101, R2378-627, R2343-125, R2343-626, R2359-125, R2370-125, R2372-125, R2373-125, R2373-127, R2373-126, R2379-627, R2380-627, R2345-127, R401-101, R3886-480, R2558-125, R1974-466, R1199-205, R224-143, R1348-143, R1349-143, R1350-143, R1351-143, R1353-143, R1354-143, R1355-143, R1356-143, R1357-143, R1213-142, R189-140, R189-141, R124-136, R125-136, R126-136, R673-413, R676-413, R693-413, R39-413, R40-413, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -171,98 +171,6 @@
     "title": "1: Gleisbauarbeiten"
    },
    {
-    "alertCause": "vehicle on the line",
-    "alertCauseId": 71,
-    "attributes": {
-     "relatedLineTypes": {
-      "42": "ptTram"
-     }
-    },
-    "description": "Linie 42: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 42: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 42: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 42: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "42: Falschparker"
-      }
-     }
-    ],
-    "location": "Kreuzgasse",
-    "name": "I20261202-0042-F01",
-    "owner": "WL",
-    "parentName": "I20261202-0042",
-    "priority": "1",
-    "reasonId": 25,
-    "reasonName": "Falschparker",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "42"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 142,
-      "lineName": "42",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-02T13:12:00.000+0100",
-     "lastUpdate": "2026-12-02T13:12:00.000+0100",
-     "resume": "2026-12-02T13:12:00.000+0100",
-     "start": "2026-12-02T12:52:00.000+0100"
-    },
-    "title": "42: Falschparker"
-   },
-   {
-    "alertCause": "vehicle on the line",
-    "alertCauseId": 71,
-    "attributes": {
-     "relatedLineTypes": {
-      "9": "ptTram"
-     }
-    },
-    "description": "Linie 9: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 9: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 9: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 9: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "9: Falschparker"
-      }
-     }
-    ],
-    "location": "Kreuzgasse",
-    "name": "I20261202-0042-F02",
-    "owner": "WL",
-    "parentName": "I20261202-0042",
-    "priority": "1",
-    "reasonId": 25,
-    "reasonName": "Falschparker",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "9"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 109,
-      "lineName": "9",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-02T13:12:00.000+0100",
-     "lastUpdate": "2026-12-02T13:12:00.000+0100",
-     "resume": "2026-12-02T13:12:00.000+0100",
-     "start": "2026-12-02T12:52:00.000+0100"
-    },
-    "title": "9: Falschparker"
-   },
-   {
     "alertCause": "emergency medical services",
     "alertCauseId": 14,
     "attributes": {
@@ -357,49 +265,51 @@
     "title": "U6: Schadhaftes Fahrzeug"
    },
    {
-    "alertCause": "accident",
-    "alertCauseId": 77,
+    "alertCause": "emergency medical services",
+    "alertCauseId": 14,
     "attributes": {
      "relatedLineTypes": {
-      "9A": "ptBusCity"
+      "13A": "ptBusCity"
      }
     },
-    "description": "Linie 9A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsunfall.",
-    "descriptionHTML": "<p>Linie 9A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Verkehrsunfall.</p>",
+    "description": "Linie 13A: Fahrtbehinderung in Richtung Hauptbahnhof S U. Voraussichtliche Dauer: 15:00 Uhr. Grund: Rettungseinsatz im Haltestellenbereich Leibenfrostgasse.",
+    "descriptionHTML": "<p>Linie 13A:<br>Fahrtbehinderung in Richtung Hauptbahnhof S U.</p><p>Voraussichtliche Dauer: 15:00 Uhr.</p><p>Grund: Rettungseinsatz im Haltestellenbereich Leibenfrostgasse.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p>Linie 9A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Verkehrsunfall.</p>",
-       "descriptionPlain": "Linie 9A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsunfall.",
-       "title": "9A: Verkehrsunfall"
+       "descriptionHtml": "<p>Linie 13A:<br>Fahrtbehinderung in Richtung Hauptbahnhof S U.</p><p>Voraussichtliche Dauer: 15:00 Uhr.</p><p>Grund: Rettungseinsatz im Haltestellenbereich Leibenfrostgasse.</p>",
+       "descriptionPlain": "Linie 13A: Fahrtbehinderung in Richtung Hauptbahnhof S U. Voraussichtliche Dauer: 15:00 Uhr. Grund: Rettungseinsatz im Haltestellenbereich Leibenfrostgasse.",
+       "title": "13A: Rettungseinsatz"
       }
      }
     ],
-    "name": "I20261202-0045",
+    "name": "I20261202-0046",
     "owner": "WL",
-    "parentName": "I20261202-0045",
+    "parentName": "I20261202-0046",
     "priority": "1",
-    "reasonId": 12,
-    "reasonName": "Verkehrsunfall",
+    "reasonId": 9,
+    "reasonName": "Rettungseinsatz",
     "refTrafficInfoCategoryId": 2,
     "relatedLines": [
-     "9A"
+     "13A"
     ],
     "relatedLinesDetails": [
      {
-      "lineId": 409,
-      "lineName": "9A",
+      "lineId": 413,
+      "lineName": "13A",
       "vehicleType": "ptBusCity"
      }
     ],
+    "relatedStops": [
+     672
+    ],
     "status": "active",
     "time": {
-     "created": "2026-12-02T13:59:00.000+0100",
-     "lastUpdate": "2026-12-02T13:59:00.000+0100",
-     "resume": "2026-12-02T13:59:00.000+0100",
-     "start": "2026-12-02T13:59:00.000+0100"
+     "created": "2026-12-02T14:28:00.000+0100",
+     "lastUpdate": "2026-12-02T14:28:00.000+0100",
+     "start": "2026-12-02T14:27:00.000+0100"
     },
-    "title": "9A: Verkehrsunfall"
+    "title": "13A: Rettungseinsatz"
    },
    {
     "alertCause": "undefined alert cause",
@@ -427,52 +337,6 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
-    "name": "R121-136",
-    "owner": "WL",
-    "parentName": "R121-136",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "D"
-    ],
-    "relatedStops": [
-     121
-    ],
-    "time": {
-     "end": "2026-12-02T14:29:00.000+0100",
-     "start": "2026-12-02T13:29:51.000+0100"
-    },
-    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nFalschparker",
-    "name": "R1212-142",
-    "owner": "WL",
-    "parentName": "R1212-142",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "42"
-    ],
-    "relatedStops": [
-     1212
-    ],
-    "time": {
-     "end": "2026-12-02T14:06:00.000+0100",
-     "start": "2026-12-02T09:47:56.000+0100"
-    },
-    "title": "Fahrtbehinderung\nFalschparker"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
     "description": "Gleisschaden\nBetrieb ab Währinger Straße, Volksoper",
     "name": "R1213-142",
     "owner": "WL",
@@ -492,29 +356,6 @@
      "start": "2026-12-02T09:47:56.000+0100"
     },
     "title": "Gleisschaden\nBetrieb ab Währinger Straße, Volksoper"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
-    "name": "R123-136",
-    "owner": "WL",
-    "parentName": "R123-136",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "D"
-    ],
-    "relatedStops": [
-     123
-    ],
-    "time": {
-     "end": "2026-12-02T14:29:00.000+0100",
-     "start": "2026-12-02T13:29:51.000+0100"
-    },
-    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
    },
    {
     "alertCause": "undefined alert cause",
@@ -584,29 +425,6 @@
      "start": "2026-12-02T13:34:21.000+0100"
     },
     "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nFalschparker",
-    "name": "R1336-142",
-    "owner": "WL",
-    "parentName": "R1336-142",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "42"
-    ],
-    "relatedStops": [
-     1336
-    ],
-    "time": {
-     "end": "2026-12-02T14:11:00.000+0100",
-     "start": "2026-12-02T09:56:59.000+0100"
-    },
-    "title": "Fahrtbehinderung\nFalschparker"
    },
    {
     "alertCause": "undefined alert cause",
@@ -818,52 +636,6 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nFalschparker",
-    "name": "R143-109",
-    "owner": "WL",
-    "parentName": "R143-109",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "9"
-    ],
-    "relatedStops": [
-     143
-    ],
-    "time": {
-     "end": "2026-12-02T14:06:00.000+0100",
-     "start": "2026-12-02T13:06:47.000+0100"
-    },
-    "title": "Fahrtbehinderung\nFalschparker"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nFalschparker",
-    "name": "R150-142",
-    "owner": "WL",
-    "parentName": "R150-142",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "42"
-    ],
-    "relatedStops": [
-     150
-    ],
-    "time": {
-     "end": "2026-12-02T14:06:00.000+0100",
-     "start": "2026-12-02T09:47:27.000+0100"
-    },
-    "title": "Fahrtbehinderung\nFalschparker"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
     "description": "Gleisbauarbeiten\nKein Betrieb",
     "name": "R1875-101",
     "owner": "WL",
@@ -906,29 +678,6 @@
      "start": "2026-12-02T00:00:12.000+0100"
     },
     "title": "Gleisbauarbeiten\nKein Betrieb"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nFalschparker",
-    "name": "R188-142",
-    "owner": "WL",
-    "parentName": "R188-142",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "42"
-    ],
-    "relatedStops": [
-     188
-    ],
-    "time": {
-     "end": "2026-12-02T14:11:00.000+0100",
-     "start": "2026-12-02T09:47:57.000+0100"
-    },
-    "title": "Fahrtbehinderung\nFalschparker"
    },
    {
     "alertCause": "undefined alert cause",
@@ -1113,29 +862,6 @@
      "start": "2026-12-02T04:40:29.000+0100"
     },
     "title": "Bauarbeiten\nBusse halten Salvatorianerplatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nFalschparker",
-    "name": "R223-109",
-    "owner": "WL",
-    "parentName": "R223-109",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "9"
-    ],
-    "relatedStops": [
-     223
-    ],
-    "time": {
-     "end": "2026-12-02T14:12:00.000+0100",
-     "start": "2026-12-02T13:12:48.000+0100"
-    },
-    "title": "Fahrtbehinderung\nFalschparker"
    },
    {
     "alertCause": "undefined alert cause",
@@ -1554,6 +1280,52 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
+    "name": "R39-413",
+    "owner": "WL",
+    "parentName": "R39-413",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "13A"
+    ],
+    "relatedStops": [
+     39
+    ],
+    "time": {
+     "end": "2026-12-02T15:28:00.000+0100",
+     "start": "2026-12-02T14:28:57.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
+    "name": "R40-413",
+    "owner": "WL",
+    "parentName": "R40-413",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "13A"
+    ],
+    "relatedStops": [
+     40
+    ],
+    "time": {
+     "end": "2026-12-02T15:28:00.000+0100",
+     "start": "2026-12-02T14:28:57.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
     "description": "Gleisbauarbeiten\nUmleitung zum Reumannplatz >",
     "name": "R401-101",
     "owner": "WL",
@@ -1577,71 +1349,71 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nFalschparker",
-    "name": "R524-109",
+    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
+    "name": "R673-413",
     "owner": "WL",
-    "parentName": "R524-109",
+    "parentName": "R673-413",
     "priority": "1",
     "reasonId": 0,
     "reasonName": "undefined",
     "refTrafficInfoCategoryId": 3,
     "relatedLines": [
-     "9"
+     "13A"
     ],
     "relatedStops": [
-     524
+     673
     ],
     "time": {
-     "end": "2026-12-02T14:08:00.000+0100",
-     "start": "2026-12-02T13:09:17.000+0100"
+     "end": "2026-12-02T15:27:00.000+0100",
+     "start": "2026-12-02T14:27:54.000+0100"
     },
-    "title": "Fahrtbehinderung\nFalschparker"
+    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
    },
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nFalschparker",
-    "name": "R526-109",
+    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
+    "name": "R676-413",
     "owner": "WL",
-    "parentName": "R526-109",
+    "parentName": "R676-413",
     "priority": "1",
     "reasonId": 0,
     "reasonName": "undefined",
     "refTrafficInfoCategoryId": 3,
     "relatedLines": [
-     "9"
+     "13A"
     ],
     "relatedStops": [
-     526
+     676
     ],
     "time": {
-     "end": "2026-12-02T14:12:00.000+0100",
-     "start": "2026-12-02T13:12:47.000+0100"
+     "end": "2026-12-02T15:27:00.000+0100",
+     "start": "2026-12-02T14:27:54.000+0100"
     },
-    "title": "Fahrtbehinderung\nFalschparker"
+    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
    },
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Rettungseinsatz\nBetrieb ab Liechtenwerder Platz",
-    "name": "R98-136",
+    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
+    "name": "R693-413",
     "owner": "WL",
-    "parentName": "R98-136",
+    "parentName": "R693-413",
     "priority": "1",
     "reasonId": 0,
     "reasonName": "undefined",
     "refTrafficInfoCategoryId": 3,
     "relatedLines": [
-     "D"
+     "13A"
     ],
     "relatedStops": [
-     98
+     693
     ],
     "time": {
-     "end": "2026-12-02T14:28:00.000+0100",
-     "start": "2026-12-02T13:28:51.000+0100"
+     "end": "2026-12-02T15:28:00.000+0100",
+     "start": "2026-12-02T14:28:54.000+0100"
     },
-    "title": "Rettungseinsatz\nBetrieb ab Liechtenwerder Platz"
+    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
    },
    {
     "alertCause": "undefined alert cause",
