@@ -6,7 +6,7 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20260925-0011, I20260909-0007, I20261202-0002, I20261020-0029"
+    "trafficInfoNameList": "I20261202-0003, I20260925-0011, I20260909-0007, I20261202-0004, I20261020-0029"
    },
    {
     "id": 3,
@@ -175,45 +175,90 @@
     "alertCauseId": 53,
     "attributes": {
      "relatedLineTypes": {
-      "U3": "ptMetro"
+      "U1": "ptMetro"
      }
     },
-    "description": "Linie U3: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
-    "descriptionHTML": "<p><strong>Linie U3:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Schadhaftes Fahrzeug.</p>",
+    "description": "Linie U1: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
+    "descriptionHTML": "<p><strong>Linie U1:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Schadhaftes Fahrzeug.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p><strong>Linie U3:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Schadhaftes Fahrzeug.</p>",
-       "descriptionPlain": "Linie U3: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
-       "title": "U3: Verspätungen"
+       "descriptionHtml": "<p><strong>Linie U1:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Schadhaftes Fahrzeug.</p>",
+       "descriptionPlain": "Linie U1: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
+       "title": "U1: Verspätungen"
       }
      }
     ],
-    "name": "I20261202-0002",
+    "name": "I20261202-0003",
     "owner": "WL",
-    "parentName": "I20261202-0002",
+    "parentName": "I20261202-0003",
     "priority": "1",
     "reasonId": 20,
     "reasonName": "Schadhaftes Fahrzeug",
     "refTrafficInfoCategoryId": 2,
     "relatedLines": [
-     "U3"
+     "U1"
     ],
     "relatedLinesDetails": [
      {
-      "lineId": 303,
-      "lineName": "U3",
+      "lineId": 301,
+      "lineName": "U1",
       "vehicleType": "ptMetro"
      }
     ],
     "status": "active",
     "time": {
-     "created": "2026-12-02T05:28:00.000+0100",
-     "lastUpdate": "2026-12-02T05:28:00.000+0100",
-     "resume": "2026-12-02T05:28:00.000+0100",
-     "start": "2026-12-02T05:28:00.000+0100"
+     "created": "2026-12-02T06:01:00.000+0100",
+     "lastUpdate": "2026-12-02T06:01:00.000+0100",
+     "resume": "2026-12-02T06:00:00.000+0100",
+     "start": "2026-12-02T06:00:00.000+0100"
     },
-    "title": "U3: Verspätungen"
+    "title": "U1: Verspätungen"
+   },
+   {
+    "alertCause": "accident",
+    "alertCauseId": 77,
+    "attributes": {
+     "relatedLineTypes": {
+      "17A": "ptBusCity"
+     }
+    },
+    "description": "Linie 17A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsunfall.",
+    "descriptionHTML": "<p>Linie 17A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Verkehrsunfall.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 17A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Verkehrsunfall.</p>",
+       "descriptionPlain": "Linie 17A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsunfall.",
+       "title": "17A: Verkehrsunfall"
+      }
+     }
+    ],
+    "name": "I20261202-0004",
+    "owner": "WL",
+    "parentName": "I20261202-0004",
+    "priority": "1",
+    "reasonId": 12,
+    "reasonName": "Verkehrsunfall",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "17A"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 417,
+      "lineName": "17A",
+      "vehicleType": "ptBusCity"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-02T06:21:00.000+0100",
+     "lastUpdate": "2026-12-02T06:21:00.000+0100",
+     "resume": "2026-12-02T06:20:00.000+0100",
+     "start": "2026-12-02T06:20:00.000+0100"
+    },
+    "title": "17A: Verkehrsunfall"
    },
    {
     "alertCause": "undefined alert cause",
