@@ -1,104 +1,8 @@
 {
  "version": 1,
  "description": "Display-board tickers (stoerungkurz) of Wiener-Linien incidents WL marked resolved. src/providers/wl_resolved.py drops them while WL still sends them; key = name|start|title. owners: name|start of each ticker -> the incident its start dates, the ticker's title then and, for a ticker rewritten for a newer incident, that incident's begin (rewritten_starts).",
- "tickers": [
-  {
-   "key": "R1006-125|2026-12-02T20:13:28.000+0100|Fahrtbehinderung\nSchadhafter Zug",
-   "name": "R1006-125",
-   "title": "Fahrtbehinderung\nSchadhafter Zug",
-   "end": "2026-12-02T21:12:00.000+0100",
-   "incident": "I20261202-0070"
-  },
-  {
-   "key": "R1007-125|2026-12-02T20:11:28.000+0100|Fahrtbehinderung\nSchadhafter Zug",
-   "name": "R1007-125",
-   "title": "Fahrtbehinderung\nSchadhafter Zug",
-   "end": "2026-12-02T21:10:00.000+0100",
-   "incident": "I20261202-0070"
-  },
-  {
-   "key": "R1008-125|2026-12-02T20:11:28.000+0100|Fahrtbehinderung\nSchadhafter Zug",
-   "name": "R1008-125",
-   "title": "Fahrtbehinderung\nSchadhafter Zug",
-   "end": "2026-12-02T21:10:00.000+0100",
-   "incident": "I20261202-0070"
-  },
-  {
-   "key": "R1010-125|2026-12-02T20:11:28.000+0100|Fahrtbehinderung\nSchadhafter Zug",
-   "name": "R1010-125",
-   "title": "Fahrtbehinderung\nSchadhafter Zug",
-   "end": "2026-12-02T21:10:00.000+0100",
-   "incident": "I20261202-0070"
-  },
-  {
-   "key": "R1011-125|2026-12-02T20:11:28.000+0100|Fahrtbehinderung\nSchadhafter Zug",
-   "name": "R1011-125",
-   "title": "Fahrtbehinderung\nSchadhafter Zug",
-   "end": "2026-12-02T21:10:00.000+0100",
-   "incident": "I20261202-0070"
-  },
-  {
-   "key": "R1012-125|2026-12-02T20:22:59.000+0100|Schadhafter Zug\nBetrieb ab Kagran",
-   "name": "R1012-125",
-   "title": "Schadhafter Zug\nBetrieb ab Kagran",
-   "end": "2026-12-02T21:13:00.000+0100",
-   "incident": "I20261202-0070"
-  },
-  {
-   "key": "R1015-125|2026-12-02T20:22:59.000+0100|Schadhafter Zug\nBetrieb ab Kagran",
-   "name": "R1015-125",
-   "title": "Schadhafter Zug\nBetrieb ab Kagran",
-   "end": "2026-12-02T21:13:00.000+0100",
-   "incident": "I20261202-0070"
-  },
-  {
-   "key": "R1021-125|2026-12-02T20:22:59.000+0100|Schadhafter Zug\nBetrieb ab Kagran",
-   "name": "R1021-125",
-   "title": "Schadhafter Zug\nBetrieb ab Kagran",
-   "end": "2026-12-02T21:13:00.000+0100",
-   "incident": "I20261202-0070"
-  },
-  {
-   "key": "R966-125|2026-12-02T20:22:59.000+0100|Schadhafter Zug\nBetrieb ab Kagran",
-   "name": "R966-125",
-   "title": "Schadhafter Zug\nBetrieb ab Kagran",
-   "end": "2026-12-02T21:13:00.000+0100",
-   "incident": "I20261202-0070"
-  }
- ],
+ "tickers": [],
  "owners": {
-  "R1006-125|2026-12-02T20:13:28.000+0100": {
-   "incident": "I20261202-0070",
-   "title": "Fahrtbehinderung\nSchadhafter Zug"
-  },
-  "R1007-125|2026-12-02T20:11:28.000+0100": {
-   "incident": "I20261202-0070",
-   "title": "Fahrtbehinderung\nSchadhafter Zug"
-  },
-  "R1008-125|2026-12-02T20:11:28.000+0100": {
-   "incident": "I20261202-0070",
-   "title": "Fahrtbehinderung\nSchadhafter Zug"
-  },
-  "R1010-125|2026-12-02T20:11:28.000+0100": {
-   "incident": "I20261202-0070",
-   "title": "Fahrtbehinderung\nSchadhafter Zug"
-  },
-  "R1011-125|2026-12-02T20:11:28.000+0100": {
-   "incident": "I20261202-0070",
-   "title": "Fahrtbehinderung\nSchadhafter Zug"
-  },
-  "R1012-125|2026-12-02T20:22:59.000+0100": {
-   "incident": "I20261202-0070",
-   "title": "Schadhafter Zug\nBetrieb ab Kagran"
-  },
-  "R1015-125|2026-12-02T20:22:59.000+0100": {
-   "incident": "I20261202-0070",
-   "title": "Schadhafter Zug\nBetrieb ab Kagran"
-  },
-  "R1021-125|2026-12-02T20:22:59.000+0100": {
-   "incident": "I20261202-0070",
-   "title": "Schadhafter Zug\nBetrieb ab Kagran"
-  },
   "R1348-143|2026-12-02T08:17:48.000+0100": {
    "incident": "I20261202-0060",
    "title": "Fahrtbehinderung\nGleisschaden",
@@ -168,10 +72,6 @@
    "incident": "I20261202-0060",
    "title": "Fahrtbehinderung\nGleisschaden",
    "begin": "2026-12-02T16:50:00+01:00"
-  },
-  "R966-125|2026-12-02T20:22:59.000+0100": {
-   "incident": "I20261202-0070",
-   "title": "Schadhafter Zug\nBetrieb ab Kagran"
   }
  }
 }

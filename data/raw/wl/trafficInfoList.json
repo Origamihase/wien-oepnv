@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20260909-0007, I20260925-0011, I20261020-0029, I20261202-0069, I20261202-0070-F01, I20261202-0071-F01"
+    "trafficInfoNameList": "I20260909-0007, I20260925-0011, I20261020-0029, I20261202-0069, I20261202-0070-F01"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R293-474, R318-437, R1883-101, R1880-101, R1882-101, R2372-125, R2371-125, R2370-125, R2359-125, R2343-626, R2343-125, R1876-101, R1875-101, R1884-101, R1881-101, R2380-627, R2379-627, R2378-627, R2345-127, R2373-126, R2373-127, R2373-125, R401-101, R2558-125, R3886-480, R1974-466, R1199-205, R1349-143, R1348-143, R1351-143, R224-143, R1350-143, R1355-143, R1353-143, R1354-143, R1356-143, R1357-143, R189-140, R189-141, R2380-626, R2379-626, R2378-626, R1008-125, R1007-125, R1011-125, R1010-125, R1006-125, R1015-125, R1012-125, R1021-125, R966-125, R2186-127, R2188-127, R2185-127, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R318-437, R293-474, R2372-125, R1880-101, R1881-101, R1882-101, R1883-101, R1884-101, R1875-101, R1876-101, R2343-125, R2343-626, R2359-125, R2370-125, R2371-125, R2373-125, R2373-127, R2373-126, R2345-127, R2378-627, R2379-627, R2380-627, R401-101, R3886-480, R2558-125, R1974-466, R1199-205, R1350-143, R1351-143, R224-143, R1349-143, R1348-143, R1355-143, R1353-143, R1354-143, R1357-143, R1356-143, R189-140, R189-141, R2379-626, R2378-626, R2380-626, R2188-127, R2185-127, R2186-127, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -209,7 +209,8 @@
     "status": "active",
     "time": {
      "created": "2026-12-02T19:46:00.000+0100",
-     "lastUpdate": "2026-12-02T19:46:00.000+0100",
+     "end": "2026-12-02T21:36:00.000+0100",
+     "lastUpdate": "2026-12-02T21:14:00.000+0100",
      "resume": "2026-12-02T19:46:00.000+0100",
      "start": "2026-12-02T19:46:00.000+0100"
     },
@@ -260,238 +261,6 @@
      "start": "2026-12-02T20:06:00.000+0100"
     },
     "title": "25: Schadhaftes Fahrzeug"
-   },
-   {
-    "alertCause": "emergency medical services",
-    "alertCauseId": 14,
-    "attributes": {
-     "relatedLineTypes": {
-      "27": "ptTram"
-     }
-    },
-    "description": "Linie 27: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 27: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 27: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 27: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "27: Rettungseinsatz"
-      }
-     }
-    ],
-    "name": "I20261202-0071-F01",
-    "owner": "WL",
-    "parentName": "I20261202-0071",
-    "priority": "1",
-    "reasonId": 9,
-    "reasonName": "Rettungseinsatz",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "27"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 127,
-      "lineName": "27",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "relatedStops": [
-     2177
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-02T20:55:00.000+0100",
-     "lastUpdate": "2026-12-02T20:55:00.000+0100",
-     "resume": "2026-12-02T20:55:00.000+0100",
-     "start": "2026-12-02T20:44:00.000+0100"
-    },
-    "title": "27: Rettungseinsatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nSchadhafter Zug",
-    "name": "R1006-125",
-    "owner": "WL",
-    "parentName": "R1006-125",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "25"
-    ],
-    "relatedStops": [
-     1006
-    ],
-    "time": {
-     "end": "2026-12-02T21:12:00.000+0100",
-     "start": "2026-12-02T20:13:28.000+0100"
-    },
-    "title": "Fahrtbehinderung\nSchadhafter Zug"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nSchadhafter Zug",
-    "name": "R1007-125",
-    "owner": "WL",
-    "parentName": "R1007-125",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "25"
-    ],
-    "relatedStops": [
-     1007
-    ],
-    "time": {
-     "end": "2026-12-02T21:10:00.000+0100",
-     "start": "2026-12-02T20:11:28.000+0100"
-    },
-    "title": "Fahrtbehinderung\nSchadhafter Zug"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nSchadhafter Zug",
-    "name": "R1008-125",
-    "owner": "WL",
-    "parentName": "R1008-125",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "25"
-    ],
-    "relatedStops": [
-     1008
-    ],
-    "time": {
-     "end": "2026-12-02T21:10:00.000+0100",
-     "start": "2026-12-02T20:11:28.000+0100"
-    },
-    "title": "Fahrtbehinderung\nSchadhafter Zug"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nSchadhafter Zug",
-    "name": "R1010-125",
-    "owner": "WL",
-    "parentName": "R1010-125",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "25"
-    ],
-    "relatedStops": [
-     1010
-    ],
-    "time": {
-     "end": "2026-12-02T21:10:00.000+0100",
-     "start": "2026-12-02T20:11:28.000+0100"
-    },
-    "title": "Fahrtbehinderung\nSchadhafter Zug"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nSchadhafter Zug",
-    "name": "R1011-125",
-    "owner": "WL",
-    "parentName": "R1011-125",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "25"
-    ],
-    "relatedStops": [
-     1011
-    ],
-    "time": {
-     "end": "2026-12-02T21:10:00.000+0100",
-     "start": "2026-12-02T20:11:28.000+0100"
-    },
-    "title": "Fahrtbehinderung\nSchadhafter Zug"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Schadhafter Zug\nBetrieb ab Kagran",
-    "name": "R1012-125",
-    "owner": "WL",
-    "parentName": "R1012-125",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "25"
-    ],
-    "relatedStops": [
-     1012
-    ],
-    "time": {
-     "end": "2026-12-02T21:13:00.000+0100",
-     "start": "2026-12-02T20:22:59.000+0100"
-    },
-    "title": "Schadhafter Zug\nBetrieb ab Kagran"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Schadhafter Zug\nBetrieb ab Kagran",
-    "name": "R1015-125",
-    "owner": "WL",
-    "parentName": "R1015-125",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "25"
-    ],
-    "relatedStops": [
-     1015
-    ],
-    "time": {
-     "end": "2026-12-02T21:13:00.000+0100",
-     "start": "2026-12-02T20:22:59.000+0100"
-    },
-    "title": "Schadhafter Zug\nBetrieb ab Kagran"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Schadhafter Zug\nBetrieb ab Kagran",
-    "name": "R1021-125",
-    "owner": "WL",
-    "parentName": "R1021-125",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "25"
-    ],
-    "relatedStops": [
-     1021
-    ],
-    "time": {
-     "end": "2026-12-02T21:13:00.000+0100",
-     "start": "2026-12-02T20:22:59.000+0100"
-    },
-    "title": "Schadhafter Zug\nBetrieb ab Kagran"
    },
    {
     "alertCause": "undefined alert cause",
@@ -1527,29 +1296,6 @@
      "start": "2026-12-02T00:00:13.000+0100"
     },
     "title": "Gleisbauarbeiten\nUmleitung zum Reumannplatz >"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Schadhafter Zug\nBetrieb ab Kagran",
-    "name": "R966-125",
-    "owner": "WL",
-    "parentName": "R966-125",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "25"
-    ],
-    "relatedStops": [
-     966
-    ],
-    "time": {
-     "end": "2026-12-02T21:13:00.000+0100",
-     "start": "2026-12-02T20:22:59.000+0100"
-    },
-    "title": "Schadhafter Zug\nBetrieb ab Kagran"
    },
    {
     "alertCause": "undefined alert cause",
