@@ -13,7 +13,7 @@
     "name": "aufzugsservice",
     "refPoiCategoryGroupId": -1,
     "title": "Aufzugsservice",
-    "trafficInfoNameList": "ftazW_1016493, ftazW_239, ftazW_1016567, ftazW_510, ftazW_240, ftazW_1031895, ftazW_1351715, ftazW_511, ftazW_1018067, ftazW_1031299, ftazW_574, ftazW_508, ftazW_509, ftazW_1031897, ftazW_1018068, ftazW_575, ftazW_1351709"
+    "trafficInfoNameList": "ftazW_240, ftazW_1031895, ftazW_1351715, ftazW_511, ftazW_1018067, ftazW_1031299, ftazW_574, ftazW_508, ftazW_509, ftazW_1031897, ftazW_1018068, ftazW_575, ftazW_1351709"
    }
   ],
   "poiCategoryGroups": [
@@ -2700,87 +2700,6 @@
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
     "attributes": {
-     "ausBis": "03.12.2026 00:45",
-     "ausVon": "02.12.2026 20:45",
-     "location": "Passage - Ausgang Südtirolerplatz",
-     "rbls": [],
-     "reason": "",
-     "relatedLines": [
-      "U1",
-      "18"
-     ],
-     "station": "Südtiroler Platz-Hauptbahnhof",
-     "status": "geplante Wartung",
-     "towards": ""
-    },
-    "description": "Passage - Ausgang Südtirolerplatz",
-    "elevatorId": "SL 03",
-    "name": "ftazW_1016493",
-    "parentName": "ftazW_1016493",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refPoiCategoryId": -1,
-    "relatedLines": [
-     "U1",
-     "18"
-    ],
-    "time": {
-     "end": "2026-12-03T00:45:00.000+0100",
-     "start": "2026-12-02T20:45:00.000+0100"
-    },
-    "title": "Südtiroler Platz-Hauptbahnhof"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "attributes": {
-     "ausBis": "03.12.2026 00:45",
-     "ausVon": "02.12.2026 20:45",
-     "location": "6 Bahnsteig Richtung Geiereckstraße, 18 Bahnsteig Richtung Schlachthausgasse, 62 und Badner Bahn Bahnsteig Richtung Oper, Karlsplatz - Ausgang Matzleinsdorfer Platz",
-     "rbls": [
-      851,
-      851,
-      400
-     ],
-     "reason": "",
-     "relatedLines": [
-      "18",
-      "62",
-      "6",
-      "LB"
-     ],
-     "station": "Matzleinsdorfer Platz",
-     "status": "geplante Wartung",
-     "towards": "WLB Baden, 6 Burggasse-Stadthalle, 18 Burggasse-Stadthalle, 62 Kärntner Ring, Oper/Karlsplatz U"
-    },
-    "description": "6 Bahnsteig Richtung Geiereckstraße, 18 Bahnsteig Richtung Schlachthausgasse, 62 und Badner Bahn Bahnsteig Richtung Oper, Karlsplatz - Ausgang Matzleinsdorfer Platz",
-    "elevatorId": "MP 03",
-    "name": "ftazW_1016567",
-    "parentName": "ftazW_1016567",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refPoiCategoryId": -1,
-    "relatedLines": [
-     "18",
-     "62",
-     "6",
-     "LB"
-    ],
-    "relatedStops": [
-     851,
-     851,
-     400
-    ],
-    "time": {
-     "end": "2026-12-03T00:45:00.000+0100",
-     "start": "2026-12-02T20:45:00.000+0100"
-    },
-    "title": "Matzleinsdorfer Platz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "attributes": {
      "ausBis": "04.12.2026 00:45",
      "ausVon": "03.12.2026 20:45",
      "location": "U2 Bahnsteig Richtung Karlsplatz - Ausgang Stadion",
@@ -3045,47 +2964,6 @@
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
     "attributes": {
-     "ausBis": "03.12.2026 00:45",
-     "ausVon": "02.12.2026 20:45",
-     "location": "U4 Bahnsteig Richtung Heiligenstadt, U6 Bahnsteig Richtung Floridsdorf - Ausgang Storchensteg/Gierstergasse",
-     "rbls": [
-      4437,
-      4617
-     ],
-     "reason": "",
-     "relatedLines": [
-      "U4",
-      "U6"
-     ],
-     "station": "Längenfeldgasse",
-     "status": "geplante Wartung",
-     "towards": "U4 Heiligenstadt, U6 Floridsdorf"
-    },
-    "description": "U4 Bahnsteig Richtung Heiligenstadt, U6 Bahnsteig Richtung Floridsdorf - Ausgang Storchensteg/Gierstergasse",
-    "elevatorId": "LE 01",
-    "name": "ftazW_239",
-    "parentName": "ftazW_239",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refPoiCategoryId": -1,
-    "relatedLines": [
-     "U4",
-     "U6"
-    ],
-    "relatedStops": [
-     4437,
-     4617
-    ],
-    "time": {
-     "end": "2026-12-03T00:45:00.000+0100",
-     "start": "2026-12-02T20:45:00.000+0100"
-    },
-    "title": "Längenfeldgasse"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "attributes": {
      "ausBis": "03.12.2026 05:15",
      "ausVon": "03.12.2026 01:15",
      "location": "U4 Bahnsteig Richtung Hütteldorf, U6 Bahnsteig Richtung Siebenhirten - Ausgang Storchensteg/Gierstergasse",
@@ -3200,45 +3078,6 @@
      "start": "2026-12-04T01:15:00.000+0100"
     },
     "title": "Jägerstraße"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "attributes": {
-     "ausBis": "03.12.2026 00:45",
-     "ausVon": "02.12.2026 20:45",
-     "location": "U6 Mittelbahnsteig - Ausgang Pasettistraße",
-     "rbls": [
-      4642,
-      4649
-     ],
-     "reason": "",
-     "relatedLines": [
-      "U6"
-     ],
-     "station": "Dresdner Straße",
-     "status": "geplante Wartung",
-     "towards": "U6 beide Richtungen"
-    },
-    "description": "U6 Mittelbahnsteig - Ausgang Pasettistraße",
-    "elevatorId": "DS 01",
-    "name": "ftazW_510",
-    "parentName": "ftazW_510",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refPoiCategoryId": -1,
-    "relatedLines": [
-     "U6"
-    ],
-    "relatedStops": [
-     4642,
-     4649
-    ],
-    "time": {
-     "end": "2026-12-03T00:45:00.000+0100",
-     "start": "2026-12-02T20:45:00.000+0100"
-    },
-    "title": "Dresdner Straße"
    },
    {
     "alertCause": "undefined alert cause",
