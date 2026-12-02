@@ -1,7 +1,78 @@
 {
  "version": 1,
  "description": "Display-board tickers (stoerungkurz) of Wiener-Linien incidents WL marked resolved. src/providers/wl_resolved.py drops them while WL still sends them; key = name|start|title. owners: name|start of each ticker -> the incident its start dates, the ticker's title then and, for a ticker rewritten for a newer incident, that incident's begin (rewritten_starts).",
- "tickers": [],
+ "tickers": [
+  {
+   "key": "R428-106|2026-12-02T15:34:01.000+0100|Fahrtbehinderung\nwegen Rettungseinsatz",
+   "name": "R428-106",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz",
+   "end": "2026-12-02T16:33:00.000+0100",
+   "incident": "I20261202-0050-F01"
+  },
+  {
+   "key": "R428-118|2026-12-02T15:33:31.000+0100|Fahrtbehinderung\nwegen Rettungseinsatz",
+   "name": "R428-118",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz",
+   "end": "2026-12-02T16:33:00.000+0100",
+   "incident": "I20261202-0050-F02"
+  },
+  {
+   "key": "R429-106|2026-12-02T15:34:01.000+0100|Fahrtbehinderung\nwegen Rettungseinsatz",
+   "name": "R429-106",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz",
+   "end": "2026-12-02T16:33:00.000+0100",
+   "incident": "I20261202-0050-F01"
+  },
+  {
+   "key": "R429-118|2026-12-02T15:33:31.000+0100|Fahrtbehinderung\nwegen Rettungseinsatz",
+   "name": "R429-118",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz",
+   "end": "2026-12-02T16:33:00.000+0100",
+   "incident": "I20261202-0050-F02"
+  },
+  {
+   "key": "R430-106|2026-12-02T15:34:01.000+0100|Fahrtbehinderung\nwegen Rettungseinsatz",
+   "name": "R430-106",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz",
+   "end": "2026-12-02T16:33:00.000+0100",
+   "incident": "I20261202-0050-F01"
+  },
+  {
+   "key": "R430-118|2026-12-02T15:33:31.000+0100|Fahrtbehinderung\nwegen Rettungseinsatz",
+   "name": "R430-118",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz",
+   "end": "2026-12-02T16:33:00.000+0100",
+   "incident": "I20261202-0050-F02"
+  },
+  {
+   "key": "R481-106|2026-12-02T15:34:01.000+0100|Fahrtbehinderung\nwegen Rettungseinsatz",
+   "name": "R481-106",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz",
+   "end": "2026-12-02T16:33:00.000+0100",
+   "incident": "I20261202-0050-F01"
+  },
+  {
+   "key": "R481-118|2026-12-02T15:33:31.000+0100|Fahrtbehinderung\nwegen Rettungseinsatz",
+   "name": "R481-118",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz",
+   "end": "2026-12-02T16:33:00.000+0100",
+   "incident": "I20261202-0050-F02"
+  },
+  {
+   "key": "R483-106|2026-12-02T15:34:01.000+0100|Fahrtbehinderung\nwegen Rettungseinsatz",
+   "name": "R483-106",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz",
+   "end": "2026-12-02T16:33:00.000+0100",
+   "incident": "I20261202-0050-F01"
+  },
+  {
+   "key": "R483-118|2026-12-02T15:33:31.000+0100|Fahrtbehinderung\nwegen Rettungseinsatz",
+   "name": "R483-118",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz",
+   "end": "2026-12-02T16:33:00.000+0100",
+   "incident": "I20261202-0050-F02"
+  }
+ ],
  "owners": {
   "R1213-142|2026-12-02T09:47:56.000+0100": {
    "incident": "I20261202-0042",
@@ -52,49 +123,49 @@
    "incident": "I20261202-0029",
    "title": "Gleisschaden\nEinstieg am äußeren Währinger Gürtel beim 40A"
   },
-  "R2175-127|2026-12-02T14:58:59.000+0100": {
-   "incident": "I20261202-0048",
-   "title": "Fahrtbehinderung\nwegen Stromstörung"
-  },
-  "R2176-127|2026-12-02T14:58:59.000+0100": {
-   "incident": "I20261202-0048",
-   "title": "Fahrtbehinderung\nwegen Stromstörung"
-  },
-  "R2177-127|2026-12-02T14:58:59.000+0100": {
-   "incident": "I20261202-0048",
-   "title": "Fahrtbehinderung\nwegen Stromstörung"
-  },
-  "R2178-127|2026-12-02T14:58:59.000+0100": {
-   "incident": "I20261202-0048",
-   "title": "Fahrtbehinderung\nwegen Stromstörung"
-  },
-  "R2179-127|2026-12-02T14:58:59.000+0100": {
-   "incident": "I20261202-0048",
-   "title": "Fahrtbehinderung\nwegen Stromstörung"
-  },
-  "R2182-127|2026-12-02T14:59:30.000+0100": {
-   "incident": "I20261202-0048",
-   "title": "Fahrtbehinderung\nwegen Stromstörung"
-  },
-  "R2183-127|2026-12-02T14:59:30.000+0100": {
-   "incident": "I20261202-0048",
-   "title": "Fahrtbehinderung\nwegen Stromstörung"
-  },
-  "R2184-127|2026-12-02T14:59:30.000+0100": {
-   "incident": "I20261202-0048",
-   "title": "Fahrtbehinderung\nwegen Stromstörung"
-  },
-  "R2185-127|2026-12-02T14:59:30.000+0100": {
-   "incident": "I20261202-0048",
-   "title": "Fahrtbehinderung\nwegen Stromstörung"
-  },
-  "R2186-127|2026-12-02T14:59:30.000+0100": {
-   "incident": "I20261202-0048",
-   "title": "Fahrtbehinderung\nwegen Stromstörung"
-  },
   "R224-143|2026-12-02T08:17:48.000+0100": {
    "incident": "I20261202-0019",
    "title": "Fahrtbehinderung\nGleisschaden"
+  },
+  "R428-106|2026-12-02T15:34:01.000+0100": {
+   "incident": "I20261202-0050",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  },
+  "R428-118|2026-12-02T15:33:31.000+0100": {
+   "incident": "I20261202-0050",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  },
+  "R429-106|2026-12-02T15:34:01.000+0100": {
+   "incident": "I20261202-0050",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  },
+  "R429-118|2026-12-02T15:33:31.000+0100": {
+   "incident": "I20261202-0050",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  },
+  "R430-106|2026-12-02T15:34:01.000+0100": {
+   "incident": "I20261202-0050",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  },
+  "R430-118|2026-12-02T15:33:31.000+0100": {
+   "incident": "I20261202-0050",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  },
+  "R481-106|2026-12-02T15:34:01.000+0100": {
+   "incident": "I20261202-0050",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  },
+  "R481-118|2026-12-02T15:33:31.000+0100": {
+   "incident": "I20261202-0050",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  },
+  "R483-106|2026-12-02T15:34:01.000+0100": {
+   "incident": "I20261202-0050",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  },
+  "R483-118|2026-12-02T15:33:31.000+0100": {
+   "incident": "I20261202-0050",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
   }
  }
 }
