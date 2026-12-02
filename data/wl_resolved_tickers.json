@@ -3,51 +3,6 @@
  "description": "Display-board tickers (stoerungkurz) of Wiener-Linien incidents WL marked resolved. src/providers/wl_resolved.py drops them while WL still sends them; key = name|start|title. owners: name|start of each ticker -> the incident its start dates, the ticker's title then and, for a ticker rewritten for a newer incident, that incident's begin (rewritten_starts).",
  "tickers": [],
  "owners": {
-  "R1348-143|2026-12-02T08:17:48.000+0100": {
-   "incident": "I20261202-0060",
-   "title": "Fahrtbehinderung\nGleisschaden",
-   "begin": "2026-12-02T16:50:00+01:00"
-  },
-  "R1349-143|2026-12-02T08:17:48.000+0100": {
-   "incident": "I20261202-0060",
-   "title": "Fahrtbehinderung\nGleisschaden",
-   "begin": "2026-12-02T16:50:00+01:00"
-  },
-  "R1350-143|2026-12-02T08:17:48.000+0100": {
-   "incident": "I20261202-0060",
-   "title": "Fahrtbehinderung\nGleisschaden",
-   "begin": "2026-12-02T16:50:00+01:00"
-  },
-  "R1351-143|2026-12-02T08:17:48.000+0100": {
-   "incident": "I20261202-0060",
-   "title": "Fahrtbehinderung\nGleisschaden",
-   "begin": "2026-12-02T16:50:00+01:00"
-  },
-  "R1353-143|2026-12-02T08:23:49.000+0100": {
-   "incident": "I20261202-0060",
-   "title": "Gleisschaden\nBetrieb ab Hernals, Wattgasse",
-   "begin": "2026-12-02T16:50:00+01:00"
-  },
-  "R1354-143|2026-12-02T08:23:49.000+0100": {
-   "incident": "I20261202-0060",
-   "title": "Gleisschaden\nBetrieb ab Hernals, Wattgasse",
-   "begin": "2026-12-02T16:50:00+01:00"
-  },
-  "R1355-143|2026-12-02T08:23:49.000+0100": {
-   "incident": "I20261202-0060",
-   "title": "Gleisschaden\nBetrieb ab Hernals, Wattgasse",
-   "begin": "2026-12-02T16:50:00+01:00"
-  },
-  "R1356-143|2026-12-02T08:36:20.000+0100": {
-   "incident": "I20261202-0060",
-   "title": "Gleisschaden\nBetrieb ab Hernals, Wattgasse",
-   "begin": "2026-12-02T16:50:00+01:00"
-  },
-  "R1357-143|2026-12-02T08:36:20.000+0100": {
-   "incident": "I20261202-0060",
-   "title": "Gleisschaden\nBetrieb ab Hernals, Wattgasse",
-   "begin": "2026-12-02T16:50:00+01:00"
-  },
   "R189-140|2026-12-02T09:53:57.000+0100": {
    "incident": "I20261202-0029",
    "title": "Gleisschaden\nEinstieg am äußeren Währinger Gürtel beim 40A"
@@ -55,23 +10,6 @@
   "R189-141|2026-12-02T09:54:58.000+0100": {
    "incident": "I20261202-0029",
    "title": "Gleisschaden\nEinstieg am äußeren Währinger Gürtel beim 40A"
-  },
-  "R2185-127|2026-12-02T20:46:05.000+0100": {
-   "incident": "I20261202-0071",
-   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
-  },
-  "R2186-127|2026-12-02T20:46:05.000+0100": {
-   "incident": "I20261202-0071",
-   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
-  },
-  "R2188-127|2026-12-02T20:46:05.000+0100": {
-   "incident": "I20261202-0071",
-   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
-  },
-  "R224-143|2026-12-02T08:17:48.000+0100": {
-   "incident": "I20261202-0060",
-   "title": "Fahrtbehinderung\nGleisschaden",
-   "begin": "2026-12-02T16:50:00+01:00"
   }
  }
 }
