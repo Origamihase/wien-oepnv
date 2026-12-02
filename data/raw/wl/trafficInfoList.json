@@ -6,7 +6,7 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261202-0001, I20260925-0011, I20260909-0007, I20261020-0029"
+    "trafficInfoNameList": "I20260925-0011, I20260909-0007, I20261020-0029"
    },
    {
     "id": 3,
@@ -169,55 +169,6 @@
      "start": "2026-10-20T11:58:00.000+0200"
     },
     "title": "1: Gleisbauarbeiten"
-   },
-   {
-    "alertCause": "police activity",
-    "alertCauseId": 3,
-    "attributes": {
-     "relatedLineTypes": {
-      "N38": "ptBusNight"
-     }
-    },
-    "description": "Derzeit kommt es bei der Linie N38 in beiden Richtungen zu unterschiedlichen Intervallen. Grund: Polizeieinsatz.",
-    "descriptionHTML": "<p>Derzeit kommt es bei der Linie N38 in beiden Richtungen zu unterschiedlichen Intervallen. <br><br>Grund: Polizeieinsatz.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Derzeit kommt es bei der Linie N38 in beiden Richtungen zu unterschiedlichen Intervallen. <br><br>Grund: Polizeieinsatz.</p>",
-       "descriptionPlain": "Derzeit kommt es bei der Linie N38 in beiden Richtungen zu unterschiedlichen Intervallen. Grund: Polizeieinsatz.",
-       "title": "N38: Polizeieinsatz"
-      }
-     }
-    ],
-    "name": "I20261202-0001",
-    "owner": "WL",
-    "parentName": "I20261202-0001",
-    "priority": "1",
-    "reasonId": 47,
-    "reasonName": "Polizeieinsatz",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "N38"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 538,
-      "lineName": "N38",
-      "vehicleType": "ptBusNight"
-     }
-    ],
-    "relatedStops": [
-     1221
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-02T01:46:00.000+0100",
-     "end": "2026-12-02T02:40:00.000+0100",
-     "lastUpdate": "2026-12-02T01:46:00.000+0100",
-     "resume": "2026-12-02T01:44:00.000+0100",
-     "start": "2026-12-02T01:44:00.000+0100"
-    },
-    "title": "N38: Polizeieinsatz"
    },
    {
     "alertCause": "undefined alert cause",
