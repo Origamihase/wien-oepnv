@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261202-0026, I20261202-0008, I20261202-0010, I20261202-0015, I20261202-0023, I20261202-0027, I20261202-0012-F01, I20261202-0016, I20261202-0020, I20261202-0024, I20261202-0025-F01, I20261202-0025-F02, I20261202-0025-F03, I20261202-0025-F04, I20261202-0025-F05, I20261202-0019, I20261202-0017, I20261202-0021, I20261202-0005-F01, I20261020-0029, I20261202-0007, I20261202-0011-F01, I20261202-0014, I20261202-0018, I20261202-0022, I20260909-0007, I20260925-0011"
+    "trafficInfoNameList": "I20261202-0026, I20261202-0029, I20261202-0025-F03, I20261202-0005-F01, I20261202-0007, I20261202-0011-F01, I20261202-0014, I20261202-0023, I20261202-0008, I20261202-0010, I20261202-0015, I20261202-0027, I20261202-0016, I20261202-0024, I20261202-0012-F01, I20261202-0025-F01, I20261202-0025-F02, I20261202-0019, I20261202-0030, I20261202-0017, I20261202-0021, I20261202-0028-F01, I20261202-0020, I20261020-0029, I20261202-0018, I20261202-0022, I20260909-0007, I20260925-0011"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R318-437, R293-474, R2371-125, R1880-101, R1881-101, R1882-101, R1883-101, R1884-101, R1875-101, R1876-101, R2378-627, R2343-125, R2343-626, R2359-125, R2370-125, R2372-125, R2373-125, R2373-127, R2373-126, R2379-627, R2380-627, R2345-127, R401-101, R3886-480, R2558-125, R1974-466, R1199-205, R1349-143, R1350-143, R1351-143, R224-143, R1348-143, R1355-143, R1354-143, R1353-143, R1356-143, R1357-143, R1212-0, R1213-0, R150-0, R188-0, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R293-474, R318-437, R1883-101, R1875-101, R2373-126, R2373-127, R2373-125, R2372-125, R2371-125, R2370-125, R2359-125, R2343-626, R2343-125, R2378-627, R1876-101, R1880-101, R1881-101, R1882-101, R1884-101, R2345-127, R2380-627, R2379-627, R401-101, R3886-480, R2558-125, R1974-466, R1199-205, R1350-143, R224-143, R1351-143, R1348-143, R1349-143, R1353-143, R1354-143, R1355-143, R1357-143, R1356-143, R1212-0, R1213-0, R150-0, R188-0, R1338-142, R149-142, R148-142, R150-142, R1213-142, R1212-142, R188-142, R189-140, R189-141, R1336-142, R493-142, R220-143, R221-143, R222-143, R223-143, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -209,11 +209,12 @@
     "relatedStops": [
      2020
     ],
-    "status": "active",
+    "status": "resolved",
     "time": {
      "created": "2026-12-02T06:48:00.000+0100",
-     "lastUpdate": "2026-12-02T06:48:00.000+0100",
-     "resume": "2026-12-02T06:48:00.000+0100",
+     "end": "2026-12-02T09:59:00.000+0100",
+     "lastUpdate": "2026-12-02T09:59:00.000+0100",
+     "resume": "2026-12-02T09:59:00.000+0100",
      "start": "2026-12-02T06:30:00.000+0100"
     },
     "title": "71: Rettungseinsatz"
@@ -254,10 +255,11 @@
       "vehicleType": "ptBusCity"
      }
     ],
-    "status": "active",
+    "status": "resolved",
     "time": {
      "created": "2026-12-02T07:20:00.000+0100",
-     "lastUpdate": "2026-12-02T07:20:00.000+0100",
+     "end": "2026-12-02T09:59:00.000+0100",
+     "lastUpdate": "2026-12-02T09:59:00.000+0100",
      "resume": "2026-12-02T07:20:00.000+0100",
      "start": "2026-12-02T07:20:00.000+0100"
     },
@@ -390,11 +392,12 @@
       "vehicleType": "ptBusCity"
      }
     ],
-    "status": "active",
+    "status": "resolved",
     "time": {
      "created": "2026-12-02T07:42:00.000+0100",
-     "lastUpdate": "2026-12-02T07:42:00.000+0100",
-     "resume": "2026-12-02T07:42:00.000+0100",
+     "end": "2026-12-02T09:59:00.000+0100",
+     "lastUpdate": "2026-12-02T09:59:00.000+0100",
+     "resume": "2026-12-02T09:59:00.000+0100",
      "start": "2026-12-02T07:37:00.000+0100"
     },
     "title": "16A: Störung an einem Bahnübergang"
@@ -490,10 +493,11 @@
       "vehicleType": "ptBusCity"
      }
     ],
-    "status": "active",
+    "status": "resolved",
     "time": {
      "created": "2026-12-02T07:50:00.000+0100",
-     "lastUpdate": "2026-12-02T07:50:00.000+0100",
+     "end": "2026-12-02T09:59:00.000+0100",
+     "lastUpdate": "2026-12-02T09:59:00.000+0100",
      "resume": "2026-12-02T07:50:00.000+0100",
      "start": "2026-12-02T07:50:00.000+0100"
     },
@@ -580,10 +584,11 @@
       "vehicleType": "ptBusCity"
      }
     ],
-    "status": "active",
+    "status": "resolved",
     "time": {
      "created": "2026-12-02T07:57:00.000+0100",
-     "lastUpdate": "2026-12-02T07:57:00.000+0100",
+     "end": "2026-12-02T10:00:00.000+0100",
+     "lastUpdate": "2026-12-02T10:00:00.000+0100",
      "resume": "2026-12-02T07:57:00.000+0100",
      "start": "2026-12-02T07:57:00.000+0100"
     },
@@ -625,10 +630,11 @@
       "vehicleType": "ptBusCity"
      }
     ],
-    "status": "active",
+    "status": "resolved",
     "time": {
      "created": "2026-12-02T07:58:00.000+0100",
-     "lastUpdate": "2026-12-02T07:58:00.000+0100",
+     "end": "2026-12-02T10:00:00.000+0100",
+     "lastUpdate": "2026-12-02T10:00:00.000+0100",
      "resume": "2026-12-02T07:57:00.000+0100",
      "start": "2026-12-02T07:57:00.000+0100"
     },
@@ -763,10 +769,11 @@
     "relatedStops": [
      1250
     ],
-    "status": "active",
+    "status": "resolved",
     "time": {
      "created": "2026-12-02T08:13:00.000+0100",
-     "lastUpdate": "2026-12-02T08:13:00.000+0100",
+     "end": "2026-12-02T10:00:00.000+0100",
+     "lastUpdate": "2026-12-02T10:00:00.000+0100",
      "resume": "2026-12-02T08:12:00.000+0100",
      "start": "2026-12-02T08:12:00.000+0100"
     },
@@ -898,10 +905,11 @@
       "vehicleType": "ptBusCity"
      }
     ],
-    "status": "active",
+    "status": "resolved",
     "time": {
      "created": "2026-12-02T08:21:00.000+0100",
-     "lastUpdate": "2026-12-02T08:21:00.000+0100",
+     "end": "2026-12-02T10:00:00.000+0100",
+     "lastUpdate": "2026-12-02T10:00:00.000+0100",
      "resume": "2026-12-02T08:21:00.000+0100",
      "start": "2026-12-02T08:21:00.000+0100"
     },
@@ -943,10 +951,11 @@
       "vehicleType": "ptBusCity"
      }
     ],
-    "status": "active",
+    "status": "resolved",
     "time": {
      "created": "2026-12-02T08:31:00.000+0100",
-     "lastUpdate": "2026-12-02T08:31:00.000+0100",
+     "end": "2026-12-02T10:00:00.000+0100",
+     "lastUpdate": "2026-12-02T10:00:00.000+0100",
      "resume": "2026-12-02T08:30:00.000+0100",
      "start": "2026-12-02T08:30:00.000+0100"
     },
@@ -1081,106 +1090,15 @@
       "vehicleType": "ptTram"
      }
     ],
-    "status": "active",
+    "status": "resolved",
     "time": {
      "created": "2026-12-02T09:04:00.000+0100",
-     "lastUpdate": "2026-12-02T09:04:00.000+0100",
-     "resume": "2026-12-02T09:04:00.000+0100",
+     "end": "2026-12-02T09:59:00.000+0100",
+     "lastUpdate": "2026-12-02T09:59:00.000+0100",
+     "resume": "2026-12-02T09:59:00.000+0100",
      "start": "2026-12-02T08:59:00.000+0100"
     },
     "title": "40: Verkehrsunfall"
-   },
-   {
-    "alertCause": "accident",
-    "alertCauseId": 77,
-    "attributes": {
-     "relatedLineTypes": {
-      "41": "ptTram"
-     }
-    },
-    "description": "Linie 41: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 41: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 41: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 41: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "41: Verkehrsunfall"
-      }
-     }
-    ],
-    "location": "Währinger Straße 28",
-    "name": "I20261202-0025-F04",
-    "owner": "WL",
-    "parentName": "I20261202-0025",
-    "priority": "1",
-    "reasonId": 12,
-    "reasonName": "Verkehrsunfall",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "41"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 141,
-      "lineName": "41",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-02T09:04:00.000+0100",
-     "lastUpdate": "2026-12-02T09:04:00.000+0100",
-     "resume": "2026-12-02T09:04:00.000+0100",
-     "start": "2026-12-02T08:59:00.000+0100"
-    },
-    "title": "41: Verkehrsunfall"
-   },
-   {
-    "alertCause": "accident",
-    "alertCauseId": 77,
-    "attributes": {
-     "relatedLineTypes": {
-      "42": "ptTram"
-     }
-    },
-    "description": "Linie 42: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 42: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 42: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 42: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "42: Verkehrsunfall"
-      }
-     }
-    ],
-    "location": "Währinger Straße 28",
-    "name": "I20261202-0025-F05",
-    "owner": "WL",
-    "parentName": "I20261202-0025",
-    "priority": "1",
-    "reasonId": 12,
-    "reasonName": "Verkehrsunfall",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "42"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 142,
-      "lineName": "42",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-02T09:04:00.000+0100",
-     "lastUpdate": "2026-12-02T09:04:00.000+0100",
-     "resume": "2026-12-02T09:04:00.000+0100",
-     "start": "2026-12-02T08:59:00.000+0100"
-    },
-    "title": "42: Verkehrsunfall"
    },
    {
     "alertCause": "defective vehicle",
@@ -1273,6 +1191,157 @@
     "title": "U3: Verspätungen"
    },
    {
+    "alertCause": "vehicle on the line",
+    "alertCauseId": 71,
+    "attributes": {
+     "relatedLineTypes": {
+      "42": "ptTram"
+     }
+    },
+    "description": "Linie 42: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 42: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 42: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 42: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "42: Falschparker"
+      }
+     }
+    ],
+    "location": "Kreuzgasse 28",
+    "name": "I20261202-0028-F01",
+    "owner": "WL",
+    "parentName": "I20261202-0028",
+    "priority": "1",
+    "reasonId": 25,
+    "reasonName": "Falschparker",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "42"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 142,
+      "lineName": "42",
+      "vehicleType": "ptTram"
+     }
+    ],
+    "status": "resolved",
+    "time": {
+     "created": "2026-12-02T09:54:00.000+0100",
+     "end": "2026-12-02T09:59:00.000+0100",
+     "lastUpdate": "2026-12-02T09:59:00.000+0100",
+     "resume": "2026-12-02T09:59:00.000+0100",
+     "start": "2026-12-02T09:38:00.000+0100"
+    },
+    "title": "42: Falschparker"
+   },
+   {
+    "alertCause": "roadway damage",
+    "alertCauseId": 67,
+    "attributes": {
+     "relatedLineTypes": {
+      "40": "ptTram",
+      "41": "ptTram",
+      "42": "ptTram"
+     }
+    },
+    "description": "Linie 40: Umleitung in Richtung Gersthof, Herbeckstraße zwischen Spitalgasse und Währinger Straße, Volksoper U über Nußdorfer Straße U. Alle Haltestellen werden eingehalten. Die Haltestelle Währinger Straße, Volksoper U wird bei der Linie 40A eingehalten. Linie 41: Umleitung in Richtung Pötzleinsdorf zwischen Spitalgasse und Währinger Straße, Volksoper U über Nußdorfer Straße U. Alle Haltestellen werden eingehalten. Die Haltestelle Währinger Straße, Volksoper U wird bei der Linie 40A eingehalten. Linie 42: Betrieb nur zwischen Antonigasse und Währinger Straße, Volksoper U. Voraussichtliche Dauer: 12:00 Uhr. Grund: Gleisschaden im Bereich Währinger Straße 60.",
+    "descriptionHTML": "<p>Linie 40:<br>Umleitung in Richtung Gersthof, Herbeckstraße <br>zwischen Spitalgasse und Währinger Straße, Volksoper U <br>über Nußdorfer Straße U.<br>Alle Haltestellen werden eingehalten. Die Haltestelle Währinger Straße, Volksoper U wird bei der Linie 40A eingehalten.<br>Linie 41:<br>Umleitung in Richtung Pötzleinsdorf <br>zwischen Spitalgasse und Währinger Straße, Volksoper U <br>über Nußdorfer Straße U.<br>Alle Haltestellen werden eingehalten. Die Haltestelle Währinger Straße, Volksoper U wird bei der Linie 40A eingehalten.<br>Linie 42:<br>Betrieb nur zwischen Antonigasse und Währinger Straße, Volksoper U.</p><p>Voraussichtliche Dauer: 12:00 Uhr.</p><p>Grund: Gleisschaden im Bereich Währinger Straße 60.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 40:<br>Umleitung in Richtung Gersthof, Herbeckstraße <br>zwischen Spitalgasse und Währinger Straße, Volksoper U <br>über Nußdorfer Straße U.<br>Alle Haltestellen werden eingehalten. Die Haltestelle Währinger Straße, Volksoper U wird bei der Linie 40A eingehalten.<br>Linie 41:<br>Umleitung in Richtung Pötzleinsdorf <br>zwischen Spitalgasse und Währinger Straße, Volksoper U <br>über Nußdorfer Straße U.<br>Alle Haltestellen werden eingehalten. Die Haltestelle Währinger Straße, Volksoper U wird bei der Linie 40A eingehalten.<br>Linie 42:<br>Betrieb nur zwischen Antonigasse und Währinger Straße, Volksoper U.</p><p>Voraussichtliche Dauer: 12:00 Uhr.</p><p>Grund: Gleisschaden im Bereich Währinger Straße 60.</p>",
+       "descriptionPlain": "Linie 40: Umleitung in Richtung Gersthof, Herbeckstraße zwischen Spitalgasse und Währinger Straße, Volksoper U über Nußdorfer Straße U. Alle Haltestellen werden eingehalten. Die Haltestelle Währinger Straße, Volksoper U wird bei der Linie 40A eingehalten. Linie 41: Umleitung in Richtung Pötzleinsdorf zwischen Spitalgasse und Währinger Straße, Volksoper U über Nußdorfer Straße U. Alle Haltestellen werden eingehalten. Die Haltestelle Währinger Straße, Volksoper U wird bei der Linie 40A eingehalten. Linie 42: Betrieb nur zwischen Antonigasse und Währinger Straße, Volksoper U. Voraussichtliche Dauer: 12:00 Uhr. Grund: Gleisschaden im Bereich Währinger Straße 60.",
+       "title": "40, 41, 42: Gleisschaden"
+      }
+     }
+    ],
+    "location": "Währinger Straße 60",
+    "name": "I20261202-0029",
+    "owner": "WL",
+    "parentName": "I20261202-0029",
+    "priority": "1",
+    "reasonId": 28,
+    "reasonName": "Gleisschaden",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "40",
+     "41",
+     "42"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 140,
+      "lineName": "40",
+      "vehicleType": "ptTram"
+     },
+     {
+      "lineId": 141,
+      "lineName": "41",
+      "vehicleType": "ptTram"
+     },
+     {
+      "lineId": 142,
+      "lineName": "42",
+      "vehicleType": "ptTram"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-02T09:44:00.000+0100",
+     "lastUpdate": "2026-12-02T09:53:00.000+0100",
+     "start": "2026-12-02T09:43:00.000+0100"
+    },
+    "title": "40, 41, 42: Gleisschaden"
+   },
+   {
+    "alertCause": "accident",
+    "alertCauseId": 77,
+    "attributes": {
+     "relatedLineTypes": {
+      "43": "ptTram"
+     }
+    },
+    "description": "Linie 43:Fahrtbehinderung in Richtung Wattgasse, Betriebsbahnhof HernalsVoraussichtliche Dauer: 10:25 Uhr.Grund: Verkehrsunfall im Bereich Jörgerstraße.",
+    "descriptionHTML": "<p>Linie 43:<br>Fahrtbehinderung in Richtung <span style=\"color: rgba(0, 0, 0, 0.87);\">Wattgasse, Betriebsbahnhof Hernals</span></p><p>Voraussichtliche Dauer: 10:25 Uhr.</p><p>Grund: Verkehrsunfall im Bereich Jörgerstraße.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 43:<br>Fahrtbehinderung in Richtung <span style=\"color: rgba(0, 0, 0, 0.87);\">Wattgasse, Betriebsbahnhof Hernals</span></p><p>Voraussichtliche Dauer: 10:25 Uhr.</p><p>Grund: Verkehrsunfall im Bereich Jörgerstraße.</p>",
+       "descriptionPlain": "Linie 43:Fahrtbehinderung in Richtung Wattgasse, Betriebsbahnhof HernalsVoraussichtliche Dauer: 10:25 Uhr.Grund: Verkehrsunfall im Bereich Jörgerstraße.",
+       "title": "43: Verkehrsunfall"
+      }
+     }
+    ],
+    "location": "Jörgerstraße",
+    "name": "I20261202-0030",
+    "owner": "WL",
+    "parentName": "I20261202-0030",
+    "priority": "1",
+    "reasonId": 12,
+    "reasonName": "Verkehrsunfall",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "43"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 143,
+      "lineName": "43",
+      "vehicleType": "ptTram"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-02T09:56:00.000+0100",
+     "lastUpdate": "2026-12-02T09:56:00.000+0100",
+     "start": "2026-12-02T09:54:00.000+0100"
+    },
+    "title": "43: Verkehrsunfall"
+   },
+   {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
     "description": "Bauarbeiten\nBusse halten Pappenheimgasse 24-28",
@@ -1318,6 +1387,29 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
+    "description": "Gleisschaden\nBetrieb ab Währinger Straße, Volksoper",
+    "name": "R1212-142",
+    "owner": "WL",
+    "parentName": "R1212-142",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "42"
+    ],
+    "relatedStops": [
+     1212
+    ],
+    "time": {
+     "end": "2026-12-02T23:59:00.000+0100",
+     "start": "2026-12-02T09:47:56.000+0100"
+    },
+    "title": "Gleisschaden\nBetrieb ab Währinger Straße, Volksoper"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
     "description": "Fahrtbehinderung\nVerkehrsunfall",
     "name": "R1213-0",
     "owner": "WL",
@@ -1334,6 +1426,75 @@
      "start": "2026-12-02T09:03:21.000+0100"
     },
     "title": "Fahrtbehinderung\nVerkehrsunfall"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Gleisschaden\nBetrieb ab Währinger Straße, Volksoper",
+    "name": "R1213-142",
+    "owner": "WL",
+    "parentName": "R1213-142",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "42"
+    ],
+    "relatedStops": [
+     1213
+    ],
+    "time": {
+     "end": "2026-12-02T23:59:00.000+0100",
+     "start": "2026-12-02T09:47:56.000+0100"
+    },
+    "title": "Gleisschaden\nBetrieb ab Währinger Straße, Volksoper"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Gleisschaden\nEinstieg am äußeren Währinger Gürtel beim 40A",
+    "name": "R1336-142",
+    "owner": "WL",
+    "parentName": "R1336-142",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "42"
+    ],
+    "relatedStops": [
+     1336
+    ],
+    "time": {
+     "end": "2026-12-02T23:59:00.000+0100",
+     "start": "2026-12-02T09:56:59.000+0100"
+    },
+    "title": "Gleisschaden\nEinstieg am äußeren Währinger Gürtel beim 40A"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nFalschparker",
+    "name": "R1338-142",
+    "owner": "WL",
+    "parentName": "R1338-142",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "42"
+    ],
+    "relatedStops": [
+     1338
+    ],
+    "time": {
+     "end": "2026-12-02T10:42:00.000+0100",
+     "start": "2026-12-02T09:42:57.000+0100"
+    },
+    "title": "Fahrtbehinderung\nFalschparker"
    },
    {
     "alertCause": "undefined alert cause",
@@ -1545,6 +1706,52 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nGleisschaden",
+    "name": "R148-142",
+    "owner": "WL",
+    "parentName": "R148-142",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "42"
+    ],
+    "relatedStops": [
+     148
+    ],
+    "time": {
+     "end": "2026-12-02T23:59:00.000+0100",
+     "start": "2026-12-02T09:47:27.000+0100"
+    },
+    "title": "Fahrtbehinderung\nGleisschaden"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nFalschparker",
+    "name": "R149-142",
+    "owner": "WL",
+    "parentName": "R149-142",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "42"
+    ],
+    "relatedStops": [
+     149
+    ],
+    "time": {
+     "end": "2026-12-02T10:47:00.000+0100",
+     "start": "2026-12-02T09:47:27.000+0100"
+    },
+    "title": "Fahrtbehinderung\nFalschparker"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
     "description": "Fahrtbehinderung\nVerkehrsunfall",
     "name": "R150-0",
     "owner": "WL",
@@ -1561,6 +1768,29 @@
      "start": "2026-12-02T09:03:22.000+0100"
     },
     "title": "Fahrtbehinderung\nVerkehrsunfall"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nGleisschaden",
+    "name": "R150-142",
+    "owner": "WL",
+    "parentName": "R150-142",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "42"
+    ],
+    "relatedStops": [
+     150
+    ],
+    "time": {
+     "end": "2026-12-02T23:59:00.000+0100",
+     "start": "2026-12-02T09:47:27.000+0100"
+    },
+    "title": "Fahrtbehinderung\nGleisschaden"
    },
    {
     "alertCause": "undefined alert cause",
@@ -1627,6 +1857,29 @@
      "start": "2026-12-02T09:03:22.000+0100"
     },
     "title": "Fahrtbehinderung\nVerkehrsunfall"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Gleisschaden\nBetrieb ab Währinger Straße, Volksoper",
+    "name": "R188-142",
+    "owner": "WL",
+    "parentName": "R188-142",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "42"
+    ],
+    "relatedStops": [
+     188
+    ],
+    "time": {
+     "end": "2026-12-02T23:59:00.000+0100",
+     "start": "2026-12-02T09:47:57.000+0100"
+    },
+    "title": "Gleisschaden\nBetrieb ab Währinger Straße, Volksoper"
    },
    {
     "alertCause": "undefined alert cause",
@@ -1746,6 +1999,52 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
+    "description": "Gleisschaden\nEinstieg am äußeren Währinger Gürtel beim 40A",
+    "name": "R189-140",
+    "owner": "WL",
+    "parentName": "R189-140",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "40"
+    ],
+    "relatedStops": [
+     189
+    ],
+    "time": {
+     "end": "2026-12-02T23:59:00.000+0100",
+     "start": "2026-12-02T09:53:57.000+0100"
+    },
+    "title": "Gleisschaden\nEinstieg am äußeren Währinger Gürtel beim 40A"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Gleisschaden\nEinstieg am äußeren Währinger Gürtel beim 40A",
+    "name": "R189-141",
+    "owner": "WL",
+    "parentName": "R189-141",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "41"
+    ],
+    "relatedStops": [
+     189
+    ],
+    "time": {
+     "end": "2026-12-02T23:59:00.000+0100",
+     "start": "2026-12-02T09:54:58.000+0100"
+    },
+    "title": "Gleisschaden\nEinstieg am äußeren Währinger Gürtel beim 40A"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
     "description": "Bauarbeiten\nBusse halten Salvatorianerplatz",
     "name": "R1974-466",
     "owner": "WL",
@@ -1765,6 +2064,98 @@
      "start": "2026-12-02T04:40:29.000+0100"
     },
     "title": "Bauarbeiten\nBusse halten Salvatorianerplatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nVerkehrsunfall",
+    "name": "R220-143",
+    "owner": "WL",
+    "parentName": "R220-143",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "43"
+    ],
+    "relatedStops": [
+     220
+    ],
+    "time": {
+     "end": "2026-12-02T10:58:00.000+0100",
+     "start": "2026-12-02T09:58:58.000+0100"
+    },
+    "title": "Fahrtbehinderung\nVerkehrsunfall"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nVerkehrsunfall",
+    "name": "R221-143",
+    "owner": "WL",
+    "parentName": "R221-143",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "43"
+    ],
+    "relatedStops": [
+     221
+    ],
+    "time": {
+     "end": "2026-12-02T10:58:00.000+0100",
+     "start": "2026-12-02T09:58:58.000+0100"
+    },
+    "title": "Fahrtbehinderung\nVerkehrsunfall"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nVerkehrsunfall",
+    "name": "R222-143",
+    "owner": "WL",
+    "parentName": "R222-143",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "43"
+    ],
+    "relatedStops": [
+     222
+    ],
+    "time": {
+     "end": "2026-12-02T10:58:00.000+0100",
+     "start": "2026-12-02T09:58:58.000+0100"
+    },
+    "title": "Fahrtbehinderung\nVerkehrsunfall"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nVerkehrsunfall",
+    "name": "R223-143",
+    "owner": "WL",
+    "parentName": "R223-143",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "43"
+    ],
+    "relatedStops": [
+     223
+    ],
+    "time": {
+     "end": "2026-12-02T10:58:00.000+0100",
+     "start": "2026-12-02T09:58:58.000+0100"
+    },
+    "title": "Fahrtbehinderung\nVerkehrsunfall"
    },
    {
     "alertCause": "undefined alert cause",
@@ -2202,6 +2593,29 @@
      "start": "2026-12-02T00:00:13.000+0100"
     },
     "title": "Gleisbauarbeiten\nUmleitung zum Reumannplatz >"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nGleisschaden",
+    "name": "R493-142",
+    "owner": "WL",
+    "parentName": "R493-142",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "42"
+    ],
+    "relatedStops": [
+     493
+    ],
+    "time": {
+     "end": "2026-12-02T23:59:00.000+0100",
+     "start": "2026-12-02T09:57:27.000+0100"
+    },
+    "title": "Fahrtbehinderung\nGleisschaden"
    },
    {
     "alertCause": "undefined alert cause",
