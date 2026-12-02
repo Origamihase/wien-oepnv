@@ -13,7 +13,7 @@
     "name": "aufzugsservice",
     "refPoiCategoryGroupId": -1,
     "title": "Aufzugsservice",
-    "trafficInfoNameList": "ftazW_1016493, ftazW_239, ftazW_1016567, ftazW_510, ftazW_240, ftazW_1031895, ftazW_1351715, ftazW_1018067, ftazW_1031299, ftazW_574, ftazW_508, ftazW_509, ftazW_1031897, ftazW_1018068, ftazW_575, ftazW_1351709"
+    "trafficInfoNameList": "ftazW_1016493, ftazW_239, ftazW_1016567, ftazW_510, ftazW_240, ftazW_1031895, ftazW_1351715, ftazW_511, ftazW_1018067, ftazW_1031299, ftazW_574, ftazW_508, ftazW_509, ftazW_1031897, ftazW_1018068, ftazW_575, ftazW_1351709"
    }
   ],
   "poiCategoryGroups": [
@@ -2887,7 +2887,7 @@
     "attributes": {
      "ausBis": "03.12.2026 05:15",
      "ausVon": "03.12.2026 01:15",
-     "location": "18 Bahnsteig Richtung Burggasse - Passage",
+     "location": "Passage - 18 Bahnsteig Richtung Burggasse",
      "rbls": [
       833
      ],
@@ -2900,7 +2900,7 @@
      "status": "geplante Wartung",
      "towards": "18 Schlachthausgasse"
     },
-    "description": "18 Bahnsteig Richtung Burggasse - Passage",
+    "description": "Passage - 18 Bahnsteig Richtung Burggasse",
     "elevatorId": "SL 04",
     "name": "ftazW_1031895",
     "parentName": "ftazW_1031895",
@@ -3228,6 +3228,45 @@
     "time": {
      "end": "2026-12-03T00:45:00.000+0100",
      "start": "2026-12-02T20:45:00.000+0100"
+    },
+    "title": "Dresdner Straße"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "attributes": {
+     "ausBis": "03.12.2026 05:15",
+     "ausVon": "03.12.2026 01:15",
+     "location": "U6 Mittelbahnsteig - Ausgang Dresdner Straße",
+     "rbls": [
+      4642,
+      4649
+     ],
+     "reason": "",
+     "relatedLines": [
+      "U6"
+     ],
+     "station": "Dresdner Straße",
+     "status": "geplante Wartung",
+     "towards": "U6 beide Richtungen"
+    },
+    "description": "U6 Mittelbahnsteig - Ausgang Dresdner Straße",
+    "elevatorId": "DS 02",
+    "name": "ftazW_511",
+    "parentName": "ftazW_511",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refPoiCategoryId": -1,
+    "relatedLines": [
+     "U6"
+    ],
+    "relatedStops": [
+     4642,
+     4649
+    ],
+    "time": {
+     "end": "2026-12-03T05:15:00.000+0100",
+     "start": "2026-12-03T01:15:00.000+0100"
     },
     "title": "Dresdner Straße"
    },

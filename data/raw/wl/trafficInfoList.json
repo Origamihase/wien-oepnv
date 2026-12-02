@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261202-0031-F01, I20261202-0035-F01, I20261202-0015, I20261202-0034, I20261202-0019-F01-F01, I20261202-0029, I20261020-0029, I20261202-0033, I20260909-0007, I20260925-0011"
+    "trafficInfoNameList": "I20261202-0031-F01, I20261202-0035-F01, I20261202-0015, I20261202-0034, I20261202-0036, I20261202-0019-F01-F01, I20261202-0029, I20261020-0029, I20261202-0033, I20260909-0007, I20260925-0011"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R318-437, R293-474, R2343-125, R1880-101, R1881-101, R1882-101, R1883-101, R1884-101, R1875-101, R1876-101, R2378-627, R2343-626, R2359-125, R2370-125, R2371-125, R2372-125, R2373-125, R2373-127, R2373-126, R2379-627, R2380-627, R2345-127, R401-101, R2558-125, R3886-480, R1974-466, R1199-205, R1348-143, R1351-143, R1350-143, R1349-143, R224-143, R1354-143, R1353-143, R1355-143, R1357-143, R1356-143, R150-142, R148-142, R1213-142, R1212-142, R188-142, R189-140, R189-141, R1336-142, R493-142, R234-143, R237-143, R236-143, R235-143, R233-143, R232-143, R219-143, R217-143, R1345-143, R218-143, R584-110, R585-110, R586-110, R587-110, R588-110, R583-110, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R318-437, R293-474, R1881-101, R1880-101, R1884-101, R1882-101, R2343-125, R2378-627, R1876-101, R1875-101, R1883-101, R2345-127, R2380-627, R2379-627, R2373-126, R2373-127, R2373-125, R2372-125, R2371-125, R2370-125, R2359-125, R2343-626, R401-101, R2558-125, R3886-480, R1974-466, R1199-205, R224-143, R1348-143, R1349-143, R1350-143, R1351-143, R1353-143, R1354-143, R1355-143, R1357-143, R1356-143, R150-142, R148-142, R1213-142, R1212-142, R188-142, R189-140, R189-141, R1336-142, R493-142, R586-110, R584-110, R583-110, R587-110, R588-110, R585-110, R328-102, R327-102, R326-102, R325-102, R22-102, R1019-102, R1020-102, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -505,6 +505,106 @@
     "title": "10: Schadhafter LKW"
    },
    {
+    "alertCause": "police activity",
+    "alertCauseId": 3,
+    "attributes": {
+     "relatedLineTypes": {
+      "12": "ptTram",
+      "2": "ptTram"
+     }
+    },
+    "description": "Linie 2: Umleitung in Richtung Dornbach zwischen Höchstädtplatz und Am Tabor über die Linien 31 und 5. Linie 12: Umleitung in Richtung Hillerstraße zwischen Wallensteinplatz und Bruno-Marek-Allee über die Strecke der Linien 5 und O. Voraussichtliche Dauer: 12:00 Uhr. Grund: Polizeieinsatz im Haltestellenbereich Innstraße.",
+    "descriptionHTML": "<p><strong>Linie 2:</strong><br>Umleitung in Richtung Dornbach<br>zwischen Höchstädtplatz und Am Tabor<br>über die Linien 31 und 5.<br><strong>Linie 12:</strong><br>Umleitung in Richtung Hillerstraße <br>zwischen Wallensteinplatz und Bruno-Marek-Allee <br>über die Strecke der Linien 5 und O.</p><p>Voraussichtliche Dauer: 12:00 Uhr.</p><p>Grund: Polizeieinsatz im Haltestellenbereich Innstraße.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p><strong>Linie 2:</strong><br>Umleitung in Richtung Dornbach<br>zwischen Höchstädtplatz und Am Tabor<br>über die Linien 31 und 5.<br><strong>Linie 12:</strong><br>Umleitung in Richtung Hillerstraße <br>zwischen Wallensteinplatz und Bruno-Marek-Allee <br>über die Strecke der Linien 5 und O.</p><p>Voraussichtliche Dauer: 12:00 Uhr.</p><p>Grund: Polizeieinsatz im Haltestellenbereich Innstraße.</p>",
+       "descriptionPlain": "Linie 2: Umleitung in Richtung Dornbach zwischen Höchstädtplatz und Am Tabor über die Linien 31 und 5. Linie 12: Umleitung in Richtung Hillerstraße zwischen Wallensteinplatz und Bruno-Marek-Allee über die Strecke der Linien 5 und O. Voraussichtliche Dauer: 12:00 Uhr. Grund: Polizeieinsatz im Haltestellenbereich Innstraße.",
+       "title": "2, 12: Polizeieinsatz"
+      }
+     }
+    ],
+    "name": "I20261202-0036",
+    "owner": "WL",
+    "parentName": "I20261202-0036",
+    "priority": "1",
+    "reasonId": 47,
+    "reasonName": "Polizeieinsatz",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "2",
+     "12"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 102,
+      "lineName": "2",
+      "vehicleType": "ptTram"
+     },
+     {
+      "lineId": 112,
+      "lineName": "12",
+      "vehicleType": "ptTram"
+     }
+    ],
+    "relatedStops": [
+     316
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-02T11:30:00.000+0100",
+     "lastUpdate": "2026-12-02T11:30:00.000+0100",
+     "start": "2026-12-02T11:26:00.000+0100"
+    },
+    "title": "2, 12: Polizeieinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Polizeieinsatz",
+    "name": "R1019-102",
+    "owner": "WL",
+    "parentName": "R1019-102",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "2"
+    ],
+    "relatedStops": [
+     1019
+    ],
+    "time": {
+     "end": "2026-12-02T12:27:00.000+0100",
+     "start": "2026-12-02T11:28:06.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Polizeieinsatz",
+    "name": "R1020-102",
+    "owner": "WL",
+    "parentName": "R1020-102",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "2"
+    ],
+    "relatedStops": [
+     1020
+    ],
+    "time": {
+     "end": "2026-12-02T12:27:00.000+0100",
+     "start": "2026-12-02T11:28:06.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+   },
+   {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
     "description": "Bauarbeiten\nBusse halten Pappenheimgasse 24-28",
@@ -595,29 +695,6 @@
      "start": "2026-12-02T09:56:59.000+0100"
     },
     "title": "Gleisschaden\nEinstieg am äußeren Währinger Gürtel beim 40A"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nVerkehrsunfall",
-    "name": "R1345-143",
-    "owner": "WL",
-    "parentName": "R1345-143",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "43"
-    ],
-    "relatedStops": [
-     1345
-    ],
-    "time": {
-     "end": "2026-12-02T11:06:00.000+0100",
-     "start": "2026-12-02T10:06:29.000+0100"
-    },
-    "title": "Fahrtbehinderung\nVerkehrsunfall"
    },
    {
     "alertCause": "undefined alert cause",
@@ -1128,71 +1205,25 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nVerkehrsunfall",
-    "name": "R217-143",
+    "description": "Fahrtbehinderung\nwegen Polizeieinsatz",
+    "name": "R22-102",
     "owner": "WL",
-    "parentName": "R217-143",
+    "parentName": "R22-102",
     "priority": "1",
     "reasonId": 0,
     "reasonName": "undefined",
     "refTrafficInfoCategoryId": 3,
     "relatedLines": [
-     "43"
+     "2"
     ],
     "relatedStops": [
-     217
+     22
     ],
     "time": {
-     "end": "2026-12-02T11:06:00.000+0100",
-     "start": "2026-12-02T10:06:29.000+0100"
+     "end": "2026-12-02T12:27:00.000+0100",
+     "start": "2026-12-02T11:27:39.000+0100"
     },
-    "title": "Fahrtbehinderung\nVerkehrsunfall"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nVerkehrsunfall",
-    "name": "R218-143",
-    "owner": "WL",
-    "parentName": "R218-143",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "43"
-    ],
-    "relatedStops": [
-     218
-    ],
-    "time": {
-     "end": "2026-12-02T11:06:00.000+0100",
-     "start": "2026-12-02T10:06:29.000+0100"
-    },
-    "title": "Fahrtbehinderung\nVerkehrsunfall"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nVerkehrsunfall",
-    "name": "R219-143",
-    "owner": "WL",
-    "parentName": "R219-143",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "43"
-    ],
-    "relatedStops": [
-     219
-    ],
-    "time": {
-     "end": "2026-12-02T11:06:00.000+0100",
-     "start": "2026-12-02T10:06:29.000+0100"
-    },
-    "title": "Fahrtbehinderung\nVerkehrsunfall"
+    "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
    },
    {
     "alertCause": "undefined alert cause",
@@ -1216,75 +1247,6 @@
      "start": "2026-12-02T08:17:48.000+0100"
     },
     "title": "Fahrtbehinderung\nGleisschaden"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nVerkehrsunfall",
-    "name": "R232-143",
-    "owner": "WL",
-    "parentName": "R232-143",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "43"
-    ],
-    "relatedStops": [
-     232
-    ],
-    "time": {
-     "end": "2026-12-02T11:04:00.000+0100",
-     "start": "2026-12-02T10:04:59.000+0100"
-    },
-    "title": "Fahrtbehinderung\nVerkehrsunfall"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nVerkehrsunfall",
-    "name": "R233-143",
-    "owner": "WL",
-    "parentName": "R233-143",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "43"
-    ],
-    "relatedStops": [
-     233
-    ],
-    "time": {
-     "end": "2026-12-02T11:04:00.000+0100",
-     "start": "2026-12-02T10:04:59.000+0100"
-    },
-    "title": "Fahrtbehinderung\nVerkehrsunfall"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nVerkehrsunfall",
-    "name": "R234-143",
-    "owner": "WL",
-    "parentName": "R234-143",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "43"
-    ],
-    "relatedStops": [
-     234
-    ],
-    "time": {
-     "end": "2026-12-02T11:04:00.000+0100",
-     "start": "2026-12-02T10:04:59.000+0100"
-    },
-    "title": "Fahrtbehinderung\nVerkehrsunfall"
    },
    {
     "alertCause": "undefined alert cause",
@@ -1358,29 +1320,6 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nVerkehrsunfall",
-    "name": "R235-143",
-    "owner": "WL",
-    "parentName": "R235-143",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "43"
-    ],
-    "relatedStops": [
-     235
-    ],
-    "time": {
-     "end": "2026-12-02T11:04:00.000+0100",
-     "start": "2026-12-02T10:04:59.000+0100"
-    },
-    "title": "Fahrtbehinderung\nVerkehrsunfall"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
     "description": "Ersatzbus 26E\nhält Karl-Waldbrunner-Platz vor Schloßhofer Straße",
     "name": "R2359-125",
     "owner": "WL",
@@ -1400,52 +1339,6 @@
      "start": "2026-12-02T00:00:12.000+0100"
     },
     "title": "Ersatzbus 26E\nhält Karl-Waldbrunner-Platz vor Schloßhofer Straße"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nVerkehrsunfall",
-    "name": "R236-143",
-    "owner": "WL",
-    "parentName": "R236-143",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "43"
-    ],
-    "relatedStops": [
-     236
-    ],
-    "time": {
-     "end": "2026-12-02T11:04:00.000+0100",
-     "start": "2026-12-02T10:04:59.000+0100"
-    },
-    "title": "Fahrtbehinderung\nVerkehrsunfall"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nVerkehrsunfall",
-    "name": "R237-143",
-    "owner": "WL",
-    "parentName": "R237-143",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "43"
-    ],
-    "relatedStops": [
-     237
-    ],
-    "time": {
-     "end": "2026-12-02T11:04:00.000+0100",
-     "start": "2026-12-02T10:04:59.000+0100"
-    },
-    "title": "Fahrtbehinderung\nVerkehrsunfall"
    },
    {
     "alertCause": "undefined alert cause",
@@ -1722,6 +1615,98 @@
      "start": "2026-12-02T00:00:11.000+0100"
     },
     "title": "Bauarbeiten\nBusse halten Pasettistraße vor Hellwagstraße (bei Linie 5A)"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Polizeieinsatz",
+    "name": "R325-102",
+    "owner": "WL",
+    "parentName": "R325-102",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "2"
+    ],
+    "relatedStops": [
+     325
+    ],
+    "time": {
+     "end": "2026-12-02T12:27:00.000+0100",
+     "start": "2026-12-02T11:27:38.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Polizeieinsatz",
+    "name": "R326-102",
+    "owner": "WL",
+    "parentName": "R326-102",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "2"
+    ],
+    "relatedStops": [
+     326
+    ],
+    "time": {
+     "end": "2026-12-02T12:27:00.000+0100",
+     "start": "2026-12-02T11:27:38.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Polizeieinsatz",
+    "name": "R327-102",
+    "owner": "WL",
+    "parentName": "R327-102",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "2"
+    ],
+    "relatedStops": [
+     327
+    ],
+    "time": {
+     "end": "2026-12-02T12:27:00.000+0100",
+     "start": "2026-12-02T11:27:38.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Polizeieinsatz",
+    "name": "R328-102",
+    "owner": "WL",
+    "parentName": "R328-102",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "2"
+    ],
+    "relatedStops": [
+     328
+    ],
+    "time": {
+     "end": "2026-12-02T12:27:00.000+0100",
+     "start": "2026-12-02T11:27:38.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
    },
    {
     "alertCause": "undefined alert cause",
