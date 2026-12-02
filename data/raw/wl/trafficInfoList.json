@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261202-0066-F01, I20261202-0066-F02, I20261202-0068-F01, I20261202-0061-F01, I20261202-0056, I20261020-0029, I20261202-0064-F01, I20260909-0007, I20260925-0011"
+    "trafficInfoNameList": "I20261202-0066-F01, I20261202-0068-F01, I20261202-0061-F01, I20261202-0056, I20261020-0029, I20261202-0064-F01, I20260909-0007, I20260925-0011"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R293-474, R318-437, R1882-101, R1880-101, R2371-125, R2370-125, R2359-125, R2343-626, R2343-125, R1876-101, R1875-101, R1884-101, R1883-101, R1881-101, R2380-627, R2379-627, R2378-627, R2345-127, R2373-126, R2373-127, R2373-125, R2372-125, R401-101, R3886-480, R2558-125, R1974-466, R1199-205, R224-143, R1351-143, R1348-143, R1349-143, R1350-143, R1355-143, R1353-143, R1354-143, R1356-143, R1357-143, R189-140, R189-141, R2378-626, R2380-626, R2379-626, R1212-138, R150-138, R208-138, R209-138, R210-138, R211-138, R1213-138, R1230-435, R1232-435, R1264-435, R640-435, R2964-435, R664-413, R688-413, R670-413, R669-413, R668-413, R665-413, R663-413, R524-142, R1338-142, R708-413, R660-413, R661-413, R662-413, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R318-437, R293-474, R1881-101, R1883-101, R1882-101, R1880-101, R2380-627, R2379-627, R2378-627, R2345-127, R2373-126, R2373-127, R2373-125, R2372-125, R2371-125, R2370-125, R2359-125, R2343-626, R2343-125, R1876-101, R1875-101, R1884-101, R401-101, R3886-480, R2558-125, R1974-466, R1199-205, R224-143, R1349-143, R1348-143, R1351-143, R1350-143, R1353-143, R1354-143, R1355-143, R1357-143, R1356-143, R189-140, R189-141, R2379-626, R2380-626, R2378-626, R663-413, R524-142, R1338-142, R708-413, R661-413, R662-413, R660-413, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -353,52 +353,6 @@
     "title": "35A: Verkehrsunfall"
    },
    {
-    "alertCause": "accident",
-    "alertCauseId": 77,
-    "attributes": {
-     "relatedLineTypes": {
-      "38": "ptTram"
-     }
-    },
-    "description": "Linie 38: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 38: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 38: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 38: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "38: Verkehrsunfall"
-      }
-     }
-    ],
-    "location": "Billrothstraße",
-    "name": "I20261202-0066-F02",
-    "owner": "WL",
-    "parentName": "I20261202-0066",
-    "priority": "1",
-    "reasonId": 12,
-    "reasonName": "Verkehrsunfall",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "38"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 138,
-      "lineName": "38",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-02T18:40:00.000+0100",
-     "lastUpdate": "2026-12-02T18:40:00.000+0100",
-     "resume": "2026-12-02T18:40:00.000+0100",
-     "start": "2026-12-02T18:21:00.000+0100"
-    },
-    "title": "38: Verkehrsunfall"
-   },
-   {
     "alertCause": "emergency medical services",
     "alertCauseId": 14,
     "attributes": {
@@ -466,121 +420,6 @@
      "start": "2026-12-02T04:45:27.000+0100"
     },
     "title": "Bauarbeiten\nBusse halten Pappenheimgasse 24-28"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nVerkehrsunfall",
-    "name": "R1212-138",
-    "owner": "WL",
-    "parentName": "R1212-138",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "38"
-    ],
-    "relatedStops": [
-     1212
-    ],
-    "time": {
-     "end": "2026-12-02T19:21:00.000+0100",
-     "start": "2026-12-02T18:22:18.000+0100"
-    },
-    "title": "Fahrtbehinderung\nVerkehrsunfall"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nVerkehrsunfall",
-    "name": "R1213-138",
-    "owner": "WL",
-    "parentName": "R1213-138",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "38"
-    ],
-    "relatedStops": [
-     1213
-    ],
-    "time": {
-     "end": "2026-12-02T19:21:00.000+0100",
-     "start": "2026-12-02T18:22:18.000+0100"
-    },
-    "title": "Fahrtbehinderung\nVerkehrsunfall"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nVerkehrsunfall",
-    "name": "R1230-435",
-    "owner": "WL",
-    "parentName": "R1230-435",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "35A"
-    ],
-    "relatedStops": [
-     1230
-    ],
-    "time": {
-     "end": "2026-12-02T19:28:00.000+0100",
-     "start": "2026-12-02T18:29:18.000+0100"
-    },
-    "title": "Fahrtbehinderung\nVerkehrsunfall"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nVerkehrsunfall",
-    "name": "R1232-435",
-    "owner": "WL",
-    "parentName": "R1232-435",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "35A"
-    ],
-    "relatedStops": [
-     1232
-    ],
-    "time": {
-     "end": "2026-12-02T19:28:00.000+0100",
-     "start": "2026-12-02T18:29:18.000+0100"
-    },
-    "title": "Fahrtbehinderung\nVerkehrsunfall"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nVerkehrsunfall",
-    "name": "R1264-435",
-    "owner": "WL",
-    "parentName": "R1264-435",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "35A"
-    ],
-    "relatedStops": [
-     1264
-    ],
-    "time": {
-     "end": "2026-12-02T19:28:00.000+0100",
-     "start": "2026-12-02T18:29:18.000+0100"
-    },
-    "title": "Fahrtbehinderung\nVerkehrsunfall"
    },
    {
     "alertCause": "undefined alert cause",
@@ -815,29 +654,6 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nVerkehrsunfall",
-    "name": "R150-138",
-    "owner": "WL",
-    "parentName": "R150-138",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "38"
-    ],
-    "relatedStops": [
-     150
-    ],
-    "time": {
-     "end": "2026-12-02T19:21:00.000+0100",
-     "start": "2026-12-02T18:22:18.000+0100"
-    },
-    "title": "Fahrtbehinderung\nVerkehrsunfall"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
     "description": "Gleisbauarbeiten\nKein Betrieb",
     "name": "R1875-101",
     "owner": "WL",
@@ -1064,98 +880,6 @@
      "start": "2026-12-02T04:40:29.000+0100"
     },
     "title": "Bauarbeiten\nBusse halten Salvatorianerplatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nVerkehrsunfall",
-    "name": "R208-138",
-    "owner": "WL",
-    "parentName": "R208-138",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "38"
-    ],
-    "relatedStops": [
-     208
-    ],
-    "time": {
-     "end": "2026-12-02T19:21:00.000+0100",
-     "start": "2026-12-02T18:22:18.000+0100"
-    },
-    "title": "Fahrtbehinderung\nVerkehrsunfall"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nVerkehrsunfall",
-    "name": "R209-138",
-    "owner": "WL",
-    "parentName": "R209-138",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "38"
-    ],
-    "relatedStops": [
-     209
-    ],
-    "time": {
-     "end": "2026-12-02T19:21:00.000+0100",
-     "start": "2026-12-02T18:22:18.000+0100"
-    },
-    "title": "Fahrtbehinderung\nVerkehrsunfall"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nVerkehrsunfall",
-    "name": "R210-138",
-    "owner": "WL",
-    "parentName": "R210-138",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "38"
-    ],
-    "relatedStops": [
-     210
-    ],
-    "time": {
-     "end": "2026-12-02T19:21:00.000+0100",
-     "start": "2026-12-02T18:22:18.000+0100"
-    },
-    "title": "Fahrtbehinderung\nVerkehrsunfall"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nVerkehrsunfall",
-    "name": "R211-138",
-    "owner": "WL",
-    "parentName": "R211-138",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "38"
-    ],
-    "relatedStops": [
-     211
-    ],
-    "time": {
-     "end": "2026-12-02T19:21:00.000+0100",
-     "start": "2026-12-02T18:22:18.000+0100"
-    },
-    "title": "Fahrtbehinderung\nVerkehrsunfall"
    },
    {
     "alertCause": "undefined alert cause",
@@ -1597,29 +1321,6 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nVerkehrsunfall",
-    "name": "R2964-435",
-    "owner": "WL",
-    "parentName": "R2964-435",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "35A"
-    ],
-    "relatedStops": [
-     2964
-    ],
-    "time": {
-     "end": "2026-12-02T19:28:00.000+0100",
-     "start": "2026-12-02T18:29:20.000+0100"
-    },
-    "title": "Fahrtbehinderung\nVerkehrsunfall"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
     "description": "Bauarbeiten\nBusse halten Pasettistraße vor Hellwagstraße (bei Linie 5A)",
     "name": "R318-437",
     "owner": "WL",
@@ -1712,29 +1413,6 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nVerkehrsunfall",
-    "name": "R640-435",
-    "owner": "WL",
-    "parentName": "R640-435",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "35A"
-    ],
-    "relatedStops": [
-     640
-    ],
-    "time": {
-     "end": "2026-12-02T19:28:00.000+0100",
-     "start": "2026-12-02T18:29:18.000+0100"
-    },
-    "title": "Fahrtbehinderung\nVerkehrsunfall"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
     "description": "Rettungseinsatz\nBetrieb ab Neubaugasse, Burggasse",
     "name": "R660-413",
     "owner": "WL",
@@ -1823,144 +1501,6 @@
      "start": "2026-12-02T18:30:48.000+0100"
     },
     "title": "Rettungseinsatz\nBetrieb ab Neubaugasse, Burggasse"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
-    "name": "R664-413",
-    "owner": "WL",
-    "parentName": "R664-413",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "13A"
-    ],
-    "relatedStops": [
-     664
-    ],
-    "time": {
-     "end": "2026-12-02T19:30:00.000+0100",
-     "start": "2026-12-02T18:30:48.000+0100"
-    },
-    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
-    "name": "R665-413",
-    "owner": "WL",
-    "parentName": "R665-413",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "13A"
-    ],
-    "relatedStops": [
-     665
-    ],
-    "time": {
-     "end": "2026-12-02T19:30:00.000+0100",
-     "start": "2026-12-02T18:30:48.000+0100"
-    },
-    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
-    "name": "R668-413",
-    "owner": "WL",
-    "parentName": "R668-413",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "13A"
-    ],
-    "relatedStops": [
-     668
-    ],
-    "time": {
-     "end": "2026-12-02T19:30:00.000+0100",
-     "start": "2026-12-02T18:30:48.000+0100"
-    },
-    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
-    "name": "R669-413",
-    "owner": "WL",
-    "parentName": "R669-413",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "13A"
-    ],
-    "relatedStops": [
-     669
-    ],
-    "time": {
-     "end": "2026-12-02T19:30:00.000+0100",
-     "start": "2026-12-02T18:30:48.000+0100"
-    },
-    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
-    "name": "R670-413",
-    "owner": "WL",
-    "parentName": "R670-413",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "13A"
-    ],
-    "relatedStops": [
-     670
-    ],
-    "time": {
-     "end": "2026-12-02T19:30:00.000+0100",
-     "start": "2026-12-02T18:30:48.000+0100"
-    },
-    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
-    "name": "R688-413",
-    "owner": "WL",
-    "parentName": "R688-413",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "13A"
-    ],
-    "relatedStops": [
-     688
-    ],
-    "time": {
-     "end": "2026-12-02T19:30:00.000+0100",
-     "start": "2026-12-02T18:30:48.000+0100"
-    },
-    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
    },
    {
     "alertCause": "undefined alert cause",
