@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261202-0039, I20261202-0038, I20261202-0029-F01, I20261202-0029-F02, I20261202-0029-F03, I20261020-0029, I20261202-0033, I20260909-0007, I20260925-0011"
+    "trafficInfoNameList": "I20261202-0039, I20261202-0038, I20261202-0042, I20261202-0029-F01, I20261202-0029-F02, I20261202-0029-F03, I20261202-0040, I20261020-0029, I20261202-0041, I20261202-0033, I20260909-0007, I20260925-0011"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R318-437, R293-474, R2359-125, R1880-101, R1881-101, R1882-101, R1883-101, R1884-101, R1875-101, R1876-101, R2378-627, R2343-125, R2343-626, R2370-125, R2371-125, R2372-125, R2373-125, R2373-127, R2373-126, R2379-627, R2380-627, R2345-127, R401-101, R3886-480, R2558-125, R1974-466, R1199-205, R1351-143, R1348-143, R224-143, R1349-143, R1350-143, R1353-143, R1354-143, R1355-143, R1357-143, R1356-143, R148-142, R150-142, R1212-142, R1213-142, R188-142, R189-140, R189-141, R1336-142, R493-142, R521-140, R192-140, R193-141, R192-141, R141-140, R1315-141, R1316-141, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R293-474, R318-437, R2343-125, R2378-627, R1884-101, R1876-101, R1880-101, R1881-101, R1882-101, R1883-101, R1875-101, R2345-127, R2380-627, R2379-627, R2373-126, R2373-127, R2373-125, R2372-125, R2371-125, R2370-125, R2359-125, R2343-626, R401-101, R3886-480, R2558-125, R1974-466, R1199-205, R224-143, R1348-143, R1349-143, R1350-143, R1351-143, R1354-143, R1355-143, R1353-143, R1357-143, R1356-143, R148-142, R150-142, R1212-142, R1213-142, R188-142, R189-140, R189-141, R1336-142, R493-142, R1338-142, R524-142, R1342-142, R521-109, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -451,6 +451,148 @@
     "title": "22A: Verkehrsüberlastung"
    },
    {
+    "alertCause": "miscellaneous",
+    "alertCauseId": 137,
+    "attributes": {
+     "relatedLineTypes": {
+      "U2": "ptMetro"
+     }
+    },
+    "description": "Linie U2: Unregelmäßige Intervalle in beiden Richtungen. Grund: Betriebsstörung.",
+    "descriptionHTML": "<p><strong>Linie U2:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Betriebsstörung.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p><strong>Linie U2:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Betriebsstörung.</p>",
+       "descriptionPlain": "Linie U2: Unregelmäßige Intervalle in beiden Richtungen. Grund: Betriebsstörung.",
+       "title": "U2: Betriebsstörung"
+      }
+     }
+    ],
+    "name": "I20261202-0040",
+    "owner": "WL",
+    "parentName": "I20261202-0040",
+    "priority": "1",
+    "reasonId": 14,
+    "reasonName": "Betriebsstörung",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "U2"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 302,
+      "lineName": "U2",
+      "vehicleType": "ptMetro"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-02T12:37:00.000+0100",
+     "lastUpdate": "2026-12-02T12:37:00.000+0100",
+     "resume": "2026-12-02T12:36:00.000+0100",
+     "start": "2026-12-02T12:36:00.000+0100"
+    },
+    "title": "U2: Betriebsstörung"
+   },
+   {
+    "alertCause": "police activity",
+    "alertCauseId": 3,
+    "attributes": {
+     "relatedLineTypes": {
+      "U1": "ptMetro"
+     }
+    },
+    "description": "Linie U1: Unregelmäßige Intervalle in beiden Richtungen. Grund: Polizeieinsatz.",
+    "descriptionHTML": "<p><strong>Linie U1:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Polizeieinsatz.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p><strong>Linie U1:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Polizeieinsatz.</p>",
+       "descriptionPlain": "Linie U1: Unregelmäßige Intervalle in beiden Richtungen. Grund: Polizeieinsatz.",
+       "title": "U1: Polizeieinsatz"
+      }
+     }
+    ],
+    "name": "I20261202-0041",
+    "owner": "WL",
+    "parentName": "I20261202-0041",
+    "priority": "1",
+    "reasonId": 47,
+    "reasonName": "Polizeieinsatz",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "U1"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 301,
+      "lineName": "U1",
+      "vehicleType": "ptMetro"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-02T12:47:00.000+0100",
+     "lastUpdate": "2026-12-02T12:47:00.000+0100",
+     "resume": "2026-12-02T12:47:00.000+0100",
+     "start": "2026-12-02T12:47:00.000+0100"
+    },
+    "title": "U1: Polizeieinsatz"
+   },
+   {
+    "alertCause": "vehicle on the line",
+    "alertCauseId": 71,
+    "attributes": {
+     "relatedLineTypes": {
+      "42": "ptTram",
+      "9": "ptTram"
+     }
+    },
+    "description": "Linie 9: Fahrtbehinderung in Richtung Gersthof S. Linie 42: Fahrtbehinderung in Richtung Antonigasse. Voraussichtliche Dauer: 13:30 Uhr. Grund: Falschparker im Bereich Kreuzgasse.",
+    "descriptionHTML": "<p><strong>Linie 9:</strong><br>Fahrtbehinderung in Richtung Gersthof S.<br><strong>Linie 42:</strong><br>Fahrtbehinderung in Richtung Antonigasse.<br></p><p>Voraussichtliche Dauer: 13:30 Uhr.</p><p>Grund: Falschparker im Bereich Kreuzgasse.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p><strong>Linie 9:</strong><br>Fahrtbehinderung in Richtung Gersthof S.<br><strong>Linie 42:</strong><br>Fahrtbehinderung in Richtung Antonigasse.<br></p><p>Voraussichtliche Dauer: 13:30 Uhr.</p><p>Grund: Falschparker im Bereich Kreuzgasse.</p>",
+       "descriptionPlain": "Linie 9: Fahrtbehinderung in Richtung Gersthof S. Linie 42: Fahrtbehinderung in Richtung Antonigasse. Voraussichtliche Dauer: 13:30 Uhr. Grund: Falschparker im Bereich Kreuzgasse.",
+       "title": "42, 9: Falschparker"
+      }
+     }
+    ],
+    "location": "Kreuzgasse",
+    "name": "I20261202-0042",
+    "owner": "WL",
+    "parentName": "I20261202-0042",
+    "priority": "1",
+    "reasonId": 25,
+    "reasonName": "Falschparker",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "9",
+     "42"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 109,
+      "lineName": "9",
+      "vehicleType": "ptTram"
+     },
+     {
+      "lineId": 142,
+      "lineName": "42",
+      "vehicleType": "ptTram"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-02T12:53:00.000+0100",
+     "lastUpdate": "2026-12-02T12:57:00.000+0100",
+     "start": "2026-12-02T12:52:00.000+0100"
+    },
+    "title": "42, 9: Falschparker"
+   },
+   {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
     "description": "Bauarbeiten\nBusse halten Pappenheimgasse 24-28",
@@ -522,52 +664,6 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nFalschparker",
-    "name": "R1315-141",
-    "owner": "WL",
-    "parentName": "R1315-141",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "41"
-    ],
-    "relatedStops": [
-     1315
-    ],
-    "time": {
-     "end": "2026-12-02T12:47:00.000+0100",
-     "start": "2026-12-02T11:48:09.000+0100"
-    },
-    "title": "Fahrtbehinderung\nFalschparker"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nFalschparker",
-    "name": "R1316-141",
-    "owner": "WL",
-    "parentName": "R1316-141",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "41"
-    ],
-    "relatedStops": [
-     1316
-    ],
-    "time": {
-     "end": "2026-12-02T12:47:00.000+0100",
-     "start": "2026-12-02T11:48:09.000+0100"
-    },
-    "title": "Fahrtbehinderung\nFalschparker"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
     "description": "Gleisschaden\nEinstieg am äußeren Währinger Gürtel beim 40A",
     "name": "R1336-142",
     "owner": "WL",
@@ -587,6 +683,52 @@
      "start": "2026-12-02T09:56:59.000+0100"
     },
     "title": "Gleisschaden\nEinstieg am äußeren Währinger Gürtel beim 40A"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nFalschparker",
+    "name": "R1338-142",
+    "owner": "WL",
+    "parentName": "R1338-142",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "42"
+    ],
+    "relatedStops": [
+     1338
+    ],
+    "time": {
+     "end": "2026-12-02T13:54:00.000+0100",
+     "start": "2026-12-02T12:54:45.000+0100"
+    },
+    "title": "Fahrtbehinderung\nFalschparker"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nFalschparker",
+    "name": "R1342-142",
+    "owner": "WL",
+    "parentName": "R1342-142",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "42"
+    ],
+    "relatedStops": [
+     1342
+    ],
+    "time": {
+     "end": "2026-12-02T13:56:00.000+0100",
+     "start": "2026-12-02T12:56:45.000+0100"
+    },
+    "title": "Fahrtbehinderung\nFalschparker"
    },
    {
     "alertCause": "undefined alert cause",
@@ -794,29 +936,6 @@
      "start": "2026-12-02T08:36:20.000+0100"
     },
     "title": "Gleisschaden\nBetrieb ab Hernals, Wattgasse"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nFalschparker",
-    "name": "R141-140",
-    "owner": "WL",
-    "parentName": "R141-140",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "40"
-    ],
-    "relatedStops": [
-     141
-    ],
-    "time": {
-     "end": "2026-12-02T12:47:00.000+0100",
-     "start": "2026-12-02T11:48:09.000+0100"
-    },
-    "title": "Fahrtbehinderung\nFalschparker"
    },
    {
     "alertCause": "undefined alert cause",
@@ -1093,75 +1212,6 @@
      "start": "2026-12-02T09:54:58.000+0100"
     },
     "title": "Gleisschaden\nEinstieg am äußeren Währinger Gürtel beim 40A"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nFalschparker",
-    "name": "R192-140",
-    "owner": "WL",
-    "parentName": "R192-140",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "40"
-    ],
-    "relatedStops": [
-     192
-    ],
-    "time": {
-     "end": "2026-12-02T12:46:00.000+0100",
-     "start": "2026-12-02T11:47:09.000+0100"
-    },
-    "title": "Fahrtbehinderung\nFalschparker"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nFalschparker",
-    "name": "R192-141",
-    "owner": "WL",
-    "parentName": "R192-141",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "41"
-    ],
-    "relatedStops": [
-     192
-    ],
-    "time": {
-     "end": "2026-12-02T12:47:00.000+0100",
-     "start": "2026-12-02T11:47:39.000+0100"
-    },
-    "title": "Fahrtbehinderung\nFalschparker"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nFalschparker",
-    "name": "R193-141",
-    "owner": "WL",
-    "parentName": "R193-141",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "41"
-    ],
-    "relatedStops": [
-     193
-    ],
-    "time": {
-     "end": "2026-12-02T12:47:00.000+0100",
-     "start": "2026-12-02T11:47:39.000+0100"
-    },
-    "title": "Fahrtbehinderung\nFalschparker"
    },
    {
     "alertCause": "undefined alert cause",
@@ -1626,7 +1676,7 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nGleisschaden",
+    "description": "Fahrtbehinderung\nFalschparker",
     "name": "R493-142",
     "owner": "WL",
     "parentName": "R493-142",
@@ -1641,31 +1691,54 @@
      493
     ],
     "time": {
-     "end": "2026-12-02T23:59:00.000+0100",
+     "end": "2026-12-02T13:56:00.000+0100",
      "start": "2026-12-02T09:57:27.000+0100"
     },
-    "title": "Fahrtbehinderung\nGleisschaden"
+    "title": "Fahrtbehinderung\nFalschparker"
    },
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
     "description": "Fahrtbehinderung\nFalschparker",
-    "name": "R521-140",
+    "name": "R521-109",
     "owner": "WL",
-    "parentName": "R521-140",
+    "parentName": "R521-109",
     "priority": "1",
     "reasonId": 0,
     "reasonName": "undefined",
     "refTrafficInfoCategoryId": 3,
     "relatedLines": [
-     "40"
+     "9"
     ],
     "relatedStops": [
      521
     ],
     "time": {
-     "end": "2026-12-02T12:46:00.000+0100",
-     "start": "2026-12-02T11:47:08.000+0100"
+     "end": "2026-12-02T13:58:00.000+0100",
+     "start": "2026-12-02T12:58:16.000+0100"
+    },
+    "title": "Fahrtbehinderung\nFalschparker"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nFalschparker",
+    "name": "R524-142",
+    "owner": "WL",
+    "parentName": "R524-142",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "42"
+    ],
+    "relatedStops": [
+     524
+    ],
+    "time": {
+     "end": "2026-12-02T13:54:00.000+0100",
+     "start": "2026-12-02T12:54:46.000+0100"
     },
     "title": "Fahrtbehinderung\nFalschparker"
    },
