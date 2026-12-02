@@ -558,22 +558,6 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
-    "title": "17A: Störung an einem Bahnübergang",
-    "description": "Linie 17A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "a9a27425e5abc97ac537f8ede7996cb196df826cae17e716388d06154a7c5243",
-    "pubDate": "2026-12-02T07:37:00+01:00",
-    "starts_at": "2026-12-02T07:37:00+01:00",
-    "ends_at": null,
-    "_identity": "wl|störung|L=17A|D=2026-12-02|TK=17a störung an einem bahnübergang",
-    "_wl_ids": [
-      "I20261202-0011"
-    ],
-    "_incident_start": "2026-12-02T07:37:00+01:00"
-  },
-  {
-    "source": "Wiener Linien",
-    "category": "Störung",
     "title": "18: Haltestelle Stadionbrücke im Rahmen des Straßenbahn-Neubaus der Linie 18 aufgelassen. Bitte auf nahegelegene Haltestellen ausweichen.",
     "description": "Haltestelle Stadionbrücke im Rahmen des Straßenbahn-Neubaus der Linie 18 aufgelassen. Bitte auf nahegelegene Haltestellen ausweichen.",
     "link": "https://www.wienerlinien.at/betriebsinfo",
@@ -854,6 +838,22 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
+    "title": "37/38/40/41/42: Verkehrsunfall",
+    "description": "Linie 37:Fahrtbehinderung in Richtung Schottentor U.Linie 38:Fahrtbehinderung in Richtung Schottentor U.Linie 40:Fahrtbehinderung in Richtung Schottentor U.Linie 41:Fahrtbehinderung in Richtung Schottentor U.Linie 42:Fahrtbehinderung in Richtung Schottentor U.Voraussichtliche Dauer: 09:10 Uhr.Grund: Verkehrsunfall im Bereich Währinger Straße 28.",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "81ec020063edeba5ef7901301d606a3096c3ee6437c601938523d1cfc6fc2ea4",
+    "pubDate": "2026-12-02T08:59:00+01:00",
+    "starts_at": "2026-12-02T08:59:00+01:00",
+    "ends_at": null,
+    "_identity": "wl|störung|L=37,38,40,41,42|D=2026-12-02|TK=37 38 40 41 42 verkehrsunfall",
+    "_wl_ids": [
+      "I20261202-0025"
+    ],
+    "_incident_start": "2026-12-02T08:59:00+01:00"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
     "title": "37A: Busse halten Pasettistraße vor Hellwagstraße (bei Linie 5A)",
     "description": "Bauarbeiten\nBusse halten Pasettistraße vor Hellwagstraße (bei Linie 5A)",
     "link": "https://www.wienerlinien.at/betriebsinfo",
@@ -899,7 +899,7 @@
     "link": "https://www.wienerlinien.at/betriebsinfo",
     "guid": "6cc317f8f43590588ebb62b559088cfd2197cbdd15b26cf2566dec37484254f7",
     "pubDate": "2026-12-02T08:23:49+01:00",
-    "starts_at": "2026-12-02T08:23:49+01:00",
+    "starts_at": "2026-12-02T08:36:20+01:00",
     "ends_at": "2026-12-02T22:00:00+01:00",
     "_identity": "wl|störung|L=43|D=2026-12-02|TK=gleisschaden betrieb ab hernals wattgasse"
   },
@@ -966,6 +966,22 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
+    "title": "63A: Verkehrsüberlastung",
+    "description": "Linie 63A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsüberlastung.",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "e7e896d63b9b23989d8440713ce15b7c04d68a1b0098210082b12613484ee8b8",
+    "pubDate": "2026-12-02T08:30:00+01:00",
+    "starts_at": "2026-12-02T08:30:00+01:00",
+    "ends_at": null,
+    "_identity": "wl|störung|L=63A|D=2026-12-02|TK=63a verkehrsüberlastung",
+    "_wl_ids": [
+      "I20261202-0024"
+    ],
+    "_incident_start": "2026-12-02T08:30:00+01:00"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
     "title": "66A: Busse halten Salvatorianerplatz",
     "description": "Bauarbeiten\nBusse halten Salvatorianerplatz",
     "link": "https://www.wienerlinien.at/betriebsinfo",
@@ -974,22 +990,6 @@
     "starts_at": "2026-12-02T04:40:29+01:00",
     "ends_at": "2026-12-03T01:00:00+01:00",
     "_identity": "wl|störung|L=66A|D=2026-12-02|TK=busse halten salvatorianerplatz"
-  },
-  {
-    "source": "Wiener Linien",
-    "category": "Störung",
-    "title": "70A: Verkehrsunfall",
-    "description": "Linie 70A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsunfall.",
-    "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "44a6de83159fe5bdbdeefae9ea7e9f56269a139d4c56afa69013053c0f5b0ff7",
-    "pubDate": "2026-12-02T06:20:00+01:00",
-    "starts_at": "2026-12-02T06:20:00+01:00",
-    "ends_at": null,
-    "_identity": "wl|störung|L=70A|D=2026-12-02|TK=70a verkehrsunfall",
-    "_wl_ids": [
-      "I20261202-0004"
-    ],
-    "_incident_start": "2026-12-02T06:20:00+01:00"
   },
   {
     "source": "Wiener Linien",
@@ -1094,22 +1094,6 @@
       "I20261202-0010"
     ],
     "_incident_start": "2026-12-02T07:37:00+01:00"
-  },
-  {
-    "source": "Wiener Linien",
-    "category": "Störung",
-    "title": "U3: Schadhaftes Fahrzeug",
-    "description": "Linie U3: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
-    "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "8e76790224576dfdae9b3e9aecc059199c8985a83a797cc102d6a192509bdbc3",
-    "pubDate": "2026-12-02T07:49:00+01:00",
-    "starts_at": "2026-12-02T07:49:00+01:00",
-    "ends_at": null,
-    "_identity": "wl|störung|L=U3|D=2026-12-02|TK=u3 schadhaftes fahrzeug",
-    "_wl_ids": [
-      "I20261202-0013"
-    ],
-    "_incident_start": "2026-12-02T07:49:00+01:00"
   },
   {
     "source": "Wiener Linien",
