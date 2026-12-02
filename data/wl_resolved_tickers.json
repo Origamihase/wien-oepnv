@@ -3,6 +3,10 @@
  "description": "Display-board tickers (stoerungkurz) of Wiener-Linien incidents WL marked resolved. src/providers/wl_resolved.py drops them while WL still sends them; key = name|start|title. owners: name|start of each ticker -> the incident its start dates, the ticker's title then and, for a ticker rewritten for a newer incident, that incident's begin (rewritten_starts).",
  "tickers": [],
  "owners": {
+  "R10-102|2026-12-02T17:05:43.000+0100": {
+   "incident": "I20261202-0061",
+   "title": "Fahrtbehinderung\nVerkehrsunfall"
+  },
   "R1019-102|2026-12-02T16:55:08.000+0100": {
    "incident": "I20261202-0061",
    "title": "Fahrtbehinderung\nVerkehrsunfall"
@@ -11,22 +15,21 @@
    "incident": "I20261202-0061",
    "title": "Fahrtbehinderung\nVerkehrsunfall"
   },
-  "R1212-142|2026-12-02T16:30:36.000+0100": {
-   "incident": "I20261202-0054",
-   "title": "Fahrtbehinderung\nFalschparker"
+  "R11-102|2026-12-02T17:05:43.000+0100": {
+   "incident": "I20261202-0061",
+   "title": "Fahrtbehinderung\nVerkehrsunfall"
   },
-  "R1213-142|2026-12-02T09:47:56.000+0100": {
-   "incident": "I20261202-0054",
-   "title": "Gleisschaden\nBetrieb ab Währinger Straße, Volksoper",
-   "begin": "2026-12-02T16:25:00+01:00"
+  "R12-102|2026-12-02T17:10:43.000+0100": {
+   "incident": "I20261202-0061",
+   "title": "Fahrtbehinderung\nVerkehrsunfall"
   },
-  "R1336-142|2026-12-02T16:37:37.000+0100": {
-   "incident": "I20261202-0054",
-   "title": "Fahrtbehinderung\nFalschparker"
+  "R13-102|2026-12-02T17:10:43.000+0100": {
+   "incident": "I20261202-0061",
+   "title": "Fahrtbehinderung\nVerkehrsunfall"
   },
-  "R1342-142|2026-12-02T16:26:36.000+0100": {
-   "incident": "I20261202-0054",
-   "title": "Fahrtbehinderung\nFalschparker"
+  "R1345-143|2026-12-02T17:01:09.000+0100": {
+   "incident": "I20261202-0060",
+   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
   },
   "R1348-143|2026-12-02T08:17:48.000+0100": {
    "incident": "I20261202-0060",
@@ -73,17 +76,13 @@
    "title": "Gleisschaden\nBetrieb ab Hernals, Wattgasse",
    "begin": "2026-12-02T16:50:00+01:00"
   },
-  "R148-142|2026-12-02T16:26:37.000+0100": {
-   "incident": "I20261202-0054",
-   "title": "Fahrtbehinderung\nFalschparker"
+  "R14-102|2026-12-02T17:17:14.000+0100": {
+   "incident": "I20261202-0061",
+   "title": "Fahrtbehinderung\nVerkehrsunfall"
   },
-  "R150-142|2026-12-02T16:26:37.000+0100": {
-   "incident": "I20261202-0054",
-   "title": "Fahrtbehinderung\nFalschparker"
-  },
-  "R188-142|2026-12-02T16:30:37.000+0100": {
-   "incident": "I20261202-0054",
-   "title": "Fahrtbehinderung\nFalschparker"
+  "R15-102|2026-12-02T17:17:14.000+0100": {
+   "incident": "I20261202-0061",
+   "title": "Fahrtbehinderung\nVerkehrsunfall"
   },
   "R189-140|2026-12-02T09:53:57.000+0100": {
    "incident": "I20261202-0029",
@@ -93,12 +92,24 @@
    "incident": "I20261202-0029",
    "title": "Gleisschaden\nEinstieg am äußeren Währinger Gürtel beim 40A"
   },
-  "R2009-111|2026-12-02T16:11:38.000+0100": {
-   "incident": "I20261202-0051",
+  "R2157-112|2026-12-02T17:17:12.000+0100": {
+   "incident": "I20261202-0061",
    "title": "Fahrtbehinderung\nVerkehrsunfall"
   },
-  "R2023-111|2026-12-02T16:11:38.000+0100": {
-   "incident": "I20261202-0051",
+  "R2168-131|2026-12-02T17:14:12.000+0100": {
+   "incident": "I20261202-0061",
+   "title": "Fahrtbehinderung\nVerkehrsunfall"
+  },
+  "R2169-131|2026-12-02T17:14:12.000+0100": {
+   "incident": "I20261202-0061",
+   "title": "Fahrtbehinderung\nVerkehrsunfall"
+  },
+  "R217-143|2026-12-02T17:01:10.000+0100": {
+   "incident": "I20261202-0060",
+   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+  },
+  "R22-102|2026-12-02T17:01:43.000+0100": {
+   "incident": "I20261202-0061",
    "title": "Fahrtbehinderung\nVerkehrsunfall"
   },
   "R224-143|2026-12-02T08:17:48.000+0100": {
@@ -133,6 +144,18 @@
   "R237-143|2026-12-02T16:58:40.000+0100": {
    "incident": "I20261202-0060",
    "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+  },
+  "R316-112|2026-12-02T17:11:11.000+0100": {
+   "incident": "I20261202-0061",
+   "title": "Fahrtbehinderung\nVerkehrsunfall"
+  },
+  "R317-112|2026-12-02T17:11:11.000+0100": {
+   "incident": "I20261202-0061",
+   "title": "Fahrtbehinderung\nVerkehrsunfall"
+  },
+  "R318-112|2026-12-02T17:17:12.000+0100": {
+   "incident": "I20261202-0061",
+   "title": "Fahrtbehinderung\nVerkehrsunfall"
   },
   "R323-112|2026-12-02T16:56:40.000+0100": {
    "incident": "I20261202-0061",
@@ -186,21 +209,33 @@
    "incident": "I20261202-0061",
    "title": "Fahrtbehinderung\nVerkehrsunfall"
   },
-  "R406-106|2026-12-02T16:05:04.000+0100": {
-   "incident": "I20261202-0051",
+  "R3572-112|2026-12-02T17:05:12.000+0100": {
+   "incident": "I20261202-0061",
    "title": "Fahrtbehinderung\nVerkehrsunfall"
   },
-  "R408-111|2026-12-02T16:04:34.000+0100": {
-   "incident": "I20261202-0051",
+  "R3573-112|2026-12-02T17:05:12.000+0100": {
+   "incident": "I20261202-0061",
    "title": "Fahrtbehinderung\nVerkehrsunfall"
   },
-  "R409-111|2026-12-02T16:04:34.000+0100": {
-   "incident": "I20261202-0051",
+  "R3574-112|2026-12-02T17:05:12.000+0100": {
+   "incident": "I20261202-0061",
    "title": "Fahrtbehinderung\nVerkehrsunfall"
   },
-  "R493-142|2026-12-02T16:26:36.000+0100": {
-   "incident": "I20261202-0054",
-   "title": "Fahrtbehinderung\nFalschparker"
+  "R3575-112|2026-12-02T17:05:12.000+0100": {
+   "incident": "I20261202-0061",
+   "title": "Fahrtbehinderung\nVerkehrsunfall"
+  },
+  "R3576-112|2026-12-02T17:11:13.000+0100": {
+   "incident": "I20261202-0061",
+   "title": "Fahrtbehinderung\nVerkehrsunfall"
+  },
+  "R3577-112|2026-12-02T17:11:13.000+0100": {
+   "incident": "I20261202-0061",
+   "title": "Fahrtbehinderung\nVerkehrsunfall"
+  },
+  "R9-102|2026-12-02T17:01:43.000+0100": {
+   "incident": "I20261202-0061",
+   "title": "Fahrtbehinderung\nVerkehrsunfall"
   }
  }
 }
