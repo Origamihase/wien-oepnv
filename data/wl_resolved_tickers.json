@@ -1,7 +1,85 @@
 {
  "version": 1,
  "description": "Display-board tickers (stoerungkurz) of Wiener-Linien incidents WL marked resolved. src/providers/wl_resolved.py drops them while WL still sends them; key = name|start|title. owners: name|start of each ticker -> the incident its start dates, the ticker's title then and, for a ticker rewritten for a newer incident, that incident's begin (rewritten_starts).",
- "tickers": [],
+ "tickers": [
+  {
+   "key": "R660-413|2026-12-02T18:55:50.000+0100|Rettungseinsatz\nBetrieb ab Neubaugasse, Burggasse",
+   "name": "R660-413",
+   "title": "Rettungseinsatz\nBetrieb ab Neubaugasse, Burggasse",
+   "end": "2026-12-02T19:54:00.000+0100",
+   "incident": "I20261202-0068"
+  },
+  {
+   "key": "R661-413|2026-12-02T18:55:50.000+0100|Rettungseinsatz\nBetrieb ab Neubaugasse, Burggasse",
+   "name": "R661-413",
+   "title": "Rettungseinsatz\nBetrieb ab Neubaugasse, Burggasse",
+   "end": "2026-12-02T19:54:00.000+0100",
+   "incident": "I20261202-0068"
+  },
+  {
+   "key": "R662-413|2026-12-02T18:55:50.000+0100|Rettungseinsatz\nBetrieb ab Neubaugasse, Burggasse",
+   "name": "R662-413",
+   "title": "Rettungseinsatz\nBetrieb ab Neubaugasse, Burggasse",
+   "end": "2026-12-02T19:54:00.000+0100",
+   "incident": "I20261202-0068"
+  },
+  {
+   "key": "R663-413|2026-12-02T18:30:48.000+0100|Rettungseinsatz\nBetrieb ab Neubaugasse, Burggasse",
+   "name": "R663-413",
+   "title": "Rettungseinsatz\nBetrieb ab Neubaugasse, Burggasse",
+   "end": "2026-12-02T19:54:00.000+0100",
+   "incident": "I20261202-0068"
+  },
+  {
+   "key": "R664-413|2026-12-02T18:30:48.000+0100|Fahrtbehinderung\nwegen Rettungseinsatz",
+   "name": "R664-413",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz",
+   "end": "2026-12-02T19:30:00.000+0100",
+   "incident": "I20261202-0068"
+  },
+  {
+   "key": "R665-413|2026-12-02T18:30:48.000+0100|Fahrtbehinderung\nwegen Rettungseinsatz",
+   "name": "R665-413",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz",
+   "end": "2026-12-02T19:30:00.000+0100",
+   "incident": "I20261202-0068"
+  },
+  {
+   "key": "R668-413|2026-12-02T18:30:48.000+0100|Fahrtbehinderung\nwegen Rettungseinsatz",
+   "name": "R668-413",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz",
+   "end": "2026-12-02T19:30:00.000+0100",
+   "incident": "I20261202-0068"
+  },
+  {
+   "key": "R669-413|2026-12-02T18:30:48.000+0100|Fahrtbehinderung\nwegen Rettungseinsatz",
+   "name": "R669-413",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz",
+   "end": "2026-12-02T19:30:00.000+0100",
+   "incident": "I20261202-0068"
+  },
+  {
+   "key": "R670-413|2026-12-02T18:30:48.000+0100|Fahrtbehinderung\nwegen Rettungseinsatz",
+   "name": "R670-413",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz",
+   "end": "2026-12-02T19:30:00.000+0100",
+   "incident": "I20261202-0068"
+  },
+  {
+   "key": "R688-413|2026-12-02T18:30:48.000+0100|Fahrtbehinderung\nwegen Rettungseinsatz",
+   "name": "R688-413",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz",
+   "end": "2026-12-02T19:30:00.000+0100",
+   "incident": "I20261202-0068"
+  },
+  {
+   "key": "R708-413|2026-12-02T18:54:20.000+0100|Fahrtbehinderung\nFalschparker",
+   "name": "R708-413",
+   "title": "Fahrtbehinderung\nFalschparker",
+   "end": "2026-12-02T19:54:00.000+0100",
+   "incident": "I20261202-0068"
+  }
+ ],
  "owners": {
   "R1212-138|2026-12-02T18:22:18.000+0100": {
    "incident": "I20261202-0066",
@@ -10,6 +88,22 @@
   "R1213-138|2026-12-02T18:22:18.000+0100": {
    "incident": "I20261202-0066",
    "title": "Fahrtbehinderung\nVerkehrsunfall"
+  },
+  "R1230-435|2026-12-02T18:29:18.000+0100": {
+   "incident": "I20261202-0066",
+   "title": "Fahrtbehinderung\nVerkehrsunfall"
+  },
+  "R1232-435|2026-12-02T18:29:18.000+0100": {
+   "incident": "I20261202-0066",
+   "title": "Fahrtbehinderung\nVerkehrsunfall"
+  },
+  "R1264-435|2026-12-02T18:29:18.000+0100": {
+   "incident": "I20261202-0066",
+   "title": "Fahrtbehinderung\nVerkehrsunfall"
+  },
+  "R1338-142|2026-12-02T18:32:19.000+0100": {
+   "incident": "I20261202-0067",
+   "title": "Fahrtbehinderung\nFalschparker"
   },
   "R1348-143|2026-12-02T08:17:48.000+0100": {
    "incident": "I20261202-0060",
@@ -56,34 +150,6 @@
    "title": "Gleisschaden\nBetrieb ab Hernals, Wattgasse",
    "begin": "2026-12-02T16:50:00+01:00"
   },
-  "R1388-146|2026-12-02T18:01:16.000+0100": {
-   "incident": "I20261202-0064",
-   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
-  },
-  "R1389-146|2026-12-02T18:01:16.000+0100": {
-   "incident": "I20261202-0064",
-   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
-  },
-  "R1390-146|2026-12-02T18:01:16.000+0100": {
-   "incident": "I20261202-0064",
-   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
-  },
-  "R1391-146|2026-12-02T18:01:16.000+0100": {
-   "incident": "I20261202-0064",
-   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
-  },
-  "R1392-146|2026-12-02T17:59:15.000+0100": {
-   "incident": "I20261202-0064",
-   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
-  },
-  "R1393-146|2026-12-02T17:59:15.000+0100": {
-   "incident": "I20261202-0064",
-   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
-  },
-  "R1394-146|2026-12-02T17:58:49.000+0100": {
-   "incident": "I20261202-0064",
-   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
-  },
   "R150-138|2026-12-02T18:22:18.000+0100": {
    "incident": "I20261202-0066",
    "title": "Fahrtbehinderung\nVerkehrsunfall"
@@ -117,6 +183,10 @@
    "title": "Fahrtbehinderung\nGleisschaden",
    "begin": "2026-12-02T16:50:00+01:00"
   },
+  "R2964-435|2026-12-02T18:29:20.000+0100": {
+   "incident": "I20261202-0066",
+   "title": "Fahrtbehinderung\nVerkehrsunfall"
+  },
   "R403-106|2026-12-02T18:09:16.000+0100": {
    "incident": "I20261202-0065",
    "title": "Fahrtbehinderung\nVerkehrsunfall"
@@ -132,6 +202,58 @@
   "R406-106|2026-12-02T18:09:16.000+0100": {
    "incident": "I20261202-0065",
    "title": "Fahrtbehinderung\nVerkehrsunfall"
+  },
+  "R524-142|2026-12-02T18:32:18.000+0100": {
+   "incident": "I20261202-0067",
+   "title": "Fahrtbehinderung\nFalschparker"
+  },
+  "R640-435|2026-12-02T18:29:18.000+0100": {
+   "incident": "I20261202-0066",
+   "title": "Fahrtbehinderung\nVerkehrsunfall"
+  },
+  "R660-413|2026-12-02T18:55:50.000+0100": {
+   "incident": "I20261202-0068",
+   "title": "Rettungseinsatz\nBetrieb ab Neubaugasse, Burggasse"
+  },
+  "R661-413|2026-12-02T18:55:50.000+0100": {
+   "incident": "I20261202-0068",
+   "title": "Rettungseinsatz\nBetrieb ab Neubaugasse, Burggasse"
+  },
+  "R662-413|2026-12-02T18:55:50.000+0100": {
+   "incident": "I20261202-0068",
+   "title": "Rettungseinsatz\nBetrieb ab Neubaugasse, Burggasse"
+  },
+  "R663-413|2026-12-02T18:30:48.000+0100": {
+   "incident": "I20261202-0068",
+   "title": "Rettungseinsatz\nBetrieb ab Neubaugasse, Burggasse"
+  },
+  "R664-413|2026-12-02T18:30:48.000+0100": {
+   "incident": "I20261202-0068",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  },
+  "R665-413|2026-12-02T18:30:48.000+0100": {
+   "incident": "I20261202-0068",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  },
+  "R668-413|2026-12-02T18:30:48.000+0100": {
+   "incident": "I20261202-0068",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  },
+  "R669-413|2026-12-02T18:30:48.000+0100": {
+   "incident": "I20261202-0068",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  },
+  "R670-413|2026-12-02T18:30:48.000+0100": {
+   "incident": "I20261202-0068",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  },
+  "R688-413|2026-12-02T18:30:48.000+0100": {
+   "incident": "I20261202-0068",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  },
+  "R708-413|2026-12-02T18:54:20.000+0100": {
+   "incident": "I20261202-0068",
+   "title": "Fahrtbehinderung\nFalschparker"
   }
  }
 }
