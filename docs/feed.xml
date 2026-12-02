@@ -8,8 +8,21 @@
     <atom:link rel="self" type="application/rss+xml" href="https://origamihase.github.io/wien-oepnv/feed.xml" />
     <language>de</language>
     <copyright>Inoffizielles Projekt ohne Verbindung zu Wiener Linien, ÖBB, Stadt Wien und VOR/VAO; maßgeblich sind die verlinkten Originalmeldungen. Code: MIT-Lizenz. Die Meldungstexte bleiben bei ihren Quellen und sind für den Feed gekürzt und bearbeitet: Wiener Linien und Stadt Wien – data.wien.gv.at (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/), ÖBB (© ÖBB, keine offene Lizenz). GeoRSS-Koordinaten: Datenquelle: ÖBB-Infrastruktur AG (https://infrastruktur.oebb.at/de/; GeoNetz, CC BY 3.0 AT, https://creativecommons.org/licenses/by/3.0/at/deed.de), Wiener Linien (OGD-Haltestellen) und Stadt Wien – data.wien.gv.at (CC BY 4.0). Stammstrecken-Daten: Grundlage ist der VAO-„Start“-Zugang der Verkehrsauskunft Österreich VAO GmbH. Details: https://github.com/Origamihase/wien-oepnv/blob/main/NOTICE.md</copyright>
-    <lastBuildDate>Wed, 02 Dec 2026 13:00:48 +0100</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 13:30:37 +0100</lastBuildDate>
     <ttl>15</ttl>
+    <item>
+      <title><![CDATA[D: Rettungseinsatz]]></title>
+      <link>https://www.wienerlinien.at/betriebsinfo</link>
+      <guid isPermaLink="false">503f2614edc1f49ae02220776891f538836aa9ccc5c25846de28738f02266106</guid>
+      <pubDate>Wed, 02 Dec 2026 13:27:00 +0100</pubDate>
+      <source url="https://www.wienerlinien.at/betriebsinfo">Wiener Linien</source>
+      <enclosure url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" length="281823" type="image/jpeg" />
+      <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
+      <ext:first_seen>Wed, 02 Dec 2026 13:27:00 +0100</ext:first_seen>
+      <ext:starts_at>Wed, 02 Dec 2026 13:29:51 +0100</ext:starts_at>
+      <description>Betrieb ab Liechtenwerder Platz. Betrieb nur zwischen Absberggasse und Liechtenwerder Platz. Weiterfahrt über Nußdorfer Straße bis Marsanogasse. [Seit 13:27]</description>
+      <content:encoded><![CDATA[Betrieb ab Liechtenwerder Platz. Betrieb nur zwischen Absberggasse und Liechtenwerder Platz. Weiterfahrt über Nußdorfer Straße bis Marsanogasse.<br/>[Seit 13:27]]]></content:encoded>
+    </item>
     <item>
       <title><![CDATA[40/41: Gleisschaden]]></title>
       <link>https://www.wienerlinien.at/betriebsinfo</link>
@@ -20,8 +33,8 @@
       <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
       <ext:first_seen>Wed, 02 Dec 2026 13:00:48 +0100</ext:first_seen>
       <ext:starts_at>Wed, 02 Dec 2026 09:43:00 +0100</ext:starts_at>
-      <description>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen. [Seit 09:43]</description>
-      <content:encoded><![CDATA[Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.<br/>[Seit 09:43]]]></content:encoded>
+      <description>Einstieg am äußeren Währinger Gürtel beim 40A. [Seit 09:43]</description>
+      <content:encoded><![CDATA[Einstieg am äußeren Währinger Gürtel beim 40A.<br/>[Seit 09:43]]]></content:encoded>
     </item>
     <item>
       <title><![CDATA[9/42: Falschparker]]></title>
@@ -32,9 +45,9 @@
       <enclosure url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" length="281823" type="image/jpeg" />
       <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
       <ext:first_seen>Wed, 02 Dec 2026 12:52:00 +0100</ext:first_seen>
-      <ext:starts_at>Wed, 02 Dec 2026 12:52:00 +0100</ext:starts_at>
-      <description>Fahrtbehinderung: 9, 42. Voraussichtlich bis 13:30 Uhr. [Seit 12:52]</description>
-      <content:encoded><![CDATA[Fahrtbehinderung: 9, 42. Voraussichtlich bis 13:30 Uhr.<br/>[Seit 12:52]]]></content:encoded>
+      <ext:starts_at>Wed, 02 Dec 2026 12:56:45 +0100</ext:starts_at>
+      <description>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen. [Seit 12:52]</description>
+      <content:encoded><![CDATA[Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.<br/>[Seit 12:52]]]></content:encoded>
     </item>
     <item>
       <title><![CDATA[U1: Polizeieinsatz]]></title>
@@ -61,20 +74,6 @@
       <ext:starts_at>Wed, 02 Dec 2026 12:36:00 +0100</ext:starts_at>
       <description>Unregelmäßige Intervalle in beiden Richtungen. Grund: Betriebsstörung. [Seit 12:36]</description>
       <content:encoded><![CDATA[Unregelmäßige Intervalle in beiden Richtungen. Grund: Betriebsstörung.<br/>[Seit 12:36]]]></content:encoded>
-    </item>
-    <item>
-      <title><![CDATA[40/41/42: Gleisschaden]]></title>
-      <link>https://www.wienerlinien.at/betriebsinfo</link>
-      <guid isPermaLink="false">6fffd12ad9c650d923c6ecc5bda32cb97da0183d63dd37ac6e8b022b8f8a5223</guid>
-      <pubDate>Wed, 02 Dec 2026 09:53:57 +0100</pubDate>
-      <source url="https://www.wienerlinien.at/betriebsinfo">Wiener Linien</source>
-      <enclosure url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" length="281823" type="image/jpeg" />
-      <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
-      <ext:first_seen>Wed, 02 Dec 2026 12:30:41 +0100</ext:first_seen>
-      <ext:starts_at>Wed, 02 Dec 2026 09:53:57 +0100</ext:starts_at>
-      <ext:ends_at>Wed, 02 Dec 2026 23:59:00 +0100</ext:ends_at>
-      <description>Einstieg am äußeren Währinger Gürtel beim 40A. [Seit 09:53]</description>
-      <content:encoded><![CDATA[Einstieg am äußeren Währinger Gürtel beim 40A.<br/>[Seit 09:53]]]></content:encoded>
     </item>
     <item>
       <title><![CDATA[37/38: Verkehrsüberlastung]]></title>
