@@ -558,18 +558,6 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
-    "title": "12: Fahrtbehinderung Verkehrsunfall",
-    "description": "Fahrtbehinderung\nVerkehrsunfall",
-    "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "97adf6c22e3757c40295c7b33026892a5b076c7957ec8e36dd1f384fc092607a",
-    "pubDate": "2026-12-02T16:56:40+01:00",
-    "starts_at": "2026-12-02T17:17:12+01:00",
-    "ends_at": "2026-12-02T18:16:00+01:00",
-    "_identity": "wl|störung|L=12|D=2026-12-02|TK=fahrtbehinderung verkehrsunfall"
-  },
-  {
-    "source": "Wiener Linien",
-    "category": "Störung",
     "title": "18: Haltestelle Stadionbrücke im Rahmen des Straßenbahn-Neubaus der Linie 18 aufgelassen. Bitte auf nahegelegene Haltestellen ausweichen.",
     "description": "Haltestelle Stadionbrücke im Rahmen des Straßenbahn-Neubaus der Linie 18 aufgelassen. Bitte auf nahegelegene Haltestellen ausweichen.",
     "link": "https://www.wienerlinien.at/betriebsinfo",
@@ -642,22 +630,6 @@
     "starts_at": "2026-12-02T00:00:12+01:00",
     "ends_at": "2026-12-02T23:59:59+01:00",
     "_identity": "wl|störung|L=1|D=2026-12-02|TK=züge halten quellenstrasse 156 linie 6"
-  },
-  {
-    "source": "Wiener Linien",
-    "category": "Störung",
-    "title": "22A: Verkehrsüberlastung",
-    "description": "Linie 22A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsüberlastung.",
-    "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "058b4c8d1bcd5de597f6cab7230653901d4005a4a0eeb390c31a784c8b083aea",
-    "pubDate": "2026-12-02T16:49:00+01:00",
-    "starts_at": "2026-12-02T16:49:00+01:00",
-    "ends_at": null,
-    "_identity": "wl|störung|L=22A|D=2026-12-02|TK=22a verkehrsüberlastung",
-    "_wl_ids": [
-      "I20261202-0059"
-    ],
-    "_incident_start": "2026-12-02T16:49:00+01:00"
   },
   {
     "source": "Wiener Linien",
@@ -818,42 +790,18 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
-    "title": "2: Fahrtbehinderung Verkehrsunfall",
-    "description": "Fahrtbehinderung\nVerkehrsunfall",
+    "title": "38/35A: Verkehrsunfall",
+    "description": "Linie 38: Fahrtbehinderung in beiden Richtungen. Linie 35A: Fahrtbehinderung in Richtung Spittelau S U. Voraussichtliche Dauer: 19:00 Uhr. Grund: Verkehrsunfall im Bereich Billrothstraße.",
     "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "5350dbcdf4a6c02ceca95e97660eae6f09e9befc64d1bc90e3b2181f28e061ed",
-    "pubDate": "2026-12-02T16:55:08+01:00",
-    "starts_at": "2026-12-02T17:17:14+01:00",
-    "ends_at": "2026-12-02T18:16:00+01:00",
-    "_identity": "wl|störung|L=2|D=2026-12-02|TK=fahrtbehinderung verkehrsunfall"
-  },
-  {
-    "source": "Wiener Linien",
-    "category": "Störung",
-    "title": "31: Verkehrsunfall",
-    "description": "Linie 31: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "84f9fe1b5c4beaf00a73c1565363074e86a57541f0f409f0ef6b0f7aac539f50",
-    "pubDate": "2026-12-02T16:54:00+01:00",
-    "starts_at": "2026-12-02T16:54:00+01:00",
+    "guid": "adb1ed1abda17cddc5693f356a029d337567c446d0ad1baf42b4aea0f5ee574f",
+    "pubDate": "2026-12-02T18:21:00+01:00",
+    "starts_at": "2026-12-02T18:21:00+01:00",
     "ends_at": null,
-    "_identity": "wl|störung|L=31|D=2026-12-02|TK=31 verkehrsunfall",
+    "_identity": "wl|störung|L=35A,38|D=2026-12-02|TK=35a 38 verkehrsunfall",
     "_wl_ids": [
-      "I20261202-0061"
+      "I20261202-0066"
     ],
-    "_incident_start": "2026-12-02T16:54:00+01:00"
-  },
-  {
-    "source": "Wiener Linien",
-    "category": "Störung",
-    "title": "31: Fahrtbehinderung Verkehrsunfall",
-    "description": "Fahrtbehinderung\nVerkehrsunfall",
-    "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "b3bce5b56b4f9b52769c8c21ebd335d7f9ae6e17dbf3f5187526cfd046403160",
-    "pubDate": "2026-12-02T17:14:12+01:00",
-    "starts_at": "2026-12-02T17:14:12+01:00",
-    "ends_at": "2026-12-02T18:13:00+01:00",
-    "_identity": "wl|störung|L=31|D=2026-12-02|TK=fahrtbehinderung verkehrsunfall"
+    "_incident_start": "2026-12-02T18:21:00+01:00"
   },
   {
     "source": "Wiener Linien",
@@ -918,18 +866,30 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
-    "title": "43: Fahrtbehinderung wegen Polizeieinsatz",
-    "description": "Linie 43: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "title": "46: Verkehrsunfall",
+    "description": "Linie 46: Umleitung in Richtung Parlament, U Volkstheater zwischen Ottakring S U und Schmerlingplatz, Volkstheater U über die Strecke der Linien 44 und 2. Voraussichtliche Dauer: 18:30 Uhr. Grund: Verkehrsunfall.",
     "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "988c80ab109007f5051aff806aa861e0141853ffcc393ab7f2657dc9a31b4cd0",
-    "pubDate": "2026-12-02T16:50:00+01:00",
-    "starts_at": "2026-12-02T17:01:10+01:00",
+    "guid": "180993c51d700d2f8779c791c37dcd5e1d26312dd20edb4308afbd81db7e287b",
+    "pubDate": "2026-12-02T17:57:00+01:00",
+    "starts_at": "2026-12-02T17:57:00+01:00",
     "ends_at": null,
-    "_identity": "wl|störung|L=43|D=2026-12-02|TK=polizeieinsatz",
+    "_identity": "wl|störung|L=46|D=2026-12-02|TK=46 verkehrsunfall",
     "_wl_ids": [
-      "I20261202-0060"
+      "I20261202-0064"
     ],
-    "_incident_start": "2026-12-02T16:50:00+01:00"
+    "_incident_start": "2026-12-02T17:57:00+01:00"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
+    "title": "46: Fahrtbehinderung wegen Rettungseinsatz",
+    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "e1715d10748fce73b172c45e54dd3e25af3065fc6c95c6e107df041384e060fc",
+    "pubDate": "2026-12-02T17:58:49+01:00",
+    "starts_at": "2026-12-02T18:01:16+01:00",
+    "ends_at": "2026-12-02T19:00:00+01:00",
+    "_identity": "wl|störung|L=46|D=2026-12-02|TK=rettungseinsatz"
   },
   {
     "source": "Wiener Linien",
@@ -942,54 +902,6 @@
     "starts_at": "2026-12-02T04:45:27+01:00",
     "ends_at": "2026-12-02T23:59:59+01:00",
     "_identity": "wl|störung|L=5B|D=2026-12-02|TK=busse halten pappenheimgasse 24 28"
-  },
-  {
-    "source": "Wiener Linien",
-    "category": "Störung",
-    "title": "60A: Verkehrsunfall",
-    "description": "Linie 60A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsunfall.",
-    "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "15ef57fce9c662ed7b76084303f102ef88811630f5a714caaf939a9b1b81af96",
-    "pubDate": "2026-12-02T16:27:00+01:00",
-    "starts_at": "2026-12-02T16:27:00+01:00",
-    "ends_at": null,
-    "_identity": "wl|störung|L=60A|D=2026-12-02|TK=60a verkehrsunfall",
-    "_wl_ids": [
-      "I20261202-0055"
-    ],
-    "_incident_start": "2026-12-02T16:27:00+01:00"
-  },
-  {
-    "source": "Wiener Linien",
-    "category": "Störung",
-    "title": "63A: Verkehrsüberlastung",
-    "description": "Linie 63A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsüberlastung.",
-    "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "e7e896d63b9b23989d8440713ce15b7c04d68a1b0098210082b12613484ee8b8",
-    "pubDate": "2026-12-02T16:48:00+01:00",
-    "starts_at": "2026-12-02T16:48:00+01:00",
-    "ends_at": null,
-    "_identity": "wl|störung|L=63A|D=2026-12-02|TK=63a verkehrsüberlastung",
-    "_wl_ids": [
-      "I20261202-0058"
-    ],
-    "_incident_start": "2026-12-02T16:48:00+01:00"
-  },
-  {
-    "source": "Wiener Linien",
-    "category": "Störung",
-    "title": "66A: Verkehrsunfall",
-    "description": "Linie 66A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsunfall.",
-    "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "74d7957440840d3e04ef7e63c6b0e84924838c4a84cdab001ac77313773a37b5",
-    "pubDate": "2026-12-02T17:01:00+01:00",
-    "starts_at": "2026-12-02T17:01:00+01:00",
-    "ends_at": null,
-    "_identity": "wl|störung|L=66A|D=2026-12-02|TK=66a verkehrsunfall",
-    "_wl_ids": [
-      "I20261202-0062"
-    ],
-    "_incident_start": "2026-12-02T17:01:00+01:00"
   },
   {
     "source": "Wiener Linien",
@@ -1010,14 +922,26 @@
     "description": "Linie 6: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
     "link": "https://www.wienerlinien.at/betriebsinfo",
     "guid": "0db792f9373b33394ac9cbd54fe89c56f58770700c324d59539bd75f7e841cff",
-    "pubDate": "2026-12-02T16:03:00+01:00",
-    "starts_at": "2026-12-02T16:03:00+01:00",
+    "pubDate": "2026-12-02T18:07:00+01:00",
+    "starts_at": "2026-12-02T18:07:00+01:00",
     "ends_at": null,
     "_identity": "wl|störung|L=6|D=2026-12-02|TK=6 verkehrsunfall",
     "_wl_ids": [
-      "I20261202-0051"
+      "I20261202-0065"
     ],
-    "_incident_start": "2026-12-02T16:03:00+01:00"
+    "_incident_start": "2026-12-02T18:07:00+01:00"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
+    "title": "6: Fahrtbehinderung Verkehrsunfall",
+    "description": "Fahrtbehinderung\nVerkehrsunfall",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "8d027bd0136563db15b013c0aa4de03c0f2ff6b7c33eb3469e64b319bd6a584c",
+    "pubDate": "2026-12-02T18:09:16+01:00",
+    "starts_at": "2026-12-02T18:09:16+01:00",
+    "ends_at": "2026-12-02T19:08:00+01:00",
+    "_identity": "wl|störung|L=6|D=2026-12-02|TK=fahrtbehinderung verkehrsunfall"
   },
   {
     "source": "Wiener Linien",
@@ -1042,22 +966,6 @@
     "starts_at": "2026-12-02T00:00:14+01:00",
     "ends_at": "2026-12-02T23:59:59+01:00",
     "_identity": "wl|störung|L=80A|D=2026-12-02|TK=betrieb ab vivariumstrasse 2"
-  },
-  {
-    "source": "Wiener Linien",
-    "category": "Störung",
-    "title": "D: Verkehrsüberlastung",
-    "description": "Linie D: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsüberlastung.",
-    "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "5ff6e6069b79de35aa4ec286f280f6f243d51eb6b11af63ffd1e7dd92ca2a247",
-    "pubDate": "2026-12-02T17:12:00+01:00",
-    "starts_at": "2026-12-02T17:12:00+01:00",
-    "ends_at": null,
-    "_identity": "wl|störung|L=D|D=2026-12-02|TK=d verkehrsüberlastung",
-    "_wl_ids": [
-      "I20261202-0063"
-    ],
-    "_incident_start": "2026-12-02T17:12:00+01:00"
   },
   {
     "source": "Wiener Linien",
