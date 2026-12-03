@@ -1,41 +1,95 @@
 {
  "version": 1,
  "description": "Display-board tickers (stoerungkurz) of Wiener-Linien incidents WL marked resolved. src/providers/wl_resolved.py drops them while WL still sends them; key = name|start|title. owners: name|start of each ticker -> the incident its start dates, the ticker's title then and, for a ticker rewritten for a newer incident, that incident's begin (rewritten_starts).",
- "tickers": [
-  {
-   "key": "R2391-405|2026-12-03T10:14:41.000+0100|Fahrtbehinderung\nwegen Feuerwehreinsatz",
-   "name": "R2391-405",
-   "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz",
-   "end": "2026-12-03T11:14:00.000+0100",
-   "incident": "I20261203-0017-F02"
-  },
-  {
-   "key": "R2915-402|2026-12-03T10:10:44.000+0100|Fahrtbehinderung\nwegen Feuerwehreinsatz",
-   "name": "R2915-402",
-   "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz",
-   "end": "2026-12-03T11:10:00.000+0100",
-   "incident": "I20261203-0017-F01"
-  },
-  {
-   "key": "R2922-402|2026-12-03T10:10:44.000+0100|Fahrtbehinderung\nwegen Feuerwehreinsatz",
-   "name": "R2922-402",
-   "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz",
-   "end": "2026-12-03T11:10:00.000+0100",
-   "incident": "I20261203-0017-F01"
-  }
- ],
+ "tickers": [],
  "owners": {
-  "R2391-405|2026-12-03T10:14:41.000+0100": {
-   "incident": "I20261203-0017",
-   "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz"
+  "R1212-142|2026-12-03T11:17:18.000+0100": {
+   "incident": "I20261203-0020",
+   "title": "Fahrtbehinderung\nVerkehrsunfall"
   },
-  "R2915-402|2026-12-03T10:10:44.000+0100": {
-   "incident": "I20261203-0017",
-   "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz"
+  "R1213-142|2026-12-03T11:17:18.000+0100": {
+   "incident": "I20261203-0020",
+   "title": "Fahrtbehinderung\nVerkehrsunfall"
   },
-  "R2922-402|2026-12-03T10:10:44.000+0100": {
-   "incident": "I20261203-0017",
-   "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz"
+  "R1336-142|2026-12-03T11:17:19.000+0100": {
+   "incident": "I20261203-0020",
+   "title": "Fahrtbehinderung\nVerkehrsunfall"
+  },
+  "R1338-142|2026-12-03T11:05:18.000+0100": {
+   "incident": "I20261203-0020",
+   "title": "Fahrtbehinderung\nVerkehrsunfall"
+  },
+  "R1342-142|2026-12-03T11:17:19.000+0100": {
+   "incident": "I20261203-0020",
+   "title": "Fahrtbehinderung\nVerkehrsunfall"
+  },
+  "R143-109|2026-12-03T11:12:16.000+0100": {
+   "incident": "I20261203-0020",
+   "title": "Verkehrsunfall\nBetrieb ab Rosensteingasse"
+  },
+  "R148-142|2026-12-03T11:17:17.000+0100": {
+   "incident": "I20261203-0020",
+   "title": "Fahrtbehinderung\nVerkehrsunfall"
+  },
+  "R150-142|2026-12-03T11:17:17.000+0100": {
+   "incident": "I20261203-0020",
+   "title": "Fahrtbehinderung\nVerkehrsunfall"
+  },
+  "R188-142|2026-12-03T11:17:17.000+0100": {
+   "incident": "I20261203-0020",
+   "title": "Fahrtbehinderung\nVerkehrsunfall"
+  },
+  "R493-142|2026-12-03T11:17:18.000+0100": {
+   "incident": "I20261203-0020",
+   "title": "Fahrtbehinderung\nVerkehrsunfall"
+  },
+  "R521-109|2026-12-03T11:12:17.000+0100": {
+   "incident": "I20261203-0020",
+   "title": "Fahrtbehinderung\nVerkehrsunfall"
+  },
+  "R522-109|2026-12-03T11:12:17.000+0100": {
+   "incident": "I20261203-0020",
+   "title": "Verkehrsunfall\nBetrieb ab Rosensteingasse"
+  },
+  "R523-109|2026-12-03T11:12:17.000+0100": {
+   "incident": "I20261203-0020",
+   "title": "Verkehrsunfall\nBetrieb ab Rosensteingasse"
+  },
+  "R524-109|2026-12-03T11:12:17.000+0100": {
+   "incident": "I20261203-0020",
+   "title": "Verkehrsunfall\nBetrieb ab Rosensteingasse"
+  },
+  "R524-142|2026-12-03T11:08:47.000+0100": {
+   "incident": "I20261203-0020",
+   "title": "Fahrtbehinderung\nVerkehrsunfall"
+  },
+  "R525-109|2026-12-03T11:12:17.000+0100": {
+   "incident": "I20261203-0020",
+   "title": "Verkehrsunfall\nBetrieb ab Rosensteingasse"
+  },
+  "R526-109|2026-12-03T11:12:17.000+0100": {
+   "incident": "I20261203-0020",
+   "title": "Verkehrsunfall\nBetrieb ab Rosensteingasse"
+  },
+  "R550-109|2026-12-03T11:12:15.000+0100": {
+   "incident": "I20261203-0020",
+   "title": "Fahrtbehinderung\nVerkehrsunfall"
+  },
+  "R551-109|2026-12-03T11:12:15.000+0100": {
+   "incident": "I20261203-0020",
+   "title": "Fahrtbehinderung\nVerkehrsunfall"
+  },
+  "R552-109|2026-12-03T11:12:15.000+0100": {
+   "incident": "I20261203-0020",
+   "title": "Fahrtbehinderung\nVerkehrsunfall"
+  },
+  "R553-109|2026-12-03T11:12:15.000+0100": {
+   "incident": "I20261203-0020",
+   "title": "Fahrtbehinderung\nVerkehrsunfall"
+  },
+  "R554-109|2026-12-03T11:12:15.000+0100": {
+   "incident": "I20261203-0020",
+   "title": "Fahrtbehinderung\nVerkehrsunfall"
   }
  }
 }
