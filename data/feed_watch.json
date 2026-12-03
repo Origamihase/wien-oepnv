@@ -1,13 +1,29 @@
 {
  "version": 1,
  "description": "Feed-Wächter (scripts/feed_watch.py): the rules the last Update run broke, with the state the next run needs. A finding is a note; the feed is never changed. See docs/reference/feed_watch.md.",
- "updated": "2026-12-03T14:31:00.231619+00:00",
- "built": "2026-12-03T15:30:45+01:00",
+ "updated": "2026-12-03T15:01:00.445182+00:00",
+ "built": "2026-12-03T16:00:49+01:00",
  "findings": [],
  "rules": {},
  "previous_feed": {
-  "built": "2026-12-03T15:30:45+01:00",
+  "built": "2026-12-03T16:00:49+01:00",
   "items": [
+   {
+    "title": "40A/60A: Verkehrsüberlastung",
+    "time_line": "Seit 15:57"
+   },
+   {
+    "title": "43: Polizeieinsatz",
+    "time_line": "Seit 15:57"
+   },
+   {
+    "title": "17A: Polizeieinsatz",
+    "time_line": "Seit 15:55"
+   },
+   {
+    "title": "16A: Verkehrsüberlastung",
+    "time_line": "Seit 15:35"
+   },
    {
     "title": "9: Falschparker",
     "time_line": "Seit 15:29"
@@ -31,47 +47,11 @@
    {
     "title": "60: Falschparker",
     "time_line": "Seit 14:56"
-   },
-   {
-    "title": "3A: Feuerwehreinsatz",
-    "time_line": "Seit 14:32"
-   },
-   {
-    "title": "O: Verkehrsüberlastung",
-    "time_line": "Seit 13:30"
-   },
-   {
-    "title": "41AR: Haltestellenverlegung",
-    "time_line": "Bis Fr 04.12."
-   },
-   {
-    "title": "34A/N29/N31: Floridsdorf",
-    "time_line": "Bis Fr 04.12."
    }
   ]
  },
  "seit_zu_frueh": [],
  "samples": [
-  {
-   "t": "2026-11-26T14:31:16.751614+00:00",
-   "raw": {
-    "wl-stoerungen": 292,
-    "wl-hinweise": 79,
-    "oebb": 187,
-    "baustellen-linien": 47,
-    "baustellen-punkte": 13
-   },
-   "discarded": {
-    "wl": 18,
-    "oebb": 158,
-    "baustellen": 57
-   },
-   "cache": {
-    "baustellen": 1,
-    "oebb": 15,
-    "wl": 166
-   }
-  },
   {
    "t": "2026-11-26T15:01:04.608757+00:00",
    "raw": {
@@ -6851,17 +6831,37 @@
     "oebb": 7,
     "wl": 76
    }
+  },
+  {
+   "t": "2026-12-03T15:01:00.445182+00:00",
+   "raw": {
+    "wl-stoerungen": 55,
+    "wl-hinweise": 65,
+    "oebb": 116,
+    "baustellen-linien": 40,
+    "baustellen-punkte": 10
+   },
+   "discarded": {
+    "wl": 13,
+    "oebb": 103,
+    "baustellen": 47
+   },
+   "cache": {
+    "baustellen": 1,
+    "oebb": 7,
+    "wl": 80
+   }
   }
  ],
  "fetch": {
   "wl": {
-   "last_ok": "2026-12-03T14:31:00.231619+00:00"
+   "last_ok": "2026-12-03T15:01:00.445182+00:00"
   },
   "oebb": {
-   "last_ok": "2026-12-03T14:31:00.231619+00:00"
+   "last_ok": "2026-12-03T15:01:00.445182+00:00"
   },
   "baustellen": {
-   "last_ok": "2026-12-03T14:31:00.231619+00:00"
+   "last_ok": "2026-12-03T15:01:00.445182+00:00"
   }
  }
 }
