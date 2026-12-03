@@ -18,6 +18,7 @@ from .oebb_single_trains import _oebb_single_trains_only
 from .wl_measures import (
     _collapse_repeated_wl_line_segments, _strip_wl_description_line_prefix, _tidy_wl_dangling_location,
 )
+from .wl_spacing import repair_wl_spacing
 
 __all__ = [
     "_attribute_obb_replacement_bus", "_post_filter_wl", "_post_filter_oebb", "_post_filter_baustellen",
@@ -188,9 +189,11 @@ def _post_filter_wl(items: list[Any]) -> list[Any]:
             # Collapse repeated ``Linie X:`` segments BEFORE the leading
             # prefix is stripped — the comparison needs every segment to
             # still carry its own prefix.
+            # WL's missing spaces go back first (``repair_wl_spacing``,
+            # since 23.11.2026): every step below expects "Linie 44: …".
             stripped = _tidy_wl_dangling_location(
                 _strip_wl_description_line_prefix(
-                    _collapse_repeated_wl_line_segments(desc)
+                    _collapse_repeated_wl_line_segments(repair_wl_spacing(desc))
                 )
             )
             # Störung descriptions repeat the line code without the colon
