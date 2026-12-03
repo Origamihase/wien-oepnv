@@ -1,11 +1,78 @@
 {
  "version": 1,
  "description": "Display-board tickers (stoerungkurz) of Wiener-Linien incidents WL marked resolved. src/providers/wl_resolved.py drops them while WL still sends them; key = name|start|title. owners: name|start of each ticker -> the incident its start dates, the ticker's title then and, for a ticker rewritten for a newer incident, that incident's begin (rewritten_starts).",
- "tickers": [],
+ "tickers": [
+  {
+   "key": "R1315-141|2026-12-03T08:44:33.000+0100|Fahrtbehinderung\nSchadhafter Pkw",
+   "name": "R1315-141",
+   "title": "Fahrtbehinderung\nSchadhafter Pkw",
+   "end": "2026-12-03T09:40:00.000+0100",
+   "incident": "I20261203-0013"
+  },
+  {
+   "key": "R1316-141|2026-12-03T08:44:33.000+0100|Fahrtbehinderung\nSchadhafter Pkw",
+   "name": "R1316-141",
+   "title": "Fahrtbehinderung\nSchadhafter Pkw",
+   "end": "2026-12-03T09:40:00.000+0100",
+   "incident": "I20261203-0013"
+  }
+ ],
  "owners": {
+  "R1315-141|2026-12-03T08:44:33.000+0100": {
+   "incident": "I20261203-0013",
+   "title": "Fahrtbehinderung\nSchadhafter Pkw"
+  },
+  "R1316-141|2026-12-03T08:44:33.000+0100": {
+   "incident": "I20261203-0013",
+   "title": "Fahrtbehinderung\nSchadhafter Pkw"
+  },
+  "R2374-126|2026-12-03T08:35:01.000+0100": {
+   "incident": "I20261203-0012",
+   "title": "Fahrtbehinderung\nVerkehrsunfall"
+  },
+  "R2375-126|2026-12-03T08:35:01.000+0100": {
+   "incident": "I20261203-0012",
+   "title": "Fahrtbehinderung\nVerkehrsunfall"
+  },
+  "R3005-126|2026-12-03T08:35:02.000+0100": {
+   "incident": "I20261203-0012",
+   "title": "Fahrtbehinderung\nVerkehrsunfall"
+  },
+  "R3068-126|2026-12-03T08:35:02.000+0100": {
+   "incident": "I20261203-0012",
+   "title": "Fahrtbehinderung\nVerkehrsunfall"
+  },
+  "R3113-126|2026-12-03T08:35:02.000+0100": {
+   "incident": "I20261203-0012",
+   "title": "Fahrtbehinderung\nVerkehrsunfall"
+  },
+  "R3191-126|2026-12-03T08:35:03.000+0100": {
+   "incident": "I20261203-0012",
+   "title": "Fahrtbehinderung\nVerkehrsunfall"
+  },
+  "R3192-126|2026-12-03T08:35:03.000+0100": {
+   "incident": "I20261203-0012",
+   "title": "Fahrtbehinderung\nVerkehrsunfall"
+  },
+  "R3193-126|2026-12-03T08:35:03.000+0100": {
+   "incident": "I20261203-0012",
+   "title": "Fahrtbehinderung\nVerkehrsunfall"
+  },
+  "R3196-126|2026-12-03T08:35:03.000+0100": {
+   "incident": "I20261203-0012",
+   "title": "Fahrtbehinderung\nVerkehrsunfall"
+  },
+  "R3197-126|2026-12-03T08:35:03.000+0100": {
+   "incident": "I20261203-0012",
+   "title": "Fahrtbehinderung\nVerkehrsunfall"
+  },
   "R40-413|2026-12-03T08:13:59.000+0100": {
    "incident": "I20261203-0010",
    "title": "Feuerwehreinsatz\nBetrieb über Wiedner Gürtel"
+  },
+  "R5728-126|2026-12-03T08:35:04.000+0100": {
+   "incident": "I20261203-0012",
+   "title": "Fahrtbehinderung\nVerkehrsunfall"
   },
   "R693-413|2026-12-03T08:14:58.000+0100": {
    "incident": "I20261203-0010",
