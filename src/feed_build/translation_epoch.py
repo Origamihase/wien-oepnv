@@ -244,7 +244,13 @@ __all__ = [
 #       area of Filmteichstraße is adapted to the lines of the 68A line.",
 #       "(Endhaltestelle Linie 34A)", "before Krankenhauseinfahrt"; the
 #       source digests are unchanged, so only a bump evicts them.
-_TRANSLATION_CACHE_EPOCH = 35
+#  36 — "Linie 25 in Tokiostraße benützen" reads as WL's stock referral
+#       ("alternatively use line 25 in Tokiostraße") and "Züge der Linien 5
+#       und 12 Halten bei den Linien 43 und 44" as "Lines 5 and 12: trains
+#       stop at the stops of lines 43 and 44" (``use_line_en``). Cached under
+#       35: "Use 25 line in Tokiostraße"; the source digest is unchanged, so
+#       only a bump evicts it.
+_TRANSLATION_CACHE_EPOCH = 36
 
 
 # Fields whose correct English translation IS the German source, verified by
