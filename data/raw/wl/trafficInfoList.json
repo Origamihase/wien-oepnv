@@ -6,7 +6,7 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261203-0050-F01, I20261203-0056-F01, I20261203-0040, I20261203-0046, I20261203-0051-F01, I20261203-0054-F01, I20261203-0054-F02, I20261203-0048, I20261203-0052, I20261203-0031, I20261203-0036-F01, I20261020-0029, I20260909-0007, I20260925-0011"
+    "trafficInfoNameList": "I20261203-0056-F01, I20261203-0050-F01, I20261203-0040, I20261203-0046, I20261203-0051-F01, I20261203-0054-F01, I20261203-0054-F02, I20261203-0052, I20261020-0029, I20260909-0007, I20260925-0011"
    },
    {
     "id": 3,
@@ -175,97 +175,6 @@
     "alertCauseId": 60,
     "attributes": {
      "relatedLineTypes": {
-      "O": "ptTram"
-     }
-    },
-    "description": "Linie O: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsüberlastung.",
-    "descriptionHTML": "<p><strong>Linie O:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Verkehrsüberlastung.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p><strong>Linie O:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Verkehrsüberlastung.</p>",
-       "descriptionPlain": "Linie O: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsüberlastung.",
-       "title": "O: Verkehrsüberlastung"
-      }
-     }
-    ],
-    "name": "I20261203-0031",
-    "owner": "WL",
-    "parentName": "I20261203-0031",
-    "priority": "1",
-    "reasonId": 46,
-    "reasonName": "Verkehrsüberlastung",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "O"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 170,
-      "lineName": "O",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-03T13:30:00.000+0100",
-     "lastUpdate": "2026-12-03T13:30:00.000+0100",
-     "resume": "2026-12-03T13:30:00.000+0100",
-     "start": "2026-12-03T13:30:00.000+0100"
-    },
-    "title": "O: Verkehrsüberlastung"
-   },
-   {
-    "alertCause": "vehicle on the line",
-    "alertCauseId": 71,
-    "attributes": {
-     "relatedLineTypes": {
-      "60": "ptTram"
-     }
-    },
-    "description": "Linie 60: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 60: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 60: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 60: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "60: Falschparker"
-      }
-     }
-    ],
-    "location": "Speisinger Straße",
-    "name": "I20261203-0036-F01",
-    "owner": "WL",
-    "parentName": "I20261203-0036",
-    "priority": "1",
-    "reasonId": 25,
-    "reasonName": "Falschparker",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "60"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 160,
-      "lineName": "60",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-03T15:12:00.000+0100",
-     "lastUpdate": "2026-12-03T15:12:00.000+0100",
-     "resume": "2026-12-03T15:12:00.000+0100",
-     "start": "2026-12-03T14:56:00.000+0100"
-    },
-    "title": "60: Falschparker"
-   },
-   {
-    "alertCause": "heavy traffic",
-    "alertCauseId": 60,
-    "attributes": {
-     "relatedLineTypes": {
       "16A": "ptBusCity"
      }
     },
@@ -300,7 +209,8 @@
     "status": "active",
     "time": {
      "created": "2026-12-03T15:36:00.000+0100",
-     "lastUpdate": "2026-12-03T15:36:00.000+0100",
+     "end": "2026-12-03T19:32:00.000+0100",
+     "lastUpdate": "2026-12-03T19:23:00.000+0100",
      "resume": "2026-12-03T15:35:00.000+0100",
      "start": "2026-12-03T15:35:00.000+0100"
     },
@@ -352,51 +262,6 @@
     "title": "40A: Verkehrsüberlastung"
    },
    {
-    "alertCause": "heavy traffic",
-    "alertCauseId": 60,
-    "attributes": {
-     "relatedLineTypes": {
-      "4A": "ptBusCity"
-     }
-    },
-    "description": "Linie 4A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsüberlastung.",
-    "descriptionHTML": "<p>Linie 4A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Verkehrsüberlastung.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 4A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Verkehrsüberlastung.</p>",
-       "descriptionPlain": "Linie 4A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsüberlastung.",
-       "title": "4A: Verkehrsüberlastung"
-      }
-     }
-    ],
-    "name": "I20261203-0048",
-    "owner": "WL",
-    "parentName": "I20261203-0048",
-    "priority": "1",
-    "reasonId": 46,
-    "reasonName": "Verkehrsüberlastung",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "4A"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 404,
-      "lineName": "4A",
-      "vehicleType": "ptBusCity"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-03T16:32:00.000+0100",
-     "lastUpdate": "2026-12-03T16:32:00.000+0100",
-     "resume": "2026-12-03T16:32:00.000+0100",
-     "start": "2026-12-03T16:32:00.000+0100"
-    },
-    "title": "4A: Verkehrsüberlastung"
-   },
-   {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
     "attributes": {
@@ -438,8 +303,8 @@
     "status": "active",
     "time": {
      "created": "2026-12-03T16:59:00.000+0100",
-     "lastUpdate": "2026-12-03T16:59:00.000+0100",
-     "resume": "2026-12-03T16:59:00.000+0100",
+     "end": "2026-12-03T19:35:00.000+0100",
+     "lastUpdate": "2026-12-03T19:11:00.000+0100",
      "start": "2026-12-03T16:35:00.000+0100"
     },
     "title": "63A: Verkehrsstörung"
