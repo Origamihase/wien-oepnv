@@ -1,16 +1,16 @@
 {
  "version": 1,
  "description": "Feed-Wächter (scripts/feed_watch.py): the rules the last Update run broke, with the state the next run needs. A finding is a note; the feed is never changed. See docs/reference/feed_watch.md.",
- "updated": "2026-12-03T06:30:41.303715+00:00",
- "built": "2026-12-03T07:30:36+01:00",
+ "updated": "2026-12-03T07:01:02.414209+00:00",
+ "built": "2026-12-03T08:00:48+01:00",
  "findings": [],
  "rules": {},
  "previous_feed": {
-  "built": "2026-12-03T07:30:36+01:00",
+  "built": "2026-12-03T08:00:48+01:00",
   "items": [
    {
-    "title": "70A: Falschparker",
-    "time_line": "Seit 06:22"
+    "title": "U4: Schadhaftes Fahrzeug",
+    "time_line": "Seit 07:56"
    },
    {
     "title": "U6: Stellwerksstörung",
@@ -52,26 +52,6 @@
  },
  "seit_zu_frueh": [],
  "samples": [
-  {
-   "t": "2026-11-26T06:30:57.843923+00:00",
-   "raw": {
-    "wl-stoerungen": 59,
-    "wl-hinweise": 79,
-    "oebb": 184,
-    "baustellen-linien": 46,
-    "baustellen-punkte": 13
-   },
-   "discarded": {
-    "wl": 18,
-    "oebb": 156,
-    "baustellen": 56
-   },
-   "cache": {
-    "baustellen": 1,
-    "oebb": 15,
-    "wl": 95
-   }
-  },
   {
    "t": "2026-11-26T07:01:20.429024+00:00",
    "raw": {
@@ -6851,17 +6831,37 @@
     "oebb": 8,
     "wl": 71
    }
+  },
+  {
+   "t": "2026-12-03T07:01:02.414209+00:00",
+   "raw": {
+    "wl-stoerungen": 38,
+    "wl-hinweise": 65,
+    "oebb": 101,
+    "baustellen-linien": 40,
+    "baustellen-punkte": 10
+   },
+   "discarded": {
+    "wl": 13,
+    "oebb": 87,
+    "baustellen": 47
+   },
+   "cache": {
+    "baustellen": 1,
+    "oebb": 8,
+    "wl": 71
+   }
   }
  ],
  "fetch": {
   "wl": {
-   "last_ok": "2026-12-03T06:30:41.303715+00:00"
+   "last_ok": "2026-12-03T07:01:02.414209+00:00"
   },
   "oebb": {
-   "last_ok": "2026-12-03T06:30:41.303715+00:00"
+   "last_ok": "2026-12-03T07:01:02.414209+00:00"
   },
   "baustellen": {
-   "last_ok": "2026-12-03T06:30:41.303715+00:00"
+   "last_ok": "2026-12-03T07:01:02.414209+00:00"
   }
  }
 }

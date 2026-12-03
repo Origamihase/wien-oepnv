@@ -6,7 +6,7 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261203-0004, I20261203-0005, I20261020-0029, I20261203-0007-F01, I20260909-0007, I20260925-0011"
+    "trafficInfoNameList": "I20261203-0008, I20261203-0004, I20261203-0005, I20261020-0029, I20260909-0007, I20260925-0011"
    },
    {
     "id": 3,
@@ -264,52 +264,48 @@
     "title": "U6: Stellwerksstörung"
    },
    {
-    "alertCause": "vehicle on the line",
-    "alertCauseId": 71,
+    "alertCause": "defective vehicle",
+    "alertCauseId": 53,
     "attributes": {
      "relatedLineTypes": {
-      "70A": "ptBusCity"
+      "U4": "ptMetro"
      }
     },
-    "description": "Linie 70A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 70A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "description": "Die Linie U4 fährt derzeit in der Station Längenfeldgasse in beiden Richtungen über Gleis 2 und fährt daher unregelmäßig. Voraussichtliche Dauer: 08:30 Uhr. Grund: Schadhaftes Fahrzeug.",
+    "descriptionHTML": "<p>Die Linie U4 fährt derzeit in der Station Längenfeldgasse in beiden Richtungen über Gleis 2 und fährt daher unregelmäßig.</p><p>Voraussichtliche Dauer: 08:30 Uhr.</p><p>Grund: Schadhaftes Fahrzeug.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p>Linie 70A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 70A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "70A: Falschparker"
+       "descriptionHtml": "<p>Die Linie U4 fährt derzeit in der Station Längenfeldgasse in beiden Richtungen über Gleis 2 und fährt daher unregelmäßig.</p><p>Voraussichtliche Dauer: 08:30 Uhr.</p><p>Grund: Schadhaftes Fahrzeug.</p>",
+       "descriptionPlain": "Die Linie U4 fährt derzeit in der Station Längenfeldgasse in beiden Richtungen über Gleis 2 und fährt daher unregelmäßig. Voraussichtliche Dauer: 08:30 Uhr. Grund: Schadhaftes Fahrzeug.",
+       "title": "U4: Schadhaftes Fahrzeug"
       }
      }
     ],
-    "name": "I20261203-0007-F01",
+    "name": "I20261203-0008",
     "owner": "WL",
-    "parentName": "I20261203-0007",
+    "parentName": "I20261203-0008",
     "priority": "1",
-    "reasonId": 25,
-    "reasonName": "Falschparker",
+    "reasonId": 20,
+    "reasonName": "Schadhaftes Fahrzeug",
     "refTrafficInfoCategoryId": 2,
     "relatedLines": [
-     "70A"
+     "U4"
     ],
     "relatedLinesDetails": [
      {
-      "lineId": 470,
-      "lineName": "70A",
-      "vehicleType": "ptBusCity"
+      "lineId": 304,
+      "lineName": "U4",
+      "vehicleType": "ptMetro"
      }
-    ],
-    "relatedStops": [
-     3391
     ],
     "status": "active",
     "time": {
-     "created": "2026-12-03T06:29:00.000+0100",
-     "lastUpdate": "2026-12-03T06:29:00.000+0100",
-     "resume": "2026-12-03T06:29:00.000+0100",
-     "start": "2026-12-03T06:22:00.000+0100"
+     "created": "2026-12-03T07:57:00.000+0100",
+     "lastUpdate": "2026-12-03T07:57:00.000+0100",
+     "start": "2026-12-03T07:56:00.000+0100"
     },
-    "title": "70A: Falschparker"
+    "title": "U4: Schadhaftes Fahrzeug"
    },
    {
     "alertCause": "undefined alert cause",
