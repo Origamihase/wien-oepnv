@@ -314,6 +314,21 @@ _GLOSSARY_BASE: dict[str, str] = {
     "Gegenstände im Gleis": "objects on the track",
     "Gegenstand auf der Fahrleitung": "object on the overhead line",
     "Witterung": "weather conditions",
+    # KI-Wächter 21.11.-02.12.2026: "Beschädigte Fahrbahn" read "Corrupt
+    # road", the 68A notice "Die Linienführung der Linie 68A wird … angepasst"
+    # read "… is adapted to the lines of the 68A line", "Endhaltestelle Linie
+    # 34A", "Krankenhauseinfahrt" and "im Netz" ("on the net") stayed German
+    # or wrong.
+    "Beschädigte Fahrbahn": "damaged road",
+    "Geänderte Linienführung": "changed route",
+    "Linienführung": "route",
+    "Endhaltestelle der Linie": "terminus of line",
+    "Endhaltestelle Linie": "terminus of line",
+    "Endhaltestelle": "terminus",
+    "Krankenhauseinfahrt": "the hospital entrance",
+    "im Netz": "across the network",
+    "Örtliche Umleitung wegen": "local diversion due to",
+    "Örtliche Umleitung": "local diversion",
     "Vandalismus": "vandalism",
     "Staatsbesuch": "state visit",
     "Veranstaltung": "event",
@@ -463,6 +478,9 @@ _GLOSSARY_BASE: dict[str, str] = {
             ("aufrechtgehalten", "maintained"),
             ("aufrecht erhalten", "maintained"),
             ("aufrechterhalten", "maintained"),
+            # "Die Linienführung der Linie 68A wird im Bereich der
+            # Filmteichstraße angepasst" (KI-Wächter 21.11.-01.12.2026).
+            ("angepasst", "adjusted"),
         )
         for aux, en_aux in (("wird", "is"), ("werden", "are"))
     },

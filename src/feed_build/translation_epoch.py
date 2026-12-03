@@ -235,7 +235,16 @@ __all__ = [
 #       (``_OEBB_RESTRICTION_FRONT_RE``). Cached under 33: "Würzburggasse
 #       after the driveway zum Friedhof → …"; the source digest is
 #       unchanged, so only a bump evicts it.
-_TRANSLATION_CACHE_EPOCH = 34
+#  35 — KI-Wächter issues #2216-#2241 (14.11.-02.12.2026): "Linienführung",
+#       "wird … angepasst", "Endhaltestelle (der) Linie", "Krankenhauseinfahrt",
+#       "Beschädigte Fahrbahn" and "im Netz" are in the glossary, "kann
+#       derzeit die Station … nicht einhalten" reads "currently does not stop
+#       at", and a WL stop written with a space for its hyphen
+#       ("Küniglberg, ORF Zentrum") is shielded. Cached under 34: "In the
+#       area of Filmteichstraße is adapted to the lines of the 68A line.",
+#       "(Endhaltestelle Linie 34A)", "before Krankenhauseinfahrt"; the
+#       source digests are unchanged, so only a bump evicts them.
+_TRANSLATION_CACHE_EPOCH = 35
 
 
 # Fields whose correct English translation IS the German source, verified by

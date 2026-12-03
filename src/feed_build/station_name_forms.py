@@ -1,0 +1,117 @@
+"""Name forms of the station directory that the masker shields besides the names themselves.
+
+Split from ``masking.py`` (650-line limit of its parts, ``tests/test_build_feed_bindings.py``)
+on 2026-12-03, when WL's hyphen and space spellings of one stop came in
+(``_HYPHEN_IN_NAME_RE``); ``masking`` re-imports every name.
+"""
+
+from __future__ import annotations
+
+import re
+from typing import Any
+
+from ..utils.name_letters import latin_names
+
+__all__ = [
+    "_station_comma_forms", "_STATION_ABBREVIATION_RE", "_station_written_out_forms",
+    "_WL_STOP_NOISE_RE", "_HYPHEN_IN_NAME_RE", "_wl_stop_names",
+]
+
+
+# The hyphen between the two named parts of a stop (``Burggasse-Stadthalle``,
+# ``Währinger Straße-Volksoper``): a word of four letters or more on either
+# side. Only names with a single hyphen get a comma form, so
+# ``Franz-Josefs-Bahnhof`` and other hyphenated names stay whole.
+_STATION_PART_HYPHEN_RE: re.Pattern[str] = re.compile(latin_names(
+    r"(?<=[a-zäöüß]{4})-(?=[A-ZÄÖÜ][a-zäöüß]{3})"
+))
+
+
+def _station_comma_forms(variants: set[str]) -> set[str]:
+    """The comma forms WL's realtime texts use for two-part stop names.
+
+    The directory writes ``Burggasse-Stadthalle``, a WL notice "Richtung
+    Burggasse, Stadthalle". Without this form only the street half was
+    shielded and the model rendered the rest, "Burggasse, city hall"
+    (2026-10-01, EN audit 2026-10-03).
+    """
+    forms: set[str] = set()
+    for variant in variants:
+        if variant.count("-") != 1:
+            continue
+        comma_form = _STATION_PART_HYPHEN_RE.sub(", ", variant)
+        if comma_form != variant:
+            forms.add(comma_form)
+    return forms
+
+
+# WL's stop directory abbreviates "Bahnhof" ("Bhf. Meidling", "Bhf. Hütteldorf",
+# "Bhf. Atzgersdorf S, Knotzenbachgasse": ten names in data/stations.json),
+# its notices write the name out: "Haltestellenverlegung der Linie 15A in
+# Richtung Bahnhof Meidling S U, Schedifkaplatz" (2026-11-05). Only
+# "Meidling" was shielded, and the model made "Station Meidling" of the
+# stop's name (finding of the KI watcher, 2026-11-06). The written-out and
+# the dotless form stand for the same name. A "Bahnhof" in front of a stop
+# the directory names without it ("Bahnhof Heiligenstadt") stays running
+# text, as every other word does.
+_STATION_ABBREVIATION_RE: re.Pattern[str] = re.compile(r"^(?P<wien>(?:Wien )?)Bhf\.? (?=\S)")
+
+
+def _station_written_out_forms(variants: set[str]) -> set[str]:
+    """``Bahnhof Meidling`` and ``Bhf Meidling`` for WL's ``Bhf. Meidling`` (see above)."""
+    forms: set[str] = set()
+    for variant in variants:
+        match = _STATION_ABBREVIATION_RE.match(variant)
+        if match is None:
+            continue
+        rest = variant[match.end():]
+        forms.add(f"{match['wien']}Bahnhof {rest}")
+        forms.add(f"{match['wien']}Bhf {rest}")
+    return forms
+
+
+# WL's own name of a stop has two parts, place and stop ("Laaer Berg, Kurpark
+# Nordosteingang", "Atzgersdorf, Friedhof", "Liesing, Feuerwache"), and WL's
+# texts write it so ("Haltestellenverlegung der Linie 68A in Richtung Laaer
+# Berg, Nordosteingang"). The directory's name of the entry is another one
+# ("Wien Kurpark Nordosteingang (WL)"), so only the place was shielded and the
+# model rendered the rest: "towards Laaer Berg, northeast entrance" (finding
+# of the KI watcher, 08.11.2026). 79 such names of Vienna entries were not
+# shielded. A direction may drop the leading words of the second part
+# ("Laaer Berg, Nordosteingang" for "Laaer Berg, Kurpark Nordosteingang");
+# that short form stands for the same stop and keeps its place in front, so
+# it matches only after "Laaer Berg, ".
+_WL_STOP_NOISE_RE: re.Pattern[str] = re.compile(r"\s*(?:\([^)]*\)|[←→]+)\s*")
+
+
+_HYPHEN_IN_NAME_RE: re.Pattern[str] = re.compile(r"(?<=[A-Za-zÄÖÜäöüß])-(?=[A-ZÄÖÜ])")
+
+
+def _wl_stop_names(entry: dict[str, Any]) -> set[str]:
+    """WL's two-part stop names of *entry* and their short forms (see above)."""
+    forms: set[str] = set()
+    stops = entry.get("wl_stops")
+    if not isinstance(stops, list):
+        return forms
+    for stop in stops:
+        raw = stop.get("name") if isinstance(stop, dict) else None
+        if not isinstance(raw, str):
+            continue
+        name = " ".join(_WL_STOP_NOISE_RE.sub(" ", raw).split()).strip(" ,")
+        place, sep, rest = name.partition(", ")
+        if not sep or len(place) < 4 or not rest or "," in rest:
+            continue
+        forms.add(name)
+        # WL writes the same stop with a hyphen and with a space: the
+        # directory has "Küniglberg, ORF-Zentrum", the 8A notices of
+        # 16.-24.11.2026 "Küniglberg, ORF Zentrum", which read "ORF Centre"
+        # in English (KI-Wächter #2218, #2223).
+        spaced = _HYPHEN_IN_NAME_RE.sub(" ", rest)
+        if spaced != rest:
+            forms.add(f"{place}, {spaced}")
+        words = rest.split(" ")
+        for start in range(1, len(words)):
+            tail = " ".join(words[start:])
+            if len(tail) >= 6 and tail[0].isupper():
+                forms.add(f"{place}, {tail}")
+    return forms
