@@ -1,32 +1,16 @@
 {
  "version": 1,
  "description": "Feed-Wächter (scripts/feed_watch.py): the rules the last Update run broke, with the state the next run needs. A finding is a note; the feed is never changed. See docs/reference/feed_watch.md.",
- "updated": "2026-12-03T12:30:53.033339+00:00",
- "built": "2026-12-03T13:30:42+01:00",
+ "updated": "2026-12-03T13:01:10.586253+00:00",
+ "built": "2026-12-03T14:01:05+01:00",
  "findings": [],
  "rules": {},
  "previous_feed": {
-  "built": "2026-12-03T13:30:42+01:00",
+  "built": "2026-12-03T14:01:05+01:00",
   "items": [
-   {
-    "title": "12A: Falschparker",
-    "time_line": "Seit 13:28"
-   },
-   {
-    "title": "48A: Polizeieinsatz",
-    "time_line": "Seit 13:22"
-   },
-   {
-    "title": "6: Polizeieinsatz",
-    "time_line": "Seit 12:53"
-   },
    {
     "title": "60: Falschparker",
     "time_line": "Seit 12:41"
-   },
-   {
-    "title": "9A: Falschparker",
-    "time_line": "Seit 12:09"
    },
    {
     "title": "O: Verkehrsüberlastung",
@@ -47,51 +31,27 @@
    {
     "title": "48A: Klinik Penzing",
     "time_line": "Bis 17.12."
+   },
+   {
+    "title": "52A/43B/52B: Ulmenstraße",
+    "time_line": "Seit 23.11."
+   },
+   {
+    "title": "5A/N31: Obere Augartenstraße",
+    "time_line": "Bis 11.12."
+   },
+   {
+    "title": "74A: Rabengasse",
+    "time_line": "Seit 16.11."
+   },
+   {
+    "title": "98A: Arztgasse",
+    "time_line": "Seit 16.11."
    }
   ]
  },
  "seit_zu_frueh": [],
  "samples": [
-  {
-   "t": "2026-11-26T12:31:05.589809+00:00",
-   "raw": {
-    "wl-stoerungen": 241,
-    "wl-hinweise": 80,
-    "oebb": 188,
-    "baustellen-linien": 46,
-    "baustellen-punkte": 13
-   },
-   "discarded": {
-    "wl": 19,
-    "oebb": 160,
-    "baustellen": 56
-   },
-   "cache": {
-    "baustellen": 1,
-    "oebb": 14,
-    "wl": 154
-   }
-  },
-  {
-   "t": "2026-11-26T13:01:07.798655+00:00",
-   "raw": {
-    "wl-stoerungen": 308,
-    "wl-hinweise": 80,
-    "oebb": 188,
-    "baustellen-linien": 46,
-    "baustellen-punkte": 13
-   },
-   "discarded": {
-    "wl": 20,
-    "oebb": 160,
-    "baustellen": 56
-   },
-   "cache": {
-    "baustellen": 1,
-    "oebb": 14,
-    "wl": 158
-   }
-  },
   {
    "t": "2026-11-26T13:30:59.493320+00:00",
    "raw": {
@@ -6851,17 +6811,39 @@
     "oebb": 8,
     "wl": 74
    }
+  },
+  {
+   "t": "2026-12-03T13:01:10.586253+00:00",
+   "raw": {
+    "wl-stoerungen": 37,
+    "wl-hinweise": 65,
+    "oebb": 114,
+    "baustellen-linien": 40,
+    "baustellen-punkte": 10
+   },
+   "discarded": {
+    "wl": 13,
+    "oebb": 100,
+    "baustellen": 47
+   },
+   "cache": {
+    "baustellen": 1,
+    "oebb": 8,
+    "wl": 70
+   }
   }
  ],
  "fetch": {
   "wl": {
-   "last_ok": "2026-12-03T12:30:53.033339+00:00"
+   "last_ok": "2026-12-03T13:01:10.586253+00:00"
   },
   "oebb": {
-   "last_ok": "2026-12-03T12:30:53.033339+00:00"
+   "last_ok": "2026-12-03T12:30:53.033339+00:00",
+   "last_exit": 1,
+   "failing_since": "2026-12-03T13:01:10.586253+00:00"
   },
   "baustellen": {
-   "last_ok": "2026-12-03T12:30:53.033339+00:00"
+   "last_ok": "2026-12-03T13:01:10.586253+00:00"
   }
  }
 }
