@@ -6,7 +6,7 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20260909-0007, I20260925-0011, I20261020-0029, I20261203-0004, I20261203-0005, I20261203-0007, I20261203-0007-F01"
+    "trafficInfoNameList": "I20261203-0004, I20261203-0005, I20261020-0029, I20261203-0007-F01, I20260909-0007, I20260925-0011"
    },
    {
     "id": 3,
@@ -262,55 +262,6 @@
      "start": "2026-12-03T06:03:00.000+0100"
     },
     "title": "U6: Stellwerksstörung"
-   },
-   {
-    "alertCause": "vehicle on the line",
-    "alertCauseId": 71,
-    "attributes": {
-     "relatedLineTypes": {
-      "70A": "ptBusCity"
-     }
-    },
-    "description": "Linie 70A: Fahrtbehinderung in beiden Richtungen. Voraussichtliche Dauer: 07:00 Uhr. Grund: Falschparker im Haltestellenbereich Kledering, Bhf. S.",
-    "descriptionHTML": "<p>Linie 70A:<br>Fahrtbehinderung in beiden Richtungen.</p><p>Voraussichtliche Dauer: 07:00 Uhr.</p><p>Grund: Falschparker im Haltestellenbereich Kledering, Bhf. S.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 70A:<br>Fahrtbehinderung in beiden Richtungen.</p><p>Voraussichtliche Dauer: 07:00 Uhr.</p><p>Grund: Falschparker im Haltestellenbereich Kledering, Bhf. S.</p>",
-       "descriptionPlain": "Linie 70A: Fahrtbehinderung in beiden Richtungen. Voraussichtliche Dauer: 07:00 Uhr. Grund: Falschparker im Haltestellenbereich Kledering, Bhf. S.",
-       "title": "70A: Falschparker"
-      }
-     }
-    ],
-    "name": "I20261203-0007",
-    "owner": "WL",
-    "parentName": "I20261203-0007",
-    "priority": "1",
-    "reasonId": 25,
-    "reasonName": "Falschparker",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "70A"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 470,
-      "lineName": "70A",
-      "vehicleType": "ptBusCity"
-     }
-    ],
-    "relatedStops": [
-     3391
-    ],
-    "status": "resolved",
-    "time": {
-     "created": "2026-12-03T06:24:00.000+0100",
-     "end": "2026-12-03T06:29:00.000+0100",
-     "lastUpdate": "2026-12-03T06:29:00.000+0100",
-     "resume": "2026-12-03T06:29:00.000+0100",
-     "start": "2026-12-03T06:22:00.000+0100"
-    },
-    "title": "70A: Falschparker"
    },
    {
     "alertCause": "vehicle on the line",
