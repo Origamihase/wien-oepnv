@@ -530,6 +530,34 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
+    "title": "5/12: Gegenstände im Gleis",
+    "description": "Linie 5: Umleitung in Richtung Praterstern S U zwischen Alserbachstraße und Franz-Josefs-Bahnhof S über Nußdorfer Straße U - Liechtenwerder Platz. Linie 12: Umleitung in Richtung Hillerstraße zwischen Alserbachstraße und Franz-Josefs-Bahnhof S über Liechtenwerder Platz. Voraussichtliche Dauer: 17:40 Uhr. Grund: Gegenstände im Gleis im Bereich Alserbachstraße.",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "09d60d3f045f1e5d0dc0b8e961effe3c397fb2294b088ddfa1ba57b892372b71",
+    "pubDate": "2026-12-03T17:12:00+01:00",
+    "starts_at": "2026-12-03T17:12:00+01:00",
+    "ends_at": null,
+    "_identity": "wl|störung|L=12,5|D=2026-12-03|TK=5 12 gegenstände im gleis",
+    "_wl_ids": [
+      "I20261203-0054"
+    ],
+    "_incident_start": "2026-12-03T17:12:00+01:00"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
+    "title": "12: Gleisschaden Betrieb über Li. 37+D",
+    "description": "Gleisschaden\nBetrieb über Li. 37+D",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "9bf1cec4efd131b0d35973572b1fa2d472db973ee33e1fe3457c9a9bba17794a",
+    "pubDate": "2026-12-03T17:07:53+01:00",
+    "starts_at": "2026-12-03T17:07:53+01:00",
+    "ends_at": "2026-12-03T18:07:00+01:00",
+    "_identity": "wl|störung|L=12|D=2026-12-03|TK=gleisschaden betrieb über li 37 d"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
     "title": "16A: Verkehrsüberlastung",
     "description": "Linie 16A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsüberlastung.",
     "link": "https://www.wienerlinien.at/betriebsinfo",
@@ -794,6 +822,22 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
+    "title": "35A: Verkehrsüberlastung",
+    "description": "Linie 35A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsüberlastung.",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "311a3d1d21d0e028a008e02b40ec15cfb9a9f4383510c50597e114937b639358",
+    "pubDate": "2026-12-03T17:00:00+01:00",
+    "starts_at": "2026-12-03T17:00:00+01:00",
+    "ends_at": null,
+    "_identity": "wl|störung|L=35A|D=2026-12-03|TK=35a verkehrsüberlastung",
+    "_wl_ids": [
+      "I20261203-0052"
+    ],
+    "_incident_start": "2026-12-03T17:00:00+01:00"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
     "title": "37A: Busse halten Pasettistraße vor Hellwagstraße (bei Linie 5A)",
     "description": "Bauarbeiten\nBusse halten Pasettistraße vor Hellwagstraße (bei Linie 5A)",
     "link": "https://www.wienerlinien.at/betriebsinfo",
@@ -822,12 +866,24 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
-    "title": "43: Polizeieinsatz Betrieb ab Brünnlbadgasse",
+    "title": "40A: Gleisschaden Busse halten auf der Hauptfahrbahn",
+    "description": "Gleisschaden\nBusse halten auf der Hauptfahrbahn",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "8af61b10a23787421af4fafd3dc5a7ffe2a28e421bd9f5a2e2d93e9db6319e13",
+    "pubDate": "2026-12-03T17:10:23+01:00",
+    "starts_at": "2026-12-03T17:10:23+01:00",
+    "ends_at": "2026-12-03T18:09:00+01:00",
+    "_identity": "wl|störung|L=40A|D=2026-12-03|TK=gleisschaden busse halten auf der hauptfahrbahn"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
+    "title": "43: Polizeieinsatz",
     "description": "Linie 43: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
     "link": "https://www.wienerlinien.at/betriebsinfo",
     "guid": "988c80ab109007f5051aff806aa861e0141853ffcc393ab7f2657dc9a31b4cd0",
     "pubDate": "2026-12-03T15:57:00+01:00",
-    "starts_at": "2026-12-03T16:01:45+01:00",
+    "starts_at": "2026-12-03T15:57:00+01:00",
     "ends_at": null,
     "_identity": "wl|störung|L=43|D=2026-12-03|TK=polizeieinsatz",
     "_wl_ids": [
@@ -862,6 +918,18 @@
     "starts_at": "2026-12-03T04:45:08+01:00",
     "ends_at": "2026-12-03T23:59:59+01:00",
     "_identity": "wl|störung|L=5B|D=2026-12-03|TK=busse halten pappenheimgasse 24 28"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
+    "title": "5: Gleisschaden Betrieb über Li. 37+D",
+    "description": "Gleisschaden\nBetrieb über Li. 37+D",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "16754a0c8122877d6ba201d0f3d97e9f780c3e38128d2b74c888731ddb9ecbc8",
+    "pubDate": "2026-12-03T17:06:53+01:00",
+    "starts_at": "2026-12-03T17:06:53+01:00",
+    "ends_at": "2026-12-03T18:05:00+01:00",
+    "_identity": "wl|störung|L=5|D=2026-12-03|TK=gleisschaden betrieb über li 37 d"
   },
   {
     "source": "Wiener Linien",
@@ -966,12 +1034,12 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
-    "title": "9: Polizeieinsatz Züge halten Rosensteingasse 61",
+    "title": "9: Polizeieinsatz",
     "description": "Linie 9: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
     "link": "https://www.wienerlinien.at/betriebsinfo",
     "guid": "d0e4afae8a76682f9151e0252680d546a58090bd24478041f5804ac6fa3ff1de",
     "pubDate": "2026-12-03T15:57:00+01:00",
-    "starts_at": "2026-12-03T16:21:47+01:00",
+    "starts_at": "2026-12-03T15:57:00+01:00",
     "ends_at": null,
     "_identity": "wl|störung|L=9|D=2026-12-03|TK=polizeieinsatz",
     "_wl_ids": [
