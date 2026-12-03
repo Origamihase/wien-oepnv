@@ -530,6 +530,22 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
+    "title": "13A: Feuerwehreinsatz Betrieb ab Johann-Strauß-Gasse",
+    "description": "Linie 13A: Umleitung in Richtung Alser Straße, Skodagasse zwischen Karl-Popper-Straße und Johann-Strauß-Gasse über Wiedner Gürtel und Wiedner Hauptstraße. Voraussichtliche Dauer: 09:00 Uhr. Grund: Feuerwehreinsatz im Bereich Schönburgstraße.",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "11c860f3f02e4dd83a6557e082cdea5c1a1bc33e5b21562974041148aead9260",
+    "pubDate": "2026-12-03T08:11:00+01:00",
+    "starts_at": "2026-12-03T08:14:58+01:00",
+    "ends_at": null,
+    "_identity": "wl|störung|L=13A|D=2026-12-03|TK=feuerwehreinsatz",
+    "_wl_ids": [
+      "I20261203-0010"
+    ],
+    "_incident_start": "2026-12-03T08:11:00+01:00"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
     "title": "18: Haltestelle Stadionbrücke im Rahmen des Straßenbahn-Neubaus der Linie 18 aufgelassen. Bitte auf nahegelegene Haltestellen ausweichen.",
     "description": "Haltestelle Stadionbrücke im Rahmen des Straßenbahn-Neubaus der Linie 18 aufgelassen. Bitte auf nahegelegene Haltestellen ausweichen.",
     "link": "https://www.wienerlinien.at/betriebsinfo",
@@ -806,6 +822,22 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
+    "title": "O: Verkehrsüberlastung",
+    "description": "Linie O: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsüberlastung.",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "0598d063fd5b5e1216fb2c04c3f4777b73e557c51bce93a5dddd1dcd0043f73d",
+    "pubDate": "2026-12-03T08:10:00+01:00",
+    "starts_at": "2026-12-03T08:10:00+01:00",
+    "ends_at": null,
+    "_identity": "wl|störung|L=O|D=2026-12-03|TK=o verkehrsüberlastung",
+    "_wl_ids": [
+      "I20261203-0009"
+    ],
+    "_incident_start": "2026-12-03T08:10:00+01:00"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
     "title": "U2: Schadhaftes Fahrzeug",
     "description": "Linie U2: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
     "link": "https://www.wienerlinien.at/betriebsinfo",
@@ -823,7 +855,7 @@
     "source": "Wiener Linien",
     "category": "Störung",
     "title": "U4: Schadhaftes Fahrzeug",
-    "description": "Die Linie U4 fährt derzeit in der Station Längenfeldgasse in beiden Richtungen über Gleis 2 und fährt daher unregelmäßig. Voraussichtliche Dauer: 08:30 Uhr. Grund: Schadhaftes Fahrzeug.",
+    "description": "Linie U4: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
     "link": "https://www.wienerlinien.at/betriebsinfo",
     "guid": "5cd408f9640b7dfe2cf96f4adf196c7bf0b0ab497bc00d676505750e30ef6bf4",
     "pubDate": "2026-12-03T07:56:00+01:00",
@@ -838,18 +870,18 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
-    "title": "U6: Stellwerksstörung",
-    "description": "Linie U6: Unregelmäßige Intervalle in beiden Richtungen. Grund: Stellwerksstörung.",
+    "title": "U6: Rettungseinsatz",
+    "description": "Linie U6: Fahrtbehinderung in Richtung Floridsdorf. Voraussichtliche Dauer: 08:40 Uhr. Grund: Rettungseinsatz im Haltestellenbereich Gumpendorfer Straße.",
     "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "5eb36c0bee0e695acde6580e57fa99f70cfb4fbfe2db6be7992e23073a052651",
-    "pubDate": "2026-12-03T06:03:00+01:00",
-    "starts_at": "2026-12-03T06:03:00+01:00",
+    "guid": "ba296464d8cb0a7de2d8309c1a5dc8baec7b8773af9e356f95f0836432e33306",
+    "pubDate": "2026-12-03T08:27:00+01:00",
+    "starts_at": "2026-12-03T08:27:00+01:00",
     "ends_at": null,
-    "_identity": "wl|störung|L=U6|D=2026-12-03|TK=u6 stellwerksstörung",
+    "_identity": "wl|störung|L=U6|D=2026-12-03|TK=rettungseinsatz",
     "_wl_ids": [
-      "I20261203-0005"
+      "I20261203-0011"
     ],
-    "_incident_start": "2026-12-03T06:03:00+01:00"
+    "_incident_start": "2026-12-03T08:27:00+01:00"
   },
   {
     "source": "Wiener Linien",
