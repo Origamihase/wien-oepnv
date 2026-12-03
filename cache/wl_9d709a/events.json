@@ -531,7 +531,7 @@
     "source": "Wiener Linien",
     "category": "Störung",
     "title": "5/12: Gegenstände im Gleis",
-    "description": "Linie 5: Umleitung in Richtung Praterstern S U zwischen Alserbachstraße und Franz-Josefs-Bahnhof S über Nußdorfer Straße U - Liechtenwerder Platz. Linie 12: Umleitung in Richtung Hillerstraße zwischen Alserbachstraße und Franz-Josefs-Bahnhof S über Liechtenwerder Platz. Voraussichtliche Dauer: 17:40 Uhr. Grund: Gegenstände im Gleis im Bereich Alserbachstraße.",
+    "description": "Linie 5: Umleitung in Richtung Praterstern S U zwischen Alserbachstraße und Franz-Josefs-Bahnhof S über Nußdorfer Straße U - Liechtenwerder Platz. Linie 12: Umleitung in Richtung Hillerstraße zwischen Alserbachstraße und Franz-Josefs-Bahnhof S über Liechtenwerder Platz. Voraussichtliche Dauer: 18:20 Uhr. Grund: Gegenstände im Gleis im Bereich Alserbachstraße.",
     "link": "https://www.wienerlinien.at/betriebsinfo",
     "guid": "09d60d3f045f1e5d0dc0b8e961effe3c397fb2294b088ddfa1ba57b892372b71",
     "pubDate": "2026-12-03T17:12:00+01:00",
@@ -1078,6 +1078,22 @@
       "I20261203-0031"
     ],
     "_incident_start": "2026-12-03T13:30:00+01:00"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
+    "title": "U4: Schadhaftes Fahrzeug",
+    "description": "Linie U4: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "5cd408f9640b7dfe2cf96f4adf196c7bf0b0ab497bc00d676505750e30ef6bf4",
+    "pubDate": "2026-12-03T17:31:00+01:00",
+    "starts_at": "2026-12-03T17:31:00+01:00",
+    "ends_at": null,
+    "_identity": "wl|störung|L=U4|D=2026-12-03|TK=u4 schadhaftes fahrzeug",
+    "_wl_ids": [
+      "I20261203-0055"
+    ],
+    "_incident_start": "2026-12-03T17:31:00+01:00"
   },
   {
     "source": "Wiener Linien",
