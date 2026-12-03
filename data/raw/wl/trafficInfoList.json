@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261203-0011-F01-F01, I20261203-0015-F01, I20261203-0014, I20261203-0004, I20261203-0009, I20261203-0013-F01, I20261020-0029, I20260909-0007, I20260925-0011"
+    "trafficInfoNameList": "I20261203-0011-F01-F01, I20261203-0015-F01, I20261203-0004, I20261203-0009, I20261203-0016-F01, I20261203-0016-F02, I20261020-0029, I20260909-0007, I20260925-0011"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R401-101, R318-437, R293-474, R1883-101, R1884-101, R1875-101, R2345-127, R2380-626, R2379-626, R2373-126, R2373-127, R2373-125, R2372-125, R2371-125, R2370-125, R2359-125, R2558-125, R1881-101, R1882-101, R1876-101, R1880-101, R2378-626, R2343-125, R2343-626, R3886-480, R1974-466, R1199-205, R2375-126, R2374-126, R3068-126, R3005-126, R3113-126, R3197-126, R3196-126, R3193-126, R3192-126, R3191-126, R5728-126, R1315-141, R1316-141, R1282-410, R2989-410, R2964-410, R2981-410, R2986-410, R2987-410, R2988-410, R2227-0, R2210-0, R2209-0, R2208-0, R2207-0, R2206-0, R2205-0, R2201-0, R2192-0, R2226-0, R2222-0, R2221-0, R2220-0, R2219-0, R2218-0, R2217-0, R2216-0, R2213-0, R2212-0, R2200-0, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R401-101, R318-437, R293-474, R1880-101, R1881-101, R1882-101, R1883-101, R1884-101, R1875-101, R1876-101, R2378-626, R2343-125, R2343-626, R2359-125, R2370-125, R2371-125, R2372-125, R2373-125, R2373-127, R2373-126, R2380-626, R2379-626, R2345-127, R2558-125, R3886-480, R1974-466, R1199-205, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -316,104 +316,6 @@
     "alertCauseId": 53,
     "attributes": {
      "relatedLineTypes": {
-      "41": "ptTram"
-     }
-    },
-    "description": "Linie 41: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 41: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 41: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 41: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "41: Schadhafter PKW"
-      }
-     }
-    ],
-    "location": "Gersthofer Straße",
-    "name": "I20261203-0013-F01",
-    "owner": "WL",
-    "parentName": "I20261203-0013",
-    "priority": "1",
-    "reasonId": 18,
-    "reasonName": "Schadhafter PKW",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "41"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 141,
-      "lineName": "41",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-03T08:59:00.000+0100",
-     "lastUpdate": "2026-12-03T08:59:00.000+0100",
-     "resume": "2026-12-03T08:59:00.000+0100",
-     "start": "2026-12-03T08:39:00.000+0100"
-    },
-    "title": "41: Schadhafter PKW"
-   },
-   {
-    "alertCause": "accident",
-    "alertCauseId": 77,
-    "attributes": {
-     "relatedLineTypes": {
-      "30": "ptTram",
-      "31": "ptTram"
-     }
-    },
-    "description": "Linie 30: Betrieb nur zwischen Floridsdorf S U und Floridsdorfer Markt. Linie 31: Betrieb nur zwischen Schottenring U und Floridsdorfer Markt. Ersatz: Linien 30A, 32A sowie die S-Bahn. Voraussichtliche Dauer: 10:00 Uhr. Grund: Verkehrsunfall im Bereich Brünner Straße.",
-    "descriptionHTML": "<p>Linie 30:<br>Betrieb nur zwischen Floridsdorf S U und Floridsdorfer Markt.<br>Linie 31:<br>Betrieb nur zwischen Schottenring U und Floridsdorfer Markt.</p><p>Ersatz: Linien 30A, 32A sowie die S-Bahn.</p><p>Voraussichtliche Dauer: 10:00 Uhr.</p><p>Grund: Verkehrsunfall im Bereich Brünner Straße.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 30:<br>Betrieb nur zwischen Floridsdorf S U und Floridsdorfer Markt.<br>Linie 31:<br>Betrieb nur zwischen Schottenring U und Floridsdorfer Markt.</p><p>Ersatz: Linien 30A, 32A sowie die S-Bahn.</p><p>Voraussichtliche Dauer: 10:00 Uhr.</p><p>Grund: Verkehrsunfall im Bereich Brünner Straße.</p>",
-       "descriptionPlain": "Linie 30: Betrieb nur zwischen Floridsdorf S U und Floridsdorfer Markt. Linie 31: Betrieb nur zwischen Schottenring U und Floridsdorfer Markt. Ersatz: Linien 30A, 32A sowie die S-Bahn. Voraussichtliche Dauer: 10:00 Uhr. Grund: Verkehrsunfall im Bereich Brünner Straße.",
-       "title": "30, 31: Verkehrsunfall"
-      }
-     }
-    ],
-    "location": "Brünner Straße",
-    "name": "I20261203-0014",
-    "owner": "WL",
-    "parentName": "I20261203-0014",
-    "priority": "1",
-    "reasonId": 12,
-    "reasonName": "Verkehrsunfall",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "30",
-     "31"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 130,
-      "lineName": "30",
-      "vehicleType": "ptTram"
-     },
-     {
-      "lineId": 131,
-      "lineName": "31",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-03T08:54:00.000+0100",
-     "lastUpdate": "2026-12-03T08:54:00.000+0100",
-     "start": "2026-12-03T08:48:00.000+0100"
-    },
-    "title": "30, 31: Verkehrsunfall"
-   },
-   {
-    "alertCause": "defective vehicle",
-    "alertCauseId": 53,
-    "attributes": {
-     "relatedLineTypes": {
       "U4": "ptMetro"
      }
     },
@@ -458,6 +360,98 @@
     "title": "U4: Schadhaftes Fahrzeug"
    },
    {
+    "alertCause": "accident",
+    "alertCauseId": 77,
+    "attributes": {
+     "relatedLineTypes": {
+      "30": "ptTram"
+     }
+    },
+    "description": "Linie 30: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 30: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 30: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 30: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "30: Verkehrsunfall"
+      }
+     }
+    ],
+    "location": "Brünner Straße",
+    "name": "I20261203-0016-F01",
+    "owner": "WL",
+    "parentName": "I20261203-0016",
+    "priority": "1",
+    "reasonId": 12,
+    "reasonName": "Verkehrsunfall",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "30"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 130,
+      "lineName": "30",
+      "vehicleType": "ptTram"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-03T09:50:00.000+0100",
+     "lastUpdate": "2026-12-03T09:50:00.000+0100",
+     "resume": "2026-12-03T09:50:00.000+0100",
+     "start": "2026-12-03T09:49:00.000+0100"
+    },
+    "title": "30: Verkehrsunfall"
+   },
+   {
+    "alertCause": "accident",
+    "alertCauseId": 77,
+    "attributes": {
+     "relatedLineTypes": {
+      "31": "ptTram"
+     }
+    },
+    "description": "Linie 31: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 31: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 31: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 31: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "31: Verkehrsunfall"
+      }
+     }
+    ],
+    "location": "Brünner Straße",
+    "name": "I20261203-0016-F02",
+    "owner": "WL",
+    "parentName": "I20261203-0016",
+    "priority": "1",
+    "reasonId": 12,
+    "reasonName": "Verkehrsunfall",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "31"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 131,
+      "lineName": "31",
+      "vehicleType": "ptTram"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-03T09:50:00.000+0100",
+     "lastUpdate": "2026-12-03T09:50:00.000+0100",
+     "resume": "2026-12-03T09:50:00.000+0100",
+     "start": "2026-12-03T09:49:00.000+0100"
+    },
+    "title": "31: Verkehrsunfall"
+   },
+   {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
     "description": "Bauarbeiten\nBusse halten Pappenheimgasse 24-28",
@@ -479,75 +473,6 @@
      "start": "2026-12-03T04:45:08.000+0100"
     },
     "title": "Bauarbeiten\nBusse halten Pappenheimgasse 24-28"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nSchadhafter Pkw",
-    "name": "R1282-410",
-    "owner": "WL",
-    "parentName": "R1282-410",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "10A"
-    ],
-    "relatedStops": [
-     1282
-    ],
-    "time": {
-     "end": "2026-12-03T09:49:00.000+0100",
-     "start": "2026-12-03T08:49:34.000+0100"
-    },
-    "title": "Fahrtbehinderung\nSchadhafter Pkw"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nSchadhafter Pkw",
-    "name": "R1315-141",
-    "owner": "WL",
-    "parentName": "R1315-141",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "41"
-    ],
-    "relatedStops": [
-     1315
-    ],
-    "time": {
-     "end": "2026-12-03T09:40:00.000+0100",
-     "start": "2026-12-03T08:44:33.000+0100"
-    },
-    "title": "Fahrtbehinderung\nSchadhafter Pkw"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nSchadhafter Pkw",
-    "name": "R1316-141",
-    "owner": "WL",
-    "parentName": "R1316-141",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "41"
-    ],
-    "relatedStops": [
-     1316
-    ],
-    "time": {
-     "end": "2026-12-03T09:40:00.000+0100",
-     "start": "2026-12-03T08:44:33.000+0100"
-    },
-    "title": "Fahrtbehinderung\nSchadhafter Pkw"
    },
    {
     "alertCause": "undefined alert cause",
@@ -732,406 +657,6 @@
      "start": "2026-12-03T04:40:09.000+0100"
     },
     "title": "Bauarbeiten\nBusse halten Salvatorianerplatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nVerkehrsunfall\n\n",
-    "name": "R2192-0",
-    "owner": "WL",
-    "parentName": "R2192-0",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedStops": [
-     2192
-    ],
-    "time": {
-     "end": "2026-12-03T09:50:00.000+0100",
-     "start": "2026-12-03T08:51:05.000+0100"
-    },
-    "title": "Fahrtbehinderung\nVerkehrsunfall\n\n"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Verkehrsunfall\nBetrieb ab Floridsdorfer Markt\n\n",
-    "name": "R2200-0",
-    "owner": "WL",
-    "parentName": "R2200-0",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedStops": [
-     2200
-    ],
-    "time": {
-     "end": "2026-12-03T09:51:00.000+0100",
-     "start": "2026-12-03T08:52:05.000+0100"
-    },
-    "title": "Verkehrsunfall\nBetrieb ab Floridsdorfer Markt\n\n"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nVerkehrsunfall\n\n",
-    "name": "R2201-0",
-    "owner": "WL",
-    "parentName": "R2201-0",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedStops": [
-     2201
-    ],
-    "time": {
-     "end": "2026-12-03T09:50:00.000+0100",
-     "start": "2026-12-03T08:51:05.000+0100"
-    },
-    "title": "Fahrtbehinderung\nVerkehrsunfall\n\n"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nVerkehrsunfall\n\n",
-    "name": "R2205-0",
-    "owner": "WL",
-    "parentName": "R2205-0",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedStops": [
-     2205
-    ],
-    "time": {
-     "end": "2026-12-03T09:50:00.000+0100",
-     "start": "2026-12-03T08:51:05.000+0100"
-    },
-    "title": "Fahrtbehinderung\nVerkehrsunfall\n\n"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nVerkehrsunfall\n\n",
-    "name": "R2206-0",
-    "owner": "WL",
-    "parentName": "R2206-0",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedStops": [
-     2206
-    ],
-    "time": {
-     "end": "2026-12-03T09:50:00.000+0100",
-     "start": "2026-12-03T08:51:05.000+0100"
-    },
-    "title": "Fahrtbehinderung\nVerkehrsunfall\n\n"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nVerkehrsunfall\n\n",
-    "name": "R2207-0",
-    "owner": "WL",
-    "parentName": "R2207-0",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedStops": [
-     2207
-    ],
-    "time": {
-     "end": "2026-12-03T09:50:00.000+0100",
-     "start": "2026-12-03T08:51:05.000+0100"
-    },
-    "title": "Fahrtbehinderung\nVerkehrsunfall\n\n"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nVerkehrsunfall\n\n",
-    "name": "R2208-0",
-    "owner": "WL",
-    "parentName": "R2208-0",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedStops": [
-     2208
-    ],
-    "time": {
-     "end": "2026-12-03T09:50:00.000+0100",
-     "start": "2026-12-03T08:51:05.000+0100"
-    },
-    "title": "Fahrtbehinderung\nVerkehrsunfall\n\n"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nVerkehrsunfall\n\n",
-    "name": "R2209-0",
-    "owner": "WL",
-    "parentName": "R2209-0",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedStops": [
-     2209
-    ],
-    "time": {
-     "end": "2026-12-03T09:50:00.000+0100",
-     "start": "2026-12-03T08:51:05.000+0100"
-    },
-    "title": "Fahrtbehinderung\nVerkehrsunfall\n\n"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nVerkehrsunfall\n\n",
-    "name": "R2210-0",
-    "owner": "WL",
-    "parentName": "R2210-0",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedStops": [
-     2210
-    ],
-    "time": {
-     "end": "2026-12-03T09:50:00.000+0100",
-     "start": "2026-12-03T08:51:05.000+0100"
-    },
-    "title": "Fahrtbehinderung\nVerkehrsunfall\n\n"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Verkehrsunfall\nBetrieb ab Floridsdorfer Markt\n\n",
-    "name": "R2212-0",
-    "owner": "WL",
-    "parentName": "R2212-0",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedStops": [
-     2212
-    ],
-    "time": {
-     "end": "2026-12-03T09:51:00.000+0100",
-     "start": "2026-12-03T08:52:05.000+0100"
-    },
-    "title": "Verkehrsunfall\nBetrieb ab Floridsdorfer Markt\n\n"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Verkehrsunfall\nBetrieb ab Floridsdorfer Markt\n\n",
-    "name": "R2213-0",
-    "owner": "WL",
-    "parentName": "R2213-0",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedStops": [
-     2213
-    ],
-    "time": {
-     "end": "2026-12-03T09:51:00.000+0100",
-     "start": "2026-12-03T08:52:05.000+0100"
-    },
-    "title": "Verkehrsunfall\nBetrieb ab Floridsdorfer Markt\n\n"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Verkehrsunfall\nBetrieb ab Floridsdorfer Markt\n\n",
-    "name": "R2216-0",
-    "owner": "WL",
-    "parentName": "R2216-0",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedStops": [
-     2216
-    ],
-    "time": {
-     "end": "2026-12-03T09:51:00.000+0100",
-     "start": "2026-12-03T08:52:05.000+0100"
-    },
-    "title": "Verkehrsunfall\nBetrieb ab Floridsdorfer Markt\n\n"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Verkehrsunfall\nBetrieb ab Floridsdorfer Markt\n\n",
-    "name": "R2217-0",
-    "owner": "WL",
-    "parentName": "R2217-0",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedStops": [
-     2217
-    ],
-    "time": {
-     "end": "2026-12-03T09:51:00.000+0100",
-     "start": "2026-12-03T08:52:05.000+0100"
-    },
-    "title": "Verkehrsunfall\nBetrieb ab Floridsdorfer Markt\n\n"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Verkehrsunfall\nBetrieb ab Floridsdorfer Markt\n\n",
-    "name": "R2218-0",
-    "owner": "WL",
-    "parentName": "R2218-0",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedStops": [
-     2218
-    ],
-    "time": {
-     "end": "2026-12-03T09:51:00.000+0100",
-     "start": "2026-12-03T08:52:05.000+0100"
-    },
-    "title": "Verkehrsunfall\nBetrieb ab Floridsdorfer Markt\n\n"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Verkehrsunfall\nBetrieb ab Floridsdorfer Markt\n\n",
-    "name": "R2219-0",
-    "owner": "WL",
-    "parentName": "R2219-0",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedStops": [
-     2219
-    ],
-    "time": {
-     "end": "2026-12-03T09:51:00.000+0100",
-     "start": "2026-12-03T08:52:05.000+0100"
-    },
-    "title": "Verkehrsunfall\nBetrieb ab Floridsdorfer Markt\n\n"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Verkehrsunfall\nBetrieb ab Floridsdorfer Markt\n\n",
-    "name": "R2220-0",
-    "owner": "WL",
-    "parentName": "R2220-0",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedStops": [
-     2220
-    ],
-    "time": {
-     "end": "2026-12-03T09:51:00.000+0100",
-     "start": "2026-12-03T08:52:05.000+0100"
-    },
-    "title": "Verkehrsunfall\nBetrieb ab Floridsdorfer Markt\n\n"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Verkehrsunfall\nBetrieb ab Floridsdorfer Markt\n\n",
-    "name": "R2221-0",
-    "owner": "WL",
-    "parentName": "R2221-0",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedStops": [
-     2221
-    ],
-    "time": {
-     "end": "2026-12-03T09:51:00.000+0100",
-     "start": "2026-12-03T08:52:05.000+0100"
-    },
-    "title": "Verkehrsunfall\nBetrieb ab Floridsdorfer Markt\n\n"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Verkehrsunfall\nZüge halten Peitlgasse 8 \n\n",
-    "name": "R2222-0",
-    "owner": "WL",
-    "parentName": "R2222-0",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedStops": [
-     2222
-    ],
-    "time": {
-     "end": "2026-12-03T09:51:00.000+0100",
-     "start": "2026-12-03T08:52:05.000+0100"
-    },
-    "title": "Verkehrsunfall\nZüge halten Peitlgasse 8 \n\n"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Verkehrsunfall\nBetrieb ab Floridsdorfer Markt\n\n",
-    "name": "R2226-0",
-    "owner": "WL",
-    "parentName": "R2226-0",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedStops": [
-     2226
-    ],
-    "time": {
-     "end": "2026-12-03T09:51:00.000+0100",
-     "start": "2026-12-03T08:52:05.000+0100"
-    },
-    "title": "Verkehrsunfall\nBetrieb ab Floridsdorfer Markt\n\n"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nVerkehrsunfall\n\n",
-    "name": "R2227-0",
-    "owner": "WL",
-    "parentName": "R2227-0",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedStops": [
-     2227
-    ],
-    "time": {
-     "end": "2026-12-03T09:50:00.000+0100",
-     "start": "2026-12-03T08:51:05.000+0100"
-    },
-    "title": "Fahrtbehinderung\nVerkehrsunfall\n\n"
    },
    {
     "alertCause": "undefined alert cause",
@@ -1366,52 +891,6 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nVerkehrsunfall",
-    "name": "R2374-126",
-    "owner": "WL",
-    "parentName": "R2374-126",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "26"
-    ],
-    "relatedStops": [
-     2374
-    ],
-    "time": {
-     "end": "2026-12-03T09:34:00.000+0100",
-     "start": "2026-12-03T08:35:01.000+0100"
-    },
-    "title": "Fahrtbehinderung\nVerkehrsunfall"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nVerkehrsunfall",
-    "name": "R2375-126",
-    "owner": "WL",
-    "parentName": "R2375-126",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "26"
-    ],
-    "relatedStops": [
-     2375
-    ],
-    "time": {
-     "end": "2026-12-03T09:34:00.000+0100",
-     "start": "2026-12-03T08:35:01.000+0100"
-    },
-    "title": "Fahrtbehinderung\nVerkehrsunfall"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
     "description": "Busse halten\nSatzingerweg 41",
     "name": "R2378-626",
     "owner": "WL",
@@ -1527,213 +1006,6 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nSchadhafter Pkw",
-    "name": "R2964-410",
-    "owner": "WL",
-    "parentName": "R2964-410",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "10A"
-    ],
-    "relatedStops": [
-     2964
-    ],
-    "time": {
-     "end": "2026-12-03T09:49:00.000+0100",
-     "start": "2026-12-03T08:49:35.000+0100"
-    },
-    "title": "Fahrtbehinderung\nSchadhafter Pkw"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nSchadhafter Pkw",
-    "name": "R2981-410",
-    "owner": "WL",
-    "parentName": "R2981-410",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "10A"
-    ],
-    "relatedStops": [
-     2981
-    ],
-    "time": {
-     "end": "2026-12-03T09:49:00.000+0100",
-     "start": "2026-12-03T08:49:35.000+0100"
-    },
-    "title": "Fahrtbehinderung\nSchadhafter Pkw"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nSchadhafter Pkw",
-    "name": "R2986-410",
-    "owner": "WL",
-    "parentName": "R2986-410",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "10A"
-    ],
-    "relatedStops": [
-     2986
-    ],
-    "time": {
-     "end": "2026-12-03T09:49:00.000+0100",
-     "start": "2026-12-03T08:49:35.000+0100"
-    },
-    "title": "Fahrtbehinderung\nSchadhafter Pkw"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nSchadhafter Pkw",
-    "name": "R2987-410",
-    "owner": "WL",
-    "parentName": "R2987-410",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "10A"
-    ],
-    "relatedStops": [
-     2987
-    ],
-    "time": {
-     "end": "2026-12-03T09:49:00.000+0100",
-     "start": "2026-12-03T08:49:35.000+0100"
-    },
-    "title": "Fahrtbehinderung\nSchadhafter Pkw"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nSchadhafter Pkw",
-    "name": "R2988-410",
-    "owner": "WL",
-    "parentName": "R2988-410",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "10A"
-    ],
-    "relatedStops": [
-     2988
-    ],
-    "time": {
-     "end": "2026-12-03T09:49:00.000+0100",
-     "start": "2026-12-03T08:49:35.000+0100"
-    },
-    "title": "Fahrtbehinderung\nSchadhafter Pkw"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nSchadhafter Pkw",
-    "name": "R2989-410",
-    "owner": "WL",
-    "parentName": "R2989-410",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "10A"
-    ],
-    "relatedStops": [
-     2989
-    ],
-    "time": {
-     "end": "2026-12-03T09:49:00.000+0100",
-     "start": "2026-12-03T08:49:35.000+0100"
-    },
-    "title": "Fahrtbehinderung\nSchadhafter Pkw"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nVerkehrsunfall",
-    "name": "R3005-126",
-    "owner": "WL",
-    "parentName": "R3005-126",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "26"
-    ],
-    "relatedStops": [
-     3005
-    ],
-    "time": {
-     "end": "2026-12-03T09:34:00.000+0100",
-     "start": "2026-12-03T08:35:02.000+0100"
-    },
-    "title": "Fahrtbehinderung\nVerkehrsunfall"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nVerkehrsunfall",
-    "name": "R3068-126",
-    "owner": "WL",
-    "parentName": "R3068-126",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "26"
-    ],
-    "relatedStops": [
-     3068
-    ],
-    "time": {
-     "end": "2026-12-03T09:34:00.000+0100",
-     "start": "2026-12-03T08:35:02.000+0100"
-    },
-    "title": "Fahrtbehinderung\nVerkehrsunfall"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nVerkehrsunfall",
-    "name": "R3113-126",
-    "owner": "WL",
-    "parentName": "R3113-126",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "26"
-    ],
-    "relatedStops": [
-     3113
-    ],
-    "time": {
-     "end": "2026-12-03T09:34:00.000+0100",
-     "start": "2026-12-03T08:35:02.000+0100"
-    },
-    "title": "Fahrtbehinderung\nVerkehrsunfall"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
     "description": "Bauarbeiten\nBusse halten Pasettistraße vor Hellwagstraße (bei Linie 5A)",
     "name": "R318-437",
     "owner": "WL",
@@ -1753,121 +1025,6 @@
      "start": "2026-12-03T00:00:21.000+0100"
     },
     "title": "Bauarbeiten\nBusse halten Pasettistraße vor Hellwagstraße (bei Linie 5A)"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nVerkehrsunfall",
-    "name": "R3191-126",
-    "owner": "WL",
-    "parentName": "R3191-126",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "26"
-    ],
-    "relatedStops": [
-     3191
-    ],
-    "time": {
-     "end": "2026-12-03T09:34:00.000+0100",
-     "start": "2026-12-03T08:35:03.000+0100"
-    },
-    "title": "Fahrtbehinderung\nVerkehrsunfall"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nVerkehrsunfall",
-    "name": "R3192-126",
-    "owner": "WL",
-    "parentName": "R3192-126",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "26"
-    ],
-    "relatedStops": [
-     3192
-    ],
-    "time": {
-     "end": "2026-12-03T09:34:00.000+0100",
-     "start": "2026-12-03T08:35:03.000+0100"
-    },
-    "title": "Fahrtbehinderung\nVerkehrsunfall"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nVerkehrsunfall",
-    "name": "R3193-126",
-    "owner": "WL",
-    "parentName": "R3193-126",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "26"
-    ],
-    "relatedStops": [
-     3193
-    ],
-    "time": {
-     "end": "2026-12-03T09:34:00.000+0100",
-     "start": "2026-12-03T08:35:03.000+0100"
-    },
-    "title": "Fahrtbehinderung\nVerkehrsunfall"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nVerkehrsunfall",
-    "name": "R3196-126",
-    "owner": "WL",
-    "parentName": "R3196-126",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "26"
-    ],
-    "relatedStops": [
-     3196
-    ],
-    "time": {
-     "end": "2026-12-03T09:34:00.000+0100",
-     "start": "2026-12-03T08:35:03.000+0100"
-    },
-    "title": "Fahrtbehinderung\nVerkehrsunfall"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nVerkehrsunfall",
-    "name": "R3197-126",
-    "owner": "WL",
-    "parentName": "R3197-126",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "26"
-    ],
-    "relatedStops": [
-     3197
-    ],
-    "time": {
-     "end": "2026-12-03T09:34:00.000+0100",
-     "start": "2026-12-03T08:35:03.000+0100"
-    },
-    "title": "Fahrtbehinderung\nVerkehrsunfall"
    },
    {
     "alertCause": "undefined alert cause",
@@ -1914,29 +1071,6 @@
      "start": "2026-12-03T00:00:20.000+0100"
     },
     "title": "Gleisbauarbeiten\nUmleitung zum Reumannplatz >"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nVerkehrsunfall",
-    "name": "R5728-126",
-    "owner": "WL",
-    "parentName": "R5728-126",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "26"
-    ],
-    "relatedStops": [
-     5728
-    ],
-    "time": {
-     "end": "2026-12-03T09:34:00.000+0100",
-     "start": "2026-12-03T08:35:04.000+0100"
-    },
-    "title": "Fahrtbehinderung\nVerkehrsunfall"
    },
    {
     "alertCause": "undefined alert cause",
