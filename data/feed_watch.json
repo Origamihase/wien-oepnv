@@ -1,16 +1,16 @@
 {
  "version": 1,
  "description": "Feed-Wächter (scripts/feed_watch.py): the rules the last Update run broke, with the state the next run needs. A finding is a note; the feed is never changed. See docs/reference/feed_watch.md.",
- "updated": "2026-12-03T23:00:51.875007+00:00",
- "built": "2026-12-04T00:00:37+01:00",
+ "updated": "2026-12-03T23:31:02.232857+00:00",
+ "built": "2026-12-04T00:30:47+01:00",
  "findings": [],
  "rules": {},
  "previous_feed": {
-  "built": "2026-12-04T00:00:37+01:00",
+  "built": "2026-12-04T00:30:47+01:00",
   "items": [
    {
-    "title": "U3: Verspätungen",
-    "time_line": "Heute"
+    "title": "U6: Betriebsstörung",
+    "time_line": "Seit 00:25"
    },
    {
     "title": "18: Laufveranstaltung",
@@ -52,26 +52,6 @@
  },
  "seit_zu_frueh": [],
  "samples": [
-  {
-   "t": "2026-11-26T23:01:16.504050+00:00",
-   "raw": {
-    "wl-stoerungen": 42,
-    "wl-hinweise": 73,
-    "oebb": 179,
-    "baustellen-linien": 47,
-    "baustellen-punkte": 13
-   },
-   "discarded": {
-    "wl": 14,
-    "oebb": 152,
-    "baustellen": 57
-   },
-   "cache": {
-    "baustellen": 1,
-    "oebb": 13,
-    "wl": 88
-   }
-  },
   {
    "t": "2026-11-26T23:31:05.177052+00:00",
    "raw": {
@@ -6851,17 +6831,37 @@
     "oebb": 7,
     "wl": 68
    }
+  },
+  {
+   "t": "2026-12-03T23:31:02.232857+00:00",
+   "raw": {
+    "wl-stoerungen": 35,
+    "wl-hinweise": 61,
+    "oebb": 113,
+    "baustellen-linien": 42,
+    "baustellen-punkte": 10
+   },
+   "discarded": {
+    "wl": 13,
+    "oebb": 100,
+    "baustellen": 48
+   },
+   "cache": {
+    "baustellen": 2,
+    "oebb": 7,
+    "wl": 68
+   }
   }
  ],
  "fetch": {
   "wl": {
-   "last_ok": "2026-12-03T23:00:51.875007+00:00"
+   "last_ok": "2026-12-03T23:31:02.232857+00:00"
   },
   "oebb": {
-   "last_ok": "2026-12-03T23:00:51.875007+00:00"
+   "last_ok": "2026-12-03T23:31:02.232857+00:00"
   },
   "baustellen": {
-   "last_ok": "2026-12-03T23:00:51.875007+00:00"
+   "last_ok": "2026-12-03T23:31:02.232857+00:00"
   }
  }
 }

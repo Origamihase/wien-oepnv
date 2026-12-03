@@ -6,7 +6,7 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261203-0063, I20261203-0060-F01, I20261020-0029, I20260909-0007, I20260925-0011"
+    "trafficInfoNameList": "I20261204-0001, I20261020-0029, I20260909-0007, I20260925-0011"
    },
    {
     "id": 3,
@@ -171,96 +171,50 @@
     "title": "1: Gleisbauarbeiten"
    },
    {
-    "alertCause": "emergency medical services",
-    "alertCauseId": 14,
+    "alertCause": "miscellaneous",
+    "alertCauseId": 137,
     "attributes": {
      "relatedLineTypes": {
-      "2": "ptTram"
+      "U6": "ptMetro"
      }
     },
-    "description": "Linie 2: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 2: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "description": "Linie U6: Unregelmäßige Intervalle in Richtung Siebenhirten. Grund: Betriebsstörung.",
+    "descriptionHTML": "<p><strong>Linie U6:</strong><br>Unregelmäßige Intervalle in Richtung Siebenhirten.<br> <br><br>Grund: Betriebsstörung.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p>Linie 2: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 2: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "2: Rettungseinsatz"
+       "descriptionHtml": "<p><strong>Linie U6:</strong><br>Unregelmäßige Intervalle in Richtung Siebenhirten.<br> <br><br>Grund: Betriebsstörung.</p>",
+       "descriptionPlain": "Linie U6: Unregelmäßige Intervalle in Richtung Siebenhirten. Grund: Betriebsstörung.",
+       "title": "U6: Betriebsstörung"
       }
      }
     ],
-    "name": "I20261203-0060-F01",
+    "name": "I20261204-0001",
     "owner": "WL",
-    "parentName": "I20261203-0060",
+    "parentName": "I20261204-0001",
     "priority": "1",
-    "reasonId": 9,
-    "reasonName": "Rettungseinsatz",
+    "reasonId": 14,
+    "reasonName": "Betriebsstörung",
     "refTrafficInfoCategoryId": 2,
     "relatedLines": [
-     "2"
+     "U6"
     ],
     "relatedLinesDetails": [
      {
-      "lineId": 102,
-      "lineName": "2",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "status": "resolved",
-    "time": {
-     "created": "2026-12-03T23:10:00.000+0100",
-     "end": "2026-12-03T23:58:00.000+0100",
-     "lastUpdate": "2026-12-03T23:58:00.000+0100",
-     "resume": "2026-12-03T23:58:00.000+0100",
-     "start": "2026-12-03T23:04:00.000+0100"
-    },
-    "title": "2: Rettungseinsatz"
-   },
-   {
-    "alertCause": "defective vehicle",
-    "alertCauseId": 53,
-    "attributes": {
-     "relatedLineTypes": {
-      "U3": "ptMetro"
-     }
-    },
-    "description": "Linie U3: Fahrtbehinderung in Richtung Ottakring. Grund: Schadhaftes Fahrzeug.",
-    "descriptionHTML": "<p><strong>Linie U3:</strong><br>Fahrtbehinderung in Richtung Ottakring.<br> <br><br>Grund: Schadhaftes Fahrzeug.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p><strong>Linie U3:</strong><br>Fahrtbehinderung in Richtung Ottakring.<br> <br><br>Grund: Schadhaftes Fahrzeug.</p>",
-       "descriptionPlain": "Linie U3: Fahrtbehinderung in Richtung Ottakring. Grund: Schadhaftes Fahrzeug.",
-       "title": "U3: Verspätungen"
-      }
-     }
-    ],
-    "name": "I20261203-0063",
-    "owner": "WL",
-    "parentName": "I20261203-0063",
-    "priority": "1",
-    "reasonId": 20,
-    "reasonName": "Schadhaftes Fahrzeug",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "U3"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 303,
-      "lineName": "U3",
+      "lineId": 306,
+      "lineName": "U6",
       "vehicleType": "ptMetro"
      }
     ],
     "status": "active",
     "time": {
-     "created": "2026-12-03T23:41:00.000+0100",
-     "end": "2026-12-04T00:07:00.000+0100",
-     "lastUpdate": "2026-12-03T23:42:00.000+0100",
-     "resume": "2026-12-03T23:40:00.000+0100",
-     "start": "2026-12-03T23:40:00.000+0100"
+     "created": "2026-12-04T00:26:00.000+0100",
+     "end": "2026-12-04T00:56:00.000+0100",
+     "lastUpdate": "2026-12-04T00:27:00.000+0100",
+     "resume": "2026-12-04T00:25:00.000+0100",
+     "start": "2026-12-04T00:25:00.000+0100"
     },
-    "title": "U3: Verspätungen"
+    "title": "U6: Betriebsstörung"
    },
    {
     "alertCause": "undefined alert cause",
