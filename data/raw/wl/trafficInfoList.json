@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261203-0011-F01-F01, I20261203-0015-F01, I20261203-0004, I20261203-0009, I20261203-0016-F01, I20261203-0016-F02, I20261020-0029, I20260909-0007, I20260925-0011"
+    "trafficInfoNameList": "I20261203-0011-F01-F01, I20261203-0015-F01, I20261203-0017-F03, I20261203-0004, I20261203-0009, I20261203-0016-F01, I20261203-0016-F02, I20261203-0017-F01, I20261020-0029, I20261203-0017-F02, I20260909-0007, I20260925-0011"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R401-101, R318-437, R293-474, R1880-101, R1881-101, R1882-101, R1883-101, R1884-101, R1875-101, R1876-101, R2378-626, R2343-125, R2343-626, R2359-125, R2370-125, R2371-125, R2372-125, R2373-125, R2373-127, R2373-126, R2380-626, R2379-626, R2345-127, R2558-125, R3886-480, R1974-466, R1199-205, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R401-101, R318-437, R293-474, R2379-626, R2373-126, R2373-127, R2373-125, R2372-125, R2558-125, R1880-101, R1881-101, R1882-101, R1883-101, R1884-101, R1875-101, R1876-101, R2378-626, R2343-125, R2343-626, R2359-125, R2371-125, R2370-125, R2345-127, R2380-626, R3886-480, R1974-466, R1199-205, R2915-402, R2922-402, R2391-405, R1046-426, R1045-426, R1044-426, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -450,6 +450,214 @@
      "start": "2026-12-03T09:49:00.000+0100"
     },
     "title": "31: Verkehrsunfall"
+   },
+   {
+    "alertCause": "fire",
+    "alertCauseId": 5,
+    "attributes": {
+     "relatedLineTypes": {
+      "2A": "ptBusCity"
+     }
+    },
+    "description": "Linie 2A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 2A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 2A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 2A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "2A: Feuerwehreinsatz"
+      }
+     }
+    ],
+    "location": "Obere Augartenstraße",
+    "name": "I20261203-0017-F01",
+    "owner": "WL",
+    "parentName": "I20261203-0017",
+    "priority": "1",
+    "reasonId": 11,
+    "reasonName": "Feuerwehreinsatz",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "2A"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 402,
+      "lineName": "2A",
+      "vehicleType": "ptBusCity"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-03T10:27:00.000+0100",
+     "lastUpdate": "2026-12-03T10:27:00.000+0100",
+     "resume": "2026-12-03T10:27:00.000+0100",
+     "start": "2026-12-03T10:10:00.000+0100"
+    },
+    "title": "2A: Feuerwehreinsatz"
+   },
+   {
+    "alertCause": "fire",
+    "alertCauseId": 5,
+    "attributes": {
+     "relatedLineTypes": {
+      "5A": "ptBusCity"
+     }
+    },
+    "description": "Linie 5A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 5A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 5A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 5A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "5A: Feuerwehreinsatz"
+      }
+     }
+    ],
+    "location": "Obere Augartenstraße",
+    "name": "I20261203-0017-F02",
+    "owner": "WL",
+    "parentName": "I20261203-0017",
+    "priority": "1",
+    "reasonId": 11,
+    "reasonName": "Feuerwehreinsatz",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "5A"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 405,
+      "lineName": "5A",
+      "vehicleType": "ptBusCity"
+     }
+    ],
+    "status": "resolved",
+    "time": {
+     "created": "2026-12-03T10:27:00.000+0100",
+     "end": "2026-12-03T10:28:00.000+0100",
+     "lastUpdate": "2026-12-03T10:28:00.000+0100",
+     "resume": "2026-12-03T10:28:00.000+0100",
+     "start": "2026-12-03T10:10:00.000+0100"
+    },
+    "title": "5A: Feuerwehreinsatz"
+   },
+   {
+    "alertCause": "fire",
+    "alertCauseId": 5,
+    "attributes": {
+     "relatedLineTypes": {
+      "5B": "ptBusCity"
+     }
+    },
+    "description": "Linie 5B: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 5B: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 5B: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 5B: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "5B: Feuerwehreinsatz"
+      }
+     }
+    ],
+    "location": "Obere Augartenstraße",
+    "name": "I20261203-0017-F03",
+    "owner": "WL",
+    "parentName": "I20261203-0017",
+    "priority": "1",
+    "reasonId": 11,
+    "reasonName": "Feuerwehreinsatz",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "5B"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 205,
+      "lineName": "5B",
+      "vehicleType": "ptBusCity"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-03T10:27:00.000+0100",
+     "end": "2026-12-03T10:35:00.000+0100",
+     "lastUpdate": "2026-12-03T10:29:00.000+0100",
+     "start": "2026-12-03T10:10:00.000+0100"
+    },
+    "title": "5B: Feuerwehreinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nFalschparker",
+    "name": "R1044-426",
+    "owner": "WL",
+    "parentName": "R1044-426",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "26A"
+    ],
+    "relatedStops": [
+     1044
+    ],
+    "time": {
+     "end": "2026-12-03T11:23:00.000+0100",
+     "start": "2026-12-03T10:23:41.000+0100"
+    },
+    "title": "Fahrtbehinderung\nFalschparker"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nFalschparker",
+    "name": "R1045-426",
+    "owner": "WL",
+    "parentName": "R1045-426",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "26A"
+    ],
+    "relatedStops": [
+     1045
+    ],
+    "time": {
+     "end": "2026-12-03T11:23:00.000+0100",
+     "start": "2026-12-03T10:23:41.000+0100"
+    },
+    "title": "Fahrtbehinderung\nFalschparker"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nFalschparker",
+    "name": "R1046-426",
+    "owner": "WL",
+    "parentName": "R1046-426",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "26A"
+    ],
+    "relatedStops": [
+     1046
+    ],
+    "time": {
+     "end": "2026-12-03T11:23:00.000+0100",
+     "start": "2026-12-03T10:23:41.000+0100"
+    },
+    "title": "Fahrtbehinderung\nFalschparker"
    },
    {
     "alertCause": "undefined alert cause",
@@ -960,6 +1168,29 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Feuerwehreinsatz",
+    "name": "R2391-405",
+    "owner": "WL",
+    "parentName": "R2391-405",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "5A"
+    ],
+    "relatedStops": [
+     2391
+    ],
+    "time": {
+     "end": "2026-12-03T11:14:00.000+0100",
+     "start": "2026-12-03T10:14:41.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
     "description": "Gleisbauarbeiten\nLinie 26E hält Donaufelder Straße 148",
     "name": "R2558-125",
     "owner": "WL",
@@ -979,6 +1210,52 @@
      "start": "2026-12-03T00:00:22.000+0100"
     },
     "title": "Gleisbauarbeiten\nLinie 26E hält Donaufelder Straße 148"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Feuerwehreinsatz",
+    "name": "R2915-402",
+    "owner": "WL",
+    "parentName": "R2915-402",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "2A"
+    ],
+    "relatedStops": [
+     2915
+    ],
+    "time": {
+     "end": "2026-12-03T11:10:00.000+0100",
+     "start": "2026-12-03T10:10:44.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Feuerwehreinsatz",
+    "name": "R2922-402",
+    "owner": "WL",
+    "parentName": "R2922-402",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "2A"
+    ],
+    "relatedStops": [
+     2922
+    ],
+    "time": {
+     "end": "2026-12-03T11:10:00.000+0100",
+     "start": "2026-12-03T10:10:44.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz"
    },
    {
     "alertCause": "undefined alert cause",
