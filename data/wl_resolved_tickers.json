@@ -3,13 +3,17 @@
  "description": "Display-board tickers (stoerungkurz) of Wiener-Linien incidents WL marked resolved. src/providers/wl_resolved.py drops them while WL still sends them; key = name|start|title. owners: name|start of each ticker -> the incident its start dates, the ticker's title then and, for a ticker rewritten for a newer incident, that incident's begin (rewritten_starts).",
  "tickers": [],
  "owners": {
-  "R2172-127|2026-12-03T15:22:14.000+0100": {
-   "incident": "I20261203-0038",
-   "title": "Rettungseinsatz\nBetrieb über Brünner Straße"
+  "R143-109|2026-12-03T16:06:15.000+0100": {
+   "incident": "I20261203-0045",
+   "title": "Polizeieinsatz\nBetrieb ab Rosensteingasse"
   },
-  "R2173-127|2026-12-03T15:21:44.000+0100": {
-   "incident": "I20261203-0038",
-   "title": "Rettungseinsatz\nBetrieb ab Koloniestraße"
+  "R223-109|2026-12-03T16:21:47.000+0100": {
+   "incident": "I20261203-0045",
+   "title": "Polizeieinsatz\nZüge halten Rosensteingasse 61"
+  },
+  "R231-143|2026-12-03T16:01:45.000+0100": {
+   "incident": "I20261203-0045",
+   "title": "Polizeieinsatz\nBetrieb über Li. 9+44"
   },
   "R232-143|2026-12-03T15:58:14.000+0100": {
    "incident": "I20261203-0045",
@@ -28,12 +32,26 @@
    "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
   },
   "R521-109|2026-12-03T15:31:43.000+0100": {
-   "incident": "I20261203-0039",
-   "title": "Fahrtbehinderung\nFalschparker"
+   "incident": "I20261203-0045",
+   "title": "Fahrtbehinderung\nwegen Polizeieinsatz",
+   "begin": "2026-12-03T15:57:00+01:00"
+  },
+  "R524-109|2026-12-03T16:06:17.000+0100": {
+   "incident": "I20261203-0045",
+   "title": "Polizeieinsatz\nBetrieb ab Rosensteingasse"
+  },
+  "R526-109|2026-12-03T16:06:17.000+0100": {
+   "incident": "I20261203-0045",
+   "title": "Polizeieinsatz\nBetrieb ab Rosensteingasse"
+  },
+  "R550-109|2026-12-03T16:02:44.000+0100": {
+   "incident": "I20261203-0045",
+   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
   },
   "R552-109|2026-12-03T15:31:41.000+0100": {
-   "incident": "I20261203-0039",
-   "title": "Fahrtbehinderung\nFalschparker"
+   "incident": "I20261203-0045",
+   "title": "Fahrtbehinderung\nwegen Polizeieinsatz",
+   "begin": "2026-12-03T15:57:00+01:00"
   }
  }
 }

@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261203-0033-F01, I20261203-0040, I20261203-0046, I20261203-0037, I20261203-0038-F01, I20261203-0043, I20261203-0045, I20261203-0031, I20261203-0035, I20261203-0036-F01, I20261020-0029, I20261203-0039-F01, I20261203-0044, I20260909-0007, I20260925-0011"
+    "trafficInfoNameList": "I20261203-0045-F01, I20261203-0045-F02, I20261203-0040, I20261203-0046, I20261203-0047-F01, I20261203-0047, I20261203-0037, I20261203-0043, I20261203-0031, I20261203-0035, I20261203-0036-F01, I20261020-0029, I20261203-0044, I20260909-0007, I20260925-0011"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R401-101, R318-437, R293-474, R2379-626, R2373-126, R2373-127, R2373-125, R2372-125, R2371-125, R2370-125, R2558-125, R1880-101, R1881-101, R1882-101, R1883-101, R1884-101, R1875-101, R1876-101, R2378-626, R2343-125, R2359-125, R2343-626, R2345-127, R2380-626, R3886-480, R1974-466, R1199-205, R2173-127, R2172-127, R552-109, R521-109, R233-143, R232-143, R234-143, R235-143, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R401-101, R318-437, R293-474, R2379-626, R2373-126, R2373-127, R2373-125, R2372-125, R2371-125, R2370-125, R2359-125, R2343-626, R2343-125, R2378-626, R2558-125, R1880-101, R1881-101, R1882-101, R1883-101, R1884-101, R1876-101, R1875-101, R2345-127, R2380-626, R3886-480, R1974-466, R1199-205, R552-109, R521-109, R234-143, R232-143, R233-143, R235-143, R231-143, R550-109, R143-109, R526-109, R524-109, R223-109, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -216,52 +216,6 @@
     "title": "O: Verkehrsüberlastung"
    },
    {
-    "alertCause": "fire",
-    "alertCauseId": 5,
-    "attributes": {
-     "relatedLineTypes": {
-      "66A": "ptBusCity"
-     }
-    },
-    "description": "Linie 66A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 66A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 66A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 66A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "66A: Feuerwehreinsatz"
-      }
-     }
-    ],
-    "location": "Breitenfurter Straße",
-    "name": "I20261203-0033-F01",
-    "owner": "WL",
-    "parentName": "I20261203-0033",
-    "priority": "1",
-    "reasonId": 11,
-    "reasonName": "Feuerwehreinsatz",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "66A"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 466,
-      "lineName": "66A",
-      "vehicleType": "ptBusCity"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-03T14:25:00.000+0100",
-     "lastUpdate": "2026-12-03T14:25:00.000+0100",
-     "resume": "2026-12-03T14:25:00.000+0100",
-     "start": "2026-12-03T14:17:00.000+0100"
-    },
-    "title": "66A: Feuerwehreinsatz"
-   },
-   {
     "alertCause": "defective vehicle",
     "alertCauseId": 53,
     "attributes": {
@@ -395,100 +349,6 @@
      "start": "2026-12-03T15:07:00.000+0100"
     },
     "title": "U6: Stellwerksstörung"
-   },
-   {
-    "alertCause": "emergency medical services",
-    "alertCauseId": 14,
-    "attributes": {
-     "relatedLineTypes": {
-      "27": "ptTram"
-     }
-    },
-    "description": "Linie 27: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 27: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 27: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 27: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "27: Rettungseinsatz"
-      }
-     }
-    ],
-    "name": "I20261203-0038-F01",
-    "owner": "WL",
-    "parentName": "I20261203-0038",
-    "priority": "1",
-    "reasonId": 9,
-    "reasonName": "Rettungseinsatz",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "27"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 127,
-      "lineName": "27",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "relatedStops": [
-     2173
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-03T15:27:00.000+0100",
-     "end": "2026-12-03T16:02:00.000+0100",
-     "lastUpdate": "2026-12-03T15:55:00.000+0100",
-     "start": "2026-12-03T15:20:00.000+0100"
-    },
-    "title": "27: Rettungseinsatz"
-   },
-   {
-    "alertCause": "vehicle on the line",
-    "alertCauseId": 71,
-    "attributes": {
-     "relatedLineTypes": {
-      "9": "ptTram"
-     }
-    },
-    "description": "Linie 9: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 9: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 9: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 9: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "9: Falschparker"
-      }
-     }
-    ],
-    "location": "Hormayrgasse",
-    "name": "I20261203-0039-F01",
-    "owner": "WL",
-    "parentName": "I20261203-0039",
-    "priority": "1",
-    "reasonId": 25,
-    "reasonName": "Falschparker",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "9"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 109,
-      "lineName": "9",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-03T15:37:00.000+0100",
-     "lastUpdate": "2026-12-03T15:37:00.000+0100",
-     "resume": "2026-12-03T15:37:00.000+0100",
-     "start": "2026-12-03T15:29:00.000+0100"
-    },
-    "title": "9: Falschparker"
    },
    {
     "alertCause": "heavy traffic",
@@ -636,19 +496,19 @@
       "43": "ptTram"
      }
     },
-    "description": "Linie 43: Umleitung in Richtung Schottentor U zwischen Rosensteingasse und Brünnlbadgasse über die Strecke der Linien 9 und 44. Voraussichtliche Dauer: 16:30 Uhr. Grund: Polizeieinsatz im Bereich Hernalser Hauptstraße.",
-    "descriptionHTML": "<p>Linie 43:<br>Umleitung in Richtung Schottentor U <br>zwischen Rosensteingasse und Brünnlbadgasse <br>über die Strecke der Linien 9 und 44.</p><p>Voraussichtliche Dauer: 16:30 Uhr.</p><p>Grund: Polizeieinsatz im Bereich Hernalser Hauptstraße.</p>",
+    "description": "Linie 43: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 43: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p>Linie 43:<br>Umleitung in Richtung Schottentor U <br>zwischen Rosensteingasse und Brünnlbadgasse <br>über die Strecke der Linien 9 und 44.</p><p>Voraussichtliche Dauer: 16:30 Uhr.</p><p>Grund: Polizeieinsatz im Bereich Hernalser Hauptstraße.</p>",
-       "descriptionPlain": "Linie 43: Umleitung in Richtung Schottentor U zwischen Rosensteingasse und Brünnlbadgasse über die Strecke der Linien 9 und 44. Voraussichtliche Dauer: 16:30 Uhr. Grund: Polizeieinsatz im Bereich Hernalser Hauptstraße.",
+       "descriptionHtml": "<p>Linie 43: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 43: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
        "title": "43: Polizeieinsatz"
       }
      }
     ],
     "location": "Hernalser Hauptstraße",
-    "name": "I20261203-0045",
+    "name": "I20261203-0045-F01",
     "owner": "WL",
     "parentName": "I20261203-0045",
     "priority": "1",
@@ -667,11 +527,58 @@
     ],
     "status": "active",
     "time": {
-     "created": "2026-12-03T15:58:00.000+0100",
-     "lastUpdate": "2026-12-03T16:00:00.000+0100",
+     "created": "2026-12-03T16:24:00.000+0100",
+     "lastUpdate": "2026-12-03T16:24:00.000+0100",
+     "resume": "2026-12-03T16:24:00.000+0100",
      "start": "2026-12-03T15:57:00.000+0100"
     },
     "title": "43: Polizeieinsatz"
+   },
+   {
+    "alertCause": "police activity",
+    "alertCauseId": 3,
+    "attributes": {
+     "relatedLineTypes": {
+      "9": "ptTram"
+     }
+    },
+    "description": "Linie 9: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 9: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 9: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 9: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "9: Polizeieinsatz"
+      }
+     }
+    ],
+    "location": "Hernalser Hauptstraße",
+    "name": "I20261203-0045-F02",
+    "owner": "WL",
+    "parentName": "I20261203-0045",
+    "priority": "1",
+    "reasonId": 47,
+    "reasonName": "Polizeieinsatz",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "9"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 109,
+      "lineName": "9",
+      "vehicleType": "ptTram"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-03T16:24:00.000+0100",
+     "lastUpdate": "2026-12-03T16:24:00.000+0100",
+     "resume": "2026-12-03T16:24:00.000+0100",
+     "start": "2026-12-03T15:57:00.000+0100"
+    },
+    "title": "9: Polizeieinsatz"
    },
    {
     "alertCause": "heavy traffic",
@@ -719,6 +626,103 @@
     "title": "40A: Verkehrsüberlastung"
    },
    {
+    "alertCause": "emergency medical services",
+    "alertCauseId": 14,
+    "attributes": {
+     "relatedLineTypes": {
+      "U3": "ptMetro"
+     }
+    },
+    "description": "Die Linie U3 fährt derzeit zwischen den Stationen Herrengasse und Landstraße in beiden Richtungen über Gleis 2 und fährt daher unregelmäßig. Ersatz: Linien U1, U2 und U4. Voraussichtliche Dauer: 16:40 Uhr. Grund: Rettungseinsatz im Haltestellenbereich Stephansplatz.",
+    "descriptionHTML": "<p>Die Linie U3 fährt derzeit zwischen den Stationen Herrengasse und Landstraße in beiden Richtungen über Gleis 2 und fährt daher unregelmäßig.</p><p>Ersatz: Linien U1, U2 und U4.</p><p>Voraussichtliche Dauer: 16:40 Uhr.</p><p>Grund: Rettungseinsatz im Haltestellenbereich Stephansplatz.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Die Linie U3 fährt derzeit zwischen den Stationen Herrengasse und Landstraße in beiden Richtungen über Gleis 2 und fährt daher unregelmäßig.</p><p>Ersatz: Linien U1, U2 und U4.</p><p>Voraussichtliche Dauer: 16:40 Uhr.</p><p>Grund: Rettungseinsatz im Haltestellenbereich Stephansplatz.</p>",
+       "descriptionPlain": "Die Linie U3 fährt derzeit zwischen den Stationen Herrengasse und Landstraße in beiden Richtungen über Gleis 2 und fährt daher unregelmäßig. Ersatz: Linien U1, U2 und U4. Voraussichtliche Dauer: 16:40 Uhr. Grund: Rettungseinsatz im Haltestellenbereich Stephansplatz.",
+       "title": "U3: Rettungseinsatz"
+      }
+     }
+    ],
+    "name": "I20261203-0047",
+    "owner": "WL",
+    "parentName": "I20261203-0047",
+    "priority": "1",
+    "reasonId": 9,
+    "reasonName": "Rettungseinsatz",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "U3"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 303,
+      "lineName": "U3",
+      "vehicleType": "ptMetro"
+     }
+    ],
+    "relatedStops": [
+     4911
+    ],
+    "status": "resolved",
+    "time": {
+     "created": "2026-12-03T16:03:00.000+0100",
+     "end": "2026-12-03T16:30:00.000+0100",
+     "lastUpdate": "2026-12-03T16:30:00.000+0100",
+     "resume": "2026-12-03T16:30:00.000+0100",
+     "start": "2026-12-03T16:02:00.000+0100"
+    },
+    "title": "U3: Rettungseinsatz"
+   },
+   {
+    "alertCause": "emergency medical services",
+    "alertCauseId": 14,
+    "attributes": {
+     "relatedLineTypes": {
+      "U3": "ptMetro"
+     }
+    },
+    "description": "Linie U3: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie U3: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie U3: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie U3: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "U3: Rettungseinsatz"
+      }
+     }
+    ],
+    "name": "I20261203-0047-F01",
+    "owner": "WL",
+    "parentName": "I20261203-0047",
+    "priority": "1",
+    "reasonId": 9,
+    "reasonName": "Rettungseinsatz",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "U3"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 303,
+      "lineName": "U3",
+      "vehicleType": "ptMetro"
+     }
+    ],
+    "relatedStops": [
+     4911
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-03T16:30:00.000+0100",
+     "lastUpdate": "2026-12-03T16:30:00.000+0100",
+     "resume": "2026-12-03T16:30:00.000+0100",
+     "start": "2026-12-03T16:02:00.000+0100"
+    },
+    "title": "U3: Rettungseinsatz"
+   },
+   {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
     "description": "Bauarbeiten\nBusse halten Pappenheimgasse 24-28",
@@ -740,6 +744,29 @@
      "start": "2026-12-03T04:45:08.000+0100"
     },
     "title": "Bauarbeiten\nBusse halten Pappenheimgasse 24-28"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Polizeieinsatz\nBetrieb ab Rosensteingasse",
+    "name": "R143-109",
+    "owner": "WL",
+    "parentName": "R143-109",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "9"
+    ],
+    "relatedStops": [
+     143
+    ],
+    "time": {
+     "end": "2026-12-03T17:05:00.000+0100",
+     "start": "2026-12-03T16:06:15.000+0100"
+    },
+    "title": "Polizeieinsatz\nBetrieb ab Rosensteingasse"
    },
    {
     "alertCause": "undefined alert cause",
@@ -928,53 +955,53 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Rettungseinsatz\nBetrieb über Brünner Straße",
-    "name": "R2172-127",
+    "description": "Polizeieinsatz\nZüge halten Rosensteingasse 61",
+    "name": "R223-109",
     "owner": "WL",
-    "parentName": "R2172-127",
+    "parentName": "R223-109",
     "priority": "1",
     "reasonId": 0,
     "reasonName": "undefined",
     "refTrafficInfoCategoryId": 3,
     "relatedLines": [
-     "27"
+     "9"
     ],
     "relatedStops": [
-     2172
+     223
     ],
     "time": {
-     "end": "2026-12-03T16:21:00.000+0100",
-     "start": "2026-12-03T15:22:14.000+0100"
+     "end": "2026-12-03T17:06:00.000+0100",
+     "start": "2026-12-03T16:21:47.000+0100"
     },
-    "title": "Rettungseinsatz\nBetrieb über Brünner Straße"
+    "title": "Polizeieinsatz\nZüge halten Rosensteingasse 61"
    },
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Rettungseinsatz\nBetrieb ab Koloniestraße",
-    "name": "R2173-127",
+    "description": "Polizeieinsatz\nBetrieb über Li. 9+44",
+    "name": "R231-143",
     "owner": "WL",
-    "parentName": "R2173-127",
+    "parentName": "R231-143",
     "priority": "1",
     "reasonId": 0,
     "reasonName": "undefined",
     "refTrafficInfoCategoryId": 3,
     "relatedLines": [
-     "27"
+     "43"
     ],
     "relatedStops": [
-     2173
+     231
     ],
     "time": {
-     "end": "2026-12-03T16:20:00.000+0100",
-     "start": "2026-12-03T15:21:44.000+0100"
+     "end": "2026-12-03T17:01:00.000+0100",
+     "start": "2026-12-03T16:01:45.000+0100"
     },
-    "title": "Rettungseinsatz\nBetrieb ab Koloniestraße"
+    "title": "Polizeieinsatz\nBetrieb über Li. 9+44"
    },
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nwegen Polizeieinsatz",
+    "description": "Polizeieinsatz\nBetrieb ab Brünnlbadgasse",
     "name": "R232-143",
     "owner": "WL",
     "parentName": "R232-143",
@@ -989,15 +1016,15 @@
      232
     ],
     "time": {
-     "end": "2026-12-03T16:57:00.000+0100",
+     "end": "2026-12-03T17:01:00.000+0100",
      "start": "2026-12-03T15:58:14.000+0100"
     },
-    "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+    "title": "Polizeieinsatz\nBetrieb ab Brünnlbadgasse"
    },
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nwegen Polizeieinsatz",
+    "description": "Polizeieinsatz\nBetrieb ab Brünnlbadgasse",
     "name": "R233-143",
     "owner": "WL",
     "parentName": "R233-143",
@@ -1012,15 +1039,15 @@
      233
     ],
     "time": {
-     "end": "2026-12-03T16:57:00.000+0100",
+     "end": "2026-12-03T17:01:00.000+0100",
      "start": "2026-12-03T15:58:14.000+0100"
     },
-    "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+    "title": "Polizeieinsatz\nBetrieb ab Brünnlbadgasse"
    },
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nwegen Polizeieinsatz",
+    "description": "Polizeieinsatz\nBetrieb ab Brünnlbadgasse",
     "name": "R234-143",
     "owner": "WL",
     "parentName": "R234-143",
@@ -1035,10 +1062,10 @@
      234
     ],
     "time": {
-     "end": "2026-12-03T16:57:00.000+0100",
+     "end": "2026-12-03T17:01:00.000+0100",
      "start": "2026-12-03T15:58:14.000+0100"
     },
-    "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+    "title": "Polizeieinsatz\nBetrieb ab Brünnlbadgasse"
    },
    {
     "alertCause": "undefined alert cause",
@@ -1112,7 +1139,7 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nwegen Polizeieinsatz",
+    "description": "Polizeieinsatz\nZüge halten bei Li. 44",
     "name": "R235-143",
     "owner": "WL",
     "parentName": "R235-143",
@@ -1127,10 +1154,10 @@
      235
     ],
     "time": {
-     "end": "2026-12-03T16:57:00.000+0100",
+     "end": "2026-12-03T17:02:00.000+0100",
      "start": "2026-12-03T15:58:14.000+0100"
     },
-    "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+    "title": "Polizeieinsatz\nZüge halten bei Li. 44"
    },
    {
     "alertCause": "undefined alert cause",
@@ -1480,7 +1507,7 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nFalschparker",
+    "description": "Fahrtbehinderung\nwegen Polizeieinsatz",
     "name": "R521-109",
     "owner": "WL",
     "parentName": "R521-109",
@@ -1495,15 +1522,84 @@
      521
     ],
     "time": {
-     "end": "2026-12-03T16:31:00.000+0100",
+     "end": "2026-12-03T17:02:00.000+0100",
      "start": "2026-12-03T15:31:43.000+0100"
     },
-    "title": "Fahrtbehinderung\nFalschparker"
+    "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
    },
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nFalschparker",
+    "description": "Polizeieinsatz\nBetrieb ab Rosensteingasse",
+    "name": "R524-109",
+    "owner": "WL",
+    "parentName": "R524-109",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "9"
+    ],
+    "relatedStops": [
+     524
+    ],
+    "time": {
+     "end": "2026-12-03T17:05:00.000+0100",
+     "start": "2026-12-03T16:06:17.000+0100"
+    },
+    "title": "Polizeieinsatz\nBetrieb ab Rosensteingasse"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Polizeieinsatz\nBetrieb ab Rosensteingasse",
+    "name": "R526-109",
+    "owner": "WL",
+    "parentName": "R526-109",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "9"
+    ],
+    "relatedStops": [
+     526
+    ],
+    "time": {
+     "end": "2026-12-03T17:05:00.000+0100",
+     "start": "2026-12-03T16:06:17.000+0100"
+    },
+    "title": "Polizeieinsatz\nBetrieb ab Rosensteingasse"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Polizeieinsatz",
+    "name": "R550-109",
+    "owner": "WL",
+    "parentName": "R550-109",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "9"
+    ],
+    "relatedStops": [
+     550
+    ],
+    "time": {
+     "end": "2026-12-03T17:02:00.000+0100",
+     "start": "2026-12-03T16:02:44.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Polizeieinsatz",
     "name": "R552-109",
     "owner": "WL",
     "parentName": "R552-109",
@@ -1518,10 +1614,10 @@
      552
     ],
     "time": {
-     "end": "2026-12-03T16:31:00.000+0100",
+     "end": "2026-12-03T17:02:00.000+0100",
      "start": "2026-12-03T15:31:41.000+0100"
     },
-    "title": "Fahrtbehinderung\nFalschparker"
+    "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
    },
    {
     "alertCause": "undefined alert cause",
