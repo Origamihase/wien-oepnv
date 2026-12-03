@@ -774,6 +774,22 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
+    "title": "3A: Fahrtbehinderung wegen Feuerwehreinsatz",
+    "description": "Linie 3A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Feuerwehreinsatz.",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "11700a1dc04ca36bf391a98ac2e1e216e67c252cb15f41f9b2f14dcabdb9504e",
+    "pubDate": "2026-12-03T14:32:00+01:00",
+    "starts_at": "2026-12-03T14:36:40+01:00",
+    "ends_at": null,
+    "_identity": "wl|störung|L=3A|D=2026-12-03|TK=feuerwehreinsatz",
+    "_wl_ids": [
+      "I20261203-0034"
+    ],
+    "_incident_start": "2026-12-03T14:32:00+01:00"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
     "title": "5B: Busse halten Pappenheimgasse 24-28",
     "description": "Bauarbeiten\nBusse halten Pappenheimgasse 24-28",
     "link": "https://www.wienerlinien.at/betriebsinfo",
@@ -787,17 +803,17 @@
     "source": "Wiener Linien",
     "category": "Störung",
     "title": "60: Falschparker",
-    "description": "Linie 60: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "description": "Linie 60: Fahrtbehinderung in Richtung Westbahnhof S U. Voraussichtliche Dauer: 15:30 Uhr. Grund: Falschparker im Bereich Speisinger Straße.",
     "link": "https://www.wienerlinien.at/betriebsinfo",
     "guid": "0c6fac2a8f34464f42aa5982eb08b79eef732903ec1dc89348c10739df0b8093",
-    "pubDate": "2026-12-03T12:41:00+01:00",
-    "starts_at": "2026-12-03T12:41:00+01:00",
+    "pubDate": "2026-12-03T14:56:00+01:00",
+    "starts_at": "2026-12-03T14:56:00+01:00",
     "ends_at": null,
     "_identity": "wl|störung|L=60|D=2026-12-03|TK=falschparker",
     "_wl_ids": [
-      "I20261203-0026"
+      "I20261203-0036"
     ],
-    "_incident_start": "2026-12-03T12:41:00+01:00"
+    "_incident_start": "2026-12-03T14:56:00+01:00"
   },
   {
     "source": "Wiener Linien",
@@ -866,6 +882,22 @@
       "I20261203-0031"
     ],
     "_incident_start": "2026-12-03T13:30:00+01:00"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
+    "title": "U1: Verspätungen",
+    "description": "Linie U1: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "7eae744fbeb95dced662f8a7c2e8b5356f7b551a99bbc6a607f3b57c8b7b9f42",
+    "pubDate": "2026-12-03T14:54:00+01:00",
+    "starts_at": "2026-12-03T14:54:00+01:00",
+    "ends_at": null,
+    "_identity": "wl|störung|L=U1|D=2026-12-03|TK=u1 verspätungen",
+    "_wl_ids": [
+      "I20261203-0035"
+    ],
+    "_incident_start": "2026-12-03T14:54:00+01:00"
   },
   {
     "source": "Wiener Linien",
