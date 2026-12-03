@@ -278,6 +278,18 @@
   {
     "source": "Wiener Linien",
     "category": "Hinweis",
+    "title": "60A/66A/58B/N66: Haltestellenverlegung",
+    "description": "<p><strong><u>Haltestellenverlegung der Linien 60A, 66A und N66 in Richtung Liesing S, sowie 58B in Richtung Hietzing U</u></strong></p><p><strong><u>Haltestelle:</u></strong> Rudolf-Zeller-Gasse</p><p><strong><u>Von:</u></strong> Endresstraße 32-34</p><p><strong><u>Nach:</u></strong> Endresstraße vor Schemberggasse</p><p><strong><u>Dauer:</u></strong> 09. Dezember 2026, etwa 07:00 Uhr bis 16. Dezember 2026, etwa 12:00 Uhr</p><p><strong><u>Grund:</u></strong> Straßenbauarbeiten</p>",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "3e85d7bd343b247e1f5128d149e9fbfa2b19f97cbec5afc4f413f66ca28245be",
+    "pubDate": "2026-12-03T12:00:00+01:00",
+    "starts_at": "2026-12-09T00:00:00+01:00",
+    "ends_at": null,
+    "_identity": "wl|hinweis|L=58B,60A,66A,N66|D=2026-12-09|TK=60a 66a 58b n66 haltestellenverlegung"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Hinweis",
     "title": "5A/N31: Obere Augartenstraße",
     "description": "<p><strong><u>Haltestellenverlegung der Linien 5A und N31 in Richtung Griegstraße bzw. Stammersdorf</u></strong></p><p><strong><u>Haltestelle:</u></strong> Obere Augartenstraße</p><p><strong><u>Von:</u></strong> Untere Augartenstraße 40</p><p><strong><u>Nach:</u></strong> Obere Augartenstraße 42</p><p><strong><u>Dauer:</u></strong> Ab 16. November 2026 Betriebsbeginn - dauerhaft</p>",
     "link": "https://www.wienerlinien.at/betriebsinfo",
@@ -730,22 +742,6 @@
     "starts_at": "2026-12-03T00:00:22+01:00",
     "ends_at": "2026-12-03T23:59:59+01:00",
     "_identity": "wl|störung|L=27|D=2026-12-03|TK=züge halten bei linie 31"
-  },
-  {
-    "source": "Wiener Linien",
-    "category": "Störung",
-    "title": "2: Schadhaftes Fahrzeug",
-    "description": "Linie 2: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
-    "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "1599f7368b98b8995e7d2a59ae58dc796cdfebfdae457301df80ae7184776ac3",
-    "pubDate": "2026-12-03T10:59:00+01:00",
-    "starts_at": "2026-12-03T10:59:00+01:00",
-    "ends_at": null,
-    "_identity": "wl|störung|L=2|D=2026-12-03|TK=2 schadhaftes fahrzeug",
-    "_wl_ids": [
-      "I20261203-0018"
-    ],
-    "_incident_start": "2026-12-03T10:59:00+01:00"
   },
   {
     "source": "Wiener Linien",
