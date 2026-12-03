@@ -2,7 +2,7 @@ requests>=2.34.2,<2.35
 python-dateutil>=3.0.0,<4
 defusedxml>=0.7.1,<1
 openpyxl>=3.1.5,<4
-dnspython>=2.0.0,<3
+dnspython>=2.9.2,<3
 # XXE Mitigation applied
 # Translation engine (Helsinki-NLP/opus-mt-de-en, lazy-loaded in
 # src.build_feed._get_translation_pipeline and called directly through
