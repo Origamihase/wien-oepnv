@@ -3,13 +3,13 @@
  "description": "Display-board tickers (stoerungkurz) of Wiener-Linien incidents WL marked resolved. src/providers/wl_resolved.py drops them while WL still sends them; key = name|start|title. owners: name|start of each ticker -> the incident its start dates, the ticker's title then and, for a ticker rewritten for a newer incident, that incident's begin (rewritten_starts).",
  "tickers": [],
  "owners": {
-  "R1907-466|2026-12-03T14:16:35.000+0100": {
-   "incident": "I20261203-0033",
-   "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz"
+  "R2172-127|2026-12-03T15:22:14.000+0100": {
+   "incident": "I20261203-0038",
+   "title": "Rettungseinsatz\nBetrieb über Brünner Straße"
   },
-  "R2305-466|2026-12-03T14:23:38.000+0100": {
-   "incident": "I20261203-0033",
-   "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz"
+  "R2173-127|2026-12-03T15:21:44.000+0100": {
+   "incident": "I20261203-0038",
+   "title": "Rettungseinsatz\nBetrieb ab Koloniestraße"
   },
   "R2904-403|2026-12-03T14:36:40.000+0100": {
    "incident": "I20261203-0034",

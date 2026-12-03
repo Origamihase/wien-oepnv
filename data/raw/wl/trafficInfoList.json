@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261203-0033-F01, I20261203-0036, I20261203-0032, I20261203-0034, I20261203-0031, I20261203-0035, I20261020-0029, I20260909-0007, I20260925-0011"
+    "trafficInfoNameList": "I20260909-0007, I20260925-0011, I20261020-0029, I20261203-0031, I20261203-0033-F01, I20261203-0035, I20261203-0036-F01, I20261203-0037, I20261203-0038-F01, I20261203-0039"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R401-101, R318-437, R293-474, R2379-626, R2373-126, R2373-127, R2558-125, R1880-101, R1881-101, R1882-101, R1883-101, R1884-101, R1875-101, R1876-101, R2378-626, R2343-125, R2343-626, R2359-125, R2370-125, R2371-125, R2373-125, R2372-125, R2345-127, R2380-626, R3886-480, R1974-466, R1199-205, R1907-466, R2305-466, R2920-403, R2904-403, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R401-101, R318-437, R293-474, R2379-626, R2373-126, R2373-127, R2558-125, R1880-101, R1881-101, R1882-101, R1883-101, R1884-101, R1875-101, R1876-101, R2378-626, R2343-125, R2343-626, R2359-125, R2370-125, R2371-125, R2373-125, R2372-125, R2345-127, R2380-626, R3886-480, R1974-466, R1199-205, R2920-403, R2904-403, R2173-127, R2172-127, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -216,51 +216,6 @@
     "title": "O: Verkehrsüberlastung"
    },
    {
-    "alertCause": "vehicle on the line",
-    "alertCauseId": 71,
-    "attributes": {
-     "relatedLineTypes": {
-      "37": "ptTram"
-     }
-    },
-    "description": "Linie 37: Unregelmäßige Intervalle in beiden Richtungen. Grund: Falschparker.",
-    "descriptionHTML": "<p><strong>Linie 37:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Falschparker.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p><strong>Linie 37:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Falschparker.</p>",
-       "descriptionPlain": "Linie 37: Unregelmäßige Intervalle in beiden Richtungen. Grund: Falschparker.",
-       "title": "37: Falschparker"
-      }
-     }
-    ],
-    "name": "I20261203-0032",
-    "owner": "WL",
-    "parentName": "I20261203-0032",
-    "priority": "1",
-    "reasonId": 25,
-    "reasonName": "Falschparker",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "37"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 137,
-      "lineName": "37",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-03T14:17:00.000+0100",
-     "lastUpdate": "2026-12-03T14:17:00.000+0100",
-     "resume": "2026-12-03T14:16:00.000+0100",
-     "start": "2026-12-03T14:16:00.000+0100"
-    },
-    "title": "37: Falschparker"
-   },
-   {
     "alertCause": "fire",
     "alertCauseId": 5,
     "attributes": {
@@ -305,51 +260,6 @@
      "start": "2026-12-03T14:17:00.000+0100"
     },
     "title": "66A: Feuerwehreinsatz"
-   },
-   {
-    "alertCause": "fire",
-    "alertCauseId": 5,
-    "attributes": {
-     "relatedLineTypes": {
-      "3A": "ptBusCity"
-     }
-    },
-    "description": "Linie 3A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Feuerwehreinsatz.",
-    "descriptionHTML": "<p>Linie 3A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Feuerwehreinsatz.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 3A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Feuerwehreinsatz.</p>",
-       "descriptionPlain": "Linie 3A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Feuerwehreinsatz.",
-       "title": "3A: Feuerwehreinsatz"
-      }
-     }
-    ],
-    "name": "I20261203-0034",
-    "owner": "WL",
-    "parentName": "I20261203-0034",
-    "priority": "1",
-    "reasonId": 11,
-    "reasonName": "Feuerwehreinsatz",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "3A"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 403,
-      "lineName": "3A",
-      "vehicleType": "ptBusCity"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-03T14:32:00.000+0100",
-     "lastUpdate": "2026-12-03T14:32:00.000+0100",
-     "resume": "2026-12-03T14:32:00.000+0100",
-     "start": "2026-12-03T14:32:00.000+0100"
-    },
-    "title": "3A: Feuerwehreinsatz"
    },
    {
     "alertCause": "defective vehicle",
@@ -404,19 +314,19 @@
       "60": "ptTram"
      }
     },
-    "description": "Linie 60: Fahrtbehinderung in Richtung Westbahnhof S U. Voraussichtliche Dauer: 15:30 Uhr. Grund: Falschparker im Bereich Speisinger Straße.",
-    "descriptionHTML": "<p><strong>Linie 60:</strong><br>Fahrtbehinderung in Richtung Westbahnhof S U.<br></p><p>Voraussichtliche Dauer: 15:30 Uhr.</p><p>Grund: Falschparker im Bereich Speisinger Straße.</p>",
+    "description": "Linie 60: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 60: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p><strong>Linie 60:</strong><br>Fahrtbehinderung in Richtung Westbahnhof S U.<br></p><p>Voraussichtliche Dauer: 15:30 Uhr.</p><p>Grund: Falschparker im Bereich Speisinger Straße.</p>",
-       "descriptionPlain": "Linie 60: Fahrtbehinderung in Richtung Westbahnhof S U. Voraussichtliche Dauer: 15:30 Uhr. Grund: Falschparker im Bereich Speisinger Straße.",
+       "descriptionHtml": "<p>Linie 60: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 60: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
        "title": "60: Falschparker"
       }
      }
     ],
     "location": "Speisinger Straße",
-    "name": "I20261203-0036",
+    "name": "I20261203-0036-F01",
     "owner": "WL",
     "parentName": "I20261203-0036",
     "priority": "1",
@@ -435,11 +345,149 @@
     ],
     "status": "active",
     "time": {
-     "created": "2026-12-03T14:57:00.000+0100",
-     "lastUpdate": "2026-12-03T14:57:00.000+0100",
+     "created": "2026-12-03T15:12:00.000+0100",
+     "lastUpdate": "2026-12-03T15:12:00.000+0100",
+     "resume": "2026-12-03T15:12:00.000+0100",
      "start": "2026-12-03T14:56:00.000+0100"
     },
     "title": "60: Falschparker"
+   },
+   {
+    "alertCause": "traffic management system failure",
+    "alertCauseId": 41,
+    "attributes": {
+     "relatedLineTypes": {
+      "U6": "ptMetro"
+     }
+    },
+    "description": "Linie U6: Unregelmäßige Intervalle in beiden Richtungen. Grund: Stellwerksstörung.",
+    "descriptionHTML": "<p><strong>Linie U6:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br></p><p>Grund: Stellwerksstörung.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p><strong>Linie U6:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br></p><p>Grund: Stellwerksstörung.</p>",
+       "descriptionPlain": "Linie U6: Unregelmäßige Intervalle in beiden Richtungen. Grund: Stellwerksstörung.",
+       "title": "U6: Stellwerksstörung"
+      }
+     }
+    ],
+    "name": "I20261203-0037",
+    "owner": "WL",
+    "parentName": "I20261203-0037",
+    "priority": "1",
+    "reasonId": 32,
+    "reasonName": "Stellwerksstörung",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "U6"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 306,
+      "lineName": "U6",
+      "vehicleType": "ptMetro"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-03T15:08:00.000+0100",
+     "lastUpdate": "2026-12-03T15:08:00.000+0100",
+     "start": "2026-12-03T15:07:00.000+0100"
+    },
+    "title": "U6: Stellwerksstörung"
+   },
+   {
+    "alertCause": "emergency medical services",
+    "alertCauseId": 14,
+    "attributes": {
+     "relatedLineTypes": {
+      "27": "ptTram"
+     }
+    },
+    "description": "Linie 27: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 27: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 27: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 27: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "27: Rettungseinsatz"
+      }
+     }
+    ],
+    "name": "I20261203-0038-F01",
+    "owner": "WL",
+    "parentName": "I20261203-0038",
+    "priority": "1",
+    "reasonId": 9,
+    "reasonName": "Rettungseinsatz",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "27"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 127,
+      "lineName": "27",
+      "vehicleType": "ptTram"
+     }
+    ],
+    "relatedStops": [
+     2173
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-03T15:27:00.000+0100",
+     "lastUpdate": "2026-12-03T15:27:00.000+0100",
+     "resume": "2026-12-03T15:27:00.000+0100",
+     "start": "2026-12-03T15:20:00.000+0100"
+    },
+    "title": "27: Rettungseinsatz"
+   },
+   {
+    "alertCause": "vehicle on the line",
+    "alertCauseId": 71,
+    "attributes": {
+     "relatedLineTypes": {
+      "9": "ptTram"
+     }
+    },
+    "description": "Linie 9: Fahrtbehinderung in Richtung Gersthof S. Voraussichtliche Dauer: 16:00 Uhr. Grund: Falschparker im Bereich Hormayrgasse.",
+    "descriptionHTML": "<p><strong>Linie 9:</strong><br>Fahrtbehinderung in Richtung Gersthof S.</p><p>Voraussichtliche Dauer: 16:00 Uhr.</p><p>Grund: Falschparker im Bereich Hormayrgasse.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p><strong>Linie 9:</strong><br>Fahrtbehinderung in Richtung Gersthof S.</p><p>Voraussichtliche Dauer: 16:00 Uhr.</p><p>Grund: Falschparker im Bereich Hormayrgasse.</p>",
+       "descriptionPlain": "Linie 9: Fahrtbehinderung in Richtung Gersthof S. Voraussichtliche Dauer: 16:00 Uhr. Grund: Falschparker im Bereich Hormayrgasse.",
+       "title": "9: Falschparker"
+      }
+     }
+    ],
+    "location": "Hormayrgasse",
+    "name": "I20261203-0039",
+    "owner": "WL",
+    "parentName": "I20261203-0039",
+    "priority": "1",
+    "reasonId": 25,
+    "reasonName": "Falschparker",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "9"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 109,
+      "lineName": "9",
+      "vehicleType": "ptTram"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-03T15:30:00.000+0100",
+     "lastUpdate": "2026-12-03T15:30:00.000+0100",
+     "start": "2026-12-03T15:29:00.000+0100"
+    },
+    "title": "9: Falschparker"
    },
    {
     "alertCause": "undefined alert cause",
@@ -628,29 +676,6 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nwegen Feuerwehreinsatz",
-    "name": "R1907-466",
-    "owner": "WL",
-    "parentName": "R1907-466",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "66A"
-    ],
-    "relatedStops": [
-     1907
-    ],
-    "time": {
-     "end": "2026-12-03T15:16:00.000+0100",
-     "start": "2026-12-03T14:16:35.000+0100"
-    },
-    "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
     "description": "Bauarbeiten\nBusse halten Salvatorianerplatz",
     "name": "R1974-466",
     "owner": "WL",
@@ -674,25 +699,48 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nwegen Feuerwehreinsatz",
-    "name": "R2305-466",
+    "description": "Rettungseinsatz\nBetrieb über Brünner Straße",
+    "name": "R2172-127",
     "owner": "WL",
-    "parentName": "R2305-466",
+    "parentName": "R2172-127",
     "priority": "1",
     "reasonId": 0,
     "reasonName": "undefined",
     "refTrafficInfoCategoryId": 3,
     "relatedLines": [
-     "66A"
+     "27"
     ],
     "relatedStops": [
-     2305
+     2172
     ],
     "time": {
-     "end": "2026-12-03T15:23:00.000+0100",
-     "start": "2026-12-03T14:23:38.000+0100"
+     "end": "2026-12-03T16:21:00.000+0100",
+     "start": "2026-12-03T15:22:14.000+0100"
     },
-    "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz"
+    "title": "Rettungseinsatz\nBetrieb über Brünner Straße"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Rettungseinsatz\nBetrieb ab Koloniestraße",
+    "name": "R2173-127",
+    "owner": "WL",
+    "parentName": "R2173-127",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "27"
+    ],
+    "relatedStops": [
+     2173
+    ],
+    "time": {
+     "end": "2026-12-03T16:20:00.000+0100",
+     "start": "2026-12-03T15:21:44.000+0100"
+    },
+    "title": "Rettungseinsatz\nBetrieb ab Koloniestraße"
    },
    {
     "alertCause": "undefined alert cause",
