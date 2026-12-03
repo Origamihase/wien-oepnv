@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261203-0055, I20261203-0045-F01, I20261203-0045-F02, I20261203-0050-F01, I20261203-0040, I20261203-0046, I20261203-0051-F01, I20261203-0051-F02, I20261203-0054, I20261203-0043, I20261203-0048, I20261203-0052, I20261203-0031, I20261203-0056, I20261203-0036-F01, I20261020-0029, I20261203-0044, I20261203-0049, I20260909-0007, I20260925-0011"
+    "trafficInfoNameList": "I20261203-0050-F01, I20261203-0056-F01, I20261203-0040, I20261203-0046, I20261203-0051-F01, I20261203-0054-F01, I20261203-0054-F02, I20261203-0048, I20261203-0052, I20261203-0031, I20261203-0036-F01, I20261020-0029, I20260909-0007, I20260925-0011"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R401-101, R318-437, R293-474, R2379-626, R2373-126, R2558-125, R1880-101, R1881-101, R1882-101, R1883-101, R1884-101, R1875-101, R1876-101, R2378-626, R2343-125, R2343-626, R2359-125, R2370-125, R2371-125, R2372-125, R2373-127, R2373-125, R2345-127, R2380-626, R3886-480, R1974-466, R1199-205, R383-440, R383-112, R383-105, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R401-101, R318-437, R293-474, R2379-626, R2373-126, R2373-127, R2373-125, R2372-125, R2371-125, R2558-125, R1880-101, R1881-101, R1882-101, R1883-101, R1884-101, R1875-101, R1876-101, R2378-626, R2343-125, R2343-626, R2370-125, R2359-125, R2345-127, R2380-626, R3886-480, R1974-466, R1199-205, R383-440, R383-112, R383-105, R3370-469, R3369-469, R3368-469, R3367-469, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -307,191 +307,6 @@
     "title": "16A: Verkehrsüberlastung"
    },
    {
-    "alertCause": "police activity",
-    "alertCauseId": 3,
-    "attributes": {
-     "relatedLineTypes": {
-      "17A": "ptBusCity"
-     }
-    },
-    "description": "Linie 17A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Polizeieinsatz.",
-    "descriptionHTML": "<p>Linie 17A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Polizeieinsatz.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 17A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Polizeieinsatz.</p>",
-       "descriptionPlain": "Linie 17A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Polizeieinsatz.",
-       "title": "17A: Polizeieinsatz"
-      }
-     }
-    ],
-    "name": "I20261203-0043",
-    "owner": "WL",
-    "parentName": "I20261203-0043",
-    "priority": "1",
-    "reasonId": 47,
-    "reasonName": "Polizeieinsatz",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "17A"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 417,
-      "lineName": "17A",
-      "vehicleType": "ptBusCity"
-     }
-    ],
-    "relatedStops": [
-     1979
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-03T15:55:00.000+0100",
-     "lastUpdate": "2026-12-03T15:55:00.000+0100",
-     "resume": "2026-12-03T15:55:00.000+0100",
-     "start": "2026-12-03T15:55:00.000+0100"
-    },
-    "title": "17A: Polizeieinsatz"
-   },
-   {
-    "alertCause": "heavy traffic",
-    "alertCauseId": 60,
-    "attributes": {
-     "relatedLineTypes": {
-      "60A": "ptBusCity"
-     }
-    },
-    "description": "Linie 60A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsüberlastung.",
-    "descriptionHTML": "<p>Linie 60A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Verkehrsüberlastung.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 60A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Verkehrsüberlastung.</p>",
-       "descriptionPlain": "Linie 60A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsüberlastung.",
-       "title": "60A: Verkehrsüberlastung"
-      }
-     }
-    ],
-    "name": "I20261203-0044",
-    "owner": "WL",
-    "parentName": "I20261203-0044",
-    "priority": "1",
-    "reasonId": 46,
-    "reasonName": "Verkehrsüberlastung",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "60A"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 460,
-      "lineName": "60A",
-      "vehicleType": "ptBusCity"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-03T15:57:00.000+0100",
-     "lastUpdate": "2026-12-03T15:57:00.000+0100",
-     "resume": "2026-12-03T15:57:00.000+0100",
-     "start": "2026-12-03T15:57:00.000+0100"
-    },
-    "title": "60A: Verkehrsüberlastung"
-   },
-   {
-    "alertCause": "police activity",
-    "alertCauseId": 3,
-    "attributes": {
-     "relatedLineTypes": {
-      "43": "ptTram"
-     }
-    },
-    "description": "Linie 43: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 43: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 43: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 43: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "43: Polizeieinsatz"
-      }
-     }
-    ],
-    "location": "Hernalser Hauptstraße",
-    "name": "I20261203-0045-F01",
-    "owner": "WL",
-    "parentName": "I20261203-0045",
-    "priority": "1",
-    "reasonId": 47,
-    "reasonName": "Polizeieinsatz",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "43"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 143,
-      "lineName": "43",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-03T16:24:00.000+0100",
-     "lastUpdate": "2026-12-03T16:24:00.000+0100",
-     "resume": "2026-12-03T16:24:00.000+0100",
-     "start": "2026-12-03T15:57:00.000+0100"
-    },
-    "title": "43: Polizeieinsatz"
-   },
-   {
-    "alertCause": "police activity",
-    "alertCauseId": 3,
-    "attributes": {
-     "relatedLineTypes": {
-      "9": "ptTram"
-     }
-    },
-    "description": "Linie 9: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 9: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 9: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 9: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "9: Polizeieinsatz"
-      }
-     }
-    ],
-    "location": "Hernalser Hauptstraße",
-    "name": "I20261203-0045-F02",
-    "owner": "WL",
-    "parentName": "I20261203-0045",
-    "priority": "1",
-    "reasonId": 47,
-    "reasonName": "Polizeieinsatz",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "9"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 109,
-      "lineName": "9",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-03T16:24:00.000+0100",
-     "lastUpdate": "2026-12-03T16:24:00.000+0100",
-     "resume": "2026-12-03T16:24:00.000+0100",
-     "start": "2026-12-03T15:57:00.000+0100"
-    },
-    "title": "9: Polizeieinsatz"
-   },
-   {
     "alertCause": "heavy traffic",
     "alertCauseId": 60,
     "attributes": {
@@ -580,50 +395,6 @@
      "start": "2026-12-03T16:32:00.000+0100"
     },
     "title": "4A: Verkehrsüberlastung"
-   },
-   {
-    "alertCause": "heavy traffic",
-    "alertCauseId": 60,
-    "attributes": {
-     "relatedLineTypes": {
-      "7A": "ptBusCity"
-     }
-    },
-    "description": "Linie 7A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsüberlastung.",
-    "descriptionHTML": "<p>Linie 7A:<br>Unregelmäßige Intervalle in beiden Richtungen.</p><p>Grund: Verkehrsüberlastung.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 7A:<br>Unregelmäßige Intervalle in beiden Richtungen.</p><p>Grund: Verkehrsüberlastung.</p>",
-       "descriptionPlain": "Linie 7A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsüberlastung.",
-       "title": "7A: Verkehrsüberlastung"
-      }
-     }
-    ],
-    "name": "I20261203-0049",
-    "owner": "WL",
-    "parentName": "I20261203-0049",
-    "priority": "1",
-    "reasonId": 46,
-    "reasonName": "Verkehrsüberlastung",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "7A"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 407,
-      "lineName": "7A",
-      "vehicleType": "ptBusCity"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-03T16:33:00.000+0100",
-     "lastUpdate": "2026-12-03T16:33:00.000+0100",
-     "start": "2026-12-03T16:32:00.000+0100"
-    },
-    "title": "7A: Verkehrsüberlastung"
    },
    {
     "alertCause": "undefined alert cause",
@@ -720,52 +491,6 @@
     "title": "1: Verkehrsunfall"
    },
    {
-    "alertCause": "accident",
-    "alertCauseId": 77,
-    "attributes": {
-     "relatedLineTypes": {
-      "LB": "ptTramWLB"
-     }
-    },
-    "description": "Linie Badner Bahn: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie Badner Bahn: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie Badner Bahn: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie Badner Bahn: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "Badner Bahn: Verkehrsunfall"
-      }
-     }
-    ],
-    "location": "Akademiestraße",
-    "name": "I20261203-0051-F02",
-    "owner": "WL",
-    "parentName": "I20261203-0051",
-    "priority": "1",
-    "reasonId": 12,
-    "reasonName": "Verkehrsunfall",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "LB"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 399,
-      "lineName": "LB",
-      "vehicleType": "ptTramWLB"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-03T16:56:00.000+0100",
-     "lastUpdate": "2026-12-03T16:56:00.000+0100",
-     "resume": "2026-12-03T16:56:00.000+0100",
-     "start": "2026-12-03T16:52:00.000+0100"
-    },
-    "title": "Badner Bahn: Verkehrsunfall"
-   },
-   {
     "alertCause": "heavy traffic",
     "alertCauseId": 60,
     "attributes": {
@@ -815,23 +540,22 @@
     "alertCauseId": 70,
     "attributes": {
      "relatedLineTypes": {
-      "12": "ptTram",
       "5": "ptTram"
      }
     },
-    "description": "Linie 5: Umleitung in Richtung Praterstern S U zwischen Alserbachstraße und Franz-Josefs-Bahnhof S über Nußdorfer Straße U - Liechtenwerder Platz. Linie 12: Umleitung in Richtung Hillerstraße zwischen Alserbachstraße und Franz-Josefs-Bahnhof S über Liechtenwerder Platz. Voraussichtliche Dauer: 19:30 Uhr. Grund: Gegenstände im Gleis im Bereich Alserbachstraße.",
-    "descriptionHTML": "<p><strong>Linie 5: </strong><br>Umleitung in Richtung Praterstern S U <br>zwischen Alserbachstraße und Franz-Josefs-Bahnhof S<br>über Nußdorfer Straße U - Liechtenwerder Platz.<br><strong>Linie 12:</strong><br>Umleitung in Richtung Hillerstraße<br>zwischen Alserbachstraße und Franz-Josefs-Bahnhof S <br>über Liechtenwerder Platz.</p><p>Voraussichtliche Dauer: 19:30 Uhr.</p><p>Grund: Gegenstände im Gleis im Bereich Alserbachstraße.</p>",
+    "description": "Linie 5: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 5: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p><strong>Linie 5: </strong><br>Umleitung in Richtung Praterstern S U <br>zwischen Alserbachstraße und Franz-Josefs-Bahnhof S<br>über Nußdorfer Straße U - Liechtenwerder Platz.<br><strong>Linie 12:</strong><br>Umleitung in Richtung Hillerstraße<br>zwischen Alserbachstraße und Franz-Josefs-Bahnhof S <br>über Liechtenwerder Platz.</p><p>Voraussichtliche Dauer: 19:30 Uhr.</p><p>Grund: Gegenstände im Gleis im Bereich Alserbachstraße.</p>",
-       "descriptionPlain": "Linie 5: Umleitung in Richtung Praterstern S U zwischen Alserbachstraße und Franz-Josefs-Bahnhof S über Nußdorfer Straße U - Liechtenwerder Platz. Linie 12: Umleitung in Richtung Hillerstraße zwischen Alserbachstraße und Franz-Josefs-Bahnhof S über Liechtenwerder Platz. Voraussichtliche Dauer: 19:30 Uhr. Grund: Gegenstände im Gleis im Bereich Alserbachstraße.",
-       "title": "5, 12: Gegenstände im Gleis"
+       "descriptionHtml": "<p>Linie 5: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 5: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "5: Gegenstände im Gleis"
       }
      }
     ],
     "location": "Alserbachstraße",
-    "name": "I20261203-0054",
+    "name": "I20261203-0054-F01",
     "owner": "WL",
     "parentName": "I20261203-0054",
     "priority": "1",
@@ -839,15 +563,55 @@
     "reasonName": "Gegenstände im Gleis",
     "refTrafficInfoCategoryId": 2,
     "relatedLines": [
-     "5",
-     "12"
+     "5"
     ],
     "relatedLinesDetails": [
      {
       "lineId": 105,
       "lineName": "5",
       "vehicleType": "ptTram"
-     },
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-03T18:54:00.000+0100",
+     "lastUpdate": "2026-12-03T18:54:00.000+0100",
+     "resume": "2026-12-03T18:54:00.000+0100",
+     "start": "2026-12-03T17:12:00.000+0100"
+    },
+    "title": "5: Gegenstände im Gleis"
+   },
+   {
+    "alertCause": "object on the line",
+    "alertCauseId": 70,
+    "attributes": {
+     "relatedLineTypes": {
+      "12": "ptTram"
+     }
+    },
+    "description": "Linie 12: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 12: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 12: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 12: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "12: Gegenstände im Gleis"
+      }
+     }
+    ],
+    "location": "Alserbachstraße",
+    "name": "I20261203-0054-F02",
+    "owner": "WL",
+    "parentName": "I20261203-0054",
+    "priority": "1",
+    "reasonId": 43,
+    "reasonName": "Gegenstände im Gleis",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "12"
+    ],
+    "relatedLinesDetails": [
      {
       "lineId": 112,
       "lineName": "12",
@@ -856,56 +620,12 @@
     ],
     "status": "active",
     "time": {
-     "created": "2026-12-03T17:13:00.000+0100",
-     "lastUpdate": "2026-12-03T18:15:00.000+0100",
+     "created": "2026-12-03T18:54:00.000+0100",
+     "lastUpdate": "2026-12-03T18:54:00.000+0100",
+     "resume": "2026-12-03T18:54:00.000+0100",
      "start": "2026-12-03T17:12:00.000+0100"
     },
-    "title": "5, 12: Gegenstände im Gleis"
-   },
-   {
-    "alertCause": "defective vehicle",
-    "alertCauseId": 53,
-    "attributes": {
-     "relatedLineTypes": {
-      "U4": "ptMetro"
-     }
-    },
-    "description": "Linie U4: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
-    "descriptionHTML": "<p><strong>Linie U4:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Schadhaftes Fahrzeug.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p><strong>Linie U4:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Schadhaftes Fahrzeug.</p>",
-       "descriptionPlain": "Linie U4: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
-       "title": "U4: Schadhaftes Fahrzeug"
-      }
-     }
-    ],
-    "name": "I20261203-0055",
-    "owner": "WL",
-    "parentName": "I20261203-0055",
-    "priority": "1",
-    "reasonId": 20,
-    "reasonName": "Schadhaftes Fahrzeug",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "U4"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 304,
-      "lineName": "U4",
-      "vehicleType": "ptMetro"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-03T17:32:00.000+0100",
-     "lastUpdate": "2026-12-03T17:32:00.000+0100",
-     "resume": "2026-12-03T17:31:00.000+0100",
-     "start": "2026-12-03T17:31:00.000+0100"
-    },
-    "title": "U4: Schadhaftes Fahrzeug"
+    "title": "12: Gegenstände im Gleis"
    },
    {
     "alertCause": "defective vehicle",
@@ -915,19 +635,19 @@
       "69A": "ptBusCity"
      }
     },
-    "description": "Linie 69A: Fahrtbehinderung in Richtung Simmering S U. Voraussichtliche Dauer: 19:00 Uhr. Grund: Schadhafter PKW im Bereich Alfred-Adler-Straße # Maria-Lassnig-Straße.",
-    "descriptionHTML": "<p>Linie 69A:<br>Fahrtbehinderung in Richtung Simmering S U.</p><p>Voraussichtliche Dauer: 19:00 Uhr.</p><p>Grund: Schadhafter PKW im Bereich Alfred-Adler-Straße # Maria-Lassnig-Straße.</p>",
+    "description": "Linie 69A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 69A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p>Linie 69A:<br>Fahrtbehinderung in Richtung Simmering S U.</p><p>Voraussichtliche Dauer: 19:00 Uhr.</p><p>Grund: Schadhafter PKW im Bereich Alfred-Adler-Straße # Maria-Lassnig-Straße.</p>",
-       "descriptionPlain": "Linie 69A: Fahrtbehinderung in Richtung Simmering S U. Voraussichtliche Dauer: 19:00 Uhr. Grund: Schadhafter PKW im Bereich Alfred-Adler-Straße # Maria-Lassnig-Straße.",
+       "descriptionHtml": "<p>Linie 69A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 69A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
        "title": "69A: Schadhafter PKW"
       }
      }
     ],
     "location": "Alfred-Adler-Straße / Maria-Lassnig-Straße",
-    "name": "I20261203-0056",
+    "name": "I20261203-0056-F01",
     "owner": "WL",
     "parentName": "I20261203-0056",
     "priority": "1",
@@ -946,8 +666,9 @@
     ],
     "status": "active",
     "time": {
-     "created": "2026-12-03T18:29:00.000+0100",
-     "lastUpdate": "2026-12-03T18:29:00.000+0100",
+     "created": "2026-12-03T18:46:00.000+0100",
+     "lastUpdate": "2026-12-03T18:46:00.000+0100",
+     "resume": "2026-12-03T18:46:00.000+0100",
      "start": "2026-12-03T18:27:00.000+0100"
     },
     "title": "69A: Schadhafter PKW"
@@ -1526,6 +1247,98 @@
      "start": "2026-12-03T00:00:21.000+0100"
     },
     "title": "Bauarbeiten\nBusse halten Pasettistraße vor Hellwagstraße (bei Linie 5A)"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Schadhafter PKW\nBetrieb ab Arsenalsteg",
+    "name": "R3367-469",
+    "owner": "WL",
+    "parentName": "R3367-469",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "69A"
+    ],
+    "relatedStops": [
+     3367
+    ],
+    "time": {
+     "end": "2026-12-03T19:39:00.000+0100",
+     "start": "2026-12-03T18:39:59.000+0100"
+    },
+    "title": "Schadhafter PKW\nBetrieb ab Arsenalsteg"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Schadhafter PKW\nBetrieb ab Arsenalsteg",
+    "name": "R3368-469",
+    "owner": "WL",
+    "parentName": "R3368-469",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "69A"
+    ],
+    "relatedStops": [
+     3368
+    ],
+    "time": {
+     "end": "2026-12-03T19:39:00.000+0100",
+     "start": "2026-12-03T18:39:59.000+0100"
+    },
+    "title": "Schadhafter PKW\nBetrieb ab Arsenalsteg"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nSchadhafter PKW",
+    "name": "R3369-469",
+    "owner": "WL",
+    "parentName": "R3369-469",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "69A"
+    ],
+    "relatedStops": [
+     3369
+    ],
+    "time": {
+     "end": "2026-12-03T19:32:00.000+0100",
+     "start": "2026-12-03T18:33:29.000+0100"
+    },
+    "title": "Fahrtbehinderung\nSchadhafter PKW"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nSchadhafter PKW",
+    "name": "R3370-469",
+    "owner": "WL",
+    "parentName": "R3370-469",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "69A"
+    ],
+    "relatedStops": [
+     3370
+    ],
+    "time": {
+     "end": "2026-12-03T19:32:00.000+0100",
+     "start": "2026-12-03T18:33:29.000+0100"
+    },
+    "title": "Fahrtbehinderung\nSchadhafter PKW"
    },
    {
     "alertCause": "undefined alert cause",

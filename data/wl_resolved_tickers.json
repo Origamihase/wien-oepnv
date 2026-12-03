@@ -3,6 +3,22 @@
  "description": "Display-board tickers (stoerungkurz) of Wiener-Linien incidents WL marked resolved. src/providers/wl_resolved.py drops them while WL still sends them; key = name|start|title. owners: name|start of each ticker -> the incident its start dates, the ticker's title then and, for a ticker rewritten for a newer incident, that incident's begin (rewritten_starts).",
  "tickers": [],
  "owners": {
+  "R3367-469|2026-12-03T18:39:59.000+0100": {
+   "incident": "I20261203-0056",
+   "title": "Schadhafter PKW\nBetrieb ab Arsenalsteg"
+  },
+  "R3368-469|2026-12-03T18:39:59.000+0100": {
+   "incident": "I20261203-0056",
+   "title": "Schadhafter PKW\nBetrieb ab Arsenalsteg"
+  },
+  "R3369-469|2026-12-03T18:33:29.000+0100": {
+   "incident": "I20261203-0056",
+   "title": "Fahrtbehinderung\nSchadhafter PKW"
+  },
+  "R3370-469|2026-12-03T18:33:29.000+0100": {
+   "incident": "I20261203-0056",
+   "title": "Fahrtbehinderung\nSchadhafter PKW"
+  },
   "R383-105|2026-12-03T18:08:29.000+0100": {
    "incident": "I20261203-0054",
    "title": "Gleisschaden\nBetrieb über Li. 37+D"
