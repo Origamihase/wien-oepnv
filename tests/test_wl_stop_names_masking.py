@@ -8,7 +8,62 @@ and its direction drops "Kurpark". Only "Laaer Berg" was shielded.
 
 from __future__ import annotations
 
+from collections.abc import Iterator
+from typing import Any
+
+import pytest
+
+from src.feed_build import masking
 from src.feed_build.masking import _mask_entities, _station_entity_names, _wl_stop_names
+
+# The entries as data/stations.json held them on 15.11.2026. The weekly
+# directory refresh follows WL's own data: on 22.11.2026 the stop
+# "Laaer Berg, Kurpark Nordosteingang" left it, and the two tests that read
+# the live directory turned red. The tests check how the masker treats a
+# directory entry, so they bring their own directory.
+_DIRECTORY: list[dict[str, Any]] = [
+    {
+        "name": "Wien Kurpark Nordosteingang (WL)",
+        "in_vienna": True,
+        "aliases": ["Wien Kurpark Nordosteingang (WL)"],
+        "wl_stops": [{"stop_id": "4836", "name": "Laaer Berg, Kurpark Nordosteingang"}],
+    },
+    {
+        "name": "Wien Atzgersdorf Friedhof (WL)",
+        "in_vienna": True,
+        "aliases": ["Wien Atzgersdorf Friedhof (WL)"],
+        "wl_stops": [{"stop_id": "1811", "name": "Atzgersdorf, Friedhof"}],
+    },
+    {
+        "name": "Wien Liesing Feuerwache (WL)",
+        "in_vienna": True,
+        "aliases": ["Wien Liesing Feuerwache (WL)"],
+        "wl_stops": [
+            {"stop_id": "1816", "name": "Liesing, Feuerwache"},
+            {"stop_id": "1822", "name": "Liesing-Feuerwache"},
+        ],
+    },
+]
+
+_CACHED = (
+    masking._station_entity_names,
+    masking._station_entity_pattern,
+    masking._declined_station_names,
+    masking._declined_station_pattern,
+)
+
+
+def _clear_caches() -> None:
+    for cached in _CACHED:
+        cached.cache_clear()
+
+
+@pytest.fixture(autouse=True)
+def _fixed_directory(monkeypatch: pytest.MonkeyPatch) -> Iterator[None]:
+    monkeypatch.setattr("src.utils.stations._station_entries", lambda: _DIRECTORY)
+    _clear_caches()
+    yield
+    _clear_caches()
 
 
 def _shielded(text: str) -> list[str]:

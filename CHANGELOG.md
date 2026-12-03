@@ -21,6 +21,10 @@ KI-Wächter die Entscheidung kennt und nicht als Fehler meldet (Betreiberentsche
 
 ## [Unreleased]
 
+### Dezember 2026
+
+- [Donnerstag, 3. Dezember 2026](changelog/2026-12-03.md)
+
 ### November 2026
 
 - [Samstag, 14. November 2026](changelog/2026-11-14.md)
