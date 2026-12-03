@@ -59,6 +59,8 @@ Diagramm dieselbe Information zusätzlich als Fließtext darunter.
 - [13. Wo ein Satz endet: der Punkt einer Abkürzung (seit 2026-11-12)](architecture-teil-16.md#13-wo-ein-satz-endet-der-punkt-einer-abkürzung-seit-2026-11-12)
 - [14. Gemini entscheidet, wo die Regeln eine Störung offen lassen (seit 2026-11-12)](architecture-teil-16.md#14-gemini-entscheidet-wo-die-regeln-eine-störung-offen-lassen-seit-2026-11-12)
 - [15. Was nicht möglich ist, steht vorn (seit 2026-11-13)](architecture-teil-16.md#15-was-nicht-möglich-ist-steht-vorn-seit-2026-11-13)
+- [16. Ein langer WL-Hinweis sagt zuerst, was nicht fährt (seit 2026-12-03)](architecture-teil-16.md#16-ein-langer-wl-hinweis-sagt-zuerst-was-nicht-fährt-seit-2026-12-03)
+- [17. Straßenname mit fehlendem Doppelbuchstaben (seit 2026-12-03)](architecture-teil-16.md#17-straßenname-mit-fehlendem-doppelbuchstaben-seit-2026-12-03)
 
 ---
 

@@ -18,6 +18,7 @@ from .oebb_single_trains import _oebb_single_trains_only
 from .wl_measures import (
     _collapse_repeated_wl_line_segments, _strip_wl_description_line_prefix, _tidy_wl_dangling_location,
 )
+from .wl_name_typos import repair_dropped_double_letters
 from .wl_spacing import repair_wl_spacing
 
 __all__ = [
@@ -145,7 +146,9 @@ def _post_filter_wl(items: list[Any]) -> list[Any]:
         prefix_lines: list[str] = []
         title = item.get("title")
         if isinstance(title, str) and title:
-            cleaned = re.sub(r"\s+", " ", title).strip()
+            # A street that lost a double letter ("Grillgase") goes back
+            # first, in title and text (``wl_name_typos``).
+            cleaned = repair_dropped_double_letters(re.sub(r"\s+", " ", title).strip())
             # Rebuild a stacked or non-canonical line prefix (e.g.
             # ``40: 40+41: Betrieb ab Gersthof`` →
             # ``40/41: Betrieb ab Gersthof``). Only touches items where
@@ -193,7 +196,7 @@ def _post_filter_wl(items: list[Any]) -> list[Any]:
             # since 23.11.2026): every step below expects "Linie 44: …".
             stripped = _tidy_wl_dangling_location(
                 _strip_wl_description_line_prefix(
-                    _collapse_repeated_wl_line_segments(repair_wl_spacing(desc))
+                    _collapse_repeated_wl_line_segments(repair_wl_spacing(repair_dropped_double_letters(desc)))
                 )
             )
             # Störung descriptions repeat the line code without the colon
