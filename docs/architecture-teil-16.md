@@ -438,3 +438,24 @@ Straßenname des Verzeichnisses ist, bleibt stehen. Nur Namen mit
 Straßenendung („-gasse“, „-straße“, „-platz“ …) und mindestens acht
 Zeichen zählen, damit kein gewöhnliches Wort getroffen wird.
 Tests: `tests/test_wl_name_typos.py`.
+
+## 18. Englisch: „Linie X benützen“ und „Züge der Linien X halten“ (seit 2026-12-03)
+
+WL schreibt die Aufforderung, auf eine andere Linie auszuweichen, als
+Infinitiv ohne Subjekt: „Linie 25 in Tokiostraße benützen; Züge halten bei
+Linie 31.“ Das Übersetzungsmodell las das verschieden: „Use 25 line in
+Tokiostraße“ (Feed vom 02.12.2026) oder „Use line 25 in Tokiostraße; use
+trains stop …“. `src/feed_build/use_line_en.py` schreibt „Linie(n) X …
+benützen/benutzen“ am Satzanfang (auch nach „ - “) vor der Übersetzung als
+WLs Standardverweis „Weichen Sie ersatzweise auf die Linie X …“, den das
+Glossar als „alternatively use line X“ wiedergibt, wie „10A ausweichen“
+(`_USE_LINE_INSTEAD_RE` in `pretranslate.py`). „Bitte Linie 2 benützen“ hat ein Subjekt und
+bleibt. Fahrzeuge mit ihren Linien vor dem Verb, „Züge der Linien 5 und 12
+Halten bei den Linien 43 und 44“ (Anzeigetafel 26.11.2026, Verb groß),
+trennten die Glossarform „Züge halten“; das Modell schrieb „Hold on lines 43
+and 44“. Die Linien rücken als Kennzeichnung nach vorn: „Linien 5 und 12:
+Züge halten …“ → „Lines 5 and 12: trains stop at the stops of lines 43 and
+44“. „… halten nicht in der Station“ behält seine Form. Nur Englisch; unter
+3478 deutschen Feed-Texten seit August ändern sich vor der Übersetzung nur
+die zehn mit diesen Formen.
+Tests: `tests/test_en_use_line_referral.py`.

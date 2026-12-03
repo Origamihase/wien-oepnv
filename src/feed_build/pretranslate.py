@@ -12,6 +12,7 @@ from collections.abc import Callable
 from ..feed.glossary import _FIELD_LABEL_EN
 
 from .masking import _station_base_forms
+from .use_line_en import _use_line_as_referral, _vehicle_lines_first
 
 __all__ = [
     "_HOUR_ONLY_CLOCK_RE", "_DECIMAL_COMMA_RE", "_normalise_for_translation", "_LABEL_RECORD_RE", "_MIN_LABELS_FOR_RECORD",
@@ -91,7 +92,8 @@ _STOP_OF_LINE_RE: re.Pattern[str] = re.compile(
 # never written, and the model read "hält" as "holds" ("replacement bus 26E
 # holds Karl-Waldbrunner-Platz ahead of …", 09.10.2026) or left the "at"
 # out. "hält an" and "hält bei Haltestelle der Linie" are glossary forms of
-# their own for that reason.
+# their own for that reason. Vehicles that name their lines ("Züge der
+# Linien 5 und 12 Halten …") are rewritten first (``use_line_en``).
 _STOP_LINE = r"(?:[A-Z]?\d{1,3}[A-Z]?|[A-Z])"
 _STOP_VERB = (
     r"\b(?i:(Busse|Züge|Ersatzbusse) halten?"
@@ -323,13 +325,14 @@ def _normalise_for_translation(text: str) -> str:
         text = pattern.sub(replacement, text)
     text = _ALTERNATIVE_LINES_AUS_RE.sub(r"\1", text)
     text = _USE_LINE_INSTEAD_RE.sub(r"Weichen Sie ersatzweise auf die Linie \1", text)
+    text = _use_line_as_referral(text)
     for rule, rewrite in _STOP_NOT_SERVED_RULES:
         text = rule.sub(rewrite, text)
     text = _GLOSSED_MODAL_PARTICIPLE_RE.sub(_join_glossed_verb, text)
     text = _GLOSSED_PARTICIPLE_RE.sub(_join_glossed_verb, text)
     text = _STOP_OF_LINE_RE.sub("bei Haltestelle der Linie ", text)
     text = _BOARDING_AT_LINE_RE.sub(r"\1 bei Haltestelle der Linie ", text)
-    text = _normalise_stop_verbs(text)
+    text = _normalise_stop_verbs(_vehicle_lines_first(text))
     text = _PLACE_AFTER_CROSS_STREET_RE.sub(r"\1\2 unmittelbar nach ", text)
     return _CLOCK_SUFFIX_RE.sub("", text)
 

@@ -61,6 +61,7 @@ Diagramm dieselbe Information zusätzlich als Fließtext darunter.
 - [15. Was nicht möglich ist, steht vorn (seit 2026-11-13)](architecture-teil-16.md#15-was-nicht-möglich-ist-steht-vorn-seit-2026-11-13)
 - [16. Ein langer WL-Hinweis sagt zuerst, was nicht fährt (seit 2026-12-03)](architecture-teil-16.md#16-ein-langer-wl-hinweis-sagt-zuerst-was-nicht-fährt-seit-2026-12-03)
 - [17. Straßenname mit fehlendem Doppelbuchstaben (seit 2026-12-03)](architecture-teil-16.md#17-straßenname-mit-fehlendem-doppelbuchstaben-seit-2026-12-03)
+- [18. Englisch: „Linie X benützen“ und „Züge der Linien X halten“ (seit 2026-12-03)](architecture-teil-16.md#18-englisch-linie-x-benützen-und-züge-der-linien-x-halten-seit-2026-12-03)
 
 ---
 
