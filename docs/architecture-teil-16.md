@@ -311,7 +311,10 @@ Antworten und baut denselben Feed.
 **Probelauf.** `scripts/ki_entscheidung_probe.py` (Workflow
 `ki-entscheidung-probe.yml`: von Hand und bei einem Push auf einen Zweig, der
 das Paket, den Konnektor, das Skript oder die Fallsammlung ändert) legt Gemini
-die 20 unklaren Meldungen des Nachspiels vor, jede mit den anderen Meldungen
+die unklaren Meldungen des Nachspiels vor (20, seit 03.12.2026 18: „30:
+Schadhafter Zug“ und „5A: Verunreinigung“ nennen ihre Ursache in WLs erster
+Tafelzeile, die seither als Ursache gilt, `_board_split`, und die Regeln
+entscheiden beide als plötzlich), jede mit den anderen Meldungen
 ihrer Linien zu ihrem Zeitpunkt und mit der Antwort, die ein Leser der Quelle
 erwartet (`data/samples/ki_entscheidung_faelle.json`). Er fragt wie der Build
 (derselbe Prompt, dieselbe Kette, vier Meldungen je Anfrage), wiederholt einen
