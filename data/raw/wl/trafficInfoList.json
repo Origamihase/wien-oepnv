@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20260909-0007, I20260925-0011, I20261020-0029, I20261203-0004, I20261203-0008-F01, I20261203-0009, I20261203-0011-F01-F01, I20261203-0012, I20261203-0013, I20261203-0013-F01, I20261203-0014"
+    "trafficInfoNameList": "I20261203-0011-F01-F01, I20261203-0015-F01, I20261203-0014, I20261203-0004, I20261203-0009, I20261203-0013-F01, I20261020-0029, I20260909-0007, I20260925-0011"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R401-101, R318-437, R293-474, R1883-101, R1882-101, R1881-101, R2378-626, R2343-125, R2343-626, R1880-101, R1876-101, R2380-626, R2379-626, R2373-126, R2373-127, R2373-125, R2372-125, R2371-125, R2370-125, R2359-125, R2345-127, R2558-125, R1875-101, R1884-101, R3886-480, R1974-466, R1199-205, R40-413, R693-413, R2374-126, R2375-126, R3005-126, R3113-126, R3068-126, R3196-126, R3192-126, R3191-126, R3197-126, R3193-126, R5728-126, R1315-141, R1316-141, R1282-410, R2986-410, R2988-410, R2987-410, R2989-410, R2981-410, R2964-410, R2227-0, R2192-0, R2201-0, R2205-0, R2206-0, R2207-0, R2208-0, R2209-0, R2210-0, R2226-0, R2222-0, R2221-0, R2220-0, R2219-0, R2218-0, R2217-0, R2216-0, R2213-0, R2212-0, R2200-0, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R401-101, R318-437, R293-474, R1883-101, R1884-101, R1875-101, R2345-127, R2380-626, R2379-626, R2373-126, R2373-127, R2373-125, R2372-125, R2371-125, R2370-125, R2359-125, R2558-125, R1881-101, R1882-101, R1876-101, R1880-101, R2378-626, R2343-125, R2343-626, R3886-480, R1974-466, R1199-205, R2375-126, R2374-126, R3068-126, R3005-126, R3113-126, R3197-126, R3196-126, R3193-126, R3192-126, R3191-126, R5728-126, R1315-141, R1316-141, R1282-410, R2989-410, R2964-410, R2981-410, R2986-410, R2987-410, R2988-410, R2227-0, R2210-0, R2209-0, R2208-0, R2207-0, R2206-0, R2205-0, R2201-0, R2192-0, R2226-0, R2222-0, R2221-0, R2220-0, R2219-0, R2218-0, R2217-0, R2216-0, R2213-0, R2212-0, R2200-0, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -219,51 +219,6 @@
     "title": "U2: Schadhaftes Fahrzeug"
    },
    {
-    "alertCause": "defective vehicle",
-    "alertCauseId": 53,
-    "attributes": {
-     "relatedLineTypes": {
-      "U4": "ptMetro"
-     }
-    },
-    "description": "Linie U4: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie U4: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie U4: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie U4: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "U4: Schadhaftes Fahrzeug"
-      }
-     }
-    ],
-    "name": "I20261203-0008-F01",
-    "owner": "WL",
-    "parentName": "I20261203-0008",
-    "priority": "1",
-    "reasonId": 20,
-    "reasonName": "Schadhaftes Fahrzeug",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "U4"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 304,
-      "lineName": "U4",
-      "vehicleType": "ptMetro"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-03T08:19:00.000+0100",
-     "lastUpdate": "2026-12-03T08:19:00.000+0100",
-     "resume": "2026-12-03T08:19:00.000+0100",
-     "start": "2026-12-03T07:56:00.000+0100"
-    },
-    "title": "U4: Schadhaftes Fahrzeug"
-   },
-   {
     "alertCause": "heavy traffic",
     "alertCauseId": 60,
     "attributes": {
@@ -355,106 +310,6 @@
      "start": "2026-12-03T08:27:00.000+0100"
     },
     "title": "U6: Rettungseinsatz"
-   },
-   {
-    "alertCause": "accident",
-    "alertCauseId": 77,
-    "attributes": {
-     "relatedLineTypes": {
-      "25": "ptTram",
-      "26": "ptTram"
-     }
-    },
-    "description": "Linie 25: Unregelmäßige Intervalle in beiden Richtungen. Linie 26: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsunfall.",
-    "descriptionHTML": "<p><strong>Linie 25:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br>Linie 26:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Verkehrsunfall.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p><strong>Linie 25:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br>Linie 26:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Verkehrsunfall.</p>",
-       "descriptionPlain": "Linie 25: Unregelmäßige Intervalle in beiden Richtungen. Linie 26: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsunfall.",
-       "title": "26, 25: Verkehrsunfall"
-      }
-     }
-    ],
-    "location": "Donaufelder Straße",
-    "name": "I20261203-0012",
-    "owner": "WL",
-    "parentName": "I20261203-0012",
-    "priority": "1",
-    "reasonId": 12,
-    "reasonName": "Verkehrsunfall",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "25",
-     "26"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 125,
-      "lineName": "25",
-      "vehicleType": "ptTram"
-     },
-     {
-      "lineId": 126,
-      "lineName": "26",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-03T08:36:00.000+0100",
-     "lastUpdate": "2026-12-03T08:36:00.000+0100",
-     "resume": "2026-12-03T08:33:00.000+0100",
-     "start": "2026-12-03T08:33:00.000+0100"
-    },
-    "title": "26, 25: Verkehrsunfall"
-   },
-   {
-    "alertCause": "defective vehicle",
-    "alertCauseId": 53,
-    "attributes": {
-     "relatedLineTypes": {
-      "41": "ptTram"
-     }
-    },
-    "description": "Linie 41: Fahrtbehinderung in Richtung Pötzleinsdorf. Voraussichtliche Dauer: 09:15 Uhr. Grund: Schadhafter PKW im Bereich Gersthofer Straße.",
-    "descriptionHTML": "<p><strong>Linie 41:</strong><br>Fahrtbehinderung in Richtung Pötzleinsdorf.<br></p><p>Voraussichtliche Dauer: 09:15 Uhr.</p><p>Grund: Schadhafter PKW im Bereich Gersthofer Straße.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p><strong>Linie 41:</strong><br>Fahrtbehinderung in Richtung Pötzleinsdorf.<br></p><p>Voraussichtliche Dauer: 09:15 Uhr.</p><p>Grund: Schadhafter PKW im Bereich Gersthofer Straße.</p>",
-       "descriptionPlain": "Linie 41: Fahrtbehinderung in Richtung Pötzleinsdorf. Voraussichtliche Dauer: 09:15 Uhr. Grund: Schadhafter PKW im Bereich Gersthofer Straße.",
-       "title": "41: Schadhafter PKW"
-      }
-     }
-    ],
-    "location": "Gersthofer Straße",
-    "name": "I20261203-0013",
-    "owner": "WL",
-    "parentName": "I20261203-0013",
-    "priority": "1",
-    "reasonId": 18,
-    "reasonName": "Schadhafter PKW",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "41"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 141,
-      "lineName": "41",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "status": "resolved",
-    "time": {
-     "created": "2026-12-03T08:40:00.000+0100",
-     "end": "2026-12-03T08:59:00.000+0100",
-     "lastUpdate": "2026-12-03T08:59:00.000+0100",
-     "resume": "2026-12-03T08:59:00.000+0100",
-     "start": "2026-12-03T08:39:00.000+0100"
-    },
-    "title": "41: Schadhafter PKW"
    },
    {
     "alertCause": "defective vehicle",
@@ -553,6 +408,54 @@
      "start": "2026-12-03T08:48:00.000+0100"
     },
     "title": "30, 31: Verkehrsunfall"
+   },
+   {
+    "alertCause": "defective vehicle",
+    "alertCauseId": 53,
+    "attributes": {
+     "relatedLineTypes": {
+      "U4": "ptMetro"
+     }
+    },
+    "description": "Linie U4: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie U4: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie U4: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie U4: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "U4: Schadhaftes Fahrzeug"
+      }
+     }
+    ],
+    "name": "I20261203-0015-F01",
+    "owner": "WL",
+    "parentName": "I20261203-0015",
+    "priority": "1",
+    "reasonId": 20,
+    "reasonName": "Schadhaftes Fahrzeug",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "U4"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 304,
+      "lineName": "U4",
+      "vehicleType": "ptMetro"
+     }
+    ],
+    "relatedStops": [
+     4417
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-03T09:11:00.000+0100",
+     "lastUpdate": "2026-12-03T09:11:00.000+0100",
+     "resume": "2026-12-03T09:11:00.000+0100",
+     "start": "2026-12-03T09:07:00.000+0100"
+    },
+    "title": "U4: Schadhaftes Fahrzeug"
    },
    {
     "alertCause": "undefined alert cause",
@@ -1992,29 +1895,6 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Feuerwehreinsatz\nBetrieb über Wiedner Gürtel",
-    "name": "R40-413",
-    "owner": "WL",
-    "parentName": "R40-413",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "13A"
-    ],
-    "relatedStops": [
-     40
-    ],
-    "time": {
-     "end": "2026-12-03T09:11:00.000+0100",
-     "start": "2026-12-03T08:13:59.000+0100"
-    },
-    "title": "Feuerwehreinsatz\nBetrieb über Wiedner Gürtel"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
     "description": "Gleisbauarbeiten\nUmleitung zum Reumannplatz >",
     "name": "R401-101",
     "owner": "WL",
@@ -2057,29 +1937,6 @@
      "start": "2026-12-03T08:35:04.000+0100"
     },
     "title": "Fahrtbehinderung\nVerkehrsunfall"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Feuerwehreinsatz\nBetrieb ab Johann-Strauß-Gasse",
-    "name": "R693-413",
-    "owner": "WL",
-    "parentName": "R693-413",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "13A"
-    ],
-    "relatedStops": [
-     693
-    ],
-    "time": {
-     "end": "2026-12-03T09:13:00.000+0100",
-     "start": "2026-12-03T08:14:58.000+0100"
-    },
-    "title": "Feuerwehreinsatz\nBetrieb ab Johann-Strauß-Gasse"
    },
    {
     "alertCause": "undefined alert cause",
