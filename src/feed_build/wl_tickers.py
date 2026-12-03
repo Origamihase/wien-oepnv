@@ -127,7 +127,7 @@ def _ticker_part(item: FeedItem) -> _TickerPart:
     prefix = _ticker_prefix(title)
     body = title[len(prefix):].strip()
     text = _ticker_text(item)
-    split = _reason_and_fragment(title)
+    split = _reason_and_fragment(title, str(item.get("description") or ""))
     if _is_long_message(text):
         if split is not None:
             return _TickerPart(split[0][len(_ticker_prefix(split[0])):], body, split[1], text)

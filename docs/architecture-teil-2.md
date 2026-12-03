@@ -41,7 +41,17 @@ verdrängt eine andere Störung.
   für Ursachen außerhalb der Liste („Schadhafter Zug“, „Signalstörung“, „PKW im
   Gleis“), über den Anfang der Folge (`_CONSEQUENCE_START_RE`: „Betrieb
   ab/nur/über“, „Kein Betrieb“, „Züge/Busse halten“, „Umleitung“). Davor dürfen
-  höchstens drei Wörter ohne Ziffer stehen. Nennt die Beschreibung die Folge
+  höchstens drei Wörter ohne Ziffer stehen. Kennen beide Wege die Hälften nicht,
+  trennt WLs Zeilenumbruch der Anzeigetafel sie (`_board_split`,
+  Betreiberentscheidung 2026-12-03 „erste Zeile Titel, Rest Text“): Die
+  Beschreibung des Tickers ist der Titel auf zwei Tafelzeilen
+  („Witterung\nEinstieg bei Linie 1“ unter „31: Witterung Einstieg bei Linie
+  1“), die erste Zeile wird zur Ursache, wenn sie höchstens 40 Zeichen hat, groß
+  beginnt, auf einem Substantiv oder einer Zahl endet (nicht „Derzeit
+  längere\nWartezeiten!“), nicht auf einem Bindewort und selbst keine Maßnahme
+  oder Linie nennt („Züge halten bei\nLinie 31“ und „Linien 25 und 26\nBetrieb ab …“
+  bleiben eine Zeile). Vorher stand der ganze Ticker im Titel und der Text nur
+  aus der Zeitzeile („[Seit 10:18]“, KI-Wächter #2228, #2229). Nennt die Beschreibung die Folge
   schon, bleibt sie, wie sie ist. Wiederholt sie nur Ursache und Folge, ersetzt
   die Folge sie. Sonst steht die Folge vorn, und gekürzt wird hinter dem letzten
   passenden Satz der Beschreibung, sonst an einer Wortgrenze

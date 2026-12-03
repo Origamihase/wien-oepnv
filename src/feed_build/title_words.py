@@ -102,7 +102,61 @@ _HINDRANCE = "Fahrtbehinderung"
 _HINDRANCE_RE = re.compile(r"^Fahrtbehinderung\s+(?:–\s+)?(?:wegen\s+)?(?P<rest>[A-ZÄÖÜ].*)$")
 
 
-def _reason_and_fragment(title_out: str) -> tuple[str, str] | None:
+# WL's display ticker is two board lines, cause over consequence: the
+# description keeps the line break the title loses ("Witterung\nEinstieg bei
+# Linie 1" under "31: Witterung Einstieg bei Linie 1", 26.11.2026). Where the
+# word lists above know neither half, the break marks the joint: operator
+# decision 03.12.2026, "erste Zeile Titel, Rest Text". Until then the title
+# carried both lines and the duplicate check left the text only the time line
+# ("[Seit 10:18]"). The first line counts as a cause only up to 40 characters
+# (the title aims at 50 with its lines) and only when it starts with a
+# capital, ends on a noun or a number (a cause is named, "Derzeit längere\n
+# Wartezeiten!" says none) and neither ends on a joining word nor names a
+# measure or a line itself: "Züge halten bei\nLinie 31", "Linien 25 und
+# 26\nBetrieb ab …" and "Busse halten\nSatzingerweg 41" stay one line. "Witterung Züge der Linien 5
+# und 12\nHalten bei den Linien 43 und 44" (26.11.2026), whose English title
+# read "Lines 43 and 44 Lines 43 and 44", splits at its break too.
+_BOARD_CAUSE_MAX_CHARS = 40
+_BOARD_MEASURE_RE = re.compile(
+    r"^(?:ersatz|(?:derzeit\s+)?kein|(?:busse|züge)\s+halten|betrieb\b|umleitung|linie)", re.IGNORECASE
+)
+_BOARD_JOINING_WORDS = frozenset({
+    "ab", "am", "an", "auf", "bei", "beim", "bis", "das", "dem", "den", "der", "des", "die", "durch", "für", "halten",
+    "hält", "im", "in", "mit", "nach", "oder", "und", "vom", "von", "vor", "wegen", "zum", "zur", "zu", "über",
+})
+
+
+def _board_lines(text: str) -> str:
+    """*text* as one line, without the display's arrows."""
+    return " ".join(word for word in text.split() if word not in ("<", ">"))
+
+
+def _board_split(title_out: str, board: str) -> tuple[str, str] | None:
+    """``31: Witterung Einstieg bei Linie 1`` over ``Witterung\nEinstieg bei Linie 1`` → cause and consequence.
+
+    ``None`` unless *board* is the title body on two board lines whose first
+    line is a cause (see :data:`_BOARD_CAUSE_MAX_CHARS`).
+    """
+    first, newline, rest = board.partition("\n")
+    cause, fragment = _board_lines(first), _board_lines(rest)
+    if not (newline and cause and fragment[:1].isupper() and cause[:1].isupper()):
+        return None
+    words = cause.split()
+    if (
+        len(cause) > _BOARD_CAUSE_MAX_CHARS
+        or words[-1].casefold() in _BOARD_JOINING_WORDS
+        or not (words[-1][:1].isupper() or words[-1].isdigit())
+        or _BOARD_MEASURE_RE.match(cause)
+    ):
+        return None
+    match = _TITLE_BODY_RE.match(title_out)
+    body = match.group(1) if match else title_out
+    if _board_lines(body).casefold() != f"{cause} {fragment}".casefold():
+        return None
+    return f"{title_out[: match.start(1)] if match else ''}{cause}", fragment
+
+
+def _reason_and_fragment(title_out: str, board: str = "") -> tuple[str, str] | None:
     """``14A: Rettungseinsatz Betrieb ab …`` → (``14A: Rettungseinsatz``, ``Betrieb ab …``).
 
     Two ways to find the joint between cause and consequence:
@@ -116,7 +170,10 @@ def _reason_and_fragment(title_out: str) -> tuple[str, str] | None:
       ``5: Stromstörung Betrieb ab Rosensteingasse`` (13 such titles since
       June).
 
-    ``None`` when neither applies.
+    A third, for a ticker WL wrote on two board lines (*board*, its
+    description): the line break (:func:`_board_split`).
+
+    ``None`` when none applies.
     """
     dashed = _separate_reason_word(title_out)
     match = _TITLE_BODY_RE.match(dashed)
@@ -132,16 +189,13 @@ def _reason_and_fragment(title_out: str) -> tuple[str, str] | None:
     if dash and reason.casefold() in _TITLE_REASON_WORDS and fragment.strip():
         return f"{prefix}{reason}", fragment.strip()
     consequence = _CONSEQUENCE_START_RE.match(body)
-    if consequence is None:
-        return None
-    cause = consequence.group("cause").strip()
-    if len(cause.split()) > _CONSEQUENCE_CAUSE_MAX_WORDS:
-        return None
-    return f"{prefix}{cause}", consequence.group("fragment").strip()
+    if consequence is None or len(consequence.group("cause").split()) > _CONSEQUENCE_CAUSE_MAX_WORDS:
+        return _board_split(title_out, board) if board else None
+    return f"{prefix}{consequence.group('cause').strip()}", consequence.group("fragment").strip()
 
 
 def _finish_reason_title(
-    title_out: str, summary: str, uncut_summary: str, *, split: bool
+    title_out: str, summary: str, uncut_summary: str, *, split: bool, board: str = ""
 ) -> tuple[str, str]:
     """Final title and summary of a WL ticker ``Linie: Ursache Folge``.
 
@@ -166,7 +220,7 @@ def _finish_reason_title(
     ``D: Gleisbauarbeiten – Althanstraße`` — or a colliding short title)
     the title gets the dash of :func:`_separate_reason_word` as before.
     """
-    parts = _reason_and_fragment(title_out) if split else None
+    parts = _reason_and_fragment(title_out, board) if split else None
     if parts is None:
         return _separate_reason_word(title_out), summary
     short_title, fragment = parts
@@ -271,7 +325,7 @@ def _short_title_collisions(items: Sequence[FeedItem]) -> set[int]:
     keys: list[tuple[str, bool]] = []
     for item in items:
         title = _rendered_title(item)
-        parts = _reason_and_fragment(title) if _is_wl_ticker(item) else None
+        parts = _reason_and_fragment(title, str(item.get("description") or "")) if _is_wl_ticker(item) else None
         keys.append(
             (parts[0].casefold(), True) if parts
             else (_separate_reason_word(title).casefold(), False)

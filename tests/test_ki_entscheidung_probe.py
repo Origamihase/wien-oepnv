@@ -53,10 +53,10 @@ def test_every_case_is_still_unclear_for_the_rules_and_in_its_class() -> None:
     """A rule change that decides one of them must take it out of the collection (and say so)."""
     raw = _raw()
     loaded = probe.load_cases(CASES)
-    assert len(loaded) == len(raw) == 20
+    assert len(loaded) == len(raw) == 18
     assert [candidate.kind for _, candidate, _ in loaded] == [case["klasse"] for case in raw]
     assert Counter(case["klasse"] for case in raw) == {
-        cand.CLASS_NO_CAUSE: 14, cand.CLASS_WORKS_WORD: 2, cand.CLASS_OEBB_DAY: 4,
+        cand.CLASS_NO_CAUSE: 12, cand.CLASS_WORKS_WORD: 2, cand.CLASS_OEBB_DAY: 4,
     }
     assert {case["erwartet"] for case in raw} == set(store.KINDS)
     assert all(case["warum"] and case["meldung"]["category"] == "Störung" for case in raw)
@@ -104,14 +104,14 @@ def test_the_report_shows_rules_expectation_and_answer_and_stores_nothing(
         return _as_expected(descriptions, offset)
 
     report = probe.run_probe(CASES, ask=fake, clock=lambda: 0.0)
-    assert sizes == [run.MAX_PER_REQUEST] * 5 == [4] * 5
-    assert "- Unklare Meldungen in der Fallsammlung: 20" in report and "- Antworten: 20 von 20" in report
-    assert "- Wie erwartet: 20 von 20 Meldungen mit einer Erwartung" in report
+    assert sizes == [run.MAX_PER_REQUEST] * 4 + [2] == [4, 4, 4, 4, 2]
+    assert "- Unklare Meldungen in der Fallsammlung: 18" in report and "- Antworten: 18 von 18" in report
+    assert "- Wie erwartet: 18 von 18 Meldungen mit einer Erwartung" in report
     assert "| 3 | 26: Züge halten in Tokiostraße | ohne-ursache | [Seit 08:48] | geplant | geplant | Grund 3 |" in report
     assert "| 7 | 48A: Gasrohrgebrechen | bauwort | ohne Beginn | ploetzlich | ploetzlich | Grund 7 |" in report
     (line,) = [line for line in report.splitlines() if line.startswith(probe.ANSWERS_MARK)]
     answers = json.loads(line[len(probe.ANSWERS_MARK):])
-    assert len(answers) == 20 and set(answers[0]) == {"abdruck", "titel", "art", "grund", "modell"}
+    assert len(answers) == 18 and set(answers[0]) == {"abdruck", "titel", "art", "grund", "modell"}
     assert not store.store_path().exists()
 
 
@@ -134,7 +134,7 @@ def test_a_failing_or_silent_gemini_is_a_result_not_a_failure(tmp_path: Path, mo
 
     assert probe.main([], ask=fake) == 0
     text = summary.read_text(encoding="utf-8")
-    assert "- Anfrage für Meldung 1 bis 4: keine Antwort" in text and "- Antworten: 4 von 20" in text
+    assert "- Anfrage für Meldung 1 bis 4: keine Antwort" in text and "- Antworten: 4 von 18" in text
     title = "71E: Ersatzverkehr Busse halten Simmeringer Hauptstraße ggü. 197"
     assert f"| 1 | {title} | ohne-ursache | ohne Beginn | geplant | keine Antwort |  |" in text
     assert "| 9 | 6: Rettungseinsatz züge halten Favoritenstraße 113 | ohne-ursache | [Seit 07:22] | ploetzlich | geplant |" in text
@@ -159,7 +159,7 @@ def test_a_block_no_model_answered_is_put_again_in_the_next_pass(tmp_path: Path,
 
     report = probe.run_probe(CASES, ask=fake, clock=lambda: 0.0, passes=2, pause_s=30.0, sleep=pauses.append)
     assert len(asked) == 7 and asked[5:] == asked[1:3] and pauses == [30.0]
-    assert "- Anfrage für Meldung 5 bis 8 (2. Durchgang): gemini-3.8-flash" in report and "- Antworten: 20 von 20" in report
+    assert "- Anfrage für Meldung 5 bis 8 (2. Durchgang): gemini-3.8-flash" in report and "- Antworten: 18 von 18" in report
     # Everything answered in the first pass: no pause, no second pass.
     asked.clear()
     pauses.clear()

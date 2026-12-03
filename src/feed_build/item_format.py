@@ -477,7 +477,8 @@ def _format_item_content(
     # a ticker's consequence moves into the summary, or the joint between
     # cause and consequence gets its dash — see ``_finish_reason_title``.
     title_out, summary = _finish_reason_title(
-        title_out, summary, uncut_summary, split=split_reason and _is_wl_ticker(it)
+        title_out, summary, uncut_summary, split=split_reason and _is_wl_ticker(it),
+        board=str(it.get("description") or ""),
     )
     # A stop shows without WL's S-/U-Bahn marker: "N71: Rennweg S" reads
     # "N71: Rennweg" (operator decision 2026-11-04, ``without_stop_markers``),
