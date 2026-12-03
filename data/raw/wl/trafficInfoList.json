@@ -6,7 +6,7 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261203-0002, I20261020-0029, I20260909-0007, I20260925-0011"
+    "trafficInfoNameList": "I20260909-0007, I20260925-0011, I20261020-0029, I20261203-0003"
    },
    {
     "id": 3,
@@ -175,47 +175,46 @@
     "alertCauseId": 53,
     "attributes": {
      "relatedLineTypes": {
-      "59A": "ptBusCity"
+      "35A": "ptBusCity"
      }
     },
-    "description": "Linie 59A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug im Haltestellenbereich Bhf. Meidling S U.",
-    "descriptionHTML": "<p>Linie 59A:<br>Unregelmäßige Intervalle in beiden Richtungen.</p><p>Grund: Schadhaftes Fahrzeug im Haltestellenbereich Bhf. Meidling S U.</p>",
+    "description": "Linie 35A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
+    "descriptionHTML": "<p>Linie 35A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Schadhaftes Fahrzeug.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p>Linie 59A:<br>Unregelmäßige Intervalle in beiden Richtungen.</p><p>Grund: Schadhaftes Fahrzeug im Haltestellenbereich Bhf. Meidling S U.</p>",
-       "descriptionPlain": "Linie 59A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug im Haltestellenbereich Bhf. Meidling S U.",
-       "title": "59A: Schadhaftes Fahrzeug"
+       "descriptionHtml": "<p>Linie 35A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Schadhaftes Fahrzeug.</p>",
+       "descriptionPlain": "Linie 35A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
+       "title": "35A: Verspätungen"
       }
      }
     ],
-    "name": "I20261203-0002",
+    "name": "I20261203-0003",
     "owner": "WL",
-    "parentName": "I20261203-0002",
+    "parentName": "I20261203-0003",
     "priority": "1",
     "reasonId": 20,
     "reasonName": "Schadhaftes Fahrzeug",
     "refTrafficInfoCategoryId": 2,
     "relatedLines": [
-     "59A"
+     "35A"
     ],
     "relatedLinesDetails": [
      {
-      "lineId": 459,
-      "lineName": "59A",
+      "lineId": 435,
+      "lineName": "35A",
       "vehicleType": "ptBusCity"
      }
     ],
-    "relatedStops": [
-     1683
-    ],
     "status": "active",
     "time": {
-     "created": "2026-12-03T04:47:00.000+0100",
-     "lastUpdate": "2026-12-03T04:47:00.000+0100",
-     "start": "2026-12-03T04:47:00.000+0100"
+     "created": "2026-12-03T05:35:00.000+0100",
+     "end": "2026-12-03T06:10:00.000+0100",
+     "lastUpdate": "2026-12-03T05:57:00.000+0100",
+     "resume": "2026-12-03T05:34:00.000+0100",
+     "start": "2026-12-03T05:34:00.000+0100"
     },
-    "title": "59A: Schadhaftes Fahrzeug"
+    "title": "35A: Verspätungen"
    },
    {
     "alertCause": "undefined alert cause",
