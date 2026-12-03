@@ -269,8 +269,20 @@ _LOWER_WEEKDAY_EN_RE: re.Pattern[str] = re.compile(
 )
 
 
+# The day's period is German only: "am 8. Dezember" came back "on 8.
+# December" from the model (Weihnachtseinkaufstage, 26.11.2026). The label
+# records drop it already (``_DAY_PERIOD_RE`` in pretranslate); prose gets
+# it here, so a cached value is mended too. Only before an English month
+# name: "1. Haidequerstraße" and "27.09.2026" keep their periods.
+_DAY_PERIOD_EN_RE: re.Pattern[str] = re.compile(
+    r"\b(\d{1,2})\.(?=\s+(?:January|February|March|April|May|June|July|"
+    r"August|September|October|November|December)\b)"
+)
+
+
 def _english_weekdays_capitalised(english: str) -> str:
-    """*english* with "saturday" as "Saturday"."""
+    """*english* with "saturday" as "Saturday" and "8. December" as "8 December"."""
+    english = _DAY_PERIOD_EN_RE.sub(r"\1", english)
     return _LOWER_WEEKDAY_EN_RE.sub(lambda m: m.group(0).capitalize(), english)
 
 

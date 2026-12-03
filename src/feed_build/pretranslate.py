@@ -234,14 +234,20 @@ _STOP_NOT_SERVED_RULES: tuple[
     # spelt out with its plural: "Stationen?" took only "Statione(n)", and
     # "Die Linie U6 kann die Station Alser Straße nicht einhalten" stayed
     # unglossed (check of 2026-10-16).
+    # An adverb may stand between the verb and the stop: "Die Linie U6 kann
+    # derzeit die Station Jägerstraße nicht einhalten" read "The U6 line is
+    # currently unable to comply with Jägerstraße station" (KI-Wächter
+    # 22.11.2026). It follows the verb: "hält derzeit nicht in der Station".
     (
         re.compile(
-            r"\b(kann|können) ((?:" + _STOP_RULE_SUBJECT + r") )?"
-            r"die (Haltestellen?|Station(?:en)?) ((?:[^.!?;]|\.(?=\s?\d))+?) nicht einhalten\b"
+            r"\b(?P<verb>kann|können) (?P<subject>(?:" + _STOP_RULE_SUBJECT + r") )?"
+            r"(?:(?P<adverb>derzeit|momentan|aktuell|zurzeit|vorübergehend) )?"
+            r"die (?P<kind>Haltestellen?|Station(?:en)?) (?P<place>(?:[^.!?;]|\.(?=\s?\d))+?) nicht einhalten\b"
         ),
         lambda m: (
-            f"{m[2] or ''}{'hält' if m[1] == 'kann' else 'halten'} nicht "
-            f"{_STOP_NOT_KEPT_PLACE[m[3]]} {m[4]}"
+            f"{m['subject'] or ''}{'hält' if m['verb'] == 'kann' else 'halten'}"
+            f"{' ' + m['adverb'] if m['adverb'] else ''} nicht "
+            f"{_STOP_NOT_KEPT_PLACE[m['kind']]} {m['place']}"
         ),
     ),
 )
@@ -259,7 +265,7 @@ _STOP_NOT_SERVED_RULES: tuple[
 # they are adverbs ("derzeit in beiden Fahrtrichtungen", "in der Zeit von …")
 # and follow it, which is where English puts them.
 _GLOSSED_PARTICIPLE = (
-    r"kurz ?geführt|gesperrt|nicht angefahren|aufrecht ?gehalten|aufrecht ?erhalten"
+    r"kurz ?geführt|gesperrt|nicht angefahren|aufrecht ?gehalten|aufrecht ?erhalten|angepasst"
 )
 _GLOSSED_VERB_MIDDLE = (
     r"((?:(?!\b(?:wird|werden|ist|sind|kann|können|muss|müssen|und|oder)\b)"

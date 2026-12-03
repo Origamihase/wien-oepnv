@@ -14,7 +14,8 @@ from typing import Any
 import pytest
 
 from src.feed_build import masking
-from src.feed_build.masking import _mask_entities, _station_entity_names, _wl_stop_names
+from src.feed_build.masking import _mask_entities, _station_entity_names
+from src.feed_build.station_name_forms import _wl_stop_names
 
 # The entries as data/stations.json held them on 15.11.2026. The weekly
 # directory refresh follows WL's own data: on 22.11.2026 the stop
