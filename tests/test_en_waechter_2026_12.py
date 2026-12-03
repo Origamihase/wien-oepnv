@@ -6,7 +6,7 @@ import re
 
 from src.feed.glossary import _GLOSSARY_BASE
 from src.feed_build.en_repairs import _english_weekdays_capitalised
-from src.feed_build.masking import _wl_stop_names
+from src.feed_build.station_name_forms import _wl_stop_names
 from src.feed_build.pretranslate import _normalise_for_translation
 
 
