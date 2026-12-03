@@ -13,7 +13,7 @@
     "name": "aufzugsservice",
     "refPoiCategoryGroupId": -1,
     "title": "Aufzugsservice",
-    "trafficInfoNameList": "ftazW_1018067, ftazW_1031299, ftazW_574, ftazW_508, ftazW_509, ftazW_1031897, ftazW_1018068, ftazW_575, ftazW_1351709"
+    "trafficInfoNameList": "ftazW_509, ftazW_1031897, ftazW_1018068, ftazW_575, ftazW_1351709"
    }
   ],
   "poiCategoryGroups": [
@@ -2680,43 +2680,6 @@
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
     "attributes": {
-     "ausBis": "04.12.2026 00:45",
-     "ausVon": "03.12.2026 20:45",
-     "location": "U2 Bahnsteig Richtung Karlsplatz - Ausgang Stadion",
-     "rbls": [
-      4257
-     ],
-     "reason": "",
-     "relatedLines": [
-      "U2"
-     ],
-     "station": "Stadion",
-     "status": "geplante Wartung",
-     "towards": "U2 Karlsplatz"
-    },
-    "description": "U2 Bahnsteig Richtung Karlsplatz - Ausgang Stadion",
-    "elevatorId": "SW 03",
-    "name": "ftazW_1018067",
-    "parentName": "ftazW_1018067",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refPoiCategoryId": -1,
-    "relatedLines": [
-     "U2"
-    ],
-    "relatedStops": [
-     4257
-    ],
-    "time": {
-     "end": "2026-12-04T00:45:00.000+0100",
-     "start": "2026-12-03T20:45:00.000+0100"
-    },
-    "title": "Stadion"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "attributes": {
      "ausBis": "04.12.2026 05:15",
      "ausVon": "04.12.2026 01:15",
      "location": "U2 Bahnsteig Richtung Seestadt - Ausgang Stadion",
@@ -2749,45 +2712,6 @@
      "start": "2026-12-04T01:15:00.000+0100"
     },
     "title": "Stadion"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "attributes": {
-     "ausBis": "04.12.2026 00:45",
-     "ausVon": "03.12.2026 20:45",
-     "location": "18 Bahnsteig Richtung Schlachthausgasse - Passage - Ausgang Favoritenstraße",
-     "rbls": [
-      847
-     ],
-     "reason": "",
-     "relatedLines": [
-      "U1",
-      "18"
-     ],
-     "station": "Südtiroler Platz-Hauptbahnhof",
-     "status": "geplante Wartung",
-     "towards": "18 Burggasse-Stadthalle"
-    },
-    "description": "18 Bahnsteig Richtung Schlachthausgasse - Passage - Ausgang Favoritenstraße",
-    "elevatorId": "SL 05",
-    "name": "ftazW_1031299",
-    "parentName": "ftazW_1031299",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refPoiCategoryId": -1,
-    "relatedLines": [
-     "U1",
-     "18"
-    ],
-    "relatedStops": [
-     847
-    ],
-    "time": {
-     "end": "2026-12-04T00:45:00.000+0100",
-     "start": "2026-12-03T20:45:00.000+0100"
-    },
-    "title": "Südtiroler Platz-Hauptbahnhof"
    },
    {
     "alertCause": "undefined alert cause",
@@ -2866,45 +2790,6 @@
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
     "attributes": {
-     "ausBis": "04.12.2026 00:45",
-     "ausVon": "03.12.2026 20:45",
-     "location": "U6 Mittelbahnsteig - Ausgang Jägerstraße",
-     "rbls": [
-      4641,
-      4650
-     ],
-     "reason": "",
-     "relatedLines": [
-      "U6"
-     ],
-     "station": "Jägerstraße",
-     "status": "geplante Wartung",
-     "towards": "U6 beide Richtungen"
-    },
-    "description": "U6 Mittelbahnsteig - Ausgang Jägerstraße",
-    "elevatorId": "JG 01",
-    "name": "ftazW_508",
-    "parentName": "ftazW_508",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refPoiCategoryId": -1,
-    "relatedLines": [
-     "U6"
-    ],
-    "relatedStops": [
-     4641,
-     4650
-    ],
-    "time": {
-     "end": "2026-12-04T00:45:00.000+0100",
-     "start": "2026-12-03T20:45:00.000+0100"
-    },
-    "title": "Jägerstraße"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "attributes": {
      "ausBis": "04.12.2026 05:15",
      "ausVon": "04.12.2026 01:15",
      "location": "U6 Mittelbahnsteig - Ausgang Leipziger Platz",
@@ -2939,43 +2824,6 @@
      "start": "2026-12-04T01:15:00.000+0100"
     },
     "title": "Jägerstraße"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "attributes": {
-     "ausBis": "04.12.2026 00:45",
-     "ausVon": "03.12.2026 20:45",
-     "location": "U4 Bahnsteig Richtung Heiligenstadt - Ausgang Schloß Schönbrunn",
-     "rbls": [
-      4411
-     ],
-     "reason": "",
-     "relatedLines": [
-      "U4"
-     ],
-     "station": "Schönbrunn",
-     "status": "geplante Wartung",
-     "towards": "U4 Heiligenstadt"
-    },
-    "description": "U4 Bahnsteig Richtung Heiligenstadt - Ausgang Schloß Schönbrunn",
-    "elevatorId": "SB 01",
-    "name": "ftazW_574",
-    "parentName": "ftazW_574",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refPoiCategoryId": -1,
-    "relatedLines": [
-     "U4"
-    ],
-    "relatedStops": [
-     4411
-    ],
-    "time": {
-     "end": "2026-12-04T00:45:00.000+0100",
-     "start": "2026-12-03T20:45:00.000+0100"
-    },
-    "title": "Schönbrunn"
    },
    {
     "alertCause": "undefined alert cause",
