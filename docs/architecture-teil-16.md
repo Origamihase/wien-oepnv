@@ -401,3 +401,40 @@ Pölten, Stadlau–Simmering, Meidling–Liesing, Hütteldorf–Handelskai,
 Grillgasse, Süßenbrunn, Flughafen und andere), alle mit diesem Satzbau;
 englisch nur dieselben 22.
 Tests: `tests/test_oebb_einschraenkung_vorn.py`.
+
+## 16. Ein langer WL-Hinweis sagt zuerst, was nicht fährt (seit 2026-12-03)
+
+Dieselbe Regel wie in §15, für WL-Hinweise (`src/feed_build/wl_consequence.py`,
+Betreiberentscheidung 03.12.2026 „Ja, Folge-Satz zuerst“). WL schreibt einen
+Hinweis mit der Ursache zuerst und der Folge am Ende. Der Hinweis „1A:
+Polizeiübung“ (17. bis 23.11.2026) hatte einen ersten Satz von über 180
+Zeichen, und der Feed zeigte „… wegen einer Übung am Pollersperrsystem …“,
+nie aber „Ein Betrieb der Linie 1A ist nicht möglich.“ (KI-Wächter, Issues
+#2219 bis #2225). Ein Satz, der sagt, was nicht fährt („nicht möglich“,
+„kein Betrieb“, „eingestellt“, „nicht angefahren“, „fährt/hält … nicht“),
+rückt jetzt nach vorn, wenn diese Worte hinter den Sätzen davor dem Schnitt
+bei 180 Zeichen zum Opfer fielen. Ein Satz davor, der schon eine Folge
+nennt („Betrieb“, „Einschränkungen“, „Umleitung“, „geführt“, „Ersatz…“,
+„Maßnahmen“, „Intervall…“, „Haltestelle“), lässt WLs Reihenfolge stehen.
+Umgestellt werden nur WLs eigene Sätze, gekürzt wird weiter an der
+Wortgrenze. Unter 565 verschiedenen WL-Hinweisen seit August 2026 ändert
+sich nur der 1A-Hinweis: „Ein Betrieb der Linie 1A ist nicht möglich. Am
+Montag, den 23.11.2026 wird in der Zeit zwischen ca. 10:00 Uhr bis
+ca. 11:00 Uhr die Strauchgasse und Herrengasse, in 1010 Wien … [Bis Mo 23.11.]“. Die Sätze, an denen der Folge-Satz
+vorbeirückt, hängen an ihm und werden wie bisher an der Wortgrenze gekürzt;
+so bleibt die Uhrzeit der Übung sichtbar.
+Tests: `tests/test_wl_consequence_first.py`.
+
+## 17. Straßenname mit fehlendem Doppelbuchstaben (seit 2026-12-03)
+
+WL schreibt Straßennamen gelegentlich mit einem halbierten Doppelbuchstaben:
+„Grillgase“ (KI-Wächter, Issue #2226), seit August 2026 auch „Patrizigase“
+(35 Stände des WL-Caches), „Lannestraße“ (für Lannesstraße) und „Lichtensterngase“.
+`src/feed_build/wl_name_typos.py` bildet aus den Namen des
+Stationsverzeichnisses und der WL-Haltestellen jede Form mit einem
+halbierten Doppelbuchstaben und setzt sie in Titel und Text auf den
+Verzeichnisnamen zurück (`cache_filters`). Eine kurze Form, die selbst ein
+Straßenname des Verzeichnisses ist, bleibt stehen. Nur Namen mit
+Straßenendung („-gasse“, „-straße“, „-platz“ …) und mindestens acht
+Zeichen zählen, damit kein gewöhnliches Wort getroffen wird.
+Tests: `tests/test_wl_name_typos.py`.

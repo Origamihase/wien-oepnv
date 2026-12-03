@@ -28,6 +28,7 @@ from .oebb_summary import (
     _oebb_what_does_not_run_first,
 )
 from .oebb_lines_short import _oebb_every_line_in_short
+from .wl_consequence import _wl_consequence_first
 from .wl_measures import _every_line_in_short, _prefer_measures, _wl_measure_labels_with_colon
 from .time_line import _first_published, _incident_since, format_local_times
 from .summary_text import (
@@ -36,7 +37,9 @@ from .summary_text import (
     _expected_end_sentence, _reason_only_summary, _strip_trailing_directional_marker, _title_body,
     _truncate_summary_180,
 )
-from .title_words import _drop_category_word, _finish_reason_title, _is_wl_ticker, _leading_category_word
+from .title_words import (
+    _drop_category_word, _finish_reason_title, _is_wl_notice, _is_wl_ticker, _leading_category_word,
+)
 from .item_meta import FormattedContent, _cdata_content, _shown_end, _source_item_link
 from .oebb_lead import _OEBB_COURTESY_RE, _oebb_title_route_first, _with_second_sentence
 from .translation_cache import _apply_lang_overlay
@@ -375,6 +378,8 @@ def _format_item_content(
         if s.strip()
     ]
     sentences = _oebb_title_route_first(sentences, raw_title, oebb=it.get("source") == _OEBB_SOURCE)
+    # A long WL notice says first what does not run (``wl_consequence``).
+    sentences = _wl_consequence_first(sentences, notice=_is_wl_notice(it))
     if sentences and it.get("source") == _OEBB_SOURCE:
         end_shown = _shown_end(it, ends_at)
         sentences[0] = _oebb_what_does_not_run_first(
