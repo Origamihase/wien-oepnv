@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20260909-0007, I20260925-0011, I20261020-0029, I20261204-0005, I20261204-0006, I20261204-0007-F01, I20261204-0008, I20261204-0009"
+    "trafficInfoNameList": "I20260909-0007, I20260925-0011, I20261020-0029, I20261204-0005, I20261204-0006, I20261204-0007-F01, I20261204-0008, I20261204-0009-F01"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R401-101, R318-437, R293-474, R2379-626, R2373-126, R2373-127, R2373-125, R2372-125, R2371-125, R2558-125, R2370-125, R2359-125, R2343-626, R2343-125, R1880-101, R1881-101, R1882-101, R1883-101, R1884-101, R1875-101, R2378-626, R1876-101, R2345-127, R2380-626, R3886-480, R1974-466, R1199-205, R2047-171, R2046-171, R2045-171, R346-170, R311-170, R310-170, R161-170, R162-170, R164-170, R163-170, R3445-170, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R401-101, R318-437, R293-474, R2379-626, R2373-126, R2373-127, R2373-125, R2372-125, R2371-125, R2370-125, R2558-125, R1880-101, R1881-101, R1882-101, R1883-101, R1884-101, R1875-101, R1876-101, R2378-626, R2343-125, R2359-125, R2343-626, R2345-127, R2380-626, R3886-480, R1974-466, R1199-205, R310-170, R346-170, R311-170, R164-170, R161-170, R163-170, R162-170, R3445-170, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -359,19 +359,19 @@
       "O": "ptTram"
      }
     },
-    "description": "Linie O: Fahrtbehinderung in Richtung Bruno-Marek-Allee. Voraussichtliche Dauer: 09:00 Uhr. Grund: Verkehrsunfall im Bereich Invalidenstraße.",
-    "descriptionHTML": "<p><strong>Linie O:</strong><br>Fahrtbehinderung in Richtung Bruno-Marek-Allee.<br></p><p>Voraussichtliche Dauer: 09:00 Uhr.</p><p>Grund: Verkehrsunfall im Bereich Invalidenstraße.</p>",
+    "description": "Linie O: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie O: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p><strong>Linie O:</strong><br>Fahrtbehinderung in Richtung Bruno-Marek-Allee.<br></p><p>Voraussichtliche Dauer: 09:00 Uhr.</p><p>Grund: Verkehrsunfall im Bereich Invalidenstraße.</p>",
-       "descriptionPlain": "Linie O: Fahrtbehinderung in Richtung Bruno-Marek-Allee. Voraussichtliche Dauer: 09:00 Uhr. Grund: Verkehrsunfall im Bereich Invalidenstraße.",
+       "descriptionHtml": "<p>Linie O: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie O: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
        "title": "O: Verkehrsunfall"
       }
      }
     ],
     "location": "Invalidenstraße",
-    "name": "I20261204-0009",
+    "name": "I20261204-0009-F01",
     "owner": "WL",
     "parentName": "I20261204-0009",
     "priority": "1",
@@ -390,8 +390,9 @@
     ],
     "status": "active",
     "time": {
-     "created": "2026-12-04T08:30:00.000+0100",
-     "lastUpdate": "2026-12-04T08:30:00.000+0100",
+     "created": "2026-12-04T08:38:00.000+0100",
+     "lastUpdate": "2026-12-04T08:38:00.000+0100",
+     "resume": "2026-12-04T08:38:00.000+0100",
      "start": "2026-12-04T08:29:00.000+0100"
     },
     "title": "O: Verkehrsunfall"
@@ -694,75 +695,6 @@
      "start": "2026-12-04T04:40:19.000+0100"
     },
     "title": "Bauarbeiten\nBusse halten Salvatorianerplatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nVerkehrsunfall",
-    "name": "R2045-171",
-    "owner": "WL",
-    "parentName": "R2045-171",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "71"
-    ],
-    "relatedStops": [
-     2045
-    ],
-    "time": {
-     "end": "2026-12-04T08:54:00.000+0100",
-     "start": "2026-12-04T07:55:07.000+0100"
-    },
-    "title": "Fahrtbehinderung\nVerkehrsunfall"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nVerkehrsunfall",
-    "name": "R2046-171",
-    "owner": "WL",
-    "parentName": "R2046-171",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "71"
-    ],
-    "relatedStops": [
-     2046
-    ],
-    "time": {
-     "end": "2026-12-04T08:54:00.000+0100",
-     "start": "2026-12-04T07:55:07.000+0100"
-    },
-    "title": "Fahrtbehinderung\nVerkehrsunfall"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nVerkehrsunfall",
-    "name": "R2047-171",
-    "owner": "WL",
-    "parentName": "R2047-171",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "71"
-    ],
-    "relatedStops": [
-     2047
-    ],
-    "time": {
-     "end": "2026-12-04T08:54:00.000+0100",
-     "start": "2026-12-04T07:55:07.000+0100"
-    },
-    "title": "Fahrtbehinderung\nVerkehrsunfall"
    },
    {
     "alertCause": "undefined alert cause",
