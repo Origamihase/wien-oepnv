@@ -1,72 +1,16 @@
 {
  "version": 1,
  "description": "Display-board tickers (stoerungkurz) of Wiener-Linien incidents WL marked resolved. src/providers/wl_resolved.py drops them while WL still sends them; key = name|start|title. owners: name|start of each ticker -> the incident its start dates, the ticker's title then and, for a ticker rewritten for a newer incident, that incident's begin (rewritten_starts).",
- "tickers": [
-  {
-   "key": "R211-105|2026-12-04T09:32:17.000+0100|Feuerwehreinsatz\nBetrieb ab Lerchenfelder Straße",
-   "name": "R211-105",
-   "title": "Feuerwehreinsatz\nBetrieb ab Lerchenfelder Straße",
-   "end": "2026-12-04T10:31:00.000+0100",
-   "incident": "I20261204-0012-F01"
-  },
-  {
-   "key": "R272-105|2026-12-04T09:32:15.000+0100|Feuerwehreinsatz\nBetrieb ab Lerchenfelder Straße",
-   "name": "R272-105",
-   "title": "Feuerwehreinsatz\nBetrieb ab Lerchenfelder Straße",
-   "end": "2026-12-04T10:31:00.000+0100",
-   "incident": "I20261204-0012-F01"
-  },
-  {
-   "key": "R353-105|2026-12-04T09:32:15.000+0100|Feuerwehreinsatz\nBetrieb ab Lerchenfelder Straße",
-   "name": "R353-105",
-   "title": "Feuerwehreinsatz\nBetrieb ab Lerchenfelder Straße",
-   "end": "2026-12-04T10:31:00.000+0100",
-   "incident": "I20261204-0012-F01"
-  },
-  {
-   "key": "R354-105|2026-12-04T09:32:15.000+0100|Feuerwehreinsatz\nBetrieb ab Lerchenfelder Straße",
-   "name": "R354-105",
-   "title": "Feuerwehreinsatz\nBetrieb ab Lerchenfelder Straße",
-   "end": "2026-12-04T10:31:00.000+0100",
-   "incident": "I20261204-0012-F01"
-  },
-  {
-   "key": "R355-105|2026-12-04T09:32:15.000+0100|Feuerwehreinsatz\nBetrieb ab Lerchenfelder Straße",
-   "name": "R355-105",
-   "title": "Feuerwehreinsatz\nBetrieb ab Lerchenfelder Straße",
-   "end": "2026-12-04T10:31:00.000+0100",
-   "incident": "I20261204-0012-F01"
-  },
-  {
-   "key": "R356-105|2026-12-04T09:32:15.000+0100|Feuerwehreinsatz\nBetrieb ab Lerchenfelder Straße",
-   "name": "R356-105",
-   "title": "Feuerwehreinsatz\nBetrieb ab Lerchenfelder Straße",
-   "end": "2026-12-04T10:31:00.000+0100",
-   "incident": "I20261204-0012-F01"
-  },
-  {
-   "key": "R357-105|2026-12-04T09:32:15.000+0100|Feuerwehreinsatz\nBetrieb ab Lerchenfelder Straße",
-   "name": "R357-105",
-   "title": "Feuerwehreinsatz\nBetrieb ab Lerchenfelder Straße",
-   "end": "2026-12-04T10:31:00.000+0100",
-   "incident": "I20261204-0012-F01"
-  },
-  {
-   "key": "R358-105|2026-12-04T09:32:15.000+0100|Feuerwehreinsatz\nBetrieb ab Lerchenfelder Straße",
-   "name": "R358-105",
-   "title": "Feuerwehreinsatz\nBetrieb ab Lerchenfelder Straße",
-   "end": "2026-12-04T10:31:00.000+0100",
-   "incident": "I20261204-0012-F01"
-  },
-  {
-   "key": "R359-105|2026-12-04T09:32:15.000+0100|Feuerwehreinsatz\nBetrieb ab Lerchenfelder Straße",
-   "name": "R359-105",
-   "title": "Feuerwehreinsatz\nBetrieb ab Lerchenfelder Straße",
-   "end": "2026-12-04T10:31:00.000+0100",
-   "incident": "I20261204-0012-F01"
-  }
- ],
+ "tickers": [],
  "owners": {
+  "R1475-109|2026-12-04T10:31:24.000+0100": {
+   "incident": "I20261204-0016",
+   "title": "Fahrtbehinderung\nFalschparker"
+  },
+  "R1476-109|2026-12-04T10:31:24.000+0100": {
+   "incident": "I20261204-0016",
+   "title": "Fahrtbehinderung\nFalschparker"
+  },
   "R1531-160|2026-12-04T09:13:46.000+0100": {
    "incident": "I20261204-0011",
    "title": "Rettungseinsatz\nBetrieb ab Winckelmannstraße"
@@ -143,82 +87,10 @@
    "incident": "I20261204-0011",
    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
   },
-  "R1933-111|2026-12-04T09:45:50.000+0100": {
-   "incident": "I20261204-0013",
-   "title": "Polizeieinsatz\nUmleitung bis Absbergasse über Linie O+D"
-  },
-  "R211-105|2026-12-04T09:32:17.000+0100": {
-   "incident": "I20261204-0012",
-   "title": "Feuerwehreinsatz\nBetrieb ab Lerchenfelder Straße"
-  },
-  "R2243-101|2026-12-04T09:42:18.000+0100": {
-   "incident": "I20261204-0013",
-   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
-  },
   "R250-105|2026-12-04T09:31:46.000+0100": {
    "incident": "I20261204-0014",
    "title": "Fahrtbehinderung\nFalschparker",
    "begin": "2026-12-04T09:59:00+01:00"
-  },
-  "R250-112|2026-12-04T09:33:17.000+0100": {
-   "incident": "I20261204-0012",
-   "title": "Feuerwehreinsatz\nBetrieb ab Lange Gasse"
-  },
-  "R272-105|2026-12-04T09:32:15.000+0100": {
-   "incident": "I20261204-0012",
-   "title": "Feuerwehreinsatz\nBetrieb ab Lerchenfelder Straße"
-  },
-  "R272-112|2026-12-04T09:34:15.000+0100": {
-   "incident": "I20261204-0012",
-   "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz"
-  },
-  "R3434-106|2026-12-04T09:44:21.000+0100": {
-   "incident": "I20261204-0013",
-   "title": "Polizeieinsatz\nBetrieb ab Neilreichgasse"
-  },
-  "R353-105|2026-12-04T09:32:15.000+0100": {
-   "incident": "I20261204-0012",
-   "title": "Feuerwehreinsatz\nBetrieb ab Lerchenfelder Straße"
-  },
-  "R354-105|2026-12-04T09:32:15.000+0100": {
-   "incident": "I20261204-0012",
-   "title": "Feuerwehreinsatz\nBetrieb ab Lerchenfelder Straße"
-  },
-  "R355-105|2026-12-04T09:32:15.000+0100": {
-   "incident": "I20261204-0012",
-   "title": "Feuerwehreinsatz\nBetrieb ab Lerchenfelder Straße"
-  },
-  "R356-105|2026-12-04T09:32:15.000+0100": {
-   "incident": "I20261204-0012",
-   "title": "Feuerwehreinsatz\nBetrieb ab Lerchenfelder Straße"
-  },
-  "R356-112|2026-12-04T09:34:15.000+0100": {
-   "incident": "I20261204-0012",
-   "title": "Feuerwehreinsatz\nUmleitung zum Zimmermannplatz (U6 Alser Straße)"
-  },
-  "R357-105|2026-12-04T09:32:15.000+0100": {
-   "incident": "I20261204-0012",
-   "title": "Feuerwehreinsatz\nBetrieb ab Lerchenfelder Straße"
-  },
-  "R357-112|2026-12-04T09:34:15.000+0100": {
-   "incident": "I20261204-0012",
-   "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz"
-  },
-  "R358-105|2026-12-04T09:32:15.000+0100": {
-   "incident": "I20261204-0012",
-   "title": "Feuerwehreinsatz\nBetrieb ab Lerchenfelder Straße"
-  },
-  "R358-112|2026-12-04T09:34:15.000+0100": {
-   "incident": "I20261204-0012",
-   "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz"
-  },
-  "R359-105|2026-12-04T09:32:15.000+0100": {
-   "incident": "I20261204-0012",
-   "title": "Feuerwehreinsatz\nBetrieb ab Lerchenfelder Straße"
-  },
-  "R359-112|2026-12-04T09:34:15.000+0100": {
-   "incident": "I20261204-0012",
-   "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz"
   },
   "R36-152|2026-12-04T09:13:13.000+0100": {
    "incident": "I20261204-0011",
@@ -234,18 +106,10 @@
    "title": "Fahrtbehinderung\nFalschparker",
    "begin": "2026-12-04T09:59:00+01:00"
   },
-  "R378-112|2026-12-04T09:33:16.000+0100": {
-   "incident": "I20261204-0012",
-   "title": "Feuerwehreinsatz\nBetrieb ab Lange Gasse"
-  },
   "R379-105|2026-12-04T09:31:46.000+0100": {
    "incident": "I20261204-0014",
    "title": "Fahrtbehinderung\nFalschparker",
    "begin": "2026-12-04T09:59:00+01:00"
-  },
-  "R379-112|2026-12-04T09:33:16.000+0100": {
-   "incident": "I20261204-0012",
-   "title": "Feuerwehreinsatz\nBetrieb ab Lange Gasse"
   },
   "R380-105|2026-12-04T09:31:46.000+0100": {
    "incident": "I20261204-0014",
@@ -271,69 +135,13 @@
    "incident": "I20261204-0014",
    "title": "Fahrtbehinderung\nFalschparker"
   },
-  "R402-106|2026-12-04T09:44:17.000+0100": {
-   "incident": "I20261204-0013",
-   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+  "R532-109|2026-12-04T10:31:21.000+0100": {
+   "incident": "I20261204-0016",
+   "title": "Fahrtbehinderung\nFalschparker"
   },
-  "R403-101|2026-12-04T09:42:47.000+0100": {
-   "incident": "I20261204-0013",
-   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
-  },
-  "R403-106|2026-12-04T09:44:17.000+0100": {
-   "incident": "I20261204-0013",
-   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
-  },
-  "R404-106|2026-12-04T09:44:17.000+0100": {
-   "incident": "I20261204-0013",
-   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
-  },
-  "R404-111|2026-12-04T09:46:18.000+0100": {
-   "incident": "I20261204-0013",
-   "title": "Polizeieinsatz\nBetrieb ab Absberggasse"
-  },
-  "R405-106|2026-12-04T09:44:17.000+0100": {
-   "incident": "I20261204-0013",
-   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
-  },
-  "R405-111|2026-12-04T09:46:18.000+0100": {
-   "incident": "I20261204-0013",
-   "title": "Polizeieinsatz\nBetrieb ab Absberggasse"
-  },
-  "R406-106|2026-12-04T09:44:17.000+0100": {
-   "incident": "I20261204-0013",
-   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
-  },
-  "R406-111|2026-12-04T09:46:18.000+0100": {
-   "incident": "I20261204-0013",
-   "title": "Polizeieinsatz\nBetrieb ab Absberggasse"
-  },
-  "R418-106|2026-12-04T09:44:17.000+0100": {
-   "incident": "I20261204-0013",
-   "title": "Polizeieinsatz\nBetrieb ab Neilreichgasse"
-  },
-  "R420-106|2026-12-04T09:44:17.000+0100": {
-   "incident": "I20261204-0013",
-   "title": "Polizeieinsatz\nBetrieb ab Neilreichgasse"
-  },
-  "R421-106|2026-12-04T09:44:17.000+0100": {
-   "incident": "I20261204-0013",
-   "title": "Polizeieinsatz\nBetrieb ab Neilreichgasse"
-  },
-  "R422-106|2026-12-04T09:44:17.000+0100": {
-   "incident": "I20261204-0013",
-   "title": "Polizeieinsatz\nBetrieb ab Neilreichgasse"
-  },
-  "R423-101|2026-12-04T09:42:17.000+0100": {
-   "incident": "I20261204-0013",
-   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
-  },
-  "R423-106|2026-12-04T09:44:17.000+0100": {
-   "incident": "I20261204-0013",
-   "title": "Polizeieinsatz\nBetrieb ab Neilreichgasse"
-  },
-  "R458-112|2026-12-04T09:33:16.000+0100": {
-   "incident": "I20261204-0012",
-   "title": "Feuerwehreinsatz\nBetrieb ab Lange Gasse"
+  "R533-109|2026-12-04T10:31:21.000+0100": {
+   "incident": "I20261204-0016",
+   "title": "Fahrtbehinderung\nFalschparker"
   }
  }
 }
