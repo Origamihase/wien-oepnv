@@ -3,105 +3,13 @@
  "description": "Display-board tickers (stoerungkurz) of Wiener-Linien incidents WL marked resolved. src/providers/wl_resolved.py drops them while WL still sends them; key = name|start|title. owners: name|start of each ticker -> the incident its start dates, the ticker's title then and, for a ticker rewritten for a newer incident, that incident's begin (rewritten_starts).",
  "tickers": [],
  "owners": {
-  "R1924-111|2026-12-04T14:13:46.000+0100": {
-   "incident": "I20261204-0022",
-   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
-  },
-  "R1924-170|2026-12-04T14:14:16.000+0100": {
-   "incident": "I20261204-0022",
-   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
-  },
-  "R1925-111|2026-12-04T14:13:46.000+0100": {
-   "incident": "I20261204-0022",
-   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
-  },
-  "R1925-170|2026-12-04T14:14:16.000+0100": {
-   "incident": "I20261204-0022",
-   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
-  },
-  "R1926-111|2026-12-04T14:12:16.000+0100": {
-   "incident": "I20261204-0022",
-   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
-  },
-  "R1926-170|2026-12-04T14:11:16.000+0100": {
-   "incident": "I20261204-0022",
-   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
-  },
-  "R1930-111|2026-12-04T14:13:46.000+0100": {
-   "incident": "I20261204-0022",
-   "title": "Rettungseinsatz\nBetrieb ab Quellenplatz"
-  },
-  "R1930-170|2026-12-04T14:15:47.000+0100": {
-   "incident": "I20261204-0022",
-   "title": "Rettungseinsatz\nBetrieb ab Quellenplatz"
-  },
-  "R1931-111|2026-12-04T14:13:46.000+0100": {
-   "incident": "I20261204-0022",
-   "title": "Rettungseinsatz\nBetrieb ab Quellenplatz"
-  },
-  "R1931-170|2026-12-04T14:15:47.000+0100": {
-   "incident": "I20261204-0022",
-   "title": "Rettungseinsatz\nBetrieb ab Quellenplatz"
-  },
-  "R1932-111|2026-12-04T14:13:46.000+0100": {
-   "incident": "I20261204-0022",
-   "title": "Rettungseinsatz\nBetrieb ab Quellenplatz"
-  },
-  "R1932-170|2026-12-04T14:15:47.000+0100": {
-   "incident": "I20261204-0022",
-   "title": "Rettungseinsatz\nBetrieb ab Quellenplatz"
-  },
-  "R1933-111|2026-12-04T14:17:17.000+0100": {
-   "incident": "I20261204-0022",
-   "title": "Rettungseinsatz\nZüge halten bei Linie 6 Richtung Geiereckstraße"
-  },
-  "R1933-170|2026-12-04T14:16:17.000+0100": {
-   "incident": "I20261204-0022",
-   "title": "Rettungseinsatz\nZüge halten bei Linie 6 Richtung Burggasse"
-  },
-  "R2231-111|2026-12-04T14:13:45.000+0100": {
-   "incident": "I20261204-0022",
-   "title": "Rettungseinsatz\nBetrieb ab Quellenplatz"
-  },
-  "R2232-111|2026-12-04T14:13:45.000+0100": {
-   "incident": "I20261204-0022",
-   "title": "Rettungseinsatz\nBetrieb ab Quellenplatz"
-  },
-  "R2244-111|2026-12-04T14:13:45.000+0100": {
-   "incident": "I20261204-0022",
-   "title": "Rettungseinsatz\nBetrieb ab Quellenplatz"
-  },
-  "R2254-111|2026-12-04T14:12:15.000+0100": {
-   "incident": "I20261204-0022",
-   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
-  },
-  "R2254-170|2026-12-04T14:11:15.000+0100": {
-   "incident": "I20261204-0022",
-   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
-  },
-  "R2257-111|2026-12-04T14:13:45.000+0100": {
-   "incident": "I20261204-0022",
-   "title": "Rettungseinsatz\nBetrieb ab Quellenplatz"
-  },
-  "R2258-111|2026-12-04T14:13:45.000+0100": {
-   "incident": "I20261204-0022",
-   "title": "Rettungseinsatz\nBetrieb ab Quellenplatz"
-  },
-  "R2259-111|2026-12-04T14:13:45.000+0100": {
-   "incident": "I20261204-0022",
-   "title": "Rettungseinsatz\nBetrieb ab Quellenplatz"
-  },
-  "R2260-111|2026-12-04T14:13:45.000+0100": {
-   "incident": "I20261204-0022",
-   "title": "Rettungseinsatz\nBetrieb ab Quellenplatz"
+  "R1338-142|2026-12-04T15:24:20.000+0100": {
+   "incident": "I20261204-0029",
+   "title": "Fahrtbehinderung\nFalschparker"
   },
   "R284-118|2026-12-04T14:35:46.000+0100": {
    "incident": "I20261204-0024",
    "title": "Verkehrsunfall\nBetrieb ab Quartier Belvedere"
-  },
-  "R299-170|2026-12-04T14:15:44.000+0100": {
-   "incident": "I20261204-0022",
-   "title": "Rettungseinsatz\nBetrieb ab Quellenplatz"
   },
   "R303-118|2026-12-04T14:36:16.000+0100": {
    "incident": "I20261204-0024",
@@ -111,17 +19,9 @@
    "incident": "I20261204-0024",
    "title": "Verkehrsunfall\nBetrieb ab St Marx <"
   },
-  "R343-170|2026-12-04T14:14:14.000+0100": {
-   "incident": "I20261204-0022",
-   "title": "Rettungseinsatz\nUmleitung zum Reumannplatz >"
-  },
-  "R423-111|2026-12-04T14:13:43.000+0100": {
-   "incident": "I20261204-0022",
-   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
-  },
-  "R718-407|2026-12-04T14:20:16.000+0100": {
-   "incident": "I20261204-0023",
-   "title": "Feuerwehreinsatz\nÖrtliche Umleitung bis Davidgasse"
+  "R524-142|2026-12-04T15:29:51.000+0100": {
+   "incident": "I20261204-0029",
+   "title": "Fahrtbehinderung\nFalschparker"
   },
   "R834-118|2026-12-04T14:36:16.000+0100": {
    "incident": "I20261204-0024",
