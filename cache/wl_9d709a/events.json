@@ -754,22 +754,6 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
-    "title": "49: Rettungseinsatz",
-    "description": "Linie 49: Unregelmäßige Intervalle in beiden Richtungen. Grund: Rettungseinsatz.",
-    "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "cf8f02a0c1ead56a53f8dbdae00bb44eef624b39e9c526ac826dbb03b67ee34a",
-    "pubDate": "2026-12-04T20:25:00+01:00",
-    "starts_at": "2026-12-04T20:25:00+01:00",
-    "ends_at": "2026-12-04T21:38:00+01:00",
-    "_identity": "wl|störung|L=49|D=2026-12-04|TK=rettungseinsatz",
-    "_wl_ids": [
-      "I20261204-0045"
-    ],
-    "_incident_start": "2026-12-04T20:25:00+01:00"
-  },
-  {
-    "source": "Wiener Linien",
-    "category": "Störung",
     "title": "5B: Busse halten Pappenheimgasse 24-28",
     "description": "Bauarbeiten\nBusse halten Pappenheimgasse 24-28",
     "link": "https://www.wienerlinien.at/betriebsinfo",
@@ -782,18 +766,30 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
-    "title": "64A: Fahrtbehinderung Falschparker",
-    "description": "Linie 64A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "title": "5: Polizeieinsatz Betrieb ab Albertgasse",
+    "description": "Polizeieinsatz\nBetrieb ab Albertgasse",
     "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "efa70b7ed2b576bd417daacf2dd4d22efff11511fa169fcec09755fcbfdd1b72",
-    "pubDate": "2026-12-04T20:46:00+01:00",
-    "starts_at": "2026-12-04T20:50:54+01:00",
+    "guid": "8f92fb936b7c740f0f8bc713737d2ddddc0101ed1972011221685e252f6f06f4",
+    "pubDate": "2026-12-04T21:44:29+01:00",
+    "starts_at": "2026-12-04T21:44:29+01:00",
+    "ends_at": "2026-12-04T22:43:00+01:00",
+    "_identity": "wl|störung|L=5|D=2026-12-04|TK=polizeieinsatz"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
+    "title": "5: Rettungseinsatz Betrieb ab Blindengasse",
+    "description": "Linie 5: Betrieb nur zwischen Praterstern S U und Blindengasse. Weiterfahrt bis Josefstädter Straße U. Ersatz: Linie U6. Voraussichtliche Dauer: 22:10 Uhr. Grund: Rettungseinsatz im Haltestellenbereich Westbahnhof S U.",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "3c0f04fc72c473debc1c3aced181d4782b1f08226a834b9859b95c38c56635f5",
+    "pubDate": "2026-12-04T21:44:00+01:00",
+    "starts_at": "2026-12-04T21:52:28+01:00",
     "ends_at": null,
-    "_identity": "wl|störung|L=64A|D=2026-12-04|TK=falschparker",
+    "_identity": "wl|störung|L=5|D=2026-12-04|TK=rettungseinsatz",
     "_wl_ids": [
-      "I20261204-0046"
+      "I20261204-0048"
     ],
-    "_incident_start": "2026-12-04T20:46:00+01:00"
+    "_incident_start": "2026-12-04T21:44:00+01:00"
   },
   {
     "source": "Wiener Linien",
