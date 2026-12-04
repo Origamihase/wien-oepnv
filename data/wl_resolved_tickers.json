@@ -3,113 +3,49 @@
  "description": "Display-board tickers (stoerungkurz) of Wiener-Linien incidents WL marked resolved. src/providers/wl_resolved.py drops them while WL still sends them; key = name|start|title. owners: name|start of each ticker -> the incident its start dates, the ticker's title then and, for a ticker rewritten for a newer incident, that incident's begin (rewritten_starts).",
  "tickers": [],
  "owners": {
-  "R115-136|2026-12-04T19:02:12.000+0100": {
-   "incident": "I20261204-0043",
-   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  "R1465-149|2026-12-04T20:25:23.000+0100": {
+   "incident": "I20261204-0045",
+   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
   },
-  "R116-136|2026-12-04T19:02:12.000+0100": {
-   "incident": "I20261204-0043",
-   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  "R1466-149|2026-12-04T20:25:23.000+0100": {
+   "incident": "I20261204-0045",
+   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
   },
-  "R117-136|2026-12-04T19:02:12.000+0100": {
-   "incident": "I20261204-0043",
-   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  "R1467-149|2026-12-04T20:25:23.000+0100": {
+   "incident": "I20261204-0045",
+   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
   },
-  "R118-136|2026-12-04T19:02:12.000+0100": {
-   "incident": "I20261204-0043",
-   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  "R1468-149|2026-12-04T20:25:23.000+0100": {
+   "incident": "I20261204-0045",
+   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
   },
-  "R119-136|2026-12-04T19:02:12.000+0100": {
-   "incident": "I20261204-0043",
-   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  "R1469-149|2026-12-04T20:25:23.000+0100": {
+   "incident": "I20261204-0045",
+   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
   },
-  "R13-101|2026-12-04T19:06:12.000+0100": {
-   "incident": "I20261204-0040",
-   "title": "Rettungseinsatz\nBetrieb ab Julius-Raab-Platz"
+  "R1470-149|2026-12-04T20:25:23.000+0100": {
+   "incident": "I20261204-0045",
+   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
   },
-  "R13-136|2026-12-04T19:05:42.000+0100": {
-   "incident": "I20261204-0043",
-   "title": "Rettungseinsatz\nBetrieb ab Schottentor"
+  "R1471-149|2026-12-04T20:25:23.000+0100": {
+   "incident": "I20261204-0045",
+   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
   },
-  "R13-171|2026-12-04T19:07:12.000+0100": {
-   "incident": "I20261204-0043",
-   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  "R1472-149|2026-12-04T20:25:23.000+0100": {
+   "incident": "I20261204-0045",
+   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
   },
-  "R14-101|2026-12-04T19:06:12.000+0100": {
-   "incident": "I20261204-0040",
-   "title": "Rettungseinsatz\nBetrieb ab Julius-Raab-Platz"
+  "R1473-149|2026-12-04T20:25:23.000+0100": {
+   "incident": "I20261204-0045",
+   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
   },
-  "R14-136|2026-12-04T19:05:42.000+0100": {
-   "incident": "I20261204-0043",
-   "title": "Rettungseinsatz\nBetrieb ab Schottentor"
-  },
-  "R14-171|2026-12-04T19:07:12.000+0100": {
-   "incident": "I20261204-0043",
-   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
-  },
-  "R15-101|2026-12-04T19:06:12.000+0100": {
-   "incident": "I20261204-0040",
-   "title": "Rettungseinsatz\nBetrieb ab Julius-Raab-Platz"
-  },
-  "R15-136|2026-12-04T19:05:42.000+0100": {
-   "incident": "I20261204-0043",
-   "title": "Rettungseinsatz\nBetrieb ab Schottentor"
-  },
-  "R15-171|2026-12-04T19:07:12.000+0100": {
-   "incident": "I20261204-0043",
-   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
-  },
-  "R17-101|2026-12-04T19:06:12.000+0100": {
-   "incident": "I20261204-0040",
-   "title": "Rettungseinsatz\nBetrieb ab Julius-Raab-Platz"
-  },
-  "R17-136|2026-12-04T19:05:42.000+0100": {
-   "incident": "I20261204-0043",
-   "title": "Rettungseinsatz\nBetrieb ab Schottentor"
-  },
-  "R17-171|2026-12-04T19:07:12.000+0100": {
-   "incident": "I20261204-0043",
-   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  "R1474-149|2026-12-04T20:25:23.000+0100": {
+   "incident": "I20261204-0045",
+   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
   },
   "R176-170|2026-12-04T17:51:38.000+0100": {
    "incident": "I20261204-0038",
    "title": "Schadhafter Zug\nBetrieb ab Quartier Belvedere"
-  },
-  "R18-101|2026-12-04T19:06:12.000+0100": {
-   "incident": "I20261204-0040",
-   "title": "Rettungseinsatz\nBetrieb ab Julius-Raab-Platz"
-  },
-  "R18-136|2026-12-04T19:02:12.000+0100": {
-   "incident": "I20261204-0043",
-   "title": "Rettungseinsatz\nBetrieb ab Schottentor"
-  },
-  "R18-171|2026-12-04T19:07:12.000+0100": {
-   "incident": "I20261204-0043",
-   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
-  },
-  "R19-101|2026-12-04T19:06:12.000+0100": {
-   "incident": "I20261204-0040",
-   "title": "Rettungseinsatz\nBetrieb ab Julius-Raab-Platz"
-  },
-  "R19-136|2026-12-04T19:02:12.000+0100": {
-   "incident": "I20261204-0043",
-   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
-  },
-  "R19-171|2026-12-04T19:07:12.000+0100": {
-   "incident": "I20261204-0043",
-   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
-  },
-  "R20-101|2026-12-04T19:06:12.000+0100": {
-   "incident": "I20261204-0040",
-   "title": "Rettungseinsatz\nBetrieb ab Julius-Raab-Platz"
-  },
-  "R21-101|2026-12-04T19:06:12.000+0100": {
-   "incident": "I20261204-0040",
-   "title": "Rettungseinsatz\nBetrieb ab Julius-Raab-Platz"
-  },
-  "R22-101|2026-12-04T19:06:12.000+0100": {
-   "incident": "I20261204-0040",
-   "title": "Rettungseinsatz\nBetrieb ab Julius-Raab-Platz"
   },
   "R2645-170|2026-12-04T17:51:38.000+0100": {
    "incident": "I20261204-0038",
@@ -130,22 +66,6 @@
   "R337-170|2026-12-04T17:51:35.000+0100": {
    "incident": "I20261204-0038",
    "title": "Schadhafter Zug\nBetrieb ab Quartier Belvedere"
-  },
-  "R44-171|2026-12-04T19:09:13.000+0100": {
-   "incident": "I20261204-0043",
-   "title": "Rettungseinsatz\nBetrieb ab Schwarzenbergplatz"
-  },
-  "R45-171|2026-12-04T19:09:13.000+0100": {
-   "incident": "I20261204-0043",
-   "title": "Rettungseinsatz\nBetrieb ab Schwarzenbergplatz"
-  },
-  "R46-171|2026-12-04T19:09:13.000+0100": {
-   "incident": "I20261204-0043",
-   "title": "Rettungseinsatz\nBetrieb ab Schwarzenbergplatz"
-  },
-  "R81-171|2026-12-04T19:07:12.000+0100": {
-   "incident": "I20261204-0043",
-   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
   }
  }
 }
