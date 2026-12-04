@@ -6,7 +6,7 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261204-0050, I20260925-0011, I20260909-0007, I20261204-0049-F01, I20261020-0029"
+    "trafficInfoNameList": "I20260925-0011, I20260909-0007, I20261204-0050-F01, I20261205-0002, I20261020-0029"
    },
    {
     "id": 3,
@@ -175,68 +175,22 @@
     "alertCauseId": 3,
     "attributes": {
      "relatedLineTypes": {
-      "31": "ptTram"
-     }
-    },
-    "description": "Linie 31: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 31: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 31: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 31: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "31: Polizeieinsatz"
-      }
-     }
-    ],
-    "location": "Klosterneuburger Straße 70",
-    "name": "I20261204-0049-F01",
-    "owner": "WL",
-    "parentName": "I20261204-0049",
-    "priority": "1",
-    "reasonId": 47,
-    "reasonName": "Polizeieinsatz",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "31"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 131,
-      "lineName": "31",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-04T23:37:00.000+0100",
-     "end": "2026-12-05T00:12:00.000+0100",
-     "lastUpdate": "2026-12-04T23:39:00.000+0100",
-     "start": "2026-12-04T23:36:00.000+0100"
-    },
-    "title": "31: Polizeieinsatz"
-   },
-   {
-    "alertCause": "police activity",
-    "alertCauseId": 3,
-    "attributes": {
-     "relatedLineTypes": {
       "U6": "ptMetro"
      }
     },
-    "description": "Linie U6: Fahrtbehinderung in beiden Richtungen. Voraussichtliche Dauer: 00:30 Uhr. Grund: Polizeieinsatz im Haltestellenbereich Westbahnhof.",
-    "descriptionHTML": "<p><strong>Linie U6:</strong><br>Fahrtbehinderung in beiden Richtungen.<br></p><p>Voraussichtliche Dauer: 00:30 Uhr.</p><p>Grund: Polizeieinsatz im Haltestellenbereich Westbahnhof.</p>",
+    "description": "Linie U6: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie U6: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p><strong>Linie U6:</strong><br>Fahrtbehinderung in beiden Richtungen.<br></p><p>Voraussichtliche Dauer: 00:30 Uhr.</p><p>Grund: Polizeieinsatz im Haltestellenbereich Westbahnhof.</p>",
-       "descriptionPlain": "Linie U6: Fahrtbehinderung in beiden Richtungen. Voraussichtliche Dauer: 00:30 Uhr. Grund: Polizeieinsatz im Haltestellenbereich Westbahnhof.",
+       "descriptionHtml": "<p>Linie U6: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie U6: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
        "title": "U6: Polizeieinsatz"
       }
      }
     ],
     "location": "Gumpendorfer Straße",
-    "name": "I20261204-0050",
+    "name": "I20261204-0050-F01",
     "owner": "WL",
     "parentName": "I20261204-0050",
     "priority": "1",
@@ -258,11 +212,66 @@
     ],
     "status": "active",
     "time": {
-     "created": "2026-12-04T23:58:00.000+0100",
-     "lastUpdate": "2026-12-04T23:58:00.000+0100",
+     "created": "2026-12-05T00:07:00.000+0100",
+     "lastUpdate": "2026-12-05T00:07:00.000+0100",
+     "resume": "2026-12-05T00:07:00.000+0100",
      "start": "2026-12-04T23:55:00.000+0100"
     },
     "title": "U6: Polizeieinsatz"
+   },
+   {
+    "alertCause": "accident",
+    "alertCauseId": 77,
+    "attributes": {
+     "relatedLineTypes": {
+      "2": "ptTram",
+      "D": "ptTram"
+     }
+    },
+    "description": "Linie 2: Umleitung in Richtung Friedrich-Engels-Platz zwischen Parlament, U Volkstheater und Schwedenplatz U über Schottenring. Haltestellen: Schwedenplatz: Einstieg am gegenüberliegenden Gleis. Parlament, U Volkstheater: Einstieg am Innenring (Haltestelle Richtung Dornbach) Gredlerstraße: Kein Halt möglich. Linie D: Umleitung in Richtung Nußdorf zwischen Schwarzenbergplatz und Börse über Stubentor U und Schwedenplatz U. Voraussichtliche Dauer: 01:00 Uhr. Grund: Fremder Verkehrsunfall im Haltestellenbereich Schwarzenbergplatz.",
+    "descriptionHTML": "<p><strong>Linie 2: </strong><br>Umleitung in Richtung Friedrich-Engels-Platz <br>zwischen Parlament, U Volkstheater und Schwedenplatz U <br>über Schottenring.<br>Haltestellen:<br>Schwedenplatz: Einstieg am gegenüberliegenden Gleis.<br>Parlament, U Volkstheater: Einstieg am Innenring (Haltestelle Richtung Dornbach)<br>Gredlerstraße: Kein Halt möglich.<br>Linie D:<br>Umleitung in Richtung Nußdorf<br>zwischen Schwarzenbergplatz und Börse<br>über Stubentor U und Schwedenplatz U.</p><p>Voraussichtliche Dauer: 01:00 Uhr.</p><p>Grund: Fremder Verkehrsunfall im Haltestellenbereich Schwarzenbergplatz.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p><strong>Linie 2: </strong><br>Umleitung in Richtung Friedrich-Engels-Platz <br>zwischen Parlament, U Volkstheater und Schwedenplatz U <br>über Schottenring.<br>Haltestellen:<br>Schwedenplatz: Einstieg am gegenüberliegenden Gleis.<br>Parlament, U Volkstheater: Einstieg am Innenring (Haltestelle Richtung Dornbach)<br>Gredlerstraße: Kein Halt möglich.<br>Linie D:<br>Umleitung in Richtung Nußdorf<br>zwischen Schwarzenbergplatz und Börse<br>über Stubentor U und Schwedenplatz U.</p><p>Voraussichtliche Dauer: 01:00 Uhr.</p><p>Grund: Fremder Verkehrsunfall im Haltestellenbereich Schwarzenbergplatz.</p>",
+       "descriptionPlain": "Linie 2: Umleitung in Richtung Friedrich-Engels-Platz zwischen Parlament, U Volkstheater und Schwedenplatz U über Schottenring. Haltestellen: Schwedenplatz: Einstieg am gegenüberliegenden Gleis. Parlament, U Volkstheater: Einstieg am Innenring (Haltestelle Richtung Dornbach) Gredlerstraße: Kein Halt möglich. Linie D: Umleitung in Richtung Nußdorf zwischen Schwarzenbergplatz und Börse über Stubentor U und Schwedenplatz U. Voraussichtliche Dauer: 01:00 Uhr. Grund: Fremder Verkehrsunfall im Haltestellenbereich Schwarzenbergplatz.",
+       "title": "2, D: Fremder Verkehrsunfall"
+      }
+     }
+    ],
+    "name": "I20261205-0002",
+    "owner": "WL",
+    "parentName": "I20261205-0002",
+    "priority": "1",
+    "reasonId": 13,
+    "reasonName": "Fremder Verkehrsunfall",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "2",
+     "D"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 102,
+      "lineName": "2",
+      "vehicleType": "ptTram"
+     },
+     {
+      "lineId": 136,
+      "lineName": "D",
+      "vehicleType": "ptTram"
+     }
+    ],
+    "relatedStops": [
+     52
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-05T00:27:00.000+0100",
+     "lastUpdate": "2026-12-05T00:27:00.000+0100",
+     "start": "2026-12-05T00:25:00.000+0100"
+    },
+    "title": "2, D: Fremder Verkehrsunfall"
    },
    {
     "alertCause": "undefined alert cause",
