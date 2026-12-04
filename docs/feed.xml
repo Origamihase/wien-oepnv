@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:ext="https://wien-oepnv.example/schema" xmlns:media="http://search.yahoo.com/mrss/" version="2.0">
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:ext="https://wien-oepnv.example/schema" xmlns:georss="http://www.georss.org/georss" xmlns:media="http://search.yahoo.com/mrss/" version="2.0">
   <channel>
     <title>ÖPNV Störungen Wien &amp; Pendler</title>
     <link>https://github.com/Origamihase/wien-oepnv</link>
@@ -8,10 +8,10 @@
     <atom:link rel="self" type="application/rss+xml" href="https://origamihase.github.io/wien-oepnv/feed.xml" />
     <language>de</language>
     <copyright>Inoffizielles Projekt ohne Verbindung zu Wiener Linien, ÖBB, Stadt Wien und VOR/VAO; maßgeblich sind die verlinkten Originalmeldungen. Code: MIT-Lizenz. Die Meldungstexte bleiben bei ihren Quellen und sind für den Feed gekürzt und bearbeitet: Wiener Linien und Stadt Wien – data.wien.gv.at (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/), ÖBB (© ÖBB, keine offene Lizenz). GeoRSS-Koordinaten: Datenquelle: ÖBB-Infrastruktur AG (https://infrastruktur.oebb.at/de/; GeoNetz, CC BY 3.0 AT, https://creativecommons.org/licenses/by/3.0/at/deed.de), Wiener Linien (OGD-Haltestellen) und Stadt Wien – data.wien.gv.at (CC BY 4.0). Stammstrecken-Daten: Grundlage ist der VAO-„Start“-Zugang der Verkehrsauskunft Österreich VAO GmbH. Details: https://github.com/Origamihase/wien-oepnv/blob/main/NOTICE.md</copyright>
-    <lastBuildDate>Fri, 04 Dec 2026 22:00:54 +0100</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 22:30:32 +0100</lastBuildDate>
     <ttl>15</ttl>
     <item>
-      <title><![CDATA[5: Rettungseinsatz]]></title>
+      <title><![CDATA[5: Rettungseinsatz, Polizeieinsatz]]></title>
       <link>https://www.wienerlinien.at/betriebsinfo</link>
       <guid isPermaLink="false">3c0f04fc72c473debc1c3aced181d4782b1f08226a834b9859b95c38c56635f5</guid>
       <pubDate>Fri, 04 Dec 2026 21:44:00 +0100</pubDate>
@@ -20,8 +20,8 @@
       <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
       <ext:first_seen>Fri, 04 Dec 2026 21:44:00 +0100</ext:first_seen>
       <ext:starts_at>Fri, 04 Dec 2026 21:52:28 +0100</ext:starts_at>
-      <description>Betrieb ab Blindengasse. Betrieb nur zwischen Praterstern und Blindengasse. Weiterfahrt bis Josefstädter Straße. Ersatz: Linie U6; Betrieb ab Albertgasse. [Seit 21:44]</description>
-      <content:encoded><![CDATA[Betrieb ab Blindengasse. Betrieb nur zwischen Praterstern und Blindengasse. Weiterfahrt bis Josefstädter Straße. Ersatz: Linie U6; Betrieb ab Albertgasse.<br/>[Seit 21:44]]]></content:encoded>
+      <description>Rettungseinsatz: Betrieb ab Blindengasse. Polizeieinsatz: Betrieb ab Albertgasse. [Seit 21:44]</description>
+      <content:encoded><![CDATA[Rettungseinsatz: Betrieb ab Blindengasse. Polizeieinsatz: Betrieb ab Albertgasse.<br/>[Seit 21:44]]]></content:encoded>
     </item>
     <item>
       <title><![CDATA[2: Schadhaftes Fahrzeug]]></title>
@@ -37,33 +37,7 @@
       <content:encoded><![CDATA[Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.<br/>[Seit 20:56]]]></content:encoded>
     </item>
     <item>
-      <title><![CDATA[U3: Polizeieinsatz]]></title>
-      <link>https://www.wienerlinien.at/betriebsinfo</link>
-      <guid isPermaLink="false">d9f09bd2a626f0dff4211f9bfe402f5b3537fd4fe8f424b4ebf56281b91f2182</guid>
-      <pubDate>Fri, 04 Dec 2026 20:18:00 +0100</pubDate>
-      <source url="https://www.wienerlinien.at/betriebsinfo">Wiener Linien</source>
-      <enclosure url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" length="281823" type="image/jpeg" />
-      <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
-      <ext:first_seen>Fri, 04 Dec 2026 20:18:00 +0100</ext:first_seen>
-      <ext:starts_at>Fri, 04 Dec 2026 20:18:00 +0100</ext:starts_at>
-      <description>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen. [Seit 20:18]</description>
-      <content:encoded><![CDATA[Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.<br/>[Seit 20:18]]]></content:encoded>
-    </item>
-    <item>
-      <title><![CDATA[71: Rettungseinsatz]]></title>
-      <link>https://www.wienerlinien.at/betriebsinfo</link>
-      <guid isPermaLink="false">503f2614edc1f49ae02220776891f538836aa9ccc5c25846de28738f02266106</guid>
-      <pubDate>Fri, 04 Dec 2026 18:58:00 +0100</pubDate>
-      <source url="https://www.wienerlinien.at/betriebsinfo">Wiener Linien</source>
-      <enclosure url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" length="281823" type="image/jpeg" />
-      <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
-      <ext:first_seen>Fri, 04 Dec 2026 18:58:00 +0100</ext:first_seen>
-      <ext:starts_at>Fri, 04 Dec 2026 18:58:00 +0100</ext:starts_at>
-      <description>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen. [Seit 18:58]</description>
-      <content:encoded><![CDATA[Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.<br/>[Seit 18:58]]]></content:encoded>
-    </item>
-    <item>
-      <title><![CDATA[O: Schadhaftes Fahrzeug]]></title>
+      <title><![CDATA[O: Schadhafter Zug]]></title>
       <link>https://www.wienerlinien.at/betriebsinfo</link>
       <guid isPermaLink="false">a3ccf7c2ad3270af3ce0b5bff574b7e68e073f01c1a9bf875ba6186e69760114</guid>
       <pubDate>Fri, 04 Dec 2026 17:50:00 +0100</pubDate>
@@ -71,7 +45,8 @@
       <enclosure url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" length="281823" type="image/jpeg" />
       <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
       <ext:first_seen>Fri, 04 Dec 2026 16:51:00 +0100</ext:first_seen>
-      <ext:starts_at>Fri, 04 Dec 2026 17:50:00 +0100</ext:starts_at>
+      <ext:starts_at>Fri, 04 Dec 2026 17:51:38 +0100</ext:starts_at>
+      <ext:ends_at>Fri, 04 Dec 2026 23:15:00 +0100</ext:ends_at>
       <description>Betrieb ab Quartier Belvedere. [Seit 17:50]</description>
       <content:encoded><![CDATA[Betrieb ab Quartier Belvedere.<br/>[Seit 17:50]]]></content:encoded>
     </item>
@@ -142,6 +117,34 @@
       <ext:ends_at>Sat, 19 Dec 2026 23:59:00 +0100</ext:ends_at>
       <description>An den Samstagen vor Weihnachten sowie am 8. Dezember kommt es zu Linien- und Intervallanpassungen im Netz. [Bis 19.12.]</description>
       <content:encoded><![CDATA[An den Samstagen vor Weihnachten sowie am 8. Dezember kommt es zu Linien- und Intervallanpassungen im Netz.<br/>[Bis 19.12.]]]></content:encoded>
+    </item>
+    <item>
+      <title><![CDATA[48A: Haltestellenverlegung]]></title>
+      <link>https://www.wienerlinien.at/betriebsinfo</link>
+      <guid isPermaLink="false">a81d82b6d869e3db2b4fddf799f8cabe26f099ed42627482b057dd9c8a926de1</guid>
+      <pubDate>Wed, 18 Nov 2026 14:35:00 +0100</pubDate>
+      <source url="https://www.wienerlinien.at/betriebsinfo">Wiener Linien</source>
+      <enclosure url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" length="281823" type="image/jpeg" />
+      <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
+      <ext:first_seen>Wed, 18 Nov 2026 14:35:00 +0100</ext:first_seen>
+      <ext:starts_at>Wed, 25 Nov 2026 00:00:00 +0100</ext:starts_at>
+      <ext:ends_at>Thu, 10 Dec 2026 07:00:00 +0100</ext:ends_at>
+      <description>Sanatoriumstraße 2 → Sanatoriumstraße 2 vor Krankenhauseinfahrt. Haltestellenverlegung der Linie 48A in Richtung Klinik Penzing. Haltestelle: Klinik Penzing. Grund: Straßenbau. [Bis Do 10.12.]</description>
+      <content:encoded><![CDATA[Sanatoriumstraße 2 → Sanatoriumstraße 2 vor Krankenhauseinfahrt. Haltestellenverlegung der Linie 48A in Richtung Klinik Penzing. Haltestelle: Klinik Penzing. Grund: Straßenbau.<br/>[Bis Do 10.12.]]]></content:encoded>
+    </item>
+    <item>
+      <title><![CDATA[52A/43B/52B: Ulmenstraße]]></title>
+      <link>https://www.wienerlinien.at/betriebsinfo</link>
+      <guid isPermaLink="false">c3374c59195b6311aa06b44b63f1c26904cf31748794260c7925796afeac897e</guid>
+      <pubDate>Wed, 18 Nov 2026 14:22:00 +0100</pubDate>
+      <source url="https://www.wienerlinien.at/betriebsinfo">Wiener Linien</source>
+      <enclosure url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" length="281823" type="image/jpeg" />
+      <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
+      <ext:first_seen>Wed, 18 Nov 2026 14:22:00 +0100</ext:first_seen>
+      <ext:starts_at>Mon, 23 Nov 2026 00:00:00 +0100</ext:starts_at>
+      <georss:point>48.216239 16.249050</georss:point>
+      <description>Hüttelbergstraße gegenüber 117 → Hüttelbergstraße gegenüber 105-109. Haltestellenverlegung der Linien 43B in Richtung Neustift, Agnesgasse, 52A in Richtung Jägerwaldsiedlung … [Seit 23.11.]</description>
+      <content:encoded><![CDATA[Hüttelbergstraße gegenüber 117 → Hüttelbergstraße gegenüber 105-109. Haltestellenverlegung der Linien 43B in Richtung Neustift, Agnesgasse, 52A in Richtung Jägerwaldsiedlung …<br/>[Seit 23.11.]]]></content:encoded>
     </item>
   </channel>
 </rss>

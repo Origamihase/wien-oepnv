@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261204-0043-F03, I20261204-0047, I20261204-0024-F01, I20261204-0048, I20261204-0038-F01, I20261204-0044-F01, I20261020-0029, I20260909-0007, I20260925-0011"
+    "trafficInfoNameList": "I20261204-0047, I20261204-0024-F01, I20261204-0048-F01, I20261020-0029, I20260909-0007, I20260925-0011"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R401-101, R318-437, R293-474, R2359-125, R1881-101, R1882-101, R1883-101, R1884-101, R1875-101, R1876-101, R2378-626, R2343-125, R2343-626, R2370-125, R2371-125, R2372-125, R2373-125, R2373-127, R2373-126, R2379-626, R2380-626, R2345-127, R2558-125, R1880-101, R3886-480, R1974-466, R1199-205, R47-0, R17-0, R337-170, R334-170, R335-170, R336-170, R176-170, R2645-170, R373-105, R375-105, R370-105, R364-105, R367-105, R374-105, R377-105, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R401-101, R318-437, R293-474, R2379-626, R2373-126, R2373-127, R2373-125, R2372-125, R2371-125, R2370-125, R2359-125, R2343-626, R2343-125, R2378-626, R1876-101, R2558-125, R1880-101, R1881-101, R1882-101, R1883-101, R1875-101, R1884-101, R2345-127, R2380-626, R3886-480, R1974-466, R1199-205, R334-170, R337-170, R336-170, R335-170, R176-170, R2645-170, R367-105, R373-105, R370-105, R374-105, R364-105, R375-105, R377-105, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -223,148 +223,6 @@
     "alertCauseId": 53,
     "attributes": {
      "relatedLineTypes": {
-      "O": "ptTram"
-     }
-    },
-    "description": "Linie O: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie O: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie O: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie O: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "O: Schadhaftes Fahrzeug"
-      }
-     }
-    ],
-    "name": "I20261204-0038-F01",
-    "owner": "WL",
-    "parentName": "I20261204-0038",
-    "priority": "1",
-    "reasonId": 20,
-    "reasonName": "Schadhaftes Fahrzeug",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "O"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 170,
-      "lineName": "O",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "relatedStops": [
-     162
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-04T19:14:00.000+0100",
-     "lastUpdate": "2026-12-04T19:14:00.000+0100",
-     "resume": "2026-12-04T19:14:00.000+0100",
-     "start": "2026-12-04T17:50:00.000+0100"
-    },
-    "title": "O: Schadhaftes Fahrzeug"
-   },
-   {
-    "alertCause": "emergency medical services",
-    "alertCauseId": 14,
-    "attributes": {
-     "relatedLineTypes": {
-      "71": "ptTram"
-     }
-    },
-    "description": "Linie 71: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 71: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 71: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 71: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "71: Rettungseinsatz"
-      }
-     }
-    ],
-    "name": "I20261204-0043-F03",
-    "owner": "WL",
-    "parentName": "I20261204-0043",
-    "priority": "1",
-    "reasonId": 9,
-    "reasonName": "Rettungseinsatz",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "71"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 171,
-      "lineName": "71",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "relatedStops": [
-     46
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-04T19:10:00.000+0100",
-     "lastUpdate": "2026-12-04T19:10:00.000+0100",
-     "resume": "2026-12-04T19:10:00.000+0100",
-     "start": "2026-12-04T18:58:00.000+0100"
-    },
-    "title": "71: Rettungseinsatz"
-   },
-   {
-    "alertCause": "police activity",
-    "alertCauseId": 3,
-    "attributes": {
-     "relatedLineTypes": {
-      "U3": "ptMetro"
-     }
-    },
-    "description": "Linie U3: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie U3: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie U3: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie U3: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "U3: Polizeieinsatz"
-      }
-     }
-    ],
-    "location": "Rochusgasse",
-    "name": "I20261204-0044-F01",
-    "owner": "WL",
-    "parentName": "I20261204-0044",
-    "priority": "1",
-    "reasonId": 47,
-    "reasonName": "Polizeieinsatz",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "U3"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 303,
-      "lineName": "U3",
-      "vehicleType": "ptMetro"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-04T20:21:00.000+0100",
-     "lastUpdate": "2026-12-04T20:21:00.000+0100",
-     "resume": "2026-12-04T20:21:00.000+0100",
-     "start": "2026-12-04T20:18:00.000+0100"
-    },
-    "title": "U3: Polizeieinsatz"
-   },
-   {
-    "alertCause": "defective vehicle",
-    "alertCauseId": 53,
-    "attributes": {
-     "relatedLineTypes": {
       "2": "ptTram"
      }
     },
@@ -413,18 +271,18 @@
       "5": "ptTram"
      }
     },
-    "description": "Linie 5: Betrieb nur zwischen Praterstern S U und Blindengasse. Weiterfahrt bis Josefstädter Straße U. Ersatz: Linie U6. Voraussichtliche Dauer: 22:10 Uhr. Grund: Rettungseinsatz im Haltestellenbereich Westbahnhof S U.",
-    "descriptionHTML": "<p>Linie 5: <br>Betrieb nur zwischen Praterstern S U und Blindengasse.<br>Weiterfahrt bis Josefstädter Straße U.</p><p>Ersatz: Linie U6.</p><p>Voraussichtliche Dauer: 22:10 Uhr.</p><p>Grund: Rettungseinsatz im Haltestellenbereich Westbahnhof S U.</p>",
+    "description": "Linie 5: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 5: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p>Linie 5: <br>Betrieb nur zwischen Praterstern S U und Blindengasse.<br>Weiterfahrt bis Josefstädter Straße U.</p><p>Ersatz: Linie U6.</p><p>Voraussichtliche Dauer: 22:10 Uhr.</p><p>Grund: Rettungseinsatz im Haltestellenbereich Westbahnhof S U.</p>",
-       "descriptionPlain": "Linie 5: Betrieb nur zwischen Praterstern S U und Blindengasse. Weiterfahrt bis Josefstädter Straße U. Ersatz: Linie U6. Voraussichtliche Dauer: 22:10 Uhr. Grund: Rettungseinsatz im Haltestellenbereich Westbahnhof S U.",
+       "descriptionHtml": "<p>Linie 5: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 5: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
        "title": "5: Rettungseinsatz"
       }
      }
     ],
-    "name": "I20261204-0048",
+    "name": "I20261204-0048-F01",
     "owner": "WL",
     "parentName": "I20261204-0048",
     "priority": "1",
@@ -446,8 +304,9 @@
     ],
     "status": "active",
     "time": {
-     "created": "2026-12-04T21:45:00.000+0100",
-     "lastUpdate": "2026-12-04T21:45:00.000+0100",
+     "created": "2026-12-04T22:11:00.000+0100",
+     "lastUpdate": "2026-12-04T22:11:00.000+0100",
+     "resume": "2026-12-04T22:11:00.000+0100",
      "start": "2026-12-04T21:44:00.000+0100"
     },
     "title": "5: Rettungseinsatz"
@@ -474,26 +333,6 @@
      "start": "2026-12-04T04:45:18.000+0100"
     },
     "title": "Bauarbeiten\nBusse halten Pappenheimgasse 24-28"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Veranstaltung \nHaltestelle wird nicht eingehalten\n\n",
-    "name": "R17-0",
-    "owner": "WL",
-    "parentName": "R17-0",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedStops": [
-     17
-    ],
-    "time": {
-     "end": "2026-12-04T22:30:00.000+0100",
-     "start": "2026-12-04T15:57:23.000+0100"
-    },
-    "title": "Veranstaltung \nHaltestelle wird nicht eingehalten\n\n"
    },
    {
     "alertCause": "undefined alert cause",
@@ -1391,26 +1230,6 @@
      "start": "2026-12-03T00:00:20.000+0100"
     },
     "title": "Gleisbauarbeiten\nUmleitung zum Reumannplatz >"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Veranstaltung \nHaltestelle wird nicht eingehalten\n\n",
-    "name": "R47-0",
-    "owner": "WL",
-    "parentName": "R47-0",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedStops": [
-     47
-    ],
-    "time": {
-     "end": "2026-12-04T22:30:00.000+0100",
-     "start": "2026-12-04T15:57:23.000+0100"
-    },
-    "title": "Veranstaltung \nHaltestelle wird nicht eingehalten\n\n"
    },
    {
     "alertCause": "undefined alert cause",
