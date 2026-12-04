@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261204-0022-F01, I20261204-0022-F02, I20261204-0023-F01, I20261204-0026, I20261204-0028, I20261204-0024, I20261020-0029, I20261204-0029-F01, I20261204-0031, I20260909-0007, I20260925-0011"
+    "trafficInfoNameList": "I20261204-0022-F01, I20261204-0022-F02, I20261204-0023-F01, I20261204-0026, I20261204-0031-F01, I20261204-0031-F02, I20261204-0024, I20261020-0029, I20261204-0029-F01, I20260909-0007, I20260925-0011"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R401-101, R293-474, R318-437, R1880-101, R2379-626, R2373-126, R2373-127, R2373-125, R2372-125, R2371-125, R2370-125, R2359-125, R2343-626, R2345-127, R2343-125, R2378-626, R1876-101, R1875-101, R1883-101, R2558-125, R1881-101, R2380-626, R1884-101, R1882-101, R3886-480, R1974-466, R1199-205, R845-118, R844-118, R846-118, R284-118, R834-118, R304-118, R303-118, R835-118, R1342-142, R493-142, R150-142, R149-142, R148-142, R1212-142, R1213-142, R1338-142, R524-142, R753-413, R751-413, R754-413, R17-0, R47-0, R688-413, R668-413, R666-414, R668-414, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R401-101, R293-474, R318-437, R2359-125, R2558-125, R1880-101, R1881-101, R1882-101, R1883-101, R1884-101, R1875-101, R1876-101, R2378-626, R2343-125, R2343-626, R2370-125, R2371-125, R2372-125, R2373-125, R2373-127, R2373-126, R2379-626, R2380-626, R2345-127, R3886-480, R1974-466, R1199-205, R845-118, R846-118, R844-118, R284-118, R303-118, R304-118, R835-118, R834-118, R753-413, R751-413, R754-413, R47-0, R17-0, R688-413, R668-413, R666-414, R668-414, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -425,54 +425,6 @@
     "title": "1, 2, D, 71: Straßensperre für einen Staatsbesuch"
    },
    {
-    "alertCause": "vandalism",
-    "alertCauseId": 16,
-    "attributes": {
-     "relatedLineTypes": {
-      "U2": "ptMetro"
-     }
-    },
-    "description": "Linie U2: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verunreinigung.",
-    "descriptionHTML": "<p><strong>Linie U2:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Verunreinigung.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p><strong>Linie U2:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Verunreinigung.</p>",
-       "descriptionPlain": "Linie U2: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verunreinigung.",
-       "title": "U2: Fahrzeugausfall wegen Verunreinigung"
-      }
-     }
-    ],
-    "name": "I20261204-0028",
-    "owner": "WL",
-    "parentName": "I20261204-0028",
-    "priority": "1",
-    "reasonId": 36,
-    "reasonName": "Verunreinigung",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "U2"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 302,
-      "lineName": "U2",
-      "vehicleType": "ptMetro"
-     }
-    ],
-    "relatedStops": [
-     4259
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-04T15:15:00.000+0100",
-     "lastUpdate": "2026-12-04T15:15:00.000+0100",
-     "resume": "2026-12-04T15:15:00.000+0100",
-     "start": "2026-12-04T15:15:00.000+0100"
-    },
-    "title": "U2: Fahrzeugausfall wegen Verunreinigung"
-   },
-   {
     "alertCause": "vehicle on the line",
     "alertCauseId": 71,
     "attributes": {
@@ -523,23 +475,22 @@
     "alertCauseId": 71,
     "attributes": {
      "relatedLineTypes": {
-      "13A": "ptBusCity",
-      "14A": "ptBusCity"
+      "13A": "ptBusCity"
      }
     },
-    "description": "Die Linie 14A wird in Richtung Reumannplatz U zwischen Neubaugasse U und Pilgramgasse U über Gumpendorfer Straße - Getreidemarkt - Linke Wienzeile umgeleitet. Voraussichtliche Dauer: 16:25 Uhr. Grund: Falschparker im Bereich Kaunitzgasse 15.",
-    "descriptionHTML": "<p>Die Linie 14A wird in Richtung Reumannplatz U zwischen Neubaugasse U und Pilgramgasse U über Gumpendorfer Straße - Getreidemarkt - Linke Wienzeile umgeleitet.</p><p>Voraussichtliche Dauer: 16:25 Uhr.</p><p>Grund: Falschparker im Bereich Kaunitzgasse 15.</p>",
+    "description": "Linie 13A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 13A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p>Die Linie 14A wird in Richtung Reumannplatz U zwischen Neubaugasse U und Pilgramgasse U über Gumpendorfer Straße - Getreidemarkt - Linke Wienzeile umgeleitet.</p><p>Voraussichtliche Dauer: 16:25 Uhr.</p><p>Grund: Falschparker im Bereich Kaunitzgasse 15.</p>",
-       "descriptionPlain": "Die Linie 14A wird in Richtung Reumannplatz U zwischen Neubaugasse U und Pilgramgasse U über Gumpendorfer Straße - Getreidemarkt - Linke Wienzeile umgeleitet. Voraussichtliche Dauer: 16:25 Uhr. Grund: Falschparker im Bereich Kaunitzgasse 15.",
-       "title": "13A, 14A: Falschparker"
+       "descriptionHtml": "<p>Linie 13A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 13A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "13A: Falschparker"
       }
      }
     ],
     "location": "Kaunitzgasse 15",
-    "name": "I20261204-0031",
+    "name": "I20261204-0031-F01",
     "owner": "WL",
     "parentName": "I20261204-0031",
     "priority": "1",
@@ -547,15 +498,55 @@
     "reasonName": "Falschparker",
     "refTrafficInfoCategoryId": 2,
     "relatedLines": [
-     "13A",
-     "14A"
+     "13A"
     ],
     "relatedLinesDetails": [
      {
       "lineId": 413,
       "lineName": "13A",
       "vehicleType": "ptBusCity"
-     },
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-04T16:08:00.000+0100",
+     "lastUpdate": "2026-12-04T16:08:00.000+0100",
+     "resume": "2026-12-04T16:08:00.000+0100",
+     "start": "2026-12-04T15:49:00.000+0100"
+    },
+    "title": "13A: Falschparker"
+   },
+   {
+    "alertCause": "vehicle on the line",
+    "alertCauseId": 71,
+    "attributes": {
+     "relatedLineTypes": {
+      "14A": "ptBusCity"
+     }
+    },
+    "description": "Linie 14A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 14A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 14A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 14A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "14A: Falschparker"
+      }
+     }
+    ],
+    "location": "Kaunitzgasse 15",
+    "name": "I20261204-0031-F02",
+    "owner": "WL",
+    "parentName": "I20261204-0031",
+    "priority": "1",
+    "reasonId": 25,
+    "reasonName": "Falschparker",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "14A"
+    ],
+    "relatedLinesDetails": [
      {
       "lineId": 414,
       "lineName": "14A",
@@ -564,11 +555,12 @@
     ],
     "status": "active",
     "time": {
-     "created": "2026-12-04T15:50:00.000+0100",
-     "lastUpdate": "2026-12-04T15:53:00.000+0100",
+     "created": "2026-12-04T16:08:00.000+0100",
+     "lastUpdate": "2026-12-04T16:08:00.000+0100",
+     "resume": "2026-12-04T16:08:00.000+0100",
      "start": "2026-12-04T15:49:00.000+0100"
     },
-    "title": "13A, 14A: Falschparker"
+    "title": "14A: Falschparker"
    },
    {
     "alertCause": "undefined alert cause",
@@ -592,167 +584,6 @@
      "start": "2026-12-04T04:45:18.000+0100"
     },
     "title": "Bauarbeiten\nBusse halten Pappenheimgasse 24-28"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nFalschparker",
-    "name": "R1212-142",
-    "owner": "WL",
-    "parentName": "R1212-142",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "42"
-    ],
-    "relatedStops": [
-     1212
-    ],
-    "time": {
-     "end": "2026-12-04T16:03:00.000+0100",
-     "start": "2026-12-04T15:09:20.000+0100"
-    },
-    "title": "Fahrtbehinderung\nFalschparker"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nFalschparker",
-    "name": "R1213-142",
-    "owner": "WL",
-    "parentName": "R1213-142",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "42"
-    ],
-    "relatedStops": [
-     1213
-    ],
-    "time": {
-     "end": "2026-12-04T16:03:00.000+0100",
-     "start": "2026-12-04T15:09:20.000+0100"
-    },
-    "title": "Fahrtbehinderung\nFalschparker"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nFalschparker",
-    "name": "R1338-142",
-    "owner": "WL",
-    "parentName": "R1338-142",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "42"
-    ],
-    "relatedStops": [
-     1338
-    ],
-    "time": {
-     "end": "2026-12-04T16:23:00.000+0100",
-     "start": "2026-12-04T15:24:20.000+0100"
-    },
-    "title": "Fahrtbehinderung\nFalschparker"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nFalschparker",
-    "name": "R1342-142",
-    "owner": "WL",
-    "parentName": "R1342-142",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "42"
-    ],
-    "relatedStops": [
-     1342
-    ],
-    "time": {
-     "end": "2026-12-04T16:29:00.000+0100",
-     "start": "2026-12-04T15:03:48.000+0100"
-    },
-    "title": "Fahrtbehinderung\nFalschparker"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nFalschparker",
-    "name": "R148-142",
-    "owner": "WL",
-    "parentName": "R148-142",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "42"
-    ],
-    "relatedStops": [
-     148
-    ],
-    "time": {
-     "end": "2026-12-04T16:30:00.000+0100",
-     "start": "2026-12-04T15:03:51.000+0100"
-    },
-    "title": "Fahrtbehinderung\nFalschparker"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nFalschparker",
-    "name": "R149-142",
-    "owner": "WL",
-    "parentName": "R149-142",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "42"
-    ],
-    "relatedStops": [
-     149
-    ],
-    "time": {
-     "end": "2026-12-04T16:30:00.000+0100",
-     "start": "2026-12-04T15:03:51.000+0100"
-    },
-    "title": "Fahrtbehinderung\nFalschparker"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nFalschparker",
-    "name": "R150-142",
-    "owner": "WL",
-    "parentName": "R150-142",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "42"
-    ],
-    "relatedStops": [
-     150
-    ],
-    "time": {
-     "end": "2026-12-04T16:30:00.000+0100",
-     "start": "2026-12-04T15:03:51.000+0100"
-    },
-    "title": "Fahrtbehinderung\nFalschparker"
    },
    {
     "alertCause": "undefined alert cause",
@@ -1460,52 +1291,6 @@
      "start": "2026-12-04T15:57:23.000+0100"
     },
     "title": "Veranstaltung \nHaltestelle wird nicht eingehalten\n\n"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nFalschparker",
-    "name": "R493-142",
-    "owner": "WL",
-    "parentName": "R493-142",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "42"
-    ],
-    "relatedStops": [
-     493
-    ],
-    "time": {
-     "end": "2026-12-04T16:29:00.000+0100",
-     "start": "2026-12-04T15:03:48.000+0100"
-    },
-    "title": "Fahrtbehinderung\nFalschparker"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nFalschparker",
-    "name": "R524-142",
-    "owner": "WL",
-    "parentName": "R524-142",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "42"
-    ],
-    "relatedStops": [
-     524
-    ],
-    "time": {
-     "end": "2026-12-04T16:29:00.000+0100",
-     "start": "2026-12-04T15:29:51.000+0100"
-    },
-    "title": "Fahrtbehinderung\nFalschparker"
    },
    {
     "alertCause": "undefined alert cause",
