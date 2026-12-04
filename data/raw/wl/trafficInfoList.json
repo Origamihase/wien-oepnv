@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261204-0039-F01, I20261204-0042, I20261204-0043-F02, I20261204-0043-F03, I20261204-0024-F01, I20261204-0031-F01, I20261204-0040, I20261204-0038-F01, I20261020-0029, I20261204-0037, I20260909-0007, I20260925-0011"
+    "trafficInfoNameList": "I20261204-0039-F01, I20261204-0042, I20261204-0043-F02, I20261204-0043-F03, I20261204-0024-F01, I20261204-0031-F01, I20261204-0038-F01, I20261020-0029, I20261204-0037, I20260909-0007, I20260925-0011"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R401-101, R293-474, R318-437, R1880-101, R1876-101, R1875-101, R1884-101, R1883-101, R1882-101, R1881-101, R2558-125, R2345-127, R2380-626, R2379-626, R2373-126, R2373-127, R2373-125, R2372-125, R2371-125, R2370-125, R2359-125, R2343-626, R2343-125, R2378-626, R3886-480, R1974-466, R1199-205, R284-118, R846-118, R845-118, R844-118, R304-118, R834-118, R835-118, R303-118, R17-0, R47-0, R337-170, R334-170, R335-170, R336-170, R2645-170, R176-170, R174-170, R118-136, R119-136, R115-136, R116-136, R117-136, R19-136, R18-136, R15-136, R14-136, R13-136, R17-136, R17-101, R22-101, R21-101, R20-101, R19-101, R18-101, R15-101, R14-101, R13-101, R15-171, R13-171, R14-171, R19-171, R18-171, R17-171, R81-171, R46-171, R45-171, R44-171, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R401-101, R318-437, R293-474, R2373-126, R2373-127, R1880-101, R2558-125, R2379-626, R1875-101, R1884-101, R1883-101, R1882-101, R1881-101, R2345-127, R2380-626, R2373-125, R2372-125, R2371-125, R2370-125, R2359-125, R2343-626, R2343-125, R2378-626, R1876-101, R3886-480, R1974-466, R1199-205, R47-0, R17-0, R335-170, R334-170, R336-170, R337-170, R2645-170, R176-170, R118-136, R119-136, R115-136, R117-136, R19-136, R116-136, R18-136, R13-136, R17-136, R14-136, R15-136, R18-101, R22-101, R21-101, R20-101, R19-101, R17-101, R15-101, R14-101, R13-101, R81-171, R14-171, R19-171, R15-171, R17-171, R18-171, R13-171, R44-171, R46-171, R45-171, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -404,72 +404,6 @@
      "start": "2026-12-04T17:54:00.000+0100"
     },
     "title": "11: Rettungseinsatz"
-   },
-   {
-    "alertCause": "miscellaneous",
-    "alertCauseId": 137,
-    "attributes": {
-     "relatedLineTypes": {
-      "1": "ptTram",
-      "6": "ptTram",
-      "62": "ptTram",
-      "LB": "ptTramWLB"
-     }
-    },
-    "description": "Linie 1: Unregelmäßige Intervalle in beiden Richtungen. Linie 6: Unregelmäßige Intervalle in beiden Richtungen. Linie 62: Unregelmäßige Intervalle in beiden Richtungen. Badner Bahn: Unregelmäßige Intervalle in beiden Richtungen. Grund: Betriebsstörung.",
-    "descriptionHTML": "<p><strong>Linie 1:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br><br><strong>Linie 6:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br><strong>Linie 62:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br><br>Badner Bahn:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Betriebsstörung.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p><strong>Linie 1:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br><br><strong>Linie 6:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br><strong>Linie 62:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br><br>Badner Bahn:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Betriebsstörung.</p>",
-       "descriptionPlain": "Linie 1: Unregelmäßige Intervalle in beiden Richtungen. Linie 6: Unregelmäßige Intervalle in beiden Richtungen. Linie 62: Unregelmäßige Intervalle in beiden Richtungen. Badner Bahn: Unregelmäßige Intervalle in beiden Richtungen. Grund: Betriebsstörung.",
-       "title": "1, 6, 62, Badner Bahn: Betriebsstörung"
-      }
-     }
-    ],
-    "name": "I20261204-0040",
-    "owner": "WL",
-    "parentName": "I20261204-0040",
-    "priority": "1",
-    "reasonId": 14,
-    "reasonName": "Betriebsstörung",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "1",
-     "6",
-     "62",
-     "LB"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 101,
-      "lineName": "1",
-      "vehicleType": "ptTram"
-     },
-     {
-      "lineId": 106,
-      "lineName": "6",
-      "vehicleType": "ptTram"
-     },
-     {
-      "lineId": 162,
-      "lineName": "62",
-      "vehicleType": "ptTram"
-     },
-     {
-      "lineId": 399,
-      "lineName": "LB",
-      "vehicleType": "ptTramWLB"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-04T18:12:00.000+0100",
-     "lastUpdate": "2026-12-04T18:12:00.000+0100",
-     "resume": "2026-12-04T18:12:00.000+0100",
-     "start": "2026-12-04T18:12:00.000+0100"
-    },
-    "title": "1, 6, 62, Badner Bahn: Betriebsstörung"
    },
    {
     "alertCause": "defective vehicle",
@@ -1045,29 +979,6 @@
      "start": "2026-12-04T19:07:12.000+0100"
     },
     "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Schadhafter Zug\nUmleitung über 1+2+D",
-    "name": "R174-170",
-    "owner": "WL",
-    "parentName": "R174-170",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "O"
-    ],
-    "relatedStops": [
-     174
-    ],
-    "time": {
-     "end": "2026-12-04T19:49:00.000+0100",
-     "start": "2026-12-04T18:49:43.000+0100"
-    },
-    "title": "Schadhafter Zug\nUmleitung über 1+2+D"
    },
    {
     "alertCause": "undefined alert cause",
@@ -1831,29 +1742,6 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Verkehrsunfall\nBetrieb ab Quartier Belvedere",
-    "name": "R284-118",
-    "owner": "WL",
-    "parentName": "R284-118",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "18"
-    ],
-    "relatedStops": [
-     284
-    ],
-    "time": {
-     "end": "2026-12-04T20:00:00.000+0100",
-     "start": "2026-12-04T14:35:46.000+0100"
-    },
-    "title": "Verkehrsunfall\nBetrieb ab Quartier Belvedere"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
     "description": "Bauarbeiten\nEinstieg Leberstraße vor S-Bahn-Gebäude",
     "name": "R293-474",
     "owner": "WL",
@@ -1873,52 +1761,6 @@
      "start": "2026-12-03T00:00:21.000+0100"
     },
     "title": "Bauarbeiten\nEinstieg Leberstraße vor S-Bahn-Gebäude"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Verkehrsunfall\nBetrieb ab St Marx <",
-    "name": "R303-118",
-    "owner": "WL",
-    "parentName": "R303-118",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "18"
-    ],
-    "relatedStops": [
-     303
-    ],
-    "time": {
-     "end": "2026-12-04T20:00:00.000+0100",
-     "start": "2026-12-04T14:36:16.000+0100"
-    },
-    "title": "Verkehrsunfall\nBetrieb ab St Marx <"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Verkehrsunfall\nBetrieb ab St Marx <",
-    "name": "R304-118",
-    "owner": "WL",
-    "parentName": "R304-118",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "18"
-    ],
-    "relatedStops": [
-     304
-    ],
-    "time": {
-     "end": "2026-12-04T20:00:00.000+0100",
-     "start": "2026-12-04T14:36:16.000+0100"
-    },
-    "title": "Verkehrsunfall\nBetrieb ab St Marx <"
    },
    {
     "alertCause": "undefined alert cause",
@@ -2192,121 +2034,6 @@
      "start": "2026-12-04T19:07:12.000+0100"
     },
     "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Verkehrsunfall\nBetrieb ab St Marx <",
-    "name": "R834-118",
-    "owner": "WL",
-    "parentName": "R834-118",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "18"
-    ],
-    "relatedStops": [
-     834
-    ],
-    "time": {
-     "end": "2026-12-04T20:00:00.000+0100",
-     "start": "2026-12-04T14:36:16.000+0100"
-    },
-    "title": "Verkehrsunfall\nBetrieb ab St Marx <"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Verkehrsunfall\nBetrieb ab St Marx <",
-    "name": "R835-118",
-    "owner": "WL",
-    "parentName": "R835-118",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "18"
-    ],
-    "relatedStops": [
-     835
-    ],
-    "time": {
-     "end": "2026-12-04T20:00:00.000+0100",
-     "start": "2026-12-04T14:36:16.000+0100"
-    },
-    "title": "Verkehrsunfall\nBetrieb ab St Marx <"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Verkehrsunfall\nBetrieb ab Quartier Belvedere",
-    "name": "R844-118",
-    "owner": "WL",
-    "parentName": "R844-118",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "18"
-    ],
-    "relatedStops": [
-     844
-    ],
-    "time": {
-     "end": "2026-12-04T20:00:00.000+0100",
-     "start": "2026-12-04T14:35:46.000+0100"
-    },
-    "title": "Verkehrsunfall\nBetrieb ab Quartier Belvedere"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Verkehrsunfall\nBetrieb ab Quartier Belvedere",
-    "name": "R845-118",
-    "owner": "WL",
-    "parentName": "R845-118",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "18"
-    ],
-    "relatedStops": [
-     845
-    ],
-    "time": {
-     "end": "2026-12-04T20:00:00.000+0100",
-     "start": "2026-12-04T14:35:46.000+0100"
-    },
-    "title": "Verkehrsunfall\nBetrieb ab Quartier Belvedere"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Verkehrsunfall\nBetrieb ab Quartier Belvedere",
-    "name": "R846-118",
-    "owner": "WL",
-    "parentName": "R846-118",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "18"
-    ],
-    "relatedStops": [
-     846
-    ],
-    "time": {
-     "end": "2026-12-04T20:00:00.000+0100",
-     "start": "2026-12-04T14:35:46.000+0100"
-    },
-    "title": "Verkehrsunfall\nBetrieb ab Quartier Belvedere"
    },
    {
     "alertCause": "undefined alert cause",
