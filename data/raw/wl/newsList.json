@@ -13,7 +13,7 @@
     "name": "aufzugsservice",
     "refPoiCategoryGroupId": -1,
     "title": "Aufzugsservice",
-    "trafficInfoNameList": "ftazW_83"
+    "trafficInfoNameList": "ftazW_83, ftazW_84, ftazW_45"
    }
   ],
   "poiCategoryGroups": [
@@ -2637,6 +2637,45 @@
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
     "attributes": {
+     "ausBis": "07.12.2026 05:15",
+     "ausVon": "07.12.2026 01:15",
+     "location": "U3 Mittelbahnsteig - Ausgang Keinergasse",
+     "rbls": [
+      4915,
+      4902
+     ],
+     "reason": "",
+     "relatedLines": [
+      "U3"
+     ],
+     "station": "Kardinal-Nagl-Platz",
+     "status": "geplante Wartung",
+     "towards": "U3 beide Richtungen"
+    },
+    "description": "U3 Mittelbahnsteig - Ausgang Keinergasse",
+    "elevatorId": "KN 01",
+    "name": "ftazW_45",
+    "parentName": "ftazW_45",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refPoiCategoryId": -1,
+    "relatedLines": [
+     "U3"
+    ],
+    "relatedStops": [
+     4915,
+     4902
+    ],
+    "time": {
+     "end": "2026-12-07T05:15:00.000+0100",
+     "start": "2026-12-07T01:15:00.000+0100"
+    },
+    "title": "Kardinal-Nagl-Platz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "attributes": {
      "ausBis": "07.12.2026 00:45",
      "ausVon": "06.12.2026 20:45",
      "location": "U3 Mittelbahnsteig - Zwischengeschoss Aufgang Ring",
@@ -2671,6 +2710,40 @@
     "time": {
      "end": "2026-12-07T00:45:00.000+0100",
      "start": "2026-12-06T20:45:00.000+0100"
+    },
+    "title": "Volkstheater"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "attributes": {
+     "ausBis": "07.12.2026 05:15",
+     "ausVon": "07.12.2026 01:15",
+     "location": "Zwischengeschoss - Ausgang Dr. Karl Renner Ring",
+     "rbls": [],
+     "reason": "",
+     "relatedLines": [
+      "U2",
+      "U3"
+     ],
+     "station": "Volkstheater",
+     "status": "geplante Wartung",
+     "towards": ""
+    },
+    "description": "Zwischengeschoss - Ausgang Dr. Karl Renner Ring",
+    "elevatorId": "VT 05",
+    "name": "ftazW_84",
+    "parentName": "ftazW_84",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refPoiCategoryId": -1,
+    "relatedLines": [
+     "U2",
+     "U3"
+    ],
+    "time": {
+     "end": "2026-12-07T05:15:00.000+0100",
+     "start": "2026-12-07T01:15:00.000+0100"
     },
     "title": "Volkstheater"
    }
