@@ -8,10 +8,10 @@
     <atom:link rel="self" type="application/rss+xml" href="https://origamihase.github.io/wien-oepnv/feed.en.xml" />
     <language>en</language>
     <copyright>Unofficial project, not affiliated with Wiener Linien, ÖBB, the City of Vienna or VOR/VAO; the linked original notices are authoritative. Code: MIT licence. Notice texts remain with their sources and are shortened, edited and machine-translated for this feed: Wiener Linien and City of Vienna – data.wien.gv.at (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/), ÖBB (© ÖBB, not openly licensed). GeoRSS coordinates: Datenquelle: ÖBB-Infrastruktur AG (https://infrastruktur.oebb.at/de/; GeoNetz, CC BY 3.0 AT, https://creativecommons.org/licenses/by/3.0/at/deed.de), Wiener Linien (OGD stops) and City of Vienna – data.wien.gv.at (CC BY 4.0). S-Bahn trunk-line data: based on the VAO “Start” access of Verkehrsauskunft Österreich VAO GmbH. Details: https://github.com/Origamihase/wien-oepnv/blob/main/NOTICE.md</copyright>
-    <lastBuildDate>Fri, 04 Dec 2026 10:00:41 +0100</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 10:30:35 +0100</lastBuildDate>
     <ttl>15</ttl>
     <item>
-      <title><![CDATA[1/6/11: Police operation]]></title>
+      <title><![CDATA[11: Police operation]]></title>
       <link>https://www.wienerlinien.at/betriebsinfo</link>
       <guid isPermaLink="false">b75ede960a2974116d764bf10fc8766407a9e81363631c60384ee2b49c8f7dce</guid>
       <pubDate>Fri, 04 Dec 2026 09:38:00 +0100</pubDate>
@@ -19,9 +19,9 @@
       <enclosure url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" length="281823" type="image/jpeg" />
       <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
       <ext:first_seen>Fri, 04 Dec 2026 10:00:41 +0100</ext:first_seen>
-      <ext:starts_at>Fri, 04 Dec 2026 09:38:00 +0100</ext:starts_at>
-      <description>The 1 line currently only runs between Prater Hauptallee and Quellenplatz. Line 6: service only between Burggasse, Stadthalle and Quellenplatz; Line 11: diversion … [Since 09:38]</description>
-      <content:encoded><![CDATA[The 1 line currently only runs between Prater Hauptallee and Quellenplatz. Line 6: service only between Burggasse, Stadthalle and Quellenplatz; Line 11: diversion …<br/>[Since 09:38]]]></content:encoded>
+      <ext:starts_at>Fri, 04 Dec 2026 09:46:18 +0100</ext:starts_at>
+      <description>Service from Absberggasse; diversion to Absberggasse via line O+D. [Since 09:38]</description>
+      <content:encoded><![CDATA[Service from Absberggasse; diversion to Absberggasse via line O+D.<br/>[Since 09:38]]]></content:encoded>
     </item>
     <item>
       <title><![CDATA[5: Illegally parked vehicle]]></title>
@@ -32,9 +32,35 @@
       <enclosure url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" length="281823" type="image/jpeg" />
       <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
       <ext:first_seen>Fri, 04 Dec 2026 09:59:00 +0100</ext:first_seen>
-      <ext:starts_at>Fri, 04 Dec 2026 09:59:00 +0100</ext:starts_at>
-      <description>Service obstruction towards Praterstern. Expected until 10:30. Reason: illegally parked vehicle in the area of Blindengasse. [Since 09:59]</description>
-      <content:encoded><![CDATA[Service obstruction towards Praterstern. Expected until 10:30. Reason: illegally parked vehicle in the area of Blindengasse.<br/>[Since 09:59]]]></content:encoded>
+      <ext:starts_at>Fri, 04 Dec 2026 10:11:50 +0100</ext:starts_at>
+      <description>After a service obstruction, there are irregular intervals. [Since 09:59]</description>
+      <content:encoded><![CDATA[After a service obstruction, there are irregular intervals.<br/>[Since 09:59]]]></content:encoded>
+    </item>
+    <item>
+      <title><![CDATA[1: Police operation]]></title>
+      <link>https://www.wienerlinien.at/betriebsinfo</link>
+      <guid isPermaLink="false">63da0a693c3cade54082d11235f33ad2c470d9015d5662a310a9f542e55f2972</guid>
+      <pubDate>Fri, 04 Dec 2026 09:38:00 +0100</pubDate>
+      <source url="https://www.wienerlinien.at/betriebsinfo">Wiener Linien</source>
+      <enclosure url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" length="281823" type="image/jpeg" />
+      <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
+      <ext:first_seen>Fri, 04 Dec 2026 09:38:00 +0100</ext:first_seen>
+      <ext:starts_at>Fri, 04 Dec 2026 09:42:47 +0100</ext:starts_at>
+      <description>After a service obstruction, there are irregular intervals. [Since 09:38]</description>
+      <content:encoded><![CDATA[After a service obstruction, there are irregular intervals.<br/>[Since 09:38]]]></content:encoded>
+    </item>
+    <item>
+      <title><![CDATA[6: Police operation]]></title>
+      <link>https://www.wienerlinien.at/betriebsinfo</link>
+      <guid isPermaLink="false">eddff31c5e34cf838483d912c1f74034cc5d725285c266c86546ff511743c52d</guid>
+      <pubDate>Fri, 04 Dec 2026 09:38:00 +0100</pubDate>
+      <source url="https://www.wienerlinien.at/betriebsinfo">Wiener Linien</source>
+      <enclosure url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" length="281823" type="image/jpeg" />
+      <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
+      <ext:first_seen>Fri, 04 Dec 2026 09:38:00 +0100</ext:first_seen>
+      <ext:starts_at>Fri, 04 Dec 2026 09:44:21 +0100</ext:starts_at>
+      <description>Service from Neilreichgasse. After a service obstruction, there are irregular intervals. [Since 09:38]</description>
+      <content:encoded><![CDATA[Service from Neilreichgasse. After a service obstruction, there are irregular intervals.<br/>[Since 09:38]]]></content:encoded>
     </item>
     <item>
       <title><![CDATA[12: Fire-brigade operation]]></title>
@@ -58,9 +84,9 @@
       <enclosure url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" length="281823" type="image/jpeg" />
       <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
       <ext:first_seen>Fri, 04 Dec 2026 09:12:00 +0100</ext:first_seen>
-      <ext:starts_at>Fri, 04 Dec 2026 09:12:00 +0100</ext:starts_at>
-      <description>Service only: 52 Baumgarten – Anschützgasse; 60 Rodaun – Anschützgasse. Expected until 10:30. [Since 09:12]</description>
-      <content:encoded><![CDATA[Service only: 52 Baumgarten – Anschützgasse; 60 Rodaun – Anschützgasse. Expected until 10:30.<br/>[Since 09:12]]]></content:encoded>
+      <ext:starts_at>Fri, 04 Dec 2026 09:20:16 +0100</ext:starts_at>
+      <description>Service from Winckelmannstraße. [Since 09:12]</description>
+      <content:encoded><![CDATA[Service from Winckelmannstraße.<br/>[Since 09:12]]]></content:encoded>
     </item>
     <item>
       <title><![CDATA[27: Traffic accident]]></title>
@@ -72,8 +98,8 @@
       <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
       <ext:first_seen>Fri, 04 Dec 2026 09:01:00 +0100</ext:first_seen>
       <ext:starts_at>Fri, 04 Dec 2026 09:01:00 +0100</ext:starts_at>
-      <description>Service from Nordbrücke. Alternatively use line 25 in Tokiostraße; trains stop at the stop of line 31. [Since 09:01]</description>
-      <content:encoded><![CDATA[Service from Nordbrücke. Alternatively use line 25 in Tokiostraße; trains stop at the stop of line 31.<br/>[Since 09:01]]]></content:encoded>
+      <description>After a service obstruction, there are irregular intervals. Alternatively use line 25 in Tokiostraße; trains stop at the stop of line 31. [Since 09:01]</description>
+      <content:encoded><![CDATA[After a service obstruction, there are irregular intervals. Alternatively use line 25 in Tokiostraße; trains stop at the stop of line 31.<br/>[Since 09:01]]]></content:encoded>
     </item>
     <item>
       <title><![CDATA[O: Traffic accident]]></title>
@@ -89,43 +115,17 @@
       <content:encoded><![CDATA[After a service obstruction, there are irregular intervals.<br/>[Since 08:29]]]></content:encoded>
     </item>
     <item>
-      <title><![CDATA[10A: Rescue operation]]></title>
-      <link>https://www.wienerlinien.at/betriebsinfo</link>
-      <guid isPermaLink="false">219e547df2be869f9c5e196043c5ef1b5d356073d50ea5347540dd618f54101f</guid>
-      <pubDate>Fri, 04 Dec 2026 08:25:00 +0100</pubDate>
-      <source url="https://www.wienerlinien.at/betriebsinfo">Wiener Linien</source>
-      <enclosure url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" length="281823" type="image/jpeg" />
-      <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
-      <ext:first_seen>Fri, 04 Dec 2026 08:25:00 +0100</ext:first_seen>
-      <ext:starts_at>Fri, 04 Dec 2026 08:25:00 +0100</ext:starts_at>
-      <description>Irregular intervals in both directions. Reason: rescue operation. [Since 08:25]</description>
-      <content:encoded><![CDATA[Irregular intervals in both directions. Reason: rescue operation.<br/>[Since 08:25]]]></content:encoded>
-    </item>
-    <item>
-      <title><![CDATA[92A: Service disruption]]></title>
-      <link>https://www.wienerlinien.at/betriebsinfo</link>
-      <guid isPermaLink="false">5617a76b05f77e2a3ea2f6bd6f7bf3bfc1e692c34e14dbece670e3e593ad1b29</guid>
-      <pubDate>Fri, 04 Dec 2026 07:52:00 +0100</pubDate>
-      <source url="https://www.wienerlinien.at/betriebsinfo">Wiener Linien</source>
-      <enclosure url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" length="281823" type="image/jpeg" />
-      <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
-      <ext:first_seen>Fri, 04 Dec 2026 08:00:51 +0100</ext:first_seen>
-      <ext:starts_at>Fri, 04 Dec 2026 07:52:00 +0100</ext:starts_at>
-      <description>Irregular intervals in both directions. Reason: service disruption. [Since 07:52]</description>
-      <content:encoded><![CDATA[Irregular intervals in both directions. Reason: service disruption.<br/>[Since 07:52]]]></content:encoded>
-    </item>
-    <item>
       <title><![CDATA[71: Traffic accident]]></title>
       <link>https://www.wienerlinien.at/betriebsinfo</link>
       <guid isPermaLink="false">2caeb4baf3b29e0e30d9eeefd3e4438d2d58294d03eb90f5e10bc6f2d98754f7</guid>
-      <pubDate>Fri, 04 Dec 2026 07:54:00 +0100</pubDate>
+      <pubDate>Fri, 04 Dec 2026 10:26:00 +0100</pubDate>
       <source url="https://www.wienerlinien.at/betriebsinfo">Wiener Linien</source>
       <enclosure url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" length="281823" type="image/jpeg" />
       <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
       <ext:first_seen>Fri, 04 Dec 2026 07:54:00 +0100</ext:first_seen>
-      <ext:starts_at>Fri, 04 Dec 2026 07:54:00 +0100</ext:starts_at>
-      <description>After a service obstruction, there are irregular intervals. [Since 07:54]</description>
-      <content:encoded><![CDATA[After a service obstruction, there are irregular intervals.<br/>[Since 07:54]]]></content:encoded>
+      <ext:starts_at>Fri, 04 Dec 2026 10:26:00 +0100</ext:starts_at>
+      <description>Irregular intervals in both directions. Reason: traffic accident. [Since 10:26]</description>
+      <content:encoded><![CDATA[Irregular intervals in both directions. Reason: traffic accident.<br/>[Since 10:26]]]></content:encoded>
     </item>
     <item>
       <title><![CDATA[5B: Buses stop at Pappenheimgasse 24-28]]></title>
