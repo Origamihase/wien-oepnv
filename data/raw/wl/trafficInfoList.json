@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261204-0024-F01, I20261204-0048-F01, I20261020-0029, I20260909-0007, I20260925-0011"
+    "trafficInfoNameList": "I20260925-0011, I20260909-0007, I20261020-0029"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R401-101, R293-474, R318-437, R2379-626, R2373-126, R2373-127, R2373-125, R2372-125, R2558-125, R1880-101, R1881-101, R1882-101, R1883-101, R1884-101, R1875-101, R1876-101, R2378-626, R2343-125, R2343-626, R2359-125, R2371-125, R2370-125, R2345-127, R2380-626, R3886-480, R1974-466, R1199-205, R336-170, R334-170, R335-170, R337-170, R176-170, R2645-170, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R401-101, R318-437, R293-474, R1880-101, R1881-101, R1882-101, R1883-101, R1884-101, R1875-101, R1876-101, R2378-626, R2343-125, R2343-626, R2359-125, R2370-125, R2371-125, R2372-125, R2373-125, R2373-127, R2373-126, R2380-626, R2379-626, R2345-127, R2558-125, R3886-480, R1974-466, R1199-205, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -171,102 +171,6 @@
     "title": "1: Gleisbauarbeiten"
    },
    {
-    "alertCause": "accident",
-    "alertCauseId": 77,
-    "attributes": {
-     "relatedLineTypes": {
-      "18": "ptTram"
-     }
-    },
-    "description": "Linie 18: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 18: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 18: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 18: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "18: Verkehrsunfall"
-      }
-     }
-    ],
-    "name": "I20261204-0024-F01",
-    "owner": "WL",
-    "parentName": "I20261204-0024",
-    "priority": "1",
-    "reasonId": 12,
-    "reasonName": "Verkehrsunfall",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "18"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 118,
-      "lineName": "18",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "relatedStops": [
-     834
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-04T18:35:00.000+0100",
-     "lastUpdate": "2026-12-04T18:35:00.000+0100",
-     "resume": "2026-12-04T18:35:00.000+0100",
-     "start": "2026-12-04T14:33:00.000+0100"
-    },
-    "title": "18: Verkehrsunfall"
-   },
-   {
-    "alertCause": "emergency medical services",
-    "alertCauseId": 14,
-    "attributes": {
-     "relatedLineTypes": {
-      "5": "ptTram"
-     }
-    },
-    "description": "Linie 5: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 5: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 5: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 5: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "5: Rettungseinsatz"
-      }
-     }
-    ],
-    "name": "I20261204-0048-F01",
-    "owner": "WL",
-    "parentName": "I20261204-0048",
-    "priority": "1",
-    "reasonId": 9,
-    "reasonName": "Rettungseinsatz",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "5"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 105,
-      "lineName": "5",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "relatedStops": [
-     370
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-04T22:11:00.000+0100",
-     "lastUpdate": "2026-12-04T22:11:00.000+0100",
-     "resume": "2026-12-04T22:11:00.000+0100",
-     "start": "2026-12-04T21:44:00.000+0100"
-    },
-    "title": "5: Rettungseinsatz"
-   },
-   {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
     "description": "Bauarbeiten\nBusse halten Pappenheimgasse 24-28",
@@ -288,29 +192,6 @@
      "start": "2026-12-04T04:45:18.000+0100"
     },
     "title": "Bauarbeiten\nBusse halten Pappenheimgasse 24-28"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Schadhafter Zug\nBetrieb ab Quartier Belvedere",
-    "name": "R176-170",
-    "owner": "WL",
-    "parentName": "R176-170",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "O"
-    ],
-    "relatedStops": [
-     176
-    ],
-    "time": {
-     "end": "2026-12-04T23:15:00.000+0100",
-     "start": "2026-12-04T17:51:38.000+0100"
-    },
-    "title": "Schadhafter Zug\nBetrieb ab Quartier Belvedere"
    },
    {
     "alertCause": "undefined alert cause",
@@ -821,29 +702,6 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Schadhafter Zug\nBetrieb ab Quartier Belvedere",
-    "name": "R2645-170",
-    "owner": "WL",
-    "parentName": "R2645-170",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "O"
-    ],
-    "relatedStops": [
-     2645
-    ],
-    "time": {
-     "end": "2026-12-04T23:15:00.000+0100",
-     "start": "2026-12-04T17:51:38.000+0100"
-    },
-    "title": "Schadhafter Zug\nBetrieb ab Quartier Belvedere"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
     "description": "Bauarbeiten\nEinstieg Leberstraße vor S-Bahn-Gebäude",
     "name": "R293-474",
     "owner": "WL",
@@ -886,98 +744,6 @@
      "start": "2026-12-03T00:00:21.000+0100"
     },
     "title": "Bauarbeiten\nBusse halten Pasettistraße vor Hellwagstraße (bei Linie 5A)"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Schadhafter Zug\nBetrieb ab Quartier Belvedere",
-    "name": "R334-170",
-    "owner": "WL",
-    "parentName": "R334-170",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "O"
-    ],
-    "relatedStops": [
-     334
-    ],
-    "time": {
-     "end": "2026-12-04T23:15:00.000+0100",
-     "start": "2026-12-04T17:51:35.000+0100"
-    },
-    "title": "Schadhafter Zug\nBetrieb ab Quartier Belvedere"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Schadhafter Zug\nBetrieb ab Quartier Belvedere",
-    "name": "R335-170",
-    "owner": "WL",
-    "parentName": "R335-170",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "O"
-    ],
-    "relatedStops": [
-     335
-    ],
-    "time": {
-     "end": "2026-12-04T23:15:00.000+0100",
-     "start": "2026-12-04T17:51:35.000+0100"
-    },
-    "title": "Schadhafter Zug\nBetrieb ab Quartier Belvedere"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Schadhafter Zug\nBetrieb ab Quartier Belvedere",
-    "name": "R336-170",
-    "owner": "WL",
-    "parentName": "R336-170",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "O"
-    ],
-    "relatedStops": [
-     336
-    ],
-    "time": {
-     "end": "2026-12-04T23:15:00.000+0100",
-     "start": "2026-12-04T17:51:35.000+0100"
-    },
-    "title": "Schadhafter Zug\nBetrieb ab Quartier Belvedere"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Schadhafter Zug\nBetrieb ab Quartier Belvedere",
-    "name": "R337-170",
-    "owner": "WL",
-    "parentName": "R337-170",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "O"
-    ],
-    "relatedStops": [
-     337
-    ],
-    "time": {
-     "end": "2026-12-04T23:15:00.000+0100",
-     "start": "2026-12-04T17:51:35.000+0100"
-    },
-    "title": "Schadhafter Zug\nBetrieb ab Quartier Belvedere"
    },
    {
     "alertCause": "undefined alert cause",
