@@ -1,19 +1,31 @@
 {
  "version": 1,
  "description": "Feed-Wächter (scripts/feed_watch.py): the rules the last Update run broke, with the state the next run needs. A finding is a note; the feed is never changed. See docs/reference/feed_watch.md.",
- "updated": "2026-12-04T15:30:56.540716+00:00",
- "built": "2026-12-04T16:30:39+01:00",
+ "updated": "2026-12-04T16:00:54.761848+00:00",
+ "built": "2026-12-04T17:00:41+01:00",
  "findings": [],
  "rules": {},
  "previous_feed": {
-  "built": "2026-12-04T16:30:39+01:00",
+  "built": "2026-12-04T17:00:41+01:00",
   "items": [
    {
-    "title": "13A: Falschparker",
-    "time_line": "Seit 15:49"
+    "title": "5A: Betriebsstörung",
+    "time_line": "Seit 16:41"
    },
    {
-    "title": "14A: Falschparker",
+    "title": "11: Schadhaftes Fahrzeug",
+    "time_line": "Seit 16:51"
+   },
+   {
+    "title": "O: Schadhaftes Fahrzeug",
+    "time_line": "Seit 16:51"
+   },
+   {
+    "title": "4A/57A: Verkehrsüberlastung",
+    "time_line": "Seit 16:38"
+   },
+   {
+    "title": "13A/14A: Falschparker",
     "time_line": "Seit 15:49"
    },
    {
@@ -29,49 +41,17 @@
     "time_line": "Seit 14:15"
    },
    {
-    "title": "11/O: Rettungseinsatz",
-    "time_line": "Seit 14:10"
-   },
-   {
     "title": "Wien Praterstern ↔ Wien Floridsdorf",
     "time_line": "Heute"
    },
    {
     "title": "1/2/71/D: Straßensperre für einen Staatsbesuch",
     "time_line": "Seit heute"
-   },
-   {
-    "title": "5B: Busse halten Pappenheimgasse 24-28",
-    "time_line": "Heute"
-   },
-   {
-    "title": "18: Laufveranstaltung",
-    "time_line": "Ab So 06.12. bis 13.12."
    }
   ]
  },
  "seit_zu_frueh": [],
  "samples": [
-  {
-   "t": "2026-11-27T15:30:59.871760+00:00",
-   "raw": {
-    "wl-stoerungen": 173,
-    "wl-hinweise": 72,
-    "oebb": 177,
-    "baustellen-linien": 47,
-    "baustellen-punkte": 13
-   },
-   "discarded": {
-    "wl": 12,
-    "oebb": 151,
-    "baustellen": 57
-   },
-   "cache": {
-    "baustellen": 1,
-    "oebb": 13,
-    "wl": 107
-   }
-  },
   {
    "t": "2026-11-27T16:00:58.906559+00:00",
    "raw": {
@@ -6871,17 +6851,37 @@
     "oebb": 8,
     "wl": 78
    }
+  },
+  {
+   "t": "2026-12-04T16:00:54.761848+00:00",
+   "raw": {
+    "wl-stoerungen": 60,
+    "wl-hinweise": 56,
+    "oebb": 112,
+    "baustellen-linien": 42,
+    "baustellen-punkte": 10
+   },
+   "discarded": {
+    "wl": 10,
+    "oebb": 98,
+    "baustellen": 48
+   },
+   "cache": {
+    "baustellen": 2,
+    "oebb": 8,
+    "wl": 80
+   }
   }
  ],
  "fetch": {
   "wl": {
-   "last_ok": "2026-12-04T15:30:56.540716+00:00"
+   "last_ok": "2026-12-04T16:00:54.761848+00:00"
   },
   "oebb": {
-   "last_ok": "2026-12-04T15:30:56.540716+00:00"
+   "last_ok": "2026-12-04T16:00:54.761848+00:00"
   },
   "baustellen": {
-   "last_ok": "2026-12-04T15:30:56.540716+00:00"
+   "last_ok": "2026-12-04T16:00:54.761848+00:00"
   }
  }
 }

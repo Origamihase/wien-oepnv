@@ -510,28 +510,40 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
-    "title": "11: Rettungseinsatz",
+    "title": "11: Schadhaftes Fahrzeug",
     "description": "Linie 11: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
     "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "b934a2c79c942a02a5f0f1159a74eb4ec7222a618ba1619eb08443e58128063e",
-    "pubDate": "2026-12-04T14:10:00+01:00",
-    "starts_at": "2026-12-04T14:10:00+01:00",
+    "guid": "139846b83acf18a69b923dc1f1f93aa6551cf6b0381d73ccb6f04a94a1059ba6",
+    "pubDate": "2026-12-04T16:51:00+01:00",
+    "starts_at": "2026-12-04T16:51:00+01:00",
     "ends_at": null,
-    "_identity": "wl|störung|L=11|D=2026-12-04|TK=rettungseinsatz",
+    "_identity": "wl|störung|L=11|D=2026-12-04|TK=11 schadhaftes fahrzeug",
     "_wl_ids": [
-      "I20261204-0022"
+      "I20261204-0035"
     ],
-    "_incident_start": "2026-12-04T14:10:00+01:00"
+    "_incident_start": "2026-12-04T16:51:00+01:00"
   },
   {
     "source": "Wiener Linien",
     "category": "Störung",
-    "title": "13A: Falschparker Betrieb ab Pilgramgasse",
+    "title": "11: Fahrtbehinderung Schadhafter Zug",
+    "description": "Fahrtbehinderung\nSchadhafter Zug",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "e832b46eec6d19cd652e99a3efa00e678cd32779ad0f0da0378f515eb2651f68",
+    "pubDate": "2026-12-04T16:52:59+01:00",
+    "starts_at": "2026-12-04T16:53:02+01:00",
+    "ends_at": "2026-12-04T17:52:00+01:00",
+    "_identity": "wl|störung|L=11|D=2026-12-04|TK=fahrtbehinderung schadhafter zug"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
+    "title": "13A: Falschparker",
     "description": "Linie 13A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
     "link": "https://www.wienerlinien.at/betriebsinfo",
     "guid": "abd7013f396c98ff91e5b8d63339a5b8519457bc53d3feaf1a6969c91967d81d",
     "pubDate": "2026-12-04T15:49:00+01:00",
-    "starts_at": "2026-12-04T15:58:26+01:00",
+    "starts_at": "2026-12-04T15:49:00+01:00",
     "ends_at": null,
     "_identity": "wl|störung|L=13A|D=2026-12-04|TK=falschparker",
     "_wl_ids": [
@@ -542,42 +554,18 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
-    "title": "13A: Falschparker Umleitung bis Pilgramgasse",
-    "description": "Falschparker\nUmleitung bis Pilgramgasse",
-    "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "443234525d35ddc17471249c2e5f5b91be5892acfc39239a8ce1bd0dec620bee",
-    "pubDate": "2026-12-04T15:57:56+01:00",
-    "starts_at": "2026-12-04T15:57:56+01:00",
-    "ends_at": "2026-12-04T16:52:00+01:00",
-    "_identity": "wl|störung|L=13A|D=2026-12-04|TK=falschparker umleitung"
-  },
-  {
-    "source": "Wiener Linien",
-    "category": "Störung",
-    "title": "14A: Falschparker Betrieb ab Pilgramgasse",
+    "title": "14A: Falschparker",
     "description": "Linie 14A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
     "link": "https://www.wienerlinien.at/betriebsinfo",
     "guid": "e94432c96ceb2bf714fdb2aeb039719615f03e39a59552cafb0d232ee11539fc",
     "pubDate": "2026-12-04T15:49:00+01:00",
-    "starts_at": "2026-12-04T16:00:26+01:00",
+    "starts_at": "2026-12-04T15:49:00+01:00",
     "ends_at": null,
     "_identity": "wl|störung|L=14A|D=2026-12-04|TK=falschparker",
     "_wl_ids": [
       "I20261204-0031"
     ],
     "_incident_start": "2026-12-04T15:49:00+01:00"
-  },
-  {
-    "source": "Wiener Linien",
-    "category": "Störung",
-    "title": "14A: Falschparker Umleitung bis Pilgramgasse",
-    "description": "Falschparker\nUmleitung bis Pilgramgasse >",
-    "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "a61f154a11bbad328ef60b35397abb81d5b272863fa78608e6871166218df69c",
-    "pubDate": "2026-12-04T15:59:56+01:00",
-    "starts_at": "2026-12-04T15:59:56+01:00",
-    "ends_at": "2026-12-04T16:58:00+01:00",
-    "_identity": "wl|störung|L=14A|D=2026-12-04|TK=falschparker umleitung"
   },
   {
     "source": "Wiener Linien",
@@ -616,7 +604,7 @@
     "guid": "12f73df56b9373167c37d44eda3f369867da49280637917b21c4e37424fe816c",
     "pubDate": "2026-12-04T14:35:46+01:00",
     "starts_at": "2026-12-04T14:35:46+01:00",
-    "ends_at": "2026-12-04T18:00:00+01:00",
+    "ends_at": "2026-12-04T20:00:00+01:00",
     "_identity": "wl|störung|L=18|D=2026-12-04|TK=verkehrsunfall betrieb ab quartier belvedere"
   },
   {
@@ -628,7 +616,7 @@
     "guid": "b95887de1e5d87d12f020d1b8076584f05f14d27cacadf8687c0654567494d02",
     "pubDate": "2026-12-04T14:36:16+01:00",
     "starts_at": "2026-12-04T14:36:16+01:00",
-    "ends_at": "2026-12-04T18:00:00+01:00",
+    "ends_at": "2026-12-04T20:00:00+01:00",
     "_identity": "wl|störung|L=18|D=2026-12-04|TK=verkehrsunfall betrieb ab st marx"
   },
   {
@@ -866,6 +854,54 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
+    "title": "4A: Verkehrsüberlastung",
+    "description": "Linie 4A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsüberlastung.",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "c56de491edf41d83da857f489a91726653fbe3100222ed7e7ce91bebf0b5453c",
+    "pubDate": "2026-12-04T16:38:00+01:00",
+    "starts_at": "2026-12-04T16:38:00+01:00",
+    "ends_at": null,
+    "_identity": "wl|störung|L=4A|D=2026-12-04|TK=4a verkehrsüberlastung",
+    "_wl_ids": [
+      "I20261204-0032"
+    ],
+    "_incident_start": "2026-12-04T16:38:00+01:00"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
+    "title": "57A: Verkehrsüberlastung",
+    "description": "Linie 57A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsüberlastung.",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "4e672553aa1915bacf3501b3a3d5a8107576c36dc3c6e9cc3c4a59768adff9a4",
+    "pubDate": "2026-12-04T16:39:00+01:00",
+    "starts_at": "2026-12-04T16:39:00+01:00",
+    "ends_at": null,
+    "_identity": "wl|störung|L=57A|D=2026-12-04|TK=57a verkehrsüberlastung",
+    "_wl_ids": [
+      "I20261204-0033"
+    ],
+    "_incident_start": "2026-12-04T16:39:00+01:00"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
+    "title": "5A: Betriebsstörung",
+    "description": "Linie 5A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Betriebsstörung.",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "c77c47a61be6b0a44439d9b5cf1d68e069051aafaa519c29ebfb916f9d8deb69",
+    "pubDate": "2026-12-04T16:41:00+01:00",
+    "starts_at": "2026-12-04T16:41:00+01:00",
+    "ends_at": null,
+    "_identity": "wl|störung|L=5A|D=2026-12-04|TK=5a betriebsstörung",
+    "_wl_ids": [
+      "I20261204-0034"
+    ],
+    "_incident_start": "2026-12-04T16:41:00+01:00"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
     "title": "5B: Busse halten Pappenheimgasse 24-28",
     "description": "Bauarbeiten\nBusse halten Pappenheimgasse 24-28",
     "link": "https://www.wienerlinien.at/betriebsinfo",
@@ -930,18 +966,18 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
-    "title": "O: Rettungseinsatz",
+    "title": "O: Schadhaftes Fahrzeug",
     "description": "Linie O: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
     "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "011d5e8498133bc00e1bdf3e9fc71ce953ee78ab3f1b6b1f28b0860bcee4fb84",
-    "pubDate": "2026-12-04T14:10:00+01:00",
-    "starts_at": "2026-12-04T14:10:00+01:00",
+    "guid": "a3ccf7c2ad3270af3ce0b5bff574b7e68e073f01c1a9bf875ba6186e69760114",
+    "pubDate": "2026-12-04T16:51:00+01:00",
+    "starts_at": "2026-12-04T16:51:00+01:00",
     "ends_at": null,
-    "_identity": "wl|störung|L=O|D=2026-12-04|TK=rettungseinsatz",
+    "_identity": "wl|störung|L=O|D=2026-12-04|TK=o schadhaftes fahrzeug",
     "_wl_ids": [
-      "I20261204-0022"
+      "I20261204-0035"
     ],
-    "_incident_start": "2026-12-04T14:10:00+01:00"
+    "_incident_start": "2026-12-04T16:51:00+01:00"
   },
   {
     "source": "Wiener Linien",
