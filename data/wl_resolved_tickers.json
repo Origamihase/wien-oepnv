@@ -1,7 +1,127 @@
 {
  "version": 1,
  "description": "Display-board tickers (stoerungkurz) of Wiener-Linien incidents WL marked resolved. src/providers/wl_resolved.py drops them while WL still sends them; key = name|start|title. owners: name|start of each ticker -> the incident its start dates, the ticker's title then and, for a ticker rewritten for a newer incident, that incident's begin (rewritten_starts).",
- "tickers": [],
+ "tickers": [
+  {
+   "key": "R211-105|2026-12-04T09:32:17.000+0100|Feuerwehreinsatz\nBetrieb ab Lerchenfelder Straße",
+   "name": "R211-105",
+   "title": "Feuerwehreinsatz\nBetrieb ab Lerchenfelder Straße",
+   "end": "2026-12-04T10:31:00.000+0100",
+   "incident": "I20261204-0012-F01"
+  },
+  {
+   "key": "R250-105|2026-12-04T09:31:46.000+0100|Feuerwehreinsatz\nBetrieb ab Franz-josefs-Bahnhof <",
+   "name": "R250-105",
+   "title": "Feuerwehreinsatz\nBetrieb ab Franz-josefs-Bahnhof <",
+   "end": "2026-12-04T10:31:00.000+0100",
+   "incident": "I20261204-0012-F01"
+  },
+  {
+   "key": "R272-105|2026-12-04T09:32:15.000+0100|Feuerwehreinsatz\nBetrieb ab Lerchenfelder Straße",
+   "name": "R272-105",
+   "title": "Feuerwehreinsatz\nBetrieb ab Lerchenfelder Straße",
+   "end": "2026-12-04T10:31:00.000+0100",
+   "incident": "I20261204-0012-F01"
+  },
+  {
+   "key": "R353-105|2026-12-04T09:32:15.000+0100|Feuerwehreinsatz\nBetrieb ab Lerchenfelder Straße",
+   "name": "R353-105",
+   "title": "Feuerwehreinsatz\nBetrieb ab Lerchenfelder Straße",
+   "end": "2026-12-04T10:31:00.000+0100",
+   "incident": "I20261204-0012-F01"
+  },
+  {
+   "key": "R354-105|2026-12-04T09:32:15.000+0100|Feuerwehreinsatz\nBetrieb ab Lerchenfelder Straße",
+   "name": "R354-105",
+   "title": "Feuerwehreinsatz\nBetrieb ab Lerchenfelder Straße",
+   "end": "2026-12-04T10:31:00.000+0100",
+   "incident": "I20261204-0012-F01"
+  },
+  {
+   "key": "R355-105|2026-12-04T09:32:15.000+0100|Feuerwehreinsatz\nBetrieb ab Lerchenfelder Straße",
+   "name": "R355-105",
+   "title": "Feuerwehreinsatz\nBetrieb ab Lerchenfelder Straße",
+   "end": "2026-12-04T10:31:00.000+0100",
+   "incident": "I20261204-0012-F01"
+  },
+  {
+   "key": "R356-105|2026-12-04T09:32:15.000+0100|Feuerwehreinsatz\nBetrieb ab Lerchenfelder Straße",
+   "name": "R356-105",
+   "title": "Feuerwehreinsatz\nBetrieb ab Lerchenfelder Straße",
+   "end": "2026-12-04T10:31:00.000+0100",
+   "incident": "I20261204-0012-F01"
+  },
+  {
+   "key": "R357-105|2026-12-04T09:32:15.000+0100|Feuerwehreinsatz\nBetrieb ab Lerchenfelder Straße",
+   "name": "R357-105",
+   "title": "Feuerwehreinsatz\nBetrieb ab Lerchenfelder Straße",
+   "end": "2026-12-04T10:31:00.000+0100",
+   "incident": "I20261204-0012-F01"
+  },
+  {
+   "key": "R358-105|2026-12-04T09:32:15.000+0100|Feuerwehreinsatz\nBetrieb ab Lerchenfelder Straße",
+   "name": "R358-105",
+   "title": "Feuerwehreinsatz\nBetrieb ab Lerchenfelder Straße",
+   "end": "2026-12-04T10:31:00.000+0100",
+   "incident": "I20261204-0012-F01"
+  },
+  {
+   "key": "R359-105|2026-12-04T09:32:15.000+0100|Feuerwehreinsatz\nBetrieb ab Lerchenfelder Straße",
+   "name": "R359-105",
+   "title": "Feuerwehreinsatz\nBetrieb ab Lerchenfelder Straße",
+   "end": "2026-12-04T10:31:00.000+0100",
+   "incident": "I20261204-0012-F01"
+  },
+  {
+   "key": "R377-105|2026-12-04T09:31:46.000+0100|Feuerwehreinsatz\nBetrieb ab Franz-josefs-Bahnhof <",
+   "name": "R377-105",
+   "title": "Feuerwehreinsatz\nBetrieb ab Franz-josefs-Bahnhof <",
+   "end": "2026-12-04T10:31:00.000+0100",
+   "incident": "I20261204-0012-F01"
+  },
+  {
+   "key": "R378-105|2026-12-04T09:31:46.000+0100|Feuerwehreinsatz\nBetrieb ab Franz-josefs-Bahnhof <",
+   "name": "R378-105",
+   "title": "Feuerwehreinsatz\nBetrieb ab Franz-josefs-Bahnhof <",
+   "end": "2026-12-04T10:31:00.000+0100",
+   "incident": "I20261204-0012-F01"
+  },
+  {
+   "key": "R379-105|2026-12-04T09:31:46.000+0100|Feuerwehreinsatz\nBetrieb ab Franz-josefs-Bahnhof <",
+   "name": "R379-105",
+   "title": "Feuerwehreinsatz\nBetrieb ab Franz-josefs-Bahnhof <",
+   "end": "2026-12-04T10:31:00.000+0100",
+   "incident": "I20261204-0012-F01"
+  },
+  {
+   "key": "R380-105|2026-12-04T09:31:46.000+0100|Feuerwehreinsatz\nZüge halten bei Linie 43 Richtung Schottentor",
+   "name": "R380-105",
+   "title": "Feuerwehreinsatz\nZüge halten bei Linie 43 Richtung Schottentor",
+   "end": "2026-12-04T10:33:00.000+0100",
+   "incident": "I20261204-0012-F01"
+  },
+  {
+   "key": "R381-105|2026-12-04T09:31:46.000+0100|Feuerwehreinsatz\nBetrieb ab Franz-josefs-Bahnhof <",
+   "name": "R381-105",
+   "title": "Feuerwehreinsatz\nBetrieb ab Franz-josefs-Bahnhof <",
+   "end": "2026-12-04T10:31:00.000+0100",
+   "incident": "I20261204-0012-F01"
+  },
+  {
+   "key": "R382-105|2026-12-04T09:31:46.000+0100|Feuerwehreinsatz\nBetrieb ab Franz-josefs-Bahnhof <",
+   "name": "R382-105",
+   "title": "Feuerwehreinsatz\nBetrieb ab Franz-josefs-Bahnhof <",
+   "end": "2026-12-04T10:31:00.000+0100",
+   "incident": "I20261204-0012-F01"
+  },
+  {
+   "key": "R383-105|2026-12-04T09:31:46.000+0100|Feuerwehreinsatz\nBetrieb ab Franz-josefs-Bahnhof <",
+   "name": "R383-105",
+   "title": "Feuerwehreinsatz\nBetrieb ab Franz-josefs-Bahnhof <",
+   "end": "2026-12-04T10:31:00.000+0100",
+   "incident": "I20261204-0012-F01"
+  }
+ ],
  "owners": {
   "R1531-160|2026-12-04T09:13:46.000+0100": {
    "incident": "I20261204-0011",
@@ -79,6 +199,14 @@
    "incident": "I20261204-0011",
    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
   },
+  "R1933-111|2026-12-04T09:45:50.000+0100": {
+   "incident": "I20261204-0013",
+   "title": "Polizeieinsatz\nUmleitung bis Absbergasse über Linie O+D"
+  },
+  "R211-105|2026-12-04T09:32:17.000+0100": {
+   "incident": "I20261204-0012",
+   "title": "Feuerwehreinsatz\nBetrieb ab Lerchenfelder Straße"
+  },
   "R2175-127|2026-12-04T09:06:14.000+0100": {
    "incident": "I20261204-0010",
    "title": "Fahrtbehinderung\nVerkehrsunfall"
@@ -119,13 +247,181 @@
    "incident": "I20261204-0010",
    "title": "Verkehrsunfall\nBetrieb ab Nordbrücke"
   },
+  "R2243-101|2026-12-04T09:42:18.000+0100": {
+   "incident": "I20261204-0013",
+   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+  },
+  "R250-105|2026-12-04T09:31:46.000+0100": {
+   "incident": "I20261204-0012",
+   "title": "Feuerwehreinsatz\nBetrieb ab Franz-josefs-Bahnhof <"
+  },
+  "R250-112|2026-12-04T09:33:17.000+0100": {
+   "incident": "I20261204-0012",
+   "title": "Feuerwehreinsatz\nBetrieb ab Lange Gasse"
+  },
+  "R272-105|2026-12-04T09:32:15.000+0100": {
+   "incident": "I20261204-0012",
+   "title": "Feuerwehreinsatz\nBetrieb ab Lerchenfelder Straße"
+  },
+  "R272-112|2026-12-04T09:34:15.000+0100": {
+   "incident": "I20261204-0012",
+   "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz"
+  },
+  "R3434-106|2026-12-04T09:44:21.000+0100": {
+   "incident": "I20261204-0013",
+   "title": "Polizeieinsatz\nBetrieb ab Neilreichgasse"
+  },
   "R3473-127|2026-12-04T09:10:17.000+0100": {
    "incident": "I20261204-0010",
    "title": "Verkehrsunfall\nBetrieb ab Nordbrücke"
   },
+  "R353-105|2026-12-04T09:32:15.000+0100": {
+   "incident": "I20261204-0012",
+   "title": "Feuerwehreinsatz\nBetrieb ab Lerchenfelder Straße"
+  },
+  "R354-105|2026-12-04T09:32:15.000+0100": {
+   "incident": "I20261204-0012",
+   "title": "Feuerwehreinsatz\nBetrieb ab Lerchenfelder Straße"
+  },
+  "R355-105|2026-12-04T09:32:15.000+0100": {
+   "incident": "I20261204-0012",
+   "title": "Feuerwehreinsatz\nBetrieb ab Lerchenfelder Straße"
+  },
+  "R356-105|2026-12-04T09:32:15.000+0100": {
+   "incident": "I20261204-0012",
+   "title": "Feuerwehreinsatz\nBetrieb ab Lerchenfelder Straße"
+  },
+  "R356-112|2026-12-04T09:34:15.000+0100": {
+   "incident": "I20261204-0012",
+   "title": "Feuerwehreinsatz\nUmleitung zum Zimmermannplatz (U6 Alser Straße)"
+  },
+  "R357-105|2026-12-04T09:32:15.000+0100": {
+   "incident": "I20261204-0012",
+   "title": "Feuerwehreinsatz\nBetrieb ab Lerchenfelder Straße"
+  },
+  "R357-112|2026-12-04T09:34:15.000+0100": {
+   "incident": "I20261204-0012",
+   "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz"
+  },
+  "R358-105|2026-12-04T09:32:15.000+0100": {
+   "incident": "I20261204-0012",
+   "title": "Feuerwehreinsatz\nBetrieb ab Lerchenfelder Straße"
+  },
+  "R358-112|2026-12-04T09:34:15.000+0100": {
+   "incident": "I20261204-0012",
+   "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz"
+  },
+  "R359-105|2026-12-04T09:32:15.000+0100": {
+   "incident": "I20261204-0012",
+   "title": "Feuerwehreinsatz\nBetrieb ab Lerchenfelder Straße"
+  },
+  "R359-112|2026-12-04T09:34:15.000+0100": {
+   "incident": "I20261204-0012",
+   "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz"
+  },
   "R36-152|2026-12-04T09:13:13.000+0100": {
    "incident": "I20261204-0011",
    "title": "Rettungseinsatz\nBetrieb ab Winckelmannstraße"
+  },
+  "R377-105|2026-12-04T09:31:46.000+0100": {
+   "incident": "I20261204-0012",
+   "title": "Feuerwehreinsatz\nBetrieb ab Franz-josefs-Bahnhof <"
+  },
+  "R378-105|2026-12-04T09:31:46.000+0100": {
+   "incident": "I20261204-0012",
+   "title": "Feuerwehreinsatz\nBetrieb ab Franz-josefs-Bahnhof <"
+  },
+  "R378-112|2026-12-04T09:33:16.000+0100": {
+   "incident": "I20261204-0012",
+   "title": "Feuerwehreinsatz\nBetrieb ab Lange Gasse"
+  },
+  "R379-105|2026-12-04T09:31:46.000+0100": {
+   "incident": "I20261204-0012",
+   "title": "Feuerwehreinsatz\nBetrieb ab Franz-josefs-Bahnhof <"
+  },
+  "R379-112|2026-12-04T09:33:16.000+0100": {
+   "incident": "I20261204-0012",
+   "title": "Feuerwehreinsatz\nBetrieb ab Lange Gasse"
+  },
+  "R380-105|2026-12-04T09:31:46.000+0100": {
+   "incident": "I20261204-0012",
+   "title": "Feuerwehreinsatz\nZüge halten bei Linie 43 Richtung Schottentor"
+  },
+  "R381-105|2026-12-04T09:31:46.000+0100": {
+   "incident": "I20261204-0012",
+   "title": "Feuerwehreinsatz\nBetrieb ab Franz-josefs-Bahnhof <"
+  },
+  "R382-105|2026-12-04T09:31:46.000+0100": {
+   "incident": "I20261204-0012",
+   "title": "Feuerwehreinsatz\nBetrieb ab Franz-josefs-Bahnhof <"
+  },
+  "R383-105|2026-12-04T09:31:46.000+0100": {
+   "incident": "I20261204-0012",
+   "title": "Feuerwehreinsatz\nBetrieb ab Franz-josefs-Bahnhof <"
+  },
+  "R402-106|2026-12-04T09:44:17.000+0100": {
+   "incident": "I20261204-0013",
+   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+  },
+  "R403-101|2026-12-04T09:42:47.000+0100": {
+   "incident": "I20261204-0013",
+   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+  },
+  "R403-106|2026-12-04T09:44:17.000+0100": {
+   "incident": "I20261204-0013",
+   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+  },
+  "R404-106|2026-12-04T09:44:17.000+0100": {
+   "incident": "I20261204-0013",
+   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+  },
+  "R404-111|2026-12-04T09:46:18.000+0100": {
+   "incident": "I20261204-0013",
+   "title": "Polizeieinsatz\nBetrieb ab Absberggasse"
+  },
+  "R405-106|2026-12-04T09:44:17.000+0100": {
+   "incident": "I20261204-0013",
+   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+  },
+  "R405-111|2026-12-04T09:46:18.000+0100": {
+   "incident": "I20261204-0013",
+   "title": "Polizeieinsatz\nBetrieb ab Absberggasse"
+  },
+  "R406-106|2026-12-04T09:44:17.000+0100": {
+   "incident": "I20261204-0013",
+   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+  },
+  "R406-111|2026-12-04T09:46:18.000+0100": {
+   "incident": "I20261204-0013",
+   "title": "Polizeieinsatz\nBetrieb ab Absberggasse"
+  },
+  "R418-106|2026-12-04T09:44:17.000+0100": {
+   "incident": "I20261204-0013",
+   "title": "Polizeieinsatz\nBetrieb ab Neilreichgasse"
+  },
+  "R420-106|2026-12-04T09:44:17.000+0100": {
+   "incident": "I20261204-0013",
+   "title": "Polizeieinsatz\nBetrieb ab Neilreichgasse"
+  },
+  "R421-106|2026-12-04T09:44:17.000+0100": {
+   "incident": "I20261204-0013",
+   "title": "Polizeieinsatz\nBetrieb ab Neilreichgasse"
+  },
+  "R422-106|2026-12-04T09:44:17.000+0100": {
+   "incident": "I20261204-0013",
+   "title": "Polizeieinsatz\nBetrieb ab Neilreichgasse"
+  },
+  "R423-101|2026-12-04T09:42:17.000+0100": {
+   "incident": "I20261204-0013",
+   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+  },
+  "R423-106|2026-12-04T09:44:17.000+0100": {
+   "incident": "I20261204-0013",
+   "title": "Polizeieinsatz\nBetrieb ab Neilreichgasse"
+  },
+  "R458-112|2026-12-04T09:33:16.000+0100": {
+   "incident": "I20261204-0012",
+   "title": "Feuerwehreinsatz\nBetrieb ab Lange Gasse"
   }
  }
 }

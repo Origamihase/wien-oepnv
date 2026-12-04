@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261204-0007-F01, I20261204-0009-F01, I20261204-0005, I20261204-0011, I20261020-0029, I20261204-0006, I20261204-0008, I20261204-0010, I20260909-0007, I20260925-0011"
+    "trafficInfoNameList": "I20261204-0013, I20261204-0011, I20261204-0012-F01, I20261204-0014, I20261204-0007-F01, I20261204-0009-F01, I20261204-0012-F02, I20261204-0010-F01, I20261020-0029, I20261204-0006, I20261204-0008, I20260909-0007, I20260925-0011"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R401-101, R318-437, R293-474, R2558-125, R2380-626, R2345-127, R1881-101, R1880-101, R2343-125, R2378-626, R1876-101, R1875-101, R1884-101, R1883-101, R1882-101, R2379-626, R2373-126, R2373-127, R2373-125, R2372-125, R2371-125, R2370-125, R2359-125, R2343-626, R3886-480, R1974-466, R1199-205, R2179-127, R2185-127, R2183-127, R2184-127, R2176-127, R2175-127, R2177-127, R2178-127, R2186-127, R2182-127, R3473-127, R36-152, R1532-152, R1562-152, R1548-152, R1562-160, R1548-160, R1532-160, R1531-160, R1535-152, R1533-160, R1559-152, R1561-152, R1560-152, R1534-160, R1534-152, R1559-160, R1561-160, R1533-152, R1560-160, R1535-160, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R401-101, R318-437, R293-474, R2558-125, R2345-127, R2380-626, R2379-626, R2373-126, R2373-127, R2373-125, R2372-125, R2371-125, R2370-125, R2359-125, R2343-626, R2343-125, R2378-626, R1876-101, R1875-101, R1884-101, R1883-101, R1882-101, R1881-101, R1880-101, R3886-480, R1974-466, R1199-205, R2179-127, R2184-127, R2185-127, R2183-127, R2175-127, R2176-127, R2177-127, R2178-127, R2186-127, R2182-127, R3473-127, R36-152, R1548-152, R1532-152, R1562-152, R1532-160, R1548-160, R1562-160, R1531-160, R1535-152, R1533-160, R1561-152, R1559-152, R1560-152, R1535-160, R1534-160, R1559-160, R1534-152, R1560-160, R1533-152, R1561-160, R382-105, R379-105, R377-105, R250-105, R378-105, R383-105, R381-105, R380-105, R355-105, R359-105, R358-105, R357-105, R272-105, R353-105, R354-105, R356-105, R211-105, R379-112, R378-112, R458-112, R250-112, R358-112, R272-112, R357-112, R359-112, R356-112, R423-101, R2243-101, R403-101, R421-106, R420-106, R422-106, R423-106, R418-106, R403-106, R406-106, R405-106, R404-106, R402-106, R3434-106, R1933-111, R406-111, R405-111, R404-111, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -169,51 +169,6 @@
      "start": "2026-10-20T11:58:00.000+0200"
     },
     "title": "1: Gleisbauarbeiten"
-   },
-   {
-    "alertCause": "accident",
-    "alertCauseId": 77,
-    "attributes": {
-     "relatedLineTypes": {
-      "4A": "ptBusCity"
-     }
-    },
-    "description": "Linie 4A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsunfall.",
-    "descriptionHTML": "<p>Linie 4A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Verkehrsunfall.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 4A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Verkehrsunfall.</p>",
-       "descriptionPlain": "Linie 4A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsunfall.",
-       "title": "4A: Verkehrsunfall"
-      }
-     }
-    ],
-    "name": "I20261204-0005",
-    "owner": "WL",
-    "parentName": "I20261204-0005",
-    "priority": "1",
-    "reasonId": 12,
-    "reasonName": "Verkehrsunfall",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "4A"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 404,
-      "lineName": "4A",
-      "vehicleType": "ptBusCity"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-04T07:42:00.000+0100",
-     "lastUpdate": "2026-12-04T07:42:00.000+0100",
-     "resume": "2026-12-04T07:42:00.000+0100",
-     "start": "2026-12-04T07:42:00.000+0100"
-    },
-    "title": "4A: Verkehrsunfall"
    },
    {
     "alertCause": "miscellaneous",
@@ -405,19 +360,19 @@
       "27": "ptTram"
      }
     },
-    "description": "Linie 27: Betrieb nur zwischen Floridsdorf S U und Nordbrücke. Ersatz: Linien 32A und 34A. Voraussichtliche Dauer: 09:45 Uhr. Grund: Verkehrsunfall im Bereich Prager Straße.",
-    "descriptionHTML": "<p>Linie 27:<br>Betrieb nur zwischen Floridsdorf S U und Nordbrücke.</p><p>Ersatz: Linien 32A und 34A.</p><p>Voraussichtliche Dauer: 09:45 Uhr.</p><p>Grund: Verkehrsunfall im Bereich Prager Straße.</p>",
+    "description": "Linie 27: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 27: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p>Linie 27:<br>Betrieb nur zwischen Floridsdorf S U und Nordbrücke.</p><p>Ersatz: Linien 32A und 34A.</p><p>Voraussichtliche Dauer: 09:45 Uhr.</p><p>Grund: Verkehrsunfall im Bereich Prager Straße.</p>",
-       "descriptionPlain": "Linie 27: Betrieb nur zwischen Floridsdorf S U und Nordbrücke. Ersatz: Linien 32A und 34A. Voraussichtliche Dauer: 09:45 Uhr. Grund: Verkehrsunfall im Bereich Prager Straße.",
+       "descriptionHtml": "<p>Linie 27: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 27: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
        "title": "27: Verkehrsunfall"
       }
      }
     ],
     "location": "Prager Straße",
-    "name": "I20261204-0010",
+    "name": "I20261204-0010-F01",
     "owner": "WL",
     "parentName": "I20261204-0010",
     "priority": "1",
@@ -436,8 +391,9 @@
     ],
     "status": "active",
     "time": {
-     "created": "2026-12-04T09:02:00.000+0100",
-     "lastUpdate": "2026-12-04T09:08:00.000+0100",
+     "created": "2026-12-04T09:50:00.000+0100",
+     "lastUpdate": "2026-12-04T09:50:00.000+0100",
+     "resume": "2026-12-04T09:50:00.000+0100",
      "start": "2026-12-04T09:01:00.000+0100"
     },
     "title": "27: Verkehrsunfall"
@@ -451,13 +407,13 @@
       "60": "ptTram"
      }
     },
-    "description": "Linie 52: Betrieb nur zwischen Baumgarten und Anschützgasse. Linie 60: Betrieb nur zwischen Rodaun und Anschützgasse. Ersatz: Linien U6 und 57A. Voraussichtliche Dauer: 10:00 Uhr. Grund: Rettungseinsatz im Haltestellenbereich Staglgasse.",
-    "descriptionHTML": "<p>Linie 52:<br>Betrieb nur zwischen Baumgarten und Anschützgasse.<br>Linie 60:<br>Betrieb nur zwischen Rodaun und Anschützgasse.</p><p>Ersatz: Linien U6 und 57A.</p><p>Voraussichtliche Dauer: 10:00 Uhr.</p><p>Grund: Rettungseinsatz im Haltestellenbereich Staglgasse.</p>",
+    "description": "Linie 52: Betrieb nur zwischen Baumgarten und Anschützgasse. Linie 60: Betrieb nur zwischen Rodaun und Anschützgasse. Ersatz: Linien U6 und 57A. Voraussichtliche Dauer: 10:30 Uhr. Grund: Rettungseinsatz im Haltestellenbereich Staglgasse.",
+    "descriptionHTML": "<p>Linie 52:<br>Betrieb nur zwischen Baumgarten und Anschützgasse.<br>Linie 60:<br>Betrieb nur zwischen Rodaun und Anschützgasse.</p><p>Ersatz: Linien U6 und 57A.</p><p>Voraussichtliche Dauer: 10:30 Uhr.</p><p>Grund: Rettungseinsatz im Haltestellenbereich Staglgasse.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p>Linie 52:<br>Betrieb nur zwischen Baumgarten und Anschützgasse.<br>Linie 60:<br>Betrieb nur zwischen Rodaun und Anschützgasse.</p><p>Ersatz: Linien U6 und 57A.</p><p>Voraussichtliche Dauer: 10:00 Uhr.</p><p>Grund: Rettungseinsatz im Haltestellenbereich Staglgasse.</p>",
-       "descriptionPlain": "Linie 52: Betrieb nur zwischen Baumgarten und Anschützgasse. Linie 60: Betrieb nur zwischen Rodaun und Anschützgasse. Ersatz: Linien U6 und 57A. Voraussichtliche Dauer: 10:00 Uhr. Grund: Rettungseinsatz im Haltestellenbereich Staglgasse.",
+       "descriptionHtml": "<p>Linie 52:<br>Betrieb nur zwischen Baumgarten und Anschützgasse.<br>Linie 60:<br>Betrieb nur zwischen Rodaun und Anschützgasse.</p><p>Ersatz: Linien U6 und 57A.</p><p>Voraussichtliche Dauer: 10:30 Uhr.</p><p>Grund: Rettungseinsatz im Haltestellenbereich Staglgasse.</p>",
+       "descriptionPlain": "Linie 52: Betrieb nur zwischen Baumgarten und Anschützgasse. Linie 60: Betrieb nur zwischen Rodaun und Anschützgasse. Ersatz: Linien U6 und 57A. Voraussichtliche Dauer: 10:30 Uhr. Grund: Rettungseinsatz im Haltestellenbereich Staglgasse.",
        "title": "52, 60: Rettungseinsatz"
       }
      }
@@ -491,10 +447,207 @@
     "status": "active",
     "time": {
      "created": "2026-12-04T09:13:00.000+0100",
-     "lastUpdate": "2026-12-04T09:20:00.000+0100",
+     "lastUpdate": "2026-12-04T09:48:00.000+0100",
      "start": "2026-12-04T09:12:00.000+0100"
     },
     "title": "52, 60: Rettungseinsatz"
+   },
+   {
+    "alertCause": "fire",
+    "alertCauseId": 5,
+    "attributes": {
+     "relatedLineTypes": {
+      "5": "ptTram"
+     }
+    },
+    "description": "Linie 5: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 5: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 5: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 5: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "5: Feuerwehreinsatz"
+      }
+     }
+    ],
+    "location": "Albertgasse 30",
+    "name": "I20261204-0012-F01",
+    "owner": "WL",
+    "parentName": "I20261204-0012",
+    "priority": "1",
+    "reasonId": 11,
+    "reasonName": "Feuerwehreinsatz",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "5"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 105,
+      "lineName": "5",
+      "vehicleType": "ptTram"
+     }
+    ],
+    "status": "resolved",
+    "time": {
+     "created": "2026-12-04T09:39:00.000+0100",
+     "end": "2026-12-04T10:00:00.000+0100",
+     "lastUpdate": "2026-12-04T10:00:00.000+0100",
+     "resume": "2026-12-04T10:00:00.000+0100",
+     "start": "2026-12-04T09:31:00.000+0100"
+    },
+    "title": "5: Feuerwehreinsatz"
+   },
+   {
+    "alertCause": "fire",
+    "alertCauseId": 5,
+    "attributes": {
+     "relatedLineTypes": {
+      "12": "ptTram"
+     }
+    },
+    "description": "Linie 12: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 12: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 12: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 12: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "12: Feuerwehreinsatz"
+      }
+     }
+    ],
+    "location": "Albertgasse 30",
+    "name": "I20261204-0012-F02",
+    "owner": "WL",
+    "parentName": "I20261204-0012",
+    "priority": "1",
+    "reasonId": 11,
+    "reasonName": "Feuerwehreinsatz",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "12"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 112,
+      "lineName": "12",
+      "vehicleType": "ptTram"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-04T09:39:00.000+0100",
+     "lastUpdate": "2026-12-04T09:39:00.000+0100",
+     "resume": "2026-12-04T09:39:00.000+0100",
+     "start": "2026-12-04T09:31:00.000+0100"
+    },
+    "title": "12: Feuerwehreinsatz"
+   },
+   {
+    "alertCause": "police activity",
+    "alertCauseId": 3,
+    "attributes": {
+     "relatedLineTypes": {
+      "1": "ptTram",
+      "11": "ptTram",
+      "6": "ptTram"
+     }
+    },
+    "description": "Die Linie 1 fährt derzeit nur zwischen Prater Hauptallee und Quellenplatz. Linie 6: Betrieb nur zwischen Burggasse, Stadthalle U und Quellenplatz. Linie 11: Umleitung in Richtung Kaiserebersdorf, Zinnergasse zwischen Quellenplatz und Absberggasse über Hauptbahnhof S U. Voraussichtliche Dauer: 10:30 Uhr. Grund: Polizeieinsatz im Bereich Quellenstraße # Leibnizgasse.",
+    "descriptionHTML": "<p>Die Linie 1 fährt derzeit nur zwischen Prater Hauptallee und Quellenplatz.<br><strong>Linie 6:</strong><br>Betrieb nur zwischen Burggasse, Stadthalle U und Quellenplatz.<br><strong>Linie 11:</strong><br>Umleitung in Richtung Kaiserebersdorf, Zinnergasse<br>zwischen Quellenplatz und Absberggasse <br>über Hauptbahnhof S U.</p><p>Voraussichtliche Dauer: 10:30 Uhr.</p><p>Grund: Polizeieinsatz im Bereich Quellenstraße # Leibnizgasse.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Die Linie 1 fährt derzeit nur zwischen Prater Hauptallee und Quellenplatz.<br><strong>Linie 6:</strong><br>Betrieb nur zwischen Burggasse, Stadthalle U und Quellenplatz.<br><strong>Linie 11:</strong><br>Umleitung in Richtung Kaiserebersdorf, Zinnergasse<br>zwischen Quellenplatz und Absberggasse <br>über Hauptbahnhof S U.</p><p>Voraussichtliche Dauer: 10:30 Uhr.</p><p>Grund: Polizeieinsatz im Bereich Quellenstraße # Leibnizgasse.</p>",
+       "descriptionPlain": "Die Linie 1 fährt derzeit nur zwischen Prater Hauptallee und Quellenplatz. Linie 6: Betrieb nur zwischen Burggasse, Stadthalle U und Quellenplatz. Linie 11: Umleitung in Richtung Kaiserebersdorf, Zinnergasse zwischen Quellenplatz und Absberggasse über Hauptbahnhof S U. Voraussichtliche Dauer: 10:30 Uhr. Grund: Polizeieinsatz im Bereich Quellenstraße # Leibnizgasse.",
+       "title": "1, 6, 11: Polizeieinsatz"
+      }
+     }
+    ],
+    "location": "Quellenstraße / Leibnizgasse",
+    "name": "I20261204-0013",
+    "owner": "WL",
+    "parentName": "I20261204-0013",
+    "priority": "1",
+    "reasonId": 47,
+    "reasonName": "Polizeieinsatz",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "1",
+     "6",
+     "11"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 101,
+      "lineName": "1",
+      "vehicleType": "ptTram"
+     },
+     {
+      "lineId": 106,
+      "lineName": "6",
+      "vehicleType": "ptTram"
+     },
+     {
+      "lineId": 111,
+      "lineName": "11",
+      "vehicleType": "ptTram"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-04T09:43:00.000+0100",
+     "lastUpdate": "2026-12-04T09:43:00.000+0100",
+     "start": "2026-12-04T09:38:00.000+0100"
+    },
+    "title": "1, 6, 11: Polizeieinsatz"
+   },
+   {
+    "alertCause": "vehicle on the line",
+    "alertCauseId": 71,
+    "attributes": {
+     "relatedLineTypes": {
+      "5": "ptTram"
+     }
+    },
+    "description": "Linie 5: Fahrtbehinderung in Richtung Praterstern S U. Voraussichtliche Dauer: 10:30 Uhr. Grund: Falschparker im Bereich Blindengasse.",
+    "descriptionHTML": "<p><strong>Linie 5:</strong><br>Fahrtbehinderung in Richtung Praterstern S U.<br></p><p>Voraussichtliche Dauer: 10:30 Uhr.</p><p>Grund: Falschparker im Bereich Blindengasse.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p><strong>Linie 5:</strong><br>Fahrtbehinderung in Richtung Praterstern S U.<br></p><p>Voraussichtliche Dauer: 10:30 Uhr.</p><p>Grund: Falschparker im Bereich Blindengasse.</p>",
+       "descriptionPlain": "Linie 5: Fahrtbehinderung in Richtung Praterstern S U. Voraussichtliche Dauer: 10:30 Uhr. Grund: Falschparker im Bereich Blindengasse.",
+       "title": "5: Falschparker"
+      }
+     }
+    ],
+    "location": "Blindengasse",
+    "name": "I20261204-0014",
+    "owner": "WL",
+    "parentName": "I20261204-0014",
+    "priority": "1",
+    "reasonId": 25,
+    "reasonName": "Falschparker",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "5"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 105,
+      "lineName": "5",
+      "vehicleType": "ptTram"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-04T10:00:00.000+0100",
+     "lastUpdate": "2026-12-04T10:00:00.000+0100",
+     "start": "2026-12-04T09:59:00.000+0100"
+    },
+    "title": "5: Falschparker"
    },
    {
     "alertCause": "undefined alert cause",
@@ -1120,6 +1273,29 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
+    "description": "Polizeieinsatz\nUmleitung bis Absbergasse über Linie O+D",
+    "name": "R1933-111",
+    "owner": "WL",
+    "parentName": "R1933-111",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "11"
+    ],
+    "relatedStops": [
+     1933
+    ],
+    "time": {
+     "end": "2026-12-04T10:44:00.000+0100",
+     "start": "2026-12-04T09:45:50.000+0100"
+    },
+    "title": "Polizeieinsatz\nUmleitung bis Absbergasse über Linie O+D"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
     "description": "Bauarbeiten\nBusse halten Salvatorianerplatz",
     "name": "R1974-466",
     "owner": "WL",
@@ -1139,6 +1315,29 @@
      "start": "2026-12-04T04:40:19.000+0100"
     },
     "title": "Bauarbeiten\nBusse halten Salvatorianerplatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Feuerwehreinsatz\nBetrieb ab Lerchenfelder Straße",
+    "name": "R211-105",
+    "owner": "WL",
+    "parentName": "R211-105",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "5"
+    ],
+    "relatedStops": [
+     211
+    ],
+    "time": {
+     "end": "2026-12-04T10:31:00.000+0100",
+     "start": "2026-12-04T09:32:17.000+0100"
+    },
+    "title": "Feuerwehreinsatz\nBetrieb ab Lerchenfelder Straße"
    },
    {
     "alertCause": "undefined alert cause",
@@ -1369,6 +1568,29 @@
      "start": "2026-12-04T09:10:14.000+0100"
     },
     "title": "Verkehrsunfall\nBetrieb ab Nordbrücke"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Polizeieinsatz",
+    "name": "R2243-101",
+    "owner": "WL",
+    "parentName": "R2243-101",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "1"
+    ],
+    "relatedStops": [
+     2243
+    ],
+    "time": {
+     "end": "2026-12-04T10:42:00.000+0100",
+     "start": "2026-12-04T09:42:18.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
    },
    {
     "alertCause": "undefined alert cause",
@@ -1672,6 +1894,52 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
+    "description": "Feuerwehreinsatz\nBetrieb ab Franz-josefs-Bahnhof <",
+    "name": "R250-105",
+    "owner": "WL",
+    "parentName": "R250-105",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "5"
+    ],
+    "relatedStops": [
+     250
+    ],
+    "time": {
+     "end": "2026-12-04T10:31:00.000+0100",
+     "start": "2026-12-04T09:31:46.000+0100"
+    },
+    "title": "Feuerwehreinsatz\nBetrieb ab Franz-josefs-Bahnhof <"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Feuerwehreinsatz\nBetrieb ab Lange Gasse",
+    "name": "R250-112",
+    "owner": "WL",
+    "parentName": "R250-112",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "12"
+    ],
+    "relatedStops": [
+     250
+    ],
+    "time": {
+     "end": "2026-12-04T10:32:00.000+0100",
+     "start": "2026-12-04T09:33:17.000+0100"
+    },
+    "title": "Feuerwehreinsatz\nBetrieb ab Lange Gasse"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
     "description": "Gleisbauarbeiten\nLinie 26E hält Donaufelder Straße 148",
     "name": "R2558-125",
     "owner": "WL",
@@ -1691,6 +1959,52 @@
      "start": "2026-12-03T00:00:22.000+0100"
     },
     "title": "Gleisbauarbeiten\nLinie 26E hält Donaufelder Straße 148"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Feuerwehreinsatz\nBetrieb ab Lerchenfelder Straße",
+    "name": "R272-105",
+    "owner": "WL",
+    "parentName": "R272-105",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "5"
+    ],
+    "relatedStops": [
+     272
+    ],
+    "time": {
+     "end": "2026-12-04T10:31:00.000+0100",
+     "start": "2026-12-04T09:32:15.000+0100"
+    },
+    "title": "Feuerwehreinsatz\nBetrieb ab Lerchenfelder Straße"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Feuerwehreinsatz",
+    "name": "R272-112",
+    "owner": "WL",
+    "parentName": "R272-112",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "12"
+    ],
+    "relatedStops": [
+     272
+    ],
+    "time": {
+     "end": "2026-12-04T10:33:00.000+0100",
+     "start": "2026-12-04T09:34:15.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz"
    },
    {
     "alertCause": "undefined alert cause",
@@ -1741,6 +2055,29 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
+    "description": "Polizeieinsatz\nBetrieb ab Neilreichgasse",
+    "name": "R3434-106",
+    "owner": "WL",
+    "parentName": "R3434-106",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "6"
+    ],
+    "relatedStops": [
+     3434
+    ],
+    "time": {
+     "end": "2026-12-04T10:43:00.000+0100",
+     "start": "2026-12-04T09:44:21.000+0100"
+    },
+    "title": "Polizeieinsatz\nBetrieb ab Neilreichgasse"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
     "description": "Verkehrsunfall\nBetrieb ab Nordbrücke",
     "name": "R3473-127",
     "owner": "WL",
@@ -1764,6 +2101,259 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
+    "description": "Feuerwehreinsatz\nBetrieb ab Lerchenfelder Straße",
+    "name": "R353-105",
+    "owner": "WL",
+    "parentName": "R353-105",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "5"
+    ],
+    "relatedStops": [
+     353
+    ],
+    "time": {
+     "end": "2026-12-04T10:31:00.000+0100",
+     "start": "2026-12-04T09:32:15.000+0100"
+    },
+    "title": "Feuerwehreinsatz\nBetrieb ab Lerchenfelder Straße"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Feuerwehreinsatz\nBetrieb ab Lerchenfelder Straße",
+    "name": "R354-105",
+    "owner": "WL",
+    "parentName": "R354-105",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "5"
+    ],
+    "relatedStops": [
+     354
+    ],
+    "time": {
+     "end": "2026-12-04T10:31:00.000+0100",
+     "start": "2026-12-04T09:32:15.000+0100"
+    },
+    "title": "Feuerwehreinsatz\nBetrieb ab Lerchenfelder Straße"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Feuerwehreinsatz\nBetrieb ab Lerchenfelder Straße",
+    "name": "R355-105",
+    "owner": "WL",
+    "parentName": "R355-105",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "5"
+    ],
+    "relatedStops": [
+     355
+    ],
+    "time": {
+     "end": "2026-12-04T10:31:00.000+0100",
+     "start": "2026-12-04T09:32:15.000+0100"
+    },
+    "title": "Feuerwehreinsatz\nBetrieb ab Lerchenfelder Straße"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Feuerwehreinsatz\nBetrieb ab Lerchenfelder Straße",
+    "name": "R356-105",
+    "owner": "WL",
+    "parentName": "R356-105",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "5"
+    ],
+    "relatedStops": [
+     356
+    ],
+    "time": {
+     "end": "2026-12-04T10:31:00.000+0100",
+     "start": "2026-12-04T09:32:15.000+0100"
+    },
+    "title": "Feuerwehreinsatz\nBetrieb ab Lerchenfelder Straße"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Feuerwehreinsatz\nUmleitung zum Zimmermannplatz (U6 Alser Straße)",
+    "name": "R356-112",
+    "owner": "WL",
+    "parentName": "R356-112",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "12"
+    ],
+    "relatedStops": [
+     356
+    ],
+    "time": {
+     "end": "2026-12-04T10:35:00.000+0100",
+     "start": "2026-12-04T09:34:15.000+0100"
+    },
+    "title": "Feuerwehreinsatz\nUmleitung zum Zimmermannplatz (U6 Alser Straße)"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Feuerwehreinsatz\nBetrieb ab Lerchenfelder Straße",
+    "name": "R357-105",
+    "owner": "WL",
+    "parentName": "R357-105",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "5"
+    ],
+    "relatedStops": [
+     357
+    ],
+    "time": {
+     "end": "2026-12-04T10:31:00.000+0100",
+     "start": "2026-12-04T09:32:15.000+0100"
+    },
+    "title": "Feuerwehreinsatz\nBetrieb ab Lerchenfelder Straße"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Feuerwehreinsatz",
+    "name": "R357-112",
+    "owner": "WL",
+    "parentName": "R357-112",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "12"
+    ],
+    "relatedStops": [
+     357
+    ],
+    "time": {
+     "end": "2026-12-04T10:33:00.000+0100",
+     "start": "2026-12-04T09:34:15.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Feuerwehreinsatz\nBetrieb ab Lerchenfelder Straße",
+    "name": "R358-105",
+    "owner": "WL",
+    "parentName": "R358-105",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "5"
+    ],
+    "relatedStops": [
+     358
+    ],
+    "time": {
+     "end": "2026-12-04T10:31:00.000+0100",
+     "start": "2026-12-04T09:32:15.000+0100"
+    },
+    "title": "Feuerwehreinsatz\nBetrieb ab Lerchenfelder Straße"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Feuerwehreinsatz",
+    "name": "R358-112",
+    "owner": "WL",
+    "parentName": "R358-112",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "12"
+    ],
+    "relatedStops": [
+     358
+    ],
+    "time": {
+     "end": "2026-12-04T10:33:00.000+0100",
+     "start": "2026-12-04T09:34:15.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Feuerwehreinsatz\nBetrieb ab Lerchenfelder Straße",
+    "name": "R359-105",
+    "owner": "WL",
+    "parentName": "R359-105",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "5"
+    ],
+    "relatedStops": [
+     359
+    ],
+    "time": {
+     "end": "2026-12-04T10:31:00.000+0100",
+     "start": "2026-12-04T09:32:15.000+0100"
+    },
+    "title": "Feuerwehreinsatz\nBetrieb ab Lerchenfelder Straße"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Feuerwehreinsatz",
+    "name": "R359-112",
+    "owner": "WL",
+    "parentName": "R359-112",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "12"
+    ],
+    "relatedStops": [
+     359
+    ],
+    "time": {
+     "end": "2026-12-04T10:33:00.000+0100",
+     "start": "2026-12-04T09:34:15.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
     "description": "Rettungseinsatz\nBetrieb ab Winckelmannstraße",
     "name": "R36-152",
     "owner": "WL",
@@ -1783,6 +2373,213 @@
      "start": "2026-12-04T09:13:13.000+0100"
     },
     "title": "Rettungseinsatz\nBetrieb ab Winckelmannstraße"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Feuerwehreinsatz\nBetrieb ab Franz-josefs-Bahnhof <",
+    "name": "R377-105",
+    "owner": "WL",
+    "parentName": "R377-105",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "5"
+    ],
+    "relatedStops": [
+     377
+    ],
+    "time": {
+     "end": "2026-12-04T10:31:00.000+0100",
+     "start": "2026-12-04T09:31:46.000+0100"
+    },
+    "title": "Feuerwehreinsatz\nBetrieb ab Franz-josefs-Bahnhof <"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Feuerwehreinsatz\nBetrieb ab Franz-josefs-Bahnhof <",
+    "name": "R378-105",
+    "owner": "WL",
+    "parentName": "R378-105",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "5"
+    ],
+    "relatedStops": [
+     378
+    ],
+    "time": {
+     "end": "2026-12-04T10:31:00.000+0100",
+     "start": "2026-12-04T09:31:46.000+0100"
+    },
+    "title": "Feuerwehreinsatz\nBetrieb ab Franz-josefs-Bahnhof <"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Feuerwehreinsatz\nBetrieb ab Lange Gasse",
+    "name": "R378-112",
+    "owner": "WL",
+    "parentName": "R378-112",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "12"
+    ],
+    "relatedStops": [
+     378
+    ],
+    "time": {
+     "end": "2026-12-04T10:32:00.000+0100",
+     "start": "2026-12-04T09:33:16.000+0100"
+    },
+    "title": "Feuerwehreinsatz\nBetrieb ab Lange Gasse"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Feuerwehreinsatz\nBetrieb ab Franz-josefs-Bahnhof <",
+    "name": "R379-105",
+    "owner": "WL",
+    "parentName": "R379-105",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "5"
+    ],
+    "relatedStops": [
+     379
+    ],
+    "time": {
+     "end": "2026-12-04T10:31:00.000+0100",
+     "start": "2026-12-04T09:31:46.000+0100"
+    },
+    "title": "Feuerwehreinsatz\nBetrieb ab Franz-josefs-Bahnhof <"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Feuerwehreinsatz\nBetrieb ab Lange Gasse",
+    "name": "R379-112",
+    "owner": "WL",
+    "parentName": "R379-112",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "12"
+    ],
+    "relatedStops": [
+     379
+    ],
+    "time": {
+     "end": "2026-12-04T10:32:00.000+0100",
+     "start": "2026-12-04T09:33:16.000+0100"
+    },
+    "title": "Feuerwehreinsatz\nBetrieb ab Lange Gasse"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Feuerwehreinsatz\nZüge halten bei Linie 43 Richtung Schottentor",
+    "name": "R380-105",
+    "owner": "WL",
+    "parentName": "R380-105",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "5"
+    ],
+    "relatedStops": [
+     380
+    ],
+    "time": {
+     "end": "2026-12-04T10:33:00.000+0100",
+     "start": "2026-12-04T09:31:46.000+0100"
+    },
+    "title": "Feuerwehreinsatz\nZüge halten bei Linie 43 Richtung Schottentor"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Feuerwehreinsatz\nBetrieb ab Franz-josefs-Bahnhof <",
+    "name": "R381-105",
+    "owner": "WL",
+    "parentName": "R381-105",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "5"
+    ],
+    "relatedStops": [
+     381
+    ],
+    "time": {
+     "end": "2026-12-04T10:31:00.000+0100",
+     "start": "2026-12-04T09:31:46.000+0100"
+    },
+    "title": "Feuerwehreinsatz\nBetrieb ab Franz-josefs-Bahnhof <"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Feuerwehreinsatz\nBetrieb ab Franz-josefs-Bahnhof <",
+    "name": "R382-105",
+    "owner": "WL",
+    "parentName": "R382-105",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "5"
+    ],
+    "relatedStops": [
+     382
+    ],
+    "time": {
+     "end": "2026-12-04T10:31:00.000+0100",
+     "start": "2026-12-04T09:31:46.000+0100"
+    },
+    "title": "Feuerwehreinsatz\nBetrieb ab Franz-josefs-Bahnhof <"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Feuerwehreinsatz\nBetrieb ab Franz-josefs-Bahnhof <",
+    "name": "R383-105",
+    "owner": "WL",
+    "parentName": "R383-105",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "5"
+    ],
+    "relatedStops": [
+     383
+    ],
+    "time": {
+     "end": "2026-12-04T10:31:00.000+0100",
+     "start": "2026-12-04T09:31:46.000+0100"
+    },
+    "title": "Feuerwehreinsatz\nBetrieb ab Franz-josefs-Bahnhof <"
    },
    {
     "alertCause": "undefined alert cause",
@@ -1829,6 +2626,374 @@
      "start": "2026-12-03T00:00:20.000+0100"
     },
     "title": "Gleisbauarbeiten\nUmleitung zum Reumannplatz >"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Polizeieinsatz",
+    "name": "R402-106",
+    "owner": "WL",
+    "parentName": "R402-106",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "6"
+    ],
+    "relatedStops": [
+     402
+    ],
+    "time": {
+     "end": "2026-12-04T10:44:00.000+0100",
+     "start": "2026-12-04T09:44:17.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Polizeieinsatz",
+    "name": "R403-101",
+    "owner": "WL",
+    "parentName": "R403-101",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "1"
+    ],
+    "relatedStops": [
+     403
+    ],
+    "time": {
+     "end": "2026-12-04T10:42:00.000+0100",
+     "start": "2026-12-04T09:42:47.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Polizeieinsatz",
+    "name": "R403-106",
+    "owner": "WL",
+    "parentName": "R403-106",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "6"
+    ],
+    "relatedStops": [
+     403
+    ],
+    "time": {
+     "end": "2026-12-04T10:44:00.000+0100",
+     "start": "2026-12-04T09:44:17.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Polizeieinsatz",
+    "name": "R404-106",
+    "owner": "WL",
+    "parentName": "R404-106",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "6"
+    ],
+    "relatedStops": [
+     404
+    ],
+    "time": {
+     "end": "2026-12-04T10:44:00.000+0100",
+     "start": "2026-12-04T09:44:17.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Polizeieinsatz\nBetrieb ab Absberggasse",
+    "name": "R404-111",
+    "owner": "WL",
+    "parentName": "R404-111",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "11"
+    ],
+    "relatedStops": [
+     404
+    ],
+    "time": {
+     "end": "2026-12-04T10:45:00.000+0100",
+     "start": "2026-12-04T09:46:18.000+0100"
+    },
+    "title": "Polizeieinsatz\nBetrieb ab Absberggasse"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Polizeieinsatz",
+    "name": "R405-106",
+    "owner": "WL",
+    "parentName": "R405-106",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "6"
+    ],
+    "relatedStops": [
+     405
+    ],
+    "time": {
+     "end": "2026-12-04T10:44:00.000+0100",
+     "start": "2026-12-04T09:44:17.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Polizeieinsatz\nBetrieb ab Absberggasse",
+    "name": "R405-111",
+    "owner": "WL",
+    "parentName": "R405-111",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "11"
+    ],
+    "relatedStops": [
+     405
+    ],
+    "time": {
+     "end": "2026-12-04T10:45:00.000+0100",
+     "start": "2026-12-04T09:46:18.000+0100"
+    },
+    "title": "Polizeieinsatz\nBetrieb ab Absberggasse"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Polizeieinsatz",
+    "name": "R406-106",
+    "owner": "WL",
+    "parentName": "R406-106",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "6"
+    ],
+    "relatedStops": [
+     406
+    ],
+    "time": {
+     "end": "2026-12-04T10:44:00.000+0100",
+     "start": "2026-12-04T09:44:17.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Polizeieinsatz\nBetrieb ab Absberggasse",
+    "name": "R406-111",
+    "owner": "WL",
+    "parentName": "R406-111",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "11"
+    ],
+    "relatedStops": [
+     406
+    ],
+    "time": {
+     "end": "2026-12-04T10:45:00.000+0100",
+     "start": "2026-12-04T09:46:18.000+0100"
+    },
+    "title": "Polizeieinsatz\nBetrieb ab Absberggasse"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Polizeieinsatz\nBetrieb ab Neilreichgasse",
+    "name": "R418-106",
+    "owner": "WL",
+    "parentName": "R418-106",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "6"
+    ],
+    "relatedStops": [
+     418
+    ],
+    "time": {
+     "end": "2026-12-04T10:43:00.000+0100",
+     "start": "2026-12-04T09:44:17.000+0100"
+    },
+    "title": "Polizeieinsatz\nBetrieb ab Neilreichgasse"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Polizeieinsatz\nBetrieb ab Neilreichgasse",
+    "name": "R420-106",
+    "owner": "WL",
+    "parentName": "R420-106",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "6"
+    ],
+    "relatedStops": [
+     420
+    ],
+    "time": {
+     "end": "2026-12-04T10:43:00.000+0100",
+     "start": "2026-12-04T09:44:17.000+0100"
+    },
+    "title": "Polizeieinsatz\nBetrieb ab Neilreichgasse"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Polizeieinsatz\nBetrieb ab Neilreichgasse",
+    "name": "R421-106",
+    "owner": "WL",
+    "parentName": "R421-106",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "6"
+    ],
+    "relatedStops": [
+     421
+    ],
+    "time": {
+     "end": "2026-12-04T10:43:00.000+0100",
+     "start": "2026-12-04T09:44:17.000+0100"
+    },
+    "title": "Polizeieinsatz\nBetrieb ab Neilreichgasse"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Polizeieinsatz\nBetrieb ab Neilreichgasse",
+    "name": "R422-106",
+    "owner": "WL",
+    "parentName": "R422-106",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "6"
+    ],
+    "relatedStops": [
+     422
+    ],
+    "time": {
+     "end": "2026-12-04T10:43:00.000+0100",
+     "start": "2026-12-04T09:44:17.000+0100"
+    },
+    "title": "Polizeieinsatz\nBetrieb ab Neilreichgasse"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Polizeieinsatz",
+    "name": "R423-101",
+    "owner": "WL",
+    "parentName": "R423-101",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "1"
+    ],
+    "relatedStops": [
+     423
+    ],
+    "time": {
+     "end": "2026-12-04T10:41:00.000+0100",
+     "start": "2026-12-04T09:42:17.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Polizeieinsatz\nBetrieb ab Neilreichgasse",
+    "name": "R423-106",
+    "owner": "WL",
+    "parentName": "R423-106",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "6"
+    ],
+    "relatedStops": [
+     423
+    ],
+    "time": {
+     "end": "2026-12-04T10:43:00.000+0100",
+     "start": "2026-12-04T09:44:17.000+0100"
+    },
+    "title": "Polizeieinsatz\nBetrieb ab Neilreichgasse"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Feuerwehreinsatz\nBetrieb ab Lange Gasse",
+    "name": "R458-112",
+    "owner": "WL",
+    "parentName": "R458-112",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "12"
+    ],
+    "relatedStops": [
+     458
+    ],
+    "time": {
+     "end": "2026-12-04T10:32:00.000+0100",
+     "start": "2026-12-04T09:33:16.000+0100"
+    },
+    "title": "Feuerwehreinsatz\nBetrieb ab Lange Gasse"
    },
    {
     "alertCause": "undefined alert cause",
