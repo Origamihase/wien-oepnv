@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261204-0042, I20261204-0043-F02, I20261204-0043-F03, I20261204-0045, I20261204-0024-F01, I20261204-0038-F01, I20261204-0044-F01, I20261020-0029, I20261204-0037, I20260909-0007, I20260925-0011"
+    "trafficInfoNameList": "I20261204-0043-F03, I20261204-0045, I20261204-0047, I20261204-0024-F01, I20261204-0038-F01, I20261204-0044-F01, I20261020-0029, I20261204-0046, I20260909-0007, I20260925-0011"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R401-101, R318-437, R293-474, R2359-125, R2558-125, R1880-101, R1881-101, R1882-101, R1883-101, R1884-101, R1875-101, R1876-101, R2378-626, R2343-125, R2343-626, R2370-125, R2371-125, R2372-125, R2373-125, R2373-127, R2373-126, R2379-626, R2380-626, R2345-127, R3886-480, R1974-466, R1199-205, R47-0, R17-0, R337-170, R336-170, R335-170, R334-170, R176-170, R2645-170, R1473-149, R1472-149, R1471-149, R1470-149, R1469-149, R1468-149, R1467-149, R1465-149, R1466-149, R1474-149, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R401-101, R293-474, R318-437, R2380-626, R2379-626, R2373-126, R2373-127, R2373-125, R2372-125, R2371-125, R2370-125, R2359-125, R2343-626, R2343-125, R2378-626, R1876-101, R1875-101, R2558-125, R1880-101, R2345-127, R1883-101, R1882-101, R1881-101, R1884-101, R3886-480, R1974-466, R1199-205, R47-0, R17-0, R337-170, R336-170, R335-170, R334-170, R176-170, R2645-170, R1472-149, R1471-149, R1470-149, R1468-149, R1469-149, R1465-149, R1466-149, R1467-149, R1474-149, R1473-149, R5591-464, R5592-464, R3901-464, R3900-464, R1807-464, R1819-464, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -219,51 +219,6 @@
     "title": "18: Verkehrsunfall"
    },
    {
-    "alertCause": "emergency medical services",
-    "alertCauseId": 14,
-    "attributes": {
-     "relatedLineTypes": {
-      "U6": "ptMetro"
-     }
-    },
-    "description": "Linie U6: Unregelmäßige Intervalle in beiden Richtungen. Grund: Rettungseinsatz.",
-    "descriptionHTML": "<p><strong>Linie U6:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Rettungseinsatz.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p><strong>Linie U6:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Rettungseinsatz.</p>",
-       "descriptionPlain": "Linie U6: Unregelmäßige Intervalle in beiden Richtungen. Grund: Rettungseinsatz.",
-       "title": "U6: Rettungseinsatz"
-      }
-     }
-    ],
-    "name": "I20261204-0037",
-    "owner": "WL",
-    "parentName": "I20261204-0037",
-    "priority": "1",
-    "reasonId": 9,
-    "reasonName": "Rettungseinsatz",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "U6"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 306,
-      "lineName": "U6",
-      "vehicleType": "ptMetro"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-04T17:36:00.000+0100",
-     "lastUpdate": "2026-12-04T17:36:00.000+0100",
-     "resume": "2026-12-04T17:35:00.000+0100",
-     "start": "2026-12-04T17:35:00.000+0100"
-    },
-    "title": "U6: Rettungseinsatz"
-   },
-   {
     "alertCause": "defective vehicle",
     "alertCauseId": 53,
     "attributes": {
@@ -310,99 +265,6 @@
      "start": "2026-12-04T17:50:00.000+0100"
     },
     "title": "O: Schadhaftes Fahrzeug"
-   },
-   {
-    "alertCause": "defective vehicle",
-    "alertCauseId": 53,
-    "attributes": {
-     "relatedLineTypes": {
-      "U1": "ptMetro"
-     }
-    },
-    "description": "Linie U1: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
-    "descriptionHTML": "<p><strong>Linie U1:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Schadhaftes Fahrzeug.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p><strong>Linie U1:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Schadhaftes Fahrzeug.</p>",
-       "descriptionPlain": "Linie U1: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
-       "title": "U1: Schadhaftes Fahrzeug"
-      }
-     }
-    ],
-    "name": "I20261204-0042",
-    "owner": "WL",
-    "parentName": "I20261204-0042",
-    "priority": "1",
-    "reasonId": 20,
-    "reasonName": "Schadhaftes Fahrzeug",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "U1"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 301,
-      "lineName": "U1",
-      "vehicleType": "ptMetro"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-04T18:44:00.000+0100",
-     "lastUpdate": "2026-12-04T18:44:00.000+0100",
-     "resume": "2026-12-04T18:43:00.000+0100",
-     "start": "2026-12-04T18:43:00.000+0100"
-    },
-    "title": "U1: Schadhaftes Fahrzeug"
-   },
-   {
-    "alertCause": "emergency medical services",
-    "alertCauseId": 14,
-    "attributes": {
-     "relatedLineTypes": {
-      "D": "ptTram"
-     }
-    },
-    "description": "Linie D: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie D: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie D: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie D: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "D: Rettungseinsatz"
-      }
-     }
-    ],
-    "name": "I20261204-0043-F02",
-    "owner": "WL",
-    "parentName": "I20261204-0043",
-    "priority": "1",
-    "reasonId": 9,
-    "reasonName": "Rettungseinsatz",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "D"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 136,
-      "lineName": "D",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "relatedStops": [
-     46
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-04T19:10:00.000+0100",
-     "lastUpdate": "2026-12-04T19:10:00.000+0100",
-     "resume": "2026-12-04T19:10:00.000+0100",
-     "start": "2026-12-04T18:58:00.000+0100"
-    },
-    "title": "D: Rettungseinsatz"
    },
    {
     "alertCause": "emergency medical services",
@@ -542,6 +404,98 @@
      "start": "2026-12-04T20:25:00.000+0100"
     },
     "title": "49: Rettungseinsatz"
+   },
+   {
+    "alertCause": "vehicle on the line",
+    "alertCauseId": 71,
+    "attributes": {
+     "relatedLineTypes": {
+      "64A": "ptBusCity"
+     }
+    },
+    "description": "Linie 64A: Fahrtbehinderung in Richtung Atzgersdorf, Ziedlergasse. Voraussichtliche Dauer: 21:15 Uhr. Grund: Falschparker im Haltestellenbereich Perfektastraße U.",
+    "descriptionHTML": "<p>Linie 64A:<br>Fahrtbehinderung in Richtung Atzgersdorf, Ziedlergasse.</p><p>Voraussichtliche Dauer: 21:15 Uhr.</p><p>Grund: Falschparker im Haltestellenbereich Perfektastraße U.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 64A:<br>Fahrtbehinderung in Richtung Atzgersdorf, Ziedlergasse.</p><p>Voraussichtliche Dauer: 21:15 Uhr.</p><p>Grund: Falschparker im Haltestellenbereich Perfektastraße U.</p>",
+       "descriptionPlain": "Linie 64A: Fahrtbehinderung in Richtung Atzgersdorf, Ziedlergasse. Voraussichtliche Dauer: 21:15 Uhr. Grund: Falschparker im Haltestellenbereich Perfektastraße U.",
+       "title": "64A: Falschparker"
+      }
+     }
+    ],
+    "name": "I20261204-0046",
+    "owner": "WL",
+    "parentName": "I20261204-0046",
+    "priority": "1",
+    "reasonId": 25,
+    "reasonName": "Falschparker",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "64A"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 464,
+      "lineName": "64A",
+      "vehicleType": "ptBusCity"
+     }
+    ],
+    "relatedStops": [
+     1863
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-04T20:47:00.000+0100",
+     "lastUpdate": "2026-12-04T20:47:00.000+0100",
+     "start": "2026-12-04T20:46:00.000+0100"
+    },
+    "title": "64A: Falschparker"
+   },
+   {
+    "alertCause": "defective vehicle",
+    "alertCauseId": 53,
+    "attributes": {
+     "relatedLineTypes": {
+      "2": "ptTram"
+     }
+    },
+    "description": "Linie 2: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
+    "descriptionHTML": "<p><strong>Linie 2:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Schadhaftes Fahrzeug.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p><strong>Linie 2:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Schadhaftes Fahrzeug.</p>",
+       "descriptionPlain": "Linie 2: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
+       "title": "2: Schadhaftes Fahrzeug"
+      }
+     }
+    ],
+    "name": "I20261204-0047",
+    "owner": "WL",
+    "parentName": "I20261204-0047",
+    "priority": "1",
+    "reasonId": 20,
+    "reasonName": "Schadhaftes Fahrzeug",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "2"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 102,
+      "lineName": "2",
+      "vehicleType": "ptTram"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-04T20:56:00.000+0100",
+     "lastUpdate": "2026-12-04T20:56:00.000+0100",
+     "resume": "2026-12-04T20:56:00.000+0100",
+     "start": "2026-12-04T20:56:00.000+0100"
+    },
+    "title": "2: Schadhaftes Fahrzeug"
    },
    {
     "alertCause": "undefined alert cause",
@@ -838,6 +792,52 @@
      "start": "2026-12-04T17:51:38.000+0100"
     },
     "title": "Schadhafter Zug\nBetrieb ab Quartier Belvedere"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nFalschparker",
+    "name": "R1807-464",
+    "owner": "WL",
+    "parentName": "R1807-464",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "64A"
+    ],
+    "relatedStops": [
+     1807
+    ],
+    "time": {
+     "end": "2026-12-04T21:50:00.000+0100",
+     "start": "2026-12-04T20:50:54.000+0100"
+    },
+    "title": "Fahrtbehinderung\nFalschparker"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nFalschparker",
+    "name": "R1819-464",
+    "owner": "WL",
+    "parentName": "R1819-464",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "64A"
+    ],
+    "relatedStops": [
+     1819
+    ],
+    "time": {
+     "end": "2026-12-04T21:50:00.000+0100",
+     "start": "2026-12-04T20:50:54.000+0100"
+    },
+    "title": "Fahrtbehinderung\nFalschparker"
    },
    {
     "alertCause": "undefined alert cause",
@@ -1532,6 +1532,52 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nFalschparker",
+    "name": "R3900-464",
+    "owner": "WL",
+    "parentName": "R3900-464",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "64A"
+    ],
+    "relatedStops": [
+     3900
+    ],
+    "time": {
+     "end": "2026-12-04T21:50:00.000+0100",
+     "start": "2026-12-04T20:50:27.000+0100"
+    },
+    "title": "Fahrtbehinderung\nFalschparker"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nFalschparker",
+    "name": "R3901-464",
+    "owner": "WL",
+    "parentName": "R3901-464",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "64A"
+    ],
+    "relatedStops": [
+     3901
+    ],
+    "time": {
+     "end": "2026-12-04T21:50:00.000+0100",
+     "start": "2026-12-04T20:50:27.000+0100"
+    },
+    "title": "Fahrtbehinderung\nFalschparker"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
     "description": "Gleisbauarbeiten\nUmleitung zum Reumannplatz >",
     "name": "R401-101",
     "owner": "WL",
@@ -1571,6 +1617,52 @@
      "start": "2026-12-04T15:57:23.000+0100"
     },
     "title": "Veranstaltung \nHaltestelle wird nicht eingehalten\n\n"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nFalschparker",
+    "name": "R5591-464",
+    "owner": "WL",
+    "parentName": "R5591-464",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "64A"
+    ],
+    "relatedStops": [
+     5591
+    ],
+    "time": {
+     "end": "2026-12-04T21:50:00.000+0100",
+     "start": "2026-12-04T20:50:24.000+0100"
+    },
+    "title": "Fahrtbehinderung\nFalschparker"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nFalschparker",
+    "name": "R5592-464",
+    "owner": "WL",
+    "parentName": "R5592-464",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "64A"
+    ],
+    "relatedStops": [
+     5592
+    ],
+    "time": {
+     "end": "2026-12-04T21:50:00.000+0100",
+     "start": "2026-12-04T20:50:24.000+0100"
+    },
+    "title": "Fahrtbehinderung\nFalschparker"
    },
    {
     "alertCause": "undefined alert cause",
