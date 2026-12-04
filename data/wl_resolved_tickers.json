@@ -1,55 +1,71 @@
 {
  "version": 1,
  "description": "Display-board tickers (stoerungkurz) of Wiener-Linien incidents WL marked resolved. src/providers/wl_resolved.py drops them while WL still sends them; key = name|start|title. owners: name|start of each ticker -> the incident its start dates, the ticker's title then and, for a ticker rewritten for a newer incident, that incident's begin (rewritten_starts).",
- "tickers": [],
- "owners": {
-  "R1475-109|2026-12-04T12:45:06.000+0100": {
-   "incident": "I20261204-0018",
-   "title": "Fahrtbehinderung\nFalschparker"
+ "tickers": [
+  {
+   "key": "R1602-110|2026-12-04T13:59:13.000+0100|Fahrtbehinderung\nwegen Störung an einem Bahnübergang",
+   "name": "R1602-110",
+   "title": "Fahrtbehinderung\nwegen Störung an einem Bahnübergang",
+   "end": "2026-12-04T14:58:00.000+0100",
+   "incident": "I20261204-0021"
   },
-  "R1476-109|2026-12-04T12:45:06.000+0100": {
-   "incident": "I20261204-0018",
-   "title": "Fahrtbehinderung\nFalschparker"
+  {
+   "key": "R1603-110|2026-12-04T13:59:13.000+0100|Fahrtbehinderung\nwegen Störung an einem Bahnübergang",
+   "name": "R1603-110",
+   "title": "Fahrtbehinderung\nwegen Störung an einem Bahnübergang",
+   "end": "2026-12-04T14:58:00.000+0100",
+   "incident": "I20261204-0021"
+  },
+  {
+   "key": "R1604-110|2026-12-04T13:59:13.000+0100|Fahrtbehinderung\nwegen Störung an einem Bahnübergang",
+   "name": "R1604-110",
+   "title": "Fahrtbehinderung\nwegen Störung an einem Bahnübergang",
+   "end": "2026-12-04T14:58:00.000+0100",
+   "incident": "I20261204-0021"
+  },
+  {
+   "key": "R1605-110|2026-12-04T13:59:13.000+0100|Fahrtbehinderung\nwegen Störung an einem Bahnübergang",
+   "name": "R1605-110",
+   "title": "Fahrtbehinderung\nwegen Störung an einem Bahnübergang",
+   "end": "2026-12-04T14:58:00.000+0100",
+   "incident": "I20261204-0021"
+  },
+  {
+   "key": "R574-110|2026-12-04T13:59:12.000+0100|Fahrtbehinderung\nwegen Störung an einem Bahnübergang",
+   "name": "R574-110",
+   "title": "Fahrtbehinderung\nwegen Störung an einem Bahnübergang",
+   "end": "2026-12-04T14:58:00.000+0100",
+   "incident": "I20261204-0021"
+  }
+ ],
+ "owners": {
+  "R1602-110|2026-12-04T13:59:13.000+0100": {
+   "incident": "I20261204-0021",
+   "title": "Fahrtbehinderung\nwegen Störung an einem Bahnübergang"
+  },
+  "R1603-110|2026-12-04T13:59:13.000+0100": {
+   "incident": "I20261204-0021",
+   "title": "Fahrtbehinderung\nwegen Störung an einem Bahnübergang"
+  },
+  "R1604-110|2026-12-04T13:59:13.000+0100": {
+   "incident": "I20261204-0021",
+   "title": "Fahrtbehinderung\nwegen Störung an einem Bahnübergang"
+  },
+  "R1605-110|2026-12-04T13:59:13.000+0100": {
+   "incident": "I20261204-0021",
+   "title": "Fahrtbehinderung\nwegen Störung an einem Bahnübergang"
   },
   "R1797-407|2026-12-04T13:20:09.000+0100": {
    "incident": "I20261204-0020",
    "title": "Fahrtbehinderung\nFalschparker"
   },
-  "R223-109|2026-12-04T12:39:06.000+0100": {
-   "incident": "I20261204-0018",
-   "title": "Fahrtbehinderung\nBetriebsstörung"
-  },
   "R2569-407|2026-12-04T13:20:09.000+0100": {
    "incident": "I20261204-0020",
    "title": "Fahrtbehinderung\nFalschparker"
   },
-  "R526-109|2026-12-04T12:39:05.000+0100": {
-   "incident": "I20261204-0018",
-   "title": "Fahrtbehinderung\nBetriebsstörung"
-  },
-  "R528-109|2026-12-04T12:39:05.000+0100": {
-   "incident": "I20261204-0018",
-   "title": "Fahrtbehinderung\nBetriebsstörung"
-  },
-  "R530-109|2026-12-04T12:39:05.000+0100": {
-   "incident": "I20261204-0018",
-   "title": "Fahrtbehinderung\nBetriebsstörung"
-  },
-  "R531-109|2026-12-04T12:39:05.000+0100": {
-   "incident": "I20261204-0018",
-   "title": "Fahrtbehinderung\nBetriebsstörung"
-  },
-  "R532-109|2026-12-04T12:44:05.000+0100": {
-   "incident": "I20261204-0018",
-   "title": "Fahrtbehinderung\nFalschparker"
-  },
-  "R533-109|2026-12-04T12:44:05.000+0100": {
-   "incident": "I20261204-0018",
-   "title": "Fahrtbehinderung\nFalschparker"
-  },
-  "R556-109|2026-12-04T12:39:04.000+0100": {
-   "incident": "I20261204-0018",
-   "title": "Fahrtbehinderung\nBetriebsstörung"
+  "R574-110|2026-12-04T13:59:12.000+0100": {
+   "incident": "I20261204-0021",
+   "title": "Fahrtbehinderung\nwegen Störung an einem Bahnübergang"
   },
   "R720-407|2026-12-04T13:20:09.000+0100": {
    "incident": "I20261204-0020",
