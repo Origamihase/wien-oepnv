@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261204-0043-F03, I20261204-0045, I20261204-0047, I20261204-0024-F01, I20261204-0038-F01, I20261204-0044-F01, I20261020-0029, I20261204-0046, I20260909-0007, I20260925-0011"
+    "trafficInfoNameList": "I20261204-0043-F03, I20261204-0047, I20261204-0024-F01, I20261204-0045, I20261204-0038-F01, I20261204-0044-F01, I20261204-0046-F01, I20261020-0029, I20260909-0007, I20260925-0011"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R401-101, R293-474, R318-437, R2380-626, R2379-626, R2373-126, R2373-127, R2373-125, R2372-125, R2371-125, R2370-125, R2359-125, R2343-626, R2343-125, R2378-626, R1876-101, R1875-101, R2558-125, R1880-101, R2345-127, R1883-101, R1882-101, R1881-101, R1884-101, R3886-480, R1974-466, R1199-205, R47-0, R17-0, R337-170, R336-170, R335-170, R334-170, R176-170, R2645-170, R1472-149, R1471-149, R1470-149, R1468-149, R1469-149, R1465-149, R1466-149, R1467-149, R1474-149, R1473-149, R5591-464, R5592-464, R3901-464, R3900-464, R1807-464, R1819-464, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R401-101, R318-437, R293-474, R2359-125, R1882-101, R1883-101, R1884-101, R1875-101, R1876-101, R2378-626, R2343-125, R2343-626, R2370-125, R2371-125, R2372-125, R2373-125, R2373-127, R2373-126, R2379-626, R2380-626, R2345-127, R2558-125, R1880-101, R1881-101, R3886-480, R1974-466, R1199-205, R17-0, R47-0, R336-170, R337-170, R335-170, R334-170, R2645-170, R176-170, R5591-464, R5592-464, R3901-464, R3900-464, R1819-464, R1807-464, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -399,7 +399,8 @@
     "status": "active",
     "time": {
      "created": "2026-12-04T20:26:00.000+0100",
-     "lastUpdate": "2026-12-04T20:26:00.000+0100",
+     "end": "2026-12-04T21:38:00.000+0100",
+     "lastUpdate": "2026-12-04T21:03:00.000+0100",
      "resume": "2026-12-04T20:25:00.000+0100",
      "start": "2026-12-04T20:25:00.000+0100"
     },
@@ -413,18 +414,18 @@
       "64A": "ptBusCity"
      }
     },
-    "description": "Linie 64A: Fahrtbehinderung in Richtung Atzgersdorf, Ziedlergasse. Voraussichtliche Dauer: 21:15 Uhr. Grund: Falschparker im Haltestellenbereich Perfektastraße U.",
-    "descriptionHTML": "<p>Linie 64A:<br>Fahrtbehinderung in Richtung Atzgersdorf, Ziedlergasse.</p><p>Voraussichtliche Dauer: 21:15 Uhr.</p><p>Grund: Falschparker im Haltestellenbereich Perfektastraße U.</p>",
+    "description": "Linie 64A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 64A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p>Linie 64A:<br>Fahrtbehinderung in Richtung Atzgersdorf, Ziedlergasse.</p><p>Voraussichtliche Dauer: 21:15 Uhr.</p><p>Grund: Falschparker im Haltestellenbereich Perfektastraße U.</p>",
-       "descriptionPlain": "Linie 64A: Fahrtbehinderung in Richtung Atzgersdorf, Ziedlergasse. Voraussichtliche Dauer: 21:15 Uhr. Grund: Falschparker im Haltestellenbereich Perfektastraße U.",
+       "descriptionHtml": "<p>Linie 64A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 64A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
        "title": "64A: Falschparker"
       }
      }
     ],
-    "name": "I20261204-0046",
+    "name": "I20261204-0046-F01",
     "owner": "WL",
     "parentName": "I20261204-0046",
     "priority": "1",
@@ -446,8 +447,9 @@
     ],
     "status": "active",
     "time": {
-     "created": "2026-12-04T20:47:00.000+0100",
-     "lastUpdate": "2026-12-04T20:47:00.000+0100",
+     "created": "2026-12-04T21:05:00.000+0100",
+     "lastUpdate": "2026-12-04T21:05:00.000+0100",
+     "resume": "2026-12-04T21:05:00.000+0100",
      "start": "2026-12-04T20:46:00.000+0100"
     },
     "title": "64A: Falschparker"
@@ -519,236 +521,6 @@
      "start": "2026-12-04T04:45:18.000+0100"
     },
     "title": "Bauarbeiten\nBusse halten Pappenheimgasse 24-28"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nwegen Polizeieinsatz",
-    "name": "R1465-149",
-    "owner": "WL",
-    "parentName": "R1465-149",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "49"
-    ],
-    "relatedStops": [
-     1465
-    ],
-    "time": {
-     "end": "2026-12-04T21:25:00.000+0100",
-     "start": "2026-12-04T20:25:23.000+0100"
-    },
-    "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nwegen Polizeieinsatz",
-    "name": "R1466-149",
-    "owner": "WL",
-    "parentName": "R1466-149",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "49"
-    ],
-    "relatedStops": [
-     1466
-    ],
-    "time": {
-     "end": "2026-12-04T21:25:00.000+0100",
-     "start": "2026-12-04T20:25:23.000+0100"
-    },
-    "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nwegen Polizeieinsatz",
-    "name": "R1467-149",
-    "owner": "WL",
-    "parentName": "R1467-149",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "49"
-    ],
-    "relatedStops": [
-     1467
-    ],
-    "time": {
-     "end": "2026-12-04T21:25:00.000+0100",
-     "start": "2026-12-04T20:25:23.000+0100"
-    },
-    "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nwegen Polizeieinsatz",
-    "name": "R1468-149",
-    "owner": "WL",
-    "parentName": "R1468-149",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "49"
-    ],
-    "relatedStops": [
-     1468
-    ],
-    "time": {
-     "end": "2026-12-04T21:25:00.000+0100",
-     "start": "2026-12-04T20:25:23.000+0100"
-    },
-    "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nwegen Polizeieinsatz",
-    "name": "R1469-149",
-    "owner": "WL",
-    "parentName": "R1469-149",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "49"
-    ],
-    "relatedStops": [
-     1469
-    ],
-    "time": {
-     "end": "2026-12-04T21:25:00.000+0100",
-     "start": "2026-12-04T20:25:23.000+0100"
-    },
-    "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nwegen Polizeieinsatz",
-    "name": "R1470-149",
-    "owner": "WL",
-    "parentName": "R1470-149",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "49"
-    ],
-    "relatedStops": [
-     1470
-    ],
-    "time": {
-     "end": "2026-12-04T21:25:00.000+0100",
-     "start": "2026-12-04T20:25:23.000+0100"
-    },
-    "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nwegen Polizeieinsatz",
-    "name": "R1471-149",
-    "owner": "WL",
-    "parentName": "R1471-149",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "49"
-    ],
-    "relatedStops": [
-     1471
-    ],
-    "time": {
-     "end": "2026-12-04T21:25:00.000+0100",
-     "start": "2026-12-04T20:25:23.000+0100"
-    },
-    "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nwegen Polizeieinsatz",
-    "name": "R1472-149",
-    "owner": "WL",
-    "parentName": "R1472-149",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "49"
-    ],
-    "relatedStops": [
-     1472
-    ],
-    "time": {
-     "end": "2026-12-04T21:25:00.000+0100",
-     "start": "2026-12-04T20:25:23.000+0100"
-    },
-    "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nwegen Polizeieinsatz",
-    "name": "R1473-149",
-    "owner": "WL",
-    "parentName": "R1473-149",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "49"
-    ],
-    "relatedStops": [
-     1473
-    ],
-    "time": {
-     "end": "2026-12-04T21:25:00.000+0100",
-     "start": "2026-12-04T20:25:23.000+0100"
-    },
-    "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nwegen Polizeieinsatz",
-    "name": "R1474-149",
-    "owner": "WL",
-    "parentName": "R1474-149",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "49"
-    ],
-    "relatedStops": [
-     1474
-    ],
-    "time": {
-     "end": "2026-12-04T21:25:00.000+0100",
-     "start": "2026-12-04T20:25:23.000+0100"
-    },
-    "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
    },
    {
     "alertCause": "undefined alert cause",
