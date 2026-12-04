@@ -494,18 +494,18 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
-    "title": "12A: Schadhafter PKW",
-    "description": "Linie 12A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "title": "10A: Rettungseinsatz",
+    "description": "Linie 10A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Rettungseinsatz.",
     "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "7df6c8d7e36678714ef6edb8540c2025e02d0833ece6574270bbd694dac133eb",
-    "pubDate": "2026-12-04T06:44:00+01:00",
-    "starts_at": "2026-12-04T06:44:00+01:00",
+    "guid": "219e547df2be869f9c5e196043c5ef1b5d356073d50ea5347540dd618f54101f",
+    "pubDate": "2026-12-04T08:25:00+01:00",
+    "starts_at": "2026-12-04T08:25:00+01:00",
     "ends_at": null,
-    "_identity": "wl|störung|L=12A|D=2026-12-04|TK=12a schadhafter pkw",
+    "_identity": "wl|störung|L=10A|D=2026-12-04|TK=rettungseinsatz",
     "_wl_ids": [
-      "I20261204-0004"
+      "I20261204-0008"
     ],
-    "_incident_start": "2026-12-04T06:44:00+01:00"
+    "_incident_start": "2026-12-04T08:25:00+01:00"
   },
   {
     "source": "Wiener Linien",
@@ -830,6 +830,22 @@
       "I20261204-0006"
     ],
     "_incident_start": "2026-12-04T07:52:00+01:00"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
+    "title": "O: Verkehrsunfall",
+    "description": "Linie O: Fahrtbehinderung in Richtung Bruno-Marek-Allee. Voraussichtliche Dauer: 09:00 Uhr. Grund: Verkehrsunfall im Bereich Invalidenstraße.",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "ee9d3f3d2f7894fa11d971e1ac5f847be3f219359a43a6a87138d443f4bb3996",
+    "pubDate": "2026-12-04T08:29:00+01:00",
+    "starts_at": "2026-12-04T08:29:00+01:00",
+    "ends_at": null,
+    "_identity": "wl|störung|L=O|D=2026-12-04|TK=o verkehrsunfall",
+    "_wl_ids": [
+      "I20261204-0009"
+    ],
+    "_incident_start": "2026-12-04T08:29:00+01:00"
   },
   {
     "source": "Wiener Linien",

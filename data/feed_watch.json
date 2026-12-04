@@ -1,13 +1,21 @@
 {
  "version": 1,
  "description": "Feed-Wächter (scripts/feed_watch.py): the rules the last Update run broke, with the state the next run needs. A finding is a note; the feed is never changed. See docs/reference/feed_watch.md.",
- "updated": "2026-12-04T07:01:01.462214+00:00",
- "built": "2026-12-04T08:00:51+01:00",
+ "updated": "2026-12-04T07:30:48.608177+00:00",
+ "built": "2026-12-04T08:30:33+01:00",
  "findings": [],
  "rules": {},
  "previous_feed": {
-  "built": "2026-12-04T08:00:51+01:00",
+  "built": "2026-12-04T08:30:33+01:00",
   "items": [
+   {
+    "title": "O: Verkehrsunfall",
+    "time_line": "Seit 08:29"
+   },
+   {
+    "title": "10A: Rettungseinsatz",
+    "time_line": "Seit 08:25"
+   },
    {
     "title": "92A: Betriebsstörung",
     "time_line": "Seit 07:52"
@@ -19,10 +27,6 @@
    {
     "title": "4A: Verkehrsunfall",
     "time_line": "Seit 07:42"
-   },
-   {
-    "title": "12A: Schadhafter PKW",
-    "time_line": "Seit 06:44"
    },
    {
     "title": "5B: Busse halten Pappenheimgasse 24-28",
@@ -43,35 +47,11 @@
    {
     "title": "48A: Klinik Penzing",
     "time_line": "Bis 17.12."
-   },
-   {
-    "title": "52A/43B/52B: Ulmenstraße",
-    "time_line": "Seit 23.11."
    }
   ]
  },
  "seit_zu_frueh": [],
  "samples": [
-  {
-   "t": "2026-11-27T07:01:07.932121+00:00",
-   "raw": {
-    "wl-stoerungen": 77,
-    "wl-hinweise": 72,
-    "oebb": 181,
-    "baustellen-linien": 47,
-    "baustellen-punkte": 13
-   },
-   "discarded": {
-    "wl": 11,
-    "oebb": 154,
-    "baustellen": 57
-   },
-   "cache": {
-    "baustellen": 1,
-    "oebb": 13,
-    "wl": 91
-   }
-  },
   {
    "t": "2026-11-27T07:30:57.974533+00:00",
    "raw": {
@@ -6871,17 +6851,37 @@
     "oebb": 7,
     "wl": 69
    }
+  },
+  {
+   "t": "2026-12-04T07:30:48.608177+00:00",
+   "raw": {
+    "wl-stoerungen": 51,
+    "wl-hinweise": 56,
+    "oebb": 114,
+    "baustellen-linien": 42,
+    "baustellen-punkte": 10
+   },
+   "discarded": {
+    "wl": 11,
+    "oebb": 101,
+    "baustellen": 48
+   },
+   "cache": {
+    "baustellen": 2,
+    "oebb": 7,
+    "wl": 70
+   }
   }
  ],
  "fetch": {
   "wl": {
-   "last_ok": "2026-12-04T07:01:01.462214+00:00"
+   "last_ok": "2026-12-04T07:30:48.608177+00:00"
   },
   "oebb": {
-   "last_ok": "2026-12-04T07:01:01.462214+00:00"
+   "last_ok": "2026-12-04T07:30:48.608177+00:00"
   },
   "baustellen": {
-   "last_ok": "2026-12-04T07:01:01.462214+00:00"
+   "last_ok": "2026-12-04T07:30:48.608177+00:00"
   }
  }
 }

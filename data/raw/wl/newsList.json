@@ -13,7 +13,7 @@
     "name": "aufzugsservice",
     "refPoiCategoryGroupId": -1,
     "title": "Aufzugsservice",
-    "trafficInfoNameList": "ftazW_84, ftazW_45"
+    "trafficInfoNameList": "ftazW_83, ftazW_84, ftazW_45"
    }
   ],
   "poiCategoryGroups": [
@@ -2573,6 +2573,47 @@
      "start": "2026-12-07T01:15:00.000+0100"
     },
     "title": "Kardinal-Nagl-Platz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "attributes": {
+     "ausBis": "07.12.2026 00:45",
+     "ausVon": "06.12.2026 20:45",
+     "location": "U3 Mittelbahnsteig - Zwischengeschoss Aufgang Ring",
+     "rbls": [
+      4909,
+      4908
+     ],
+     "reason": "",
+     "relatedLines": [
+      "U2",
+      "U3"
+     ],
+     "station": "Volkstheater",
+     "status": "geplante Wartung",
+     "towards": "U3 beide Richtungen"
+    },
+    "description": "U3 Mittelbahnsteig - Zwischengeschoss Aufgang Ring",
+    "elevatorId": "VT 04",
+    "name": "ftazW_83",
+    "parentName": "ftazW_83",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refPoiCategoryId": -1,
+    "relatedLines": [
+     "U2",
+     "U3"
+    ],
+    "relatedStops": [
+     4909,
+     4908
+    ],
+    "time": {
+     "end": "2026-12-07T00:45:00.000+0100",
+     "start": "2026-12-06T20:45:00.000+0100"
+    },
+    "title": "Volkstheater"
    },
    {
     "alertCause": "undefined alert cause",
