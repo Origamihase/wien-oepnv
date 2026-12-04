@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261204-0002, I20261020-0029, I20260909-0007, I20260925-0011"
+    "trafficInfoNameList": "I20261204-0003-F01, I20261204-0003, I20261204-0002, I20261020-0029, I20260909-0007, I20260925-0011"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R401-101, R318-437, R293-474, R1880-101, R1881-101, R1882-101, R1883-101, R1884-101, R1875-101, R1876-101, R2378-626, R2343-125, R2343-626, R2359-125, R2370-125, R2371-125, R2372-125, R2373-125, R2373-127, R2373-126, R2380-626, R2379-626, R2345-127, R2558-125, R3886-480, R1974-466, R1199-205, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R401-101, R318-437, R293-474, R2558-125, R1880-101, R1881-101, R1882-101, R1883-101, R1884-101, R1875-101, R1876-101, R2378-626, R2343-125, R2343-626, R2359-125, R2370-125, R2371-125, R2372-125, R2373-125, R2373-127, R2379-626, R2373-126, R2345-127, R2380-626, R3886-480, R1974-466, R1199-205, R500-409, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -214,6 +214,99 @@
      "start": "2026-12-04T05:25:00.000+0100"
     },
     "title": "U2: Verspätungen"
+   },
+   {
+    "alertCause": "police activity",
+    "alertCauseId": 3,
+    "attributes": {
+     "relatedLineTypes": {
+      "9A": "ptBusCity"
+     }
+    },
+    "description": "Die Linie 9A wird in Richtung Meidling Hauptstraße U zwischen Bhf. Meidling S U, Eichenstraße und Ratschkygasse über Ruckergasse umgeleitet. Voraussichtliche Dauer: 06:30 Uhr. Grund: Polizeieinsatz im Bereich Tanbruckgasse.",
+    "descriptionHTML": "<p>Die Linie 9A wird in Richtung Meidling Hauptstraße U zwischen Bhf. Meidling S U, Eichenstraße und Ratschkygasse über Ruckergasse umgeleitet.</p><p>Voraussichtliche Dauer: 06:30 Uhr.</p><p>Grund: Polizeieinsatz im Bereich Tanbruckgasse.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Die Linie 9A wird in Richtung Meidling Hauptstraße U zwischen Bhf. Meidling S U, Eichenstraße und Ratschkygasse über Ruckergasse umgeleitet.</p><p>Voraussichtliche Dauer: 06:30 Uhr.</p><p>Grund: Polizeieinsatz im Bereich Tanbruckgasse.</p>",
+       "descriptionPlain": "Die Linie 9A wird in Richtung Meidling Hauptstraße U zwischen Bhf. Meidling S U, Eichenstraße und Ratschkygasse über Ruckergasse umgeleitet. Voraussichtliche Dauer: 06:30 Uhr. Grund: Polizeieinsatz im Bereich Tanbruckgasse.",
+       "title": "9A: Polizeieinsatz"
+      }
+     }
+    ],
+    "location": "Tanbruckgasse",
+    "name": "I20261204-0003",
+    "owner": "WL",
+    "parentName": "I20261204-0003",
+    "priority": "1",
+    "reasonId": 47,
+    "reasonName": "Polizeieinsatz",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "9A"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 409,
+      "lineName": "9A",
+      "vehicleType": "ptBusCity"
+     }
+    ],
+    "status": "resolved",
+    "time": {
+     "created": "2026-12-04T05:54:00.000+0100",
+     "end": "2026-12-04T05:58:00.000+0100",
+     "lastUpdate": "2026-12-04T05:58:00.000+0100",
+     "resume": "2026-12-04T05:58:00.000+0100",
+     "start": "2026-12-04T05:48:00.000+0100"
+    },
+    "title": "9A: Polizeieinsatz"
+   },
+   {
+    "alertCause": "police activity",
+    "alertCauseId": 3,
+    "attributes": {
+     "relatedLineTypes": {
+      "9A": "ptBusCity"
+     }
+    },
+    "description": "Linie 9A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 9A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 9A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 9A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "9A: Polizeieinsatz"
+      }
+     }
+    ],
+    "location": "Tanbruckgasse",
+    "name": "I20261204-0003-F01",
+    "owner": "WL",
+    "parentName": "I20261204-0003",
+    "priority": "1",
+    "reasonId": 47,
+    "reasonName": "Polizeieinsatz",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "9A"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 409,
+      "lineName": "9A",
+      "vehicleType": "ptBusCity"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-04T05:58:00.000+0100",
+     "lastUpdate": "2026-12-04T05:58:00.000+0100",
+     "resume": "2026-12-04T05:58:00.000+0100",
+     "start": "2026-12-04T05:48:00.000+0100"
+    },
+    "title": "9A: Polizeieinsatz"
    },
    {
     "alertCause": "undefined alert cause",
@@ -835,6 +928,29 @@
      "start": "2026-12-03T00:00:20.000+0100"
     },
     "title": "Gleisbauarbeiten\nUmleitung zum Reumannplatz >"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Polizeieinsatz\nUmleitung bis Ratschkygasse über Ruckerg.",
+    "name": "R500-409",
+    "owner": "WL",
+    "parentName": "R500-409",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "9A"
+    ],
+    "relatedStops": [
+     500
+    ],
+    "time": {
+     "end": "2026-12-04T06:53:00.000+0100",
+     "start": "2026-12-04T05:54:24.000+0100"
+    },
+    "title": "Polizeieinsatz\nUmleitung bis Ratschkygasse über Ruckerg."
    },
    {
     "alertCause": "undefined alert cause",
