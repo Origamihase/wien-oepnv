@@ -8,8 +8,21 @@
     <atom:link rel="self" type="application/rss+xml" href="https://origamihase.github.io/wien-oepnv/feed.xml" />
     <language>de</language>
     <copyright>Inoffizielles Projekt ohne Verbindung zu Wiener Linien, ÖBB, Stadt Wien und VOR/VAO; maßgeblich sind die verlinkten Originalmeldungen. Code: MIT-Lizenz. Die Meldungstexte bleiben bei ihren Quellen und sind für den Feed gekürzt und bearbeitet: Wiener Linien und Stadt Wien – data.wien.gv.at (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/), ÖBB (© ÖBB, keine offene Lizenz). GeoRSS-Koordinaten: Datenquelle: ÖBB-Infrastruktur AG (https://infrastruktur.oebb.at/de/; GeoNetz, CC BY 3.0 AT, https://creativecommons.org/licenses/by/3.0/at/deed.de), Wiener Linien (OGD-Haltestellen) und Stadt Wien – data.wien.gv.at (CC BY 4.0). Stammstrecken-Daten: Grundlage ist der VAO-„Start“-Zugang der Verkehrsauskunft Österreich VAO GmbH. Details: https://github.com/Origamihase/wien-oepnv/blob/main/NOTICE.md</copyright>
-    <lastBuildDate>Fri, 04 Dec 2026 12:00:37 +0100</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 12:30:48 +0100</lastBuildDate>
     <ttl>15</ttl>
+    <item>
+      <title><![CDATA[52/60: Polizeieinsatz, Rettungseinsatz]]></title>
+      <link>https://www.wienerlinien.at/betriebsinfo</link>
+      <guid isPermaLink="false">e434fd6d0742cbac394675e6b2cc5f55ef6198710b99799268ba19266e8f7734</guid>
+      <pubDate>Fri, 04 Dec 2026 12:27:34 +0100</pubDate>
+      <source url="https://www.wienerlinien.at/betriebsinfo">Wiener Linien</source>
+      <enclosure url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" length="281823" type="image/jpeg" />
+      <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
+      <ext:first_seen>Fri, 04 Dec 2026 12:27:34 +0100</ext:first_seen>
+      <ext:starts_at>Fri, 04 Dec 2026 12:28:04 +0100</ext:starts_at>
+      <description>Polizeieinsatz: Betrieb ab Winckelmannstraße. Rettungseinsatz: Betrieb nur zwischen Baumgarten und Anschützgasse. [Seit 12:27]</description>
+      <content:encoded><![CDATA[Polizeieinsatz: Betrieb ab Winckelmannstraße. Rettungseinsatz: Betrieb nur zwischen Baumgarten und Anschützgasse.<br/>[Seit 12:27]]]></content:encoded>
+    </item>
     <item>
       <title><![CDATA[5: Falschparker]]></title>
       <link>https://www.wienerlinien.at/betriebsinfo</link>
@@ -22,20 +35,6 @@
       <ext:starts_at>Fri, 04 Dec 2026 09:59:00 +0100</ext:starts_at>
       <description>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen. [Seit 09:59]</description>
       <content:encoded><![CDATA[Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.<br/>[Seit 09:59]]]></content:encoded>
-    </item>
-    <item>
-      <title><![CDATA[6: Polizeieinsatz]]></title>
-      <link>https://www.wienerlinien.at/betriebsinfo</link>
-      <guid isPermaLink="false">eddff31c5e34cf838483d912c1f74034cc5d725285c266c86546ff511743c52d</guid>
-      <pubDate>Fri, 04 Dec 2026 09:38:00 +0100</pubDate>
-      <source url="https://www.wienerlinien.at/betriebsinfo">Wiener Linien</source>
-      <enclosure url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" length="281823" type="image/jpeg" />
-      <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
-      <ext:first_seen>Fri, 04 Dec 2026 09:38:00 +0100</ext:first_seen>
-      <ext:starts_at>Fri, 04 Dec 2026 09:38:00 +0100</ext:starts_at>
-      <ext:ends_at>Fri, 04 Dec 2026 12:30:00 +0100</ext:ends_at>
-      <description>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen. [Seit 09:38]</description>
-      <content:encoded><![CDATA[Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.<br/>[Seit 09:38]]]></content:encoded>
     </item>
     <item>
       <title><![CDATA[5B: Busse halten Pappenheimgasse 24-28]]></title>

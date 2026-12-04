@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261204-0013-F02, I20261204-0014-F01, I20261020-0029, I20260909-0007, I20260925-0011"
+    "trafficInfoNameList": "I20261204-0014-F01, I20261020-0029, I20261204-0017, I20260909-0007, I20260925-0011"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R401-101, R318-437, R293-474, R1880-101, R1881-101, R1882-101, R1883-101, R1884-101, R1875-101, R1876-101, R2378-626, R2343-125, R2343-626, R2359-125, R2370-125, R2371-125, R2372-125, R2373-125, R2373-127, R2373-126, R2380-626, R2379-626, R2345-127, R2558-125, R3886-480, R1974-466, R1199-205, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R401-101, R293-474, R318-437, R2343-125, R2558-125, R1880-101, R1881-101, R1882-101, R1883-101, R1884-101, R1875-101, R1876-101, R2378-626, R2343-626, R2359-125, R2370-125, R2371-125, R2372-125, R2373-125, R2373-127, R2373-126, R2379-626, R2380-626, R2345-127, R3886-480, R1974-466, R1199-205, R36-0, R1548-0, R1532-0, R1561-152, R1562-152, R1559-152, R1560-152, R36-152, R1534-152, R1533-152, R1532-152, R1535-152, R1548-152, R1562-160, R1559-160, R1560-160, R1561-160, R1548-160, R1535-160, R1534-160, R1531-160, R1532-160, R1533-160, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -171,52 +171,6 @@
     "title": "1: Gleisbauarbeiten"
    },
    {
-    "alertCause": "police activity",
-    "alertCauseId": 3,
-    "attributes": {
-     "relatedLineTypes": {
-      "6": "ptTram"
-     }
-    },
-    "description": "Linie 6: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 6: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 6: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 6: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "6: Polizeieinsatz"
-      }
-     }
-    ],
-    "location": "Quellenstraße / Leibnizgasse",
-    "name": "I20261204-0013-F02",
-    "owner": "WL",
-    "parentName": "I20261204-0013",
-    "priority": "1",
-    "reasonId": 47,
-    "reasonName": "Polizeieinsatz",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "6"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 106,
-      "lineName": "6",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-04T10:25:00.000+0100",
-     "end": "2026-12-04T12:30:00.000+0100",
-     "lastUpdate": "2026-12-04T11:24:00.000+0100",
-     "start": "2026-12-04T09:38:00.000+0100"
-    },
-    "title": "6: Polizeieinsatz"
-   },
-   {
     "alertCause": "vehicle on the line",
     "alertCauseId": 71,
     "attributes": {
@@ -263,6 +217,60 @@
     "title": "5: Falschparker"
    },
    {
+    "alertCause": "emergency medical services",
+    "alertCauseId": 14,
+    "attributes": {
+     "relatedLineTypes": {
+      "52": "ptTram",
+      "60": "ptTram"
+     }
+    },
+    "description": "Linie 52: Betrieb nur zwischen Baumgarten und Anschützgasse. Linie 60: Betrieb nur zwischen Rodaun und Anschützgasse. Ersatz: Linien 57A, U6. Voraussichtliche Dauer: 12:50 Uhr. Grund: Rettungseinsatz im Haltestellenbereich Westbahnhof S U, Gerstnerstraße.",
+    "descriptionHTML": "<p>Linie 52:<br>Betrieb nur zwischen Baumgarten und Anschützgasse.<br>Linie 60:<br>Betrieb nur zwischen Rodaun und Anschützgasse.</p><p>Ersatz: Linien 57A, U6.</p><p>Voraussichtliche Dauer: 12:50 Uhr.</p><p>Grund: Rettungseinsatz im Haltestellenbereich Westbahnhof S U, Gerstnerstraße.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 52:<br>Betrieb nur zwischen Baumgarten und Anschützgasse.<br>Linie 60:<br>Betrieb nur zwischen Rodaun und Anschützgasse.</p><p>Ersatz: Linien 57A, U6.</p><p>Voraussichtliche Dauer: 12:50 Uhr.</p><p>Grund: Rettungseinsatz im Haltestellenbereich Westbahnhof S U, Gerstnerstraße.</p>",
+       "descriptionPlain": "Linie 52: Betrieb nur zwischen Baumgarten und Anschützgasse. Linie 60: Betrieb nur zwischen Rodaun und Anschützgasse. Ersatz: Linien 57A, U6. Voraussichtliche Dauer: 12:50 Uhr. Grund: Rettungseinsatz im Haltestellenbereich Westbahnhof S U, Gerstnerstraße.",
+       "title": "52, 60: Rettungseinsatz"
+      }
+     }
+    ],
+    "name": "I20261204-0017",
+    "owner": "WL",
+    "parentName": "I20261204-0017",
+    "priority": "1",
+    "reasonId": 9,
+    "reasonName": "Rettungseinsatz",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "52",
+     "60"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 152,
+      "lineName": "52",
+      "vehicleType": "ptTram"
+     },
+     {
+      "lineId": 160,
+      "lineName": "60",
+      "vehicleType": "ptTram"
+     }
+    ],
+    "relatedStops": [
+     1548
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-04T12:25:00.000+0100",
+     "lastUpdate": "2026-12-04T12:28:00.000+0100",
+     "start": "2026-12-04T12:23:00.000+0100"
+    },
+    "title": "52, 60: Rettungseinsatz"
+   },
+   {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
     "description": "Bauarbeiten\nBusse halten Pappenheimgasse 24-28",
@@ -284,6 +292,483 @@
      "start": "2026-12-04T04:45:18.000+0100"
     },
     "title": "Bauarbeiten\nBusse halten Pappenheimgasse 24-28"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Polizeieinsatz\nBetrieb ab Winckelmannstraße",
+    "name": "R1531-160",
+    "owner": "WL",
+    "parentName": "R1531-160",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "60"
+    ],
+    "relatedStops": [
+     1531
+    ],
+    "time": {
+     "end": "2026-12-04T13:28:00.000+0100",
+     "start": "2026-12-04T12:29:04.000+0100"
+    },
+    "title": "Polizeieinsatz\nBetrieb ab Winckelmannstraße"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Polizeieinsatz\n\n",
+    "name": "R1532-0",
+    "owner": "WL",
+    "parentName": "R1532-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     1532
+    ],
+    "time": {
+     "end": "2026-12-04T13:26:00.000+0100",
+     "start": "2026-12-04T12:27:04.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Polizeieinsatz\n\n"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Polizeieinsatz\nBetrieb ab Winckelmannstraße",
+    "name": "R1532-152",
+    "owner": "WL",
+    "parentName": "R1532-152",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "52"
+    ],
+    "relatedStops": [
+     1532
+    ],
+    "time": {
+     "end": "2026-12-04T13:27:00.000+0100",
+     "start": "2026-12-04T12:28:04.000+0100"
+    },
+    "title": "Polizeieinsatz\nBetrieb ab Winckelmannstraße"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Polizeieinsatz\nBetrieb ab Winckelmannstraße",
+    "name": "R1532-160",
+    "owner": "WL",
+    "parentName": "R1532-160",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "60"
+    ],
+    "relatedStops": [
+     1532
+    ],
+    "time": {
+     "end": "2026-12-04T13:28:00.000+0100",
+     "start": "2026-12-04T12:29:04.000+0100"
+    },
+    "title": "Polizeieinsatz\nBetrieb ab Winckelmannstraße"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Polizeieinsatz\nBetrieb ab Winckelmannstraße",
+    "name": "R1533-152",
+    "owner": "WL",
+    "parentName": "R1533-152",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "52"
+    ],
+    "relatedStops": [
+     1533
+    ],
+    "time": {
+     "end": "2026-12-04T13:27:00.000+0100",
+     "start": "2026-12-04T12:28:04.000+0100"
+    },
+    "title": "Polizeieinsatz\nBetrieb ab Winckelmannstraße"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Polizeieinsatz\nBetrieb ab Winckelmannstraße",
+    "name": "R1533-160",
+    "owner": "WL",
+    "parentName": "R1533-160",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "60"
+    ],
+    "relatedStops": [
+     1533
+    ],
+    "time": {
+     "end": "2026-12-04T13:28:00.000+0100",
+     "start": "2026-12-04T12:29:04.000+0100"
+    },
+    "title": "Polizeieinsatz\nBetrieb ab Winckelmannstraße"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Polizeieinsatz\nBetrieb ab Winckelmannstraße",
+    "name": "R1534-152",
+    "owner": "WL",
+    "parentName": "R1534-152",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "52"
+    ],
+    "relatedStops": [
+     1534
+    ],
+    "time": {
+     "end": "2026-12-04T13:27:00.000+0100",
+     "start": "2026-12-04T12:28:04.000+0100"
+    },
+    "title": "Polizeieinsatz\nBetrieb ab Winckelmannstraße"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Polizeieinsatz\nBetrieb ab Winckelmannstraße",
+    "name": "R1534-160",
+    "owner": "WL",
+    "parentName": "R1534-160",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "60"
+    ],
+    "relatedStops": [
+     1534
+    ],
+    "time": {
+     "end": "2026-12-04T13:28:00.000+0100",
+     "start": "2026-12-04T12:29:04.000+0100"
+    },
+    "title": "Polizeieinsatz\nBetrieb ab Winckelmannstraße"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Polizeieinsatz\nBetrieb ab Winckelmannstraße",
+    "name": "R1535-152",
+    "owner": "WL",
+    "parentName": "R1535-152",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "52"
+    ],
+    "relatedStops": [
+     1535
+    ],
+    "time": {
+     "end": "2026-12-04T13:27:00.000+0100",
+     "start": "2026-12-04T12:28:04.000+0100"
+    },
+    "title": "Polizeieinsatz\nBetrieb ab Winckelmannstraße"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Polizeieinsatz\nBetrieb ab Winckelmannstraße",
+    "name": "R1535-160",
+    "owner": "WL",
+    "parentName": "R1535-160",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "60"
+    ],
+    "relatedStops": [
+     1535
+    ],
+    "time": {
+     "end": "2026-12-04T13:28:00.000+0100",
+     "start": "2026-12-04T12:29:04.000+0100"
+    },
+    "title": "Polizeieinsatz\nBetrieb ab Winckelmannstraße"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Polizeieinsatz\n\n",
+    "name": "R1548-0",
+    "owner": "WL",
+    "parentName": "R1548-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     1548
+    ],
+    "time": {
+     "end": "2026-12-04T13:26:00.000+0100",
+     "start": "2026-12-04T12:27:04.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Polizeieinsatz\n\n"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Polizeieinsatz\nBetrieb ab Winckelmannstraße",
+    "name": "R1548-152",
+    "owner": "WL",
+    "parentName": "R1548-152",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "52"
+    ],
+    "relatedStops": [
+     1548
+    ],
+    "time": {
+     "end": "2026-12-04T13:27:00.000+0100",
+     "start": "2026-12-04T12:28:04.000+0100"
+    },
+    "title": "Polizeieinsatz\nBetrieb ab Winckelmannstraße"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Polizeieinsatz\nBetrieb ab Winckelmannstraße",
+    "name": "R1548-160",
+    "owner": "WL",
+    "parentName": "R1548-160",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "60"
+    ],
+    "relatedStops": [
+     1548
+    ],
+    "time": {
+     "end": "2026-12-04T13:28:00.000+0100",
+     "start": "2026-12-04T12:29:04.000+0100"
+    },
+    "title": "Polizeieinsatz\nBetrieb ab Winckelmannstraße"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Polizeieinsatz",
+    "name": "R1559-152",
+    "owner": "WL",
+    "parentName": "R1559-152",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "52"
+    ],
+    "relatedStops": [
+     1559
+    ],
+    "time": {
+     "end": "2026-12-04T13:27:00.000+0100",
+     "start": "2026-12-04T12:27:34.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Polizeieinsatz",
+    "name": "R1559-160",
+    "owner": "WL",
+    "parentName": "R1559-160",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "60"
+    ],
+    "relatedStops": [
+     1559
+    ],
+    "time": {
+     "end": "2026-12-04T13:28:00.000+0100",
+     "start": "2026-12-04T12:28:34.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Polizeieinsatz",
+    "name": "R1560-152",
+    "owner": "WL",
+    "parentName": "R1560-152",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "52"
+    ],
+    "relatedStops": [
+     1560
+    ],
+    "time": {
+     "end": "2026-12-04T13:27:00.000+0100",
+     "start": "2026-12-04T12:27:34.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Polizeieinsatz",
+    "name": "R1560-160",
+    "owner": "WL",
+    "parentName": "R1560-160",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "60"
+    ],
+    "relatedStops": [
+     1560
+    ],
+    "time": {
+     "end": "2026-12-04T13:28:00.000+0100",
+     "start": "2026-12-04T12:28:34.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Polizeieinsatz",
+    "name": "R1561-152",
+    "owner": "WL",
+    "parentName": "R1561-152",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "52"
+    ],
+    "relatedStops": [
+     1561
+    ],
+    "time": {
+     "end": "2026-12-04T13:27:00.000+0100",
+     "start": "2026-12-04T12:27:34.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Polizeieinsatz",
+    "name": "R1561-160",
+    "owner": "WL",
+    "parentName": "R1561-160",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "60"
+    ],
+    "relatedStops": [
+     1561
+    ],
+    "time": {
+     "end": "2026-12-04T13:28:00.000+0100",
+     "start": "2026-12-04T12:28:34.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Polizeieinsatz",
+    "name": "R1562-152",
+    "owner": "WL",
+    "parentName": "R1562-152",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "52"
+    ],
+    "relatedStops": [
+     1562
+    ],
+    "time": {
+     "end": "2026-12-04T13:27:00.000+0100",
+     "start": "2026-12-04T12:27:34.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Polizeieinsatz",
+    "name": "R1562-160",
+    "owner": "WL",
+    "parentName": "R1562-160",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "60"
+    ],
+    "relatedStops": [
+     1562
+    ],
+    "time": {
+     "end": "2026-12-04T13:28:00.000+0100",
+     "start": "2026-12-04T12:28:34.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
    },
    {
     "alertCause": "undefined alert cause",
@@ -836,6 +1321,49 @@
      "start": "2026-12-03T00:00:21.000+0100"
     },
     "title": "Bauarbeiten\nBusse halten Pasettistraße vor Hellwagstraße (bei Linie 5A)"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Polizeieinsatz\n\n",
+    "name": "R36-0",
+    "owner": "WL",
+    "parentName": "R36-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     36
+    ],
+    "time": {
+     "end": "2026-12-04T13:26:00.000+0100",
+     "start": "2026-12-04T12:27:02.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Polizeieinsatz\n\n"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Polizeieinsatz\nBetrieb ab Winckelmannstraße",
+    "name": "R36-152",
+    "owner": "WL",
+    "parentName": "R36-152",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "52"
+    ],
+    "relatedStops": [
+     36
+    ],
+    "time": {
+     "end": "2026-12-04T13:27:00.000+0100",
+     "start": "2026-12-04T12:28:02.000+0100"
+    },
+    "title": "Polizeieinsatz\nBetrieb ab Winckelmannstraße"
    },
    {
     "alertCause": "undefined alert cause",
