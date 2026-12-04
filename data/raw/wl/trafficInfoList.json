@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20260925-0011, I20260909-0007, I20261020-0029"
+    "trafficInfoNameList": "I20261204-0050, I20260925-0011, I20260909-0007, I20261204-0049-F01, I20261020-0029"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R401-101, R318-437, R293-474, R1880-101, R1881-101, R1882-101, R1883-101, R1884-101, R1875-101, R1876-101, R2378-626, R2343-125, R2343-626, R2359-125, R2370-125, R2371-125, R2372-125, R2373-125, R2373-127, R2373-126, R2380-626, R2379-626, R2345-127, R2558-125, R3886-480, R1974-466, R1199-205, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R401-101, R318-437, R293-474, R1881-101, R1882-101, R1883-101, R1875-101, R1884-101, R1876-101, R1880-101, R2343-125, R2558-125, R2378-626, R2380-626, R2345-127, R2343-626, R2359-125, R2370-125, R2371-125, R2372-125, R2373-125, R2373-127, R2373-126, R2379-626, R3886-480, R1974-466, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -171,27 +171,98 @@
     "title": "1: Gleisbauarbeiten"
    },
    {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Bauarbeiten\nBusse halten Pappenheimgasse 24-28",
-    "name": "R1199-205",
+    "alertCause": "police activity",
+    "alertCauseId": 3,
+    "attributes": {
+     "relatedLineTypes": {
+      "31": "ptTram"
+     }
+    },
+    "description": "Linie 31: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 31: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 31: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 31: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "31: Polizeieinsatz"
+      }
+     }
+    ],
+    "location": "Klosterneuburger Straße 70",
+    "name": "I20261204-0049-F01",
     "owner": "WL",
-    "parentName": "R1199-205",
+    "parentName": "I20261204-0049",
     "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
+    "reasonId": 47,
+    "reasonName": "Polizeieinsatz",
+    "refTrafficInfoCategoryId": 2,
     "relatedLines": [
-     "5B"
+     "31"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 131,
+      "lineName": "31",
+      "vehicleType": "ptTram"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-04T23:37:00.000+0100",
+     "end": "2026-12-05T00:12:00.000+0100",
+     "lastUpdate": "2026-12-04T23:39:00.000+0100",
+     "start": "2026-12-04T23:36:00.000+0100"
+    },
+    "title": "31: Polizeieinsatz"
+   },
+   {
+    "alertCause": "police activity",
+    "alertCauseId": 3,
+    "attributes": {
+     "relatedLineTypes": {
+      "U6": "ptMetro"
+     }
+    },
+    "description": "Linie U6: Fahrtbehinderung in beiden Richtungen. Voraussichtliche Dauer: 00:30 Uhr. Grund: Polizeieinsatz im Haltestellenbereich Westbahnhof.",
+    "descriptionHTML": "<p><strong>Linie U6:</strong><br>Fahrtbehinderung in beiden Richtungen.<br></p><p>Voraussichtliche Dauer: 00:30 Uhr.</p><p>Grund: Polizeieinsatz im Haltestellenbereich Westbahnhof.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p><strong>Linie U6:</strong><br>Fahrtbehinderung in beiden Richtungen.<br></p><p>Voraussichtliche Dauer: 00:30 Uhr.</p><p>Grund: Polizeieinsatz im Haltestellenbereich Westbahnhof.</p>",
+       "descriptionPlain": "Linie U6: Fahrtbehinderung in beiden Richtungen. Voraussichtliche Dauer: 00:30 Uhr. Grund: Polizeieinsatz im Haltestellenbereich Westbahnhof.",
+       "title": "U6: Polizeieinsatz"
+      }
+     }
+    ],
+    "location": "Gumpendorfer Straße",
+    "name": "I20261204-0050",
+    "owner": "WL",
+    "parentName": "I20261204-0050",
+    "priority": "1",
+    "reasonId": 47,
+    "reasonName": "Polizeieinsatz",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "U6"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 306,
+      "lineName": "U6",
+      "vehicleType": "ptMetro"
+     }
     ],
     "relatedStops": [
-     1199
+     4619
     ],
+    "status": "active",
     "time": {
-     "end": "2026-12-04T23:59:59.000+0100",
-     "start": "2026-12-04T04:45:18.000+0100"
+     "created": "2026-12-04T23:58:00.000+0100",
+     "lastUpdate": "2026-12-04T23:58:00.000+0100",
+     "start": "2026-12-04T23:55:00.000+0100"
     },
-    "title": "Bauarbeiten\nBusse halten Pappenheimgasse 24-28"
+    "title": "U6: Polizeieinsatz"
    },
    {
     "alertCause": "undefined alert cause",
@@ -211,7 +282,7 @@
      1875
     ],
     "time": {
-     "end": "2026-12-04T23:59:59.000+0100",
+     "end": "2026-12-05T04:00:00.000+0100",
      "start": "2026-12-03T00:00:22.000+0100"
     },
     "title": "Gleisbauarbeiten\nKein Betrieb"
@@ -234,7 +305,7 @@
      1876
     ],
     "time": {
-     "end": "2026-12-04T23:59:59.000+0100",
+     "end": "2026-12-05T04:00:00.000+0100",
      "start": "2026-12-03T00:00:22.000+0100"
     },
     "title": "Gleisbauarbeiten\nKein Betrieb"
@@ -257,7 +328,7 @@
      1880
     ],
     "time": {
-     "end": "2026-12-04T23:59:59.000+0100",
+     "end": "2026-12-05T04:00:00.000+0100",
      "start": "2026-12-03T00:00:22.000+0100"
     },
     "title": "Gleisbauarbeiten\nBetrieb ab Knöllgasse"
@@ -280,7 +351,7 @@
      1881
     ],
     "time": {
-     "end": "2026-12-04T23:59:59.000+0100",
+     "end": "2026-12-05T04:00:00.000+0100",
      "start": "2026-12-03T00:00:22.000+0100"
     },
     "title": "Gleisbauarbeiten\nBetrieb ab Knöllgasse"
@@ -303,7 +374,7 @@
      1882
     ],
     "time": {
-     "end": "2026-12-04T23:59:59.000+0100",
+     "end": "2026-12-05T04:00:00.000+0100",
      "start": "2026-12-03T00:00:22.000+0100"
     },
     "title": "Gleisbauarbeiten\nBetrieb ab Knöllgasse"
@@ -326,7 +397,7 @@
      1883
     ],
     "time": {
-     "end": "2026-12-04T23:59:59.000+0100",
+     "end": "2026-12-05T04:00:00.000+0100",
      "start": "2026-12-03T00:00:22.000+0100"
     },
     "title": "Gleisbauarbeiten\nBetrieb ab Knöllgasse"
@@ -349,7 +420,7 @@
      1884
     ],
     "time": {
-     "end": "2026-12-04T23:59:59.000+0100",
+     "end": "2026-12-05T04:00:00.000+0100",
      "start": "2026-12-03T00:00:22.000+0100"
     },
     "title": "Gleisbauarbeiten\nZüge halten Quellenstraße 156 (Linie 6)"
@@ -395,7 +466,7 @@
      2343
     ],
     "time": {
-     "end": "2026-12-04T23:59:59.000+0100",
+     "end": "2026-12-05T23:59:59.000+0100",
      "start": "2026-12-03T00:00:22.000+0100"
     },
     "title": "Linien 25 und 26\nBetrieb ab Josef-Baumann-Gasse"
@@ -418,7 +489,7 @@
      2343
     ],
     "time": {
-     "end": "2026-12-04T23:59:59.000+0100",
+     "end": "2026-12-05T23:59:59.000+0100",
      "start": "2026-12-03T00:00:22.000+0100"
     },
     "title": "Ersatzbus\nhält Karl-Waldbrunner-Platz vor Schloßhofer Straße"
@@ -441,7 +512,7 @@
      2345
     ],
     "time": {
-     "end": "2026-12-04T23:59:59.000+0100",
+     "end": "2026-12-05T23:59:59.000+0100",
      "start": "2026-12-03T00:00:22.000+0100"
     },
     "title": "Züge halten bei\nLinie 31"
@@ -464,7 +535,7 @@
      2359
     ],
     "time": {
-     "end": "2026-12-04T23:59:59.000+0100",
+     "end": "2026-12-05T23:59:59.000+0100",
      "start": "2026-12-03T00:00:22.000+0100"
     },
     "title": "Ersatzbus 26E\nhält Karl-Waldbrunner-Platz vor Schloßhofer Straße"
@@ -487,7 +558,7 @@
      2370
     ],
     "time": {
-     "end": "2026-12-04T23:59:59.000+0100",
+     "end": "2026-12-05T23:59:59.000+0100",
      "start": "2026-12-03T00:00:22.000+0100"
     },
     "title": "Linien 25 und 26\nBetrieb ab Josef-Baumann-Gasse"
@@ -510,7 +581,7 @@
      2371
     ],
     "time": {
-     "end": "2026-12-04T23:59:59.000+0100",
+     "end": "2026-12-05T23:59:59.000+0100",
      "start": "2026-12-03T00:00:22.000+0100"
     },
     "title": "Linien 25 und 26\nBetrieb ab Josef-Baumann-Gasse"
@@ -533,7 +604,7 @@
      2372
     ],
     "time": {
-     "end": "2026-12-04T23:59:59.000+0100",
+     "end": "2026-12-05T23:59:59.000+0100",
      "start": "2026-12-03T00:00:22.000+0100"
     },
     "title": "Linien 25 und 26\nBetrieb ab Josef-Baumann-Gasse"
@@ -556,7 +627,7 @@
      2373
     ],
     "time": {
-     "end": "2026-12-04T23:59:59.000+0100",
+     "end": "2026-12-05T23:59:59.000+0100",
      "start": "2026-12-03T00:00:22.000+0100"
     },
     "title": "Züge halten\nDonaufelder Straße 175-177"
@@ -579,7 +650,7 @@
      2373
     ],
     "time": {
-     "end": "2026-12-04T23:59:59.000+0100",
+     "end": "2026-12-05T23:59:59.000+0100",
      "start": "2026-12-03T00:00:22.000+0100"
     },
     "title": "Züge halten in\nTokiostraße"
@@ -602,7 +673,7 @@
      2373
     ],
     "time": {
-     "end": "2026-12-04T23:59:59.000+0100",
+     "end": "2026-12-05T23:59:59.000+0100",
      "start": "2026-12-03T00:00:22.000+0100"
     },
     "title": "Linie 25 in\nTokiostraße benützen"
@@ -625,7 +696,7 @@
      2378
     ],
     "time": {
-     "end": "2026-12-04T23:59:59.000+0100",
+     "end": "2026-12-05T23:59:59.000+0100",
      "start": "2026-12-03T00:00:22.000+0100"
     },
     "title": "Busse halten\nSatzingerweg 41"
@@ -648,7 +719,7 @@
      2379
     ],
     "time": {
-     "end": "2026-12-04T23:59:59.000+0100",
+     "end": "2026-12-05T23:59:59.000+0100",
      "start": "2026-12-03T00:00:22.000+0100"
     },
     "title": "Busse halten\nBessemerstraße 1-3"
@@ -671,7 +742,7 @@
      2380
     ],
     "time": {
-     "end": "2026-12-04T23:59:59.000+0100",
+     "end": "2026-12-05T23:59:59.000+0100",
      "start": "2026-12-03T00:00:22.000+0100"
     },
     "title": "Busse halten\nHoßplatz 11"
@@ -694,7 +765,7 @@
      2558
     ],
     "time": {
-     "end": "2026-12-04T23:59:59.000+0100",
+     "end": "2026-12-05T23:59:59.000+0100",
      "start": "2026-12-03T00:00:22.000+0100"
     },
     "title": "Gleisbauarbeiten\nLinie 26E hält Donaufelder Straße 148"
@@ -717,7 +788,7 @@
      293
     ],
     "time": {
-     "end": "2026-12-04T23:59:59.000+0100",
+     "end": "2026-12-05T23:59:59.000+0100",
      "start": "2026-12-03T00:00:21.000+0100"
     },
     "title": "Bauarbeiten\nEinstieg Leberstraße vor S-Bahn-Gebäude"
@@ -740,7 +811,7 @@
      318
     ],
     "time": {
-     "end": "2026-12-04T23:59:59.000+0100",
+     "end": "2026-12-05T23:59:59.000+0100",
      "start": "2026-12-03T00:00:21.000+0100"
     },
     "title": "Bauarbeiten\nBusse halten Pasettistraße vor Hellwagstraße (bei Linie 5A)"
@@ -763,7 +834,7 @@
      3886
     ],
     "time": {
-     "end": "2026-12-04T23:59:59.000+0100",
+     "end": "2026-12-05T23:59:59.000+0100",
      "start": "2026-12-03T00:00:25.000+0100"
     },
     "title": "Bauarbeiten\nBetrieb ab Vivariumstraße 2"
@@ -786,7 +857,7 @@
      401
     ],
     "time": {
-     "end": "2026-12-04T23:59:59.000+0100",
+     "end": "2026-12-05T04:00:00.000+0100",
      "start": "2026-12-03T00:00:20.000+0100"
     },
     "title": "Gleisbauarbeiten\nUmleitung zum Reumannplatz >"
