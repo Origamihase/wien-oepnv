@@ -3,37 +3,129 @@
  "description": "Display-board tickers (stoerungkurz) of Wiener-Linien incidents WL marked resolved. src/providers/wl_resolved.py drops them while WL still sends them; key = name|start|title. owners: name|start of each ticker -> the incident its start dates, the ticker's title then and, for a ticker rewritten for a newer incident, that incident's begin (rewritten_starts).",
  "tickers": [],
  "owners": {
-  "R161-170|2026-12-04T08:30:11.000+0100": {
-   "incident": "I20261204-0009",
+  "R1531-160|2026-12-04T09:13:46.000+0100": {
+   "incident": "I20261204-0011",
+   "title": "Rettungseinsatz\nBetrieb ab Winckelmannstraße"
+  },
+  "R1532-152|2026-12-04T09:13:16.000+0100": {
+   "incident": "I20261204-0011",
+   "title": "Rettungseinsatz\nBetrieb ab Winckelmannstraße"
+  },
+  "R1532-160|2026-12-04T09:13:46.000+0100": {
+   "incident": "I20261204-0011",
+   "title": "Rettungseinsatz\nBetrieb ab Winckelmannstraße"
+  },
+  "R1533-152|2026-12-04T09:20:16.000+0100": {
+   "incident": "I20261204-0011",
+   "title": "Rettungseinsatz\nBetrieb ab Winckelmannstraße"
+  },
+  "R1533-160|2026-12-04T09:17:16.000+0100": {
+   "incident": "I20261204-0011",
+   "title": "Rettungseinsatz\nBetrieb ab Winckelmannstraße"
+  },
+  "R1534-152|2026-12-04T09:20:16.000+0100": {
+   "incident": "I20261204-0011",
+   "title": "Rettungseinsatz\nBetrieb ab Winckelmannstraße"
+  },
+  "R1534-160|2026-12-04T09:20:16.000+0100": {
+   "incident": "I20261204-0011",
+   "title": "Rettungseinsatz\nBetrieb ab Winckelmannstraße"
+  },
+  "R1535-152|2026-12-04T09:16:46.000+0100": {
+   "incident": "I20261204-0011",
+   "title": "Rettungseinsatz\nBetrieb ab Winckelmannstraße"
+  },
+  "R1535-160|2026-12-04T09:20:16.000+0100": {
+   "incident": "I20261204-0011",
+   "title": "Rettungseinsatz\nBetrieb ab Winckelmannstraße"
+  },
+  "R1548-152|2026-12-04T09:13:16.000+0100": {
+   "incident": "I20261204-0011",
+   "title": "Rettungseinsatz\nBetrieb ab Winckelmannstraße"
+  },
+  "R1548-160|2026-12-04T09:13:46.000+0100": {
+   "incident": "I20261204-0011",
+   "title": "Rettungseinsatz\nBetrieb ab Winckelmannstraße"
+  },
+  "R1559-152|2026-12-04T09:19:46.000+0100": {
+   "incident": "I20261204-0011",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  },
+  "R1559-160|2026-12-04T09:20:16.000+0100": {
+   "incident": "I20261204-0011",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  },
+  "R1560-152|2026-12-04T09:19:46.000+0100": {
+   "incident": "I20261204-0011",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  },
+  "R1560-160|2026-12-04T09:20:16.000+0100": {
+   "incident": "I20261204-0011",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  },
+  "R1561-152|2026-12-04T09:19:46.000+0100": {
+   "incident": "I20261204-0011",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  },
+  "R1561-160|2026-12-04T09:20:16.000+0100": {
+   "incident": "I20261204-0011",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  },
+  "R1562-152|2026-12-04T09:13:16.000+0100": {
+   "incident": "I20261204-0011",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  },
+  "R1562-160|2026-12-04T09:13:46.000+0100": {
+   "incident": "I20261204-0011",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  },
+  "R2175-127|2026-12-04T09:06:14.000+0100": {
+   "incident": "I20261204-0010",
    "title": "Fahrtbehinderung\nVerkehrsunfall"
   },
-  "R162-170|2026-12-04T08:30:11.000+0100": {
-   "incident": "I20261204-0009",
+  "R2176-127|2026-12-04T09:06:14.000+0100": {
+   "incident": "I20261204-0010",
    "title": "Fahrtbehinderung\nVerkehrsunfall"
   },
-  "R163-170|2026-12-04T08:30:11.000+0100": {
-   "incident": "I20261204-0009",
+  "R2177-127|2026-12-04T09:06:14.000+0100": {
+   "incident": "I20261204-0010",
    "title": "Fahrtbehinderung\nVerkehrsunfall"
   },
-  "R164-170|2026-12-04T08:30:11.000+0100": {
-   "incident": "I20261204-0009",
+  "R2178-127|2026-12-04T09:06:14.000+0100": {
+   "incident": "I20261204-0010",
    "title": "Fahrtbehinderung\nVerkehrsunfall"
   },
-  "R310-170|2026-12-04T08:30:09.000+0100": {
-   "incident": "I20261204-0009",
+  "R2179-127|2026-12-04T09:02:43.000+0100": {
+   "incident": "I20261204-0010",
    "title": "Fahrtbehinderung\nVerkehrsunfall"
   },
-  "R311-170|2026-12-04T08:30:09.000+0100": {
-   "incident": "I20261204-0009",
-   "title": "Fahrtbehinderung\nVerkehrsunfall"
+  "R2182-127|2026-12-04T09:10:14.000+0100": {
+   "incident": "I20261204-0010",
+   "title": "Verkehrsunfall\nBetrieb ab Nordbrücke"
   },
-  "R3445-170|2026-12-04T08:30:13.000+0100": {
-   "incident": "I20261204-0009",
-   "title": "Fahrtbehinderung\nVerkehrsunfall"
+  "R2183-127|2026-12-04T09:05:44.000+0100": {
+   "incident": "I20261204-0010",
+   "title": "Verkehrsunfall\nBetrieb ab Nordbrücke"
   },
-  "R346-170|2026-12-04T08:30:09.000+0100": {
-   "incident": "I20261204-0009",
-   "title": "Fahrtbehinderung\nVerkehrsunfall"
+  "R2184-127|2026-12-04T09:05:44.000+0100": {
+   "incident": "I20261204-0010",
+   "title": "Verkehrsunfall\nBetrieb ab Nordbrücke"
+  },
+  "R2185-127|2026-12-04T09:05:44.000+0100": {
+   "incident": "I20261204-0010",
+   "title": "Verkehrsunfall\nBetrieb ab Nordbrücke"
+  },
+  "R2186-127|2026-12-04T09:10:14.000+0100": {
+   "incident": "I20261204-0010",
+   "title": "Verkehrsunfall\nBetrieb ab Nordbrücke"
+  },
+  "R3473-127|2026-12-04T09:10:17.000+0100": {
+   "incident": "I20261204-0010",
+   "title": "Verkehrsunfall\nBetrieb ab Nordbrücke"
+  },
+  "R36-152|2026-12-04T09:13:13.000+0100": {
+   "incident": "I20261204-0011",
+   "title": "Rettungseinsatz\nBetrieb ab Winckelmannstraße"
   }
  }
 }

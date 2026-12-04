@@ -726,6 +726,46 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
+    "title": "27: Verkehrsunfall",
+    "description": "Linie 27: Betrieb nur zwischen Floridsdorf S U und Nordbrücke. Ersatz: Linien 32A und 34A. Voraussichtliche Dauer: 09:45 Uhr. Grund: Verkehrsunfall im Bereich Prager Straße.",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "2944c0ef3d90e6a01626e659ff945114566768f92f2cfcb4aacd173962aa18ee",
+    "pubDate": "2026-12-04T09:01:00+01:00",
+    "starts_at": "2026-12-04T09:01:00+01:00",
+    "ends_at": null,
+    "_identity": "wl|störung|L=27|D=2026-12-04|TK=27 verkehrsunfall",
+    "_wl_ids": [
+      "I20261204-0010"
+    ],
+    "_incident_start": "2026-12-04T09:01:00+01:00"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
+    "title": "27: Fahrtbehinderung Verkehrsunfall",
+    "description": "Fahrtbehinderung\nVerkehrsunfall",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "5236f47ffd1dcffd769c8ad48ffbd0ee63810602a92ad31fcd46eb9237ddea29",
+    "pubDate": "2026-12-04T09:02:43+01:00",
+    "starts_at": "2026-12-04T09:06:14+01:00",
+    "ends_at": "2026-12-04T10:05:00+01:00",
+    "_identity": "wl|störung|L=27|D=2026-12-04|TK=fahrtbehinderung verkehrsunfall"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
+    "title": "27: Verkehrsunfall Betrieb ab Nordbrücke",
+    "description": "Verkehrsunfall\nBetrieb ab Nordbrücke",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "020977ef176d4f73de6c5449979adc3bb0578a60aeb7a22cc5aca6031ae631c7",
+    "pubDate": "2026-12-04T09:05:44+01:00",
+    "starts_at": "2026-12-04T09:10:17+01:00",
+    "ends_at": "2026-12-04T10:09:00+01:00",
+    "_identity": "wl|störung|L=27|D=2026-12-04|TK=verkehrsunfall betrieb ab nordbrücke"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
     "title": "37A: Busse halten Pasettistraße vor Hellwagstraße (bei Linie 5A)",
     "description": "Bauarbeiten\nBusse halten Pasettistraße vor Hellwagstraße (bei Linie 5A)",
     "link": "https://www.wienerlinien.at/betriebsinfo",
@@ -750,6 +790,22 @@
       "I20261204-0005"
     ],
     "_incident_start": "2026-12-04T07:42:00+01:00"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
+    "title": "52/60: Rettungseinsatz",
+    "description": "Linie 52: Betrieb nur zwischen Baumgarten und Anschützgasse. Linie 60: Betrieb nur zwischen Rodaun und Anschützgasse. Ersatz: Linien U6 und 57A. Voraussichtliche Dauer: 10:00 Uhr. Grund: Rettungseinsatz im Haltestellenbereich Staglgasse.",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "b46fa2ed8c1819180c24396c158d17a86d5c9cc72cc757721ae9bc91af616e9d",
+    "pubDate": "2026-12-04T09:12:00+01:00",
+    "starts_at": "2026-12-04T09:12:00+01:00",
+    "ends_at": null,
+    "_identity": "wl|störung|L=52,60|D=2026-12-04|TK=rettungseinsatz",
+    "_wl_ids": [
+      "I20261204-0011"
+    ],
+    "_incident_start": "2026-12-04T09:12:00+01:00"
   },
   {
     "source": "Wiener Linien",
@@ -830,18 +886,6 @@
       "I20261204-0006"
     ],
     "_incident_start": "2026-12-04T07:52:00+01:00"
-  },
-  {
-    "source": "Wiener Linien",
-    "category": "Störung",
-    "title": "O: Fahrtbehinderung Verkehrsunfall",
-    "description": "Fahrtbehinderung\nVerkehrsunfall",
-    "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "ecd5f95a17857dc93a63349472e98b39e10391574ac70ec7b83eaf44b2f51e5a",
-    "pubDate": "2026-12-04T08:30:09+01:00",
-    "starts_at": "2026-12-04T08:30:13+01:00",
-    "ends_at": "2026-12-04T09:29:00+01:00",
-    "_identity": "wl|störung|L=O|D=2026-12-04|TK=fahrtbehinderung verkehrsunfall"
   },
   {
     "source": "Wiener Linien",
