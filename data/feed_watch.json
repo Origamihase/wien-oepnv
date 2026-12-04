@@ -1,13 +1,21 @@
 {
  "version": 1,
  "description": "Feed-Wächter (scripts/feed_watch.py): the rules the last Update run broke, with the state the next run needs. A finding is a note; the feed is never changed. See docs/reference/feed_watch.md.",
- "updated": "2026-12-04T16:31:22.556150+00:00",
- "built": "2026-12-04T17:31:10+01:00",
+ "updated": "2026-12-04T17:00:59.367912+00:00",
+ "built": "2026-12-04T18:00:43+01:00",
  "findings": [],
  "rules": {},
  "previous_feed": {
-  "built": "2026-12-04T17:31:10+01:00",
+  "built": "2026-12-04T18:00:43+01:00",
   "items": [
+   {
+    "title": "11/O: Rettungseinsatz",
+    "time_line": "Seit 17:54"
+   },
+   {
+    "title": "U6: Rettungseinsatz",
+    "time_line": "Seit 17:35"
+   },
    {
     "title": "U1: Schadhaftes Fahrzeug",
     "time_line": "Seit 17:19"
@@ -17,24 +25,16 @@
     "time_line": "Seit 16:41"
    },
    {
-    "title": "11: Schadhaftes Fahrzeug",
-    "time_line": "Seit 16:51"
-   },
-   {
     "title": "O: Schadhaftes Fahrzeug",
-    "time_line": "Seit 16:51"
+    "time_line": "Seit 17:50"
    },
    {
-    "title": "4A/57A: Verkehrsüberlastung",
+    "title": "4A: Verkehrsüberlastung",
     "time_line": "Seit 16:38"
    },
    {
-    "title": "13A/14A: Falschparker",
+    "title": "13A: Falschparker",
     "time_line": "Seit 15:49"
-   },
-   {
-    "title": "42: Falschparker",
-    "time_line": "Seit 15:03"
    },
    {
     "title": "18: Verkehrsunfall",
@@ -45,8 +45,8 @@
     "time_line": "Seit 14:15"
    },
    {
-    "title": "1/2/71/D: Straßensperre für einen Staatsbesuch",
-    "time_line": "Seit heute"
+    "title": "5B: Busse halten Pappenheimgasse 24-28",
+    "time_line": "Heute"
    }
   ]
  },
@@ -6851,17 +6851,37 @@
     "oebb": 7,
     "wl": 81
    }
+  },
+  {
+   "t": "2026-12-04T17:00:59.367912+00:00",
+   "raw": {
+    "wl-stoerungen": 70,
+    "wl-hinweise": 56,
+    "oebb": 111,
+    "baustellen-linien": 42,
+    "baustellen-punkte": 10
+   },
+   "discarded": {
+    "wl": 10,
+    "oebb": 98,
+    "baustellen": 48
+   },
+   "cache": {
+    "baustellen": 2,
+    "oebb": 7,
+    "wl": 78
+   }
   }
  ],
  "fetch": {
   "wl": {
-   "last_ok": "2026-12-04T16:31:22.556150+00:00"
+   "last_ok": "2026-12-04T17:00:59.367912+00:00"
   },
   "oebb": {
-   "last_ok": "2026-12-04T16:31:22.556150+00:00"
+   "last_ok": "2026-12-04T17:00:59.367912+00:00"
   },
   "baustellen": {
-   "last_ok": "2026-12-04T16:31:22.556150+00:00"
+   "last_ok": "2026-12-04T17:00:59.367912+00:00"
   }
  }
 }

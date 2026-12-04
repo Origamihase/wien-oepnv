@@ -3,16 +3,28 @@
  "description": "Display-board tickers (stoerungkurz) of Wiener-Linien incidents WL marked resolved. src/providers/wl_resolved.py drops them while WL still sends them; key = name|start|title. owners: name|start of each ticker -> the incident its start dates, the ticker's title then and, for a ticker rewritten for a newer incident, that incident's begin (rewritten_starts).",
  "tickers": [],
  "owners": {
-  "R1931-111|2026-12-04T16:53:02.000+0100": {
-   "incident": "I20261204-0035",
+  "R176-170|2026-12-04T17:51:38.000+0100": {
+   "incident": "I20261204-0039",
    "title": "Fahrtbehinderung\nSchadhafter Zug"
   },
-  "R1932-111|2026-12-04T16:53:02.000+0100": {
-   "incident": "I20261204-0035",
-   "title": "Fahrtbehinderung\nSchadhafter Zug"
+  "R1925-170|2026-12-04T17:59:38.000+0100": {
+   "incident": "I20261204-0039",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
   },
-  "R1933-111|2026-12-04T16:53:02.000+0100": {
-   "incident": "I20261204-0035",
+  "R1926-170|2026-12-04T17:59:38.000+0100": {
+   "incident": "I20261204-0039",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  },
+  "R1932-111|2026-12-04T17:58:38.000+0100": {
+   "incident": "I20261204-0039",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  },
+  "R1933-111|2026-12-04T17:58:38.000+0100": {
+   "incident": "I20261204-0039",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  },
+  "R2645-170|2026-12-04T17:51:38.000+0100": {
+   "incident": "I20261204-0039",
    "title": "Fahrtbehinderung\nSchadhafter Zug"
   },
   "R284-118|2026-12-04T14:35:46.000+0100": {
@@ -27,9 +39,45 @@
    "incident": "I20261204-0024",
    "title": "Verkehrsunfall\nBetrieb ab St Marx <"
   },
-  "R404-111|2026-12-04T16:52:59.000+0100": {
-   "incident": "I20261204-0035",
+  "R334-170|2026-12-04T17:51:35.000+0100": {
+   "incident": "I20261204-0039",
    "title": "Fahrtbehinderung\nSchadhafter Zug"
+  },
+  "R335-170|2026-12-04T17:51:35.000+0100": {
+   "incident": "I20261204-0039",
+   "title": "Fahrtbehinderung\nSchadhafter Zug"
+  },
+  "R336-170|2026-12-04T17:51:35.000+0100": {
+   "incident": "I20261204-0039",
+   "title": "Fahrtbehinderung\nSchadhafter Zug"
+  },
+  "R337-170|2026-12-04T17:51:35.000+0100": {
+   "incident": "I20261204-0039",
+   "title": "Fahrtbehinderung\nSchadhafter Zug"
+  },
+  "R339-170|2026-12-04T17:51:35.000+0100": {
+   "incident": "I20261204-0039",
+   "title": "Fahrtbehinderung\nSchadhafter Zug"
+  },
+  "R340-170|2026-12-04T17:55:06.000+0100": {
+   "incident": "I20261204-0039",
+   "title": "Fahrtbehinderung\nSchadhafter Zug"
+  },
+  "R341-170|2026-12-04T17:55:06.000+0100": {
+   "incident": "I20261204-0039",
+   "title": "Fahrtbehinderung\nSchadhafter Zug"
+  },
+  "R343-170|2026-12-04T17:59:36.000+0100": {
+   "incident": "I20261204-0039",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  },
+  "R404-111|2026-12-04T17:59:06.000+0100": {
+   "incident": "I20261204-0039",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  },
+  "R405-111|2026-12-04T17:59:06.000+0100": {
+   "incident": "I20261204-0039",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
   },
   "R834-118|2026-12-04T14:36:16.000+0100": {
    "incident": "I20261204-0024",
