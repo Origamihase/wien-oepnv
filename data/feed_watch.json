@@ -1,40 +1,20 @@
 {
  "version": 1,
  "description": "Feed-Wächter (scripts/feed_watch.py): the rules the last Update run broke, with the state the next run needs. A finding is a note; the feed is never changed. See docs/reference/feed_watch.md.",
- "updated": "2026-12-04T10:00:48.388432+00:00",
- "built": "2026-12-04T11:00:33+01:00",
+ "updated": "2026-12-04T10:30:47.913750+00:00",
+ "built": "2026-12-04T11:30:34+01:00",
  "findings": [],
  "rules": {},
  "previous_feed": {
-  "built": "2026-12-04T11:00:33+01:00",
+  "built": "2026-12-04T11:30:34+01:00",
   "items": [
-   {
-    "title": "9: Falschparker",
-    "time_line": "Seit 10:30"
-   },
    {
     "title": "5: Falschparker",
     "time_line": "Seit 09:59"
    },
    {
-    "title": "1/6/11: Polizeieinsatz",
+    "title": "6/11: Polizeieinsatz",
     "time_line": "Seit 09:38"
-   },
-   {
-    "title": "12: Feuerwehreinsatz",
-    "time_line": "Seit 09:31"
-   },
-   {
-    "title": "52/60: Rettungseinsatz",
-    "time_line": "Seit 09:12"
-   },
-   {
-    "title": "27: Verkehrsunfall",
-    "time_line": "Seit 09:01"
-   },
-   {
-    "title": "O: Verkehrsunfall",
-    "time_line": "Seit 08:29"
    },
    {
     "title": "71: Verkehrsunfall",
@@ -47,51 +27,31 @@
    {
     "title": "18: Laufveranstaltung",
     "time_line": "Ab So 06.12. bis 13.12."
+   },
+   {
+    "title": "N67: Geänderte Linienführung",
+    "time_line": "Ab Sa 05.12."
+   },
+   {
+    "title": "1A/2A/3A/13A: Weihnachtseinkaufstage 2026",
+    "time_line": "Bis 19.12."
+   },
+   {
+    "title": "48A: Klinik Penzing",
+    "time_line": "Bis 17.12."
+   },
+   {
+    "title": "52A/43B/52B: Ulmenstraße",
+    "time_line": "Seit 23.11."
+   },
+   {
+    "title": "5A/N31: Obere Augartenstraße",
+    "time_line": "Bis 11.12."
    }
   ]
  },
  "seit_zu_frueh": [],
  "samples": [
-  {
-   "t": "2026-11-27T10:00:51.606310+00:00",
-   "raw": {
-    "wl-stoerungen": 82,
-    "wl-hinweise": 72,
-    "oebb": 176,
-    "baustellen-linien": 47,
-    "baustellen-punkte": 13
-   },
-   "discarded": {
-    "wl": 11,
-    "oebb": 149,
-    "baustellen": 57
-   },
-   "cache": {
-    "baustellen": 1,
-    "oebb": 13,
-    "wl": 90
-   }
-  },
-  {
-   "t": "2026-11-27T10:30:43.786870+00:00",
-   "raw": {
-    "wl-stoerungen": 90,
-    "wl-hinweise": 72,
-    "oebb": 175,
-    "baustellen-linien": 47,
-    "baustellen-punkte": 13
-   },
-   "discarded": {
-    "wl": 14,
-    "oebb": 148,
-    "baustellen": 57
-   },
-   "cache": {
-    "baustellen": 1,
-    "oebb": 13,
-    "wl": 91
-   }
-  },
   {
    "t": "2026-11-27T11:01:04.439391+00:00",
    "raw": {
@@ -6871,17 +6831,37 @@
     "oebb": 7,
     "wl": 76
    }
+  },
+  {
+   "t": "2026-12-04T10:30:47.913750+00:00",
+   "raw": {
+    "wl-stoerungen": 39,
+    "wl-hinweise": 56,
+    "oebb": 111,
+    "baustellen-linien": 42,
+    "baustellen-punkte": 10
+   },
+   "discarded": {
+    "wl": 10,
+    "oebb": 98,
+    "baustellen": 48
+   },
+   "cache": {
+    "baustellen": 2,
+    "oebb": 7,
+    "wl": 69
+   }
   }
  ],
  "fetch": {
   "wl": {
-   "last_ok": "2026-12-04T10:00:48.388432+00:00"
+   "last_ok": "2026-12-04T10:30:47.913750+00:00"
   },
   "oebb": {
-   "last_ok": "2026-12-04T10:00:48.388432+00:00"
+   "last_ok": "2026-12-04T10:30:47.913750+00:00"
   },
   "baustellen": {
-   "last_ok": "2026-12-04T10:00:48.388432+00:00"
+   "last_ok": "2026-12-04T10:30:47.913750+00:00"
   }
  }
 }

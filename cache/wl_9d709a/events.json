@@ -500,28 +500,12 @@
     "guid": "84fb66f823fe0256bdb55c275e537630afbdb20e631f62ff4a78dbb9fd614ed6",
     "pubDate": "2026-12-04T09:38:00+01:00",
     "starts_at": "2026-12-04T09:38:00+01:00",
-    "ends_at": null,
+    "ends_at": "2026-12-04T11:35:00+01:00",
     "_identity": "wl|störung|L=11|D=2026-12-04|TK=polizeieinsatz",
     "_wl_ids": [
       "I20261204-0013"
     ],
     "_incident_start": "2026-12-04T09:38:00+01:00"
-  },
-  {
-    "source": "Wiener Linien",
-    "category": "Störung",
-    "title": "12: Feuerwehreinsatz",
-    "description": "Linie 12: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "d8b6053648f051735d042f7aaa40102b1ea59f8da5ebcd3419e785b65458b45a",
-    "pubDate": "2026-12-04T09:31:00+01:00",
-    "starts_at": "2026-12-04T09:31:00+01:00",
-    "ends_at": null,
-    "_identity": "wl|störung|L=12|D=2026-12-04|TK=feuerwehreinsatz",
-    "_wl_ids": [
-      "I20261204-0012"
-    ],
-    "_incident_start": "2026-12-04T09:31:00+01:00"
   },
   {
     "source": "Wiener Linien",
@@ -598,22 +582,6 @@
     "starts_at": "2026-12-03T00:00:22+01:00",
     "ends_at": "2026-12-04T23:59:59+01:00",
     "_identity": "wl|störung|L=1|D=2026-12-03|TK=züge halten quellenstrasse 156 linie 6"
-  },
-  {
-    "source": "Wiener Linien",
-    "category": "Störung",
-    "title": "1: Polizeieinsatz",
-    "description": "Linie 1: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "63da0a693c3cade54082d11235f33ad2c470d9015d5662a310a9f542e55f2972",
-    "pubDate": "2026-12-04T09:38:00+01:00",
-    "starts_at": "2026-12-04T09:38:00+01:00",
-    "ends_at": null,
-    "_identity": "wl|störung|L=1|D=2026-12-04|TK=polizeieinsatz",
-    "_wl_ids": [
-      "I20261204-0013"
-    ],
-    "_incident_start": "2026-12-04T09:38:00+01:00"
   },
   {
     "source": "Wiener Linien",
@@ -758,22 +726,6 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
-    "title": "27: Verkehrsunfall",
-    "description": "Linie 27: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "2944c0ef3d90e6a01626e659ff945114566768f92f2cfcb4aacd173962aa18ee",
-    "pubDate": "2026-12-04T09:01:00+01:00",
-    "starts_at": "2026-12-04T09:01:00+01:00",
-    "ends_at": null,
-    "_identity": "wl|störung|L=27|D=2026-12-04|TK=27 verkehrsunfall",
-    "_wl_ids": [
-      "I20261204-0010"
-    ],
-    "_incident_start": "2026-12-04T09:01:00+01:00"
-  },
-  {
-    "source": "Wiener Linien",
-    "category": "Störung",
     "title": "37A: Busse halten Pasettistraße vor Hellwagstraße (bei Linie 5A)",
     "description": "Bauarbeiten\nBusse halten Pasettistraße vor Hellwagstraße (bei Linie 5A)",
     "link": "https://www.wienerlinien.at/betriebsinfo",
@@ -782,22 +734,6 @@
     "starts_at": "2026-12-03T00:00:21+01:00",
     "ends_at": "2026-12-04T23:59:59+01:00",
     "_identity": "wl|störung|L=37A|D=2026-12-03|TK=busse halten pasettistrasse vor hellwagstrasse bei linie 5a"
-  },
-  {
-    "source": "Wiener Linien",
-    "category": "Störung",
-    "title": "52: Rettungseinsatz Betrieb ab Winckelmannstraße",
-    "description": "Linie 52: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "135dc138ba98273ad144d64ca134b6893a89c99daba5bd7077ef978a587e1c53",
-    "pubDate": "2026-12-04T09:12:00+01:00",
-    "starts_at": "2026-12-04T09:20:16+01:00",
-    "ends_at": null,
-    "_identity": "wl|störung|L=52|D=2026-12-04|TK=rettungseinsatz",
-    "_wl_ids": [
-      "I20261204-0011"
-    ],
-    "_incident_start": "2026-12-04T09:12:00+01:00"
   },
   {
     "source": "Wiener Linien",
@@ -814,34 +750,18 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
-    "title": "5: Fahrtbehinderung Falschparker",
+    "title": "5: Falschparker",
     "description": "Linie 5: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
     "link": "https://www.wienerlinien.at/betriebsinfo",
     "guid": "640e4ca4efdbfef0a155fa52b7f4ecf6eb12034e52fd20e8e21388ce8954f7a5",
     "pubDate": "2026-12-04T09:59:00+01:00",
-    "starts_at": "2026-12-04T10:11:50+01:00",
+    "starts_at": "2026-12-04T09:59:00+01:00",
     "ends_at": null,
     "_identity": "wl|störung|L=5|D=2026-12-04|TK=falschparker",
     "_wl_ids": [
       "I20261204-0014"
     ],
     "_incident_start": "2026-12-04T09:59:00+01:00"
-  },
-  {
-    "source": "Wiener Linien",
-    "category": "Störung",
-    "title": "60: Rettungseinsatz Betrieb ab Winckelmannstraße",
-    "description": "Linie 60: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "911f0fcc6fdfed00c2ef81140492f9b6ca350247d2d5a8e0bed2784b7bb92789",
-    "pubDate": "2026-12-04T09:12:00+01:00",
-    "starts_at": "2026-12-04T09:20:16+01:00",
-    "ends_at": null,
-    "_identity": "wl|störung|L=60|D=2026-12-04|TK=rettungseinsatz",
-    "_wl_ids": [
-      "I20261204-0011"
-    ],
-    "_incident_start": "2026-12-04T09:12:00+01:00"
   },
   {
     "source": "Wiener Linien",
@@ -864,7 +784,7 @@
     "guid": "eddff31c5e34cf838483d912c1f74034cc5d725285c266c86546ff511743c52d",
     "pubDate": "2026-12-04T09:38:00+01:00",
     "starts_at": "2026-12-04T09:38:00+01:00",
-    "ends_at": null,
+    "ends_at": "2026-12-04T12:30:00+01:00",
     "_identity": "wl|störung|L=6|D=2026-12-04|TK=polizeieinsatz",
     "_wl_ids": [
       "I20261204-0013"
@@ -880,7 +800,7 @@
     "guid": "2caeb4baf3b29e0e30d9eeefd3e4438d2d58294d03eb90f5e10bc6f2d98754f7",
     "pubDate": "2026-12-04T10:26:00+01:00",
     "starts_at": "2026-12-04T10:26:00+01:00",
-    "ends_at": null,
+    "ends_at": "2026-12-04T11:34:00+01:00",
     "_identity": "wl|störung|L=71|D=2026-12-04|TK=71 verkehrsunfall",
     "_wl_ids": [
       "I20261204-0015"
@@ -910,38 +830,6 @@
     "starts_at": "2026-12-03T00:00:25+01:00",
     "ends_at": "2026-12-04T23:59:59+01:00",
     "_identity": "wl|störung|L=80A|D=2026-12-03|TK=betrieb ab vivariumstrasse 2"
-  },
-  {
-    "source": "Wiener Linien",
-    "category": "Störung",
-    "title": "9: Fahrtbehinderung Falschparker",
-    "description": "Linie 9: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "abc04ceb8ce4222ae87d913017de666c1c7b4270cf4d71087618d14cd9b72386",
-    "pubDate": "2026-12-04T10:30:00+01:00",
-    "starts_at": "2026-12-04T10:31:24+01:00",
-    "ends_at": null,
-    "_identity": "wl|störung|L=9|D=2026-12-04|TK=falschparker",
-    "_wl_ids": [
-      "I20261204-0016"
-    ],
-    "_incident_start": "2026-12-04T10:30:00+01:00"
-  },
-  {
-    "source": "Wiener Linien",
-    "category": "Störung",
-    "title": "O: Verkehrsunfall",
-    "description": "Linie O: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "ee9d3f3d2f7894fa11d971e1ac5f847be3f219359a43a6a87138d443f4bb3996",
-    "pubDate": "2026-12-04T08:29:00+01:00",
-    "starts_at": "2026-12-04T08:29:00+01:00",
-    "ends_at": null,
-    "_identity": "wl|störung|L=O|D=2026-12-04|TK=o verkehrsunfall",
-    "_wl_ids": [
-      "I20261204-0009"
-    ],
-    "_incident_start": "2026-12-04T08:29:00+01:00"
   },
   {
     "source": "Wiener Linien",
