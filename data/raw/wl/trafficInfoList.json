@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261204-0039-F01, I20261204-0042, I20261204-0024-F01, I20261204-0038, I20261204-0031-F01, I20261204-0040, I20261204-0043, I20261020-0029, I20261204-0037, I20260909-0007, I20260925-0011"
+    "trafficInfoNameList": "I20261204-0039-F01, I20261204-0042, I20261204-0043-F02, I20261204-0043-F03, I20261204-0024-F01, I20261204-0031-F01, I20261204-0040, I20261204-0038-F01, I20261020-0029, I20261204-0037, I20260909-0007, I20260925-0011"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R401-101, R293-474, R318-437, R2345-127, R2380-626, R2379-626, R2373-126, R2373-127, R2373-125, R2372-125, R2371-125, R2370-125, R2359-125, R2343-626, R1881-101, R1880-101, R2558-125, R1884-101, R1883-101, R1882-101, R2343-125, R2378-626, R1876-101, R1875-101, R3886-480, R1974-466, R1199-205, R846-118, R844-118, R845-118, R284-118, R304-118, R834-118, R835-118, R303-118, R17-0, R47-0, R337-170, R336-170, R335-170, R334-170, R2645-170, R176-170, R2254-111, R1925-111, R1926-111, R1932-0, R1931-0, R299-170, R1930-170, R1933-0, R2260-111, R1930-111, R1660-462, R174-170, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R401-101, R293-474, R318-437, R1880-101, R1876-101, R1875-101, R1884-101, R1883-101, R1882-101, R1881-101, R2558-125, R2345-127, R2380-626, R2379-626, R2373-126, R2373-127, R2373-125, R2372-125, R2371-125, R2370-125, R2359-125, R2343-626, R2343-125, R2378-626, R3886-480, R1974-466, R1199-205, R284-118, R846-118, R845-118, R844-118, R304-118, R834-118, R835-118, R303-118, R17-0, R47-0, R337-170, R334-170, R335-170, R336-170, R2645-170, R176-170, R174-170, R118-136, R119-136, R115-136, R116-136, R117-136, R19-136, R18-136, R15-136, R14-136, R13-136, R17-136, R17-101, R22-101, R21-101, R20-101, R19-101, R18-101, R15-101, R14-101, R13-101, R15-171, R13-171, R14-171, R19-171, R18-171, R17-171, R81-171, R46-171, R45-171, R44-171, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -317,18 +317,18 @@
       "O": "ptTram"
      }
     },
-    "description": "Linie O: Umleitung in Richtung Raxstraße zwischen Hintere Zollamtsstraße und Quartier Belvedere S über Stubentor U und Schwarzenbergplatz. Voraussichtliche Dauer: 19:30 Uhr. Grund: Schadhaftes Fahrzeug im Haltestellenbereich Marxergasse.",
-    "descriptionHTML": "<p>Linie O:<br>Umleitung in Richtung Raxstraße<br>zwischen Hintere Zollamtsstraße und Quartier Belvedere S<br>über Stubentor U und Schwarzenbergplatz.</p><p>Voraussichtliche Dauer: 19:30 Uhr.</p><p>Grund: Schadhaftes Fahrzeug im Haltestellenbereich Marxergasse.</p>",
+    "description": "Linie O: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie O: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p>Linie O:<br>Umleitung in Richtung Raxstraße<br>zwischen Hintere Zollamtsstraße und Quartier Belvedere S<br>über Stubentor U und Schwarzenbergplatz.</p><p>Voraussichtliche Dauer: 19:30 Uhr.</p><p>Grund: Schadhaftes Fahrzeug im Haltestellenbereich Marxergasse.</p>",
-       "descriptionPlain": "Linie O: Umleitung in Richtung Raxstraße zwischen Hintere Zollamtsstraße und Quartier Belvedere S über Stubentor U und Schwarzenbergplatz. Voraussichtliche Dauer: 19:30 Uhr. Grund: Schadhaftes Fahrzeug im Haltestellenbereich Marxergasse.",
+       "descriptionHtml": "<p>Linie O: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie O: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
        "title": "O: Schadhaftes Fahrzeug"
       }
      }
     ],
-    "name": "I20261204-0038",
+    "name": "I20261204-0038-F01",
     "owner": "WL",
     "parentName": "I20261204-0038",
     "priority": "1",
@@ -350,8 +350,9 @@
     ],
     "status": "active",
     "time": {
-     "created": "2026-12-04T17:51:00.000+0100",
-     "lastUpdate": "2026-12-04T18:52:00.000+0100",
+     "created": "2026-12-04T19:14:00.000+0100",
+     "lastUpdate": "2026-12-04T19:14:00.000+0100",
+     "resume": "2026-12-04T19:14:00.000+0100",
      "start": "2026-12-04T17:50:00.000+0100"
     },
     "title": "O: Schadhaftes Fahrzeug"
@@ -520,23 +521,21 @@
     "alertCauseId": 14,
     "attributes": {
      "relatedLineTypes": {
-      "1": "ptTram",
-      "71": "ptTram",
       "D": "ptTram"
      }
     },
-    "description": "Linie 1: Fahrtbehinderung in Richtung Prater Hauptallee. Linie D: Fahrtbehinderung in Richtung Nußdorf, Beethovengang. Linie 71: Fahrtbehinderung in Richtung Schottenring U. Voraussichtliche Dauer: 19:30 Uhr. Grund: Rettungseinsatz im Haltestellenbereich Schottentor U.",
-    "descriptionHTML": "<p><strong>Linie 1:</strong><br>Fahrtbehinderung in Richtung Prater Hauptallee.<br><br><strong>Linie D:</strong><br>Fahrtbehinderung in Richtung Nußdorf, Beethovengang.<br><br><strong>Linie 71:</strong><br>Fahrtbehinderung in Richtung Schottenring U.<br></p><p>Voraussichtliche Dauer: 19:30 Uhr.</p><p>Grund: Rettungseinsatz im Haltestellenbereich Schottentor U.</p>",
+    "description": "Linie D: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie D: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p><strong>Linie 1:</strong><br>Fahrtbehinderung in Richtung Prater Hauptallee.<br><br><strong>Linie D:</strong><br>Fahrtbehinderung in Richtung Nußdorf, Beethovengang.<br><br><strong>Linie 71:</strong><br>Fahrtbehinderung in Richtung Schottenring U.<br></p><p>Voraussichtliche Dauer: 19:30 Uhr.</p><p>Grund: Rettungseinsatz im Haltestellenbereich Schottentor U.</p>",
-       "descriptionPlain": "Linie 1: Fahrtbehinderung in Richtung Prater Hauptallee. Linie D: Fahrtbehinderung in Richtung Nußdorf, Beethovengang. Linie 71: Fahrtbehinderung in Richtung Schottenring U. Voraussichtliche Dauer: 19:30 Uhr. Grund: Rettungseinsatz im Haltestellenbereich Schottentor U.",
-       "title": "1, D, 71: Rettungseinsatz"
+       "descriptionHtml": "<p>Linie D: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie D: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "D: Rettungseinsatz"
       }
      }
     ],
-    "name": "I20261204-0043",
+    "name": "I20261204-0043-F02",
     "owner": "WL",
     "parentName": "I20261204-0043",
     "priority": "1",
@@ -544,21 +543,57 @@
     "reasonName": "Rettungseinsatz",
     "refTrafficInfoCategoryId": 2,
     "relatedLines": [
-     "1",
-     "D",
-     "71"
+     "D"
     ],
     "relatedLinesDetails": [
-     {
-      "lineId": 101,
-      "lineName": "1",
-      "vehicleType": "ptTram"
-     },
      {
       "lineId": 136,
       "lineName": "D",
       "vehicleType": "ptTram"
-     },
+     }
+    ],
+    "relatedStops": [
+     46
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-04T19:10:00.000+0100",
+     "lastUpdate": "2026-12-04T19:10:00.000+0100",
+     "resume": "2026-12-04T19:10:00.000+0100",
+     "start": "2026-12-04T18:58:00.000+0100"
+    },
+    "title": "D: Rettungseinsatz"
+   },
+   {
+    "alertCause": "emergency medical services",
+    "alertCauseId": 14,
+    "attributes": {
+     "relatedLineTypes": {
+      "71": "ptTram"
+     }
+    },
+    "description": "Linie 71: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 71: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 71: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 71: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "71: Rettungseinsatz"
+      }
+     }
+    ],
+    "name": "I20261204-0043-F03",
+    "owner": "WL",
+    "parentName": "I20261204-0043",
+    "priority": "1",
+    "reasonId": 9,
+    "reasonName": "Rettungseinsatz",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "71"
+    ],
+    "relatedLinesDetails": [
      {
       "lineId": 171,
       "lineName": "71",
@@ -570,11 +605,127 @@
     ],
     "status": "active",
     "time": {
-     "created": "2026-12-04T19:00:00.000+0100",
-     "lastUpdate": "2026-12-04T19:00:00.000+0100",
+     "created": "2026-12-04T19:10:00.000+0100",
+     "lastUpdate": "2026-12-04T19:10:00.000+0100",
+     "resume": "2026-12-04T19:10:00.000+0100",
      "start": "2026-12-04T18:58:00.000+0100"
     },
-    "title": "1, D, 71: Rettungseinsatz"
+    "title": "71: Rettungseinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
+    "name": "R115-136",
+    "owner": "WL",
+    "parentName": "R115-136",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "D"
+    ],
+    "relatedStops": [
+     115
+    ],
+    "time": {
+     "end": "2026-12-04T20:01:00.000+0100",
+     "start": "2026-12-04T19:02:12.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
+    "name": "R116-136",
+    "owner": "WL",
+    "parentName": "R116-136",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "D"
+    ],
+    "relatedStops": [
+     116
+    ],
+    "time": {
+     "end": "2026-12-04T20:01:00.000+0100",
+     "start": "2026-12-04T19:02:12.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
+    "name": "R117-136",
+    "owner": "WL",
+    "parentName": "R117-136",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "D"
+    ],
+    "relatedStops": [
+     117
+    ],
+    "time": {
+     "end": "2026-12-04T20:01:00.000+0100",
+     "start": "2026-12-04T19:02:12.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
+    "name": "R118-136",
+    "owner": "WL",
+    "parentName": "R118-136",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "D"
+    ],
+    "relatedStops": [
+     118
+    ],
+    "time": {
+     "end": "2026-12-04T20:01:00.000+0100",
+     "start": "2026-12-04T19:02:12.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
+    "name": "R119-136",
+    "owner": "WL",
+    "parentName": "R119-136",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "D"
+    ],
+    "relatedStops": [
+     119
+    ],
+    "time": {
+     "end": "2026-12-04T20:01:00.000+0100",
+     "start": "2026-12-04T19:02:12.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
    },
    {
     "alertCause": "undefined alert cause",
@@ -602,25 +753,209 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nFalschparker",
-    "name": "R1660-462",
+    "description": "Rettungseinsatz\nBetrieb ab Julius-Raab-Platz",
+    "name": "R13-101",
     "owner": "WL",
-    "parentName": "R1660-462",
+    "parentName": "R13-101",
     "priority": "1",
     "reasonId": 0,
     "reasonName": "undefined",
     "refTrafficInfoCategoryId": 3,
     "relatedLines": [
-     "62A"
+     "1"
     ],
     "relatedStops": [
-     1660
+     13
     ],
     "time": {
-     "end": "2026-12-04T19:22:00.000+0100",
-     "start": "2026-12-04T18:23:08.000+0100"
+     "end": "2026-12-04T20:05:00.000+0100",
+     "start": "2026-12-04T19:06:12.000+0100"
     },
-    "title": "Fahrtbehinderung\nFalschparker"
+    "title": "Rettungseinsatz\nBetrieb ab Julius-Raab-Platz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Rettungseinsatz\nBetrieb ab Schottentor",
+    "name": "R13-136",
+    "owner": "WL",
+    "parentName": "R13-136",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "D"
+    ],
+    "relatedStops": [
+     13
+    ],
+    "time": {
+     "end": "2026-12-04T20:05:00.000+0100",
+     "start": "2026-12-04T19:05:42.000+0100"
+    },
+    "title": "Rettungseinsatz\nBetrieb ab Schottentor"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
+    "name": "R13-171",
+    "owner": "WL",
+    "parentName": "R13-171",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "71"
+    ],
+    "relatedStops": [
+     13
+    ],
+    "time": {
+     "end": "2026-12-04T20:06:00.000+0100",
+     "start": "2026-12-04T19:07:12.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Rettungseinsatz\nBetrieb ab Julius-Raab-Platz",
+    "name": "R14-101",
+    "owner": "WL",
+    "parentName": "R14-101",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "1"
+    ],
+    "relatedStops": [
+     14
+    ],
+    "time": {
+     "end": "2026-12-04T20:05:00.000+0100",
+     "start": "2026-12-04T19:06:12.000+0100"
+    },
+    "title": "Rettungseinsatz\nBetrieb ab Julius-Raab-Platz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Rettungseinsatz\nBetrieb ab Schottentor",
+    "name": "R14-136",
+    "owner": "WL",
+    "parentName": "R14-136",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "D"
+    ],
+    "relatedStops": [
+     14
+    ],
+    "time": {
+     "end": "2026-12-04T20:05:00.000+0100",
+     "start": "2026-12-04T19:05:42.000+0100"
+    },
+    "title": "Rettungseinsatz\nBetrieb ab Schottentor"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
+    "name": "R14-171",
+    "owner": "WL",
+    "parentName": "R14-171",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "71"
+    ],
+    "relatedStops": [
+     14
+    ],
+    "time": {
+     "end": "2026-12-04T20:06:00.000+0100",
+     "start": "2026-12-04T19:07:12.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Rettungseinsatz\nBetrieb ab Julius-Raab-Platz",
+    "name": "R15-101",
+    "owner": "WL",
+    "parentName": "R15-101",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "1"
+    ],
+    "relatedStops": [
+     15
+    ],
+    "time": {
+     "end": "2026-12-04T20:05:00.000+0100",
+     "start": "2026-12-04T19:06:12.000+0100"
+    },
+    "title": "Rettungseinsatz\nBetrieb ab Julius-Raab-Platz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Rettungseinsatz\nBetrieb ab Schottentor",
+    "name": "R15-136",
+    "owner": "WL",
+    "parentName": "R15-136",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "D"
+    ],
+    "relatedStops": [
+     15
+    ],
+    "time": {
+     "end": "2026-12-04T20:05:00.000+0100",
+     "start": "2026-12-04T19:05:42.000+0100"
+    },
+    "title": "Rettungseinsatz\nBetrieb ab Schottentor"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
+    "name": "R15-171",
+    "owner": "WL",
+    "parentName": "R15-171",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "71"
+    ],
+    "relatedStops": [
+     15
+    ],
+    "time": {
+     "end": "2026-12-04T20:06:00.000+0100",
+     "start": "2026-12-04T19:07:12.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
    },
    {
     "alertCause": "undefined alert cause",
@@ -641,6 +976,75 @@
      "start": "2026-12-04T15:57:23.000+0100"
     },
     "title": "Veranstaltung \nHaltestelle wird nicht eingehalten\n\n"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Rettungseinsatz\nBetrieb ab Julius-Raab-Platz",
+    "name": "R17-101",
+    "owner": "WL",
+    "parentName": "R17-101",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "1"
+    ],
+    "relatedStops": [
+     17
+    ],
+    "time": {
+     "end": "2026-12-04T20:05:00.000+0100",
+     "start": "2026-12-04T19:06:12.000+0100"
+    },
+    "title": "Rettungseinsatz\nBetrieb ab Julius-Raab-Platz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Rettungseinsatz\nBetrieb ab Schottentor",
+    "name": "R17-136",
+    "owner": "WL",
+    "parentName": "R17-136",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "D"
+    ],
+    "relatedStops": [
+     17
+    ],
+    "time": {
+     "end": "2026-12-04T20:05:00.000+0100",
+     "start": "2026-12-04T19:05:42.000+0100"
+    },
+    "title": "Rettungseinsatz\nBetrieb ab Schottentor"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
+    "name": "R17-171",
+    "owner": "WL",
+    "parentName": "R17-171",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "71"
+    ],
+    "relatedStops": [
+     17
+    ],
+    "time": {
+     "end": "2026-12-04T20:06:00.000+0100",
+     "start": "2026-12-04T19:07:12.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
    },
    {
     "alertCause": "undefined alert cause",
@@ -687,6 +1091,75 @@
      "start": "2026-12-04T17:51:38.000+0100"
     },
     "title": "Schadhafter Zug\nBetrieb ab Quartier Belvedere"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Rettungseinsatz\nBetrieb ab Julius-Raab-Platz",
+    "name": "R18-101",
+    "owner": "WL",
+    "parentName": "R18-101",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "1"
+    ],
+    "relatedStops": [
+     18
+    ],
+    "time": {
+     "end": "2026-12-04T20:05:00.000+0100",
+     "start": "2026-12-04T19:06:12.000+0100"
+    },
+    "title": "Rettungseinsatz\nBetrieb ab Julius-Raab-Platz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Rettungseinsatz\nBetrieb ab Schottentor",
+    "name": "R18-136",
+    "owner": "WL",
+    "parentName": "R18-136",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "D"
+    ],
+    "relatedStops": [
+     18
+    ],
+    "time": {
+     "end": "2026-12-04T20:05:00.000+0100",
+     "start": "2026-12-04T19:02:12.000+0100"
+    },
+    "title": "Rettungseinsatz\nBetrieb ab Schottentor"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
+    "name": "R18-171",
+    "owner": "WL",
+    "parentName": "R18-171",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "71"
+    ],
+    "relatedStops": [
+     18
+    ],
+    "time": {
+     "end": "2026-12-04T20:06:00.000+0100",
+     "start": "2026-12-04T19:07:12.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
    },
    {
     "alertCause": "undefined alert cause",
@@ -852,23 +1325,46 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
-    "name": "R1925-111",
+    "description": "Rettungseinsatz\nBetrieb ab Julius-Raab-Platz",
+    "name": "R19-101",
     "owner": "WL",
-    "parentName": "R1925-111",
+    "parentName": "R19-101",
     "priority": "1",
     "reasonId": 0,
     "reasonName": "undefined",
     "refTrafficInfoCategoryId": 3,
     "relatedLines": [
-     "11"
+     "1"
     ],
     "relatedStops": [
-     1925
+     19
     ],
     "time": {
-     "end": "2026-12-04T19:01:00.000+0100",
-     "start": "2026-12-04T18:01:38.000+0100"
+     "end": "2026-12-04T20:05:00.000+0100",
+     "start": "2026-12-04T19:06:12.000+0100"
+    },
+    "title": "Rettungseinsatz\nBetrieb ab Julius-Raab-Platz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
+    "name": "R19-136",
+    "owner": "WL",
+    "parentName": "R19-136",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "D"
+    ],
+    "relatedStops": [
+     19
+    ],
+    "time": {
+     "end": "2026-12-04T20:01:00.000+0100",
+     "start": "2026-12-04T19:02:12.000+0100"
     },
     "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
    },
@@ -876,130 +1372,24 @@
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
     "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
-    "name": "R1926-111",
+    "name": "R19-171",
     "owner": "WL",
-    "parentName": "R1926-111",
+    "parentName": "R19-171",
     "priority": "1",
     "reasonId": 0,
     "reasonName": "undefined",
     "refTrafficInfoCategoryId": 3,
     "relatedLines": [
-     "11"
+     "71"
     ],
     "relatedStops": [
-     1926
+     19
     ],
     "time": {
-     "end": "2026-12-04T19:01:00.000+0100",
-     "start": "2026-12-04T18:01:38.000+0100"
+     "end": "2026-12-04T20:06:00.000+0100",
+     "start": "2026-12-04T19:07:12.000+0100"
     },
     "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Rettungseinsatz\nBetrieb ab Quellenplatz",
-    "name": "R1930-111",
-    "owner": "WL",
-    "parentName": "R1930-111",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "11"
-    ],
-    "relatedStops": [
-     1930
-    ],
-    "time": {
-     "end": "2026-12-04T19:08:00.000+0100",
-     "start": "2026-12-04T18:08:39.000+0100"
-    },
-    "title": "Rettungseinsatz\nBetrieb ab Quellenplatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Rettungseinsatz\nBetrieb ab Quellenplatz",
-    "name": "R1930-170",
-    "owner": "WL",
-    "parentName": "R1930-170",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "O"
-    ],
-    "relatedStops": [
-     1930
-    ],
-    "time": {
-     "end": "2026-12-04T19:04:00.000+0100",
-     "start": "2026-12-04T18:05:09.000+0100"
-    },
-    "title": "Rettungseinsatz\nBetrieb ab Quellenplatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Rettungseinsatz\nBetrieb ab\nQuellenplatz\n",
-    "name": "R1931-0",
-    "owner": "WL",
-    "parentName": "R1931-0",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedStops": [
-     1931
-    ],
-    "time": {
-     "end": "2026-12-04T19:01:00.000+0100",
-     "start": "2026-12-04T18:02:38.000+0100"
-    },
-    "title": "Rettungseinsatz\nBetrieb ab\nQuellenplatz\n"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Rettungseinsatz\nBetrieb ab\nQuellenplatz\n",
-    "name": "R1932-0",
-    "owner": "WL",
-    "parentName": "R1932-0",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedStops": [
-     1932
-    ],
-    "time": {
-     "end": "2026-12-04T19:01:00.000+0100",
-     "start": "2026-12-04T18:02:38.000+0100"
-    },
-    "title": "Rettungseinsatz\nBetrieb ab\nQuellenplatz\n"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Rettungseinsatz\nZüge halten bei\nLinie 6\n",
-    "name": "R1933-0",
-    "owner": "WL",
-    "parentName": "R1933-0",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedStops": [
-     1933
-    ],
-    "time": {
-     "end": "2026-12-04T19:05:00.000+0100",
-     "start": "2026-12-04T18:05:39.000+0100"
-    },
-    "title": "Rettungseinsatz\nZüge halten bei\nLinie 6\n"
    },
    {
     "alertCause": "undefined alert cause",
@@ -1027,48 +1417,71 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
-    "name": "R2254-111",
+    "description": "Rettungseinsatz\nBetrieb ab Julius-Raab-Platz",
+    "name": "R20-101",
     "owner": "WL",
-    "parentName": "R2254-111",
+    "parentName": "R20-101",
     "priority": "1",
     "reasonId": 0,
     "reasonName": "undefined",
     "refTrafficInfoCategoryId": 3,
     "relatedLines": [
-     "11"
+     "1"
     ],
     "relatedStops": [
-     2254
+     20
     ],
     "time": {
-     "end": "2026-12-04T19:01:00.000+0100",
-     "start": "2026-12-04T18:01:36.000+0100"
+     "end": "2026-12-04T20:05:00.000+0100",
+     "start": "2026-12-04T19:06:12.000+0100"
     },
-    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+    "title": "Rettungseinsatz\nBetrieb ab Julius-Raab-Platz"
    },
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Rettungseinsatz\nBetrieb ab Quellenplatz",
-    "name": "R2260-111",
+    "description": "Rettungseinsatz\nBetrieb ab Julius-Raab-Platz",
+    "name": "R21-101",
     "owner": "WL",
-    "parentName": "R2260-111",
+    "parentName": "R21-101",
     "priority": "1",
     "reasonId": 0,
     "reasonName": "undefined",
     "refTrafficInfoCategoryId": 3,
     "relatedLines": [
-     "11"
+     "1"
     ],
     "relatedStops": [
-     2260
+     21
     ],
     "time": {
-     "end": "2026-12-04T19:08:00.000+0100",
-     "start": "2026-12-04T18:08:37.000+0100"
+     "end": "2026-12-04T20:05:00.000+0100",
+     "start": "2026-12-04T19:06:12.000+0100"
     },
-    "title": "Rettungseinsatz\nBetrieb ab Quellenplatz"
+    "title": "Rettungseinsatz\nBetrieb ab Julius-Raab-Platz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Rettungseinsatz\nBetrieb ab Julius-Raab-Platz",
+    "name": "R22-101",
+    "owner": "WL",
+    "parentName": "R22-101",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "1"
+    ],
+    "relatedStops": [
+     22
+    ],
+    "time": {
+     "end": "2026-12-04T20:05:00.000+0100",
+     "start": "2026-12-04T19:06:12.000+0100"
+    },
+    "title": "Rettungseinsatz\nBetrieb ab Julius-Raab-Platz"
    },
    {
     "alertCause": "undefined alert cause",
@@ -1464,29 +1877,6 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Rettungseinsatz\nBetrieb ab Quellenplatz",
-    "name": "R299-170",
-    "owner": "WL",
-    "parentName": "R299-170",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "O"
-    ],
-    "relatedStops": [
-     299
-    ],
-    "time": {
-     "end": "2026-12-04T19:04:00.000+0100",
-     "start": "2026-12-04T18:05:07.000+0100"
-    },
-    "title": "Rettungseinsatz\nBetrieb ab Quellenplatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
     "description": "Verkehrsunfall\nBetrieb ab St Marx <",
     "name": "R303-118",
     "owner": "WL",
@@ -1694,6 +2084,75 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
+    "description": "Rettungseinsatz\nBetrieb ab Schwarzenbergplatz",
+    "name": "R44-171",
+    "owner": "WL",
+    "parentName": "R44-171",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "71"
+    ],
+    "relatedStops": [
+     44
+    ],
+    "time": {
+     "end": "2026-12-04T20:08:00.000+0100",
+     "start": "2026-12-04T19:09:13.000+0100"
+    },
+    "title": "Rettungseinsatz\nBetrieb ab Schwarzenbergplatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Rettungseinsatz\nBetrieb ab Schwarzenbergplatz",
+    "name": "R45-171",
+    "owner": "WL",
+    "parentName": "R45-171",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "71"
+    ],
+    "relatedStops": [
+     45
+    ],
+    "time": {
+     "end": "2026-12-04T20:08:00.000+0100",
+     "start": "2026-12-04T19:09:13.000+0100"
+    },
+    "title": "Rettungseinsatz\nBetrieb ab Schwarzenbergplatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Rettungseinsatz\nBetrieb ab Schwarzenbergplatz",
+    "name": "R46-171",
+    "owner": "WL",
+    "parentName": "R46-171",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "71"
+    ],
+    "relatedStops": [
+     46
+    ],
+    "time": {
+     "end": "2026-12-04T20:08:00.000+0100",
+     "start": "2026-12-04T19:09:13.000+0100"
+    },
+    "title": "Rettungseinsatz\nBetrieb ab Schwarzenbergplatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
     "description": "Veranstaltung \nHaltestelle wird nicht eingehalten\n\n",
     "name": "R47-0",
     "owner": "WL",
@@ -1710,6 +2169,29 @@
      "start": "2026-12-04T15:57:23.000+0100"
     },
     "title": "Veranstaltung \nHaltestelle wird nicht eingehalten\n\n"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
+    "name": "R81-171",
+    "owner": "WL",
+    "parentName": "R81-171",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "71"
+    ],
+    "relatedStops": [
+     81
+    ],
+    "time": {
+     "end": "2026-12-04T20:06:00.000+0100",
+     "start": "2026-12-04T19:07:12.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
    },
    {
     "alertCause": "undefined alert cause",
