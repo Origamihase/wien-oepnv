@@ -6,7 +6,7 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20260925-0011, I20261205-0006-F01, I20260909-0007, I20261205-0007"
+    "trafficInfoNameList": "I20261205-0008-F01, I20260925-0011, I20260909-0007"
    },
    {
     "id": 3,
@@ -138,69 +138,23 @@
     "alertCauseId": 53,
     "attributes": {
      "relatedLineTypes": {
-      "1": "ptTram"
-     }
-    },
-    "description": "Linie 1: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 1: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 1: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 1: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "1: Schadhaftes Fahrzeug"
-      }
-     }
-    ],
-    "location": "Knollgasse",
-    "name": "I20261205-0006-F01",
-    "owner": "WL",
-    "parentName": "I20261205-0006",
-    "priority": "1",
-    "reasonId": 20,
-    "reasonName": "Schadhaftes Fahrzeug",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "1"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 101,
-      "lineName": "1",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-05T05:42:00.000+0100",
-     "lastUpdate": "2026-12-05T05:42:00.000+0100",
-     "resume": "2026-12-05T05:42:00.000+0100",
-     "start": "2026-12-05T05:18:00.000+0100"
-    },
-    "title": "1: Schadhaftes Fahrzeug"
-   },
-   {
-    "alertCause": "defective vehicle",
-    "alertCauseId": 53,
-    "attributes": {
-     "relatedLineTypes": {
       "U4": "ptMetro"
      }
     },
-    "description": "Linie U4: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
-    "descriptionHTML": "<p><strong>Linie U4:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Schadhaftes Fahrzeug.</p>",
+    "description": "Linie U4: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie U4: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p><strong>Linie U4:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Schadhaftes Fahrzeug.</p>",
-       "descriptionPlain": "Linie U4: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
-       "title": "U4: Verspätungen"
+       "descriptionHtml": "<p>Linie U4: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie U4: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "U4: Schadhaftes Fahrzeug"
       }
      }
     ],
-    "name": "I20261205-0007",
+    "name": "I20261205-0008-F01",
     "owner": "WL",
-    "parentName": "I20261205-0007",
+    "parentName": "I20261205-0008",
     "priority": "1",
     "reasonId": 20,
     "reasonName": "Schadhaftes Fahrzeug",
@@ -216,17 +170,16 @@
      }
     ],
     "relatedStops": [
-     4403
+     4435
     ],
     "status": "active",
     "time": {
-     "created": "2026-12-05T06:54:00.000+0100",
-     "end": "2026-12-05T08:21:00.000+0100",
-     "lastUpdate": "2026-12-05T06:54:00.000+0100",
-     "resume": "2026-12-05T06:53:00.000+0100",
-     "start": "2026-12-05T06:53:00.000+0100"
+     "created": "2026-12-05T07:24:00.000+0100",
+     "end": "2026-12-05T08:49:00.000+0100",
+     "lastUpdate": "2026-12-05T07:24:00.000+0100",
+     "start": "2026-12-05T07:21:00.000+0100"
     },
-    "title": "U4: Verspätungen"
+    "title": "U4: Schadhaftes Fahrzeug"
    },
    {
     "alertCause": "undefined alert cause",
