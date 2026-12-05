@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261205-0036-F01, I20261205-0038, I20261205-0041, I20261205-0032-F02, I20261205-0034-F02, I20260909-0007, I20261205-0037, I20261205-0040-F01, I20261205-0040-F02, I20261205-0040-F03, I20261205-0040-F04, I20261205-0040-F05, I20260925-0011"
+    "trafficInfoNameList": "I20260909-0007, I20260925-0011, I20261205-0034-F02, I20261205-0036-F01, I20261205-0037, I20261205-0040-F01, I20261205-0040-F02, I20261205-0040-F03, I20261205-0040-F04, I20261205-0040-F05, I20261205-0041-F01, I20261205-0042-F01, I20261205-0042-F02, I20261205-0042-F03, I20261205-0043"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R293-474, R318-437, R2371-125, R2370-125, R2359-125, R2378-626, R2345-127, R2380-626, R2379-626, R2373-126, R2373-127, R2373-125, R2372-125, R2343-626, R2343-125, R2558-125, R3886-480, R1974-466, R2904-401, R2915-401, R2947-401, R2920-401, R2922-401, R2940-401, R2920-403, R2947-403, R2940-403, R2922-403, R2904-403, R2915-403, R2910-401, R2922-402, R2915-402, R2388-402, R664-413, R688-413, R665-413, R3529-413, R3528-413, R3527-413, R17-0, R47-0, R1012-125, R1021-125, R211-137, R149-137, R150-137, R208-137, R209-137, R210-137, R1213-137, R214-137, R215-137, R1212-137, R188-137, R213-137, R150-138, R1212-138, R1213-138, R148-142, R150-142, R149-142, R493-142, R1212-142, R1213-142, R188-142, R1336-142, R148-141, R149-141, R150-141, R147-141, R188-141, R1212-141, R1213-141, R150-140, R148-140, R147-140, R149-140, R188-140, R1212-140, R1213-140, R189-0, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R318-437, R293-474, R2343-626, R2345-127, R2343-125, R2378-626, R2558-125, R2380-626, R2379-626, R2373-126, R2373-127, R2373-125, R2372-125, R2371-125, R2370-125, R2359-125, R3886-480, R1974-466, R2915-401, R2940-401, R2947-401, R2920-401, R2922-401, R2904-401, R2940-403, R2904-403, R2915-403, R2920-403, R2947-403, R2922-403, R2910-401, R2922-402, R2915-402, R2388-402, R47-0, R17-0, R211-137, R150-137, R149-137, R209-137, R210-137, R208-137, R1213-137, R188-137, R213-137, R214-137, R215-137, R1212-137, R150-138, R1213-138, R1212-138, R149-142, R150-142, R493-142, R148-142, R1213-142, R188-142, R1212-142, R1336-142, R148-141, R147-141, R149-141, R150-141, R188-141, R1213-141, R1212-141, R148-140, R150-140, R149-140, R147-140, R188-140, R1212-140, R1213-140, R189-0, R46-0, R45-0, R50-0, R49-0, R2183-127, R2186-127, R2185-127, R2184-127, R2176-127, R2175-127, R2182-127, R2179-127, R2178-127, R2177-127, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -132,52 +132,6 @@
      "start": "2026-09-25T08:55:00.000+0200"
     },
     "title": "26E: Gleisbauarbeiten"
-   },
-   {
-    "alertCause": "defective vehicle",
-    "alertCauseId": 53,
-    "attributes": {
-     "relatedLineTypes": {
-      "71": "ptTram"
-     }
-    },
-    "description": "Linie 71: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 71: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 71: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 71: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "71: Schadhaftes Fahrzeug"
-      }
-     }
-    ],
-    "location": "Simmeringer Hauptstraße / Grillgasse",
-    "name": "I20261205-0032-F02",
-    "owner": "WL",
-    "parentName": "I20261205-0032",
-    "priority": "1",
-    "reasonId": 20,
-    "reasonName": "Schadhaftes Fahrzeug",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "71"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 171,
-      "lineName": "71",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-05T16:05:00.000+0100",
-     "end": "2026-12-05T19:04:00.000+0100",
-     "lastUpdate": "2026-12-05T18:55:00.000+0100",
-     "start": "2026-12-05T15:54:00.000+0100"
-    },
-    "title": "71: Schadhaftes Fahrzeug"
    },
    {
     "alertCause": "vehicle on the line",
@@ -315,51 +269,6 @@
      "start": "2026-12-05T17:36:00.000+0100"
     },
     "title": "U4: Schadhaftes Fahrzeug"
-   },
-   {
-    "alertCause": "accident",
-    "alertCauseId": 77,
-    "attributes": {
-     "relatedLineTypes": {
-      "59A": "ptBusCity"
-     }
-    },
-    "description": "Linie 59A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsunfall.",
-    "descriptionHTML": "<p>Linie 59A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Verkehrsunfall.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 59A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Verkehrsunfall.</p>",
-       "descriptionPlain": "Linie 59A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsunfall.",
-       "title": "59A: Verkehrsunfall"
-      }
-     }
-    ],
-    "name": "I20261205-0038",
-    "owner": "WL",
-    "parentName": "I20261205-0038",
-    "priority": "1",
-    "reasonId": 12,
-    "reasonName": "Verkehrsunfall",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "59A"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 459,
-      "lineName": "59A",
-      "vehicleType": "ptBusCity"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-05T17:58:00.000+0100",
-     "lastUpdate": "2026-12-05T17:58:00.000+0100",
-     "resume": "2026-12-05T17:58:00.000+0100",
-     "start": "2026-12-05T17:58:00.000+0100"
-    },
-    "title": "59A: Verkehrsunfall"
    },
    {
     "alertCause": "police activity",
@@ -609,19 +518,19 @@
       "15A": "ptBusCity"
      }
     },
-    "description": "Die Linie 15A wird in beiden Richtungen zwischen Swatoschgasse und Am Kanal örtlich umgeleitet.Voraussichtliche Dauer: 19:45 Uhr.Grund: Fremder Verkehrsunfall im Bereich Grillgasse.",
-    "descriptionHTML": "<p>Die Linie 15A wird in beiden Richtungen zwischen Swatoschgasse und Am Kanal örtlich umgeleitet.</p><p>Voraussichtliche Dauer: 19:45 Uhr.</p><p>Grund: Fremder Verkehrsunfall im Bereich Grillgasse.</p>",
+    "description": "Linie 15A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 15A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p>Die Linie 15A wird in beiden Richtungen zwischen Swatoschgasse und Am Kanal örtlich umgeleitet.</p><p>Voraussichtliche Dauer: 19:45 Uhr.</p><p>Grund: Fremder Verkehrsunfall im Bereich Grillgasse.</p>",
-       "descriptionPlain": "Die Linie 15A wird in beiden Richtungen zwischen Swatoschgasse und Am Kanal örtlich umgeleitet.Voraussichtliche Dauer: 19:45 Uhr.Grund: Fremder Verkehrsunfall im Bereich Grillgasse.",
+       "descriptionHtml": "<p>Linie 15A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 15A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
        "title": "15A: Fremder Verkehrsunfall"
       }
      }
     ],
     "location": "Grillgasse",
-    "name": "I20261205-0041",
+    "name": "I20261205-0041-F01",
     "owner": "WL",
     "parentName": "I20261205-0041",
     "priority": "1",
@@ -640,57 +549,201 @@
     ],
     "status": "active",
     "time": {
-     "created": "2026-12-05T18:52:00.000+0100",
-     "lastUpdate": "2026-12-05T18:55:00.000+0100",
+     "created": "2026-12-05T19:09:00.000+0100",
+     "end": "2026-12-05T20:00:00.000+0100",
+     "lastUpdate": "2026-12-05T19:24:00.000+0100",
      "start": "2026-12-05T18:51:00.000+0100"
     },
     "title": "15A: Fremder Verkehrsunfall"
    },
    {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nwegen Polizeieinsatz",
-    "name": "R1012-125",
+    "alertCause": "police activity",
+    "alertCauseId": 3,
+    "attributes": {
+     "relatedLineTypes": {
+      "1": "ptTram"
+     }
+    },
+    "description": "Linie 1: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 1: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 1: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 1: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "1: Polizeieinsatz"
+      }
+     }
+    ],
+    "name": "I20261205-0042-F01",
     "owner": "WL",
-    "parentName": "R1012-125",
+    "parentName": "I20261205-0042",
     "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
+    "reasonId": 47,
+    "reasonName": "Polizeieinsatz",
+    "refTrafficInfoCategoryId": 2,
     "relatedLines": [
-     "25"
+     "1"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 101,
+      "lineName": "1",
+      "vehicleType": "ptTram"
+     }
     ],
     "relatedStops": [
-     1012
+     46
     ],
+    "status": "active",
     "time": {
-     "end": "2026-12-05T19:13:00.000+0100",
-     "start": "2026-12-05T18:14:15.000+0100"
+     "created": "2026-12-05T19:10:00.000+0100",
+     "lastUpdate": "2026-12-05T19:10:00.000+0100",
+     "resume": "2026-12-05T19:10:00.000+0100",
+     "start": "2026-12-05T19:05:00.000+0100"
     },
-    "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+    "title": "1: Polizeieinsatz"
    },
    {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nwegen Polizeieinsatz",
-    "name": "R1021-125",
+    "alertCause": "police activity",
+    "alertCauseId": 3,
+    "attributes": {
+     "relatedLineTypes": {
+      "D": "ptTram"
+     }
+    },
+    "description": "Linie D: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie D: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie D: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie D: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "D: Polizeieinsatz"
+      }
+     }
+    ],
+    "name": "I20261205-0042-F02",
     "owner": "WL",
-    "parentName": "R1021-125",
+    "parentName": "I20261205-0042",
     "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
+    "reasonId": 47,
+    "reasonName": "Polizeieinsatz",
+    "refTrafficInfoCategoryId": 2,
     "relatedLines": [
-     "25"
+     "D"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 136,
+      "lineName": "D",
+      "vehicleType": "ptTram"
+     }
     ],
     "relatedStops": [
-     1021
+     46
     ],
+    "status": "active",
     "time": {
-     "end": "2026-12-05T19:13:00.000+0100",
-     "start": "2026-12-05T18:14:15.000+0100"
+     "created": "2026-12-05T19:10:00.000+0100",
+     "lastUpdate": "2026-12-05T19:10:00.000+0100",
+     "resume": "2026-12-05T19:10:00.000+0100",
+     "start": "2026-12-05T19:05:00.000+0100"
     },
-    "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+    "title": "D: Polizeieinsatz"
+   },
+   {
+    "alertCause": "police activity",
+    "alertCauseId": 3,
+    "attributes": {
+     "relatedLineTypes": {
+      "71": "ptTram"
+     }
+    },
+    "description": "Linie 71: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 71: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 71: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 71: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "71: Polizeieinsatz"
+      }
+     }
+    ],
+    "name": "I20261205-0042-F03",
+    "owner": "WL",
+    "parentName": "I20261205-0042",
+    "priority": "1",
+    "reasonId": 47,
+    "reasonName": "Polizeieinsatz",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "71"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 171,
+      "lineName": "71",
+      "vehicleType": "ptTram"
+     }
+    ],
+    "relatedStops": [
+     46
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-05T19:10:00.000+0100",
+     "lastUpdate": "2026-12-05T19:10:00.000+0100",
+     "resume": "2026-12-05T19:10:00.000+0100",
+     "start": "2026-12-05T19:05:00.000+0100"
+    },
+    "title": "71: Polizeieinsatz"
+   },
+   {
+    "alertCause": "accident",
+    "alertCauseId": 77,
+    "attributes": {
+     "relatedLineTypes": {
+      "27": "ptTram"
+     }
+    },
+    "description": "Linie 27: Betrieb nur zwischen Floridsdorf S U und Nordbrücke. Voraussichtliche Dauer: 20:00 Uhr. Grund: Fremder Verkehrsunfall im Bereich Prager Straße # Mühlweg.",
+    "descriptionHTML": "<p>Linie 27:<br>Betrieb nur zwischen Floridsdorf S U und Nordbrücke.</p><p>Voraussichtliche Dauer: 20:00 Uhr.</p><p>Grund: Fremder Verkehrsunfall im Bereich Prager Straße # Mühlweg.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 27:<br>Betrieb nur zwischen Floridsdorf S U und Nordbrücke.</p><p>Voraussichtliche Dauer: 20:00 Uhr.</p><p>Grund: Fremder Verkehrsunfall im Bereich Prager Straße # Mühlweg.</p>",
+       "descriptionPlain": "Linie 27: Betrieb nur zwischen Floridsdorf S U und Nordbrücke. Voraussichtliche Dauer: 20:00 Uhr. Grund: Fremder Verkehrsunfall im Bereich Prager Straße # Mühlweg.",
+       "title": "27: Fremder Verkehrsunfall"
+      }
+     }
+    ],
+    "location": "Prager Straße / Mühlweg",
+    "name": "I20261205-0043",
+    "owner": "WL",
+    "parentName": "I20261205-0043",
+    "priority": "1",
+    "reasonId": 13,
+    "reasonName": "Fremder Verkehrsunfall",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "27"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 127,
+      "lineName": "27",
+      "vehicleType": "ptTram"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-05T19:15:00.000+0100",
+     "lastUpdate": "2026-12-05T19:18:00.000+0100",
+     "start": "2026-12-05T19:14:00.000+0100"
+    },
+    "title": "27: Fremder Verkehrsunfall"
    },
    {
     "alertCause": "undefined alert cause",
@@ -1586,6 +1639,236 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nFremder Verkehrsunfall",
+    "name": "R2175-127",
+    "owner": "WL",
+    "parentName": "R2175-127",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "27"
+    ],
+    "relatedStops": [
+     2175
+    ],
+    "time": {
+     "end": "2026-12-05T20:17:00.000+0100",
+     "start": "2026-12-05T19:18:53.000+0100"
+    },
+    "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nFremder Verkehrsunfall",
+    "name": "R2176-127",
+    "owner": "WL",
+    "parentName": "R2176-127",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "27"
+    ],
+    "relatedStops": [
+     2176
+    ],
+    "time": {
+     "end": "2026-12-05T20:17:00.000+0100",
+     "start": "2026-12-05T19:18:53.000+0100"
+    },
+    "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nFremder Verkehrsunfall",
+    "name": "R2177-127",
+    "owner": "WL",
+    "parentName": "R2177-127",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "27"
+    ],
+    "relatedStops": [
+     2177
+    ],
+    "time": {
+     "end": "2026-12-05T20:27:00.000+0100",
+     "start": "2026-12-05T19:27:23.000+0100"
+    },
+    "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nFremder Verkehrsunfall",
+    "name": "R2178-127",
+    "owner": "WL",
+    "parentName": "R2178-127",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "27"
+    ],
+    "relatedStops": [
+     2178
+    ],
+    "time": {
+     "end": "2026-12-05T20:27:00.000+0100",
+     "start": "2026-12-05T19:27:23.000+0100"
+    },
+    "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nFremder Verkehrsunfall",
+    "name": "R2179-127",
+    "owner": "WL",
+    "parentName": "R2179-127",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "27"
+    ],
+    "relatedStops": [
+     2179
+    ],
+    "time": {
+     "end": "2026-12-05T20:27:00.000+0100",
+     "start": "2026-12-05T19:27:23.000+0100"
+    },
+    "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fremdunfall\nBetrieb ab Nordbrücke",
+    "name": "R2182-127",
+    "owner": "WL",
+    "parentName": "R2182-127",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "27"
+    ],
+    "relatedStops": [
+     2182
+    ],
+    "time": {
+     "end": "2026-12-05T20:21:00.000+0100",
+     "start": "2026-12-05T19:22:23.000+0100"
+    },
+    "title": "Fremdunfall\nBetrieb ab Nordbrücke"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fremdunfall\nBetrieb ab Nordbrücke",
+    "name": "R2183-127",
+    "owner": "WL",
+    "parentName": "R2183-127",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "27"
+    ],
+    "relatedStops": [
+     2183
+    ],
+    "time": {
+     "end": "2026-12-05T20:21:00.000+0100",
+     "start": "2026-12-05T19:13:22.000+0100"
+    },
+    "title": "Fremdunfall\nBetrieb ab Nordbrücke"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fremdunfall\nBetrieb ab Nordbrücke",
+    "name": "R2184-127",
+    "owner": "WL",
+    "parentName": "R2184-127",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "27"
+    ],
+    "relatedStops": [
+     2184
+    ],
+    "time": {
+     "end": "2026-12-05T20:21:00.000+0100",
+     "start": "2026-12-05T19:13:22.000+0100"
+    },
+    "title": "Fremdunfall\nBetrieb ab Nordbrücke"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fremdunfall\nBetrieb ab Nordbrücke",
+    "name": "R2185-127",
+    "owner": "WL",
+    "parentName": "R2185-127",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "27"
+    ],
+    "relatedStops": [
+     2185
+    ],
+    "time": {
+     "end": "2026-12-05T20:21:00.000+0100",
+     "start": "2026-12-05T19:13:22.000+0100"
+    },
+    "title": "Fremdunfall\nBetrieb ab Nordbrücke"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fremdunfall\nBetrieb ab Nordbrücke",
+    "name": "R2186-127",
+    "owner": "WL",
+    "parentName": "R2186-127",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "27"
+    ],
+    "relatedStops": [
+     2186
+    ],
+    "time": {
+     "end": "2026-12-05T20:21:00.000+0100",
+     "start": "2026-12-05T19:13:22.000+0100"
+    },
+    "title": "Fremdunfall\nBetrieb ab Nordbrücke"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
     "description": "Linien 25 und 26\nBetrieb ab Josef-Baumann-Gasse",
     "name": "R2343-125",
     "owner": "WL",
@@ -2322,75 +2605,6 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Weihnachts-Einkaufssamstag\nBetrieb ab Neubaugasse / Burggasse",
-    "name": "R3527-413",
-    "owner": "WL",
-    "parentName": "R3527-413",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "13A"
-    ],
-    "relatedStops": [
-     3527
-    ],
-    "time": {
-     "end": "2026-12-05T19:30:00.000+0100",
-     "start": "2026-12-05T09:11:54.000+0100"
-    },
-    "title": "Weihnachts-Einkaufssamstag\nBetrieb ab Neubaugasse / Burggasse"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Weihnachts-Einkaufssamstag\nBetrieb ab Neubaugasse / Burggasse",
-    "name": "R3528-413",
-    "owner": "WL",
-    "parentName": "R3528-413",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "13A"
-    ],
-    "relatedStops": [
-     3528
-    ],
-    "time": {
-     "end": "2026-12-05T19:30:00.000+0100",
-     "start": "2026-12-05T09:11:54.000+0100"
-    },
-    "title": "Weihnachts-Einkaufssamstag\nBetrieb ab Neubaugasse / Burggasse"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Weihnachts-Einkaufssamstag\nBusse halten Neubaugasse 69",
-    "name": "R3529-413",
-    "owner": "WL",
-    "parentName": "R3529-413",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "13A"
-    ],
-    "relatedStops": [
-     3529
-    ],
-    "time": {
-     "end": "2026-12-05T19:30:00.000+0100",
-     "start": "2026-12-05T09:11:54.000+0100"
-    },
-    "title": "Weihnachts-Einkaufssamstag\nBusse halten Neubaugasse 69"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
     "description": "Bauarbeiten\nBetrieb ab Vivariumstraße 2",
     "name": "R3886-480",
     "owner": "WL",
@@ -2414,6 +2628,46 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Polizeieinsatz",
+    "name": "R45-0",
+    "owner": "WL",
+    "parentName": "R45-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     45
+    ],
+    "time": {
+     "end": "2026-12-05T20:08:00.000+0100",
+     "start": "2026-12-05T19:08:49.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Polizeieinsatz",
+    "name": "R46-0",
+    "owner": "WL",
+    "parentName": "R46-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     46
+    ],
+    "time": {
+     "end": "2026-12-05T20:08:00.000+0100",
+     "start": "2026-12-05T19:08:49.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
     "description": "Veranstaltung\nHaltestelle wird nicht eingehalten\n\n",
     "name": "R47-0",
     "owner": "WL",
@@ -2430,6 +2684,26 @@
      "start": "2026-12-05T14:53:54.000+0100"
     },
     "title": "Veranstaltung\nHaltestelle wird nicht eingehalten\n\n"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Polizeieinsatz",
+    "name": "R49-0",
+    "owner": "WL",
+    "parentName": "R49-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     49
+    ],
+    "time": {
+     "end": "2026-12-05T20:08:00.000+0100",
+     "start": "2026-12-05T19:08:49.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
    },
    {
     "alertCause": "undefined alert cause",
@@ -2457,71 +2731,22 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Weihnachts-Einkaufssamstag\nBetrieb ab Neubaugasse >",
-    "name": "R664-413",
+    "description": "Fahrtbehinderung\nwegen Polizeieinsatz",
+    "name": "R50-0",
     "owner": "WL",
-    "parentName": "R664-413",
+    "parentName": "R50-0",
     "priority": "1",
     "reasonId": 0,
     "reasonName": "undefined",
     "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "13A"
-    ],
     "relatedStops": [
-     664
+     50
     ],
     "time": {
-     "end": "2026-12-05T19:30:00.000+0100",
-     "start": "2026-12-05T09:11:52.000+0100"
+     "end": "2026-12-05T20:08:00.000+0100",
+     "start": "2026-12-05T19:08:49.000+0100"
     },
-    "title": "Weihnachts-Einkaufssamstag\nBetrieb ab Neubaugasse >"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Weihnachts-Einkaufssamstag\nBetrieb ab Neubaugasse >",
-    "name": "R665-413",
-    "owner": "WL",
-    "parentName": "R665-413",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "13A"
-    ],
-    "relatedStops": [
-     665
-    ],
-    "time": {
-     "end": "2026-12-05T19:30:00.000+0100",
-     "start": "2026-12-05T09:11:52.000+0100"
-    },
-    "title": "Weihnachts-Einkaufssamstag\nBetrieb ab Neubaugasse >"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Weihnachts-Einkaufssamstag\nBusse halten Amerlingstraße vor Schadekgasse",
-    "name": "R688-413",
-    "owner": "WL",
-    "parentName": "R688-413",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "13A"
-    ],
-    "relatedStops": [
-     688
-    ],
-    "time": {
-     "end": "2026-12-05T19:30:00.000+0100",
-     "start": "2026-12-05T09:11:52.000+0100"
-    },
-    "title": "Weihnachts-Einkaufssamstag\nBusse halten Amerlingstraße vor Schadekgasse"
+    "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
    },
    {
     "alertCause": "undefined alert cause",
