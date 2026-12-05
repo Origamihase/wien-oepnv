@@ -6,7 +6,7 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261205-0005, I20260925-0011, I20261205-0004, I20260909-0007, I20261020-0029"
+    "trafficInfoNameList": "I20261205-0005, I20260925-0011, I20260909-0007, I20261020-0029"
    },
    {
     "id": 3,
@@ -169,51 +169,6 @@
      "start": "2026-10-20T11:58:00.000+0200"
     },
     "title": "1: Gleisbauarbeiten"
-   },
-   {
-    "alertCause": "defective vehicle",
-    "alertCauseId": 53,
-    "attributes": {
-     "relatedLineTypes": {
-      "N49": "ptBusNight"
-     }
-    },
-    "description": "Derzeit kommt es bei der Linie N49 in beiden Richtungen zu unterschiedlichen Intervallen. Grund: Schadhaftes Fahrzeug.",
-    "descriptionHTML": "<p>Derzeit kommt es bei der Linie N49 in beiden Richtungen zu unterschiedlichen Intervallen.</p><p>Grund: Schadhaftes Fahrzeug.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Derzeit kommt es bei der Linie N49 in beiden Richtungen zu unterschiedlichen Intervallen.</p><p>Grund: Schadhaftes Fahrzeug.</p>",
-       "descriptionPlain": "Derzeit kommt es bei der Linie N49 in beiden Richtungen zu unterschiedlichen Intervallen. Grund: Schadhaftes Fahrzeug.",
-       "title": "N49: Schadhaftes Fahrzeug"
-      }
-     }
-    ],
-    "name": "I20261205-0004",
-    "owner": "WL",
-    "parentName": "I20261205-0004",
-    "priority": "1",
-    "reasonId": 20,
-    "reasonName": "Schadhaftes Fahrzeug",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "N49"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 549,
-      "lineName": "N49",
-      "vehicleType": "ptBusNight"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-05T01:14:00.000+0100",
-     "end": "2026-12-05T02:05:00.000+0100",
-     "lastUpdate": "2026-12-05T01:56:00.000+0100",
-     "start": "2026-12-05T01:14:00.000+0100"
-    },
-    "title": "N49: Schadhaftes Fahrzeug"
    },
    {
     "alertCause": "defective vehicle",
