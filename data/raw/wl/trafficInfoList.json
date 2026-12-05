@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261205-0049-F01, I20261205-0052, I20261205-0048, I20261205-0045-F01, I20260925-0011, I20261205-0051, I20260909-0007, I20261205-0046"
+    "trafficInfoNameList": "I20261205-0052-F01, I20261205-0048, I20261205-0045-F01, I20260925-0011, I20261205-0053, I20261205-0046, I20261205-0049-F01, I20260909-0007"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R293-474, R318-437, R2359-125, R2378-626, R2343-125, R2343-626, R2370-125, R2345-127, R2380-626, R2379-626, R2373-126, R2373-127, R2373-125, R2372-125, R2558-125, R2371-125, R3886-480, R1974-466, R17-0, R47-0, R2636-448, R565-448, R1413-448, R1411-448, R1410-448, R1527-448, R1408-448, R1407-448, R1406-448, R1409-448, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R318-437, R293-474, R2343-125, R2343-626, R2378-626, R2345-127, R2380-626, R2379-626, R2373-126, R2373-127, R2558-125, R2373-125, R2372-125, R2371-125, R2370-125, R2359-125, R3886-480, R1974-466, R2636-448, R565-448, R1413-448, R1411-448, R1527-448, R1407-448, R1406-448, R1410-448, R1409-448, R1408-448, R897-448, R1429-448, R1428-448, R1426-448, R1430-448, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -173,8 +173,8 @@
     "status": "active",
     "time": {
      "created": "2026-12-05T20:52:00.000+0100",
-     "lastUpdate": "2026-12-05T20:52:00.000+0100",
-     "resume": "2026-12-05T20:52:00.000+0100",
+     "end": "2026-12-05T22:36:00.000+0100",
+     "lastUpdate": "2026-12-05T22:29:00.000+0100",
      "start": "2026-12-05T20:25:00.000+0100"
     },
     "title": "18: Polizeieinsatz"
@@ -218,7 +218,8 @@
     "status": "active",
     "time": {
      "created": "2026-12-05T20:30:00.000+0100",
-     "lastUpdate": "2026-12-05T20:30:00.000+0100",
+     "end": "2026-12-05T22:42:00.000+0100",
+     "lastUpdate": "2026-12-05T22:26:00.000+0100",
      "resume": "2026-12-05T20:30:00.000+0100",
      "start": "2026-12-05T20:30:00.000+0100"
     },
@@ -261,10 +262,11 @@
       "vehicleType": "ptMetro"
      }
     ],
-    "status": "active",
+    "status": "resolved",
     "time": {
      "created": "2026-12-05T20:49:00.000+0100",
-     "lastUpdate": "2026-12-05T20:49:00.000+0100",
+     "end": "2026-12-05T22:28:00.000+0100",
+     "lastUpdate": "2026-12-05T22:28:00.000+0100",
      "resume": "2026-12-05T20:48:00.000+0100",
      "start": "2026-12-05T20:48:00.000+0100"
     },
@@ -307,60 +309,15 @@
       "vehicleType": "ptMetro"
      }
     ],
-    "status": "active",
+    "status": "resolved",
     "time": {
      "created": "2026-12-05T21:16:00.000+0100",
-     "lastUpdate": "2026-12-05T21:16:00.000+0100",
-     "resume": "2026-12-05T21:16:00.000+0100",
+     "end": "2026-12-05T22:29:00.000+0100",
+     "lastUpdate": "2026-12-05T22:29:00.000+0100",
+     "resume": "2026-12-05T22:29:00.000+0100",
      "start": "2026-12-05T20:49:00.000+0100"
     },
     "title": "U6: Polizeieinsatz"
-   },
-   {
-    "alertCause": "police activity",
-    "alertCauseId": 3,
-    "attributes": {
-     "relatedLineTypes": {
-      "31A": "ptBusCity"
-     }
-    },
-    "description": "Linie 31A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Polizeieinsatz.",
-    "descriptionHTML": "<p>Linie 31A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Polizeieinsatz.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 31A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Polizeieinsatz.</p>",
-       "descriptionPlain": "Linie 31A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Polizeieinsatz.",
-       "title": "31A: Polizeieinsatz"
-      }
-     }
-    ],
-    "name": "I20261205-0051",
-    "owner": "WL",
-    "parentName": "I20261205-0051",
-    "priority": "1",
-    "reasonId": 47,
-    "reasonName": "Polizeieinsatz",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "31A"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 431,
-      "lineName": "31A",
-      "vehicleType": "ptBusCity"
-     }
-    ],
-    "status": "resolved",
-    "time": {
-     "created": "2026-12-05T21:12:00.000+0100",
-     "end": "2026-12-05T21:58:00.000+0100",
-     "lastUpdate": "2026-12-05T21:58:00.000+0100",
-     "resume": "2026-12-05T21:12:00.000+0100",
-     "start": "2026-12-05T21:12:00.000+0100"
-    },
-    "title": "31A: Polizeieinsatz"
    },
    {
     "alertCause": "accident",
@@ -370,18 +327,18 @@
       "48A": "ptBusCity"
      }
     },
-    "description": "Linie 48A: Fahrtbehinderung in Richtung Klinik Penzing. Voraussichtliche Dauer: 22:25 Uhr. Grund: Fremder Verkehrsunfall im Haltestellenbereich Thaliastraße >, Koppstraße.",
-    "descriptionHTML": "<p>Linie 48A:<br>Fahrtbehinderung in Richtung Klinik Penzing.</p><p>Voraussichtliche Dauer: 22:25 Uhr.</p><p>Grund: Fremder Verkehrsunfall im Haltestellenbereich Thaliastraße >, Koppstraße.</p>",
+    "description": "Linie 48A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 48A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p>Linie 48A:<br>Fahrtbehinderung in Richtung Klinik Penzing.</p><p>Voraussichtliche Dauer: 22:25 Uhr.</p><p>Grund: Fremder Verkehrsunfall im Haltestellenbereich Thaliastraße >, Koppstraße.</p>",
-       "descriptionPlain": "Linie 48A: Fahrtbehinderung in Richtung Klinik Penzing. Voraussichtliche Dauer: 22:25 Uhr. Grund: Fremder Verkehrsunfall im Haltestellenbereich Thaliastraße >, Koppstraße.",
+       "descriptionHtml": "<p>Linie 48A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 48A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
        "title": "48A: Fremder Verkehrsunfall"
       }
      }
     ],
-    "name": "I20261205-0052",
+    "name": "I20261205-0052-F01",
     "owner": "WL",
     "parentName": "I20261205-0052",
     "priority": "1",
@@ -403,16 +360,62 @@
     ],
     "status": "active",
     "time": {
-     "created": "2026-12-05T21:57:00.000+0100",
-     "lastUpdate": "2026-12-05T21:57:00.000+0100",
+     "created": "2026-12-05T22:24:00.000+0100",
+     "lastUpdate": "2026-12-05T22:24:00.000+0100",
+     "resume": "2026-12-05T22:24:00.000+0100",
      "start": "2026-12-05T21:56:00.000+0100"
     },
     "title": "48A: Fremder Verkehrsunfall"
    },
    {
+    "alertCause": "police activity",
+    "alertCauseId": 3,
+    "attributes": {
+     "relatedLineTypes": {
+      "11": "ptTram"
+     }
+    },
+    "description": "Linie 11: Unregelmäßige Intervalle in beiden Richtungen. Grund: Polizeieinsatz.",
+    "descriptionHTML": "<p><strong>Linie 11:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Polizeieinsatz.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p><strong>Linie 11:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Polizeieinsatz.</p>",
+       "descriptionPlain": "Linie 11: Unregelmäßige Intervalle in beiden Richtungen. Grund: Polizeieinsatz.",
+       "title": "11: Polizeieinsatz"
+      }
+     }
+    ],
+    "name": "I20261205-0053",
+    "owner": "WL",
+    "parentName": "I20261205-0053",
+    "priority": "1",
+    "reasonId": 47,
+    "reasonName": "Polizeieinsatz",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "11"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 111,
+      "lineName": "11",
+      "vehicleType": "ptTram"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-05T22:18:00.000+0100",
+     "lastUpdate": "2026-12-05T22:18:00.000+0100",
+     "resume": "2026-12-05T22:18:00.000+0100",
+     "start": "2026-12-05T22:18:00.000+0100"
+    },
+    "title": "11: Polizeieinsatz"
+   },
+   {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nFremder Verkehrsunfall",
+    "description": "Fremdunfall\nBetrieb ab Gutraterplatz",
     "name": "R1406-448",
     "owner": "WL",
     "parentName": "R1406-448",
@@ -427,15 +430,15 @@
      1406
     ],
     "time": {
-     "end": "2026-12-05T22:56:00.000+0100",
+     "end": "2026-12-05T23:07:00.000+0100",
      "start": "2026-12-05T21:57:09.000+0100"
     },
-    "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
+    "title": "Fremdunfall\nBetrieb ab Gutraterplatz"
    },
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nFremder Verkehrsunfall",
+    "description": "Fremdunfall\nBetrieb ab Gutraterplatz",
     "name": "R1407-448",
     "owner": "WL",
     "parentName": "R1407-448",
@@ -450,15 +453,15 @@
      1407
     ],
     "time": {
-     "end": "2026-12-05T22:56:00.000+0100",
+     "end": "2026-12-05T23:07:00.000+0100",
      "start": "2026-12-05T21:57:09.000+0100"
     },
-    "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
+    "title": "Fremdunfall\nBetrieb ab Gutraterplatz"
    },
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nFremder Verkehrsunfall",
+    "description": "Fremdunfall\nBetrieb ab Gutraterplatz",
     "name": "R1408-448",
     "owner": "WL",
     "parentName": "R1408-448",
@@ -473,15 +476,15 @@
      1408
     ],
     "time": {
-     "end": "2026-12-05T22:56:00.000+0100",
+     "end": "2026-12-05T23:07:00.000+0100",
      "start": "2026-12-05T21:57:09.000+0100"
     },
-    "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
+    "title": "Fremdunfall\nBetrieb ab Gutraterplatz"
    },
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nFremder Verkehrsunfall",
+    "description": "Fremdunfall\nBetrieb ab Gutraterplatz",
     "name": "R1409-448",
     "owner": "WL",
     "parentName": "R1409-448",
@@ -496,15 +499,15 @@
      1409
     ],
     "time": {
-     "end": "2026-12-05T22:56:00.000+0100",
+     "end": "2026-12-05T23:07:00.000+0100",
      "start": "2026-12-05T21:57:09.000+0100"
     },
-    "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
+    "title": "Fremdunfall\nBetrieb ab Gutraterplatz"
    },
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nFremder Verkehrsunfall",
+    "description": "Fremdunfall\nBetrieb ab Gutraterplatz",
     "name": "R1410-448",
     "owner": "WL",
     "parentName": "R1410-448",
@@ -519,10 +522,10 @@
      1410
     ],
     "time": {
-     "end": "2026-12-05T22:56:00.000+0100",
+     "end": "2026-12-05T23:07:00.000+0100",
      "start": "2026-12-05T21:57:09.000+0100"
     },
-    "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
+    "title": "Fremdunfall\nBetrieb ab Gutraterplatz"
    },
    {
     "alertCause": "undefined alert cause",
@@ -573,6 +576,98 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
+    "description": "Fremdunfall\nBetrieb ab Burggasse, Stadthalle",
+    "name": "R1426-448",
+    "owner": "WL",
+    "parentName": "R1426-448",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "48A"
+    ],
+    "relatedStops": [
+     1426
+    ],
+    "time": {
+     "end": "2026-12-05T23:05:00.000+0100",
+     "start": "2026-12-05T22:06:40.000+0100"
+    },
+    "title": "Fremdunfall\nBetrieb ab Burggasse, Stadthalle"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fremdunfall\nBetrieb ab Burggasse, Stadthalle",
+    "name": "R1428-448",
+    "owner": "WL",
+    "parentName": "R1428-448",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "48A"
+    ],
+    "relatedStops": [
+     1428
+    ],
+    "time": {
+     "end": "2026-12-05T23:05:00.000+0100",
+     "start": "2026-12-05T22:06:40.000+0100"
+    },
+    "title": "Fremdunfall\nBetrieb ab Burggasse, Stadthalle"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fremdunfall\nBetrieb ab Burggasse, Stadthalle",
+    "name": "R1429-448",
+    "owner": "WL",
+    "parentName": "R1429-448",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "48A"
+    ],
+    "relatedStops": [
+     1429
+    ],
+    "time": {
+     "end": "2026-12-05T23:05:00.000+0100",
+     "start": "2026-12-05T22:06:40.000+0100"
+    },
+    "title": "Fremdunfall\nBetrieb ab Burggasse, Stadthalle"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fremdunfall\nBetrieb ab Burggasse, Stadthalle",
+    "name": "R1430-448",
+    "owner": "WL",
+    "parentName": "R1430-448",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "48A"
+    ],
+    "relatedStops": [
+     1430
+    ],
+    "time": {
+     "end": "2026-12-05T23:05:00.000+0100",
+     "start": "2026-12-05T22:06:40.000+0100"
+    },
+    "title": "Fremdunfall\nBetrieb ab Burggasse, Stadthalle"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
     "description": "Fahrtbehinderung\nFremder Verkehrsunfall",
     "name": "R1527-448",
     "owner": "WL",
@@ -592,26 +687,6 @@
      "start": "2026-12-05T21:57:09.000+0100"
     },
     "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Veranstaltung\nHaltestelle wird nicht eingehalten\n\n",
-    "name": "R17-0",
-    "owner": "WL",
-    "parentName": "R17-0",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedStops": [
-     17
-    ],
-    "time": {
-     "end": "2026-12-05T22:30:00.000+0100",
-     "start": "2026-12-05T14:53:54.000+0100"
-    },
-    "title": "Veranstaltung\nHaltestelle wird nicht eingehalten\n\n"
    },
    {
     "alertCause": "undefined alert cause",
@@ -961,7 +1036,7 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nFremder Verkehrsunfall",
+    "description": "Fremdunfall\nBetrieb ab Gutraterplatz",
     "name": "R2636-448",
     "owner": "WL",
     "parentName": "R2636-448",
@@ -976,10 +1051,10 @@
      2636
     ],
     "time": {
-     "end": "2026-12-05T22:56:00.000+0100",
+     "end": "2026-12-05T23:07:00.000+0100",
      "start": "2026-12-05T21:57:07.000+0100"
     },
-    "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
+    "title": "Fremdunfall\nBetrieb ab Gutraterplatz"
    },
    {
     "alertCause": "undefined alert cause",
@@ -1053,26 +1128,6 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Veranstaltung\nHaltestelle wird nicht eingehalten\n\n",
-    "name": "R47-0",
-    "owner": "WL",
-    "parentName": "R47-0",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedStops": [
-     47
-    ],
-    "time": {
-     "end": "2026-12-05T22:30:00.000+0100",
-     "start": "2026-12-05T14:53:54.000+0100"
-    },
-    "title": "Veranstaltung\nHaltestelle wird nicht eingehalten\n\n"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
     "description": "Fahrtbehinderung\nFremder Verkehrsunfall",
     "name": "R565-448",
     "owner": "WL",
@@ -1092,6 +1147,29 @@
      "start": "2026-12-05T21:57:08.000+0100"
     },
     "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fremdunfall\nBetrieb ab Burggasse, Stadthalle",
+    "name": "R897-448",
+    "owner": "WL",
+    "parentName": "R897-448",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "48A"
+    ],
+    "relatedStops": [
+     897
+    ],
+    "time": {
+     "end": "2026-12-05T23:05:00.000+0100",
+     "start": "2026-12-05T22:06:39.000+0100"
+    },
+    "title": "Fremdunfall\nBetrieb ab Burggasse, Stadthalle"
    },
    {
     "alertCause": "undefined alert cause",
