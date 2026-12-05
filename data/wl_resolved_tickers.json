@@ -3,21 +3,45 @@
  "description": "Display-board tickers (stoerungkurz) of Wiener-Linien incidents WL marked resolved. src/providers/wl_resolved.py drops them while WL still sends them; key = name|start|title. owners: name|start of each ticker -> the incident its start dates, the ticker's title then and, for a ticker rewritten for a newer incident, that incident's begin (rewritten_starts).",
  "tickers": [],
  "owners": {
-  "R2422-118|2026-12-05T20:29:29.000+0100": {
-   "incident": "I20261205-0045",
-   "title": "Polizeieinsatz\nBetrieb ab Ernst-Happel-Stadion"
+  "R1406-448|2026-12-05T21:57:09.000+0100": {
+   "incident": "I20261205-0052",
+   "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
   },
-  "R3605-118|2026-12-05T20:29:30.000+0100": {
-   "incident": "I20261205-0045",
-   "title": "Polizeieinsatz\nBetrieb ab Ernst-Happel-Stadion"
+  "R1407-448|2026-12-05T21:57:09.000+0100": {
+   "incident": "I20261205-0052",
+   "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
   },
-  "R3606-118|2026-12-05T20:29:30.000+0100": {
-   "incident": "I20261205-0045",
-   "title": "Polizeieinsatz\nBetrieb ab Ernst-Happel-Stadion"
+  "R1408-448|2026-12-05T21:57:09.000+0100": {
+   "incident": "I20261205-0052",
+   "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
   },
-  "R3607-118|2026-12-05T20:33:00.000+0100": {
-   "incident": "I20261205-0045",
-   "title": "Polizeieinsatz\nBetrieb ab Stadionbad"
+  "R1409-448|2026-12-05T21:57:09.000+0100": {
+   "incident": "I20261205-0052",
+   "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
+  },
+  "R1410-448|2026-12-05T21:57:09.000+0100": {
+   "incident": "I20261205-0052",
+   "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
+  },
+  "R1411-448|2026-12-05T21:57:09.000+0100": {
+   "incident": "I20261205-0052",
+   "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
+  },
+  "R1413-448|2026-12-05T21:57:09.000+0100": {
+   "incident": "I20261205-0052",
+   "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
+  },
+  "R1527-448|2026-12-05T21:57:09.000+0100": {
+   "incident": "I20261205-0052",
+   "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
+  },
+  "R2636-448|2026-12-05T21:57:07.000+0100": {
+   "incident": "I20261205-0052",
+   "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
+  },
+  "R565-448|2026-12-05T21:57:08.000+0100": {
+   "incident": "I20261205-0052",
+   "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
   }
  }
 }
