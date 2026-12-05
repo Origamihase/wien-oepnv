@@ -1,19 +1,19 @@
 {
  "version": 1,
  "description": "Feed-Wächter (scripts/feed_watch.py): the rules the last Update run broke, with the state the next run needs. A finding is a note; the feed is never changed. See docs/reference/feed_watch.md.",
- "updated": "2026-12-05T22:00:49.265775+00:00",
- "built": "2026-12-05T23:00:33+01:00",
+ "updated": "2026-12-05T22:30:51.129924+00:00",
+ "built": "2026-12-05T23:30:35+01:00",
  "findings": [],
  "rules": {},
  "previous_feed": {
-  "built": "2026-12-05T23:00:33+01:00",
+  "built": "2026-12-05T23:30:35+01:00",
   "items": [
    {
-    "title": "11: Polizeieinsatz",
-    "time_line": "Seit 22:18"
+    "title": "1: Falschparker",
+    "time_line": "Seit 23:02"
    },
    {
-    "title": "48A: Fremdunfall",
+    "title": "48A: Fremder Verkehrsunfall",
     "time_line": "Seit 21:56"
    },
    {
@@ -52,26 +52,6 @@
  },
  "seit_zu_frueh": [],
  "samples": [
-  {
-   "t": "2026-11-28T22:30:47.585753+00:00",
-   "raw": {
-    "wl-stoerungen": 35,
-    "wl-hinweise": 81,
-    "oebb": 170,
-    "baustellen-linien": 45,
-    "baustellen-punkte": 10
-   },
-   "discarded": {
-    "wl": 16,
-    "oebb": 146,
-    "baustellen": 52
-   },
-   "cache": {
-    "baustellen": 1,
-    "oebb": 12,
-    "wl": 78
-   }
-  },
   {
    "t": "2026-11-28T23:01:07.093348+00:00",
    "raw": {
@@ -6851,17 +6831,37 @@
     "oebb": 7,
     "wl": 62
    }
+  },
+  {
+   "t": "2026-12-05T22:30:51.129924+00:00",
+   "raw": {
+    "wl-stoerungen": 47,
+    "wl-hinweise": 64,
+    "oebb": 110,
+    "baustellen-linien": 42,
+    "baustellen-punkte": 10
+   },
+   "discarded": {
+    "wl": 15,
+    "oebb": 97,
+    "baustellen": 48
+   },
+   "cache": {
+    "baustellen": 2,
+    "oebb": 7,
+    "wl": 60
+   }
   }
  ],
  "fetch": {
   "wl": {
-   "last_ok": "2026-12-05T22:00:49.265775+00:00"
+   "last_ok": "2026-12-05T22:30:51.129924+00:00"
   },
   "oebb": {
-   "last_ok": "2026-12-05T22:00:49.265775+00:00"
+   "last_ok": "2026-12-05T22:30:51.129924+00:00"
   },
   "baustellen": {
-   "last_ok": "2026-12-05T22:00:49.265775+00:00"
+   "last_ok": "2026-12-05T22:30:51.129924+00:00"
   }
  }
 }

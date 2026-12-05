@@ -3,49 +3,85 @@
  "description": "Display-board tickers (stoerungkurz) of Wiener-Linien incidents WL marked resolved. src/providers/wl_resolved.py drops them while WL still sends them; key = name|start|title. owners: name|start of each ticker -> the incident its start dates, the ticker's title then and, for a ticker rewritten for a newer incident, that incident's begin (rewritten_starts).",
  "tickers": [],
  "owners": {
-  "R1406-448|2026-12-05T21:57:09.000+0100": {
-   "incident": "I20261205-0052",
-   "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
+  "R13-101|2026-12-05T23:04:13.000+0100": {
+   "incident": "I20261205-0054",
+   "title": "Fahrtbehinderung\nFalschparker"
   },
-  "R1407-448|2026-12-05T21:57:09.000+0100": {
-   "incident": "I20261205-0052",
-   "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
+  "R14-101|2026-12-05T23:04:13.000+0100": {
+   "incident": "I20261205-0054",
+   "title": "Fahrtbehinderung\nFalschparker"
   },
-  "R1408-448|2026-12-05T21:57:09.000+0100": {
-   "incident": "I20261205-0052",
-   "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
+  "R15-101|2026-12-05T23:04:13.000+0100": {
+   "incident": "I20261205-0054",
+   "title": "Fahrtbehinderung\nFalschparker"
   },
-  "R1409-448|2026-12-05T21:57:09.000+0100": {
-   "incident": "I20261205-0052",
-   "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
+  "R17-101|2026-12-05T23:06:43.000+0100": {
+   "incident": "I20261205-0054",
+   "title": "Fahrtbehinderung\nFalschparker"
   },
-  "R1410-448|2026-12-05T21:57:09.000+0100": {
-   "incident": "I20261205-0052",
-   "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
+  "R1751-101|2026-12-05T23:04:13.000+0100": {
+   "incident": "I20261205-0054",
+   "title": "Fahrtbehinderung\nFalschparker"
   },
-  "R1426-448|2026-12-05T22:06:40.000+0100": {
-   "incident": "I20261205-0052",
-   "title": "Fremdunfall\nBetrieb ab Burggasse, Stadthalle"
+  "R1752-101|2026-12-05T23:04:13.000+0100": {
+   "incident": "I20261205-0054",
+   "title": "Fahrtbehinderung\nFalschparker"
   },
-  "R1428-448|2026-12-05T22:06:40.000+0100": {
-   "incident": "I20261205-0052",
-   "title": "Fremdunfall\nBetrieb ab Burggasse, Stadthalle"
+  "R1753-101|2026-12-05T23:04:13.000+0100": {
+   "incident": "I20261205-0054",
+   "title": "Fahrtbehinderung\nFalschparker"
   },
-  "R1429-448|2026-12-05T22:06:40.000+0100": {
-   "incident": "I20261205-0052",
-   "title": "Fremdunfall\nBetrieb ab Burggasse, Stadthalle"
+  "R1754-101|2026-12-05T23:04:13.000+0100": {
+   "incident": "I20261205-0054",
+   "title": "Fahrtbehinderung\nFalschparker"
   },
-  "R1430-448|2026-12-05T22:06:40.000+0100": {
-   "incident": "I20261205-0052",
-   "title": "Fremdunfall\nBetrieb ab Burggasse, Stadthalle"
+  "R1756-101|2026-12-05T23:04:13.000+0100": {
+   "incident": "I20261205-0054",
+   "title": "Fahrtbehinderung\nFalschparker"
   },
-  "R2636-448|2026-12-05T21:57:07.000+0100": {
-   "incident": "I20261205-0052",
-   "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
+  "R18-101|2026-12-05T23:06:43.000+0100": {
+   "incident": "I20261205-0054",
+   "title": "Fahrtbehinderung\nFalschparker"
   },
-  "R897-448|2026-12-05T22:06:39.000+0100": {
-   "incident": "I20261205-0052",
-   "title": "Fremdunfall\nBetrieb ab Burggasse, Stadthalle"
+  "R1882-101|2026-12-05T23:04:14.000+0100": {
+   "incident": "I20261205-0054",
+   "title": "Fahrtbehinderung\nFalschparker"
+  },
+  "R1883-101|2026-12-05T23:04:14.000+0100": {
+   "incident": "I20261205-0054",
+   "title": "Fahrtbehinderung\nFalschparker"
+  },
+  "R1884-101|2026-12-05T23:04:14.000+0100": {
+   "incident": "I20261205-0054",
+   "title": "Fahrtbehinderung\nFalschparker"
+  },
+  "R19-101|2026-12-05T23:06:43.000+0100": {
+   "incident": "I20261205-0054",
+   "title": "Fahrtbehinderung\nFalschparker"
+  },
+  "R20-101|2026-12-05T23:13:14.000+0100": {
+   "incident": "I20261205-0054",
+   "title": "Fahrtbehinderung\nFalschparker"
+  },
+  "R21-101|2026-12-05T23:13:14.000+0100": {
+   "incident": "I20261205-0054",
+   "title": "Fahrtbehinderung\nFalschparker"
+  },
+  "R22-101|2026-12-05T23:13:14.000+0100": {
+   "incident": "I20261205-0054",
+   "title": "Fahrtbehinderung\nFalschparker"
+  },
+  "R426-101|2026-12-05T23:04:16.000+0100": {
+   "incident": "I20261205-0054",
+   "title": "Fahrtbehinderung\nFalschparker"
+  },
+  "R4843-101|2026-12-05T23:04:17.000+0100": {
+   "incident": "I20261205-0054",
+   "title": "Fahrtbehinderung\nFalschparker"
+  },
+  "R831-101|2026-12-05T23:04:15.000+0100": {
+   "incident": "I20261205-0054",
+   "title": "Fahrtbehinderung\nFalschparker"
   }
  }
 }
