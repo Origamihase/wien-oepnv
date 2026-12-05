@@ -719,17 +719,13 @@
     "source": "Wiener Linien",
     "category": "Störung",
     "title": "2: Demonstration Züge halten gegenüber bei Linie 1 Richtung Prater",
-    "description": "Linie 2: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "description": "Demonstration\nBetrieb ab Parlament, Volkstheater >",
     "link": "https://www.wienerlinien.at/betriebsinfo",
     "guid": "3629ca20a95831a63570d0cdaf8f90603b749ac7933bdfaee0e7e19c548af3ca",
-    "pubDate": "2026-12-05T12:16:00+01:00",
+    "pubDate": "2026-12-05T12:19:39+01:00",
     "starts_at": "2026-12-05T12:22:39+01:00",
     "ends_at": "2026-12-05T17:00:00+01:00",
-    "_identity": "wl|störung|L=2|D=2026-12-05|TK=demonstration",
-    "_wl_ids": [
-      "I20261205-0022"
-    ],
-    "_incident_start": "2026-12-05T12:16:00+01:00"
+    "_identity": "wl|störung|L=2|D=2026-12-05|TK=demonstration"
   },
   {
     "source": "Wiener Linien",
@@ -754,6 +750,22 @@
     "starts_at": "2026-12-05T06:37:17+01:00",
     "ends_at": "2026-12-05T21:30:00+01:00",
     "_identity": "wl|störung|L=3A|D=2026-12-05|TK=weihnachts einkaufssamstag kein betrieb"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
+    "title": "40A: Schadhaftes Fahrzeug",
+    "description": "Linie 40A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "bb250e2c43de487577251bcb8b73b4c5de0652ba27d3f9aacc8555f08612408d",
+    "pubDate": "2026-12-05T14:18:00+01:00",
+    "starts_at": "2026-12-05T14:18:00+01:00",
+    "ends_at": null,
+    "_identity": "wl|störung|L=40A|D=2026-12-05|TK=40a schadhaftes fahrzeug",
+    "_wl_ids": [
+      "I20261205-0028"
+    ],
+    "_incident_start": "2026-12-05T14:18:00+01:00"
   },
   {
     "source": "Wiener Linien",
@@ -818,22 +830,6 @@
     "starts_at": "2026-12-03T00:00:25+01:00",
     "ends_at": "2026-12-05T23:59:59+01:00",
     "_identity": "wl|störung|L=80A|D=2026-12-03|TK=betrieb ab vivariumstrasse 2"
-  },
-  {
-    "source": "Wiener Linien",
-    "category": "Störung",
-    "title": "89A: Verkehrsunfall",
-    "description": "Linie 89A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsunfall.",
-    "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "362c6b8fe3e1a11653fbb56853d09845535e6799ebd80a41779397119fd169e1",
-    "pubDate": "2026-12-05T12:24:00+01:00",
-    "starts_at": "2026-12-05T12:24:00+01:00",
-    "ends_at": "2026-12-05T14:21:00+01:00",
-    "_identity": "wl|störung|L=89A|D=2026-12-05|TK=89a verkehrsunfall",
-    "_wl_ids": [
-      "I20261205-0024"
-    ],
-    "_incident_start": "2026-12-05T12:24:00+01:00"
   },
   {
     "source": "Wiener Linien",
