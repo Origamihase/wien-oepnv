@@ -13,7 +13,7 @@
     "name": "aufzugsservice",
     "refPoiCategoryGroupId": -1,
     "title": "Aufzugsservice",
-    "trafficInfoNameList": "ftazW_83, ftazW_84, ftazW_45, ftazW_113, ftazW_487, ftazW_1016568, ftazW_1031269, ftazW_1351713, ftazW_97, ftazW_114, ftazW_1031270, ftazW_488, ftazW_1351712"
+    "trafficInfoNameList": "ftazW_83, ftazW_84, ftazW_45, ftazW_113, ftazW_487, ftazW_1016568, ftazW_1031269, ftazW_1351713, ftazW_97, ftazW_114, ftazW_1031270, ftazW_488"
    }
   ],
   "poiCategoryGroups": [
@@ -2701,45 +2701,6 @@
      "start": "2026-12-08T01:15:00.000+0100"
     },
     "title": "Schwedenplatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "attributes": {
-     "ausBis": "08.12.2026 05:15",
-     "ausVon": "08.12.2026 01:15",
-     "location": "beide Fahrtrichtungen - Ausgang Ada Christengasse bzw. Bahnlände",
-     "rbls": [
-      4135,
-      4132
-     ],
-     "reason": "",
-     "relatedLines": [
-      "U1"
-     ],
-     "station": "Neulaa",
-     "status": "geplante Wartung",
-     "towards": "U1 beide Richtungen"
-    },
-    "description": "beide Fahrtrichtungen - Ausgang Ada Christengasse bzw. Bahnlände",
-    "elevatorId": "LN 01",
-    "name": "ftazW_1351712",
-    "parentName": "ftazW_1351712",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refPoiCategoryId": -1,
-    "relatedLines": [
-     "U1"
-    ],
-    "relatedStops": [
-     4135,
-     4132
-    ],
-    "time": {
-     "end": "2026-12-08T05:15:00.000+0100",
-     "start": "2026-12-08T01:15:00.000+0100"
-    },
-    "title": "Neulaa"
    },
    {
     "alertCause": "undefined alert cause",
