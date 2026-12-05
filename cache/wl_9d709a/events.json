@@ -558,6 +558,22 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
+    "title": "26A: Verkehrsunfall",
+    "description": "Linie 26A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsunfall.",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "b3dcbbc6e19d96361d56bc3f3ee29d72b2f90f08ddab0ffb34e6788945fb613c",
+    "pubDate": "2026-12-05T07:48:00+01:00",
+    "starts_at": "2026-12-05T07:48:00+01:00",
+    "ends_at": null,
+    "_identity": "wl|störung|L=26A|D=2026-12-05|TK=26a verkehrsunfall",
+    "_wl_ids": [
+      "I20261205-0010"
+    ],
+    "_incident_start": "2026-12-05T07:48:00+01:00"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
     "title": "26E: Gleisbauarbeiten",
     "description": "Die Kapazitäten der Ersatzlinie 26E sind nicht mit denen einer Straßenbahn vergleichbar. Weichen Sie daher nach Möglichkeit auf die U1 und die S-Bahn über Leopoldau S U oder Praterstern S U aus. Ab Kagraner Platz U können Sie auf die Linie 31A und ab Leopoldauer Straße auf die Linie 29A umsteigen. Alternativ können Sie auch mit der Linie 31A bis Siemensstraße S fahren und dort in die S-Bahn umsteigen. Außerdem können Sie ab Kagran U auf die Linie 27A und ab Leopoldauer Straße auf die Linie 29A umsteigen.",
     "link": "https://www.wienerlinien.at/betriebsinfo",
@@ -726,6 +742,38 @@
     "starts_at": "2026-12-03T00:00:25+01:00",
     "ends_at": "2026-12-05T23:59:59+01:00",
     "_identity": "wl|störung|L=80A|D=2026-12-03|TK=betrieb ab vivariumstrasse 2"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
+    "title": "U1: Verspätungen",
+    "description": "Linie U1: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "7eae744fbeb95dced662f8a7c2e8b5356f7b551a99bbc6a607f3b57c8b7b9f42",
+    "pubDate": "2026-12-05T07:42:00+01:00",
+    "starts_at": "2026-12-05T07:42:00+01:00",
+    "ends_at": "2026-12-05T08:48:00+01:00",
+    "_identity": "wl|störung|L=U1|D=2026-12-05|TK=u1 verspätungen",
+    "_wl_ids": [
+      "I20261205-0009"
+    ],
+    "_incident_start": "2026-12-05T07:42:00+01:00"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
+    "title": "U2: Fahrzeugausfall wegen Verunreinigung",
+    "description": "Linie U2: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verunreinigung.",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "69720c76327cf8552dcddbf9844aaca66fbe8f474d7a292199a3ef91f3448831",
+    "pubDate": "2026-12-05T07:52:00+01:00",
+    "starts_at": "2026-12-05T07:52:00+01:00",
+    "ends_at": "2026-12-05T09:03:00+01:00",
+    "_identity": "wl|störung|L=U2|D=2026-12-05|TK=u2 fahrzeugausfall wegen verunreinigung",
+    "_wl_ids": [
+      "I20261205-0011"
+    ],
+    "_incident_start": "2026-12-05T07:52:00+01:00"
   },
   {
     "source": "Wiener Linien",
