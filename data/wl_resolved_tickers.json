@@ -1,6 +1,74 @@
 {
  "version": 1,
  "description": "Display-board tickers (stoerungkurz) of Wiener-Linien incidents WL marked resolved. src/providers/wl_resolved.py drops them while WL still sends them; key = name|start|title. owners: name|start of each ticker -> the incident its start dates, the ticker's title then and, for a ticker rewritten for a newer incident, that incident's begin (rewritten_starts).",
- "tickers": [],
- "owners": {}
+ "tickers": [
+  {
+   "key": "R50-102|2026-12-05T00:30:45.000+0100|Fremdunfall\nBetrieb ab Schwedenplatz",
+   "name": "R50-102",
+   "title": "Fremdunfall\nBetrieb ab Schwedenplatz",
+   "end": "2026-12-05T01:29:00.000+0100",
+   "incident": "I20261205-0002-F01"
+  },
+  {
+   "key": "R51-102|2026-12-05T00:30:45.000+0100|Fremdunfall\nBetrieb ab Schwedenplatz",
+   "name": "R51-102",
+   "title": "Fremdunfall\nBetrieb ab Schwedenplatz",
+   "end": "2026-12-05T01:29:00.000+0100",
+   "incident": "I20261205-0002-F01"
+  },
+  {
+   "key": "R52-102|2026-12-05T00:30:45.000+0100|Fremdunfall\nBetrieb ab Schwedenplatz",
+   "name": "R52-102",
+   "title": "Fremdunfall\nBetrieb ab Schwedenplatz",
+   "end": "2026-12-05T01:29:00.000+0100",
+   "incident": "I20261205-0002-F01"
+  },
+  {
+   "key": "R53-102|2026-12-05T00:30:45.000+0100|Fremdunfall\nBetrieb ab Schwedenplatz",
+   "name": "R53-102",
+   "title": "Fremdunfall\nBetrieb ab Schwedenplatz",
+   "end": "2026-12-05T01:29:00.000+0100",
+   "incident": "I20261205-0002-F01"
+  },
+  {
+   "key": "R54-102|2026-12-05T00:30:45.000+0100|Fremdunfall\nBetrieb ab Schwedenplatz",
+   "name": "R54-102",
+   "title": "Fremdunfall\nBetrieb ab Schwedenplatz",
+   "end": "2026-12-05T01:29:00.000+0100",
+   "incident": "I20261205-0002-F01"
+  },
+  {
+   "key": "R55-102|2026-12-05T00:30:45.000+0100|Fremdunfall\nBetrieb ab Schwedenplatz",
+   "name": "R55-102",
+   "title": "Fremdunfall\nBetrieb ab Schwedenplatz",
+   "end": "2026-12-05T01:29:00.000+0100",
+   "incident": "I20261205-0002-F01"
+  }
+ ],
+ "owners": {
+  "R50-102|2026-12-05T00:30:45.000+0100": {
+   "incident": "I20261205-0002",
+   "title": "Fremdunfall\nBetrieb ab Schwedenplatz"
+  },
+  "R51-102|2026-12-05T00:30:45.000+0100": {
+   "incident": "I20261205-0002",
+   "title": "Fremdunfall\nBetrieb ab Schwedenplatz"
+  },
+  "R52-102|2026-12-05T00:30:45.000+0100": {
+   "incident": "I20261205-0002",
+   "title": "Fremdunfall\nBetrieb ab Schwedenplatz"
+  },
+  "R53-102|2026-12-05T00:30:45.000+0100": {
+   "incident": "I20261205-0002",
+   "title": "Fremdunfall\nBetrieb ab Schwedenplatz"
+  },
+  "R54-102|2026-12-05T00:30:45.000+0100": {
+   "incident": "I20261205-0002",
+   "title": "Fremdunfall\nBetrieb ab Schwedenplatz"
+  },
+  "R55-102|2026-12-05T00:30:45.000+0100": {
+   "incident": "I20261205-0002",
+   "title": "Fremdunfall\nBetrieb ab Schwedenplatz"
+  }
+ }
 }
