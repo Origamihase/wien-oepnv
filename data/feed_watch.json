@@ -1,16 +1,16 @@
 {
  "version": 1,
  "description": "Feed-Wächter (scripts/feed_watch.py): the rules the last Update run broke, with the state the next run needs. A finding is a note; the feed is never changed. See docs/reference/feed_watch.md.",
- "updated": "2026-12-05T20:01:05.736383+00:00",
- "built": "2026-12-05T21:00:46+01:00",
+ "updated": "2026-12-05T20:31:01.186326+00:00",
+ "built": "2026-12-05T21:30:50+01:00",
  "findings": [],
  "rules": {},
  "previous_feed": {
-  "built": "2026-12-05T21:00:46+01:00",
+  "built": "2026-12-05T21:30:50+01:00",
   "items": [
    {
-    "title": "29A: Rettungseinsatz",
-    "time_line": "Seit 20:53"
+    "title": "31A: Polizeieinsatz",
+    "time_line": "Seit 21:12"
    },
    {
     "title": "U6: Polizeieinsatz",
@@ -33,45 +33,25 @@
     "time_line": "Seit 20:25"
    },
    {
-    "title": "5: Falschparker",
-    "time_line": "Seit 20:18"
-   },
-   {
-    "title": "1/71/D: Polizeieinsatz",
+    "title": "1/71: Polizeieinsatz",
     "time_line": "Seit 19:05"
    },
    {
-    "title": "O: Falschparker",
-    "time_line": "Seit 16:02"
+    "title": "Wien Hauptbahnhof ↔ Gramatneusiedl",
+    "time_line": "Bis Mo 07.12."
    },
    {
-    "title": "27: Fremder Verkehrsunfall",
-    "time_line": "Seit 19:14"
+    "title": "N67: Geänderte Linienführung",
+    "time_line": "Seit heute"
+   },
+   {
+    "title": "18: Laufveranstaltung",
+    "time_line": "Ab So 06.12. bis 13.12."
    }
   ]
  },
  "seit_zu_frueh": [],
  "samples": [
-  {
-   "t": "2026-11-28T20:30:46.412683+00:00",
-   "raw": {
-    "wl-stoerungen": 38,
-    "wl-hinweise": 82,
-    "oebb": 170,
-    "baustellen-linien": 45,
-    "baustellen-punkte": 10
-   },
-   "discarded": {
-    "wl": 16,
-    "oebb": 146,
-    "baustellen": 52
-   },
-   "cache": {
-    "baustellen": 1,
-    "oebb": 12,
-    "wl": 81
-   }
-  },
   {
    "t": "2026-11-28T21:00:42.451540+00:00",
    "raw": {
@@ -6851,17 +6831,37 @@
     "oebb": 7,
     "wl": 75
    }
+  },
+  {
+   "t": "2026-12-05T20:31:01.186326+00:00",
+   "raw": {
+    "wl-stoerungen": 39,
+    "wl-hinweise": 65,
+    "oebb": 111,
+    "baustellen-linien": 42,
+    "baustellen-punkte": 10
+   },
+   "discarded": {
+    "wl": 16,
+    "oebb": 98,
+    "baustellen": 48
+   },
+   "cache": {
+    "baustellen": 2,
+    "oebb": 7,
+    "wl": 67
+   }
   }
  ],
  "fetch": {
   "wl": {
-   "last_ok": "2026-12-05T20:01:05.736383+00:00"
+   "last_ok": "2026-12-05T20:31:01.186326+00:00"
   },
   "oebb": {
-   "last_ok": "2026-12-05T20:01:05.736383+00:00"
+   "last_ok": "2026-12-05T20:31:01.186326+00:00"
   },
   "baustellen": {
-   "last_ok": "2026-12-05T20:01:05.736383+00:00"
+   "last_ok": "2026-12-05T20:31:01.186326+00:00"
   }
  }
 }
