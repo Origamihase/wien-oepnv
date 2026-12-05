@@ -482,6 +482,50 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
+    "title": "11/71: Schadhaftes Fahrzeug",
+    "description": "Linie 11: Fahrtbehinderung in Richtung Otto-Probst-Platz. Linie 71: Fahrtbehinderung in Richtung Schottenring U. Voraussichtliche Dauer: 16:30 Uhr. Grund: Schadhaftes Fahrzeug im Bereich Simmeringer Hauptstraße # Grillgasse.",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "b28fa372d7e4ea422476441932d63eac6de1f499d11d44ccde7db31f3f2027db",
+    "pubDate": "2026-12-05T15:54:00+01:00",
+    "starts_at": "2026-12-05T15:54:00+01:00",
+    "ends_at": null,
+    "_identity": "wl|störung|L=11,71|D=2026-12-05|TK=11 71 schadhaftes fahrzeug",
+    "_wl_ids": [
+      "I20261205-0032"
+    ],
+    "_incident_start": "2026-12-05T15:54:00+01:00"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
+    "title": "18/11A: Schadhafter PKW",
+    "description": "Linie 18: Betrieb nur zwischen Burggasse, Stadthalle U und Ernst-Happel-Stadion. Linie 11A: Betrieb nur zwischen Bahnhof Heiligenstadt S U und Sturgasse. Voraussichtliche Dauer: 16:30 Uhr. Grund: Schadhafter PKW im Haltestellenbereich Stadion U.",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "b64236684a44bcee3379587d3a8cd48866e4507e5cd2300f2d800dc2931632b3",
+    "pubDate": "2026-12-05T15:48:00+01:00",
+    "starts_at": "2026-12-05T15:48:00+01:00",
+    "ends_at": null,
+    "_identity": "wl|störung|L=11A,18|D=2026-12-05|TK=18 11a schadhafter pkw",
+    "_wl_ids": [
+      "I20261205-0031"
+    ],
+    "_incident_start": "2026-12-05T15:48:00+01:00"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
+    "title": "11: Fahrtbehinderung Schadhafter Zug",
+    "description": "Fahrtbehinderung\nSchadhafter Zug",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "e832b46eec6d19cd652e99a3efa00e678cd32779ad0f0da0378f515eb2651f68",
+    "pubDate": "2026-12-05T15:58:32+01:00",
+    "starts_at": "2026-12-05T15:58:34+01:00",
+    "ends_at": "2026-12-05T16:57:00+01:00",
+    "_identity": "wl|störung|L=11|D=2026-12-05|TK=fahrtbehinderung schadhafter zug"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
     "title": "13A: Weihnachts-Einkaufssamstag Betrieb ab Neubaugasse",
     "description": "Weihnachts-Einkaufssamstag\nBetrieb ab Neubaugasse >",
     "link": "https://www.wienerlinien.at/betriebsinfo",
@@ -706,6 +750,46 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
+    "title": "27: Fremder Verkehrsunfall",
+    "description": "Linie 27: Betrieb nur zwischen Floridsdorf S U und Nordbrücke. Voraussichtliche Dauer: 16:15 Uhr. Grund: Fremder Verkehrsunfall im Bereich Prager Straße # Autokaderstraße.",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "9d69502e4ce35704998fd599963cc784e2209d0871e3b4cf191210220509b047",
+    "pubDate": "2026-12-05T15:32:00+01:00",
+    "starts_at": "2026-12-05T15:32:00+01:00",
+    "ends_at": null,
+    "_identity": "wl|störung|L=27|D=2026-12-05|TK=27 fremder verkehrsunfall",
+    "_wl_ids": [
+      "I20261205-0030"
+    ],
+    "_incident_start": "2026-12-05T15:32:00+01:00"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
+    "title": "27: Fahrtbehinderung Fremder Verkehrsunfall",
+    "description": "Fahrtbehinderung\nFremder Verkehrsunfall",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "695554e1ca4c72c4d873e3af8ea608b715060f41524ad27dcd38573cb384c8a4",
+    "pubDate": "2026-12-05T15:34:00+01:00",
+    "starts_at": "2026-12-05T15:34:00+01:00",
+    "ends_at": "2026-12-05T16:33:00+01:00",
+    "_identity": "wl|störung|L=27|D=2026-12-05|TK=fahrtbehinderung fremder verkehrsunfall"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
+    "title": "27: Fremdunfall Betrieb ab Nordbrücke",
+    "description": "Fremdunfall\nBetrieb ab Nordbrücke",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "b2ba23f3b4e69e310d0a84e9d3a3e4d1d7f3eb5c33bc35741fbf199ed9a447ce",
+    "pubDate": "2026-12-05T15:33:31+01:00",
+    "starts_at": "2026-12-05T15:34:31+01:00",
+    "ends_at": "2026-12-05T16:33:00+01:00",
+    "_identity": "wl|störung|L=27|D=2026-12-05|TK=fremdunfall betrieb ab nordbrücke"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
     "title": "2A: Weihnachts-Einkaufssamstag Kein Betrieb",
     "description": "Weihnachts-Einkaufssamstag\nKein Betrieb",
     "link": "https://www.wienerlinien.at/betriebsinfo",
@@ -754,22 +838,6 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
-    "title": "40A: Schadhaftes Fahrzeug",
-    "description": "Linie 40A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
-    "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "bb250e2c43de487577251bcb8b73b4c5de0652ba27d3f9aacc8555f08612408d",
-    "pubDate": "2026-12-05T14:18:00+01:00",
-    "starts_at": "2026-12-05T14:18:00+01:00",
-    "ends_at": null,
-    "_identity": "wl|störung|L=40A|D=2026-12-05|TK=40a schadhaftes fahrzeug",
-    "_wl_ids": [
-      "I20261205-0028"
-    ],
-    "_incident_start": "2026-12-05T14:18:00+01:00"
-  },
-  {
-    "source": "Wiener Linien",
-    "category": "Störung",
     "title": "50A: Falschparker",
     "description": "Linie 50A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Falschparker im Bereich Zimbagasse.",
     "link": "https://www.wienerlinien.at/betriebsinfo",
@@ -794,6 +862,18 @@
     "starts_at": "2026-12-05T04:40:06+01:00",
     "ends_at": "2026-12-06T01:00:00+01:00",
     "_identity": "wl|störung|L=66A|D=2026-12-05|TK=busse halten salvatorianerplatz"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
+    "title": "71: Fahrtbehinderung Schadhafter Zug",
+    "description": "Fahrtbehinderung\nSchadhafter Zug",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "ec43fe93de3687cd6b41ed3e161ecdbf78722df221d55ecf3d92bd4faf7d3814",
+    "pubDate": "2026-12-05T15:59:03+01:00",
+    "starts_at": "2026-12-05T15:59:03+01:00",
+    "ends_at": "2026-12-05T16:58:00+01:00",
+    "_identity": "wl|störung|L=71|D=2026-12-05|TK=fahrtbehinderung schadhafter zug"
   },
   {
     "source": "Wiener Linien",
