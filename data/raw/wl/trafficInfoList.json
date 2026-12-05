@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261205-0002-F01, I20260925-0011, I20261205-0002-F02, I20260909-0007, I20261205-0003-F01, I20261020-0029"
+    "trafficInfoNameList": "I20260925-0011, I20260909-0007, I20261205-0004, I20261020-0029"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R401-101, R318-437, R293-474, R1884-101, R1883-101, R1882-101, R1881-101, R1880-101, R1876-101, R1875-101, R2359-125, R2558-125, R2378-626, R2343-125, R2343-626, R2370-125, R2371-125, R2372-125, R2373-125, R2373-127, R2373-126, R2379-626, R2380-626, R2345-127, R3886-480, R53-102, R52-102, R51-102, R54-102, R50-102, R55-102, R45-137, R50-137, R47-137, R46-137, R51-137, R49-137, R1718-508, R1749-508, R407-506, R402-506, R1974-566, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R401-101, R293-474, R318-437, R1882-101, R1883-101, R1884-101, R1875-101, R1876-101, R1880-101, R1881-101, R2359-125, R2378-626, R2343-626, R2558-125, R2343-125, R2345-127, R2380-626, R2379-626, R2373-126, R2373-127, R2373-125, R2372-125, R2371-125, R2370-125, R3886-480, R46-137, R50-137, R45-137, R51-137, R47-137, R49-137, R1718-508, R1749-508, R407-506, R402-506, R1974-566, R2371-520, R2372-520, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -171,150 +171,48 @@
     "title": "1: Gleisbauarbeiten"
    },
    {
-    "alertCause": "accident",
-    "alertCauseId": 77,
+    "alertCause": "defective vehicle",
+    "alertCauseId": 53,
     "attributes": {
      "relatedLineTypes": {
-      "2": "ptTram"
+      "N49": "ptBusNight"
      }
     },
-    "description": "Linie 2: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 2: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "description": "Derzeit kommt es bei der Linie N49 in beiden Richtungen zu unterschiedlichen Intervallen. Grund: Schadhaftes Fahrzeug.",
+    "descriptionHTML": "<p>Derzeit kommt es bei der Linie N49 in beiden Richtungen zu unterschiedlichen Intervallen.</p><p>Grund: Schadhaftes Fahrzeug.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p>Linie 2: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 2: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "2: Fremder Verkehrsunfall"
+       "descriptionHtml": "<p>Derzeit kommt es bei der Linie N49 in beiden Richtungen zu unterschiedlichen Intervallen.</p><p>Grund: Schadhaftes Fahrzeug.</p>",
+       "descriptionPlain": "Derzeit kommt es bei der Linie N49 in beiden Richtungen zu unterschiedlichen Intervallen. Grund: Schadhaftes Fahrzeug.",
+       "title": "N49: Schadhaftes Fahrzeug"
       }
      }
     ],
-    "name": "I20261205-0002-F01",
+    "name": "I20261205-0004",
     "owner": "WL",
-    "parentName": "I20261205-0002",
+    "parentName": "I20261205-0004",
     "priority": "1",
-    "reasonId": 13,
-    "reasonName": "Fremder Verkehrsunfall",
+    "reasonId": 20,
+    "reasonName": "Schadhaftes Fahrzeug",
     "refTrafficInfoCategoryId": 2,
     "relatedLines": [
-     "2"
+     "N49"
     ],
     "relatedLinesDetails": [
      {
-      "lineId": 102,
-      "lineName": "2",
-      "vehicleType": "ptTram"
+      "lineId": 549,
+      "lineName": "N49",
+      "vehicleType": "ptBusNight"
      }
-    ],
-    "relatedStops": [
-     52
-    ],
-    "status": "resolved",
-    "time": {
-     "created": "2026-12-05T00:43:00.000+0100",
-     "end": "2026-12-05T00:59:00.000+0100",
-     "lastUpdate": "2026-12-05T00:59:00.000+0100",
-     "resume": "2026-12-05T00:59:00.000+0100",
-     "start": "2026-12-05T00:25:00.000+0100"
-    },
-    "title": "2: Fremder Verkehrsunfall"
-   },
-   {
-    "alertCause": "accident",
-    "alertCauseId": 77,
-    "attributes": {
-     "relatedLineTypes": {
-      "D": "ptTram"
-     }
-    },
-    "description": "Linie D: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie D: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie D: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie D: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "D: Fremder Verkehrsunfall"
-      }
-     }
-    ],
-    "name": "I20261205-0002-F02",
-    "owner": "WL",
-    "parentName": "I20261205-0002",
-    "priority": "1",
-    "reasonId": 13,
-    "reasonName": "Fremder Verkehrsunfall",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "D"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 136,
-      "lineName": "D",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "relatedStops": [
-     52
-    ],
-    "status": "resolved",
-    "time": {
-     "created": "2026-12-05T00:43:00.000+0100",
-     "end": "2026-12-05T00:59:00.000+0100",
-     "lastUpdate": "2026-12-05T00:59:00.000+0100",
-     "resume": "2026-12-05T00:59:00.000+0100",
-     "start": "2026-12-05T00:25:00.000+0100"
-    },
-    "title": "D: Fremder Verkehrsunfall"
-   },
-   {
-    "alertCause": "emergency medical services",
-    "alertCauseId": 14,
-    "attributes": {
-     "relatedLineTypes": {
-      "U2": "ptMetro"
-     }
-    },
-    "description": "Linie U2: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie U2: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie U2: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie U2: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "U2: Rettungseinsatz"
-      }
-     }
-    ],
-    "name": "I20261205-0003-F01",
-    "owner": "WL",
-    "parentName": "I20261205-0003",
-    "priority": "1",
-    "reasonId": 9,
-    "reasonName": "Rettungseinsatz",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "U2"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 302,
-      "lineName": "U2",
-      "vehicleType": "ptMetro"
-     }
-    ],
-    "relatedStops": [
-     4201
     ],
     "status": "active",
     "time": {
-     "created": "2026-12-05T00:51:00.000+0100",
-     "end": "2026-12-05T01:14:00.000+0100",
-     "lastUpdate": "2026-12-05T01:00:00.000+0100",
-     "start": "2026-12-05T00:44:00.000+0100"
+     "created": "2026-12-05T01:14:00.000+0100",
+     "lastUpdate": "2026-12-05T01:14:00.000+0100",
+     "start": "2026-12-05T01:14:00.000+0100"
     },
-    "title": "U2: Rettungseinsatz"
+    "title": "N49: Schadhaftes Fahrzeug"
    },
    {
     "alertCause": "undefined alert cause",
@@ -687,6 +585,29 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
+    "description": "Bauarbeiten\nBusse halten Donaufelder Straße 40-42",
+    "name": "R2371-520",
+    "owner": "WL",
+    "parentName": "R2371-520",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "N20"
+    ],
+    "relatedStops": [
+     2371
+    ],
+    "time": {
+     "end": "2026-12-05T04:50:00.000+0100",
+     "start": "2026-12-05T01:10:22.000+0100"
+    },
+    "title": "Bauarbeiten\nBusse halten Donaufelder Straße 40-42"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
     "description": "Linien 25 und 26\nBetrieb ab Josef-Baumann-Gasse",
     "name": "R2372-125",
     "owner": "WL",
@@ -706,6 +627,29 @@
      "start": "2026-12-03T00:00:22.000+0100"
     },
     "title": "Linien 25 und 26\nBetrieb ab Josef-Baumann-Gasse"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Gleisbauarbeiten\nBusse halten auf der Hauptfahrbahn",
+    "name": "R2372-520",
+    "owner": "WL",
+    "parentName": "R2372-520",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "N20"
+    ],
+    "relatedStops": [
+     2372
+    ],
+    "time": {
+     "end": "2026-12-05T04:52:00.000+0100",
+     "start": "2026-12-05T01:16:22.000+0100"
+    },
+    "title": "Gleisbauarbeiten\nBusse halten auf der Hauptfahrbahn"
    },
    {
     "alertCause": "undefined alert cause",
@@ -1101,29 +1045,6 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Fremdunfall\nBetrieb ab Schwedenplatz",
-    "name": "R50-102",
-    "owner": "WL",
-    "parentName": "R50-102",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "2"
-    ],
-    "relatedStops": [
-     50
-    ],
-    "time": {
-     "end": "2026-12-05T01:29:00.000+0100",
-     "start": "2026-12-05T00:30:45.000+0100"
-    },
-    "title": "Fremdunfall\nBetrieb ab Schwedenplatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
     "description": "Fremdunfall\nBetrieb ab Scchwarzenbergplatz",
     "name": "R50-137",
     "owner": "WL",
@@ -1147,29 +1068,6 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Fremdunfall\nBetrieb ab Schwedenplatz",
-    "name": "R51-102",
-    "owner": "WL",
-    "parentName": "R51-102",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "2"
-    ],
-    "relatedStops": [
-     51
-    ],
-    "time": {
-     "end": "2026-12-05T01:29:00.000+0100",
-     "start": "2026-12-05T00:30:45.000+0100"
-    },
-    "title": "Fremdunfall\nBetrieb ab Schwedenplatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
     "description": "Fremdunfall\nBetrieb ab Scchwarzenbergplatz",
     "name": "R51-137",
     "owner": "WL",
@@ -1189,98 +1087,6 @@
      "start": "2026-12-05T00:32:15.000+0100"
     },
     "title": "Fremdunfall\nBetrieb ab Scchwarzenbergplatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fremdunfall\nBetrieb ab Schwedenplatz",
-    "name": "R52-102",
-    "owner": "WL",
-    "parentName": "R52-102",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "2"
-    ],
-    "relatedStops": [
-     52
-    ],
-    "time": {
-     "end": "2026-12-05T01:29:00.000+0100",
-     "start": "2026-12-05T00:30:45.000+0100"
-    },
-    "title": "Fremdunfall\nBetrieb ab Schwedenplatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fremdunfall\nBetrieb ab Schwedenplatz",
-    "name": "R53-102",
-    "owner": "WL",
-    "parentName": "R53-102",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "2"
-    ],
-    "relatedStops": [
-     53
-    ],
-    "time": {
-     "end": "2026-12-05T01:29:00.000+0100",
-     "start": "2026-12-05T00:30:45.000+0100"
-    },
-    "title": "Fremdunfall\nBetrieb ab Schwedenplatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fremdunfall\nBetrieb ab Schwedenplatz",
-    "name": "R54-102",
-    "owner": "WL",
-    "parentName": "R54-102",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "2"
-    ],
-    "relatedStops": [
-     54
-    ],
-    "time": {
-     "end": "2026-12-05T01:29:00.000+0100",
-     "start": "2026-12-05T00:30:45.000+0100"
-    },
-    "title": "Fremdunfall\nBetrieb ab Schwedenplatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fremdunfall\nBetrieb ab Schwedenplatz",
-    "name": "R55-102",
-    "owner": "WL",
-    "parentName": "R55-102",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "2"
-    ],
-    "relatedStops": [
-     55
-    ],
-    "time": {
-     "end": "2026-12-05T01:29:00.000+0100",
-     "start": "2026-12-05T00:30:45.000+0100"
-    },
-    "title": "Fremdunfall\nBetrieb ab Schwedenplatz"
    },
    {
     "alertCause": "undefined alert cause",
