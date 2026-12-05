@@ -3,13 +3,153 @@
  "description": "Display-board tickers (stoerungkurz) of Wiener-Linien incidents WL marked resolved. src/providers/wl_resolved.py drops them while WL still sends them; key = name|start|title. owners: name|start of each ticker -> the incident its start dates, the ticker's title then and, for a ticker rewritten for a newer incident, that incident's begin (rewritten_starts).",
  "tickers": [],
  "owners": {
-  "R1367-102|2026-12-05T17:01:08.000+0100": {
-   "incident": "I20261205-0036",
-   "title": "Falschparker\nBetrieb ab Johann-Nepomuk-Berger-Platz"
+  "R1212-137|2026-12-05T18:33:48.000+0100": {
+   "incident": "I20261205-0040",
+   "title": "Polizeieinsatz\nBetrieb ab Glatzgasse"
   },
-  "R1368-102|2026-12-05T17:01:08.000+0100": {
-   "incident": "I20261205-0036",
-   "title": "Falschparker\nBetrieb ab Johann-Nepomuk-Berger-Platz"
+  "R1212-138|2026-12-05T18:35:18.000+0100": {
+   "incident": "I20261205-0040",
+   "title": "Polizeieinsatz\nBetrieb ab Spitalgasse"
+  },
+  "R1212-140|2026-12-05T18:41:49.000+0100": {
+   "incident": "I20261205-0040",
+   "title": "Polizeieinsatz\nBetrieb ab Währinger Straße, Volksoper"
+  },
+  "R1212-141|2026-12-05T18:39:19.000+0100": {
+   "incident": "I20261205-0040",
+   "title": "Polizeieinsatz\nBetrieb ab Währinger Straße, Volksoper"
+  },
+  "R1212-142|2026-12-05T18:37:18.000+0100": {
+   "incident": "I20261205-0040",
+   "title": "Polizeieinsatz\nBetrieb ab Währinger Straße, Volksoper"
+  },
+  "R1213-137|2026-12-05T18:33:48.000+0100": {
+   "incident": "I20261205-0040",
+   "title": "Polizeieinsatz\nBetrieb ab Glatzgasse"
+  },
+  "R1213-138|2026-12-05T18:35:18.000+0100": {
+   "incident": "I20261205-0040",
+   "title": "Polizeieinsatz\nBetrieb ab Spitalgasse"
+  },
+  "R1213-140|2026-12-05T18:41:49.000+0100": {
+   "incident": "I20261205-0040",
+   "title": "Polizeieinsatz\nBetrieb ab Währinger Straße, Volksoper"
+  },
+  "R1213-141|2026-12-05T18:39:19.000+0100": {
+   "incident": "I20261205-0040",
+   "title": "Polizeieinsatz\nBetrieb ab Währinger Straße, Volksoper"
+  },
+  "R1213-142|2026-12-05T18:37:18.000+0100": {
+   "incident": "I20261205-0040",
+   "title": "Polizeieinsatz\nBetrieb ab Währinger Straße, Volksoper"
+  },
+  "R1336-142|2026-12-05T18:37:48.000+0100": {
+   "incident": "I20261205-0040",
+   "title": "Polizeieinsatz\nZüge halten bei Linie 40A"
+  },
+  "R147-140|2026-12-05T18:40:48.000+0100": {
+   "incident": "I20261205-0040",
+   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+  },
+  "R147-141|2026-12-05T18:38:18.000+0100": {
+   "incident": "I20261205-0040",
+   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+  },
+  "R148-140|2026-12-05T18:40:48.000+0100": {
+   "incident": "I20261205-0040",
+   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+  },
+  "R148-141|2026-12-05T18:38:18.000+0100": {
+   "incident": "I20261205-0040",
+   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+  },
+  "R148-142|2026-12-05T18:35:48.000+0100": {
+   "incident": "I20261205-0040",
+   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+  },
+  "R149-137|2026-12-05T18:33:18.000+0100": {
+   "incident": "I20261205-0040",
+   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+  },
+  "R149-140|2026-12-05T18:40:48.000+0100": {
+   "incident": "I20261205-0040",
+   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+  },
+  "R149-141|2026-12-05T18:38:18.000+0100": {
+   "incident": "I20261205-0040",
+   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+  },
+  "R149-142|2026-12-05T18:35:48.000+0100": {
+   "incident": "I20261205-0040",
+   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+  },
+  "R150-137|2026-12-05T18:33:18.000+0100": {
+   "incident": "I20261205-0040",
+   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+  },
+  "R150-138|2026-12-05T18:34:48.000+0100": {
+   "incident": "I20261205-0040",
+   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+  },
+  "R150-140|2026-12-05T18:40:48.000+0100": {
+   "incident": "I20261205-0040",
+   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+  },
+  "R150-141|2026-12-05T18:38:18.000+0100": {
+   "incident": "I20261205-0040",
+   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+  },
+  "R150-142|2026-12-05T18:35:48.000+0100": {
+   "incident": "I20261205-0040",
+   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+  },
+  "R188-137|2026-12-05T18:33:48.000+0100": {
+   "incident": "I20261205-0040",
+   "title": "Polizeieinsatz\nBetrieb ab Glatzgasse"
+  },
+  "R188-140|2026-12-05T18:41:48.000+0100": {
+   "incident": "I20261205-0040",
+   "title": "Polizeieinsatz\nBetrieb ab Währinger Straße, Volksoper"
+  },
+  "R188-141|2026-12-05T18:39:18.000+0100": {
+   "incident": "I20261205-0040",
+   "title": "Polizeieinsatz\nBetrieb ab Währinger Straße, Volksoper"
+  },
+  "R188-142|2026-12-05T18:37:18.000+0100": {
+   "incident": "I20261205-0040",
+   "title": "Polizeieinsatz\nBetrieb ab Währinger Straße, Volksoper"
+  },
+  "R208-137|2026-12-05T18:33:18.000+0100": {
+   "incident": "I20261205-0040",
+   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+  },
+  "R209-137|2026-12-05T18:33:18.000+0100": {
+   "incident": "I20261205-0040",
+   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+  },
+  "R210-137|2026-12-05T18:33:18.000+0100": {
+   "incident": "I20261205-0040",
+   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+  },
+  "R211-137|2026-12-05T18:33:18.000+0100": {
+   "incident": "I20261205-0040",
+   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+  },
+  "R213-137|2026-12-05T18:33:48.000+0100": {
+   "incident": "I20261205-0040",
+   "title": "Polizeieinsatz\nBetrieb ab Glatzgasse"
+  },
+  "R214-137|2026-12-05T18:33:48.000+0100": {
+   "incident": "I20261205-0040",
+   "title": "Polizeieinsatz\nBetrieb ab Glatzgasse"
+  },
+  "R215-137|2026-12-05T18:33:48.000+0100": {
+   "incident": "I20261205-0040",
+   "title": "Polizeieinsatz\nBetrieb ab Glatzgasse"
+  },
+  "R493-142|2026-12-05T18:35:48.000+0100": {
+   "incident": "I20261205-0040",
+   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
   }
  }
 }
