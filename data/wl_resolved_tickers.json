@@ -3,45 +3,53 @@
  "description": "Display-board tickers (stoerungkurz) of Wiener-Linien incidents WL marked resolved. src/providers/wl_resolved.py drops them while WL still sends them; key = name|start|title. owners: name|start of each ticker -> the incident its start dates, the ticker's title then and, for a ticker rewritten for a newer incident, that incident's begin (rewritten_starts).",
  "tickers": [],
  "owners": {
-  "R2175-127|2026-12-05T19:18:53.000+0100": {
-   "incident": "I20261205-0043",
-   "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
+  "R2420-118|2026-12-05T20:27:59.000+0100": {
+   "incident": "I20261205-0045",
+   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
   },
-  "R2176-127|2026-12-05T19:18:53.000+0100": {
-   "incident": "I20261205-0043",
-   "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
+  "R2422-118|2026-12-05T20:29:29.000+0100": {
+   "incident": "I20261205-0045",
+   "title": "Polizeieinsatz\nBetrieb ab Ernst-Happel-Stadion"
   },
-  "R2177-127|2026-12-05T19:27:23.000+0100": {
-   "incident": "I20261205-0043",
-   "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
+  "R3604-118|2026-12-05T20:28:00.000+0100": {
+   "incident": "I20261205-0045",
+   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
   },
-  "R2178-127|2026-12-05T19:27:23.000+0100": {
-   "incident": "I20261205-0043",
-   "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
+  "R3605-118|2026-12-05T20:29:30.000+0100": {
+   "incident": "I20261205-0045",
+   "title": "Polizeieinsatz\nBetrieb ab Ernst-Happel-Stadion"
   },
-  "R2179-127|2026-12-05T19:27:23.000+0100": {
-   "incident": "I20261205-0043",
-   "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
+  "R3606-118|2026-12-05T20:29:30.000+0100": {
+   "incident": "I20261205-0045",
+   "title": "Polizeieinsatz\nBetrieb ab Ernst-Happel-Stadion"
   },
-  "R2182-127|2026-12-05T19:22:23.000+0100": {
-   "incident": "I20261205-0043",
-   "title": "Fremdunfall\nBetrieb ab Nordbrücke"
+  "R377-105|2026-12-05T20:19:29.000+0100": {
+   "incident": "I20261205-0044",
+   "title": "Fahrtbehinderung\nFalschparker"
   },
-  "R2183-127|2026-12-05T19:13:22.000+0100": {
-   "incident": "I20261205-0043",
-   "title": "Fremdunfall\nBetrieb ab Nordbrücke"
+  "R379-105|2026-12-05T20:19:29.000+0100": {
+   "incident": "I20261205-0044",
+   "title": "Fahrtbehinderung\nFalschparker"
   },
-  "R2184-127|2026-12-05T19:13:22.000+0100": {
-   "incident": "I20261205-0043",
-   "title": "Fremdunfall\nBetrieb ab Nordbrücke"
+  "R380-105|2026-12-05T20:19:29.000+0100": {
+   "incident": "I20261205-0044",
+   "title": "Fahrtbehinderung\nFalschparker"
   },
-  "R2185-127|2026-12-05T19:13:22.000+0100": {
-   "incident": "I20261205-0043",
-   "title": "Fremdunfall\nBetrieb ab Nordbrücke"
+  "R381-105|2026-12-05T20:19:29.000+0100": {
+   "incident": "I20261205-0044",
+   "title": "Fahrtbehinderung\nFalschparker"
   },
-  "R2186-127|2026-12-05T19:13:22.000+0100": {
-   "incident": "I20261205-0043",
-   "title": "Fremdunfall\nBetrieb ab Nordbrücke"
+  "R382-105|2026-12-05T20:19:29.000+0100": {
+   "incident": "I20261205-0044",
+   "title": "Fahrtbehinderung\nFalschparker"
+  },
+  "R383-105|2026-12-05T20:19:29.000+0100": {
+   "incident": "I20261205-0044",
+   "title": "Fahrtbehinderung\nFalschparker"
+  },
+  "R384-105|2026-12-05T20:19:29.000+0100": {
+   "incident": "I20261205-0044",
+   "title": "Fahrtbehinderung\nFalschparker"
   }
  }
 }

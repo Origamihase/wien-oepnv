@@ -494,6 +494,22 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
+    "title": "18: Polizeieinsatz Betrieb ab Ernst-Happel-Stadion",
+    "description": "Linie 18: Betrieb nur zwischen Burggasse, Stadthalle U und Ernst-Happel-Stadion. Voraussichtliche Dauer: 21:00 Uhr. Grund: Polizeieinsatz im Bereich Meiereistraße # Vorgartenstraße.",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "804c290a0b74bcd936adf141799148ac8c9ac255cea95b0e4c74817822b74b46",
+    "pubDate": "2026-12-05T20:25:00+01:00",
+    "starts_at": "2026-12-05T20:29:30+01:00",
+    "ends_at": null,
+    "_identity": "wl|störung|L=18|D=2026-12-05|TK=polizeieinsatz",
+    "_wl_ids": [
+      "I20261205-0045"
+    ],
+    "_incident_start": "2026-12-05T20:25:00+01:00"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
     "title": "1A: Weihnachts-Einkaufssamstag Kein Betrieb",
     "description": "Weihnachts-Einkaufssamstag\nKein Betrieb",
     "link": "https://www.wienerlinien.at/betriebsinfo",
@@ -690,30 +706,6 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
-    "title": "27: Fahrtbehinderung Fremder Verkehrsunfall",
-    "description": "Fahrtbehinderung\nFremder Verkehrsunfall",
-    "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "695554e1ca4c72c4d873e3af8ea608b715060f41524ad27dcd38573cb384c8a4",
-    "pubDate": "2026-12-05T19:18:53+01:00",
-    "starts_at": "2026-12-05T19:27:23+01:00",
-    "ends_at": "2026-12-05T20:27:00+01:00",
-    "_identity": "wl|störung|L=27|D=2026-12-05|TK=fahrtbehinderung fremder verkehrsunfall"
-  },
-  {
-    "source": "Wiener Linien",
-    "category": "Störung",
-    "title": "27: Fremdunfall Betrieb ab Nordbrücke",
-    "description": "Fremdunfall\nBetrieb ab Nordbrücke",
-    "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "b2ba23f3b4e69e310d0a84e9d3a3e4d1d7f3eb5c33bc35741fbf199ed9a447ce",
-    "pubDate": "2026-12-05T19:13:22+01:00",
-    "starts_at": "2026-12-05T19:22:23+01:00",
-    "ends_at": "2026-12-05T20:21:00+01:00",
-    "_identity": "wl|störung|L=27|D=2026-12-05|TK=fremdunfall betrieb ab nordbrücke"
-  },
-  {
-    "source": "Wiener Linien",
-    "category": "Störung",
     "title": "2A: Weihnachts-Einkaufssamstag Kein Betrieb",
     "description": "Weihnachts-Einkaufssamstag\nKein Betrieb",
     "link": "https://www.wienerlinien.at/betriebsinfo",
@@ -778,6 +770,22 @@
       "I20261205-0040"
     ],
     "_incident_start": "2026-12-05T18:31:00+01:00"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
+    "title": "5: Fahrtbehinderung Falschparker",
+    "description": "Linie 5: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "640e4ca4efdbfef0a155fa52b7f4ecf6eb12034e52fd20e8e21388ce8954f7a5",
+    "pubDate": "2026-12-05T20:18:00+01:00",
+    "starts_at": "2026-12-05T20:19:29+01:00",
+    "ends_at": "2026-12-05T21:18:00+01:00",
+    "_identity": "wl|störung|L=5|D=2026-12-05|TK=falschparker",
+    "_wl_ids": [
+      "I20261205-0044"
+    ],
+    "_incident_start": "2026-12-05T20:18:00+01:00"
   },
   {
     "source": "Wiener Linien",
@@ -886,18 +894,6 @@
     "starts_at": "2026-09-14T04:00:00+02:00",
     "ends_at": "2026-12-31T23:59:00+01:00",
     "_identity": "wl|störung|L=|D=2026-09-14|TK=sperre"
-  },
-  {
-    "source": "Wiener Linien",
-    "category": "Störung",
-    "title": "Fahrtbehinderung wegen Polizeieinsatz",
-    "description": "Fahrtbehinderung\nwegen Polizeieinsatz",
-    "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "68bc6af54c6e7221254acf728b57d945990511addcc9f1a0366dc0c96112b806",
-    "pubDate": "2026-12-05T19:08:49+01:00",
-    "starts_at": "2026-12-05T19:08:49+01:00",
-    "ends_at": "2026-12-05T20:08:00+01:00",
-    "_identity": "wl|störung|L=|D=2026-12-05|TK=polizeieinsatz"
   },
   {
     "source": "Wiener Linien",
