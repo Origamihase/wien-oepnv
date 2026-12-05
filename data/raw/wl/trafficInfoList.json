@@ -6,7 +6,7 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20260909-0007, I20260925-0011, I20261205-0008-F01, I20261205-0009, I20261205-0010, I20261205-0011"
+    "trafficInfoNameList": "I20260909-0007, I20260925-0011, I20261205-0008-F01, I20261205-0009, I20261205-0010"
    },
    {
     "id": 3,
@@ -274,52 +274,6 @@
      "start": "2026-12-05T07:48:00.000+0100"
     },
     "title": "26A: Verkehrsunfall"
-   },
-   {
-    "alertCause": "vandalism",
-    "alertCauseId": 16,
-    "attributes": {
-     "relatedLineTypes": {
-      "U2": "ptMetro"
-     }
-    },
-    "description": "Linie U2: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verunreinigung.",
-    "descriptionHTML": "<p><strong>Linie U2:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Verunreinigung.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p><strong>Linie U2:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Verunreinigung.</p>",
-       "descriptionPlain": "Linie U2: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verunreinigung.",
-       "title": "U2: Fahrzeugausfall wegen Verunreinigung"
-      }
-     }
-    ],
-    "name": "I20261205-0011",
-    "owner": "WL",
-    "parentName": "I20261205-0011",
-    "priority": "1",
-    "reasonId": 36,
-    "reasonName": "Verunreinigung",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "U2"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 302,
-      "lineName": "U2",
-      "vehicleType": "ptMetro"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-05T07:52:00.000+0100",
-     "end": "2026-12-05T09:03:00.000+0100",
-     "lastUpdate": "2026-12-05T07:54:00.000+0100",
-     "resume": "2026-12-05T07:52:00.000+0100",
-     "start": "2026-12-05T07:52:00.000+0100"
-    },
-    "title": "U2: Fahrzeugausfall wegen Verunreinigung"
    },
    {
     "alertCause": "undefined alert cause",
