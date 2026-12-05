@@ -13,7 +13,7 @@
     "name": "aufzugsservice",
     "refPoiCategoryGroupId": -1,
     "title": "Aufzugsservice",
-    "trafficInfoNameList": "ftazW_83, ftazW_84, ftazW_45, ftazW_113, ftazW_487, ftazW_1016568, ftazW_1031269, ftazW_1351713"
+    "trafficInfoNameList": "ftazW_83, ftazW_84, ftazW_45, ftazW_113, ftazW_487, ftazW_1016568, ftazW_1031269, ftazW_1351713, ftazW_97, ftazW_114, ftazW_1031270, ftazW_488, ftazW_1351712"
    }
   ],
   "poiCategoryGroups": [
@@ -2580,9 +2580,46 @@
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
     "attributes": {
+     "ausBis": "08.12.2026 05:15",
+     "ausVon": "08.12.2026 01:15",
+     "location": "U2 Bahnsteig Richtung Seestadt - Ausgang Neue Donau",
+     "rbls": [
+      4267
+     ],
+     "reason": "",
+     "relatedLines": [
+      "U2"
+     ],
+     "station": "Donaustadtbrücke",
+     "status": "geplante Wartung",
+     "towards": "U2 Seestadt"
+    },
+    "description": "U2 Bahnsteig Richtung Seestadt - Ausgang Neue Donau",
+    "elevatorId": "DT 02",
+    "name": "ftazW_1031270",
+    "parentName": "ftazW_1031270",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refPoiCategoryId": -1,
+    "relatedLines": [
+     "U2"
+    ],
+    "relatedStops": [
+     4267
+    ],
+    "time": {
+     "end": "2026-12-08T05:15:00.000+0100",
+     "start": "2026-12-08T01:15:00.000+0100"
+    },
+    "title": "Donaustadtbrücke"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "attributes": {
      "ausBis": "08.12.2026 00:45",
      "ausVon": "07.12.2026 20:45",
-     "location": "Zwischengeschoss Zugang Aufzug U1 - U4 Mittelbahnsteig",
+     "location": "U4 Mittelbahnsteig - Zwischengeschoss Zugang Aufzug U1",
      "rbls": [
       4427,
       4410
@@ -2596,7 +2633,7 @@
      "status": "geplante Wartung",
      "towards": "U4 beide Richtungen"
     },
-    "description": "Zwischengeschoss Zugang Aufzug U1 - U4 Mittelbahnsteig",
+    "description": "U4 Mittelbahnsteig - Zwischengeschoss Zugang Aufzug U1",
     "elevatorId": "SP 02",
     "name": "ftazW_113",
     "parentName": "ftazW_113",
@@ -2616,6 +2653,84 @@
      "start": "2026-12-07T20:45:00.000+0100"
     },
     "title": "Schwedenplatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "attributes": {
+     "ausBis": "08.12.2026 05:15",
+     "ausVon": "08.12.2026 01:15",
+     "location": "U1 Mittelbahnsteig - Zwischengeschoss Zugang U4",
+     "rbls": [
+      4113,
+      4116
+     ],
+     "reason": "",
+     "relatedLines": [
+      "U1"
+     ],
+     "station": "Schwedenplatz",
+     "status": "geplante Wartung",
+     "towards": "U1 beide Richtungen"
+    },
+    "description": "U1 Mittelbahnsteig - Zwischengeschoss Zugang U4",
+    "elevatorId": "SP 03",
+    "name": "ftazW_114",
+    "parentName": "ftazW_114",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refPoiCategoryId": -1,
+    "relatedLines": [
+     "U1"
+    ],
+    "relatedStops": [
+     4113,
+     4116
+    ],
+    "time": {
+     "end": "2026-12-08T05:15:00.000+0100",
+     "start": "2026-12-08T01:15:00.000+0100"
+    },
+    "title": "Schwedenplatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "attributes": {
+     "ausBis": "08.12.2026 05:15",
+     "ausVon": "08.12.2026 01:15",
+     "location": "beide Fahrtrichtungen - Ausgang Ada Christengasse bzw. Bahnlände",
+     "rbls": [
+      4135,
+      4132
+     ],
+     "reason": "",
+     "relatedLines": [
+      "U1"
+     ],
+     "station": "Neulaa",
+     "status": "geplante Wartung",
+     "towards": "U1 beide Richtungen"
+    },
+    "description": "beide Fahrtrichtungen - Ausgang Ada Christengasse bzw. Bahnlände",
+    "elevatorId": "LN 01",
+    "name": "ftazW_1351712",
+    "parentName": "ftazW_1351712",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refPoiCategoryId": -1,
+    "relatedLines": [
+     "U1"
+    ],
+    "relatedStops": [
+     4135,
+     4132
+    ],
+    "time": {
+     "end": "2026-12-08T05:15:00.000+0100",
+     "start": "2026-12-08T01:15:00.000+0100"
+    },
+    "title": "Neulaa"
    },
    {
     "alertCause": "undefined alert cause",
@@ -2738,6 +2853,49 @@
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
     "attributes": {
+     "ausBis": "08.12.2026 05:15",
+     "ausVon": "08.12.2026 01:15",
+     "location": "U4 Mittelbahnsteig - Zwischengeschoss - U6 Bahnsteig Richtung Siebenhirten",
+     "rbls": [
+      4439,
+      4440,
+      4651
+     ],
+     "reason": "",
+     "relatedLines": [
+      "U4",
+      "U6"
+     ],
+     "station": "Spittelau",
+     "status": "geplante Wartung",
+     "towards": "U4 beide Richtungen, U6 Siebenhirten"
+    },
+    "description": "U4 Mittelbahnsteig - Zwischengeschoss - U6 Bahnsteig Richtung Siebenhirten",
+    "elevatorId": "AU 03",
+    "name": "ftazW_488",
+    "parentName": "ftazW_488",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refPoiCategoryId": -1,
+    "relatedLines": [
+     "U4",
+     "U6"
+    ],
+    "relatedStops": [
+     4439,
+     4440,
+     4651
+    ],
+    "time": {
+     "end": "2026-12-08T05:15:00.000+0100",
+     "start": "2026-12-08T01:15:00.000+0100"
+    },
+    "title": "Spittelau"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "attributes": {
      "ausBis": "07.12.2026 00:45",
      "ausVon": "06.12.2026 20:45",
      "location": "U3 Mittelbahnsteig - Zwischengeschoss Aufgang Ring",
@@ -2808,6 +2966,40 @@
      "start": "2026-12-07T01:15:00.000+0100"
     },
     "title": "Volkstheater"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "attributes": {
+     "ausBis": "08.12.2026 05:15",
+     "ausVon": "08.12.2026 01:15",
+     "location": "Zwischengeschoß - Ausgang Stephansplatz",
+     "rbls": [],
+     "reason": "",
+     "relatedLines": [
+      "U1",
+      "U3"
+     ],
+     "station": "Stephansplatz",
+     "status": "geplante Wartung",
+     "towards": ""
+    },
+    "description": "Zwischengeschoß - Ausgang Stephansplatz",
+    "elevatorId": "SZ 04",
+    "name": "ftazW_97",
+    "parentName": "ftazW_97",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refPoiCategoryId": -1,
+    "relatedLines": [
+     "U1",
+     "U3"
+    ],
+    "time": {
+     "end": "2026-12-08T05:15:00.000+0100",
+     "start": "2026-12-08T01:15:00.000+0100"
+    },
+    "title": "Stephansplatz"
    }
   ]
  },
