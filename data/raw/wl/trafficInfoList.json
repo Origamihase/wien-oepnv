@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261205-0037, I20261205-0038, I20261205-0031-F01, I20261205-0030-F01, I20261205-0036-F01, I20260925-0011, I20260909-0007, I20261205-0032-F01, I20261205-0032-F02, I20261205-0034-F01, I20261205-0034-F02"
+    "trafficInfoNameList": "I20261205-0037, I20261205-0038, I20261205-0031-F01, I20261205-0036-F01, I20260925-0011, I20260909-0007, I20261205-0032-F02, I20261205-0034-F01, I20261205-0034-F02"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R318-437, R293-474, R2343-626, R2558-125, R2378-626, R2343-125, R2359-125, R2370-125, R2371-125, R2372-125, R2373-125, R2373-127, R2373-126, R2379-626, R2380-626, R2345-127, R3886-480, R1974-466, R2904-401, R2915-401, R2940-401, R2947-401, R2920-401, R2922-401, R2947-403, R2922-403, R2920-403, R2915-403, R2904-403, R2940-403, R2910-401, R2915-402, R2922-402, R2388-402, R664-413, R665-413, R688-413, R3528-413, R3529-413, R3527-413, R17-0, R47-0, R561-102, R560-102, R1366-102, R562-102, R1367-102, R1368-102, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R293-474, R318-437, R2558-125, R2343-626, R2378-626, R2359-125, R2343-125, R2345-127, R2380-626, R2379-626, R2373-126, R2373-127, R2373-125, R2372-125, R2371-125, R2370-125, R3886-480, R1974-466, R2904-401, R2920-401, R2922-401, R2940-401, R2947-401, R2915-401, R2915-403, R2947-403, R2922-403, R2940-403, R2904-403, R2920-403, R2910-401, R2915-402, R2922-402, R2388-402, R664-413, R665-413, R688-413, R3528-413, R3527-413, R3529-413, R47-0, R17-0, R561-102, R560-102, R1366-102, R562-102, R1368-102, R1367-102, R1021-125, R1012-125, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -134,52 +134,6 @@
     "title": "26E: Gleisbauarbeiten"
    },
    {
-    "alertCause": "accident",
-    "alertCauseId": 77,
-    "attributes": {
-     "relatedLineTypes": {
-      "27": "ptTram"
-     }
-    },
-    "description": "Linie 27: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 27: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 27: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 27: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "27: Fremder Verkehrsunfall"
-      }
-     }
-    ],
-    "location": "Prager Straße / Autokaderstraße",
-    "name": "I20261205-0030-F01",
-    "owner": "WL",
-    "parentName": "I20261205-0030",
-    "priority": "1",
-    "reasonId": 13,
-    "reasonName": "Fremder Verkehrsunfall",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "27"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 127,
-      "lineName": "27",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-05T16:47:00.000+0100",
-     "lastUpdate": "2026-12-05T16:47:00.000+0100",
-     "resume": "2026-12-05T16:47:00.000+0100",
-     "start": "2026-12-05T15:32:00.000+0100"
-    },
-    "title": "27: Fremder Verkehrsunfall"
-   },
-   {
     "alertCause": "defective vehicle",
     "alertCauseId": 53,
     "attributes": {
@@ -226,52 +180,6 @@
      "start": "2026-12-05T15:48:00.000+0100"
     },
     "title": "18: Schadhafter PKW"
-   },
-   {
-    "alertCause": "defective vehicle",
-    "alertCauseId": 53,
-    "attributes": {
-     "relatedLineTypes": {
-      "11": "ptTram"
-     }
-    },
-    "description": "Linie 11: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 11: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 11: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 11: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "11: Schadhaftes Fahrzeug"
-      }
-     }
-    ],
-    "location": "Simmeringer Hauptstraße / Grillgasse",
-    "name": "I20261205-0032-F01",
-    "owner": "WL",
-    "parentName": "I20261205-0032",
-    "priority": "1",
-    "reasonId": 20,
-    "reasonName": "Schadhaftes Fahrzeug",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "11"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 111,
-      "lineName": "11",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-05T16:05:00.000+0100",
-     "lastUpdate": "2026-12-05T16:05:00.000+0100",
-     "resume": "2026-12-05T16:05:00.000+0100",
-     "start": "2026-12-05T15:54:00.000+0100"
-    },
-    "title": "11: Schadhaftes Fahrzeug"
    },
    {
     "alertCause": "defective vehicle",
@@ -546,6 +454,52 @@
      "start": "2026-12-05T17:58:00.000+0100"
     },
     "title": "59A: Verkehrsunfall"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Polizeieinsatz",
+    "name": "R1012-125",
+    "owner": "WL",
+    "parentName": "R1012-125",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "25"
+    ],
+    "relatedStops": [
+     1012
+    ],
+    "time": {
+     "end": "2026-12-05T19:13:00.000+0100",
+     "start": "2026-12-05T18:14:15.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Polizeieinsatz",
+    "name": "R1021-125",
+    "owner": "WL",
+    "parentName": "R1021-125",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "25"
+    ],
+    "relatedStops": [
+     1021
+    ],
+    "time": {
+     "end": "2026-12-05T19:13:00.000+0100",
+     "start": "2026-12-05T18:14:15.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
    },
    {
     "alertCause": "undefined alert cause",
