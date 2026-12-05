@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261205-0014-F01, I20261205-0013-F01, I20260909-0007, I20260925-0011"
+    "trafficInfoNameList": "I20260909-0007, I20260925-0011"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R318-437, R293-474, R2380-626, R2379-626, R2373-126, R2373-127, R2373-125, R2372-125, R2371-125, R2370-125, R2359-125, R2343-125, R2343-626, R2378-626, R2558-125, R2345-127, R3886-480, R1974-466, R2920-401, R2904-401, R2922-401, R2940-401, R2947-401, R2915-401, R2940-403, R2947-403, R2922-403, R2920-403, R2915-403, R2904-403, R2910-401, R2915-402, R2922-402, R2388-402, R688-413, R664-413, R665-413, R3528-413, R3529-413, R3527-413, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R318-437, R293-474, R2380-626, R2379-626, R2373-126, R2373-127, R2373-125, R2372-125, R2371-125, R2370-125, R2359-125, R2343-125, R2343-626, R2378-626, R2558-125, R2345-127, R3886-480, R1974-466, R2904-401, R2947-401, R2920-401, R2922-401, R2940-401, R2915-401, R2920-403, R2904-403, R2915-403, R2947-403, R2940-403, R2922-403, R2910-401, R2922-402, R2915-402, R2388-402, R665-413, R664-413, R688-413, R3527-413, R3528-413, R3529-413, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -132,100 +132,6 @@
      "start": "2026-09-25T08:55:00.000+0200"
     },
     "title": "26E: Gleisbauarbeiten"
-   },
-   {
-    "alertCause": "vehicle on the line",
-    "alertCauseId": 71,
-    "attributes": {
-     "relatedLineTypes": {
-      "42": "ptTram"
-     }
-    },
-    "description": "Linie 42: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 42: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 42: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 42: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "42: Falschparker"
-      }
-     }
-    ],
-    "location": "Kreuzgasse",
-    "name": "I20261205-0013-F01",
-    "owner": "WL",
-    "parentName": "I20261205-0013",
-    "priority": "1",
-    "reasonId": 25,
-    "reasonName": "Falschparker",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "42"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 142,
-      "lineName": "42",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "status": "resolved",
-    "time": {
-     "created": "2026-12-05T08:51:00.000+0100",
-     "end": "2026-12-05T10:29:00.000+0100",
-     "lastUpdate": "2026-12-05T10:29:00.000+0100",
-     "resume": "2026-12-05T10:29:00.000+0100",
-     "start": "2026-12-05T08:44:00.000+0100"
-    },
-    "title": "42: Falschparker"
-   },
-   {
-    "alertCause": "vehicle on the line",
-    "alertCauseId": 71,
-    "attributes": {
-     "relatedLineTypes": {
-      "50A": "ptBusCity"
-     }
-    },
-    "description": "Linie 50A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 50A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 50A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 50A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "50A: Falschparker"
-      }
-     }
-    ],
-    "location": "Wolfgang-Pauli-Gasse",
-    "name": "I20261205-0014-F01",
-    "owner": "WL",
-    "parentName": "I20261205-0014",
-    "priority": "1",
-    "reasonId": 25,
-    "reasonName": "Falschparker",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "50A"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 450,
-      "lineName": "50A",
-      "vehicleType": "ptBusCity"
-     }
-    ],
-    "status": "resolved",
-    "time": {
-     "created": "2026-12-05T09:42:00.000+0100",
-     "end": "2026-12-05T10:29:00.000+0100",
-     "lastUpdate": "2026-12-05T10:29:00.000+0100",
-     "resume": "2026-12-05T10:29:00.000+0100",
-     "start": "2026-12-05T09:16:00.000+0100"
-    },
-    "title": "50A: Falschparker"
    },
    {
     "alertCause": "undefined alert cause",
