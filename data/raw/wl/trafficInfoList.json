@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261205-0045, I20260925-0011, I20261205-0040-F03, I20261205-0040-F04, I20260909-0007, I20261205-0042-F01, I20261205-0042-F02, I20261205-0042-F03, I20261205-0034-F02, I20261205-0043-F01, I20261205-0044-F01"
+    "trafficInfoNameList": "I20261205-0050, I20261205-0047, I20261205-0048, I20261205-0045-F01, I20261205-0049, I20260925-0011, I20260909-0007, I20261205-0042-F01, I20261205-0042-F02, I20261205-0042-F03, I20261205-0034-F02, I20261205-0043-F01, I20261205-0046"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R318-437, R293-474, R2345-127, R2343-626, R2378-626, R2373-127, R2373-125, R2372-125, R2371-125, R2370-125, R2359-125, R2343-125, R2558-125, R2380-626, R2379-626, R2373-126, R3886-480, R1974-466, R2922-401, R2920-401, R2915-401, R2940-401, R2904-401, R2947-401, R2922-403, R2947-403, R2940-403, R2904-403, R2915-403, R2920-403, R2910-401, R2915-402, R2922-402, R2388-402, R47-0, R17-0, R379-105, R377-105, R384-105, R383-105, R382-105, R381-105, R380-105, R2420-118, R3604-118, R2422-118, R3605-118, R3606-118, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R318-437, R293-474, R2378-626, R2373-125, R2372-125, R2371-125, R2370-125, R2359-125, R2343-125, R2343-626, R2558-125, R2345-127, R2380-626, R2379-626, R2373-126, R2373-127, R3886-480, R1974-466, R2947-401, R2922-401, R2915-401, R2920-401, R2904-401, R2940-401, R2947-403, R2904-403, R2915-403, R2920-403, R2922-403, R2940-403, R2910-401, R2915-402, R2922-402, R2388-402, R47-0, R17-0, R382-105, R380-105, R379-105, R377-105, R384-105, R383-105, R381-105, R2420-118, R3604-118, R2422-118, R3605-118, R3606-118, R3607-118, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -178,102 +178,6 @@
      "start": "2026-12-05T16:02:00.000+0100"
     },
     "title": "O: Falschparker"
-   },
-   {
-    "alertCause": "police activity",
-    "alertCauseId": 3,
-    "attributes": {
-     "relatedLineTypes": {
-      "40": "ptTram"
-     }
-    },
-    "description": "Linie 40: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 40: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 40: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 40: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "40: Polizeieinsatz"
-      }
-     }
-    ],
-    "name": "I20261205-0040-F03",
-    "owner": "WL",
-    "parentName": "I20261205-0040",
-    "priority": "1",
-    "reasonId": 47,
-    "reasonName": "Polizeieinsatz",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "40"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 140,
-      "lineName": "40",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "relatedStops": [
-     1212
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-05T18:56:00.000+0100",
-     "lastUpdate": "2026-12-05T18:56:00.000+0100",
-     "resume": "2026-12-05T18:56:00.000+0100",
-     "start": "2026-12-05T18:31:00.000+0100"
-    },
-    "title": "40: Polizeieinsatz"
-   },
-   {
-    "alertCause": "police activity",
-    "alertCauseId": 3,
-    "attributes": {
-     "relatedLineTypes": {
-      "41": "ptTram"
-     }
-    },
-    "description": "Linie 41: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 41: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 41: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 41: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "41: Polizeieinsatz"
-      }
-     }
-    ],
-    "name": "I20261205-0040-F04",
-    "owner": "WL",
-    "parentName": "I20261205-0040",
-    "priority": "1",
-    "reasonId": 47,
-    "reasonName": "Polizeieinsatz",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "41"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 141,
-      "lineName": "41",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "relatedStops": [
-     1212
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-05T18:56:00.000+0100",
-     "lastUpdate": "2026-12-05T18:56:00.000+0100",
-     "resume": "2026-12-05T18:56:00.000+0100",
-     "start": "2026-12-05T18:31:00.000+0100"
-    },
-    "title": "41: Polizeieinsatz"
    },
    {
     "alertCause": "police activity",
@@ -466,52 +370,6 @@
     "title": "27: Fremder Verkehrsunfall"
    },
    {
-    "alertCause": "vehicle on the line",
-    "alertCauseId": 71,
-    "attributes": {
-     "relatedLineTypes": {
-      "5": "ptTram"
-     }
-    },
-    "description": "Linie 5: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 5: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 5: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 5: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "5: Falschparker"
-      }
-     }
-    ],
-    "location": "Kaiserstraße 94",
-    "name": "I20261205-0044-F01",
-    "owner": "WL",
-    "parentName": "I20261205-0044",
-    "priority": "1",
-    "reasonId": 25,
-    "reasonName": "Falschparker",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "5"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 105,
-      "lineName": "5",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-05T20:19:00.000+0100",
-     "end": "2026-12-05T20:48:00.000+0100",
-     "lastUpdate": "2026-12-05T20:21:00.000+0100",
-     "start": "2026-12-05T20:18:00.000+0100"
-    },
-    "title": "5: Falschparker"
-   },
-   {
     "alertCause": "police activity",
     "alertCauseId": 3,
     "attributes": {
@@ -519,19 +377,19 @@
       "18": "ptTram"
      }
     },
-    "description": "Linie 18: Betrieb nur zwischen Burggasse, Stadthalle U und Ernst-Happel-Stadion. Voraussichtliche Dauer: 21:00 Uhr. Grund: Polizeieinsatz im Bereich Meiereistraße # Vorgartenstraße.",
-    "descriptionHTML": "<p><strong>Linie 18:</strong><br>Betrieb nur zwischen Burggasse, Stadthalle U und Ernst-Happel-Stadion.</p><p>Voraussichtliche Dauer: 21:00 Uhr.</p><p>Grund: Polizeieinsatz im Bereich Meiereistraße # Vorgartenstraße.</p>",
+    "description": "Linie 18: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 18: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p><strong>Linie 18:</strong><br>Betrieb nur zwischen Burggasse, Stadthalle U und Ernst-Happel-Stadion.</p><p>Voraussichtliche Dauer: 21:00 Uhr.</p><p>Grund: Polizeieinsatz im Bereich Meiereistraße # Vorgartenstraße.</p>",
-       "descriptionPlain": "Linie 18: Betrieb nur zwischen Burggasse, Stadthalle U und Ernst-Happel-Stadion. Voraussichtliche Dauer: 21:00 Uhr. Grund: Polizeieinsatz im Bereich Meiereistraße # Vorgartenstraße.",
+       "descriptionHtml": "<p>Linie 18: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 18: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
        "title": "18: Polizeieinsatz"
       }
      }
     ],
     "location": "Meiereistraße / Vorgartenstraße",
-    "name": "I20261205-0045",
+    "name": "I20261205-0045-F01",
     "owner": "WL",
     "parentName": "I20261205-0045",
     "priority": "1",
@@ -550,11 +408,238 @@
     ],
     "status": "active",
     "time": {
-     "created": "2026-12-05T20:29:00.000+0100",
-     "lastUpdate": "2026-12-05T20:29:00.000+0100",
+     "created": "2026-12-05T20:52:00.000+0100",
+     "lastUpdate": "2026-12-05T20:52:00.000+0100",
+     "resume": "2026-12-05T20:52:00.000+0100",
      "start": "2026-12-05T20:25:00.000+0100"
     },
     "title": "18: Polizeieinsatz"
+   },
+   {
+    "alertCause": "police activity",
+    "alertCauseId": 3,
+    "attributes": {
+     "relatedLineTypes": {
+      "11A": "ptBusCity"
+     }
+    },
+    "description": "Linie 11A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Polizeieinsatz.",
+    "descriptionHTML": "<p>Linie 11A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Polizeieinsatz.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 11A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Polizeieinsatz.</p>",
+       "descriptionPlain": "Linie 11A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Polizeieinsatz.",
+       "title": "11A: Polizeieinsatz"
+      }
+     }
+    ],
+    "name": "I20261205-0046",
+    "owner": "WL",
+    "parentName": "I20261205-0046",
+    "priority": "1",
+    "reasonId": 47,
+    "reasonName": "Polizeieinsatz",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "11A"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 411,
+      "lineName": "11A",
+      "vehicleType": "ptBusCity"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-05T20:30:00.000+0100",
+     "lastUpdate": "2026-12-05T20:30:00.000+0100",
+     "resume": "2026-12-05T20:30:00.000+0100",
+     "start": "2026-12-05T20:30:00.000+0100"
+    },
+    "title": "11A: Polizeieinsatz"
+   },
+   {
+    "alertCause": "emergency medical services",
+    "alertCauseId": 14,
+    "attributes": {
+     "relatedLineTypes": {
+      "69A": "ptBusCity"
+     }
+    },
+    "description": "Linie 69A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Rettungseinsatz.",
+    "descriptionHTML": "<p>Linie 69A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Rettungseinsatz.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 69A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Rettungseinsatz.</p>",
+       "descriptionPlain": "Linie 69A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Rettungseinsatz.",
+       "title": "69A: Rettungseinsatz"
+      }
+     }
+    ],
+    "name": "I20261205-0047",
+    "owner": "WL",
+    "parentName": "I20261205-0047",
+    "priority": "1",
+    "reasonId": 9,
+    "reasonName": "Rettungseinsatz",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "69A"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 469,
+      "lineName": "69A",
+      "vehicleType": "ptBusCity"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-05T20:38:00.000+0100",
+     "lastUpdate": "2026-12-05T20:38:00.000+0100",
+     "resume": "2026-12-05T20:38:00.000+0100",
+     "start": "2026-12-05T20:38:00.000+0100"
+    },
+    "title": "69A: Rettungseinsatz"
+   },
+   {
+    "alertCause": "miscellaneous",
+    "alertCauseId": 137,
+    "attributes": {
+     "relatedLineTypes": {
+      "U3": "ptMetro"
+     }
+    },
+    "description": "Linie U3: Unregelmäßige Intervalle in beiden Richtungen. Grund: Betriebsstörung.",
+    "descriptionHTML": "<p><strong>Linie U3:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Betriebsstörung.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p><strong>Linie U3:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Betriebsstörung.</p>",
+       "descriptionPlain": "Linie U3: Unregelmäßige Intervalle in beiden Richtungen. Grund: Betriebsstörung.",
+       "title": "U3: Betriebsstörung"
+      }
+     }
+    ],
+    "location": "Westbahnhof",
+    "name": "I20261205-0048",
+    "owner": "WL",
+    "parentName": "I20261205-0048",
+    "priority": "1",
+    "reasonId": 14,
+    "reasonName": "Betriebsstörung",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "U3"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 303,
+      "lineName": "U3",
+      "vehicleType": "ptMetro"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-05T20:49:00.000+0100",
+     "lastUpdate": "2026-12-05T20:49:00.000+0100",
+     "resume": "2026-12-05T20:48:00.000+0100",
+     "start": "2026-12-05T20:48:00.000+0100"
+    },
+    "title": "U3: Betriebsstörung"
+   },
+   {
+    "alertCause": "police activity",
+    "alertCauseId": 3,
+    "attributes": {
+     "relatedLineTypes": {
+      "U6": "ptMetro"
+     }
+    },
+    "description": "Die Linie U6 fährt derzeit zwischen den Stationen Bahnhof Meidling und Tscherttegasse in beiden Richtungen über Gleis 1 und fährt daher unregelmäßig. Die Station Tscherttegasse wird in Fahrtrichtung Siebenhirten nicht eingehalten. Voraussichtliche Dauer: 21:30 Uhr. Grund: Polizeieinsatz im Bereich Tscherttegasse.",
+    "descriptionHTML": "<p>Die Linie U6 fährt derzeit zwischen den Stationen Bahnhof Meidling und Tscherttegasse in beiden Richtungen über Gleis 1 und fährt daher unregelmäßig.</p><p>Die Station Tscherttegasse wird in Fahrtrichtung Siebenhirten nicht eingehalten.</p><p>Voraussichtliche Dauer: 21:30 Uhr.</p><p>Grund: Polizeieinsatz im Bereich Tscherttegasse.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Die Linie U6 fährt derzeit zwischen den Stationen Bahnhof Meidling und Tscherttegasse in beiden Richtungen über Gleis 1 und fährt daher unregelmäßig.</p><p>Die Station Tscherttegasse wird in Fahrtrichtung Siebenhirten nicht eingehalten.</p><p>Voraussichtliche Dauer: 21:30 Uhr.</p><p>Grund: Polizeieinsatz im Bereich Tscherttegasse.</p>",
+       "descriptionPlain": "Die Linie U6 fährt derzeit zwischen den Stationen Bahnhof Meidling und Tscherttegasse in beiden Richtungen über Gleis 1 und fährt daher unregelmäßig. Die Station Tscherttegasse wird in Fahrtrichtung Siebenhirten nicht eingehalten. Voraussichtliche Dauer: 21:30 Uhr. Grund: Polizeieinsatz im Bereich Tscherttegasse.",
+       "title": "U6: Polizeieinsatz"
+      }
+     }
+    ],
+    "location": "Tscherttegasse",
+    "name": "I20261205-0049",
+    "owner": "WL",
+    "parentName": "I20261205-0049",
+    "priority": "1",
+    "reasonId": 47,
+    "reasonName": "Polizeieinsatz",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "U6"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 306,
+      "lineName": "U6",
+      "vehicleType": "ptMetro"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-05T20:50:00.000+0100",
+     "lastUpdate": "2026-12-05T20:59:00.000+0100",
+     "start": "2026-12-05T20:49:00.000+0100"
+    },
+    "title": "U6: Polizeieinsatz"
+   },
+   {
+    "alertCause": "emergency medical services",
+    "alertCauseId": 14,
+    "attributes": {
+     "relatedLineTypes": {
+      "29A": "ptBusCity"
+     }
+    },
+    "description": "Linie 29A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Rettungseinsatz.",
+    "descriptionHTML": "<p>Linie 29A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Rettungseinsatz.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 29A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Rettungseinsatz.</p>",
+       "descriptionPlain": "Linie 29A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Rettungseinsatz.",
+       "title": "29A: Rettungseinsatz"
+      }
+     }
+    ],
+    "name": "I20261205-0050",
+    "owner": "WL",
+    "parentName": "I20261205-0050",
+    "priority": "1",
+    "reasonId": 9,
+    "reasonName": "Rettungseinsatz",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "29A"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 429,
+      "lineName": "29A",
+      "vehicleType": "ptBusCity"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-05T20:53:00.000+0100",
+     "lastUpdate": "2026-12-05T20:53:00.000+0100",
+     "resume": "2026-12-05T20:53:00.000+0100",
+     "start": "2026-12-05T20:53:00.000+0100"
+    },
+    "title": "29A: Rettungseinsatz"
    },
    {
     "alertCause": "undefined alert cause",
@@ -947,7 +1032,7 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Polizeieinsatz\nBetrieb ab Ernst-Happel-Stadion",
+    "description": "Polizeieinsatz\nBetrieb ab Stadionbad",
     "name": "R2422-118",
     "owner": "WL",
     "parentName": "R2422-118",
@@ -962,10 +1047,10 @@
      2422
     ],
     "time": {
-     "end": "2026-12-05T21:27:00.000+0100",
+     "end": "2026-12-05T21:32:00.000+0100",
      "start": "2026-12-05T20:29:29.000+0100"
     },
-    "title": "Polizeieinsatz\nBetrieb ab Ernst-Happel-Stadion"
+    "title": "Polizeieinsatz\nBetrieb ab Stadionbad"
    },
    {
     "alertCause": "undefined alert cause",
@@ -1407,7 +1492,7 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Polizeieinsatz\nBetrieb ab Ernst-Happel-Stadion",
+    "description": "Polizeieinsatz\nBetrieb ab Stadionbad",
     "name": "R3605-118",
     "owner": "WL",
     "parentName": "R3605-118",
@@ -1422,15 +1507,15 @@
      3605
     ],
     "time": {
-     "end": "2026-12-05T21:27:00.000+0100",
+     "end": "2026-12-05T21:32:00.000+0100",
      "start": "2026-12-05T20:29:30.000+0100"
     },
-    "title": "Polizeieinsatz\nBetrieb ab Ernst-Happel-Stadion"
+    "title": "Polizeieinsatz\nBetrieb ab Stadionbad"
    },
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Polizeieinsatz\nBetrieb ab Ernst-Happel-Stadion",
+    "description": "Polizeieinsatz\nBetrieb ab Stadionbad",
     "name": "R3606-118",
     "owner": "WL",
     "parentName": "R3606-118",
@@ -1445,10 +1530,33 @@
      3606
     ],
     "time": {
-     "end": "2026-12-05T21:27:00.000+0100",
+     "end": "2026-12-05T21:32:00.000+0100",
      "start": "2026-12-05T20:29:30.000+0100"
     },
-    "title": "Polizeieinsatz\nBetrieb ab Ernst-Happel-Stadion"
+    "title": "Polizeieinsatz\nBetrieb ab Stadionbad"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Polizeieinsatz\nBetrieb ab Stadionbad",
+    "name": "R3607-118",
+    "owner": "WL",
+    "parentName": "R3607-118",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "18"
+    ],
+    "relatedStops": [
+     3607
+    ],
+    "time": {
+     "end": "2026-12-05T21:32:00.000+0100",
+     "start": "2026-12-05T20:33:00.000+0100"
+    },
+    "title": "Polizeieinsatz\nBetrieb ab Stadionbad"
    },
    {
     "alertCause": "undefined alert cause",
