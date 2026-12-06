@@ -6,7 +6,7 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261206-0018, I20261206-0019-F01, I20261206-0019-F02, I20261206-0019-F03, I20261206-0019, I20260925-0011, I20261206-0020, I20260909-0007"
+    "trafficInfoNameList": "I20261206-0019-F01, I20261206-0019-F02, I20261206-0019-F03, I20261206-0021-F01, I20260925-0011, I20261206-0020, I20260909-0007"
    },
    {
     "id": 3,
@@ -132,114 +132,6 @@
      "start": "2026-09-25T08:55:00.000+0200"
     },
     "title": "26E: Gleisbauarbeiten"
-   },
-   {
-    "alertCause": "police activity",
-    "alertCauseId": 3,
-    "attributes": {
-     "relatedLineTypes": {
-      "27": "ptTram"
-     }
-    },
-    "description": "Linie 27: Unregelmäßige Intervalle in beiden Richtungen. Grund: Polizeieinsatz.",
-    "descriptionHTML": "<p><strong>Linie 27:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br><br> <br><br>Grund: Polizeieinsatz.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p><strong>Linie 27:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br><br> <br><br>Grund: Polizeieinsatz.</p>",
-       "descriptionPlain": "Linie 27: Unregelmäßige Intervalle in beiden Richtungen. Grund: Polizeieinsatz.",
-       "title": "27: Polizeieinsatz"
-      }
-     }
-    ],
-    "name": "I20261206-0018",
-    "owner": "WL",
-    "parentName": "I20261206-0018",
-    "priority": "1",
-    "reasonId": 47,
-    "reasonName": "Polizeieinsatz",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "27"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 127,
-      "lineName": "27",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-06T19:13:00.000+0100",
-     "lastUpdate": "2026-12-06T19:13:00.000+0100",
-     "resume": "2026-12-06T19:13:00.000+0100",
-     "start": "2026-12-06T19:13:00.000+0100"
-    },
-    "title": "27: Polizeieinsatz"
-   },
-   {
-    "alertCause": "police activity",
-    "alertCauseId": 3,
-    "attributes": {
-     "relatedLineTypes": {
-      "1": "ptTram",
-      "71": "ptTram",
-      "D": "ptTram"
-     }
-    },
-    "description": "Linie 1: Umleitung in Richtung Stefan-Fadinger-Platz Wende über Börse und Umleitung bis Resselgasse über Schwedenplatz U und Schwarzenbergplatz. Einstieg am Karlsplatz U (bei Linie 4A) möglich. Fahrgäste zwischen Börse und Schwedenplatz mit dem Ziel Prater Hauptallee müssen am Julius-Raab-Platz in einen anderen Zug der Linie 1 umsteigen. Linie D: Umleitung in Richtung Absberggasse zwischen Börse und Schwarzenbergplatz über Schwedenplatz U und Stubentor U. Linie 71: Betrieb nur zwischen Kaiserebersdorf und Schwarzenbergplatz. Voraussichtliche Dauer: 20:15 Uhr. Grund: Polizeieinsatz im Haltestellenbereich Rathausplatz, Burgtheater.",
-    "descriptionHTML": "<p><span style=\"color: rgb(36, 36, 36);\"><strong>Linie 1:</strong></span><br><span style=\"color: rgb(36, 36, 36);\">Umleitung in Richtung Stefan-Fadinger-Platz</span><br><span style=\"color: rgb(36, 36, 36);\">Wende über Börse und Umleitung bis Resselgasse</span><br><span style=\"color: rgb(36, 36, 36);\">über Schwedenplatz U und Schwarzenbergplatz.</span><br><span style=\"color: rgb(36, 36, 36);\"><br>Einstieg am Karlsplatz U (bei Linie 4A) möglich.<br></span><br><span style=\"color: rgb(36, 36, 36);\">Fahrgäste zwischen Börse und Schwedenplatz mit dem Ziel Prater Hauptallee müssen am Julius-Raab-Platz in einen anderen Zug der Linie 1 umsteigen.</span><br>Linie D:<br>Umleitung in Richtung Absberggasse<br>zwischen Börse und Schwarzenbergplatz <br>über Schwedenplatz U und Stubentor U.<br><strong>Linie 71:</strong><br>Betrieb nur zwischen Kaiserebersdorf und Schwarzenbergplatz.</p><p>Voraussichtliche Dauer: 20:15 Uhr.</p><p>Grund: Polizeieinsatz im Haltestellenbereich Rathausplatz, Burgtheater.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p><span style=\"color: rgb(36, 36, 36);\"><strong>Linie 1:</strong></span><br><span style=\"color: rgb(36, 36, 36);\">Umleitung in Richtung Stefan-Fadinger-Platz</span><br><span style=\"color: rgb(36, 36, 36);\">Wende über Börse und Umleitung bis Resselgasse</span><br><span style=\"color: rgb(36, 36, 36);\">über Schwedenplatz U und Schwarzenbergplatz.</span><br><span style=\"color: rgb(36, 36, 36);\"><br>Einstieg am Karlsplatz U (bei Linie 4A) möglich.<br></span><br><span style=\"color: rgb(36, 36, 36);\">Fahrgäste zwischen Börse und Schwedenplatz mit dem Ziel Prater Hauptallee müssen am Julius-Raab-Platz in einen anderen Zug der Linie 1 umsteigen.</span><br>Linie D:<br>Umleitung in Richtung Absberggasse<br>zwischen Börse und Schwarzenbergplatz <br>über Schwedenplatz U und Stubentor U.<br><strong>Linie 71:</strong><br>Betrieb nur zwischen Kaiserebersdorf und Schwarzenbergplatz.</p><p>Voraussichtliche Dauer: 20:15 Uhr.</p><p>Grund: Polizeieinsatz im Haltestellenbereich Rathausplatz, Burgtheater.</p>",
-       "descriptionPlain": "Linie 1: Umleitung in Richtung Stefan-Fadinger-Platz Wende über Börse und Umleitung bis Resselgasse über Schwedenplatz U und Schwarzenbergplatz. Einstieg am Karlsplatz U (bei Linie 4A) möglich. Fahrgäste zwischen Börse und Schwedenplatz mit dem Ziel Prater Hauptallee müssen am Julius-Raab-Platz in einen anderen Zug der Linie 1 umsteigen. Linie D: Umleitung in Richtung Absberggasse zwischen Börse und Schwarzenbergplatz über Schwedenplatz U und Stubentor U. Linie 71: Betrieb nur zwischen Kaiserebersdorf und Schwarzenbergplatz. Voraussichtliche Dauer: 20:15 Uhr. Grund: Polizeieinsatz im Haltestellenbereich Rathausplatz, Burgtheater.",
-       "title": "1, D, 71: Polizeieinsatz"
-      }
-     }
-    ],
-    "name": "I20261206-0019",
-    "owner": "WL",
-    "parentName": "I20261206-0019",
-    "priority": "1",
-    "reasonId": 47,
-    "reasonName": "Polizeieinsatz",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "1",
-     "D",
-     "71"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 101,
-      "lineName": "1",
-      "vehicleType": "ptTram"
-     },
-     {
-      "lineId": 136,
-      "lineName": "D",
-      "vehicleType": "ptTram"
-     },
-     {
-      "lineId": 171,
-      "lineName": "71",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "relatedStops": [
-     47
-    ],
-    "status": "resolved",
-    "time": {
-     "created": "2026-12-06T19:48:00.000+0100",
-     "end": "2026-12-06T19:59:00.000+0100",
-     "lastUpdate": "2026-12-06T19:59:00.000+0100",
-     "resume": "2026-12-06T19:59:00.000+0100",
-     "start": "2026-12-06T19:46:00.000+0100"
-    },
-    "title": "1, D, 71: Polizeieinsatz"
    },
    {
     "alertCause": "police activity",
@@ -429,6 +321,52 @@
      "start": "2026-12-06T19:53:00.000+0100"
     },
     "title": "10: Schadhaftes Fahrzeug"
+   },
+   {
+    "alertCause": "defective vehicle",
+    "alertCauseId": 53,
+    "attributes": {
+     "relatedLineTypes": {
+      "U4": "ptMetro"
+     }
+    },
+    "description": "Linie U4: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie U4: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie U4: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie U4: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "U4: Schadhaftes Fahrzeug"
+      }
+     }
+    ],
+    "location": "Ober St. Veit",
+    "name": "I20261206-0021-F01",
+    "owner": "WL",
+    "parentName": "I20261206-0021",
+    "priority": "1",
+    "reasonId": 20,
+    "reasonName": "Schadhaftes Fahrzeug",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "U4"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 304,
+      "lineName": "U4",
+      "vehicleType": "ptMetro"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-06T20:11:00.000+0100",
+     "lastUpdate": "2026-12-06T20:11:00.000+0100",
+     "resume": "2026-12-06T20:11:00.000+0100",
+     "start": "2026-12-06T20:06:00.000+0100"
+    },
+    "title": "U4: Schadhaftes Fahrzeug"
    },
    {
     "alertCause": "undefined alert cause",
