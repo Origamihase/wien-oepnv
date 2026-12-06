@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20260909-0007, I20260925-0011, I20261206-0012"
+    "trafficInfoNameList": "I20260925-0011, I20260909-0007, I20261206-0012, I20261206-0013"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R293-474, R318-437, R2378-626, R2343-125, R2343-626, R2359-125, R2370-125, R2371-125, R2372-125, R2373-125, R2373-127, R2373-126, R2379-626, R2345-127, R2380-626, R2558-125, R3886-480, R1974-466, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R293-474, R318-437, R2380-626, R2558-125, R2378-626, R2343-125, R2343-626, R2359-125, R2370-125, R2371-125, R2372-125, R2373-125, R2373-127, R2379-626, R2373-126, R2345-127, R3886-480, R1974-466, R47-0, R17-0, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -178,6 +178,73 @@
      "start": "2026-12-06T14:51:00.000+0100"
     },
     "title": "U6: Rettungseinsatz"
+   },
+   {
+    "alertCause": "defective vehicle",
+    "alertCauseId": 53,
+    "attributes": {
+     "relatedLineTypes": {
+      "U4": "ptMetro"
+     }
+    },
+    "description": "Die Linie U4 fährt derzeit nur zwischen Heiligenstadt und Ober St. Veit. Voraussichtliche Dauer: 16:00 Uhr. Grund: Schadhaftes Fahrzeug im Haltestellenbereich Ober St. Veit.",
+    "descriptionHTML": "<p>Die Linie U4 fährt derzeit nur zwischen Heiligenstadt und Ober St. Veit.</p><p>Voraussichtliche Dauer: 16:00 Uhr.</p><p>Grund: Schadhaftes Fahrzeug im Haltestellenbereich Ober St. Veit.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Die Linie U4 fährt derzeit nur zwischen Heiligenstadt und Ober St. Veit.</p><p>Voraussichtliche Dauer: 16:00 Uhr.</p><p>Grund: Schadhaftes Fahrzeug im Haltestellenbereich Ober St. Veit.</p>",
+       "descriptionPlain": "Die Linie U4 fährt derzeit nur zwischen Heiligenstadt und Ober St. Veit. Voraussichtliche Dauer: 16:00 Uhr. Grund: Schadhaftes Fahrzeug im Haltestellenbereich Ober St. Veit.",
+       "title": "U4: Schadhaftes Fahrzeug"
+      }
+     }
+    ],
+    "name": "I20261206-0013",
+    "owner": "WL",
+    "parentName": "I20261206-0013",
+    "priority": "1",
+    "reasonId": 20,
+    "reasonName": "Schadhaftes Fahrzeug",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "U4"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 304,
+      "lineName": "U4",
+      "vehicleType": "ptMetro"
+     }
+    ],
+    "relatedStops": [
+     4403
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-06T15:19:00.000+0100",
+     "lastUpdate": "2026-12-06T15:29:00.000+0100",
+     "start": "2026-12-06T15:19:00.000+0100"
+    },
+    "title": "U4: Schadhaftes Fahrzeug"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Veranstaltung\nHaltestelle wird nicht eingehalten\n\n",
+    "name": "R17-0",
+    "owner": "WL",
+    "parentName": "R17-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     17
+    ],
+    "time": {
+     "end": "2026-12-06T22:30:00.000+0100",
+     "start": "2026-12-06T15:08:17.000+0100"
+    },
+    "title": "Veranstaltung\nHaltestelle wird nicht eingehalten\n\n"
    },
    {
     "alertCause": "undefined alert cause",
@@ -592,6 +659,26 @@
      "start": "2026-12-03T00:00:25.000+0100"
     },
     "title": "Bauarbeiten\nBetrieb ab Vivariumstraße 2"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Veranstaltung\nHaltestelle wird nicht eingehalten\n\n",
+    "name": "R47-0",
+    "owner": "WL",
+    "parentName": "R47-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     47
+    ],
+    "time": {
+     "end": "2026-12-06T22:30:00.000+0100",
+     "start": "2026-12-06T15:08:17.000+0100"
+    },
+    "title": "Veranstaltung\nHaltestelle wird nicht eingehalten\n\n"
    },
    {
     "alertCause": "undefined alert cause",

@@ -55,12 +55,12 @@
     },
     "total": 2025
   },
-  "generated_at": "2026-12-06T15:00:48+01:00",
+  "generated_at": "2026-12-06T15:30:46+01:00",
   "schema_version": 1,
   "stammstrecke": {
     "avg_delay_minutes": 0.86,
     "by_direction": {
-      "Meidling": 8424,
+      "Meidling": 8425,
       "Praterstern": 3830
     },
     "by_hour_avg": {
@@ -79,7 +79,7 @@
       "12": 0.64,
       "13": 0.54,
       "14": 0.67,
-      "15": 1.13,
+      "15": 1.12,
       "16": 0.88,
       "17": 1.05,
       "18": 0.93,
@@ -96,25 +96,25 @@
       "Mi": 1.16,
       "Mo": 0.98,
       "Sa": 0.58,
-      "So": 0.64
+      "So": 0.63
     },
     "coverage": {
       "corridor_silence_hours": 8.0,
       "directions": {
         "Meidling": {
-          "last_seen": "2026-12-06T14:55:00+01:00",
+          "last_seen": "2026-12-06T15:17:00+01:00",
           "peer_rows_since": 0,
           "rows_in_window": 1235
         },
         "Praterstern": {
           "last_seen": "2026-08-14T13:57:00+02:00",
-          "peer_rows_since": 4574,
+          "peer_rows_since": 4575,
           "rows_in_window": 0
         }
       },
       "peer_rows_required": 6,
       "poll": {
-        "last_success": "2026-12-06T15:00:39+01:00",
+        "last_success": "2026-12-06T15:30:35+01:00",
         "stale_hours": 3.0
       },
       "silence_hours": 1.0,
@@ -128,7 +128,7 @@
     "max_delay_minutes": 203.0,
     "threshold_exceedances": 160,
     "threshold_minutes": 9.0,
-    "total_observations": 12254
+    "total_observations": 12255
   },
   "stoerungen": {
     "by_hour": {
@@ -147,7 +147,7 @@
       "12": 387,
       "13": 423,
       "14": 425,
-      "15": 438,
+      "15": 439,
       "16": 447,
       "17": 367,
       "18": 414,
@@ -160,7 +160,7 @@
     "by_provider": {
       "Stadt Wien – Baustellen": 180,
       "VOR/VAO": 13,
-      "Wiener Linien": 6076,
+      "Wiener Linien": 6077,
       "ÖBB": 355
     },
     "by_weekday": {
@@ -170,9 +170,9 @@
       "Mi": 963,
       "Mo": 871,
       "Sa": 856,
-      "So": 719
+      "So": 720
     },
-    "total": 6624
+    "total": 6625
   },
   "year": 2026
 }
