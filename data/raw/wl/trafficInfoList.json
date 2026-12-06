@@ -6,7 +6,7 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20260925-0011, I20260909-0007, I20261206-0012, I20261206-0013"
+    "trafficInfoNameList": "I20261206-0013, I20260925-0011, I20260909-0007"
    },
    {
     "id": 3,
@@ -134,52 +134,6 @@
     "title": "26E: Gleisbauarbeiten"
    },
    {
-    "alertCause": "emergency medical services",
-    "alertCauseId": 14,
-    "attributes": {
-     "relatedLineTypes": {
-      "U6": "ptMetro"
-     }
-    },
-    "description": "Linie U6: Unregelmäßige Intervalle in beiden Richtungen. Grund: Rettungseinsatz.",
-    "descriptionHTML": "<p><strong>Linie U6:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Rettungseinsatz.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p><strong>Linie U6:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Rettungseinsatz.</p>",
-       "descriptionPlain": "Linie U6: Unregelmäßige Intervalle in beiden Richtungen. Grund: Rettungseinsatz.",
-       "title": "U6: Rettungseinsatz"
-      }
-     }
-    ],
-    "name": "I20261206-0012",
-    "owner": "WL",
-    "parentName": "I20261206-0012",
-    "priority": "1",
-    "reasonId": 9,
-    "reasonName": "Rettungseinsatz",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "U6"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 306,
-      "lineName": "U6",
-      "vehicleType": "ptMetro"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-06T14:52:00.000+0100",
-     "end": "2026-12-06T15:42:00.000+0100",
-     "lastUpdate": "2026-12-06T14:52:00.000+0100",
-     "resume": "2026-12-06T14:51:00.000+0100",
-     "start": "2026-12-06T14:51:00.000+0100"
-    },
-    "title": "U6: Rettungseinsatz"
-   },
-   {
     "alertCause": "defective vehicle",
     "alertCauseId": 53,
     "attributes": {
@@ -187,13 +141,13 @@
       "U4": "ptMetro"
      }
     },
-    "description": "Die Linie U4 fährt derzeit nur zwischen Heiligenstadt und Ober St. Veit. Voraussichtliche Dauer: 16:00 Uhr. Grund: Schadhaftes Fahrzeug im Haltestellenbereich Ober St. Veit.",
-    "descriptionHTML": "<p>Die Linie U4 fährt derzeit nur zwischen Heiligenstadt und Ober St. Veit.</p><p>Voraussichtliche Dauer: 16:00 Uhr.</p><p>Grund: Schadhaftes Fahrzeug im Haltestellenbereich Ober St. Veit.</p>",
+    "description": "Die Linie U4 fährt derzeit nur zwischen Heiligenstadt und Ober St. Veit.Voraussichtliche Dauer: 16:30 Uhr.Grund: Schadhaftes Fahrzeug im Bereich zwischen Hütteldorf und Ober St. Veit.",
+    "descriptionHTML": "<p>Die Linie U4 fährt derzeit nur zwischen Heiligenstadt und Ober St. Veit.</p><p>Voraussichtliche Dauer: 16:30 Uhr.</p><p>Grund: Schadhaftes Fahrzeug im Bereich zwischen Hütteldorf und Ober St. Veit.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p>Die Linie U4 fährt derzeit nur zwischen Heiligenstadt und Ober St. Veit.</p><p>Voraussichtliche Dauer: 16:00 Uhr.</p><p>Grund: Schadhaftes Fahrzeug im Haltestellenbereich Ober St. Veit.</p>",
-       "descriptionPlain": "Die Linie U4 fährt derzeit nur zwischen Heiligenstadt und Ober St. Veit. Voraussichtliche Dauer: 16:00 Uhr. Grund: Schadhaftes Fahrzeug im Haltestellenbereich Ober St. Veit.",
+       "descriptionHtml": "<p>Die Linie U4 fährt derzeit nur zwischen Heiligenstadt und Ober St. Veit.</p><p>Voraussichtliche Dauer: 16:30 Uhr.</p><p>Grund: Schadhaftes Fahrzeug im Bereich zwischen Hütteldorf und Ober St. Veit.</p>",
+       "descriptionPlain": "Die Linie U4 fährt derzeit nur zwischen Heiligenstadt und Ober St. Veit.Voraussichtliche Dauer: 16:30 Uhr.Grund: Schadhaftes Fahrzeug im Bereich zwischen Hütteldorf und Ober St. Veit.",
        "title": "U4: Schadhaftes Fahrzeug"
       }
      }
@@ -221,7 +175,7 @@
     "status": "active",
     "time": {
      "created": "2026-12-06T15:19:00.000+0100",
-     "lastUpdate": "2026-12-06T15:29:00.000+0100",
+     "lastUpdate": "2026-12-06T15:56:00.000+0100",
      "start": "2026-12-06T15:19:00.000+0100"
     },
     "title": "U4: Schadhaftes Fahrzeug"
