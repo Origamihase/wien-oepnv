@@ -13,7 +13,7 @@
     "name": "aufzugsservice",
     "refPoiCategoryGroupId": -1,
     "title": "Aufzugsservice",
-    "trafficInfoNameList": "ftazW_83, ftazW_84, ftazW_45, ftazW_113, ftazW_487, ftazW_1016568, ftazW_1031269, ftazW_1351713, ftazW_97, ftazW_114, ftazW_1031270, ftazW_488, ftazW_1351712"
+    "trafficInfoNameList": "ftazW_83, ftazW_84, ftazW_45, ftazW_113, ftazW_487, ftazW_1016568, ftazW_1031269, ftazW_1351713, ftazW_97, ftazW_114, ftazW_1031270, ftazW_488, ftazW_1351712, ftazW_1016902, ftazW_2, ftazW_112, ftazW_582, ftazW_1031272"
    }
   ],
   "poiCategoryGroups": [
@@ -2509,6 +2509,43 @@
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
     "attributes": {
+     "ausBis": "09.12.2026 00:45",
+     "ausVon": "08.12.2026 20:45",
+     "location": "U4 Bahnsteig Richtung Heiligenstadt - Ausgang Jenullgasse",
+     "rbls": [
+      4407
+     ],
+     "reason": "",
+     "relatedLines": [
+      "U4"
+     ],
+     "station": "Braunschweiggasse",
+     "status": "geplante Wartung",
+     "towards": "U4 Heiligenstadt"
+    },
+    "description": "U4 Bahnsteig Richtung Heiligenstadt - Ausgang Jenullgasse",
+    "elevatorId": "BR 01",
+    "name": "ftazW_1016902",
+    "parentName": "ftazW_1016902",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refPoiCategoryId": -1,
+    "relatedLines": [
+     "U4"
+    ],
+    "relatedStops": [
+     4407
+    ],
+    "time": {
+     "end": "2026-12-09T00:45:00.000+0100",
+     "start": "2026-12-08T20:45:00.000+0100"
+    },
+    "title": "Braunschweiggasse"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "attributes": {
      "ausBis": "08.12.2026 00:45",
      "ausVon": "07.12.2026 20:45",
      "location": "U2 Bahnsteig Richtung Karlsplatz - Ausgang Neue Donau",
@@ -2578,6 +2615,84 @@
      "start": "2026-12-08T01:15:00.000+0100"
     },
     "title": "Donaustadtbrücke"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "attributes": {
+     "ausBis": "09.12.2026 00:45",
+     "ausVon": "08.12.2026 20:45",
+     "location": "U2 Bahnsteig Richtung Seestadt - Ausgang Kaisermühlendamm",
+     "rbls": [
+      4267
+     ],
+     "reason": "",
+     "relatedLines": [
+      "U2"
+     ],
+     "station": "Donaustadtbrücke",
+     "status": "geplante Wartung",
+     "towards": "U2 Seestadt"
+    },
+    "description": "U2 Bahnsteig Richtung Seestadt - Ausgang Kaisermühlendamm",
+    "elevatorId": "DT 04",
+    "name": "ftazW_1031272",
+    "parentName": "ftazW_1031272",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refPoiCategoryId": -1,
+    "relatedLines": [
+     "U2"
+    ],
+    "relatedStops": [
+     4267
+    ],
+    "time": {
+     "end": "2026-12-09T00:45:00.000+0100",
+     "start": "2026-12-08T20:45:00.000+0100"
+    },
+    "title": "Donaustadtbrücke"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "attributes": {
+     "ausBis": "09.12.2026 00:45",
+     "ausVon": "08.12.2026 20:45",
+     "location": "U1 Mittelbahnsteig - Zwischengeschoss Zugang Aufzug U4 - Ausgang Schwedenplatz",
+     "rbls": [
+      4113,
+      4116
+     ],
+     "reason": "",
+     "relatedLines": [
+      "U1",
+      "U4"
+     ],
+     "station": "Schwedenplatz",
+     "status": "geplante Wartung",
+     "towards": "U1 beide Richtungen"
+    },
+    "description": "U1 Mittelbahnsteig - Zwischengeschoss Zugang Aufzug U4 - Ausgang Schwedenplatz",
+    "elevatorId": "SP 01",
+    "name": "ftazW_112",
+    "parentName": "ftazW_112",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refPoiCategoryId": -1,
+    "relatedLines": [
+     "U1",
+     "U4"
+    ],
+    "relatedStops": [
+     4113,
+     4116
+    ],
+    "time": {
+     "end": "2026-12-09T00:45:00.000+0100",
+     "start": "2026-12-08T20:45:00.000+0100"
+    },
+    "title": "Schwedenplatz"
    },
    {
     "alertCause": "undefined alert cause",
@@ -2741,6 +2856,43 @@
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
     "attributes": {
+     "ausBis": "09.12.2026 00:45",
+     "ausVon": "08.12.2026 20:45",
+     "location": "U1 Bahnsteig Richtung Leopoldau - Ausgang Arbeiterstrandbadstraße",
+     "rbls": [
+      4125
+     ],
+     "reason": "",
+     "relatedLines": [
+      "U1"
+     ],
+     "station": "Alte Donau",
+     "status": "geplante Wartung",
+     "towards": "U1 Leopoldau"
+    },
+    "description": "U1 Bahnsteig Richtung Leopoldau - Ausgang Arbeiterstrandbadstraße",
+    "elevatorId": "AD 01",
+    "name": "ftazW_2",
+    "parentName": "ftazW_2",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refPoiCategoryId": -1,
+    "relatedLines": [
+     "U1"
+    ],
+    "relatedStops": [
+     4125
+    ],
+    "time": {
+     "end": "2026-12-09T00:45:00.000+0100",
+     "start": "2026-12-08T20:45:00.000+0100"
+    },
+    "title": "Alte Donau"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "attributes": {
      "ausBis": "07.12.2026 05:15",
      "ausVon": "07.12.2026 01:15",
      "location": "U3 Mittelbahnsteig - Ausgang Keinergasse",
@@ -2857,6 +3009,33 @@
      "start": "2026-12-08T01:15:00.000+0100"
     },
     "title": "Spittelau"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "attributes": {
+     "ausBis": "09.12.2026 00:45",
+     "ausVon": "08.12.2026 20:45",
+     "location": "Karlsplatzpassage - U2 Bahnsteig Endstation Karlsplatz",
+     "rbls": [],
+     "reason": "",
+     "relatedLines": [],
+     "station": "Karlsplatz",
+     "status": "geplante Wartung",
+     "towards": ""
+    },
+    "description": "Karlsplatzpassage - U2 Bahnsteig Endstation Karlsplatz",
+    "elevatorId": "KP 06",
+    "name": "ftazW_582",
+    "parentName": "ftazW_582",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refPoiCategoryId": -1,
+    "time": {
+     "end": "2026-12-09T00:45:00.000+0100",
+     "start": "2026-12-08T20:45:00.000+0100"
+    },
+    "title": "Karlsplatz"
    },
    {
     "alertCause": "undefined alert cause",
