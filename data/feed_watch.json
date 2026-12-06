@@ -1,17 +1,13 @@
 {
  "version": 1,
  "description": "Feed-Wächter (scripts/feed_watch.py): the rules the last Update run broke, with the state the next run needs. A finding is a note; the feed is never changed. See docs/reference/feed_watch.md.",
- "updated": "2026-12-06T16:30:50.902426+00:00",
- "built": "2026-12-06T17:30:43+01:00",
+ "updated": "2026-12-06T17:00:45.532079+00:00",
+ "built": "2026-12-06T18:00:39+01:00",
  "findings": [],
  "rules": {},
  "previous_feed": {
-  "built": "2026-12-06T17:30:43+01:00",
+  "built": "2026-12-06T18:00:39+01:00",
   "items": [
-   {
-    "title": "U4: Schadhaftes Fahrzeug",
-    "time_line": "Seit 15:19"
-   },
    {
     "title": "Wien Hauptbahnhof ↔ Gramatneusiedl",
     "time_line": "Bis Mo 07.12."
@@ -47,31 +43,15 @@
    {
     "title": "74A: Viehmarktgasse",
     "time_line": "Seit 16.11."
+   },
+   {
+    "title": "1/71/D: Rathausplatz, Burgtheater",
+    "time_line": "Bis 20.12."
    }
   ]
  },
  "seit_zu_frueh": [],
  "samples": [
-  {
-   "t": "2026-11-29T16:31:03.530189+00:00",
-   "raw": {
-    "wl-stoerungen": 44,
-    "wl-hinweise": 87,
-    "oebb": 169,
-    "baustellen-linien": 45,
-    "baustellen-punkte": 10
-   },
-   "discarded": {
-    "wl": 18,
-    "oebb": 145,
-    "baustellen": 52
-   },
-   "cache": {
-    "baustellen": 1,
-    "oebb": 12,
-    "wl": 84
-   }
-  },
   {
    "t": "2026-11-29T17:00:59.296496+00:00",
    "raw": {
@@ -6871,17 +6851,37 @@
     "oebb": 7,
     "wl": 60
    }
+  },
+  {
+   "t": "2026-12-06T17:00:45.532079+00:00",
+   "raw": {
+    "wl-stoerungen": 28,
+    "wl-hinweise": 72,
+    "oebb": 109,
+    "baustellen-linien": 41,
+    "baustellen-punkte": 10
+   },
+   "discarded": {
+    "wl": 20,
+    "oebb": 96,
+    "baustellen": 47
+   },
+   "cache": {
+    "baustellen": 2,
+    "oebb": 7,
+    "wl": 59
+   }
   }
  ],
  "fetch": {
   "wl": {
-   "last_ok": "2026-12-06T16:30:50.902426+00:00"
+   "last_ok": "2026-12-06T17:00:45.532079+00:00"
   },
   "oebb": {
-   "last_ok": "2026-12-06T16:30:50.902426+00:00"
+   "last_ok": "2026-12-06T17:00:45.532079+00:00"
   },
   "baustellen": {
-   "last_ok": "2026-12-06T16:30:50.902426+00:00"
+   "last_ok": "2026-12-06T17:00:45.532079+00:00"
   }
  }
 }
