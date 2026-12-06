@@ -2,7 +2,7 @@
   "archive_years": [],
   "ausfaelle": {
     "by_direction": {
-      "Meidling": 1113,
+      "Meidling": 1114,
       "Praterstern": 911
     },
     "by_hour": {
@@ -13,7 +13,7 @@
       "04": 38,
       "05": 79,
       "06": 91,
-      "07": 120,
+      "07": 121,
       "08": 151,
       "09": 98,
       "10": 94,
@@ -39,7 +39,7 @@
       "REX2": 6,
       "REX3": 195,
       "REX92": 3,
-      "S1": 486,
+      "S1": 487,
       "S2": 303,
       "S3": 250,
       "S4": 149
@@ -51,16 +51,16 @@
       "Mi": 327,
       "Mo": 302,
       "Sa": 163,
-      "So": 176
+      "So": 177
     },
-    "total": 2024
+    "total": 2025
   },
-  "generated_at": "2026-12-06T07:30:29+01:00",
+  "generated_at": "2026-12-06T08:01:01+01:00",
   "schema_version": 1,
   "stammstrecke": {
     "avg_delay_minutes": 0.86,
     "by_direction": {
-      "Meidling": 8409,
+      "Meidling": 8410,
       "Praterstern": 3830
     },
     "by_hour_avg": {
@@ -102,19 +102,19 @@
       "corridor_silence_hours": 8.0,
       "directions": {
         "Meidling": {
-          "last_seen": "2026-12-06T07:17:00+01:00",
+          "last_seen": "2026-12-06T07:55:00+01:00",
           "peer_rows_since": 0,
           "rows_in_window": 1234
         },
         "Praterstern": {
           "last_seen": "2026-08-14T13:57:00+02:00",
-          "peer_rows_since": 4559,
+          "peer_rows_since": 4560,
           "rows_in_window": 0
         }
       },
       "peer_rows_required": 6,
       "poll": {
-        "last_success": "2026-12-06T07:30:24+01:00",
+        "last_success": "2026-12-06T08:00:56+01:00",
         "stale_hours": 3.0
       },
       "silence_hours": 1.0,
@@ -128,7 +128,7 @@
     "max_delay_minutes": 203.0,
     "threshold_exceedances": 160,
     "threshold_minutes": 9.0,
-    "total_observations": 12239
+    "total_observations": 12240
   },
   "stoerungen": {
     "by_hour": {
