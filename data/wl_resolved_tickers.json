@@ -1,7 +1,155 @@
 {
  "version": 1,
  "description": "Display-board tickers (stoerungkurz) of Wiener-Linien incidents WL marked resolved. src/providers/wl_resolved.py drops them while WL still sends them; key = name|start|title. owners: name|start of each ticker -> the incident its start dates, the ticker's title then and, for a ticker rewritten for a newer incident, that incident's begin (rewritten_starts).",
- "tickers": [],
+ "tickers": [
+  {
+   "key": "R1446-109|2026-12-06T13:11:37.000+0100|Feuerwehreinsatz\nBetrieb ab Johann - Nepomuk - Berger - Platz",
+   "name": "R1446-109",
+   "title": "Feuerwehreinsatz\nBetrieb ab Johann - Nepomuk - Berger - Platz",
+   "end": "2026-12-06T14:10:00.000+0100",
+   "incident": "I20261206-0010-F01"
+  },
+  {
+   "key": "R1447-109|2026-12-06T13:11:37.000+0100|Feuerwehreinsatz\nBetrieb ab Johann - Nepomuk - Berger - Platz",
+   "name": "R1447-109",
+   "title": "Feuerwehreinsatz\nBetrieb ab Johann - Nepomuk - Berger - Platz",
+   "end": "2026-12-06T14:10:00.000+0100",
+   "incident": "I20261206-0010-F01"
+  },
+  {
+   "key": "R1475-109|2026-12-06T13:09:36.000+0100|Fahrtbehinderung\nwegen Feuerwehreinsatz",
+   "name": "R1475-109",
+   "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz",
+   "end": "2026-12-06T14:11:00.000+0100",
+   "incident": "I20261206-0010-F01"
+  },
+  {
+   "key": "R1476-109|2026-12-06T13:09:36.000+0100|Fahrtbehinderung\nwegen Feuerwehreinsatz",
+   "name": "R1476-109",
+   "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz",
+   "end": "2026-12-06T14:11:00.000+0100",
+   "incident": "I20261206-0010-F01"
+  },
+  {
+   "key": "R484-109|2026-12-06T13:11:35.000+0100|Feuerwehreinsatz\nBetrieb ab Johann - Nepomuk - Berger - Platz",
+   "name": "R484-109",
+   "title": "Feuerwehreinsatz\nBetrieb ab Johann - Nepomuk - Berger - Platz",
+   "end": "2026-12-06T14:10:00.000+0100",
+   "incident": "I20261206-0010-F01"
+  },
+  {
+   "key": "R530-109|2026-12-06T13:12:05.000+0100|Fahrtbehinderung\nwegen Feuerwehreinsatz",
+   "name": "R530-109",
+   "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz",
+   "end": "2026-12-06T14:11:00.000+0100",
+   "incident": "I20261206-0010-F01"
+  },
+  {
+   "key": "R531-109|2026-12-06T13:12:05.000+0100|Fahrtbehinderung\nwegen Feuerwehreinsatz",
+   "name": "R531-109",
+   "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz",
+   "end": "2026-12-06T14:11:00.000+0100",
+   "incident": "I20261206-0010-F01"
+  },
+  {
+   "key": "R532-109|2026-12-06T13:09:34.000+0100|Fahrtbehinderung\nwegen Feuerwehreinsatz",
+   "name": "R532-109",
+   "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz",
+   "end": "2026-12-06T14:11:00.000+0100",
+   "incident": "I20261206-0010-F01"
+  },
+  {
+   "key": "R533-109|2026-12-06T13:09:34.000+0100|Fahrtbehinderung\nwegen Feuerwehreinsatz",
+   "name": "R533-109",
+   "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz",
+   "end": "2026-12-06T14:11:00.000+0100",
+   "incident": "I20261206-0010-F01"
+  },
+  {
+   "key": "R541-109|2026-12-06T13:11:34.000+0100|Feuerwehreinsatz\nBetrieb ab Johann - Nepomuk - Berger - Platz",
+   "name": "R541-109",
+   "title": "Feuerwehreinsatz\nBetrieb ab Johann - Nepomuk - Berger - Platz",
+   "end": "2026-12-06T14:10:00.000+0100",
+   "incident": "I20261206-0010-F01"
+  },
+  {
+   "key": "R543-109|2026-12-06T13:11:34.000+0100|Feuerwehreinsatz\nBetrieb ab Johann - Nepomuk - Berger - Platz",
+   "name": "R543-109",
+   "title": "Feuerwehreinsatz\nBetrieb ab Johann - Nepomuk - Berger - Platz",
+   "end": "2026-12-06T14:10:00.000+0100",
+   "incident": "I20261206-0010-F01"
+  },
+  {
+   "key": "R544-109|2026-12-06T13:11:34.000+0100|Feuerwehreinsatz\nBetrieb ab Johann - Nepomuk - Berger - Platz",
+   "name": "R544-109",
+   "title": "Feuerwehreinsatz\nBetrieb ab Johann - Nepomuk - Berger - Platz",
+   "end": "2026-12-06T14:10:00.000+0100",
+   "incident": "I20261206-0010-F01"
+  },
+  {
+   "key": "R545-109|2026-12-06T13:01:33.000+0100|Feuerwehreinsatz\nBetrieb ab Johann - Nepomuk - Berger - Platz",
+   "name": "R545-109",
+   "title": "Feuerwehreinsatz\nBetrieb ab Johann - Nepomuk - Berger - Platz",
+   "end": "2026-12-06T14:10:00.000+0100",
+   "incident": "I20261206-0010-F01"
+  },
+  {
+   "key": "R546-109|2026-12-06T13:01:33.000+0100|Feuerwehreinsatz\nBetrieb ab Johann - Nepomuk - Berger - Platz",
+   "name": "R546-109",
+   "title": "Feuerwehreinsatz\nBetrieb ab Johann - Nepomuk - Berger - Platz",
+   "end": "2026-12-06T14:10:00.000+0100",
+   "incident": "I20261206-0010-F01"
+  },
+  {
+   "key": "R547-109|2026-12-06T13:01:33.000+0100|Fahrtbehinderung\nwegen Feuerwehreinsatz",
+   "name": "R547-109",
+   "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz",
+   "end": "2026-12-06T14:01:00.000+0100",
+   "incident": "I20261206-0010-F01"
+  },
+  {
+   "key": "R548-109|2026-12-06T13:01:33.000+0100|Fahrtbehinderung\nwegen Feuerwehreinsatz",
+   "name": "R548-109",
+   "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz",
+   "end": "2026-12-06T14:01:00.000+0100",
+   "incident": "I20261206-0010-F01"
+  },
+  {
+   "key": "R549-109|2026-12-06T13:01:33.000+0100|Fahrtbehinderung\nwegen Feuerwehreinsatz",
+   "name": "R549-109",
+   "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz",
+   "end": "2026-12-06T14:01:00.000+0100",
+   "incident": "I20261206-0010-F01"
+  },
+  {
+   "key": "R550-109|2026-12-06T13:01:33.000+0100|Fahrtbehinderung\nwegen Feuerwehreinsatz",
+   "name": "R550-109",
+   "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz",
+   "end": "2026-12-06T14:01:00.000+0100",
+   "incident": "I20261206-0010-F01"
+  },
+  {
+   "key": "R551-109|2026-12-06T13:01:33.000+0100|Fahrtbehinderung\nwegen Feuerwehreinsatz",
+   "name": "R551-109",
+   "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz",
+   "end": "2026-12-06T14:01:00.000+0100",
+   "incident": "I20261206-0010-F01"
+  },
+  {
+   "key": "R552-109|2026-12-06T13:01:33.000+0100|Fahrtbehinderung\nwegen Feuerwehreinsatz",
+   "name": "R552-109",
+   "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz",
+   "end": "2026-12-06T14:01:00.000+0100",
+   "incident": "I20261206-0010-F01"
+  },
+  {
+   "key": "R556-109|2026-12-06T13:12:04.000+0100|Fahrtbehinderung\nwegen Feuerwehreinsatz",
+   "name": "R556-109",
+   "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz",
+   "end": "2026-12-06T14:11:00.000+0100",
+   "incident": "I20261206-0010-F01"
+  }
+ ],
  "owners": {
   "R1446-109|2026-12-06T13:11:37.000+0100": {
    "incident": "I20261206-0010",
