@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20260909-0007, I20260925-0011, I20261206-0023, I20261206-0023-F01, I20261206-0023-F02, I20261206-0024-F01"
+    "trafficInfoNameList": "I20261206-0023-F01, I20261206-0023-F02, I20260925-0011, I20260909-0007"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R318-437, R293-474, R2345-127, R2380-626, R2379-626, R2373-126, R2373-127, R2373-125, R2372-125, R2371-125, R2370-125, R2359-125, R2343-626, R2343-125, R2378-626, R2558-125, R3886-480, R1974-466, R396-118, R482-118, R397-118, R398-118, R462-118, R464-118, R508-118, R481-118, R483-118, R430-118, R429-118, R428-118, R427-118, R427-106, R430-106, R483-106, R429-106, R481-106, R428-106, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R293-474, R318-437, R2380-626, R2379-626, R2373-126, R2373-127, R2373-125, R2558-125, R2378-626, R2343-125, R2343-626, R2359-125, R2370-125, R2372-125, R2371-125, R2345-127, R3886-480, R1974-466, R427-106, R430-106, R483-106, R428-106, R429-106, R481-106, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -138,62 +138,6 @@
     "alertCauseId": 14,
     "attributes": {
      "relatedLineTypes": {
-      "18": "ptTram",
-      "6": "ptTram"
-     }
-    },
-    "description": "Linie 6: Betrieb nur zwischen Geiereckstraße und Eichenstraße. Weiterfahrt bis Bahnhof Meidling S U, Dörfelstraße. Linie 18: Betrieb nur zwischen Stadion U und Eichenstraße. Weiterfahrt bis Bahnhof Meidling S U, Dörfelstraße. Ersatz: Linie U6. Voraussichtliche Dauer: 23:00 Uhr. Grund: Rettungseinsatz im Haltestellenbereich Gumpendorfer Straße U.",
-    "descriptionHTML": "<p><strong>Linie 6:</strong><br>Betrieb nur zwischen Geiereckstraße und Eichenstraße.<br>Weiterfahrt bis Bahnhof Meidling S U, Dörfelstraße.<br><strong>Linie 18:</strong><br>Betrieb nur zwischen Stadion U und Eichenstraße.<br>Weiterfahrt bis Bahnhof Meidling S U, Dörfelstraße.</p><p>Ersatz: Linie U6.</p><p>Voraussichtliche Dauer: 23:00 Uhr.</p><p>Grund: Rettungseinsatz im Haltestellenbereich Gumpendorfer Straße U.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p><strong>Linie 6:</strong><br>Betrieb nur zwischen Geiereckstraße und Eichenstraße.<br>Weiterfahrt bis Bahnhof Meidling S U, Dörfelstraße.<br><strong>Linie 18:</strong><br>Betrieb nur zwischen Stadion U und Eichenstraße.<br>Weiterfahrt bis Bahnhof Meidling S U, Dörfelstraße.</p><p>Ersatz: Linie U6.</p><p>Voraussichtliche Dauer: 23:00 Uhr.</p><p>Grund: Rettungseinsatz im Haltestellenbereich Gumpendorfer Straße U.</p>",
-       "descriptionPlain": "Linie 6: Betrieb nur zwischen Geiereckstraße und Eichenstraße. Weiterfahrt bis Bahnhof Meidling S U, Dörfelstraße. Linie 18: Betrieb nur zwischen Stadion U und Eichenstraße. Weiterfahrt bis Bahnhof Meidling S U, Dörfelstraße. Ersatz: Linie U6. Voraussichtliche Dauer: 23:00 Uhr. Grund: Rettungseinsatz im Haltestellenbereich Gumpendorfer Straße U.",
-       "title": "6, 18: Rettungseinsatz"
-      }
-     }
-    ],
-    "name": "I20261206-0023",
-    "owner": "WL",
-    "parentName": "I20261206-0023",
-    "priority": "1",
-    "reasonId": 9,
-    "reasonName": "Rettungseinsatz",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "6",
-     "18"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 106,
-      "lineName": "6",
-      "vehicleType": "ptTram"
-     },
-     {
-      "lineId": 118,
-      "lineName": "18",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "relatedStops": [
-     396
-    ],
-    "status": "resolved",
-    "time": {
-     "created": "2026-12-06T22:26:00.000+0100",
-     "end": "2026-12-06T22:59:00.000+0100",
-     "lastUpdate": "2026-12-06T22:59:00.000+0100",
-     "resume": "2026-12-06T22:59:00.000+0100",
-     "start": "2026-12-06T22:26:00.000+0100"
-    },
-    "title": "6, 18: Rettungseinsatz"
-   },
-   {
-    "alertCause": "emergency medical services",
-    "alertCauseId": 14,
-    "attributes": {
-     "relatedLineTypes": {
       "6": "ptTram"
      }
     },
@@ -231,8 +175,8 @@
     "status": "active",
     "time": {
      "created": "2026-12-06T22:59:00.000+0100",
-     "lastUpdate": "2026-12-06T22:59:00.000+0100",
-     "resume": "2026-12-06T22:59:00.000+0100",
+     "end": "2026-12-06T23:50:00.000+0100",
+     "lastUpdate": "2026-12-06T23:20:00.000+0100",
      "start": "2026-12-06T22:26:00.000+0100"
     },
     "title": "6: Rettungseinsatz"
@@ -279,59 +223,11 @@
     "status": "active",
     "time": {
      "created": "2026-12-06T22:59:00.000+0100",
-     "lastUpdate": "2026-12-06T22:59:00.000+0100",
-     "resume": "2026-12-06T22:59:00.000+0100",
+     "end": "2026-12-06T23:55:00.000+0100",
+     "lastUpdate": "2026-12-06T23:23:00.000+0100",
      "start": "2026-12-06T22:26:00.000+0100"
     },
     "title": "18: Rettungseinsatz"
-   },
-   {
-    "alertCause": "emergency medical services",
-    "alertCauseId": 14,
-    "attributes": {
-     "relatedLineTypes": {
-      "U6": "ptMetro"
-     }
-    },
-    "description": "Linie U6: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie U6: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie U6: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie U6: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "U6: Rettungseinsatz"
-      }
-     }
-    ],
-    "name": "I20261206-0024-F01",
-    "owner": "WL",
-    "parentName": "I20261206-0024",
-    "priority": "1",
-    "reasonId": 9,
-    "reasonName": "Rettungseinsatz",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "U6"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 306,
-      "lineName": "U6",
-      "vehicleType": "ptMetro"
-     }
-    ],
-    "relatedStops": [
-     4618
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-06T22:49:00.000+0100",
-     "lastUpdate": "2026-12-06T22:49:00.000+0100",
-     "resume": "2026-12-06T22:49:00.000+0100",
-     "start": "2026-12-06T22:30:00.000+0100"
-    },
-    "title": "U6: Rettungseinsatz"
    },
    {
     "alertCause": "undefined alert cause",
@@ -750,75 +646,6 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Rettungseinsatz\nBetrieb ab Eichenstraße",
-    "name": "R396-118",
-    "owner": "WL",
-    "parentName": "R396-118",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "18"
-    ],
-    "relatedStops": [
-     396
-    ],
-    "time": {
-     "end": "2026-12-06T23:27:00.000+0100",
-     "start": "2026-12-06T22:27:30.000+0100"
-    },
-    "title": "Rettungseinsatz\nBetrieb ab Eichenstraße"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Rettungseinsatz\nBetrieb ab Eichenstraße",
-    "name": "R397-118",
-    "owner": "WL",
-    "parentName": "R397-118",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "18"
-    ],
-    "relatedStops": [
-     397
-    ],
-    "time": {
-     "end": "2026-12-06T23:27:00.000+0100",
-     "start": "2026-12-06T22:27:30.000+0100"
-    },
-    "title": "Rettungseinsatz\nBetrieb ab Eichenstraße"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Rettungseinsatz\nBetrieb ab Eichenstraße",
-    "name": "R398-118",
-    "owner": "WL",
-    "parentName": "R398-118",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "18"
-    ],
-    "relatedStops": [
-     398
-    ],
-    "time": {
-     "end": "2026-12-06T23:27:00.000+0100",
-     "start": "2026-12-06T22:27:30.000+0100"
-    },
-    "title": "Rettungseinsatz\nBetrieb ab Eichenstraße"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
     "description": "Rettungseinsatz\nUmleitung nach Dörfelstraße (Bhf. Meidling)",
     "name": "R427-106",
     "owner": "WL",
@@ -836,29 +663,6 @@
     "time": {
      "end": "2026-12-06T23:32:00.000+0100",
      "start": "2026-12-06T22:32:31.000+0100"
-    },
-    "title": "Rettungseinsatz\nUmleitung nach Dörfelstraße (Bhf. Meidling)"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Rettungseinsatz\nUmleitung nach Dörfelstraße (Bhf. Meidling)",
-    "name": "R427-118",
-    "owner": "WL",
-    "parentName": "R427-118",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "18"
-    ],
-    "relatedStops": [
-     427
-    ],
-    "time": {
-     "end": "2026-12-06T23:27:00.000+0100",
-     "start": "2026-12-06T22:28:30.000+0100"
     },
     "title": "Rettungseinsatz\nUmleitung nach Dörfelstraße (Bhf. Meidling)"
    },
@@ -889,29 +693,6 @@
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
     "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
-    "name": "R428-118",
-    "owner": "WL",
-    "parentName": "R428-118",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "18"
-    ],
-    "relatedStops": [
-     428
-    ],
-    "time": {
-     "end": "2026-12-06T23:27:00.000+0100",
-     "start": "2026-12-06T22:28:00.000+0100"
-    },
-    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
     "name": "R429-106",
     "owner": "WL",
     "parentName": "R429-106",
@@ -928,29 +709,6 @@
     "time": {
      "end": "2026-12-06T23:55:00.000+0100",
      "start": "2026-12-06T22:55:33.000+0100"
-    },
-    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
-    "name": "R429-118",
-    "owner": "WL",
-    "parentName": "R429-118",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "18"
-    ],
-    "relatedStops": [
-     429
-    ],
-    "time": {
-     "end": "2026-12-06T23:27:00.000+0100",
-     "start": "2026-12-06T22:28:00.000+0100"
     },
     "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
    },
@@ -981,75 +739,6 @@
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
     "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
-    "name": "R430-118",
-    "owner": "WL",
-    "parentName": "R430-118",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "18"
-    ],
-    "relatedStops": [
-     430
-    ],
-    "time": {
-     "end": "2026-12-06T23:27:00.000+0100",
-     "start": "2026-12-06T22:28:00.000+0100"
-    },
-    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Rettungseinsatz\nBetrieb ab Eichenstraße",
-    "name": "R462-118",
-    "owner": "WL",
-    "parentName": "R462-118",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "18"
-    ],
-    "relatedStops": [
-     462
-    ],
-    "time": {
-     "end": "2026-12-06T23:27:00.000+0100",
-     "start": "2026-12-06T22:27:30.000+0100"
-    },
-    "title": "Rettungseinsatz\nBetrieb ab Eichenstraße"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Rettungseinsatz\nBetrieb ab Eichenstraße",
-    "name": "R464-118",
-    "owner": "WL",
-    "parentName": "R464-118",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "18"
-    ],
-    "relatedStops": [
-     464
-    ],
-    "time": {
-     "end": "2026-12-06T23:27:00.000+0100",
-     "start": "2026-12-06T22:27:30.000+0100"
-    },
-    "title": "Rettungseinsatz\nBetrieb ab Eichenstraße"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
     "name": "R481-106",
     "owner": "WL",
     "parentName": "R481-106",
@@ -1073,52 +762,6 @@
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
     "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
-    "name": "R481-118",
-    "owner": "WL",
-    "parentName": "R481-118",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "18"
-    ],
-    "relatedStops": [
-     481
-    ],
-    "time": {
-     "end": "2026-12-06T23:27:00.000+0100",
-     "start": "2026-12-06T22:28:00.000+0100"
-    },
-    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Rettungseinsatz\nBetrieb ab Eichenstraße",
-    "name": "R482-118",
-    "owner": "WL",
-    "parentName": "R482-118",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "18"
-    ],
-    "relatedStops": [
-     482
-    ],
-    "time": {
-     "end": "2026-12-06T23:27:00.000+0100",
-     "start": "2026-12-06T22:27:30.000+0100"
-    },
-    "title": "Rettungseinsatz\nBetrieb ab Eichenstraße"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
     "name": "R483-106",
     "owner": "WL",
     "parentName": "R483-106",
@@ -1137,52 +780,6 @@
      "start": "2026-12-06T22:55:33.000+0100"
     },
     "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
-    "name": "R483-118",
-    "owner": "WL",
-    "parentName": "R483-118",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "18"
-    ],
-    "relatedStops": [
-     483
-    ],
-    "time": {
-     "end": "2026-12-06T23:27:00.000+0100",
-     "start": "2026-12-06T22:28:00.000+0100"
-    },
-    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Rettungseinsatz\nBetrieb ab Eichenstraße",
-    "name": "R508-118",
-    "owner": "WL",
-    "parentName": "R508-118",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "18"
-    ],
-    "relatedStops": [
-     508
-    ],
-    "time": {
-     "end": "2026-12-06T23:27:00.000+0100",
-     "start": "2026-12-06T22:27:30.000+0100"
-    },
-    "title": "Rettungseinsatz\nBetrieb ab Eichenstraße"
    },
    {
     "alertCause": "undefined alert cause",
