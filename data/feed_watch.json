@@ -1,13 +1,17 @@
 {
  "version": 1,
  "description": "Feed-Wächter (scripts/feed_watch.py): the rules the last Update run broke, with the state the next run needs. A finding is a note; the feed is never changed. See docs/reference/feed_watch.md.",
- "updated": "2026-12-06T10:30:46.539165+00:00",
- "built": "2026-12-06T11:30:41+01:00",
+ "updated": "2026-12-06T11:00:57.562060+00:00",
+ "built": "2026-12-06T12:00:47+01:00",
  "findings": [],
  "rules": {},
  "previous_feed": {
-  "built": "2026-12-06T11:30:41+01:00",
+  "built": "2026-12-06T12:00:47+01:00",
   "items": [
+   {
+    "title": "U6: Rettungseinsatz",
+    "time_line": "Seit 11:59"
+   },
    {
     "title": "18: LCC - Lauf",
     "time_line": "Seit 10:10"
@@ -15,10 +19,6 @@
    {
     "title": "Wien Hauptbahnhof ↔ Gramatneusiedl",
     "time_line": "Bis Mo 07.12."
-   },
-   {
-    "title": "18: Laufveranstaltung",
-    "time_line": "Bis 13.12."
    },
    {
     "title": "N67: Geänderte Linienführung",
@@ -52,46 +52,6 @@
  },
  "seit_zu_frueh": [],
  "samples": [
-  {
-   "t": "2026-11-29T10:30:55.325070+00:00",
-   "raw": {
-    "wl-stoerungen": 40,
-    "wl-hinweise": 87,
-    "oebb": 169,
-    "baustellen-linien": 45,
-    "baustellen-punkte": 10
-   },
-   "discarded": {
-    "wl": 19,
-    "oebb": 145,
-    "baustellen": 52
-   },
-   "cache": {
-    "baustellen": 1,
-    "oebb": 12,
-    "wl": 82
-   }
-  },
-  {
-   "t": "2026-11-29T11:00:53.128956+00:00",
-   "raw": {
-    "wl-stoerungen": 42,
-    "wl-hinweise": 87,
-    "oebb": 170,
-    "baustellen-linien": 45,
-    "baustellen-punkte": 10
-   },
-   "discarded": {
-    "wl": 18,
-    "oebb": 146,
-    "baustellen": 52
-   },
-   "cache": {
-    "baustellen": 1,
-    "oebb": 12,
-    "wl": 81
-   }
-  },
   {
    "t": "2026-11-29T11:30:54.830844+00:00",
    "raw": {
@@ -6871,17 +6831,37 @@
     "oebb": 7,
     "wl": 60
    }
+  },
+  {
+   "t": "2026-12-06T11:00:57.562060+00:00",
+   "raw": {
+    "wl-stoerungen": 38,
+    "wl-hinweise": 72,
+    "oebb": 109,
+    "baustellen-linien": 41,
+    "baustellen-punkte": 10
+   },
+   "discarded": {
+    "wl": 19,
+    "oebb": 96,
+    "baustellen": 47
+   },
+   "cache": {
+    "baustellen": 2,
+    "oebb": 7,
+    "wl": 61
+   }
   }
  ],
  "fetch": {
   "wl": {
-   "last_ok": "2026-12-06T10:30:46.539165+00:00"
+   "last_ok": "2026-12-06T11:00:57.562060+00:00"
   },
   "oebb": {
-   "last_ok": "2026-12-06T10:30:46.539165+00:00"
+   "last_ok": "2026-12-06T11:00:57.562060+00:00"
   },
   "baustellen": {
-   "last_ok": "2026-12-06T10:30:46.539165+00:00"
+   "last_ok": "2026-12-06T11:00:57.562060+00:00"
   }
  }
 }
