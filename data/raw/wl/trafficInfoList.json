@@ -6,7 +6,7 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261206-0019-F01, I20261206-0019-F02, I20261206-0019-F03, I20261206-0021-F01, I20260925-0011, I20261206-0020, I20260909-0007"
+    "trafficInfoNameList": "I20261206-0019-F03, I20260925-0011, I20260909-0007"
    },
    {
     "id": 3,
@@ -138,102 +138,6 @@
     "alertCauseId": 3,
     "attributes": {
      "relatedLineTypes": {
-      "1": "ptTram"
-     }
-    },
-    "description": "Linie 1: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 1: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 1: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 1: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "1: Polizeieinsatz"
-      }
-     }
-    ],
-    "name": "I20261206-0019-F01",
-    "owner": "WL",
-    "parentName": "I20261206-0019",
-    "priority": "1",
-    "reasonId": 47,
-    "reasonName": "Polizeieinsatz",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "1"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 101,
-      "lineName": "1",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "relatedStops": [
-     47
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-06T19:59:00.000+0100",
-     "lastUpdate": "2026-12-06T19:59:00.000+0100",
-     "resume": "2026-12-06T19:59:00.000+0100",
-     "start": "2026-12-06T19:46:00.000+0100"
-    },
-    "title": "1: Polizeieinsatz"
-   },
-   {
-    "alertCause": "police activity",
-    "alertCauseId": 3,
-    "attributes": {
-     "relatedLineTypes": {
-      "D": "ptTram"
-     }
-    },
-    "description": "Linie D: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie D: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie D: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie D: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "D: Polizeieinsatz"
-      }
-     }
-    ],
-    "name": "I20261206-0019-F02",
-    "owner": "WL",
-    "parentName": "I20261206-0019",
-    "priority": "1",
-    "reasonId": 47,
-    "reasonName": "Polizeieinsatz",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "D"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 136,
-      "lineName": "D",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "relatedStops": [
-     47
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-06T19:59:00.000+0100",
-     "lastUpdate": "2026-12-06T19:59:00.000+0100",
-     "resume": "2026-12-06T19:59:00.000+0100",
-     "start": "2026-12-06T19:46:00.000+0100"
-    },
-    "title": "D: Polizeieinsatz"
-   },
-   {
-    "alertCause": "police activity",
-    "alertCauseId": 3,
-    "attributes": {
-     "relatedLineTypes": {
       "71": "ptTram"
      }
     },
@@ -276,99 +180,6 @@
      "start": "2026-12-06T19:46:00.000+0100"
     },
     "title": "71: Polizeieinsatz"
-   },
-   {
-    "alertCause": "defective vehicle",
-    "alertCauseId": 53,
-    "attributes": {
-     "relatedLineTypes": {
-      "10": "ptTram"
-     }
-    },
-    "description": "Linie 10: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
-    "descriptionHTML": "<p><strong>Linie 10:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Schadhaftes Fahrzeug.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p><strong>Linie 10:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Schadhaftes Fahrzeug.</p>",
-       "descriptionPlain": "Linie 10: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
-       "title": "10: Schadhaftes Fahrzeug"
-      }
-     }
-    ],
-    "name": "I20261206-0020",
-    "owner": "WL",
-    "parentName": "I20261206-0020",
-    "priority": "1",
-    "reasonId": 20,
-    "reasonName": "Schadhaftes Fahrzeug",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "10"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 110,
-      "lineName": "10",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "status": "resolved",
-    "time": {
-     "created": "2026-12-06T19:54:00.000+0100",
-     "end": "2026-12-06T21:00:00.000+0100",
-     "lastUpdate": "2026-12-06T21:00:00.000+0100",
-     "resume": "2026-12-06T19:53:00.000+0100",
-     "start": "2026-12-06T19:53:00.000+0100"
-    },
-    "title": "10: Schadhaftes Fahrzeug"
-   },
-   {
-    "alertCause": "defective vehicle",
-    "alertCauseId": 53,
-    "attributes": {
-     "relatedLineTypes": {
-      "U4": "ptMetro"
-     }
-    },
-    "description": "Linie U4: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie U4: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie U4: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie U4: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "U4: Schadhaftes Fahrzeug"
-      }
-     }
-    ],
-    "location": "Ober St. Veit",
-    "name": "I20261206-0021-F01",
-    "owner": "WL",
-    "parentName": "I20261206-0021",
-    "priority": "1",
-    "reasonId": 20,
-    "reasonName": "Schadhaftes Fahrzeug",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "U4"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 304,
-      "lineName": "U4",
-      "vehicleType": "ptMetro"
-     }
-    ],
-    "status": "resolved",
-    "time": {
-     "created": "2026-12-06T20:11:00.000+0100",
-     "end": "2026-12-06T20:59:00.000+0100",
-     "lastUpdate": "2026-12-06T20:59:00.000+0100",
-     "resume": "2026-12-06T20:59:00.000+0100",
-     "start": "2026-12-06T20:06:00.000+0100"
-    },
-    "title": "U4: Schadhaftes Fahrzeug"
    },
    {
     "alertCause": "undefined alert cause",
