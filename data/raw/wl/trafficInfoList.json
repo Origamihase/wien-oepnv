@@ -6,7 +6,7 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261206-0003, I20260925-0011, I20260909-0007"
+    "trafficInfoNameList": "I20261206-0004, I20260925-0011, I20260909-0007"
    },
    {
     "id": 3,
@@ -134,49 +134,50 @@
     "title": "26E: Gleisbauarbeiten"
    },
    {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
+    "alertCause": "defective vehicle",
+    "alertCauseId": 53,
     "attributes": {
      "relatedLineTypes": {
-      "26E": "ptTram"
+      "U6": "ptMetro"
      }
     },
-    "description": "Linie 26E: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsstörung.",
-    "descriptionHTML": "<p>Linie 26E:<br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Verkehrsstörung.</p>",
+    "description": "Linie U6: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
+    "descriptionHTML": "<p><strong>Linie U6:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Schadhaftes Fahrzeug.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p>Linie 26E:<br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Verkehrsstörung.</p>",
-       "descriptionPlain": "Linie 26E: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsstörung.",
-       "title": "26E: Verkehrsstörung"
+       "descriptionHtml": "<p><strong>Linie U6:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Schadhaftes Fahrzeug.</p>",
+       "descriptionPlain": "Linie U6: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
+       "title": "U6: Verspätungen"
       }
      }
     ],
-    "name": "I20261206-0003",
+    "name": "I20261206-0004",
     "owner": "WL",
-    "parentName": "I20261206-0003",
+    "parentName": "I20261206-0004",
     "priority": "1",
-    "reasonId": 87,
-    "reasonName": "Verkehrsstörung",
+    "reasonId": 20,
+    "reasonName": "Schadhaftes Fahrzeug",
     "refTrafficInfoCategoryId": 2,
     "relatedLines": [
-     "26E"
+     "U6"
     ],
     "relatedLinesDetails": [
      {
-      "lineId": 626,
-      "lineName": "26E",
-      "vehicleType": "ptBus"
+      "lineId": 306,
+      "lineName": "U6",
+      "vehicleType": "ptMetro"
      }
     ],
     "status": "active",
     "time": {
-     "created": "2026-12-06T04:52:00.000+0100",
-     "lastUpdate": "2026-12-06T04:52:00.000+0100",
-     "resume": "2026-12-06T04:51:00.000+0100",
-     "start": "2026-12-06T04:51:00.000+0100"
+     "created": "2026-12-06T06:27:00.000+0100",
+     "end": "2026-12-06T07:37:00.000+0100",
+     "lastUpdate": "2026-12-06T06:30:00.000+0100",
+     "resume": "2026-12-06T06:27:00.000+0100",
+     "start": "2026-12-06T06:27:00.000+0100"
     },
-    "title": "26E: Verkehrsstörung"
+    "title": "U6: Verspätungen"
    },
    {
     "alertCause": "undefined alert cause",
