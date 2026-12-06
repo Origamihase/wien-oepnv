@@ -6,7 +6,7 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20260909-0007, I20260925-0011, I20261206-0017"
+    "trafficInfoNameList": "I20261206-0018, I20260925-0011, I20260909-0007"
    },
    {
     "id": 3,
@@ -134,49 +134,49 @@
     "title": "26E: Gleisbauarbeiten"
    },
    {
-    "alertCause": "defective vehicle",
-    "alertCauseId": 53,
+    "alertCause": "police activity",
+    "alertCauseId": 3,
     "attributes": {
      "relatedLineTypes": {
-      "25": "ptTram"
+      "27": "ptTram"
      }
     },
-    "description": "Linie 25: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
-    "descriptionHTML": "<p><strong>Linie 25:</strong><br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Schadhaftes Fahrzeug.</p>",
+    "description": "Linie 27: Unregelmäßige Intervalle in beiden Richtungen. Grund: Polizeieinsatz.",
+    "descriptionHTML": "<p><strong>Linie 27:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br><br> <br><br>Grund: Polizeieinsatz.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p><strong>Linie 25:</strong><br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Schadhaftes Fahrzeug.</p>",
-       "descriptionPlain": "Linie 25: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
-       "title": "25: Verspätungen"
+       "descriptionHtml": "<p><strong>Linie 27:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br><br> <br><br>Grund: Polizeieinsatz.</p>",
+       "descriptionPlain": "Linie 27: Unregelmäßige Intervalle in beiden Richtungen. Grund: Polizeieinsatz.",
+       "title": "27: Polizeieinsatz"
       }
      }
     ],
-    "name": "I20261206-0017",
+    "name": "I20261206-0018",
     "owner": "WL",
-    "parentName": "I20261206-0017",
+    "parentName": "I20261206-0018",
     "priority": "1",
-    "reasonId": 20,
-    "reasonName": "Schadhaftes Fahrzeug",
+    "reasonId": 47,
+    "reasonName": "Polizeieinsatz",
     "refTrafficInfoCategoryId": 2,
     "relatedLines": [
-     "25"
+     "27"
     ],
     "relatedLinesDetails": [
      {
-      "lineId": 125,
-      "lineName": "25",
+      "lineId": 127,
+      "lineName": "27",
       "vehicleType": "ptTram"
      }
     ],
     "status": "active",
     "time": {
-     "created": "2026-12-06T18:38:00.000+0100",
-     "lastUpdate": "2026-12-06T18:38:00.000+0100",
-     "resume": "2026-12-06T18:37:00.000+0100",
-     "start": "2026-12-06T18:37:00.000+0100"
+     "created": "2026-12-06T19:13:00.000+0100",
+     "lastUpdate": "2026-12-06T19:13:00.000+0100",
+     "resume": "2026-12-06T19:13:00.000+0100",
+     "start": "2026-12-06T19:13:00.000+0100"
     },
-    "title": "25: Verspätungen"
+    "title": "27: Polizeieinsatz"
    },
    {
     "alertCause": "undefined alert cause",
