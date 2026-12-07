@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261207-0015, I20260909-0007, I20261207-0014-F01, I20260925-0011"
+    "trafficInfoNameList": "I20260909-0007, I20260925-0011, I20261207-0015, I20261207-0016-F01"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R318-437, R293-474, R2380-626, R2379-626, R2558-125, R2378-626, R2343-125, R2343-626, R2359-125, R2370-125, R2371-125, R2372-125, R2373-125, R2373-126, R2373-127, R2345-127, R3886-480, R1974-466, R398-0, R397-0, R396-0, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R293-474, R318-437, R2378-626, R2343-125, R2343-626, R2359-125, R2370-125, R2371-125, R2372-125, R2373-125, R2373-127, R2373-126, R2379-626, R2345-127, R2380-626, R2558-125, R3886-480, R1974-466, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -134,54 +134,6 @@
     "title": "26E: Gleisbauarbeiten"
    },
    {
-    "alertCause": "accident",
-    "alertCauseId": 77,
-    "attributes": {
-     "relatedLineTypes": {
-      "6": "ptTram"
-     }
-    },
-    "description": "Linie 6: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 6: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 6: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 6: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "6: Verkehrsunfall"
-      }
-     }
-    ],
-    "name": "I20261207-0014-F01",
-    "owner": "WL",
-    "parentName": "I20261207-0014",
-    "priority": "1",
-    "reasonId": 12,
-    "reasonName": "Verkehrsunfall",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "6"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 106,
-      "lineName": "6",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "relatedStops": [
-     396
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-07T11:59:00.000+0100",
-     "lastUpdate": "2026-12-07T11:59:00.000+0100",
-     "resume": "2026-12-07T11:59:00.000+0100",
-     "start": "2026-12-07T11:40:00.000+0100"
-    },
-    "title": "6: Verkehrsunfall"
-   },
-   {
     "alertCause": "heavy traffic",
     "alertCauseId": 60,
     "attributes": {
@@ -225,6 +177,54 @@
      "start": "2026-12-07T12:50:00.000+0100"
     },
     "title": "3A: Verkehrsüberlastung"
+   },
+   {
+    "alertCause": "police activity",
+    "alertCauseId": 3,
+    "attributes": {
+     "relatedLineTypes": {
+      "2": "ptTram"
+     }
+    },
+    "description": "Linie 2: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 2: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 2: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 2: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "2: Polizeieinsatz"
+      }
+     }
+    ],
+    "name": "I20261207-0016-F01",
+    "owner": "WL",
+    "parentName": "I20261207-0016",
+    "priority": "1",
+    "reasonId": 47,
+    "reasonName": "Polizeieinsatz",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "2"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 102,
+      "lineName": "2",
+      "vehicleType": "ptTram"
+     }
+    ],
+    "relatedStops": [
+     55
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-07T13:14:00.000+0100",
+     "lastUpdate": "2026-12-07T13:14:00.000+0100",
+     "resume": "2026-12-07T13:14:00.000+0100",
+     "start": "2026-12-07T13:09:00.000+0100"
+    },
+    "title": "2: Polizeieinsatz"
    },
    {
     "alertCause": "undefined alert cause",
@@ -639,66 +639,6 @@
      "start": "2026-12-03T00:00:25.000+0100"
     },
     "title": "Bauarbeiten\nBetrieb ab Vivariumstraße 2"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Verkehrsunfall\nBetrieb ab\nEichenstraße\n",
-    "name": "R396-0",
-    "owner": "WL",
-    "parentName": "R396-0",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedStops": [
-     396
-    ],
-    "time": {
-     "end": "2026-12-07T13:30:00.000+0100",
-     "start": "2026-12-07T11:43:20.000+0100"
-    },
-    "title": "Verkehrsunfall\nBetrieb ab\nEichenstraße\n"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Verkehrsunfall\nBetrieb ab\nEichenstraße\n",
-    "name": "R397-0",
-    "owner": "WL",
-    "parentName": "R397-0",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedStops": [
-     397
-    ],
-    "time": {
-     "end": "2026-12-07T13:30:00.000+0100",
-     "start": "2026-12-07T11:43:20.000+0100"
-    },
-    "title": "Verkehrsunfall\nBetrieb ab\nEichenstraße\n"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Verkehrsunfall\nBetrieb ab\nEichenstraße\n",
-    "name": "R398-0",
-    "owner": "WL",
-    "parentName": "R398-0",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedStops": [
-     398
-    ],
-    "time": {
-     "end": "2026-12-07T13:30:00.000+0100",
-     "start": "2026-12-07T11:43:20.000+0100"
-    },
-    "title": "Verkehrsunfall\nBetrieb ab\nEichenstraße\n"
    },
    {
     "alertCause": "undefined alert cause",
