@@ -1,12 +1,12 @@
 {
  "version": 1,
  "description": "Feed-Wächter (scripts/feed_watch.py): the rules the last Update run broke, with the state the next run needs. A finding is a note; the feed is never changed. See docs/reference/feed_watch.md.",
- "updated": "2026-12-07T02:30:50.920332+00:00",
- "built": "2026-12-07T03:30:44+01:00",
+ "updated": "2026-12-07T03:00:48.306074+00:00",
+ "built": "2026-12-07T04:00:42+01:00",
  "findings": [],
  "rules": {},
  "previous_feed": {
-  "built": "2026-12-07T03:30:44+01:00",
+  "built": "2026-12-07T04:00:42+01:00",
   "items": [
    {
     "title": "Wien Hauptbahnhof ↔ Gramatneusiedl",
@@ -6851,17 +6851,37 @@
     "oebb": 7,
     "wl": 63
    }
+  },
+  {
+   "t": "2026-12-07T03:00:48.306074+00:00",
+   "raw": {
+    "wl-stoerungen": 31,
+    "wl-hinweise": 73,
+    "oebb": 108,
+    "baustellen-linien": 41,
+    "baustellen-punkte": 10
+   },
+   "discarded": {
+    "wl": 21,
+    "oebb": 95,
+    "baustellen": 47
+   },
+   "cache": {
+    "baustellen": 2,
+    "oebb": 7,
+    "wl": 63
+   }
   }
  ],
  "fetch": {
   "wl": {
-   "last_ok": "2026-12-07T02:30:50.920332+00:00"
+   "last_ok": "2026-12-07T03:00:48.306074+00:00"
   },
   "oebb": {
-   "last_ok": "2026-12-07T02:30:50.920332+00:00"
+   "last_ok": "2026-12-07T03:00:48.306074+00:00"
   },
   "baustellen": {
-   "last_ok": "2026-12-07T02:30:50.920332+00:00"
+   "last_ok": "2026-12-07T03:00:48.306074+00:00"
   }
  }
 }
