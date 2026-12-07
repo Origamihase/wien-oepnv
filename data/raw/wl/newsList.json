@@ -977,10 +977,19 @@
     "title": "4A: Rasumofskygasse"
    },
    {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "<p class=\"MsoNormal\"><strong><u><span style=\"font-size: 12.0pt; line-height: 107%; font-family: 'Segoe UI',sans-serif;\">Haltestellenverlegung der Linien 49A und 50B in Richtung Wolfersberg bzw. Auhof</span></u></strong></p>\r\n<p class=\"MsoNormal\"><strong><u><span style=\"font-size: 12.0pt; line-height: 107%; font-family: 'Segoe UI',sans-serif;\">Haltestelle:</span></u></strong><span style=\"font-size: 12.0pt; line-height: 107%; font-family: 'Segoe UI',sans-serif;\"> H&uuml;ttergasse</span></p>\r\n<p class=\"MsoNormal\"><span style=\"font-size: 12.0pt; line-height: 107%; font-family: 'Segoe UI',sans-serif;\"><strong style=\"font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif; font-size: medium;\"><u><span style=\"font-size: 12.0pt; line-height: 107%; font-family: 'Segoe UI',sans-serif;\">Von:</span></u></strong><span style=\"font-size: 12.0pt; line-height: 107%; font-family: 'Segoe UI',sans-serif;\"> Anzengruberstra&szlig;e gegen&uuml;ber 77a</span></span></p>\r\n<p class=\"MsoNormal\"><strong><u><span style=\"font-size: 12.0pt; line-height: 107%; font-family: 'Segoe UI',sans-serif;\">Nach:</span></u></strong> <span style=\"font-family: 'Segoe UI', sans-serif; font-size: 16px;\">H&uuml;ttergasse 6A-6B</span></p>\r\n<p class=\"MsoNormal\"><strong><u><span style=\"font-size: 12.0pt; line-height: 107%; font-family: 'Segoe UI',sans-serif;\">Dauer:</span></u></strong><span style=\"font-size: 12.0pt; line-height: 107%; font-family: 'Segoe UI',sans-serif;\"> Ab 31. August 2026, etwa 08:00 Uhr, Dauer unbekannt</span></p>\r\n<p class=\"MsoNormal\"><strong><u><span style=\"font-size: 12.0pt; line-height: 107%; font-family: 'Segoe UI',sans-serif;\">Grund:</span></u></strong><span style=\"font-size: 12.0pt; line-height: 107%; font-family: 'Segoe UI',sans-serif;\"> Rohrleitungsarbeiten</span></p>",
+    "alertCause": "unknown",
+    "alertCauseId": 0,
+    "description": "<p><strong><u>Haltestellenverlegung der Linien 49A und 50B in Richtung Wolfersberg bzw. Auhof</u></strong></p><p><strong><u>Haltestelle:</u></strong> Hüttergasse</p><p><strong><u>Von:</u></strong> Anzengruberstraße gegenüber 77a</p><p><strong><u>Nach:</u></strong> Hüttergasse 6A-6B</p><p><strong><u>Dauer:</u></strong> Ab 31. August 2026, etwa 08:00 Uhr bis 07. Dezember 2026, 11:30 Uhr</p><p><strong><u>Grund:</u></strong> Rohrleitungsarbeiten</p>",
     "id": "N20260825-6151",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p><strong><u>Haltestellenverlegung der Linien 49A und 50B in Richtung Wolfersberg bzw. Auhof</u></strong></p><p><strong><u>Haltestelle:</u></strong> Hüttergasse</p><p><strong><u>Von:</u></strong> Anzengruberstraße gegenüber 77a</p><p><strong><u>Nach:</u></strong> Hüttergasse 6A-6B</p><p><strong><u>Dauer:</u></strong> Ab 31. August 2026, etwa 08:00 Uhr bis 07. Dezember 2026, 11:30 Uhr</p><p><strong><u>Grund:</u></strong> Rohrleitungsarbeiten</p>",
+       "descriptionPlain": "Haltestellenverlegung der Linien 49A und 50B in Richtung Wolfersberg bzw. Auhof Haltestelle: Hüttergasse Von: Anzengruberstraße gegenüber 77a Nach: Hüttergasse 6A-6B Dauer: Ab 31. August 2026, etwa 08:00 Uhr bis 07. Dezember 2026, 11:30 Uhr Grund: Rohrleitungsarbeiten",
+       "title": "50B, 49A: Hüttergasse"
+      }
+     }
+    ],
     "location": {
      "properties": {
       "attributes": {},
@@ -990,8 +999,8 @@
      "type": "Feature"
     },
     "name": "N20260825-6151",
-    "reasonId": 0,
-    "reasonName": "undefined",
+    "reasonId": 223,
+    "reasonName": "Haltestellenverlegung",
     "refPoiCategoryId": 13296,
     "relatedLines": [
      "50B",
@@ -1013,7 +1022,7 @@
      3262
     ],
     "time": {
-     "end": "2027-08-25T11:11:00.000+0200",
+     "end": "2027-12-07T11:31:00.000+0100",
      "start": "2026-08-25T00:00:00.000+0200",
      "validFrom": "2026-08-25T15:41:00.000+0200"
     },

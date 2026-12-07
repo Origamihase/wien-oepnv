@@ -1,12 +1,12 @@
 {
  "version": 1,
  "description": "Feed-Wächter (scripts/feed_watch.py): the rules the last Update run broke, with the state the next run needs. A finding is a note; the feed is never changed. See docs/reference/feed_watch.md.",
- "updated": "2026-12-07T09:31:01.216231+00:00",
- "built": "2026-12-07T10:30:45+01:00",
+ "updated": "2026-12-07T10:00:51.423110+00:00",
+ "built": "2026-12-07T11:00:44+01:00",
  "findings": [],
  "rules": {},
  "previous_feed": {
-  "built": "2026-12-07T10:30:45+01:00",
+  "built": "2026-12-07T11:00:44+01:00",
   "items": [
    {
     "title": "11/71: Verkehrsunfall",
@@ -15,10 +15,6 @@
    {
     "title": "5/12: Falschparker",
     "time_line": "Seit 10:06"
-   },
-   {
-    "title": "59A: Falschparker",
-    "time_line": "Seit 09:57"
    },
    {
     "title": "Wien Hauptbahnhof ↔ Gramatneusiedl",
@@ -47,6 +43,10 @@
    {
     "title": "5A/N31: Obere Augartenstraße",
     "time_line": "Bis Fr 11.12."
+   },
+   {
+    "title": "74A: Rabengasse",
+    "time_line": "Seit 16.11."
    }
   ]
  },
@@ -6851,17 +6851,37 @@
     "oebb": 7,
     "wl": 65
    }
+  },
+  {
+   "t": "2026-12-07T10:00:51.423110+00:00",
+   "raw": {
+    "wl-stoerungen": 69,
+    "wl-hinweise": 79,
+    "oebb": 118,
+    "baustellen-linien": 41,
+    "baustellen-punkte": 10
+   },
+   "discarded": {
+    "wl": 24,
+    "oebb": 104,
+    "baustellen": 47
+   },
+   "cache": {
+    "baustellen": 2,
+    "oebb": 7,
+    "wl": 64
+   }
   }
  ],
  "fetch": {
   "wl": {
-   "last_ok": "2026-12-07T09:31:01.216231+00:00"
+   "last_ok": "2026-12-07T10:00:51.423110+00:00"
   },
   "oebb": {
-   "last_ok": "2026-12-07T09:31:01.216231+00:00"
+   "last_ok": "2026-12-07T10:00:51.423110+00:00"
   },
   "baustellen": {
-   "last_ok": "2026-12-07T09:31:01.216231+00:00"
+   "last_ok": "2026-12-07T10:00:51.423110+00:00"
   }
  }
 }
