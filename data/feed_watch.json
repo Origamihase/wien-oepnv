@@ -1,20 +1,16 @@
 {
  "version": 1,
  "description": "Feed-Wächter (scripts/feed_watch.py): the rules the last Update run broke, with the state the next run needs. A finding is a note; the feed is never changed. See docs/reference/feed_watch.md.",
- "updated": "2026-12-07T07:30:54.363421+00:00",
- "built": "2026-12-07T08:30:46+01:00",
+ "updated": "2026-12-07T08:01:06.020197+00:00",
+ "built": "2026-12-07T09:00:53+01:00",
  "findings": [],
  "rules": {},
  "previous_feed": {
-  "built": "2026-12-07T08:30:46+01:00",
+  "built": "2026-12-07T09:00:53+01:00",
   "items": [
    {
-    "title": "49: Rettungseinsatz",
-    "time_line": "Seit 07:59"
-   },
-   {
-    "title": "7A: Verspätungen",
-    "time_line": "Seit 07:19"
+    "title": "64A: Verspätungen",
+    "time_line": "Seit 08:31"
    },
    {
     "title": "Wien Hauptbahnhof ↔ Gramatneusiedl",
@@ -47,31 +43,15 @@
    {
     "title": "74A: Rabengasse",
     "time_line": "Seit 16.11."
+   },
+   {
+    "title": "98A: Arztgasse",
+    "time_line": "Seit 16.11."
    }
   ]
  },
  "seit_zu_frueh": [],
  "samples": [
-  {
-   "t": "2026-11-30T08:00:45.193926+00:00",
-   "raw": {
-    "wl-stoerungen": 40,
-    "wl-hinweise": 86,
-    "oebb": 168,
-    "baustellen-linien": 44,
-    "baustellen-punkte": 10
-   },
-   "discarded": {
-    "wl": 19,
-    "oebb": 145,
-    "baustellen": 51
-   },
-   "cache": {
-    "baustellen": 1,
-    "oebb": 12,
-    "wl": 81
-   }
-  },
   {
    "t": "2026-11-30T08:30:46.165375+00:00",
    "raw": {
@@ -6851,17 +6831,37 @@
     "oebb": 7,
     "wl": 60
    }
+  },
+  {
+   "t": "2026-12-07T08:01:06.020197+00:00",
+   "raw": {
+    "wl-stoerungen": 26,
+    "wl-hinweise": 78,
+    "oebb": 110,
+    "baustellen-linien": 41,
+    "baustellen-punkte": 10
+   },
+   "discarded": {
+    "wl": 22,
+    "oebb": 97,
+    "baustellen": 47
+   },
+   "cache": {
+    "baustellen": 2,
+    "oebb": 7,
+    "wl": 59
+   }
   }
  ],
  "fetch": {
   "wl": {
-   "last_ok": "2026-12-07T07:30:54.363421+00:00"
+   "last_ok": "2026-12-07T08:01:06.020197+00:00"
   },
   "oebb": {
-   "last_ok": "2026-12-07T07:30:54.363421+00:00"
+   "last_ok": "2026-12-07T08:01:06.020197+00:00"
   },
   "baustellen": {
-   "last_ok": "2026-12-07T07:30:54.363421+00:00"
+   "last_ok": "2026-12-07T08:01:06.020197+00:00"
   }
  }
 }
