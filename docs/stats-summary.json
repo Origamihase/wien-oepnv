@@ -2,7 +2,7 @@
   "archive_years": [],
   "ausfaelle": {
     "by_direction": {
-      "Meidling": 1115,
+      "Meidling": 1116,
       "Praterstern": 911
     },
     "by_hour": {
@@ -29,10 +29,10 @@
       "20": 108,
       "21": 110,
       "22": 98,
-      "23": 87
+      "23": 88
     },
     "by_line": {
-      "CJX9": 453,
+      "CJX9": 454,
       "R3": 22,
       "R4": 1,
       "REX1": 156,
@@ -49,18 +49,18 @@
       "Do": 342,
       "Fr": 406,
       "Mi": 327,
-      "Mo": 303,
+      "Mo": 304,
       "Sa": 163,
       "So": 177
     },
-    "total": 2026
+    "total": 2027
   },
-  "generated_at": "2026-12-07T23:30:34+01:00",
+  "generated_at": "2026-12-08T00:00:57+01:00",
   "schema_version": 1,
   "stammstrecke": {
     "avg_delay_minutes": 0.85,
     "by_direction": {
-      "Meidling": 8479,
+      "Meidling": 8480,
       "Praterstern": 3830
     },
     "by_hour_avg": {
@@ -102,19 +102,19 @@
       "corridor_silence_hours": 8.0,
       "directions": {
         "Meidling": {
-          "last_seen": "2026-12-07T23:17:00+01:00",
+          "last_seen": "2026-12-07T23:47:00+01:00",
           "peer_rows_since": 0,
           "rows_in_window": 1229
         },
         "Praterstern": {
           "last_seen": "2026-08-14T13:57:00+02:00",
-          "peer_rows_since": 4629,
+          "peer_rows_since": 4630,
           "rows_in_window": 0
         }
       },
       "peer_rows_required": 6,
       "poll": {
-        "last_success": "2026-12-07T23:30:30+01:00",
+        "last_success": "2026-12-08T00:00:45+01:00",
         "stale_hours": 3.0
       },
       "silence_hours": 1.0,
@@ -128,11 +128,11 @@
     "max_delay_minutes": 203.0,
     "threshold_exceedances": 160,
     "threshold_minutes": 9.0,
-    "total_observations": 12309
+    "total_observations": 12310
   },
   "stoerungen": {
     "by_hour": {
-      "00": 278,
+      "00": 281,
       "01": 134,
       "02": 42,
       "03": 31,
@@ -160,11 +160,11 @@
     "by_provider": {
       "Stadt Wien – Baustellen": 180,
       "VOR/VAO": 13,
-      "Wiener Linien": 6127,
+      "Wiener Linien": 6130,
       "ÖBB": 355
     },
     "by_weekday": {
-      "Di": 972,
+      "Di": 975,
       "Do": 1130,
       "Fr": 1113,
       "Mi": 963,
@@ -172,7 +172,7 @@
       "Sa": 856,
       "So": 729
     },
-    "total": 6675
+    "total": 6678
   },
   "year": 2026
 }

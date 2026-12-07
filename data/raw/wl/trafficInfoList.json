@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20260925-0011, I20260909-0007"
+    "trafficInfoNameList": "I20261207-0045, I20261207-0044, I20261207-0043, I20260925-0011, I20260909-0007"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R293-474, R318-437, R2378-626, R2343-125, R2343-626, R2359-125, R2370-125, R2371-125, R2372-125, R2373-125, R2373-127, R2373-126, R2379-626, R2345-127, R2380-626, R2558-125, R3886-480, R1974-466, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R293-474, R318-437, R2380-626, R2379-626, R2373-126, R2373-127, R2373-125, R2558-125, R2378-626, R2343-125, R2343-626, R2359-125, R2370-125, R2372-125, R2371-125, R2345-127, R3886-480, R1974-466, R1543-152, R1542-152, R1541-152, R1540-152, R1539-152, R1538-152, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -134,6 +134,285 @@
     "title": "26E: Gleisbauarbeiten"
    },
    {
+    "alertCause": "miscellaneous",
+    "alertCauseId": 137,
+    "attributes": {
+     "relatedLineTypes": {
+      "U6": "ptMetro"
+     }
+    },
+    "description": "Linie U6: Unregelmäßige Intervalle in Richtung Floridsdorf. Grund: Betriebsstörung.",
+    "descriptionHTML": "<p><strong>Linie U6:</strong><br>Unregelmäßige Intervalle in Richtung Floridsdorf.<br> <br><br>Grund: Betriebsstörung.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p><strong>Linie U6:</strong><br>Unregelmäßige Intervalle in Richtung Floridsdorf.<br> <br><br>Grund: Betriebsstörung.</p>",
+       "descriptionPlain": "Linie U6: Unregelmäßige Intervalle in Richtung Floridsdorf. Grund: Betriebsstörung.",
+       "title": "U6: Verspätungen"
+      }
+     }
+    ],
+    "name": "I20261207-0043",
+    "owner": "WL",
+    "parentName": "I20261207-0043",
+    "priority": "1",
+    "reasonId": 14,
+    "reasonName": "Betriebsstörung",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "U6"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 306,
+      "lineName": "U6",
+      "vehicleType": "ptMetro"
+     }
+    ],
+    "relatedStops": [
+     4626
+    ],
+    "status": "resolved",
+    "time": {
+     "created": "2026-12-07T23:34:00.000+0100",
+     "end": "2026-12-07T23:59:00.000+0100",
+     "lastUpdate": "2026-12-07T23:59:00.000+0100",
+     "resume": "2026-12-07T23:33:00.000+0100",
+     "start": "2026-12-07T23:33:00.000+0100"
+    },
+    "title": "U6: Verspätungen"
+   },
+   {
+    "alertCause": "emergency medical services",
+    "alertCauseId": 14,
+    "attributes": {
+     "relatedLineTypes": {
+      "52": "ptTram"
+     }
+    },
+    "description": "Linie 52: Fahrtbehinderung in Richtung Baumgarten. Voraussichtliche Dauer: 00:20 UIhr. Grund: Rettungseinsatz im Bereich Linzer Straße 64.",
+    "descriptionHTML": "<p><strong>Linie 52:</strong><br>Fahrtbehinderung in Richtung Baumgarten.<br></p><p>Voraussichtliche Dauer: 00:20 UIhr.</p><p>Grund: Rettungseinsatz im Bereich Linzer Straße 64.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p><strong>Linie 52:</strong><br>Fahrtbehinderung in Richtung Baumgarten.<br></p><p>Voraussichtliche Dauer: 00:20 UIhr.</p><p>Grund: Rettungseinsatz im Bereich Linzer Straße 64.</p>",
+       "descriptionPlain": "Linie 52: Fahrtbehinderung in Richtung Baumgarten. Voraussichtliche Dauer: 00:20 UIhr. Grund: Rettungseinsatz im Bereich Linzer Straße 64.",
+       "title": "52: Rettungseinsatz"
+      }
+     }
+    ],
+    "location": "Linzer Straße 64",
+    "name": "I20261207-0044",
+    "owner": "WL",
+    "parentName": "I20261207-0044",
+    "priority": "1",
+    "reasonId": 9,
+    "reasonName": "Rettungseinsatz",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "52"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 152,
+      "lineName": "52",
+      "vehicleType": "ptTram"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-07T23:54:00.000+0100",
+     "lastUpdate": "2026-12-07T23:54:00.000+0100",
+     "start": "2026-12-07T23:53:00.000+0100"
+    },
+    "title": "52: Rettungseinsatz"
+   },
+   {
+    "alertCause": "emergency medical services",
+    "alertCauseId": 14,
+    "attributes": {
+     "relatedLineTypes": {
+      "5": "ptTram"
+     }
+    },
+    "description": "Linie 5: Fahrtbehinderung in Richtung Westbahnhof S U. Voraussichtliche Dauer: 00:20 Uhr. Grund: Rettungseinsatz im Haltestellenbereich Florianigasse.",
+    "descriptionHTML": "<p><strong>Linie 5:</strong><br>Fahrtbehinderung in Richtung Westbahnhof S U.<br></p><p>Voraussichtliche Dauer: 00:20 Uhr.</p><p>Grund: Rettungseinsatz im Haltestellenbereich Florianigasse.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p><strong>Linie 5:</strong><br>Fahrtbehinderung in Richtung Westbahnhof S U.<br></p><p>Voraussichtliche Dauer: 00:20 Uhr.</p><p>Grund: Rettungseinsatz im Haltestellenbereich Florianigasse.</p>",
+       "descriptionPlain": "Linie 5: Fahrtbehinderung in Richtung Westbahnhof S U. Voraussichtliche Dauer: 00:20 Uhr. Grund: Rettungseinsatz im Haltestellenbereich Florianigasse.",
+       "title": "5: Rettungseinsatz"
+      }
+     }
+    ],
+    "name": "I20261207-0045",
+    "owner": "WL",
+    "parentName": "I20261207-0045",
+    "priority": "1",
+    "reasonId": 9,
+    "reasonName": "Rettungseinsatz",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "5"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 105,
+      "lineName": "5",
+      "vehicleType": "ptTram"
+     }
+    ],
+    "relatedStops": [
+     358
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-07T23:58:00.000+0100",
+     "lastUpdate": "2026-12-07T23:58:00.000+0100",
+     "start": "2026-12-07T23:57:00.000+0100"
+    },
+    "title": "5: Rettungseinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
+    "name": "R1538-152",
+    "owner": "WL",
+    "parentName": "R1538-152",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "52"
+    ],
+    "relatedStops": [
+     1538
+    ],
+    "time": {
+     "end": "2026-12-08T00:55:00.000+0100",
+     "start": "2026-12-07T23:55:39.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
+    "name": "R1539-152",
+    "owner": "WL",
+    "parentName": "R1539-152",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "52"
+    ],
+    "relatedStops": [
+     1539
+    ],
+    "time": {
+     "end": "2026-12-08T00:55:00.000+0100",
+     "start": "2026-12-07T23:55:39.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
+    "name": "R1540-152",
+    "owner": "WL",
+    "parentName": "R1540-152",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "52"
+    ],
+    "relatedStops": [
+     1540
+    ],
+    "time": {
+     "end": "2026-12-08T00:55:00.000+0100",
+     "start": "2026-12-07T23:55:39.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
+    "name": "R1541-152",
+    "owner": "WL",
+    "parentName": "R1541-152",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "52"
+    ],
+    "relatedStops": [
+     1541
+    ],
+    "time": {
+     "end": "2026-12-08T00:55:00.000+0100",
+     "start": "2026-12-07T23:55:39.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
+    "name": "R1542-152",
+    "owner": "WL",
+    "parentName": "R1542-152",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "52"
+    ],
+    "relatedStops": [
+     1542
+    ],
+    "time": {
+     "end": "2026-12-08T00:55:00.000+0100",
+     "start": "2026-12-07T23:55:39.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
+    "name": "R1543-152",
+    "owner": "WL",
+    "parentName": "R1543-152",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "52"
+    ],
+    "relatedStops": [
+     1543
+    ],
+    "time": {
+     "end": "2026-12-08T00:55:00.000+0100",
+     "start": "2026-12-07T23:55:39.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+   },
+   {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
     "description": "Bauarbeiten\nBusse halten Salvatorianerplatz",
@@ -174,7 +453,7 @@
      2343
     ],
     "time": {
-     "end": "2026-12-07T23:59:59.000+0100",
+     "end": "2026-12-08T23:59:59.000+0100",
      "start": "2026-12-03T00:00:22.000+0100"
     },
     "title": "Linien 25 und 26\nBetrieb ab Josef-Baumann-Gasse"
@@ -197,7 +476,7 @@
      2343
     ],
     "time": {
-     "end": "2026-12-07T23:59:59.000+0100",
+     "end": "2026-12-08T23:59:59.000+0100",
      "start": "2026-12-03T00:00:22.000+0100"
     },
     "title": "Ersatzbus\nhält Karl-Waldbrunner-Platz vor Schloßhofer Straße"
@@ -220,7 +499,7 @@
      2345
     ],
     "time": {
-     "end": "2026-12-07T23:59:59.000+0100",
+     "end": "2026-12-08T23:59:59.000+0100",
      "start": "2026-12-03T00:00:22.000+0100"
     },
     "title": "Züge halten bei\nLinie 31"
@@ -243,7 +522,7 @@
      2359
     ],
     "time": {
-     "end": "2026-12-07T23:59:59.000+0100",
+     "end": "2026-12-08T23:59:59.000+0100",
      "start": "2026-12-03T00:00:22.000+0100"
     },
     "title": "Ersatzbus 26E\nhält Karl-Waldbrunner-Platz vor Schloßhofer Straße"
@@ -266,7 +545,7 @@
      2370
     ],
     "time": {
-     "end": "2026-12-07T23:59:59.000+0100",
+     "end": "2026-12-08T23:59:59.000+0100",
      "start": "2026-12-03T00:00:22.000+0100"
     },
     "title": "Linien 25 und 26\nBetrieb ab Josef-Baumann-Gasse"
@@ -289,7 +568,7 @@
      2371
     ],
     "time": {
-     "end": "2026-12-07T23:59:59.000+0100",
+     "end": "2026-12-08T23:59:59.000+0100",
      "start": "2026-12-03T00:00:22.000+0100"
     },
     "title": "Linien 25 und 26\nBetrieb ab Josef-Baumann-Gasse"
@@ -312,7 +591,7 @@
      2372
     ],
     "time": {
-     "end": "2026-12-07T23:59:59.000+0100",
+     "end": "2026-12-08T23:59:59.000+0100",
      "start": "2026-12-03T00:00:22.000+0100"
     },
     "title": "Linien 25 und 26\nBetrieb ab Josef-Baumann-Gasse"
@@ -335,7 +614,7 @@
      2373
     ],
     "time": {
-     "end": "2026-12-07T23:59:59.000+0100",
+     "end": "2026-12-08T23:59:59.000+0100",
      "start": "2026-12-03T00:00:22.000+0100"
     },
     "title": "Züge halten\nDonaufelder Straße 175-177"
@@ -358,7 +637,7 @@
      2373
     ],
     "time": {
-     "end": "2026-12-07T23:59:59.000+0100",
+     "end": "2026-12-08T23:59:59.000+0100",
      "start": "2026-12-03T00:00:22.000+0100"
     },
     "title": "Züge halten in\nTokiostraße"
@@ -381,7 +660,7 @@
      2373
     ],
     "time": {
-     "end": "2026-12-07T23:59:59.000+0100",
+     "end": "2026-12-08T23:59:59.000+0100",
      "start": "2026-12-03T00:00:22.000+0100"
     },
     "title": "Linie 25 in\nTokiostraße benützen"
@@ -404,7 +683,7 @@
      2378
     ],
     "time": {
-     "end": "2026-12-07T23:59:59.000+0100",
+     "end": "2026-12-08T23:59:59.000+0100",
      "start": "2026-12-03T00:00:22.000+0100"
     },
     "title": "Busse halten\nSatzingerweg 41"
@@ -427,7 +706,7 @@
      2379
     ],
     "time": {
-     "end": "2026-12-07T23:59:59.000+0100",
+     "end": "2026-12-08T23:59:59.000+0100",
      "start": "2026-12-03T00:00:22.000+0100"
     },
     "title": "Busse halten\nBessemerstraße 1-3"
@@ -450,7 +729,7 @@
      2380
     ],
     "time": {
-     "end": "2026-12-07T23:59:59.000+0100",
+     "end": "2026-12-08T23:59:59.000+0100",
      "start": "2026-12-03T00:00:22.000+0100"
     },
     "title": "Busse halten\nHoßplatz 11"
@@ -473,7 +752,7 @@
      2558
     ],
     "time": {
-     "end": "2026-12-07T23:59:59.000+0100",
+     "end": "2026-12-08T23:59:59.000+0100",
      "start": "2026-12-03T00:00:22.000+0100"
     },
     "title": "Gleisbauarbeiten\nLinie 26E hält Donaufelder Straße 148"
@@ -496,7 +775,7 @@
      293
     ],
     "time": {
-     "end": "2026-12-07T23:59:59.000+0100",
+     "end": "2026-12-08T23:59:59.000+0100",
      "start": "2026-12-03T00:00:21.000+0100"
     },
     "title": "Bauarbeiten\nEinstieg Leberstraße vor S-Bahn-Gebäude"
@@ -519,7 +798,7 @@
      318
     ],
     "time": {
-     "end": "2026-12-07T23:59:59.000+0100",
+     "end": "2026-12-08T23:59:59.000+0100",
      "start": "2026-12-03T00:00:21.000+0100"
     },
     "title": "Bauarbeiten\nBusse halten Pasettistraße vor Hellwagstraße (bei Linie 5A)"
@@ -542,7 +821,7 @@
      3886
     ],
     "time": {
-     "end": "2026-12-07T23:59:59.000+0100",
+     "end": "2026-12-08T23:59:59.000+0100",
      "start": "2026-12-03T00:00:25.000+0100"
     },
     "title": "Bauarbeiten\nBetrieb ab Vivariumstraße 2"

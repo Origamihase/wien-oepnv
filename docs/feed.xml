@@ -8,22 +8,33 @@
     <atom:link rel="self" type="application/rss+xml" href="https://origamihase.github.io/wien-oepnv/feed.xml" />
     <language>de</language>
     <copyright>Inoffizielles Projekt ohne Verbindung zu Wiener Linien, ÖBB, Stadt Wien und VOR/VAO; maßgeblich sind die verlinkten Originalmeldungen. Code: MIT-Lizenz. Die Meldungstexte bleiben bei ihren Quellen und sind für den Feed gekürzt und bearbeitet: Wiener Linien und Stadt Wien – data.wien.gv.at (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/), ÖBB (© ÖBB, keine offene Lizenz). GeoRSS-Koordinaten: Datenquelle: ÖBB-Infrastruktur AG (https://infrastruktur.oebb.at/de/; GeoNetz, CC BY 3.0 AT, https://creativecommons.org/licenses/by/3.0/at/deed.de), Wiener Linien (OGD-Haltestellen) und Stadt Wien – data.wien.gv.at (CC BY 4.0). Stammstrecken-Daten: Grundlage ist der VAO-„Start“-Zugang der Verkehrsauskunft Österreich VAO GmbH. Details: https://github.com/Origamihase/wien-oepnv/blob/main/NOTICE.md</copyright>
-    <lastBuildDate>Mon, 07 Dec 2026 23:30:32 +0100</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 00:00:47 +0100</lastBuildDate>
     <ttl>15</ttl>
     <item>
-      <title><![CDATA[Wien Hauptbahnhof ↔ Gramatneusiedl]]></title>
-      <link>https://fahrplan.oebb.at/bin/help.exe/dn?L=vs_scotty&amp;tpl=showmap_external&amp;</link>
-      <guid isPermaLink="false">https://fahrplan.oebb.at/bin/query.exe/dn?ujm=1&amp;mapType=TRACKINFO&amp;910806</guid>
-      <pubDate>Wed, 30 Sep 2026 07:08:25 +0200</pubDate>
-      <source url="https://fahrplan.oebb.at/bin/help.exe/dn?L=vs_scotty&amp;tpl=showmap_external&amp;">ÖBB</source>
+      <title><![CDATA[5: Rettungseinsatz]]></title>
+      <link>https://www.wienerlinien.at/betriebsinfo</link>
+      <guid isPermaLink="false">3c0f04fc72c473debc1c3aced181d4782b1f08226a834b9859b95c38c56635f5</guid>
+      <pubDate>Mon, 07 Dec 2026 23:57:00 +0100</pubDate>
+      <source url="https://www.wienerlinien.at/betriebsinfo">Wiener Linien</source>
       <enclosure url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" length="281823" type="image/jpeg" />
       <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
-      <ext:first_seen>Thu, 10 Sep 2026 12:30:48 +0200</ext:first_seen>
-      <ext:starts_at>Sat, 05 Dec 2026 00:00:00 +0100</ext:starts_at>
-      <ext:ends_at>Mon, 07 Dec 2026 23:59:59 +0100</ext:ends_at>
-      <georss:line>48.185201 16.376296 48.034917 16.491315</georss:line>
-      <description>Wegen Bauarbeiten können zwischen Wien Hbf und Gramatneusiedl Bahnhof von 05.12.2026 bis 07.12.2026 (jeweils von 23:15 Uhr bis 04:40 Uhr) keine Nahverkehrszüge fahren. [Heute]</description>
-      <content:encoded><![CDATA[Wegen Bauarbeiten können zwischen Wien Hbf und Gramatneusiedl Bahnhof von 05.12.2026 bis 07.12.2026 (jeweils von 23:15 Uhr bis 04:40 Uhr) keine Nahverkehrszüge fahren.<br/>[Heute]]]></content:encoded>
+      <ext:first_seen>Mon, 07 Dec 2026 23:57:00 +0100</ext:first_seen>
+      <ext:starts_at>Mon, 07 Dec 2026 23:57:00 +0100</ext:starts_at>
+      <description>Fahrtbehinderung in Richtung Westbahnhof. Voraussichtlich bis 00:20 Uhr. Grund: Rettungseinsatz im Haltestellenbereich Florianigasse. [Seit 07.12.]</description>
+      <content:encoded><![CDATA[Fahrtbehinderung in Richtung Westbahnhof. Voraussichtlich bis 00:20 Uhr. Grund: Rettungseinsatz im Haltestellenbereich Florianigasse.<br/>[Seit 07.12.]]]></content:encoded>
+    </item>
+    <item>
+      <title><![CDATA[52: Rettungseinsatz]]></title>
+      <link>https://www.wienerlinien.at/betriebsinfo</link>
+      <guid isPermaLink="false">135dc138ba98273ad144d64ca134b6893a89c99daba5bd7077ef978a587e1c53</guid>
+      <pubDate>Mon, 07 Dec 2026 23:53:00 +0100</pubDate>
+      <source url="https://www.wienerlinien.at/betriebsinfo">Wiener Linien</source>
+      <enclosure url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" length="281823" type="image/jpeg" />
+      <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
+      <ext:first_seen>Mon, 07 Dec 2026 23:53:00 +0100</ext:first_seen>
+      <ext:starts_at>Mon, 07 Dec 2026 23:55:39 +0100</ext:starts_at>
+      <description>Fahrtbehinderung in Richtung Baumgarten. Voraussichtlich bis 00:20 UIhr. [Seit 07.12.]</description>
+      <content:encoded><![CDATA[Fahrtbehinderung in Richtung Baumgarten. Voraussichtlich bis 00:20 UIhr.<br/>[Seit 07.12.]]]></content:encoded>
     </item>
     <item>
       <title><![CDATA[93A/96A/N91R: Haltestellenverlegung]]></title>
@@ -51,6 +62,19 @@
       <ext:starts_at>Sat, 05 Dec 2026 00:00:00 +0100</ext:starts_at>
       <description>Die Linienführung der Linie N67 wird im Bereich Jochen-Rindt-Straße angepasst. [Seit 05.12.]</description>
       <content:encoded><![CDATA[Die Linienführung der Linie N67 wird im Bereich Jochen-Rindt-Straße angepasst.<br/>[Seit 05.12.]]]></content:encoded>
+    </item>
+    <item>
+      <title><![CDATA[60A/66A/58B/N66: Haltestellenverlegung]]></title>
+      <link>https://www.wienerlinien.at/betriebsinfo</link>
+      <guid isPermaLink="false">3e85d7bd343b247e1f5128d149e9fbfa2b19f97cbec5afc4f413f66ca28245be</guid>
+      <pubDate>Thu, 03 Dec 2026 12:00:00 +0100</pubDate>
+      <source url="https://www.wienerlinien.at/betriebsinfo">Wiener Linien</source>
+      <enclosure url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" length="281823" type="image/jpeg" />
+      <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
+      <ext:first_seen>Thu, 03 Dec 2026 12:00:00 +0100</ext:first_seen>
+      <ext:starts_at>Wed, 09 Dec 2026 00:00:00 +0100</ext:starts_at>
+      <description>Endresstraße 32-34 → Endresstraße vor Schemberggasse. Haltestellenverlegung der Linien 60A, 66A und N66 in Richtung Liesing, sowie 58B in Richtung Hietzing. … [Ab Mi 09.12.]</description>
+      <content:encoded><![CDATA[Endresstraße 32-34 → Endresstraße vor Schemberggasse. Haltestellenverlegung der Linien 60A, 66A und N66 in Richtung Liesing, sowie 58B in Richtung Hietzing. …<br/>[Ab Mi 09.12.]]]></content:encoded>
     </item>
     <item>
       <title><![CDATA[1A/2A/3A/13A: Weihnachtseinkaufstage 2026]]></title>
@@ -122,34 +146,6 @@
       <georss:point>48.194051 16.397614</georss:point>
       <description>Landstraßer Hauptstraße 140 -144 → Landstraßer Hauptstraße gegenüber 146. Haltestellenverlegung der Linie 74A in Richtung St. Marx. Grund: Straßenbau. [Seit 16.11.]</description>
       <content:encoded><![CDATA[Landstraßer Hauptstraße 140 -144 → Landstraßer Hauptstraße gegenüber 146. Haltestellenverlegung der Linie 74A in Richtung St. Marx. Grund: Straßenbau.<br/>[Seit 16.11.]]]></content:encoded>
-    </item>
-    <item>
-      <title><![CDATA[98A: Arztgasse]]></title>
-      <link>https://www.wienerlinien.at/betriebsinfo</link>
-      <guid isPermaLink="false">0f48935e95b229ada01317d43dcef5fe0ca4a5664a8658d1c728212fe235fb80</guid>
-      <pubDate>Wed, 11 Nov 2026 10:22:00 +0100</pubDate>
-      <source url="https://www.wienerlinien.at/betriebsinfo">Wiener Linien</source>
-      <enclosure url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" length="281823" type="image/jpeg" />
-      <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
-      <ext:first_seen>Wed, 11 Nov 2026 10:22:00 +0100</ext:first_seen>
-      <ext:starts_at>Mon, 16 Nov 2026 00:00:00 +0100</ext:starts_at>
-      <georss:point>48.208780 16.510505</georss:point>
-      <description>Lannesstraße vor Arztgasse → Arztgasse 107 - 109. Haltestellenverlegung der Linie 98A in Richtung Aspernstraße. Grund: Umbau der Haltestelle. [Seit 16.11.]</description>
-      <content:encoded><![CDATA[Lannesstraße vor Arztgasse → Arztgasse 107 - 109. Haltestellenverlegung der Linie 98A in Richtung Aspernstraße. Grund: Umbau der Haltestelle.<br/>[Seit 16.11.]]]></content:encoded>
-    </item>
-    <item>
-      <title><![CDATA[74A: Viehmarktgasse]]></title>
-      <link>https://www.wienerlinien.at/betriebsinfo</link>
-      <guid isPermaLink="false">209cb31a62c904eb68902d303a11723d91ea5136757eeb08ef5b96f69caa1c73</guid>
-      <pubDate>Thu, 05 Nov 2026 15:47:00 +0100</pubDate>
-      <source url="https://www.wienerlinien.at/betriebsinfo">Wiener Linien</source>
-      <enclosure url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" length="281823" type="image/jpeg" />
-      <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
-      <ext:first_seen>Thu, 05 Nov 2026 15:47:00 +0100</ext:first_seen>
-      <ext:starts_at>Mon, 16 Nov 2026 00:00:00 +0100</ext:starts_at>
-      <georss:point>48.190488 16.401090</georss:point>
-      <description>Landstraßer Hauptstraße 148 vor Schlachthausgasse → Landstraßer Hauptstraße gegenüber 173-175. Haltestellenverlegung der Linie 74A in Richtung St. Marx. Grund: Straßenbau. [Seit 16.11.]</description>
-      <content:encoded><![CDATA[Landstraßer Hauptstraße 148 vor Schlachthausgasse → Landstraßer Hauptstraße gegenüber 173-175. Haltestellenverlegung der Linie 74A in Richtung St. Marx. Grund: Straßenbau.<br/>[Seit 16.11.]]]></content:encoded>
     </item>
   </channel>
 </rss>
