@@ -55,12 +55,12 @@
     },
     "total": 2026
   },
-  "generated_at": "2026-12-07T11:00:47+01:00",
+  "generated_at": "2026-12-07T11:30:48+01:00",
   "schema_version": 1,
   "stammstrecke": {
     "avg_delay_minutes": 0.86,
     "by_direction": {
-      "Meidling": 8457,
+      "Meidling": 8458,
       "Praterstern": 3830
     },
     "by_hour_avg": {
@@ -102,13 +102,13 @@
       "corridor_silence_hours": 8.0,
       "directions": {
         "Meidling": {
-          "last_seen": "2026-12-07T10:55:00+01:00",
+          "last_seen": "2026-12-07T11:17:00+01:00",
           "peer_rows_since": 0,
           "rows_in_window": 1231
         },
         "Praterstern": {
           "last_seen": "2026-08-14T13:57:00+02:00",
-          "peer_rows_since": 4607,
+          "peer_rows_since": 4608,
           "rows_in_window": 0
         }
       },
@@ -121,14 +121,14 @@
       "window_days": 30
     },
     "live": {
-      "avg_delay_minutes": 1.0,
+      "avg_delay_minutes": 0.0,
       "observations": 2,
       "window_minutes": 60
     },
     "max_delay_minutes": 203.0,
     "threshold_exceedances": 160,
     "threshold_minutes": 9.0,
-    "total_observations": 12287
+    "total_observations": 12288
   },
   "stoerungen": {
     "by_hour": {
@@ -143,7 +143,7 @@
       "08": 348,
       "09": 336,
       "10": 338,
-      "11": 362,
+      "11": 364,
       "12": 387,
       "13": 423,
       "14": 425,
@@ -160,7 +160,7 @@
     "by_provider": {
       "Stadt Wien – Baustellen": 180,
       "VOR/VAO": 13,
-      "Wiener Linien": 6098,
+      "Wiener Linien": 6100,
       "ÖBB": 355
     },
     "by_weekday": {
@@ -168,11 +168,11 @@
       "Do": 1130,
       "Fr": 1113,
       "Mi": 963,
-      "Mo": 883,
+      "Mo": 885,
       "Sa": 856,
       "So": 729
     },
-    "total": 6646
+    "total": 6648
   },
   "year": 2026
 }
