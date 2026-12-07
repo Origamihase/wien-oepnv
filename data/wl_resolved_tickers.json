@@ -1,12 +1,23 @@
 {
  "version": 1,
  "description": "Display-board tickers (stoerungkurz) of Wiener-Linien incidents WL marked resolved. src/providers/wl_resolved.py drops them while WL still sends them; key = name|start|title. owners: name|start of each ticker -> the incident its start dates, the ticker's title then and, for a ticker rewritten for a newer incident, that incident's begin (rewritten_starts).",
- "tickers": [],
- "owners": {
-  "R116-136|2026-12-07T17:00:19.000+0100": {
-   "incident": "I20261207-0029",
-   "title": "Fahrtbehinderung\nVerkehrsunfall"
+ "tickers": [
+  {
+   "key": "R1367-102|2026-12-07T17:51:26.000+0100|Fahrtbehinderung\nFalschparker",
+   "name": "R1367-102",
+   "title": "Fahrtbehinderung\nFalschparker",
+   "end": "2026-12-07T18:50:00.000+0100",
+   "incident": "I20261207-0035"
   },
+  {
+   "key": "R1368-102|2026-12-07T17:51:26.000+0100|Fahrtbehinderung\nFalschparker",
+   "name": "R1368-102",
+   "title": "Fahrtbehinderung\nFalschparker",
+   "end": "2026-12-07T18:50:00.000+0100",
+   "incident": "I20261207-0035"
+  }
+ ],
+ "owners": {
   "R13-102|2026-12-07T17:02:20.000+0100": {
    "incident": "I20261207-0029",
    "title": "Fahrtbehinderung\nVerkehrsunfall"
@@ -15,15 +26,19 @@
    "incident": "I20261207-0029",
    "title": "Fahrtbehinderung\nVerkehrsunfall"
   },
+  "R1367-102|2026-12-07T17:51:26.000+0100": {
+   "incident": "I20261207-0035",
+   "title": "Fahrtbehinderung\nFalschparker"
+  },
+  "R1368-102|2026-12-07T17:51:26.000+0100": {
+   "incident": "I20261207-0035",
+   "title": "Fahrtbehinderung\nFalschparker"
+  },
   "R14-101|2026-12-07T17:01:20.000+0100": {
    "incident": "I20261207-0029",
    "title": "Fahrtbehinderung\nVerkehrsunfall"
   },
   "R14-102|2026-12-07T17:02:20.000+0100": {
-   "incident": "I20261207-0029",
-   "title": "Fahrtbehinderung\nVerkehrsunfall"
-  },
-  "R14-136|2026-12-07T17:00:19.000+0100": {
    "incident": "I20261207-0029",
    "title": "Fahrtbehinderung\nVerkehrsunfall"
   },
@@ -39,10 +54,6 @@
    "incident": "I20261207-0029",
    "title": "Fahrtbehinderung\nVerkehrsunfall"
   },
-  "R15-136|2026-12-07T17:00:19.000+0100": {
-   "incident": "I20261207-0029",
-   "title": "Fahrtbehinderung\nVerkehrsunfall"
-  },
   "R15-171|2026-12-07T17:02:50.000+0100": {
    "incident": "I20261207-0029",
    "title": "Fahrtbehinderung\nVerkehrsunfall"
@@ -51,19 +62,11 @@
    "incident": "I20261207-0029",
    "title": "Fahrtbehinderung\nVerkehrsunfall"
   },
-  "R18-136|2026-12-07T17:00:19.000+0100": {
-   "incident": "I20261207-0029",
-   "title": "Fahrtbehinderung\nVerkehrsunfall"
-  },
   "R18-171|2026-12-07T17:02:50.000+0100": {
    "incident": "I20261207-0029",
    "title": "Fahrtbehinderung\nVerkehrsunfall"
   },
   "R19-101|2026-12-07T17:01:20.000+0100": {
-   "incident": "I20261207-0029",
-   "title": "Fahrtbehinderung\nVerkehrsunfall"
-  },
-  "R19-136|2026-12-07T17:00:19.000+0100": {
    "incident": "I20261207-0029",
    "title": "Fahrtbehinderung\nVerkehrsunfall"
   },
