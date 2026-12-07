@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261207-0030-F01, I20261207-0034-F01, I20260909-0007, I20261207-0032-F01, I20261207-0033, I20261207-0035-F01, I20261207-0023, I20260925-0011"
+    "trafficInfoNameList": "I20261207-0030-F01, I20261207-0034-F01, I20260909-0007, I20261207-0032-F01, I20261207-0033, I20261207-0035-F01, I20261207-0036, I20261207-0023, I20260925-0011"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R293-474, R318-437, R2380-626, R2379-626, R2373-126, R2558-125, R2378-626, R2343-125, R2343-626, R2359-125, R2370-125, R2371-125, R2372-125, R2373-127, R2373-125, R2345-127, R3886-480, R1974-466, R47-0, R17-0, R1368-102, R1367-102, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R293-474, R318-437, R2380-626, R2558-125, R2378-626, R2343-125, R2343-626, R2359-125, R2370-125, R2371-125, R2372-125, R2373-125, R2373-127, R2379-626, R2373-126, R2345-127, R3886-480, R1974-466, R47-0, R17-0, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -410,50 +410,49 @@
     "title": "2: Falschparker"
    },
    {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nFalschparker",
-    "name": "R1367-102",
-    "owner": "WL",
-    "parentName": "R1367-102",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "2"
-    ],
-    "relatedStops": [
-     1367
-    ],
-    "time": {
-     "end": "2026-12-07T18:50:00.000+0100",
-     "start": "2026-12-07T17:51:26.000+0100"
+    "alertCause": "emergency medical services",
+    "alertCauseId": 14,
+    "attributes": {
+     "relatedLineTypes": {
+      "U3": "ptMetro"
+     }
     },
-    "title": "Fahrtbehinderung\nFalschparker"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nFalschparker",
-    "name": "R1368-102",
+    "description": "Linie U3: Unregelmäßige Intervalle in beiden Richtungen. Grund: Rettungseinsatz.",
+    "descriptionHTML": "<p><strong>Linie U3:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Rettungseinsatz.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p><strong>Linie U3:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Rettungseinsatz.</p>",
+       "descriptionPlain": "Linie U3: Unregelmäßige Intervalle in beiden Richtungen. Grund: Rettungseinsatz.",
+       "title": "U3: Rettungseinsatz"
+      }
+     }
+    ],
+    "name": "I20261207-0036",
     "owner": "WL",
-    "parentName": "R1368-102",
+    "parentName": "I20261207-0036",
     "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
+    "reasonId": 9,
+    "reasonName": "Rettungseinsatz",
+    "refTrafficInfoCategoryId": 2,
     "relatedLines": [
-     "2"
+     "U3"
     ],
-    "relatedStops": [
-     1368
+    "relatedLinesDetails": [
+     {
+      "lineId": 303,
+      "lineName": "U3",
+      "vehicleType": "ptMetro"
+     }
     ],
+    "status": "active",
     "time": {
-     "end": "2026-12-07T18:50:00.000+0100",
-     "start": "2026-12-07T17:51:26.000+0100"
+     "created": "2026-12-07T18:39:00.000+0100",
+     "lastUpdate": "2026-12-07T18:39:00.000+0100",
+     "resume": "2026-12-07T18:38:00.000+0100",
+     "start": "2026-12-07T18:38:00.000+0100"
     },
-    "title": "Fahrtbehinderung\nFalschparker"
+    "title": "U3: Rettungseinsatz"
    },
    {
     "alertCause": "undefined alert cause",

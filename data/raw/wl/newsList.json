@@ -13,7 +13,7 @@
     "name": "aufzugsservice",
     "refPoiCategoryGroupId": -1,
     "title": "Aufzugsservice",
-    "trafficInfoNameList": "ftazW_113, ftazW_487, ftazW_1016568, ftazW_1031269, ftazW_1351713, ftazW_97, ftazW_114, ftazW_1031270, ftazW_488, ftazW_1351712, ftazW_1016902, ftazW_2, ftazW_112, ftazW_582, ftazW_1031272, ftazW_3, ftazW_1031273, ftazW_1016903, ftazW_581, ftazW_283, ftazW_485, ftazW_146, ftazW_727, ftazW_1031267, ftazW_147, ftazW_29, ftazW_1031268, ftazW_728"
+    "trafficInfoNameList": "ftazW_113, ftazW_487, ftazW_1016568, ftazW_1031269, ftazW_1351713, ftazW_97, ftazW_114, ftazW_1031270, ftazW_488, ftazW_1351712, ftazW_1016902, ftazW_2, ftazW_112, ftazW_582, ftazW_1031272, ftazW_3, ftazW_1031273, ftazW_1016903, ftazW_581, ftazW_283, ftazW_485, ftazW_146, ftazW_727, ftazW_1031267, ftazW_484, ftazW_147, ftazW_29, ftazW_1031268, ftazW_728"
    }
   ],
   "poiCategoryGroups": [
@@ -3190,6 +3190,43 @@
      "start": "2026-12-09T01:15:00.000+0100"
     },
     "title": "Alte Donau"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "attributes": {
+     "ausBis": "10.12.2026 05:15",
+     "ausVon": "10.12.2026 01:15",
+     "location": "U6 Bahnsteig Richtung Siebenhirten - Passage - Ausgang Anton Baumgartner Straße",
+     "rbls": [
+      4631
+     ],
+     "reason": "",
+     "relatedLines": [
+      "U6"
+     ],
+     "station": "Alterlaa",
+     "status": "geplante Wartung",
+     "towards": "U6 Siebenhirten"
+    },
+    "description": "U6 Bahnsteig Richtung Siebenhirten - Passage - Ausgang Anton Baumgartner Straße",
+    "elevatorId": "AE 02",
+    "name": "ftazW_484",
+    "parentName": "ftazW_484",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refPoiCategoryId": -1,
+    "relatedLines": [
+     "U6"
+    ],
+    "relatedStops": [
+     4631
+    ],
+    "time": {
+     "end": "2026-12-10T05:15:00.000+0100",
+     "start": "2026-12-10T01:15:00.000+0100"
+    },
+    "title": "Alterlaa"
    },
    {
     "alertCause": "undefined alert cause",
