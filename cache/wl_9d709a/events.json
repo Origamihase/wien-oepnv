@@ -662,6 +662,22 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
+    "title": "49: Rettungseinsatz",
+    "description": "Linie 49: Unregelmäßige Intervalle in beiden Richtungen. Grund: Rettungseinsatz.",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "cf8f02a0c1ead56a53f8dbdae00bb44eef624b39e9c526ac826dbb03b67ee34a",
+    "pubDate": "2026-12-07T07:59:00+01:00",
+    "starts_at": "2026-12-07T07:59:00+01:00",
+    "ends_at": null,
+    "_identity": "wl|störung|L=49|D=2026-12-07|TK=rettungseinsatz",
+    "_wl_ids": [
+      "I20261207-0006"
+    ],
+    "_incident_start": "2026-12-07T07:59:00+01:00"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
     "title": "66A: Busse halten Salvatorianerplatz",
     "description": "Bauarbeiten\nBusse halten Salvatorianerplatz",
     "link": "https://www.wienerlinien.at/betriebsinfo",
@@ -726,22 +742,6 @@
       "I20261207-0005"
     ],
     "_incident_start": "2026-12-07T07:24:00+01:00"
-  },
-  {
-    "source": "Wiener Linien",
-    "category": "Störung",
-    "title": "U3: Schadhaftes Fahrzeug",
-    "description": "Linie U3: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "8e76790224576dfdae9b3e9aecc059199c8985a83a797cc102d6a192509bdbc3",
-    "pubDate": "2026-12-07T06:34:00+01:00",
-    "starts_at": "2026-12-07T06:34:00+01:00",
-    "ends_at": null,
-    "_identity": "wl|störung|L=U3|D=2026-12-07|TK=u3 schadhaftes fahrzeug",
-    "_wl_ids": [
-      "I20261207-0003"
-    ],
-    "_incident_start": "2026-12-07T06:34:00+01:00"
   },
   {
     "source": "Wiener Linien",
