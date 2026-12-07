@@ -1,24 +1,20 @@
 {
  "version": 1,
  "description": "Feed-Wächter (scripts/feed_watch.py): the rules the last Update run broke, with the state the next run needs. A finding is a note; the feed is never changed. See docs/reference/feed_watch.md.",
- "updated": "2026-12-07T11:30:54.667499+00:00",
- "built": "2026-12-07T12:30:41+01:00",
+ "updated": "2026-12-07T12:00:53.353027+00:00",
+ "built": "2026-12-07T13:00:40+01:00",
  "findings": [],
  "rules": {},
  "previous_feed": {
-  "built": "2026-12-07T12:30:41+01:00",
+  "built": "2026-12-07T13:00:40+01:00",
   "items": [
    {
-    "title": "6/18: Verkehrsunfall",
+    "title": "3A: Verkehrsüberlastung",
+    "time_line": "Seit 12:50"
+   },
+   {
+    "title": "6: Verkehrsunfall",
     "time_line": "Seit 11:40"
-   },
-   {
-    "title": "12: Rettungseinsatz",
-    "time_line": "Seit 11:14"
-   },
-   {
-    "title": "37: Falschparker",
-    "time_line": "Seit 11:11"
    },
    {
     "title": "Wien Hauptbahnhof ↔ Gramatneusiedl",
@@ -47,31 +43,15 @@
    {
     "title": "5A/N31: Obere Augartenstraße",
     "time_line": "Bis Fr 11.12."
+   },
+   {
+    "title": "74A: Rabengasse",
+    "time_line": "Seit 16.11."
    }
   ]
  },
  "seit_zu_frueh": [],
  "samples": [
-  {
-   "t": "2026-11-30T11:32:15.085879+00:00",
-   "raw": {
-    "wl-stoerungen": 47,
-    "wl-hinweise": 87,
-    "oebb": 177,
-    "baustellen-linien": 44,
-    "baustellen-punkte": 10
-   },
-   "discarded": {
-    "wl": 19,
-    "oebb": 153,
-    "baustellen": 51
-   },
-   "cache": {
-    "baustellen": 1,
-    "oebb": 13,
-    "wl": 80
-   }
-  },
   {
    "t": "2026-11-30T12:01:46.645062+00:00",
    "raw": {
@@ -6871,17 +6851,37 @@
     "oebb": 7,
     "wl": 64
    }
+  },
+  {
+   "t": "2026-12-07T12:00:53.353027+00:00",
+   "raw": {
+    "wl-stoerungen": 30,
+    "wl-hinweise": 79,
+    "oebb": 117,
+    "baustellen-linien": 41,
+    "baustellen-punkte": 10
+   },
+   "discarded": {
+    "wl": 22,
+    "oebb": 104,
+    "baustellen": 47
+   },
+   "cache": {
+    "baustellen": 2,
+    "oebb": 7,
+    "wl": 61
+   }
   }
  ],
  "fetch": {
   "wl": {
-   "last_ok": "2026-12-07T11:30:54.667499+00:00"
+   "last_ok": "2026-12-07T12:00:53.353027+00:00"
   },
   "oebb": {
-   "last_ok": "2026-12-07T11:30:54.667499+00:00"
+   "last_ok": "2026-12-07T12:00:53.353027+00:00"
   },
   "baustellen": {
-   "last_ok": "2026-12-07T11:30:54.667499+00:00"
+   "last_ok": "2026-12-07T12:00:53.353027+00:00"
   }
  }
 }
