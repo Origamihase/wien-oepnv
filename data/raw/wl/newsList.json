@@ -13,7 +13,7 @@
     "name": "aufzugsservice",
     "refPoiCategoryGroupId": -1,
     "title": "Aufzugsservice",
-    "trafficInfoNameList": "ftazW_84, ftazW_45, ftazW_113, ftazW_487, ftazW_1016568, ftazW_1031269, ftazW_1351713, ftazW_97, ftazW_114, ftazW_1031270, ftazW_488, ftazW_1351712, ftazW_1016902, ftazW_2, ftazW_112, ftazW_582, ftazW_1031272, ftazW_3, ftazW_1031273, ftazW_581, ftazW_283"
+    "trafficInfoNameList": "ftazW_84, ftazW_45, ftazW_113, ftazW_487, ftazW_1016568, ftazW_1031269, ftazW_1351713, ftazW_97, ftazW_114, ftazW_1031270, ftazW_488, ftazW_1351712, ftazW_1016902, ftazW_2, ftazW_112, ftazW_582, ftazW_1031272, ftazW_3, ftazW_1031273, ftazW_581, ftazW_283, ftazW_485, ftazW_146, ftazW_727, ftazW_1031267"
    }
   ],
   "poiCategoryGroups": [
@@ -2430,7 +2430,7 @@
     "attributes": {
      "ausBis": "08.12.2026 00:45",
      "ausVon": "07.12.2026 20:45",
-     "location": "Ausgang Matzleinsdorfer Platz - Passage - Durchgang zu 6 Bahnsteig Richtung Kaiserebersdorf, 18 Bahnsteig Richtung Schlachthausgasse, 62 und Badner Bahn Bahnsteig Richtung Oper, Karlsplatz",
+     "location": "Passage - Durchgang zu 6 Bahnsteig Richtung Kaiserebersdorf, 18 Bahnsteig Richtung Schlachthausgasse, 62 und Badner Bahn Bahnsteig Richtung Oper, Karlsplatz - Ausgang Matzleinsdorfer Platz",
      "rbls": [],
      "reason": "",
      "relatedLines": [
@@ -2443,7 +2443,7 @@
      "status": "geplante Wartung",
      "towards": ""
     },
-    "description": "Ausgang Matzleinsdorfer Platz - Passage - Durchgang zu 6 Bahnsteig Richtung Kaiserebersdorf, 18 Bahnsteig Richtung Schlachthausgasse, 62 und Badner Bahn Bahnsteig Richtung Oper, Karlsplatz",
+    "description": "Passage - Durchgang zu 6 Bahnsteig Richtung Kaiserebersdorf, 18 Bahnsteig Richtung Schlachthausgasse, 62 und Badner Bahn Bahnsteig Richtung Oper, Karlsplatz - Ausgang Matzleinsdorfer Platz",
     "elevatorId": "MP 06",
     "name": "ftazW_1016568",
     "parentName": "ftazW_1016568",
@@ -2498,6 +2498,43 @@
      "start": "2026-12-08T20:45:00.000+0100"
     },
     "title": "Braunschweiggasse"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "attributes": {
+     "ausBis": "10.12.2026 00:45",
+     "ausVon": "09.12.2026 20:45",
+     "location": "U2 Bahnsteig Richtung Karlsplatz - Ausgang Donaumarina",
+     "rbls": [
+      4255
+     ],
+     "reason": "",
+     "relatedLines": [
+      "U2"
+     ],
+     "station": "Donaumarina",
+     "status": "geplante Wartung",
+     "towards": "U2 Karlsplatz"
+    },
+    "description": "U2 Bahnsteig Richtung Karlsplatz - Ausgang Donaumarina",
+    "elevatorId": "DM 05",
+    "name": "ftazW_1031267",
+    "parentName": "ftazW_1031267",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refPoiCategoryId": -1,
+    "relatedLines": [
+     "U2"
+    ],
+    "relatedStops": [
+     4255
+    ],
+    "time": {
+     "end": "2026-12-10T00:45:00.000+0100",
+     "start": "2026-12-09T20:45:00.000+0100"
+    },
+    "title": "Donaumarina"
    },
    {
     "alertCause": "undefined alert cause",
@@ -2845,6 +2882,45 @@
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
     "attributes": {
+     "ausBis": "10.12.2026 00:45",
+     "ausVon": "09.12.2026 20:45",
+     "location": "U3 Mittelbahnsteig - Ausgang Hainburger Straße",
+     "rbls": [
+      4914,
+      4903
+     ],
+     "reason": "",
+     "relatedLines": [
+      "U3"
+     ],
+     "station": "Rochusgasse",
+     "status": "geplante Wartung",
+     "towards": "U3 beide Richtungen"
+    },
+    "description": "U3 Mittelbahnsteig - Ausgang Hainburger Straße",
+    "elevatorId": "RG 01",
+    "name": "ftazW_146",
+    "parentName": "ftazW_146",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refPoiCategoryId": -1,
+    "relatedLines": [
+     "U3"
+    ],
+    "relatedStops": [
+     4914,
+     4903
+    ],
+    "time": {
+     "end": "2026-12-10T00:45:00.000+0100",
+     "start": "2026-12-09T20:45:00.000+0100"
+    },
+    "title": "Rochusgasse"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "attributes": {
      "ausBis": "09.12.2026 00:45",
      "ausVon": "08.12.2026 20:45",
      "location": "U1 Bahnsteig Richtung Leopoldau - Ausgang Arbeiterstrandbadstraße",
@@ -2997,6 +3073,43 @@
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
     "attributes": {
+     "ausBis": "10.12.2026 00:45",
+     "ausVon": "09.12.2026 20:45",
+     "location": "U6 Bahnsteig Richtung Floridsdorf - Ausgang Anton Baumgartner Straße",
+     "rbls": [
+      4638
+     ],
+     "reason": "",
+     "relatedLines": [
+      "U6"
+     ],
+     "station": "Alterlaa",
+     "status": "geplante Wartung",
+     "towards": "U6 Floridsdorf"
+    },
+    "description": "U6 Bahnsteig Richtung Floridsdorf - Ausgang Anton Baumgartner Straße",
+    "elevatorId": "AE 01",
+    "name": "ftazW_485",
+    "parentName": "ftazW_485",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refPoiCategoryId": -1,
+    "relatedLines": [
+     "U6"
+    ],
+    "relatedStops": [
+     4638
+    ],
+    "time": {
+     "end": "2026-12-10T00:45:00.000+0100",
+     "start": "2026-12-09T20:45:00.000+0100"
+    },
+    "title": "Alterlaa"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "attributes": {
      "ausBis": "08.12.2026 00:45",
      "ausVon": "07.12.2026 20:45",
      "location": "U4 Mittelbahnsteig - Zwischengeschoss - U6 Bahnsteig Richtung Floridsdorf",
@@ -3137,6 +3250,43 @@
      "start": "2026-12-08T20:45:00.000+0100"
     },
     "title": "Karlsplatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "attributes": {
+     "ausBis": "10.12.2026 00:45",
+     "ausVon": "09.12.2026 20:45",
+     "location": "U4 Bahnsteig Richtung Heiligenstadt - Ausgang Seegasse",
+     "rbls": [
+      4431
+     ],
+     "reason": "",
+     "relatedLines": [
+      "U4"
+     ],
+     "station": "Roßauer Lände",
+     "status": "geplante Wartung",
+     "towards": "U4 Heiligenstadt"
+    },
+    "description": "U4 Bahnsteig Richtung Heiligenstadt - Ausgang Seegasse",
+    "elevatorId": "RL 01",
+    "name": "ftazW_727",
+    "parentName": "ftazW_727",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refPoiCategoryId": -1,
+    "relatedLines": [
+     "U4"
+    ],
+    "relatedStops": [
+     4431
+    ],
+    "time": {
+     "end": "2026-12-10T00:45:00.000+0100",
+     "start": "2026-12-09T20:45:00.000+0100"
+    },
+    "title": "Roßauer Lände"
    },
    {
     "alertCause": "undefined alert cause",
