@@ -6,7 +6,7 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261207-0007, I20260925-0011, I20260909-0007"
+    "trafficInfoNameList": "I20261207-0008, I20260925-0011, I20261207-0007, I20260909-0007"
    },
    {
     "id": 3,
@@ -169,14 +169,60 @@
       "vehicleType": "ptBusCity"
      }
     ],
-    "status": "active",
+    "status": "resolved",
     "time": {
      "created": "2026-12-07T08:32:00.000+0100",
-     "lastUpdate": "2026-12-07T08:32:00.000+0100",
+     "end": "2026-12-07T09:28:00.000+0100",
+     "lastUpdate": "2026-12-07T09:28:00.000+0100",
      "resume": "2026-12-07T08:31:00.000+0100",
      "start": "2026-12-07T08:31:00.000+0100"
     },
     "title": "64A: Verspätungen"
+   },
+   {
+    "alertCause": "defective vehicle",
+    "alertCauseId": 53,
+    "attributes": {
+     "relatedLineTypes": {
+      "44": "ptTram"
+     }
+    },
+    "description": "Linie 44: Unregelmäßige Intervalle in Richtung Schottentor U. Grund: Schadhaftes Fahrzeug.",
+    "descriptionHTML": "<p><strong>Linie 44:</strong><br>Unregelmäßige Intervalle in Richtung Schottentor U.<br> <br><br>Grund: Schadhaftes Fahrzeug.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p><strong>Linie 44:</strong><br>Unregelmäßige Intervalle in Richtung Schottentor U.<br> <br><br>Grund: Schadhaftes Fahrzeug.</p>",
+       "descriptionPlain": "Linie 44: Unregelmäßige Intervalle in Richtung Schottentor U. Grund: Schadhaftes Fahrzeug.",
+       "title": "44: Verspätungen"
+      }
+     }
+    ],
+    "name": "I20261207-0008",
+    "owner": "WL",
+    "parentName": "I20261207-0008",
+    "priority": "1",
+    "reasonId": 20,
+    "reasonName": "Schadhaftes Fahrzeug",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "44"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 144,
+      "lineName": "44",
+      "vehicleType": "ptTram"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-07T09:08:00.000+0100",
+     "lastUpdate": "2026-12-07T09:22:00.000+0100",
+     "resume": "2026-12-07T09:07:00.000+0100",
+     "start": "2026-12-07T09:07:00.000+0100"
+    },
+    "title": "44: Verspätungen"
    },
    {
     "alertCause": "undefined alert cause",

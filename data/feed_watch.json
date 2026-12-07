@@ -1,16 +1,16 @@
 {
  "version": 1,
  "description": "Feed-Wächter (scripts/feed_watch.py): the rules the last Update run broke, with the state the next run needs. A finding is a note; the feed is never changed. See docs/reference/feed_watch.md.",
- "updated": "2026-12-07T08:01:06.020197+00:00",
- "built": "2026-12-07T09:00:53+01:00",
+ "updated": "2026-12-07T08:31:01.532441+00:00",
+ "built": "2026-12-07T09:30:44+01:00",
  "findings": [],
  "rules": {},
  "previous_feed": {
-  "built": "2026-12-07T09:00:53+01:00",
+  "built": "2026-12-07T09:30:44+01:00",
   "items": [
    {
-    "title": "64A: Verspätungen",
-    "time_line": "Seit 08:31"
+    "title": "44: Verspätungen",
+    "time_line": "Seit 09:07"
    },
    {
     "title": "Wien Hauptbahnhof ↔ Gramatneusiedl",
@@ -52,26 +52,6 @@
  },
  "seit_zu_frueh": [],
  "samples": [
-  {
-   "t": "2026-11-30T08:30:46.165375+00:00",
-   "raw": {
-    "wl-stoerungen": 38,
-    "wl-hinweise": 85,
-    "oebb": 166,
-    "baustellen-linien": 44,
-    "baustellen-punkte": 10
-   },
-   "discarded": {
-    "wl": 20,
-    "oebb": 143,
-    "baustellen": 51
-   },
-   "cache": {
-    "baustellen": 1,
-    "oebb": 12,
-    "wl": 77
-   }
-  },
   {
    "t": "2026-11-30T09:00:46.250727+00:00",
    "raw": {
@@ -6851,17 +6831,37 @@
     "oebb": 7,
     "wl": 59
    }
+  },
+  {
+   "t": "2026-12-07T08:31:01.532441+00:00",
+   "raw": {
+    "wl-stoerungen": 27,
+    "wl-hinweise": 78,
+    "oebb": 110,
+    "baustellen-linien": 41,
+    "baustellen-punkte": 10
+   },
+   "discarded": {
+    "wl": 23,
+    "oebb": 97,
+    "baustellen": 47
+   },
+   "cache": {
+    "baustellen": 2,
+    "oebb": 7,
+    "wl": 59
+   }
   }
  ],
  "fetch": {
   "wl": {
-   "last_ok": "2026-12-07T08:01:06.020197+00:00"
+   "last_ok": "2026-12-07T08:31:01.532441+00:00"
   },
   "oebb": {
-   "last_ok": "2026-12-07T08:01:06.020197+00:00"
+   "last_ok": "2026-12-07T08:31:01.532441+00:00"
   },
   "baustellen": {
-   "last_ok": "2026-12-07T08:01:06.020197+00:00"
+   "last_ok": "2026-12-07T08:31:01.532441+00:00"
   }
  }
 }
