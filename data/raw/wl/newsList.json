@@ -6,7 +6,7 @@
     "name": "aktuelles",
     "refPoiCategoryGroupId": 61,
     "title": "Aktuelles",
-    "trafficInfoNameList": "N20260209-0049, N20260209-3802, N20260209-4915, N20260211-5254, N20260210-5248, N20260223-5335, N20260224-5338, N20260325-5566, N20260513-5839, N20260610-5908, N20260610-5910, N20260610-5909, N20260623-5935, N20260625-5942, N20260702-5991, N20260813-6092, N20260808-6083, N20260808-6084, N20260817-6129, N20260820-6141, N20260821-6143, N20260825-6151, N20260831-6164, N20260831-6162, N20260831-6161, N20260908-6177, N20260918-6191, N20260923-6203, N20261006-6258, N20261007-6260, N20261009-6270, N20261023-0001, N20261104-0002, N20261104-0004, N20261105-0002, N20261111-0001, N20261111-0003, N20261111-0004, N20261111-0005, N20261111-0007, N20261012-6272, N20261118-0003, N20261118-0004, N20261119-0001, N20261120-0001, N20261123-0001, N20261124-0002, N20261130-0002, N20261130-0001, N20261203-0001"
+    "trafficInfoNameList": "N20260209-0049, N20260209-3802, N20260209-4915, N20260211-5254, N20260210-5248, N20260223-5335, N20260224-5338, N20260513-5839, N20260610-5908, N20260610-5910, N20260610-5909, N20260623-5935, N20260625-5942, N20260702-5991, N20260813-6092, N20260808-6083, N20260808-6084, N20260817-6129, N20260820-6141, N20260821-6143, N20260825-6151, N20260831-6164, N20260831-6162, N20260831-6161, N20260908-6177, N20260918-6191, N20260923-6203, N20261006-6258, N20261007-6260, N20261009-6270, N20261023-0001, N20261104-0002, N20261104-0004, N20261105-0002, N20261111-0001, N20261111-0003, N20261111-0004, N20261111-0005, N20261111-0007, N20261012-6272, N20261118-0003, N20261118-0004, N20261119-0001, N20261120-0001, N20261123-0001, N20261124-0002, N20261130-0002, N20261130-0001, N20261203-0001, N20261204-0001"
    },
    {
     "id": -1,
@@ -415,64 +415,6 @@
      "validFrom": "2026-02-24T09:39:00.000+0100"
     },
     "title": "57A: Haus des Meeres"
-   },
-   {
-    "alertCause": "unknown",
-    "alertCauseId": 0,
-    "description": "<p><span><strong><u>Haltestellenverlegung der Linien 93A&nbsp;in Richtung Kagran U, 96A&nbsp;in Richtung Erzherzog-Karl-Straße S und Rufbus N91 in Richtung Donaustadtbrücke U</u></strong></span></p><p><span><strong><u>Haltestelle:</u></strong>&nbsp;Schillwasserweg</span></p><p><span><strong><u>Von:</u></strong>&nbsp;Kanalstraße 65</span></p><p><span><strong><u>Nach:</u></strong>&nbsp;Kanalstraße 59-61</span></p><p><span><strong><u>Dauer:</u></strong> 20. April 2026, etwa 07:00 Uhr, bis 07. Dezember 2026, etwa 07:00 Uhr</span></p>",
-    "id": "N20260325-5566",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p><span><strong><u>Haltestellenverlegung der Linien 93A&nbsp;in Richtung Kagran U, 96A&nbsp;in Richtung Erzherzog-Karl-Straße S und Rufbus N91 in Richtung Donaustadtbrücke U</u></strong></span></p><p><span><strong><u>Haltestelle:</u></strong>&nbsp;Schillwasserweg</span></p><p><span><strong><u>Von:</u></strong>&nbsp;Kanalstraße 65</span></p><p><span><strong><u>Nach:</u></strong>&nbsp;Kanalstraße 59-61</span></p><p><span><strong><u>Dauer:</u></strong> 20. April 2026, etwa 07:00 Uhr, bis 07. Dezember 2026, etwa 07:00 Uhr</span></p>",
-       "descriptionPlain": "Haltestellenverlegung der Linien 93A in Richtung Kagran U, 96A in Richtung Erzherzog-Karl-Straße S und Rufbus N91 in Richtung Donaustadtbrücke U Haltestelle: Schillwasserweg Von: Kanalstraße 65 Nach: Kanalstraße 59-61 Dauer: 20. April 2026, etwa 07:00 Uhr, bis 07. Dezember 2026, etwa 07:00 Uhr",
-       "title": "93A, 96A, Rufbus N91: Haltestellenverlegung"
-      }
-     }
-    ],
-    "location": {
-     "properties": {
-      "attributes": {},
-      "coordName": "WGS84",
-      "type": "news"
-     },
-     "type": "Feature"
-    },
-    "name": "N20260325-5566",
-    "reasonId": 223,
-    "reasonName": "Haltestellenverlegung",
-    "refPoiCategoryId": 13296,
-    "relatedLines": [
-     "93A",
-     "96A",
-     "N91R"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 493,
-      "lineName": "93A",
-      "vehicleType": "ptBusCity"
-     },
-     {
-      "lineId": 496,
-      "lineName": "96A",
-      "vehicleType": "ptBusCity"
-     },
-     {
-      "lineId": 891,
-      "lineName": "N91R",
-      "vehicleType": ""
-     }
-    ],
-    "relatedStops": [
-     8602
-    ],
-    "time": {
-     "end": "2026-12-07T07:00:00.000+0100",
-     "start": "2026-03-25T00:00:00.000+0100",
-     "validFrom": "2026-03-25T13:58:00.000+0100"
-    },
-    "title": "93A, 96A, Rufbus N91: Schillwasserweg"
    },
    {
     "alertCause": "undefined alert cause",
@@ -2425,6 +2367,71 @@
     "title": "60A, 66A, 58B, N66: Haltestellenverlegung"
    },
    {
+    "alertCause": "unknown",
+    "alertCauseId": 0,
+    "description": "<hr><p><span><strong><u>Haltestellenverlegung der Linien 93A&nbsp;in Richtung Kagran U, 96A&nbsp;in Richtung Erzherzog-Karl-Straße S und Rufbus N91 in Richtung Donaustadtbrücke U</u></strong></span></p><p><span><strong><u>Haltestelle:</u></strong>&nbsp;Schillwasserweg</span></p><p><span><strong><u>Von:</u></strong>&nbsp;Kanalstraße </span>59-61</p><p><span><strong><u>Nach:</u></strong>&nbsp;Kanalstraße 55-57</span></p><p><span><strong><u>Dauer:</u></strong> </span>07. Dezember 2026, etwa 07:00 Uhr, Dauer derzeit unbekannt</p>",
+    "id": "N20261204-0001",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<hr><p><span><strong><u>Haltestellenverlegung der Linien 93A&nbsp;in Richtung Kagran U, 96A&nbsp;in Richtung Erzherzog-Karl-Straße S und Rufbus N91 in Richtung Donaustadtbrücke U</u></strong></span></p><p><span><strong><u>Haltestelle:</u></strong>&nbsp;Schillwasserweg</span></p><p><span><strong><u>Von:</u></strong>&nbsp;Kanalstraße </span>59-61</p><p><span><strong><u>Nach:</u></strong>&nbsp;Kanalstraße 55-57</span></p><p><span><strong><u>Dauer:</u></strong> </span>07. Dezember 2026, etwa 07:00 Uhr, Dauer derzeit unbekannt</p>",
+       "descriptionPlain": "Haltestellenverlegung der Linien 93A in Richtung Kagran U, 96A in Richtung Erzherzog-Karl-Straße S und Rufbus N91 in Richtung Donaustadtbrücke U Haltestelle: Schillwasserweg Von: Kanalstraße 59-61 Nach: Kanalstraße 55-57 Dauer: 07. Dezember 2026, etwa 07:00 Uhr, Dauer derzeit unbekannt",
+       "title": "93A, 96A, Rufbus N91: Haltestellenverlegung"
+      }
+     }
+    ],
+    "location": {
+     "properties": {
+      "attributes": {},
+      "coordName": "WGS84",
+      "type": "news"
+     },
+     "type": "Feature"
+    },
+    "name": "N20261204-0001",
+    "reasonId": 223,
+    "reasonName": "Haltestellenverlegung",
+    "refPoiCategoryId": 13296,
+    "relatedLines": [
+     "93A",
+     "96A",
+     "N91R"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 493,
+      "lineName": "93A",
+      "relatedStops": [
+       8602
+      ],
+      "vehicleType": "ptBusCity"
+     },
+     {
+      "lineId": 496,
+      "lineName": "96A",
+      "relatedStops": [
+       8602
+      ],
+      "vehicleType": "ptBusCity"
+     },
+     {
+      "lineId": 891,
+      "lineName": "N91R",
+      "vehicleType": ""
+     }
+    ],
+    "relatedStops": [
+     8585,
+     8602
+    ],
+    "time": {
+     "end": "2027-12-04T07:59:00.000+0100",
+     "start": "2026-12-07T07:00:00.000+0100",
+     "validFrom": "2026-12-04T14:16:00.000+0100"
+    },
+    "title": "93A, 96A, Rufbus N91: Haltestellenverlegung"
+   },
+   {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
     "attributes": {
@@ -2763,7 +2770,7 @@
     "attributes": {
      "ausBis": "08.12.2026 00:45",
      "ausVon": "07.12.2026 20:45",
-     "location": "U4 Mittelbahnsteig - Zwischengeschoss Zugang Aufzug U1",
+     "location": "Zwischengeschoss Zugang Aufzug U1 - U4 Mittelbahnsteig",
      "rbls": [
       4427,
       4410
@@ -2777,7 +2784,7 @@
      "status": "geplante Wartung",
      "towards": "U4 beide Richtungen"
     },
-    "description": "U4 Mittelbahnsteig - Zwischengeschoss Zugang Aufzug U1",
+    "description": "Zwischengeschoss Zugang Aufzug U1 - U4 Mittelbahnsteig",
     "elevatorId": "SP 02",
     "name": "ftazW_113",
     "parentName": "ftazW_113",
@@ -2804,7 +2811,7 @@
     "attributes": {
      "ausBis": "08.12.2026 05:15",
      "ausVon": "08.12.2026 01:15",
-     "location": "U1 Mittelbahnsteig - Zwischengeschoss Zugang U4",
+     "location": "Zwischengeschoss Zugang U4 - U1 Mittelbahnsteig",
      "rbls": [
       4113,
       4116
@@ -2817,7 +2824,7 @@
      "status": "geplante Wartung",
      "towards": "U1 beide Richtungen"
     },
-    "description": "U1 Mittelbahnsteig - Zwischengeschoss Zugang U4",
+    "description": "Zwischengeschoss Zugang U4 - U1 Mittelbahnsteig",
     "elevatorId": "SP 03",
     "name": "ftazW_114",
     "parentName": "ftazW_114",
@@ -3224,8 +3231,8 @@
      ],
      "reason": "",
      "relatedLines": [
-      "U4",
-      "U6"
+      "U6",
+      "U4"
      ],
      "station": "Spittelau",
      "status": "geplante Wartung",
@@ -3239,8 +3246,8 @@
     "reasonName": "undefined",
     "refPoiCategoryId": -1,
     "relatedLines": [
-     "U4",
-     "U6"
+     "U6",
+     "U4"
     ],
     "relatedStops": [
      4627
@@ -3265,8 +3272,8 @@
      ],
      "reason": "",
      "relatedLines": [
-      "U4",
-      "U6"
+      "U6",
+      "U4"
      ],
      "station": "Spittelau",
      "status": "geplante Wartung",
@@ -3280,8 +3287,8 @@
     "reasonName": "undefined",
     "refPoiCategoryId": -1,
     "relatedLines": [
-     "U4",
-     "U6"
+     "U6",
+     "U4"
     ],
     "relatedStops": [
      4439,
@@ -3304,8 +3311,8 @@
      "rbls": [],
      "reason": "",
      "relatedLines": [
-      "U2",
       "U1",
+      "U2",
       "U4"
      ],
      "station": "Karlsplatz",
@@ -3320,8 +3327,8 @@
     "reasonName": "undefined",
     "refPoiCategoryId": -1,
     "relatedLines": [
-     "U2",
      "U1",
+     "U2",
      "U4"
     ],
     "time": {
