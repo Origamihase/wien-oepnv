@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261207-0008, I20260925-0011, I20261207-0007, I20260909-0007"
+    "trafficInfoNameList": "I20261207-0008, I20261207-0009, I20260925-0011, I20260909-0007"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R293-474, R318-437, R2378-626, R2343-125, R2343-626, R2359-125, R2370-125, R2371-125, R2372-125, R2373-125, R2373-127, R2373-126, R2379-626, R2345-127, R2380-626, R2558-125, R3886-480, R1974-466, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R318-437, R293-474, R2380-626, R2379-626, R2373-126, R2373-127, R2558-125, R2378-626, R2343-125, R2343-626, R2359-125, R2370-125, R2371-125, R2373-125, R2372-125, R2345-127, R3886-480, R1974-466, R1682-459, R1681-459, R1679-459, R1678-459, R2639-459, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -138,52 +138,6 @@
     "alertCauseId": 53,
     "attributes": {
      "relatedLineTypes": {
-      "64A": "ptBusCity"
-     }
-    },
-    "description": "Linie 64A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
-    "descriptionHTML": "<p>Linie 64A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Schadhaftes Fahrzeug.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 64A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Schadhaftes Fahrzeug.</p>",
-       "descriptionPlain": "Linie 64A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
-       "title": "64A: Verspätungen"
-      }
-     }
-    ],
-    "name": "I20261207-0007",
-    "owner": "WL",
-    "parentName": "I20261207-0007",
-    "priority": "1",
-    "reasonId": 20,
-    "reasonName": "Schadhaftes Fahrzeug",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "64A"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 464,
-      "lineName": "64A",
-      "vehicleType": "ptBusCity"
-     }
-    ],
-    "status": "resolved",
-    "time": {
-     "created": "2026-12-07T08:32:00.000+0100",
-     "end": "2026-12-07T09:28:00.000+0100",
-     "lastUpdate": "2026-12-07T09:28:00.000+0100",
-     "resume": "2026-12-07T08:31:00.000+0100",
-     "start": "2026-12-07T08:31:00.000+0100"
-    },
-    "title": "64A: Verspätungen"
-   },
-   {
-    "alertCause": "defective vehicle",
-    "alertCauseId": 53,
-    "attributes": {
-     "relatedLineTypes": {
       "44": "ptTram"
      }
     },
@@ -223,6 +177,145 @@
      "start": "2026-12-07T09:07:00.000+0100"
     },
     "title": "44: Verspätungen"
+   },
+   {
+    "alertCause": "vehicle on the line",
+    "alertCauseId": 71,
+    "attributes": {
+     "relatedLineTypes": {
+      "59A": "ptBusCity"
+     }
+    },
+    "description": "Linie 59A:Fahrtbehinderung in Richtung Bahnhof Meidling S U.Voraussichtliche Dauer: 10:15 Uhr.Grund: Falschparker im Haltestellenbereich Oper, Karlsplatz.",
+    "descriptionHTML": "<p>Linie 59A:<br>Fahrtbehinderung in Richtung Bahnhof Meidling S U.</p><p>Voraussichtliche Dauer: 10:15 Uhr.</p><p>Grund: Falschparker im Haltestellenbereich Oper, Karlsplatz.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 59A:<br>Fahrtbehinderung in Richtung Bahnhof Meidling S U.</p><p>Voraussichtliche Dauer: 10:15 Uhr.</p><p>Grund: Falschparker im Haltestellenbereich Oper, Karlsplatz.</p>",
+       "descriptionPlain": "Linie 59A:Fahrtbehinderung in Richtung Bahnhof Meidling S U.Voraussichtliche Dauer: 10:15 Uhr.Grund: Falschparker im Haltestellenbereich Oper, Karlsplatz.",
+       "title": "59A: Falschparker"
+      }
+     }
+    ],
+    "name": "I20261207-0009",
+    "owner": "WL",
+    "parentName": "I20261207-0009",
+    "priority": "1",
+    "reasonId": 25,
+    "reasonName": "Falschparker",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "59A"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 459,
+      "lineName": "59A",
+      "vehicleType": "ptBusCity"
+     }
+    ],
+    "relatedStops": [
+     1678
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-07T09:59:00.000+0100",
+     "lastUpdate": "2026-12-07T09:59:00.000+0100",
+     "start": "2026-12-07T09:57:00.000+0100"
+    },
+    "title": "59A: Falschparker"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nFalschparker",
+    "name": "R1678-459",
+    "owner": "WL",
+    "parentName": "R1678-459",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "59A"
+    ],
+    "relatedStops": [
+     1678
+    ],
+    "time": {
+     "end": "2026-12-07T10:57:00.000+0100",
+     "start": "2026-12-07T09:58:09.000+0100"
+    },
+    "title": "Fahrtbehinderung\nFalschparker"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nFalschparker",
+    "name": "R1679-459",
+    "owner": "WL",
+    "parentName": "R1679-459",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "59A"
+    ],
+    "relatedStops": [
+     1679
+    ],
+    "time": {
+     "end": "2026-12-07T10:57:00.000+0100",
+     "start": "2026-12-07T09:58:09.000+0100"
+    },
+    "title": "Fahrtbehinderung\nFalschparker"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nFalschparker",
+    "name": "R1681-459",
+    "owner": "WL",
+    "parentName": "R1681-459",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "59A"
+    ],
+    "relatedStops": [
+     1681
+    ],
+    "time": {
+     "end": "2026-12-07T10:57:00.000+0100",
+     "start": "2026-12-07T09:58:09.000+0100"
+    },
+    "title": "Fahrtbehinderung\nFalschparker"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nFalschparker",
+    "name": "R1682-459",
+    "owner": "WL",
+    "parentName": "R1682-459",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "59A"
+    ],
+    "relatedStops": [
+     1682
+    ],
+    "time": {
+     "end": "2026-12-07T10:57:00.000+0100",
+     "start": "2026-12-07T09:58:09.000+0100"
+    },
+    "title": "Fahrtbehinderung\nFalschparker"
    },
    {
     "alertCause": "undefined alert cause",
@@ -568,6 +661,29 @@
      "start": "2026-12-03T00:00:22.000+0100"
     },
     "title": "Gleisbauarbeiten\nLinie 26E hält Donaufelder Straße 148"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nFalschparker",
+    "name": "R2639-459",
+    "owner": "WL",
+    "parentName": "R2639-459",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "59A"
+    ],
+    "relatedStops": [
+     2639
+    ],
+    "time": {
+     "end": "2026-12-07T10:57:00.000+0100",
+     "start": "2026-12-07T09:58:09.000+0100"
+    },
+    "title": "Fahrtbehinderung\nFalschparker"
    },
    {
     "alertCause": "undefined alert cause",
