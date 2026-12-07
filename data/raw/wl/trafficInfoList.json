@@ -6,7 +6,7 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261207-0001, I20260925-0011, I20260909-0007"
+    "trafficInfoNameList": "I20260925-0011, I20260909-0007, I20261207-0001-F01, I20261207-0002-F01, I20261207-0002-F02, I20261207-0002-F03, I20261207-0002-F04"
    },
    {
     "id": 3,
@@ -134,31 +134,31 @@
     "title": "26E: Gleisbauarbeiten"
    },
    {
-    "alertCause": "miscellaneous",
-    "alertCauseId": 137,
+    "alertCause": "police activity",
+    "alertCauseId": 3,
     "attributes": {
      "relatedLineTypes": {
       "U4": "ptMetro"
      }
     },
-    "description": "Die Linie U4 fährt derzeit nur zwischen Hütteldorf und Schottenring. Ersatz: Linien 5, 12, 31. Voraussichtliche Dauer: 06:00 Uhr. Grund: Betriebsstörung im Bereich Friedensbrücke.",
-    "descriptionHTML": "<p>Die Linie U4 fährt derzeit nur zwischen Hütteldorf und Schottenring.</p><p>Ersatz: Linien 5, 12, 31.</p><p>Voraussichtliche Dauer: 06:00 Uhr.</p><p>Grund: Betriebsstörung im Bereich Friedensbrücke.</p>",
+    "description": "Linie U4: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie U4: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p>Die Linie U4 fährt derzeit nur zwischen Hütteldorf und Schottenring.</p><p>Ersatz: Linien 5, 12, 31.</p><p>Voraussichtliche Dauer: 06:00 Uhr.</p><p>Grund: Betriebsstörung im Bereich Friedensbrücke.</p>",
-       "descriptionPlain": "Die Linie U4 fährt derzeit nur zwischen Hütteldorf und Schottenring. Ersatz: Linien 5, 12, 31. Voraussichtliche Dauer: 06:00 Uhr. Grund: Betriebsstörung im Bereich Friedensbrücke.",
-       "title": "U4: Betriebsstörung"
+       "descriptionHtml": "<p>Linie U4: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie U4: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "U4: Polizeieinsatz"
       }
      }
     ],
     "location": "Friedensbrücke",
-    "name": "I20261207-0001",
+    "name": "I20261207-0001-F01",
     "owner": "WL",
     "parentName": "I20261207-0001",
     "priority": "1",
-    "reasonId": 14,
-    "reasonName": "Betriebsstörung",
+    "reasonId": 47,
+    "reasonName": "Polizeieinsatz",
     "refTrafficInfoCategoryId": 2,
     "relatedLines": [
      "U4"
@@ -172,11 +172,196 @@
     ],
     "status": "active",
     "time": {
-     "created": "2026-12-07T05:23:00.000+0100",
-     "lastUpdate": "2026-12-07T05:27:00.000+0100",
+     "created": "2026-12-07T05:45:00.000+0100",
+     "lastUpdate": "2026-12-07T05:45:00.000+0100",
+     "resume": "2026-12-07T05:45:00.000+0100",
      "start": "2026-12-07T05:22:00.000+0100"
     },
-    "title": "U4: Betriebsstörung"
+    "title": "U4: Polizeieinsatz"
+   },
+   {
+    "alertCause": "level crossing failure",
+    "alertCauseId": 40,
+    "attributes": {
+     "relatedLineTypes": {
+      "16A": "ptBusCity"
+     }
+    },
+    "description": "Linie 16A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 16A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 16A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 16A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "16A: Störung an einem Bahnübergang"
+      }
+     }
+    ],
+    "location": "Himberger Straße",
+    "name": "I20261207-0002-F01",
+    "owner": "WL",
+    "parentName": "I20261207-0002",
+    "priority": "1",
+    "reasonId": 42,
+    "reasonName": "Störung an einem Bahnübergang",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "16A"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 416,
+      "lineName": "16A",
+      "vehicleType": "ptBusCity"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-07T05:53:00.000+0100",
+     "lastUpdate": "2026-12-07T05:53:00.000+0100",
+     "resume": "2026-12-07T05:53:00.000+0100",
+     "start": "2026-12-07T05:45:00.000+0100"
+    },
+    "title": "16A: Störung an einem Bahnübergang"
+   },
+   {
+    "alertCause": "level crossing failure",
+    "alertCauseId": 40,
+    "attributes": {
+     "relatedLineTypes": {
+      "17A": "ptBusCity"
+     }
+    },
+    "description": "Linie 17A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 17A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 17A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 17A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "17A: Störung an einem Bahnübergang"
+      }
+     }
+    ],
+    "location": "Himberger Straße",
+    "name": "I20261207-0002-F02",
+    "owner": "WL",
+    "parentName": "I20261207-0002",
+    "priority": "1",
+    "reasonId": 42,
+    "reasonName": "Störung an einem Bahnübergang",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "17A"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 417,
+      "lineName": "17A",
+      "vehicleType": "ptBusCity"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-07T05:53:00.000+0100",
+     "lastUpdate": "2026-12-07T05:53:00.000+0100",
+     "resume": "2026-12-07T05:53:00.000+0100",
+     "start": "2026-12-07T05:45:00.000+0100"
+    },
+    "title": "17A: Störung an einem Bahnübergang"
+   },
+   {
+    "alertCause": "level crossing failure",
+    "alertCauseId": 40,
+    "attributes": {
+     "relatedLineTypes": {
+      "67A": "ptBusCity"
+     }
+    },
+    "description": "Linie 67A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 67A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 67A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 67A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "67A: Störung an einem Bahnübergang"
+      }
+     }
+    ],
+    "location": "Himberger Straße",
+    "name": "I20261207-0002-F03",
+    "owner": "WL",
+    "parentName": "I20261207-0002",
+    "priority": "1",
+    "reasonId": 42,
+    "reasonName": "Störung an einem Bahnübergang",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "67A"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 467,
+      "lineName": "67A",
+      "vehicleType": "ptBusCity"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-07T05:53:00.000+0100",
+     "lastUpdate": "2026-12-07T05:53:00.000+0100",
+     "resume": "2026-12-07T05:53:00.000+0100",
+     "start": "2026-12-07T05:45:00.000+0100"
+    },
+    "title": "67A: Störung an einem Bahnübergang"
+   },
+   {
+    "alertCause": "level crossing failure",
+    "alertCauseId": 40,
+    "attributes": {
+     "relatedLineTypes": {
+      "67B": "ptBusCity"
+     }
+    },
+    "description": "Linie 67B: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 67B: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 67B: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 67B: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "67B: Störung an einem Bahnübergang"
+      }
+     }
+    ],
+    "location": "Himberger Straße",
+    "name": "I20261207-0002-F04",
+    "owner": "WL",
+    "parentName": "I20261207-0002",
+    "priority": "1",
+    "reasonId": 42,
+    "reasonName": "Störung an einem Bahnübergang",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "67B"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 267,
+      "lineName": "67B",
+      "vehicleType": "ptBusCity"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-07T05:53:00.000+0100",
+     "lastUpdate": "2026-12-07T05:53:00.000+0100",
+     "resume": "2026-12-07T05:53:00.000+0100",
+     "start": "2026-12-07T05:45:00.000+0100"
+    },
+    "title": "67B: Störung an einem Bahnübergang"
    },
    {
     "alertCause": "undefined alert cause",

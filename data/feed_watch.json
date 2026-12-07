@@ -1,15 +1,19 @@
 {
  "version": 1,
  "description": "Feed-Wächter (scripts/feed_watch.py): the rules the last Update run broke, with the state the next run needs. A finding is a note; the feed is never changed. See docs/reference/feed_watch.md.",
- "updated": "2026-12-07T04:30:55.446251+00:00",
- "built": "2026-12-07T05:30:41+01:00",
+ "updated": "2026-12-07T05:01:06.906415+00:00",
+ "built": "2026-12-07T06:00:51+01:00",
  "findings": [],
  "rules": {},
  "previous_feed": {
-  "built": "2026-12-07T05:30:41+01:00",
+  "built": "2026-12-07T06:00:51+01:00",
   "items": [
    {
-    "title": "U4: Betriebsstörung",
+    "title": "16A/17A/67A/67B: Störung an einem Bahnübergang",
+    "time_line": "Seit 05:45"
+   },
+   {
+    "title": "U4: Polizeieinsatz",
     "time_line": "Seit 05:22"
    },
    {
@@ -43,35 +47,11 @@
    {
     "title": "98A: Arztgasse",
     "time_line": "Seit 16.11."
-   },
-   {
-    "title": "74A: Viehmarktgasse",
-    "time_line": "Seit 16.11."
    }
   ]
  },
  "seit_zu_frueh": [],
  "samples": [
-  {
-   "t": "2026-11-30T05:00:54.851756+00:00",
-   "raw": {
-    "wl-stoerungen": 36,
-    "wl-hinweise": 87,
-    "oebb": 168,
-    "baustellen-linien": 44,
-    "baustellen-punkte": 10
-   },
-   "discarded": {
-    "wl": 19,
-    "oebb": 145,
-    "baustellen": 51
-   },
-   "cache": {
-    "baustellen": 1,
-    "oebb": 12,
-    "wl": 78
-   }
-  },
   {
    "t": "2026-11-30T05:30:53.534045+00:00",
    "raw": {
@@ -6851,17 +6831,37 @@
     "oebb": 7,
     "wl": 59
    }
+  },
+  {
+   "t": "2026-12-07T05:01:06.906415+00:00",
+   "raw": {
+    "wl-stoerungen": 30,
+    "wl-hinweise": 78,
+    "oebb": 109,
+    "baustellen-linien": 41,
+    "baustellen-punkte": 10
+   },
+   "discarded": {
+    "wl": 22,
+    "oebb": 96,
+    "baustellen": 47
+   },
+   "cache": {
+    "baustellen": 2,
+    "oebb": 7,
+    "wl": 63
+   }
   }
  ],
  "fetch": {
   "wl": {
-   "last_ok": "2026-12-07T04:30:55.446251+00:00"
+   "last_ok": "2026-12-07T05:01:06.906415+00:00"
   },
   "oebb": {
-   "last_ok": "2026-12-07T04:30:55.446251+00:00"
+   "last_ok": "2026-12-07T05:01:06.906415+00:00"
   },
   "baustellen": {
-   "last_ok": "2026-12-07T04:30:55.446251+00:00"
+   "last_ok": "2026-12-07T05:01:06.906415+00:00"
   }
  }
 }
