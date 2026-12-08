@@ -483,17 +483,25 @@
     "source": "Wiener Linien",
     "category": "Störung",
     "title": "13A: Fahrtbehinderung wegen Feuerwehreinsatz",
-    "description": "Linie 13A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "description": "Fahrtbehinderung\nwegen Feuerwehreinsatz",
     "link": "https://www.wienerlinien.at/betriebsinfo",
     "guid": "11c860f3f02e4dd83a6557e082cdea5c1a1bc33e5b21562974041148aead9260",
-    "pubDate": "2026-12-08T15:09:00+01:00",
+    "pubDate": "2026-12-08T15:12:57+01:00",
     "starts_at": "2026-12-08T15:12:57+01:00",
-    "ends_at": null,
-    "_identity": "wl|störung|L=13A|D=2026-12-08|TK=feuerwehreinsatz",
-    "_wl_ids": [
-      "I20261208-0018"
-    ],
-    "_incident_start": "2026-12-08T15:09:00+01:00"
+    "ends_at": "2026-12-08T16:12:00+01:00",
+    "_identity": "wl|störung|L=13A|D=2026-12-08|TK=feuerwehreinsatz"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
+    "title": "13A: Veranstaltung Betrieb ab Kellermanngasse",
+    "description": "Veranstaltung\nBetrieb ab Kellermanngasse",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "75e60c1e1fa31d4ad5ba13db92bbee5a4346e5ee92d500dd0022673f0c665745",
+    "pubDate": "2026-12-08T15:12:57+01:00",
+    "starts_at": "2026-12-08T15:38:33+01:00",
+    "ends_at": "2026-12-08T20:00:00+01:00",
+    "_identity": "wl|störung|L=13A|D=2026-12-08|TK=veranstaltung"
   },
   {
     "source": "Wiener Linien",
@@ -522,30 +530,6 @@
       "I20261208-0016"
     ],
     "_incident_start": "2026-12-08T14:47:00+01:00"
-  },
-  {
-    "source": "Wiener Linien",
-    "category": "Störung",
-    "title": "18: Fahrtbehinderung Schadhafter Zug",
-    "description": "Fahrtbehinderung\nSchadhafter Zug",
-    "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "b5c18c502bca3e563ccf2d3da3d06868790f6d4f4fe3fd3fc1429807b9bed37f",
-    "pubDate": "2026-12-08T14:48:55+01:00",
-    "starts_at": "2026-12-08T14:48:58+01:00",
-    "ends_at": "2026-12-08T15:48:00+01:00",
-    "_identity": "wl|störung|L=18|D=2026-12-08|TK=fahrtbehinderung schadhafter zug"
-  },
-  {
-    "source": "Wiener Linien",
-    "category": "Störung",
-    "title": "18: Schadhafter Zug Betrieb ab Schlachthausgasse U",
-    "description": "Schadhafter Zug\nBetrieb ab Schlachthausgasse U",
-    "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "9ae7e998114001179c03ffcb16d38866e76f0750182f9c14c0497a9cbdc0e15c",
-    "pubDate": "2026-12-08T14:53:26+01:00",
-    "starts_at": "2026-12-08T14:53:29+01:00",
-    "ends_at": "2026-12-08T15:48:00+01:00",
-    "_identity": "wl|störung|L=18|D=2026-12-08|TK=schadhafter zug betrieb ab schlachthausgasse u"
   },
   {
     "source": "Wiener Linien",
@@ -744,7 +728,7 @@
     "guid": "1434c51c6c2f74f598f711e47a3f72d9ad8203e9270bd7d16a7967d254993ef5",
     "pubDate": "2026-12-08T14:45:00+01:00",
     "starts_at": "2026-12-08T14:45:00+01:00",
-    "ends_at": null,
+    "ends_at": "2026-12-08T16:05:00+01:00",
     "_identity": "wl|störung|L=U2|D=2026-12-08|TK=u2 fahrzeugausfall wegen vandalismus",
     "_wl_ids": [
       "I20261208-0015"
