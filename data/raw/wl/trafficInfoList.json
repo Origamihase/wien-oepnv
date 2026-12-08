@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261208-0016, I20260925-0011, I20261208-0015, I20260909-0007"
+    "trafficInfoNameList": "I20261208-0018-F01, I20260925-0011, I20261208-0015, I20261208-0017, I20261208-0016-F01, I20260909-0007"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R318-437, R293-474, R2343-626, R2378-626, R2343-125, R2345-127, R2380-626, R2379-626, R2373-126, R2558-125, R2373-127, R2373-125, R2372-125, R2371-125, R2370-125, R2359-125, R3886-480, R1974-466, R2420-118, R3604-118, R2632-118, R3602-118, R3603-118, R2422-118, R3605-118, R3606-118, R3607-118, R3608-118, R2750-118, R3609-118, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R318-437, R293-474, R2359-125, R2558-125, R2378-626, R2343-125, R2343-626, R2370-125, R2371-125, R2372-125, R2373-125, R2373-127, R2373-126, R2379-626, R2380-626, R2345-127, R3886-480, R1974-466, R2420-118, R3603-118, R3604-118, R3602-118, R2632-118, R2422-118, R2750-118, R3605-118, R3606-118, R3607-118, R3608-118, R3609-118, R660-413, R661-413, R662-413, R663-413, R664-413, R665-413, R668-413, R688-413, R708-413, R17-0, R47-0, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -186,18 +186,18 @@
       "18": "ptTram"
      }
     },
-    "description": "Linie 18: Betrieb nur zwischen Burggasse, Stadthalle U und Schlachthausgasse U. Ersatz: Linien U2, U3. Voraussichtliche Dauer: 15:30 Uhr. Grund: Schadhaftes Fahrzeug im Haltestellenbereich Ernst-Happel-Stadion.",
-    "descriptionHTML": "<p><strong>Linie 18:</strong><br>Betrieb nur zwischen Burggasse, Stadthalle U und Schlachthausgasse U.</p><p>Ersatz: Linien U2, U3.</p><p>Voraussichtliche Dauer: 15:30 Uhr.</p><p>Grund: Schadhaftes Fahrzeug im Haltestellenbereich Ernst-Happel-Stadion.</p>",
+    "description": "Linie 18: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 18: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p><strong>Linie 18:</strong><br>Betrieb nur zwischen Burggasse, Stadthalle U und Schlachthausgasse U.</p><p>Ersatz: Linien U2, U3.</p><p>Voraussichtliche Dauer: 15:30 Uhr.</p><p>Grund: Schadhaftes Fahrzeug im Haltestellenbereich Ernst-Happel-Stadion.</p>",
-       "descriptionPlain": "Linie 18: Betrieb nur zwischen Burggasse, Stadthalle U und Schlachthausgasse U. Ersatz: Linien U2, U3. Voraussichtliche Dauer: 15:30 Uhr. Grund: Schadhaftes Fahrzeug im Haltestellenbereich Ernst-Happel-Stadion.",
+       "descriptionHtml": "<p>Linie 18: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 18: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
        "title": "18: Schadhaftes Fahrzeug"
       }
      }
     ],
-    "name": "I20261208-0016",
+    "name": "I20261208-0016-F01",
     "owner": "WL",
     "parentName": "I20261208-0016",
     "priority": "1",
@@ -219,11 +219,123 @@
     ],
     "status": "active",
     "time": {
-     "created": "2026-12-08T14:49:00.000+0100",
-     "lastUpdate": "2026-12-08T14:49:00.000+0100",
+     "created": "2026-12-08T15:10:00.000+0100",
+     "lastUpdate": "2026-12-08T15:10:00.000+0100",
+     "resume": "2026-12-08T15:10:00.000+0100",
      "start": "2026-12-08T14:47:00.000+0100"
     },
     "title": "18: Schadhaftes Fahrzeug"
+   },
+   {
+    "alertCause": "miscellaneous",
+    "alertCauseId": 137,
+    "attributes": {
+     "relatedLineTypes": {
+      "U6": "ptMetro"
+     }
+    },
+    "description": "Linie U6: Unregelmäßige Intervalle in beiden Richtungen. Grund: Betriebsstörung.",
+    "descriptionHTML": "<p><strong>Linie U6:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Betriebsstörung.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p><strong>Linie U6:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Betriebsstörung.</p>",
+       "descriptionPlain": "Linie U6: Unregelmäßige Intervalle in beiden Richtungen. Grund: Betriebsstörung.",
+       "title": "U6: Betriebsstörung"
+      }
+     }
+    ],
+    "name": "I20261208-0017",
+    "owner": "WL",
+    "parentName": "I20261208-0017",
+    "priority": "1",
+    "reasonId": 14,
+    "reasonName": "Betriebsstörung",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "U6"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 306,
+      "lineName": "U6",
+      "vehicleType": "ptMetro"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-08T15:04:00.000+0100",
+     "lastUpdate": "2026-12-08T15:04:00.000+0100",
+     "resume": "2026-12-08T15:04:00.000+0100",
+     "start": "2026-12-08T15:04:00.000+0100"
+    },
+    "title": "U6: Betriebsstörung"
+   },
+   {
+    "alertCause": "fire",
+    "alertCauseId": 5,
+    "attributes": {
+     "relatedLineTypes": {
+      "13A": "ptBusCity"
+     }
+    },
+    "description": "Linie 13A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 13A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 13A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 13A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "13A: Feuerwehreinsatz"
+      }
+     }
+    ],
+    "location": "Piaristengasse 10",
+    "name": "I20261208-0018-F01",
+    "owner": "WL",
+    "parentName": "I20261208-0018",
+    "priority": "1",
+    "reasonId": 11,
+    "reasonName": "Feuerwehreinsatz",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "13A"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 413,
+      "lineName": "13A",
+      "vehicleType": "ptBusCity"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-08T15:15:00.000+0100",
+     "lastUpdate": "2026-12-08T15:15:00.000+0100",
+     "resume": "2026-12-08T15:15:00.000+0100",
+     "start": "2026-12-08T15:09:00.000+0100"
+    },
+    "title": "13A: Feuerwehreinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Kein Halt\nbis 22:30 Uhr\nNo Stop\nuntil 10:30 PM",
+    "name": "R17-0",
+    "owner": "WL",
+    "parentName": "R17-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     17
+    ],
+    "time": {
+     "end": "2026-12-08T22:30:00.000+0100",
+     "start": "2026-12-08T15:27:32.000+0100"
+    },
+    "title": "Kein Halt\nbis 22:30 Uhr\nNo Stop\nuntil 10:30 PM"
    },
    {
     "alertCause": "undefined alert cause",
@@ -914,6 +1026,233 @@
      "start": "2026-12-03T00:00:25.000+0100"
     },
     "title": "Bauarbeiten\nBetrieb ab Vivariumstraße 2"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Kein Halt\nbis 22:30 Uhr\nNo Stop\nuntil 10:30 PM",
+    "name": "R47-0",
+    "owner": "WL",
+    "parentName": "R47-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     47
+    ],
+    "time": {
+     "end": "2026-12-08T22:30:00.000+0100",
+     "start": "2026-12-08T15:27:32.000+0100"
+    },
+    "title": "Kein Halt\nbis 22:30 Uhr\nNo Stop\nuntil 10:30 PM"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Feuerwehreinsatz",
+    "name": "R660-413",
+    "owner": "WL",
+    "parentName": "R660-413",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "13A"
+    ],
+    "relatedStops": [
+     660
+    ],
+    "time": {
+     "end": "2026-12-08T16:12:00.000+0100",
+     "start": "2026-12-08T15:12:57.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Feuerwehreinsatz",
+    "name": "R661-413",
+    "owner": "WL",
+    "parentName": "R661-413",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "13A"
+    ],
+    "relatedStops": [
+     661
+    ],
+    "time": {
+     "end": "2026-12-08T16:12:00.000+0100",
+     "start": "2026-12-08T15:12:57.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Feuerwehreinsatz",
+    "name": "R662-413",
+    "owner": "WL",
+    "parentName": "R662-413",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "13A"
+    ],
+    "relatedStops": [
+     662
+    ],
+    "time": {
+     "end": "2026-12-08T16:12:00.000+0100",
+     "start": "2026-12-08T15:12:57.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Feuerwehreinsatz",
+    "name": "R663-413",
+    "owner": "WL",
+    "parentName": "R663-413",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "13A"
+    ],
+    "relatedStops": [
+     663
+    ],
+    "time": {
+     "end": "2026-12-08T16:12:00.000+0100",
+     "start": "2026-12-08T15:12:57.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Feuerwehreinsatz",
+    "name": "R664-413",
+    "owner": "WL",
+    "parentName": "R664-413",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "13A"
+    ],
+    "relatedStops": [
+     664
+    ],
+    "time": {
+     "end": "2026-12-08T16:12:00.000+0100",
+     "start": "2026-12-08T15:12:57.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Feuerwehreinsatz",
+    "name": "R665-413",
+    "owner": "WL",
+    "parentName": "R665-413",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "13A"
+    ],
+    "relatedStops": [
+     665
+    ],
+    "time": {
+     "end": "2026-12-08T16:12:00.000+0100",
+     "start": "2026-12-08T15:12:57.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Feuerwehreinsatz",
+    "name": "R668-413",
+    "owner": "WL",
+    "parentName": "R668-413",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "13A"
+    ],
+    "relatedStops": [
+     668
+    ],
+    "time": {
+     "end": "2026-12-08T16:12:00.000+0100",
+     "start": "2026-12-08T15:12:57.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Feuerwehreinsatz",
+    "name": "R688-413",
+    "owner": "WL",
+    "parentName": "R688-413",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "13A"
+    ],
+    "relatedStops": [
+     688
+    ],
+    "time": {
+     "end": "2026-12-08T16:12:00.000+0100",
+     "start": "2026-12-08T15:12:57.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Feuerwehreinsatz",
+    "name": "R708-413",
+    "owner": "WL",
+    "parentName": "R708-413",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "13A"
+    ],
+    "relatedStops": [
+     708
+    ],
+    "time": {
+     "end": "2026-12-08T16:12:00.000+0100",
+     "start": "2026-12-08T15:12:57.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz"
    },
    {
     "alertCause": "undefined alert cause",
