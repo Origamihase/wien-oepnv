@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261208-0027-F01, I20261208-0026-F01, I20260925-0011, I20260909-0007, I20261208-0025, I20261208-0024-F01"
+    "trafficInfoNameList": "I20260925-0011, I20260909-0007, I20261208-0025, I20261208-0024-F01"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R293-474, R318-437, R2378-626, R2343-626, R2379-626, R2373-126, R2373-127, R2373-125, R2372-125, R2371-125, R2370-125, R2558-125, R2345-127, R2380-626, R2359-125, R2343-125, R3886-480, R1974-466, R17-0, R47-0, R5200-438, R855-438, R192-0, R177-0, R189-0, R190-0, R749-414, R764-414, R762-414, R761-414, R760-414, R759-414, R758-414, R757-414, R756-414, R755-414, R754-414, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R318-437, R293-474, R2380-626, R2379-626, R2373-126, R2373-127, R2373-125, R2372-125, R2371-125, R2370-125, R2359-125, R2343-626, R2343-125, R2378-626, R2558-125, R2345-127, R3886-480, R1974-466, R855-438, R762-414, R761-414, R760-414, R759-414, R758-414, R757-414, R756-414, R755-414, R754-414, R749-414, R764-414, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -222,200 +222,6 @@
      "start": "2026-12-08T20:55:00.000+0100"
     },
     "title": "38A: Aktuelle Wetterlage"
-   },
-   {
-    "alertCause": "poor weather",
-    "alertCauseId": 85,
-    "attributes": {
-     "relatedLineTypes": {
-      "49A": "ptBusCity"
-     }
-    },
-    "description": "Linie 49A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 49A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 49A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 49A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "49A: Aktuelle Wetterlage"
-      }
-     }
-    ],
-    "location": "Samptwandnergasse",
-    "name": "I20261208-0026-F01",
-    "owner": "WL",
-    "parentName": "I20261208-0026",
-    "priority": "1",
-    "reasonId": 40,
-    "reasonName": "Aktuelle Wetterlage",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "49A"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 449,
-      "lineName": "49A",
-      "vehicleType": "ptBusCity"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-08T21:53:00.000+0100",
-     "lastUpdate": "2026-12-08T21:53:00.000+0100",
-     "resume": "2026-12-08T21:53:00.000+0100",
-     "start": "2026-12-08T21:15:00.000+0100"
-    },
-    "title": "49A: Aktuelle Wetterlage"
-   },
-   {
-    "alertCause": "vehicle on the line",
-    "alertCauseId": 71,
-    "attributes": {
-     "relatedLineTypes": {
-      "14A": "ptBusCity"
-     }
-    },
-    "description": "Linie 14A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 14A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 14A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 14A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "14A: Falschparker"
-      }
-     }
-    ],
-    "name": "I20261208-0027-F01",
-    "owner": "WL",
-    "parentName": "I20261208-0027",
-    "priority": "1",
-    "reasonId": 25,
-    "reasonName": "Falschparker",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "14A"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 414,
-      "lineName": "14A",
-      "vehicleType": "ptBusCity"
-     }
-    ],
-    "relatedStops": [
-     754
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-08T21:42:00.000+0100",
-     "lastUpdate": "2026-12-08T21:42:00.000+0100",
-     "resume": "2026-12-08T21:42:00.000+0100",
-     "start": "2026-12-08T21:37:00.000+0100"
-    },
-    "title": "14A: Falschparker"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Kein Halt\nbis 22:30 Uhr\nNo Stop\nuntil 10:30 PM",
-    "name": "R17-0",
-    "owner": "WL",
-    "parentName": "R17-0",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedStops": [
-     17
-    ],
-    "time": {
-     "end": "2026-12-08T22:30:00.000+0100",
-     "start": "2026-12-08T15:27:32.000+0100"
-    },
-    "title": "Kein Halt\nbis 22:30 Uhr\nNo Stop\nuntil 10:30 PM"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Falschparker\nUmleitung bis\nGersthof < über\nLinien 42 und 9!",
-    "name": "R177-0",
-    "owner": "WL",
-    "parentName": "R177-0",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedStops": [
-     177
-    ],
-    "time": {
-     "end": "2026-12-08T22:02:00.000+0100",
-     "start": "2026-12-08T21:03:00.000+0100"
-    },
-    "title": "Falschparker\nUmleitung bis\nGersthof < über\nLinien 42 und 9!"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Falschparker\nUmleitung bis\nGersthof < über\nLinien 42 und 9!",
-    "name": "R189-0",
-    "owner": "WL",
-    "parentName": "R189-0",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedStops": [
-     189
-    ],
-    "time": {
-     "end": "2026-12-08T22:02:00.000+0100",
-     "start": "2026-12-08T21:03:00.000+0100"
-    },
-    "title": "Falschparker\nUmleitung bis\nGersthof < über\nLinien 42 und 9!"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Falschparker\nUmleitung bis\nGersthof < über\nLinien 42 und 9!",
-    "name": "R190-0",
-    "owner": "WL",
-    "parentName": "R190-0",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedStops": [
-     190
-    ],
-    "time": {
-     "end": "2026-12-08T22:02:00.000+0100",
-     "start": "2026-12-08T21:03:00.000+0100"
-    },
-    "title": "Falschparker\nUmleitung bis\nGersthof < über\nLinien 42 und 9!"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Falschparker\nUmleitung bis\nGersthof < über\nLinien 42 und 9!",
-    "name": "R192-0",
-    "owner": "WL",
-    "parentName": "R192-0",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedStops": [
-     192
-    ],
-    "time": {
-     "end": "2026-12-08T22:02:00.000+0100",
-     "start": "2026-12-08T21:03:00.000+0100"
-    },
-    "title": "Falschparker\nUmleitung bis\nGersthof < über\nLinien 42 und 9!"
    },
    {
     "alertCause": "undefined alert cause",
@@ -830,49 +636,6 @@
      "start": "2026-12-03T00:00:25.000+0100"
     },
     "title": "Bauarbeiten\nBetrieb ab Vivariumstraße 2"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Kein Halt\nbis 22:30 Uhr\nNo Stop\nuntil 10:30 PM",
-    "name": "R47-0",
-    "owner": "WL",
-    "parentName": "R47-0",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedStops": [
-     47
-    ],
-    "time": {
-     "end": "2026-12-08T22:30:00.000+0100",
-     "start": "2026-12-08T15:27:32.000+0100"
-    },
-    "title": "Kein Halt\nbis 22:30 Uhr\nNo Stop\nuntil 10:30 PM"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Kein Betrieb zw.\nWagenwiese und Kahlenberg",
-    "name": "R5200-438",
-    "owner": "WL",
-    "parentName": "R5200-438",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "38A"
-    ],
-    "relatedStops": [
-     5200
-    ],
-    "time": {
-     "end": "2026-12-08T22:15:00.000+0100",
-     "start": "2026-12-08T20:36:01.000+0100"
-    },
-    "title": "Kein Betrieb zw.\nWagenwiese und Kahlenberg"
    },
    {
     "alertCause": "undefined alert cause",
