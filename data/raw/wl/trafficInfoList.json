@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261208-0020, I20260925-0011, I20260909-0007, I20261208-0019-F01, I20261208-0019-F02, I20261208-0021, I20261208-0023"
+    "trafficInfoNameList": "I20260909-0007, I20261208-0021, I20261208-0023, I20261208-0020, I20260925-0011"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R293-474, R318-437, R2380-626, R2379-626, R2373-126, R2373-127, R2373-125, R2372-125, R2371-125, R2370-125, R2359-125, R2378-626, R2345-127, R2558-125, R2343-626, R2343-125, R3886-480, R1974-466, R47-0, R17-0, R560-102, R561-102, R562-102, R562-110, R565-110, R564-110, R563-110, R561-110, R3468-110, R566-110, R1367-102, R1366-102, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R293-474, R318-437, R2380-626, R2379-626, R2373-126, R2373-127, R2373-125, R2372-125, R2371-125, R2558-125, R2378-626, R2343-125, R2343-626, R2370-125, R2359-125, R2345-127, R3886-480, R1974-466, R17-0, R47-0, R859-438, R857-438, R856-438, R855-438, R824-438, R863-438, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -134,98 +134,6 @@
     "title": "26E: Gleisbauarbeiten"
    },
    {
-    "alertCause": "vehicle on the line",
-    "alertCauseId": 71,
-    "attributes": {
-     "relatedLineTypes": {
-      "2": "ptTram"
-     }
-    },
-    "description": "Linie 2: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 2: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 2: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 2: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "2: Falschparker"
-      }
-     }
-    ],
-    "location": "Paschinggasse 30-34",
-    "name": "I20261208-0019-F01",
-    "owner": "WL",
-    "parentName": "I20261208-0019",
-    "priority": "1",
-    "reasonId": 25,
-    "reasonName": "Falschparker",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "2"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 102,
-      "lineName": "2",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-08T18:50:00.000+0100",
-     "lastUpdate": "2026-12-08T18:50:00.000+0100",
-     "resume": "2026-12-08T18:50:00.000+0100",
-     "start": "2026-12-08T18:46:00.000+0100"
-    },
-    "title": "2: Falschparker"
-   },
-   {
-    "alertCause": "vehicle on the line",
-    "alertCauseId": 71,
-    "attributes": {
-     "relatedLineTypes": {
-      "10": "ptTram"
-     }
-    },
-    "description": "Linie 10: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 10: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 10: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 10: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "10: Falschparker"
-      }
-     }
-    ],
-    "location": "Paschinggasse 30-34",
-    "name": "I20261208-0019-F02",
-    "owner": "WL",
-    "parentName": "I20261208-0019",
-    "priority": "1",
-    "reasonId": 25,
-    "reasonName": "Falschparker",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "10"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 110,
-      "lineName": "10",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-08T18:50:00.000+0100",
-     "lastUpdate": "2026-12-08T18:50:00.000+0100",
-     "resume": "2026-12-08T18:50:00.000+0100",
-     "start": "2026-12-08T18:46:00.000+0100"
-    },
-    "title": "10: Falschparker"
-   },
-   {
     "alertCause": "poor weather",
     "alertCauseId": 85,
     "attributes": {
@@ -233,13 +141,13 @@
       "38A": "ptBusCity"
      }
     },
-    "description": "Linie 38A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Aktuelle Wetterlage.",
-    "descriptionHTML": "<p>Linie 38A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Aktuelle Wetterlage.</p>",
+    "description": "Linie 38A: Betrieb nur zwischen Bahnhof Heiligenstadt S U und Grinzing. Grund: Aktuelle Wetterlage.",
+    "descriptionHTML": "<p>Linie 38A:<br>Betrieb nur zwischen Bahnhof Heiligenstadt S U und Grinzing.</p><p>Grund: Aktuelle Wetterlage.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p>Linie 38A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Aktuelle Wetterlage.</p>",
-       "descriptionPlain": "Linie 38A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Aktuelle Wetterlage.",
+       "descriptionHtml": "<p>Linie 38A:<br>Betrieb nur zwischen Bahnhof Heiligenstadt S U und Grinzing.</p><p>Grund: Aktuelle Wetterlage.</p>",
+       "descriptionPlain": "Linie 38A: Betrieb nur zwischen Bahnhof Heiligenstadt S U und Grinzing. Grund: Aktuelle Wetterlage.",
        "title": "38A: Aktuelle Wetterlage"
       }
      }
@@ -264,8 +172,7 @@
     "status": "active",
     "time": {
      "created": "2026-12-08T19:06:00.000+0100",
-     "lastUpdate": "2026-12-08T19:06:00.000+0100",
-     "resume": "2026-12-08T19:05:00.000+0100",
+     "lastUpdate": "2026-12-08T19:35:00.000+0100",
      "start": "2026-12-08T19:05:00.000+0100"
     },
     "title": "38A: Aktuelle Wetterlage"
@@ -359,52 +266,6 @@
      "start": "2026-12-08T19:26:00.000+0100"
     },
     "title": "U1: Verspätungen"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nFalschparker",
-    "name": "R1366-102",
-    "owner": "WL",
-    "parentName": "R1366-102",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "2"
-    ],
-    "relatedStops": [
-     1366
-    ],
-    "time": {
-     "end": "2026-12-08T19:49:00.000+0100",
-     "start": "2026-12-08T18:49:22.000+0100"
-    },
-    "title": "Fahrtbehinderung\nFalschparker"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nFalschparker",
-    "name": "R1367-102",
-    "owner": "WL",
-    "parentName": "R1367-102",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "2"
-    ],
-    "relatedStops": [
-     1367
-    ],
-    "time": {
-     "end": "2026-12-08T19:49:00.000+0100",
-     "start": "2026-12-08T18:49:22.000+0100"
-    },
-    "title": "Fahrtbehinderung\nFalschparker"
    },
    {
     "alertCause": "undefined alert cause",
@@ -820,29 +681,6 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nFalschparker",
-    "name": "R3468-110",
-    "owner": "WL",
-    "parentName": "R3468-110",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "10"
-    ],
-    "relatedStops": [
-     3468
-    ],
-    "time": {
-     "end": "2026-12-08T19:46:00.000+0100",
-     "start": "2026-12-08T18:47:22.000+0100"
-    },
-    "title": "Fahrtbehinderung\nFalschparker"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
     "description": "Bauarbeiten\nBetrieb ab Vivariumstraße 2",
     "name": "R3886-480",
     "owner": "WL",
@@ -886,209 +724,140 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nFalschparker",
-    "name": "R560-102",
+    "description": "Fahrtbehinderung\nSchlechte Wetterverhältnisse",
+    "name": "R824-438",
     "owner": "WL",
-    "parentName": "R560-102",
+    "parentName": "R824-438",
     "priority": "1",
     "reasonId": 0,
     "reasonName": "undefined",
     "refTrafficInfoCategoryId": 3,
     "relatedLines": [
-     "2"
+     "38A"
     ],
     "relatedStops": [
-     560
+     824
     ],
     "time": {
-     "end": "2026-12-08T19:46:00.000+0100",
-     "start": "2026-12-08T18:46:45.000+0100"
+     "end": "2026-12-08T20:33:00.000+0100",
+     "start": "2026-12-08T19:35:55.000+0100"
     },
-    "title": "Fahrtbehinderung\nFalschparker"
+    "title": "Fahrtbehinderung\nSchlechte Wetterverhältnisse"
    },
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nFalschparker",
-    "name": "R561-102",
+    "description": "Fahrtbehinderung\nSchlechte Wetterverhältnisse",
+    "name": "R855-438",
     "owner": "WL",
-    "parentName": "R561-102",
+    "parentName": "R855-438",
     "priority": "1",
     "reasonId": 0,
     "reasonName": "undefined",
     "refTrafficInfoCategoryId": 3,
     "relatedLines": [
-     "2"
+     "38A"
     ],
     "relatedStops": [
-     561
+     855
     ],
     "time": {
-     "end": "2026-12-08T19:46:00.000+0100",
-     "start": "2026-12-08T18:46:45.000+0100"
+     "end": "2026-12-08T20:33:00.000+0100",
+     "start": "2026-12-08T19:35:55.000+0100"
     },
-    "title": "Fahrtbehinderung\nFalschparker"
+    "title": "Fahrtbehinderung\nSchlechte Wetterverhältnisse"
    },
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nFalschparker",
-    "name": "R561-110",
+    "description": "Fahrtbehinderung\nSchlechte Wetterverhältnisse",
+    "name": "R856-438",
     "owner": "WL",
-    "parentName": "R561-110",
+    "parentName": "R856-438",
     "priority": "1",
     "reasonId": 0,
     "reasonName": "undefined",
     "refTrafficInfoCategoryId": 3,
     "relatedLines": [
-     "10"
+     "38A"
     ],
     "relatedStops": [
-     561
+     856
     ],
     "time": {
-     "end": "2026-12-08T19:46:00.000+0100",
-     "start": "2026-12-08T18:47:15.000+0100"
+     "end": "2026-12-08T20:33:00.000+0100",
+     "start": "2026-12-08T19:35:55.000+0100"
     },
-    "title": "Fahrtbehinderung\nFalschparker"
+    "title": "Fahrtbehinderung\nSchlechte Wetterverhältnisse"
    },
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nFalschparker",
-    "name": "R562-102",
+    "description": "Fahrtbehinderung\nSchlechte Wetterverhältnisse",
+    "name": "R857-438",
     "owner": "WL",
-    "parentName": "R562-102",
+    "parentName": "R857-438",
     "priority": "1",
     "reasonId": 0,
     "reasonName": "undefined",
     "refTrafficInfoCategoryId": 3,
     "relatedLines": [
-     "2"
+     "38A"
     ],
     "relatedStops": [
-     562
+     857
     ],
     "time": {
-     "end": "2026-12-08T19:46:00.000+0100",
-     "start": "2026-12-08T18:46:45.000+0100"
+     "end": "2026-12-08T20:33:00.000+0100",
+     "start": "2026-12-08T19:35:55.000+0100"
     },
-    "title": "Fahrtbehinderung\nFalschparker"
+    "title": "Fahrtbehinderung\nSchlechte Wetterverhältnisse"
    },
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nFalschparker",
-    "name": "R562-110",
+    "description": "Fahrtbehinderung\nSchlechte Wetterverhältnisse",
+    "name": "R859-438",
     "owner": "WL",
-    "parentName": "R562-110",
+    "parentName": "R859-438",
     "priority": "1",
     "reasonId": 0,
     "reasonName": "undefined",
     "refTrafficInfoCategoryId": 3,
     "relatedLines": [
-     "10"
+     "38A"
     ],
     "relatedStops": [
-     562
+     859
     ],
     "time": {
-     "end": "2026-12-08T19:46:00.000+0100",
-     "start": "2026-12-08T18:47:15.000+0100"
+     "end": "2026-12-08T20:33:00.000+0100",
+     "start": "2026-12-08T19:35:55.000+0100"
     },
-    "title": "Fahrtbehinderung\nFalschparker"
+    "title": "Fahrtbehinderung\nSchlechte Wetterverhältnisse"
    },
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nFalschparker",
-    "name": "R563-110",
+    "description": "Fahrtbehinderung\nSchlechte Wetterverhältnisse",
+    "name": "R863-438",
     "owner": "WL",
-    "parentName": "R563-110",
+    "parentName": "R863-438",
     "priority": "1",
     "reasonId": 0,
     "reasonName": "undefined",
     "refTrafficInfoCategoryId": 3,
     "relatedLines": [
-     "10"
+     "38A"
     ],
     "relatedStops": [
-     563
+     863
     ],
     "time": {
-     "end": "2026-12-08T19:46:00.000+0100",
-     "start": "2026-12-08T18:47:15.000+0100"
+     "end": "2026-12-08T20:33:00.000+0100",
+     "start": "2026-12-08T19:35:55.000+0100"
     },
-    "title": "Fahrtbehinderung\nFalschparker"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nFalschparker",
-    "name": "R564-110",
-    "owner": "WL",
-    "parentName": "R564-110",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "10"
-    ],
-    "relatedStops": [
-     564
-    ],
-    "time": {
-     "end": "2026-12-08T19:46:00.000+0100",
-     "start": "2026-12-08T18:47:15.000+0100"
-    },
-    "title": "Fahrtbehinderung\nFalschparker"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nFalschparker",
-    "name": "R565-110",
-    "owner": "WL",
-    "parentName": "R565-110",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "10"
-    ],
-    "relatedStops": [
-     565
-    ],
-    "time": {
-     "end": "2026-12-08T19:46:00.000+0100",
-     "start": "2026-12-08T18:47:15.000+0100"
-    },
-    "title": "Fahrtbehinderung\nFalschparker"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nFalschparker",
-    "name": "R566-110",
-    "owner": "WL",
-    "parentName": "R566-110",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "10"
-    ],
-    "relatedStops": [
-     566
-    ],
-    "time": {
-     "end": "2026-12-08T19:48:00.000+0100",
-     "start": "2026-12-08T18:49:15.000+0100"
-    },
-    "title": "Fahrtbehinderung\nFalschparker"
+    "title": "Fahrtbehinderung\nSchlechte Wetterverhältnisse"
    },
    {
     "alertCause": "undefined alert cause",

@@ -3,53 +3,29 @@
  "description": "Display-board tickers (stoerungkurz) of Wiener-Linien incidents WL marked resolved. src/providers/wl_resolved.py drops them while WL still sends them; key = name|start|title. owners: name|start of each ticker -> the incident its start dates, the ticker's title then and, for a ticker rewritten for a newer incident, that incident's begin (rewritten_starts).",
  "tickers": [],
  "owners": {
-  "R1366-102|2026-12-08T18:49:22.000+0100": {
-   "incident": "I20261208-0019",
-   "title": "Fahrtbehinderung\nFalschparker"
+  "R824-438|2026-12-08T19:35:55.000+0100": {
+   "incident": "I20261208-0020",
+   "title": "Fahrtbehinderung\nSchlechte Wetterverhältnisse"
   },
-  "R1367-102|2026-12-08T18:49:22.000+0100": {
-   "incident": "I20261208-0019",
-   "title": "Fahrtbehinderung\nFalschparker"
+  "R855-438|2026-12-08T19:35:55.000+0100": {
+   "incident": "I20261208-0020",
+   "title": "Fahrtbehinderung\nSchlechte Wetterverhältnisse"
   },
-  "R3468-110|2026-12-08T18:47:22.000+0100": {
-   "incident": "I20261208-0019",
-   "title": "Fahrtbehinderung\nFalschparker"
+  "R856-438|2026-12-08T19:35:55.000+0100": {
+   "incident": "I20261208-0020",
+   "title": "Fahrtbehinderung\nSchlechte Wetterverhältnisse"
   },
-  "R560-102|2026-12-08T18:46:45.000+0100": {
-   "incident": "I20261208-0019",
-   "title": "Fahrtbehinderung\nFalschparker"
+  "R857-438|2026-12-08T19:35:55.000+0100": {
+   "incident": "I20261208-0020",
+   "title": "Fahrtbehinderung\nSchlechte Wetterverhältnisse"
   },
-  "R561-102|2026-12-08T18:46:45.000+0100": {
-   "incident": "I20261208-0019",
-   "title": "Fahrtbehinderung\nFalschparker"
+  "R859-438|2026-12-08T19:35:55.000+0100": {
+   "incident": "I20261208-0020",
+   "title": "Fahrtbehinderung\nSchlechte Wetterverhältnisse"
   },
-  "R561-110|2026-12-08T18:47:15.000+0100": {
-   "incident": "I20261208-0019",
-   "title": "Fahrtbehinderung\nFalschparker"
-  },
-  "R562-102|2026-12-08T18:46:45.000+0100": {
-   "incident": "I20261208-0019",
-   "title": "Fahrtbehinderung\nFalschparker"
-  },
-  "R562-110|2026-12-08T18:47:15.000+0100": {
-   "incident": "I20261208-0019",
-   "title": "Fahrtbehinderung\nFalschparker"
-  },
-  "R563-110|2026-12-08T18:47:15.000+0100": {
-   "incident": "I20261208-0019",
-   "title": "Fahrtbehinderung\nFalschparker"
-  },
-  "R564-110|2026-12-08T18:47:15.000+0100": {
-   "incident": "I20261208-0019",
-   "title": "Fahrtbehinderung\nFalschparker"
-  },
-  "R565-110|2026-12-08T18:47:15.000+0100": {
-   "incident": "I20261208-0019",
-   "title": "Fahrtbehinderung\nFalschparker"
-  },
-  "R566-110|2026-12-08T18:49:15.000+0100": {
-   "incident": "I20261208-0019",
-   "title": "Fahrtbehinderung\nFalschparker"
+  "R863-438|2026-12-08T19:35:55.000+0100": {
+   "incident": "I20261208-0020",
+   "title": "Fahrtbehinderung\nSchlechte Wetterverhältnisse"
   }
  }
 }
