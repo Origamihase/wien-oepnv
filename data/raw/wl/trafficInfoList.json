@@ -6,7 +6,7 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20260925-0011, I20260909-0007"
+    "trafficInfoNameList": "I20261208-0010-F01, I20260925-0011, I20260909-0007"
    },
    {
     "id": 3,
@@ -132,6 +132,54 @@
      "start": "2026-09-25T08:55:00.000+0200"
     },
     "title": "26E: Gleisbauarbeiten"
+   },
+   {
+    "alertCause": "police activity",
+    "alertCauseId": 3,
+    "attributes": {
+     "relatedLineTypes": {
+      "43A": "ptBusCity"
+     }
+    },
+    "description": "Linie 43A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 43A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 43A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 43A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "43A: Polizeieinsatz"
+      }
+     }
+    ],
+    "name": "I20261208-0010-F01",
+    "owner": "WL",
+    "parentName": "I20261208-0010",
+    "priority": "1",
+    "reasonId": 47,
+    "reasonName": "Polizeieinsatz",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "43A"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 443,
+      "lineName": "43A",
+      "vehicleType": "ptBusCity"
+     }
+    ],
+    "relatedStops": [
+     869
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-08T10:46:00.000+0100",
+     "end": "2026-12-08T11:15:00.000+0100",
+     "lastUpdate": "2026-12-08T10:53:00.000+0100",
+     "start": "2026-12-08T10:30:00.000+0100"
+    },
+    "title": "43A: Polizeieinsatz"
    },
    {
     "alertCause": "undefined alert cause",
