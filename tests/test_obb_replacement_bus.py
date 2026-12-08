@@ -44,7 +44,7 @@ def _wl(title: str, description: str | None) -> dict[str, Any]:
 
 def test_the_live_item_after_the_post_filter() -> None:
     (item,) = bf._post_filter_wl([dict(LIVE)])
-    assert (item["title"], item["description"]) == ("S80: ÖBB-Ersatzbus", "Bhf. Hütteldorf")
+    assert (item["title"], item["description"]) == ("S80: ÖBB-Ersatzbus", "Hütteldorf")  # timetable name (2026-12-08, wl_station_names)
     assert item["guid"] == LIVE["guid"]  # identity and first_seen stay
 
 
@@ -54,7 +54,7 @@ def test_the_live_item_as_published() -> None:
     end = datetime(2026, 9, 25, 21, 0, tzinfo=UTC)
     formatted = bf._format_item_content(cast(FeedItem, item), ident="t", starts_at=start, ends_at=end)
     assert formatted.title_out == "S80: ÖBB-Ersatzbus"
-    assert formatted.desc_text_truncated == "Bhf. Hütteldorf [Am\u00a025.09.]"
+    assert formatted.desc_text_truncated == "Hütteldorf [Am\u00a025.09.]"
 
 
 @pytest.mark.parametrize(

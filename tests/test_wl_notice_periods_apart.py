@@ -90,10 +90,10 @@ def test_two_runs_a_week_apart_stay_two_notices(monkeypatch: pytest.MonkeyPatch)
 
 
 def test_the_earlier_run_keeps_the_guid_in_either_order(monkeypatch: pytest.MonkeyPatch) -> None:
-    from src.providers import wl_fetch
+    from src.providers.wl_topic_key import _topic_key_from_title
     from src.utils.ids import make_guid
 
-    bundle = make_guid("wl", "Hinweis", wl_fetch._topic_key_from_title("18: Laufveranstaltung"), "18")
+    bundle = make_guid("wl", "Hinweis", _topic_key_from_title("18: Laufveranstaltung"), "18")
     for news in (_two_runs(), list(reversed(_two_runs()))):
         by_guid = {e["guid"]: e for e in _fetch(monkeypatch, news)}
         assert by_guid[bundle]["starts_at"] == _day(2)
