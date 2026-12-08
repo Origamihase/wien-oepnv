@@ -292,6 +292,14 @@ def _drop_contained_routes(
     A route is part of another when each of its ends is an end of the
     other or lies on the way between them (:func:`_lies_on_route`).
     Routes that are not part of another one stay as they are.
+
+    Two routes can each be part of the other: ``Wien Meidling ↔
+    Gramatneusiedl`` and ``Wien Hauptbahnhof ↔ Gramatneusiedl`` share an end,
+    and Wien Meidling and Wien Hauptbahnhof lie within the corridor of each
+    other's stretch. Dropping both left no route at all (the station
+    directory of 6 December 2026 moved Wien Hauptbahnhof by 22 metres, and
+    the title builder failed). Of such a pair the longer stretch stays, on
+    equal length the one ÖBB lists first: the title always keeps a route.
     """
     if len(pairs) < 2:
         return pairs
@@ -304,10 +312,30 @@ def _drop_contained_routes(
             for name in inner
         )
 
+    def length(pair: tuple[str, str]) -> float:
+        start, end = infos.get(pair[0]), infos.get(pair[1])
+        if start is None or end is None:
+            return 0.0
+        s_lat, s_lon, e_lat, e_lon = start.latitude, start.longitude, end.latitude, end.longitude
+        if s_lat is None or s_lon is None or e_lat is None or e_lon is None:
+            return 0.0
+        return calculate_distance_meters(s_lat, s_lon, e_lat, e_lon)
+
+    def yields_to(index: int, other_index: int) -> bool:
+        pair, other = pairs[index], pairs[other_index]
+        if not part_of(pair, other):
+            return False
+        if not part_of(other, pair):
+            return True
+        return (length(other), -other_index) > (length(pair), -index)
+
     return [
         pair
-        for pair in pairs
-        if not any(other is not pair and part_of(pair, other) for other in pairs)
+        for index, pair in enumerate(pairs)
+        if not any(
+            other_index != index and yields_to(index, other_index)
+            for other_index in range(len(pairs))
+        )
     ]
 
 
