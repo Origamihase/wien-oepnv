@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261208-0024, I20261208-0025, I20260909-0007, I20261208-0023, I20260925-0011"
+    "trafficInfoNameList": "I20260909-0007, I20260925-0011, I20261208-0024-F01, I20261208-0024-F02, I20261208-0025, I20261208-0026"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R318-437, R293-474, R2345-127, R2380-626, R2379-626, R2373-126, R2373-127, R2373-125, R2372-125, R2371-125, R2343-125, R2378-626, R2343-626, R2558-125, R2370-125, R2359-125, R3886-480, R1974-466, R17-0, R47-0, R5200-438, R855-438, R521-140, R192-140, R143-140, R141-140, R193-141, R192-141, R1311-141, R1312-141, R1310-141, R144-140, R146-140, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R293-474, R318-437, R2380-626, R2379-626, R2373-126, R2373-127, R2373-125, R2372-125, R2371-125, R2370-125, R2359-125, R2343-626, R2378-626, R2345-127, R2558-125, R2343-125, R3886-480, R1974-466, R17-0, R47-0, R5200-438, R855-438, R143-140, R141-140, R192-140, R521-140, R193-141, R192-141, R1310-141, R1312-141, R1311-141, R146-140, R144-140, R177-0, R189-0, R192-0, R190-0, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -134,72 +134,26 @@
     "title": "26E: Gleisbauarbeiten"
    },
    {
-    "alertCause": "defective vehicle",
-    "alertCauseId": 53,
-    "attributes": {
-     "relatedLineTypes": {
-      "U1": "ptMetro"
-     }
-    },
-    "description": "Linie U1: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
-    "descriptionHTML": "<p><strong>Linie U1:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Schadhaftes Fahrzeug.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p><strong>Linie U1:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Schadhaftes Fahrzeug.</p>",
-       "descriptionPlain": "Linie U1: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
-       "title": "U1: Verspätungen"
-      }
-     }
-    ],
-    "name": "I20261208-0023",
-    "owner": "WL",
-    "parentName": "I20261208-0023",
-    "priority": "1",
-    "reasonId": 20,
-    "reasonName": "Schadhaftes Fahrzeug",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "U1"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 301,
-      "lineName": "U1",
-      "vehicleType": "ptMetro"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-08T19:26:00.000+0100",
-     "lastUpdate": "2026-12-08T19:26:00.000+0100",
-     "resume": "2026-12-08T19:26:00.000+0100",
-     "start": "2026-12-08T19:26:00.000+0100"
-    },
-    "title": "U1: Verspätungen"
-   },
-   {
     "alertCause": "vehicle on the line",
     "alertCauseId": 71,
     "attributes": {
      "relatedLineTypes": {
-      "40": "ptTram",
-      "41": "ptTram"
+      "40": "ptTram"
      }
     },
-    "description": "Linie 40: Fahrtbehinderung in Richtung Gersthof, Herbeckstraße. Linie 41: Fahrtbehinderung in Richtung Pötzleinsdorf. Voraussichtliche Dauer: 21:30 Uhr. Grund: Falschparker im Bereich Währinger Straße 156.",
-    "descriptionHTML": "<p><strong>Linie 40:</strong><br>Fahrtbehinderung in Richtung Gersthof, Herbeckstraße.<br><br><strong>Linie 41:</strong><br>Fahrtbehinderung in Richtung Pötzleinsdorf.<br></p><p>Voraussichtliche Dauer: 21:30 Uhr.</p><p>Grund: Falschparker im Bereich Währinger Straße 156.</p>",
+    "description": "Linie 40: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 40: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p><strong>Linie 40:</strong><br>Fahrtbehinderung in Richtung Gersthof, Herbeckstraße.<br><br><strong>Linie 41:</strong><br>Fahrtbehinderung in Richtung Pötzleinsdorf.<br></p><p>Voraussichtliche Dauer: 21:30 Uhr.</p><p>Grund: Falschparker im Bereich Währinger Straße 156.</p>",
-       "descriptionPlain": "Linie 40: Fahrtbehinderung in Richtung Gersthof, Herbeckstraße. Linie 41: Fahrtbehinderung in Richtung Pötzleinsdorf. Voraussichtliche Dauer: 21:30 Uhr. Grund: Falschparker im Bereich Währinger Straße 156.",
-       "title": "40, 41: Falschparker"
+       "descriptionHtml": "<p>Linie 40: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 40: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "40: Falschparker"
       }
      }
     ],
     "location": "Währinger Straße 156",
-    "name": "I20261208-0024",
+    "name": "I20261208-0024-F01",
     "owner": "WL",
     "parentName": "I20261208-0024",
     "priority": "1",
@@ -207,15 +161,55 @@
     "reasonName": "Falschparker",
     "refTrafficInfoCategoryId": 2,
     "relatedLines": [
-     "40",
-     "41"
+     "40"
     ],
     "relatedLinesDetails": [
      {
       "lineId": 140,
       "lineName": "40",
       "vehicleType": "ptTram"
-     },
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-08T21:14:00.000+0100",
+     "lastUpdate": "2026-12-08T21:14:00.000+0100",
+     "resume": "2026-12-08T21:14:00.000+0100",
+     "start": "2026-12-08T20:53:00.000+0100"
+    },
+    "title": "40: Falschparker"
+   },
+   {
+    "alertCause": "vehicle on the line",
+    "alertCauseId": 71,
+    "attributes": {
+     "relatedLineTypes": {
+      "41": "ptTram"
+     }
+    },
+    "description": "Linie 41: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 41: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 41: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 41: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "41: Falschparker"
+      }
+     }
+    ],
+    "location": "Währinger Straße 156",
+    "name": "I20261208-0024-F02",
+    "owner": "WL",
+    "parentName": "I20261208-0024",
+    "priority": "1",
+    "reasonId": 25,
+    "reasonName": "Falschparker",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "41"
+    ],
+    "relatedLinesDetails": [
      {
       "lineId": 141,
       "lineName": "41",
@@ -224,11 +218,12 @@
     ],
     "status": "active",
     "time": {
-     "created": "2026-12-08T20:54:00.000+0100",
-     "lastUpdate": "2026-12-08T20:54:00.000+0100",
+     "created": "2026-12-08T21:14:00.000+0100",
+     "lastUpdate": "2026-12-08T21:14:00.000+0100",
+     "resume": "2026-12-08T21:14:00.000+0100",
      "start": "2026-12-08T20:53:00.000+0100"
     },
-    "title": "40, 41: Falschparker"
+    "title": "41: Falschparker"
    },
    {
     "alertCause": "poor weather",
@@ -273,6 +268,51 @@
      "start": "2026-12-08T20:55:00.000+0100"
     },
     "title": "38A: Aktuelle Wetterlage"
+   },
+   {
+    "alertCause": "poor weather",
+    "alertCauseId": 85,
+    "attributes": {
+     "relatedLineTypes": {
+      "49A": "ptBusCity"
+     }
+    },
+    "description": "Linie 49A: Fahrtbehinderung in Richtung Bahnhof Hütteldorf S U. Grund: Aktuelle Wetterlage im Bereich Samptwandnergasse.",
+    "descriptionHTML": "<p>Linie 49A:<br>Fahrtbehinderung in Richtung Bahnhof Hütteldorf S U.</p><p>Grund: Aktuelle Wetterlage im Bereich Samptwandnergasse.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 49A:<br>Fahrtbehinderung in Richtung Bahnhof Hütteldorf S U.</p><p>Grund: Aktuelle Wetterlage im Bereich Samptwandnergasse.</p>",
+       "descriptionPlain": "Linie 49A: Fahrtbehinderung in Richtung Bahnhof Hütteldorf S U. Grund: Aktuelle Wetterlage im Bereich Samptwandnergasse.",
+       "title": "49A: Aktuelle Wetterlage"
+      }
+     }
+    ],
+    "location": "Samptwandnergasse",
+    "name": "I20261208-0026",
+    "owner": "WL",
+    "parentName": "I20261208-0026",
+    "priority": "1",
+    "reasonId": 40,
+    "reasonName": "Aktuelle Wetterlage",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "49A"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 449,
+      "lineName": "49A",
+      "vehicleType": "ptBusCity"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-08T21:18:00.000+0100",
+     "lastUpdate": "2026-12-08T21:18:00.000+0100",
+     "start": "2026-12-08T21:15:00.000+0100"
+    },
+    "title": "49A: Aktuelle Wetterlage"
    },
    {
     "alertCause": "undefined alert cause",
@@ -454,6 +494,86 @@
      "start": "2026-12-08T15:27:32.000+0100"
     },
     "title": "Kein Halt\nbis 22:30 Uhr\nNo Stop\nuntil 10:30 PM"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Falschparker\nUmleitung bis\nGersthof < über\nLinien 42 und 9!",
+    "name": "R177-0",
+    "owner": "WL",
+    "parentName": "R177-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     177
+    ],
+    "time": {
+     "end": "2026-12-08T22:02:00.000+0100",
+     "start": "2026-12-08T21:03:00.000+0100"
+    },
+    "title": "Falschparker\nUmleitung bis\nGersthof < über\nLinien 42 und 9!"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Falschparker\nUmleitung bis\nGersthof < über\nLinien 42 und 9!",
+    "name": "R189-0",
+    "owner": "WL",
+    "parentName": "R189-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     189
+    ],
+    "time": {
+     "end": "2026-12-08T22:02:00.000+0100",
+     "start": "2026-12-08T21:03:00.000+0100"
+    },
+    "title": "Falschparker\nUmleitung bis\nGersthof < über\nLinien 42 und 9!"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Falschparker\nUmleitung bis\nGersthof < über\nLinien 42 und 9!",
+    "name": "R190-0",
+    "owner": "WL",
+    "parentName": "R190-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     190
+    ],
+    "time": {
+     "end": "2026-12-08T22:02:00.000+0100",
+     "start": "2026-12-08T21:03:00.000+0100"
+    },
+    "title": "Falschparker\nUmleitung bis\nGersthof < über\nLinien 42 und 9!"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Falschparker\nUmleitung bis\nGersthof < über\nLinien 42 und 9!",
+    "name": "R192-0",
+    "owner": "WL",
+    "parentName": "R192-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     192
+    ],
+    "time": {
+     "end": "2026-12-08T22:02:00.000+0100",
+     "start": "2026-12-08T21:03:00.000+0100"
+    },
+    "title": "Falschparker\nUmleitung bis\nGersthof < über\nLinien 42 und 9!"
    },
    {
     "alertCause": "undefined alert cause",
