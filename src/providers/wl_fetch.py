@@ -86,6 +86,7 @@ from .wl_ticker_fold import (
     _is_headline_only,
     _says_nothing_new,
 )
+from .wl_phases import _phase_key, _phase_guids
 from .wl_aggregates import (
     _drop_covered_aggregates,
     _drop_covered_subsets,
@@ -420,15 +421,17 @@ def fetch_events(timeout: int = 20) -> list[dict[str, Any]]:
             )
 
     # C) Bündelung: LINIEN-SET + TOPIC
+    # Ein Hinweis mit eigenem Zeitraum bleibt eine eigene Meldung (``wl_phases``).
     buckets: dict[str, dict[str, Any]] = {}
+    phases: dict[str, list[str]] = {}
     for ev in raw:
         line_toks_sorted = ",".join(sorted(_line_tokens_from_pairs(ev["lines_pairs"])))
-        key = make_guid(
+        key = _phase_key(phases, buckets, ev, make_guid(
             "wl",
             ev["category"],
             ev["topic_key"],
             line_toks_sorted,
-        )
+        ))
         b = buckets.get(key)
         if not b:
             buckets[key] = {
@@ -494,7 +497,8 @@ def fetch_events(timeout: int = 20) -> list[dict[str, Any]]:
             # was running. Disruptions keep the latest start: WL reuses old
             # display tickers for a new incident, and their stale start
             # would date it back (docs/architecture.md, 27.09.). An unknown
-            # start never erases a known one.
+            # start never erases a known one. Phases with days between them
+            # are separate items since 08.12.2026 (``wl_phases``).
             es, bs = ev["starts_at"], b["starts_at"]
             if es and (
                 not bs or (es < bs if b["category"] == "Hinweis" else es > bs)
@@ -519,9 +523,9 @@ def fetch_events(timeout: int = 20) -> list[dict[str, Any]]:
     # Störung übernehmen (Begründung am Helfer).
     _fold_display_tickers(buckets)
 
-    # D) Finale Items mit Linien-Präfix im Titel
+    # D) Finale Items mit Linien-Präfix im Titel; der Schlüssel ist die GUID
     items: list[dict[str, Any]] = []
-    for b in buckets.values():
+    for guid, b in _phase_guids(phases, buckets).items():
         lines_disp = _line_display_from_pairs(b["lines_pairs"])
         lines_tok = set(_line_tokens_from_pairs(b["lines_pairs"]))
 
@@ -561,12 +565,6 @@ def fetch_events(timeout: int = 20) -> list[dict[str, Any]]:
         # Keine aggressive HTML-Entfernung mehr (Task: Fix h2Artifacts)
         desc = re.sub(r"\s{2,}", " ", desc).strip()
 
-        guid = make_guid(
-            "wl",
-            b["category"],
-            b["topic_key"],
-            ",".join(sorted(lines_tok)),
-        )
         items.append(
             {
                 "source": b["source"],

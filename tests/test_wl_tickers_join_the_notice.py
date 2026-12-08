@@ -191,3 +191,45 @@ def test_main_takes_the_tickers_into_the_notice() -> None:
          patch.object(part(bf, "outputs"), "write_feed_health_json", MagicMock()):
         assert bf.main() == 0
     assert rendered[0] == ["D: Gleisbauarbeiten Althanstraße"]
+
+
+NOTICE_RUN = (
+    "<h2>Laufveranstaltung</h2><p>Wegen einer Laufveranstaltung im Bereich der Hauptallee kommt es zu folgenden "
+    "Verkehrsmaßnahmen.</p><p><strong><u>Zeitraum:</u></strong><br>Sonntag, 06. Dezember, von etwa 09:00 Uhr bis "
+    "12:00 Uhr.</p><p><strong><u>Maßnahmen:</u></strong></p><p><u>Linie 18</u><br>Betrieb nur zwischen Burggasse, "
+    "Stadthalle U und Schlachthausgasse U.</p><p><strong><u>Ersatz:</u></strong><br>Linien U2 und U3.</p>"
+)
+
+
+def _run_on_06_12() -> list[FeedItem]:
+    """Line 18 on 06.12.2026 10:30 Vienna: the run's notice and WL's display tickers of it (issue #2255)."""
+    day = datetime(2026, 12, 5, 23, 0, tzinfo=UTC)  # 06.12. 00:00 Vienna
+    ticker_start = datetime(2026, 12, 6, 9, 10, 48, tzinfo=UTC)
+    ticker_end = datetime(2026, 12, 6, 11, 15, tzinfo=UTC)
+
+    def ticker(title: str, description: str, guid: str) -> FeedItem:
+        return _wl(title, description, "Störung", ticker_start, ticker_end, guid, f"wl|störung|L=18|TK={guid}")
+
+    return [
+        _wl("18: Laufveranstaltung", NOTICE_RUN, "Hinweis", day, day + timedelta(hours=12), "5838fded",
+            "wl|hinweis|L=18|D=2026-12-06|TK=18 laufveranstaltung"),
+        ticker("18: LCC - Lauf Betrieb ab Schlachthausgasse U", "LCC - Lauf\nBetrieb ab Schlachthausgasse U", "r2422"),
+        ticker("18: Fahrtbehinderung LCC - Lauf", "Fahrtbehinderung\nLCC - Lauf", "r2420"),
+    ]
+
+
+def test_the_tickers_of_a_run_go_up_in_its_notice() -> None:
+    # The display names the run ("LCC - Lauf"), the notice its kind
+    # ("Laufveranstaltung"): one word is the stem of the other.
+    (item,) = _built(_run_on_06_12())
+    assert (item["guid"], item["title"]) == ("5838fded", "18: Laufveranstaltung")
+
+
+def test_a_stem_needs_four_letters_and_is_no_street() -> None:
+    from src.feed_build.wl_notices import _shares_a_stem
+
+    assert _shares_a_stem("lcc - lauf", "Laufveranstaltung")
+    assert _shares_a_stem("bauarbeiten", "Gleisbauarbeiten Althanstraße")
+    assert not _shares_a_stem("lcc", "LCC-Herbstmarathon")
+    assert not _shares_a_stem("polizeieinsatz", "Feuerwehreinsatz")
+    assert not _shares_a_stem("straßenbauarbeiten", "Inzersdorfer Straße # Leibnizgasse")
