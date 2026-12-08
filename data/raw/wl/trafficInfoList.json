@@ -6,7 +6,7 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261208-0005, I20261208-0009, I20260925-0011, I20260909-0007"
+    "trafficInfoNameList": "I20261208-0005, I20260925-0011, I20260909-0007"
    },
    {
     "id": 3,
@@ -180,50 +180,6 @@
      "start": "2026-12-08T05:01:00.000+0100"
     },
     "title": "U4: Rettungseinsatz"
-   },
-   {
-    "alertCause": "accident",
-    "alertCauseId": 77,
-    "attributes": {
-     "relatedLineTypes": {
-      "53A": "ptBusCity"
-     }
-    },
-    "description": "Linie 53A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsunfall.",
-    "descriptionHTML": "<p>Linie 53A:<br>Unregelmäßige Intervalle in beiden Richtungen.</p><p>Grund: Verkehrsunfall.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 53A:<br>Unregelmäßige Intervalle in beiden Richtungen.</p><p>Grund: Verkehrsunfall.</p>",
-       "descriptionPlain": "Linie 53A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsunfall.",
-       "title": "53A: Verkehrsunfall"
-      }
-     }
-    ],
-    "name": "I20261208-0009",
-    "owner": "WL",
-    "parentName": "I20261208-0009",
-    "priority": "1",
-    "reasonId": 12,
-    "reasonName": "Verkehrsunfall",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "53A"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 453,
-      "lineName": "53A",
-      "vehicleType": "ptBusCity"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-08T07:18:00.000+0100",
-     "lastUpdate": "2026-12-08T07:18:00.000+0100",
-     "start": "2026-12-08T07:18:00.000+0100"
-    },
-    "title": "53A: Verkehrsunfall"
    },
    {
     "alertCause": "undefined alert cause",
