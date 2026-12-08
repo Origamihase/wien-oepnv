@@ -75,6 +75,10 @@ class Haltestelle:
     station_id: str
     name: str
     diva: str | None
+    # The directory's own point of the stop, the last fallback where neither
+    # a haltepunkt nor the GTFS timetable has one (``entries``, 2026-12-08).
+    latitude: float | None = None
+    longitude: float | None = None
 
 
 @dataclass
@@ -121,10 +125,14 @@ def load_haltestellen(path: Path) -> dict[str, Haltestelle]:
         diva = row.get("DIVA", "DIVANR") or None
         if not station_id or not name:
             continue
+        lat = _coerce_float(row.get("WGS84_LAT", "LAT", "Latitude"))
+        lon = _coerce_float(row.get("WGS84_LON", "LON", "LONG", "Longitude"))
         mapping[station_id] = Haltestelle(
             station_id=station_id,
             name=name,
             diva=diva,
+            latitude=None if lat == 0.0 and lon == 0.0 else lat,
+            longitude=None if lat == 0.0 and lon == 0.0 else lon,
         )
     return mapping
 
@@ -145,6 +153,12 @@ def load_haltepunkte(path: Path) -> list[Haltepunkt]:
         lon = _coerce_float(row.get("WGS84_LON", "LON", "GEO_LON", "LONG", "Longitude"))
         if not station_id or not stop_id:
             continue
+        # WL writes "0000000000" for a stop without a coordinate (152 stops
+        # in the export of 06.12.2026, among them "Bahnhof Heiligenstadt S
+        # U" and "Stephansplatz U", which had real values the week before).
+        # A point at 0°/0° is no place in Vienna: the stop has no coordinate.
+        if lat == 0.0 and lon == 0.0:
+            lat = lon = None
         haltepunkt_records.append(
             Haltepunkt(
                 station_id=station_id,

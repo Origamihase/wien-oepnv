@@ -66,6 +66,16 @@ in einer Warnung.
 > Code änderten sich nur diese drei Einträge, um 5 bis 19 m, kein
 > `in_vienna`, kein `pendler`, keine Quarantäne.
 >
+> **Haltepunkte ohne Punkt (seit 2026-12-08):** Der WL-Export vom
+> 06.12.2026 schrieb für 152 Haltepunkte `0000000000` als Koordinate
+> (darunter „Bahnhof Heiligenstadt S U“ und „Stephansplatz U“). Ein Punkt
+> bei 0°/0° liegt nicht in Wien: `src/wl_stations/ogd_csv.py` liest ihn als
+> „keine Koordinate“ (`null` im Stationsverzeichnis). Hat eine Haltestelle
+> weder einen Haltepunkt mit Punkt noch einen Eintrag in den
+> GTFS-Fahrplandaten (Eibischweg, Friederike-Mayröcker-Straße,
+> Rothneusiedl, Spitzweg), nimmt `src/wl_stations/entries.py` den Punkt des
+> WL-Haltestellenverzeichnisses selbst.
+>
 > **Tote Stationsquellen fallen auf (seit 2026-10-25):** Scheitert ein
 > Abruf, rechnet der Stationslauf mit der letzten guten Kopie unter
 > `data/` weiter und bleibt grün. Jede gute Antwort (200 oder 304) stempelt

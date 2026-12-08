@@ -5,6 +5,10 @@
 start, so the running first phase read as works that only begin on 20.10.
 Disruptions keep the latest start: WL reuses old display tickers for a new
 incident, and their stale start must not date it back.
+
+Since 08.12.2026 only phases whose periods touch (give or take a day) form
+one item; "ab 20.10." after works until 15.10. is an item of its own
+(``src/providers/wl_phases.py``, issue #2255).
 """
 
 from __future__ import annotations
@@ -66,7 +70,10 @@ def _notice(title: str, start: datetime | None, end: datetime) -> dict[str, Any]
 
 
 def _phases() -> list[dict[str, Any]]:
-    later = _day(20)
+    # The second phase begins the day after the first ends: the two touch and
+    # stay one item. Phases with days between them are two items
+    # (``src/providers/wl_phases.py``, ``tests/test_wl_notice_periods_apart.py``).
+    later = _day(15)
     return [
         _notice("Gleisbauarbeiten", _day(-30), _day(14)),
         _notice(f"Gleisbauarbeiten ab {later:%d.%m.%Y}", _day(-5), _day(90)),

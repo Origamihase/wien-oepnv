@@ -104,6 +104,17 @@ Zwei Sorten, bewusst unterscheidbar:
   Haltestelle, die das Verzeichnis ohne ihn führt („Bahnhof Heiligenstadt“),
   bleibt Fließtext und wird übersetzt; der deutsche Feed ändert sich nicht
   (`tests/test_station_written_out_names.py`).
+  Seit 08.12.2026 (KI-Wächter, Issue #2255: „11A Station Heiligenstadt –
+  Sturgasse“) schreibt der Feed jede Station, die WLs Haltestellenverzeichnis
+  als „Bhf. X“ führt und WLs Fahrplandaten als „X“, in beiden Feeds „X“:
+  aus „Bahnhof Heiligenstadt“, „Bhf. Meidling“, „Bahnhof Hütteldorf S U“
+  wird „Heiligenstadt“, „Meidling“, „Hütteldorf“, auch in HTML-Hinweisen
+  („H&uuml;tteldorf“), schon beim Lesen des WL-Caches
+  (`src/feed_build/wl_station_names.py`, aus `_post_filter_wl`).
+  Betreiberentscheidung 2026-12-08: „Namen werden nicht übersetzt“, „Nutze
+  die offiziellen Namen aus dem Stationsverzeichnis“, Karten „Heiligenstadt
+  (Fahrplandaten)“ und „Ja, für alle neun“. Betriebsbahnhöfe („Bahnhof
+  Hernals“) und Straßen („Bahnhofstraße“) bleiben, wie WL sie schreibt.
   Seit dem KI-Wächter vom 08.11. auch WLs eigene zweiteilige
   Haltestellennamen (Ort und Haltestelle, `wl_stops` im Verzeichnis):
   „Laaer Berg, Kurpark Nordosteingang“, „Atzgersdorf, Friedhof“, „Liesing,

@@ -66,13 +66,58 @@ def _streets(text: str) -> set[str]:
     return {match.group(0).casefold() for match in _STREET_RE.finditer(text)}
 
 
-def _notice_names_cause(notice: FeedItem, cause: str) -> bool:
-    """Whether the title or the ``<h2>`` heading of *notice* names *cause* (a ``_cause_key``)."""
+# A display ticker names an event by its own name, the notice by its kind:
+# "18: LCC - Lauf / Betrieb ab Schlachthausgasse U" beside the notice "18:
+# Laufveranstaltung" ("Betrieb nur zwischen Burggasse, Stadthalle U und
+# Schlachthausgasse U", Sunday 06.12.2026 from about 09:00 to 12:00). Both
+# stood in the feed from 10:30 to 11:30 Vienna time (finding of the KI
+# watcher, issue #2255). One word of the two causes is the stem of the
+# other: a word of the ticker's cause that opens or closes a word of the
+# notice's title or heading, or the other way round ("Lauf" and
+# "Laufveranstaltung", "Bauarbeiten" and "Gleisbauarbeiten"), counts as the
+# same cause, for a notice of the ticker's operating day only (it ends by
+# 04:00 after the ticker's Vienna date, ``_of_its_day``; the live incident
+# of ``_yield_notices_to_incidents`` meets this anyway). A notice of weeks
+# keeps its tickers as before: "13A: Weihnachts-Einkaufssamstag / Betrieb
+# ab Neubaugasse" says more than "1A/2A/3A/13A: Weihnachtseinkaufstage
+# 2026" (until 19.12.) shows. The shorter word has at least four letters, so "LCC" or "U"
+# match nothing, and a street ("Ulmenstraße", "Inzersdorfer Straße") is a
+# place, not a cause. The street the two share and the notice's period
+# still decide as before.
+_MIN_STEM = 4
+_WORD_RE = re.compile(r"[^\W\d_]+", re.UNICODE)
+_STREET_WORD_RE = re.compile(rf"(?i:{_STREET_SUFFIXES})$")
+
+
+def _stem_words(text: str) -> set[str]:
+    """The words of *text* a cause may share a stem with: four letters and more, no street (see above)."""
+    return {
+        word for word in _WORD_RE.findall(text.lower())
+        if len(word) >= _MIN_STEM and not _STREET_WORD_RE.search(word)
+    }
+
+
+def _shares_a_stem(cause: str, text: str) -> bool:
+    """Whether a word of *cause* opens or closes a word of *text*, or the other way round (see above)."""
+    words = _stem_words(text)
+    for word in _stem_words(cause):
+        for other in words:
+            short, long_ = sorted((word, other), key=len)
+            if long_.startswith(short) or long_.endswith(short):
+                return True
+    return False
+
+
+def _notice_names_cause(notice: FeedItem, cause: str, stem: bool = False) -> bool:
+    """Whether the title or the ``<h2>`` heading of *notice* names *cause* (a ``_cause_key``).
+
+    With *stem* a shared word stem counts as well (``_shares_a_stem``).
+    """
     title = _rendered_title(notice)
     body = title[len(_ticker_prefix(title)):]
     heading = _HEADING_RE.match(str(notice.get("description") or ""))
     for text in (body, html_to_text(heading.group(1)) if heading else ""):
-        if f" {cause} " in f" {_cause_key(text)} ":
+        if f" {cause} " in f" {_cause_key(text)} " or (stem and _shares_a_stem(cause, text)):
             return True
     return False
 
@@ -153,6 +198,12 @@ def _relocated_stops_shown(item: FeedItem, notice: FeedItem) -> bool:
     )
 
 
+def _of_its_day(notice: FeedItem, item: FeedItem) -> bool:
+    """Whether *notice* ends with the WL operating day on which *item* began (``_service_day_end``)."""
+    start, end = _parse_datetime(item.get("starts_at")), _parse_datetime(notice.get("ends_at"))
+    return isinstance(start, datetime) and isinstance(end, datetime) and _to_utc(end) <= _service_day_end(start)
+
+
 def _works_shown(item: FeedItem, notices: Sequence[FeedItem]) -> FeedItem | None:
     """The notice whose planned works or relocated stops the WL disruption *item* only shows, if any."""
     if not _is_wl_ticker(item):
@@ -167,7 +218,7 @@ def _works_shown(item: FeedItem, notices: Sequence[FeedItem]) -> FeedItem | None
         if _notice_reported_live(notice, [item]) is not None:
             # A live incident the notice gives way to (``_yield_notices_to_incidents``).
             continue
-        if cause and _notice_names_cause(notice, cause) and _shares_a_street(item, notice):
+        if cause and _notice_names_cause(notice, cause, _of_its_day(notice, item)) and _shares_a_street(item, notice):
             return notice
         if _relocated_stops_shown(item, notice):
             return notice
@@ -326,7 +377,7 @@ def _notice_reported_live(notice: FeedItem, items: Sequence[FeedItem]) -> FeedIt
         if not lines <= set(_ticker_lines(item).split("/")):
             continue
         cause = _cause_key(_ticker_part(item).cause)
-        if cause and _notice_names_cause(notice, cause) and _shares_a_street(item, notice):
+        if cause and _notice_names_cause(notice, cause, stem=True) and _shares_a_street(item, notice):
             return item
     return None
 

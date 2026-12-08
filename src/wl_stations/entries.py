@@ -172,6 +172,44 @@ def _aggregate_coordinates(stops: Iterable[Haltepunkt]) -> tuple[float | None, f
     return avg_lat, avg_lon
 
 
+def _directory_point(station: Haltestelle) -> tuple[float | None, float | None]:
+    """The plausible point the stop directory gives *station*, else ``(None, None)``."""
+    if station.latitude is None or station.longitude is None:
+        return None, None
+    if not _is_plausible_wl_stop(station.latitude, station.longitude):
+        return None, None
+    return round(station.latitude, 6), round(station.longitude, 6)
+
+
+def _station_point(
+    station: Haltestelle,
+    stops: list[Haltepunkt],
+    gtfs_coordinates: Mapping[str, tuple[float, float]] | None,
+    station_identifier: str,
+) -> tuple[float | None, float | None]:
+    """The point of *station*: its haltepunkte, else the timetable, else the directory."""
+    latitude, longitude = _aggregate_coordinates(stops)
+    if latitude is None and gtfs_coordinates:
+        # Every OGD haltepunkt of this DIVA is missing or implausible:
+        # take the same stop from the WL GTFS timetable (same licensor,
+        # same licence). ``wl_stops`` keeps mirroring the OGD export.
+        fallback = gtfs_coordinates.get(str(station.diva or ""))
+        if fallback is not None:
+            log.info(
+                "WL station %s (%s): coordinate from the WL GTFS stops",
+                station.name,
+                station_identifier,
+            )
+            return fallback
+    if latitude is None:
+        # Neither a haltepunkt nor the timetable has a point: the
+        # directory's own point of the stop (WL export of 06.12.2026,
+        # "Eibischweg", "Rothneusiedl": every haltepunkt "0000000000",
+        # stop missing from the GTFS file).
+        return _directory_point(station)
+    return latitude, longitude
+
+
 def _alias_variants(
     station_name: str, canonical: str, resolved: str | None
 ) -> set[str]:
@@ -326,19 +364,7 @@ def build_wl_entries(
             aliases.add(f"Wien {display_label}")
         canonical = _canonical_name(display_label)
         aliases.add(canonical)
-        latitude, longitude = _aggregate_coordinates(stops)
-        if latitude is None and gtfs_coordinates:
-            # Every OGD haltepunkt of this DIVA is missing or implausible:
-            # take the same stop from the WL GTFS timetable (same licensor,
-            # same licence). ``wl_stops`` keeps mirroring the OGD export.
-            fallback = gtfs_coordinates.get(str(station.diva or ""))
-            if fallback is not None:
-                latitude, longitude = fallback
-                log.info(
-                    "WL station %s (%s): coordinate from the WL GTFS stops",
-                    station.name,
-                    station_identifier,
-                )
+        latitude, longitude = _station_point(station, stops, gtfs_coordinates, station_identifier)
         # Compute ``in_vienna`` from the aggregate (mean) coordinates
         # rather than any-stop-wins, so the flag stays consistent with
         # the coordinates that will land in the stations.json entry.
