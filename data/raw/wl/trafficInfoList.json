@@ -6,7 +6,7 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261208-0005, I20260925-0011, I20260909-0007"
+    "trafficInfoNameList": "I20260925-0011, I20260909-0007"
    },
    {
     "id": 3,
@@ -132,54 +132,6 @@
      "start": "2026-09-25T08:55:00.000+0200"
     },
     "title": "26E: Gleisbauarbeiten"
-   },
-   {
-    "alertCause": "emergency medical services",
-    "alertCauseId": 14,
-    "attributes": {
-     "relatedLineTypes": {
-      "U4": "ptMetro"
-     }
-    },
-    "description": "Linie U4: Unregelmäßige Intervalle in Richtung Hütteldorf. Grund: Rettungseinsatz.",
-    "descriptionHTML": "<p><strong>Linie U4:</strong><br>Unregelmäßige Intervalle in Richtung Hütteldorf.<br> <br><br>Grund: Rettungseinsatz.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p><strong>Linie U4:</strong><br>Unregelmäßige Intervalle in Richtung Hütteldorf.<br> <br><br>Grund: Rettungseinsatz.</p>",
-       "descriptionPlain": "Linie U4: Unregelmäßige Intervalle in Richtung Hütteldorf. Grund: Rettungseinsatz.",
-       "title": "U4: Rettungseinsatz"
-      }
-     }
-    ],
-    "name": "I20261208-0005",
-    "owner": "WL",
-    "parentName": "I20261208-0005",
-    "priority": "1",
-    "reasonId": 9,
-    "reasonName": "Rettungseinsatz",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "U4"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 304,
-      "lineName": "U4",
-      "vehicleType": "ptMetro"
-     }
-    ],
-    "relatedStops": [
-     4415
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-08T05:02:00.000+0100",
-     "lastUpdate": "2026-12-08T05:02:00.000+0100",
-     "resume": "2026-12-08T05:01:00.000+0100",
-     "start": "2026-12-08T05:01:00.000+0100"
-    },
-    "title": "U4: Rettungseinsatz"
    },
    {
     "alertCause": "undefined alert cause",
