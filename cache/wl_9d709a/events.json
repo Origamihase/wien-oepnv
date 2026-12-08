@@ -482,6 +482,22 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
+    "title": "14A: Fahrtbehinderung Falschparker",
+    "description": "Linie 14A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "e94432c96ceb2bf714fdb2aeb039719615f03e39a59552cafb0d232ee11539fc",
+    "pubDate": "2026-12-08T21:37:00+01:00",
+    "starts_at": "2026-12-08T21:37:34+01:00",
+    "ends_at": null,
+    "_identity": "wl|störung|L=14A|D=2026-12-08|TK=falschparker",
+    "_wl_ids": [
+      "I20261208-0027"
+    ],
+    "_incident_start": "2026-12-08T21:37:00+01:00"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
     "title": "18: Haltestelle Stadionbrücke im Rahmen des Straßenbahn-Neubaus der Linie 18 aufgelassen. Bitte auf nahegelegene Haltestellen ausweichen.",
     "description": "Haltestelle Stadionbrücke im Rahmen des Straßenbahn-Neubaus der Linie 18 aufgelassen. Bitte auf nahegelegene Haltestellen ausweichen.",
     "link": "https://www.wienerlinien.at/betriebsinfo",
@@ -686,30 +702,14 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
-    "title": "40: Fahrtbehinderung Falschparker",
+    "title": "40: Falschparker",
     "description": "Linie 40: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
     "link": "https://www.wienerlinien.at/betriebsinfo",
     "guid": "0b0aa3f3299c601e02b8ec8ee4e302f584612836c1e6bb3a6dcd683a3abc5919",
     "pubDate": "2026-12-08T20:53:00+01:00",
-    "starts_at": "2026-12-08T20:59:00+01:00",
+    "starts_at": "2026-12-08T20:53:00+01:00",
     "ends_at": null,
     "_identity": "wl|störung|L=40|D=2026-12-08|TK=falschparker",
-    "_wl_ids": [
-      "I20261208-0024"
-    ],
-    "_incident_start": "2026-12-08T20:53:00+01:00"
-  },
-  {
-    "source": "Wiener Linien",
-    "category": "Störung",
-    "title": "41: Fahrtbehinderung Falschparker",
-    "description": "Linie 41: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "ee62a8ad49a9b94bbfb4f9c1770efb6182d582605a00cbfbac9c4e16be335aaa",
-    "pubDate": "2026-12-08T20:53:00+01:00",
-    "starts_at": "2026-12-08T20:57:34+01:00",
-    "ends_at": null,
-    "_identity": "wl|störung|L=41|D=2026-12-08|TK=falschparker",
     "_wl_ids": [
       "I20261208-0024"
     ],
@@ -731,7 +731,7 @@
     "source": "Wiener Linien",
     "category": "Störung",
     "title": "49A: Aktuelle Wetterlage",
-    "description": "Linie 49A: Fahrtbehinderung in Richtung Bahnhof Hütteldorf S U. Grund: Aktuelle Wetterlage im Bereich Samptwandnergasse.",
+    "description": "Linie 49A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
     "link": "https://www.wienerlinien.at/betriebsinfo",
     "guid": "e6e4037ffd6221162a19135f05a4434f183e1ad194467f873cf32d27e3c44a85",
     "pubDate": "2026-12-08T21:15:00+01:00",
