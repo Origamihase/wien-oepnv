@@ -634,22 +634,6 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
-    "title": "30: Rettungseinsatz",
-    "description": "Linie 30: Unregelmäßige Intervalle in beiden Richtungen. Grund: Rettungseinsatz.",
-    "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "e651b94865f7e5efc9395cf803f518a69f762e0cb990649d58cf4f8152b3d3c7",
-    "pubDate": "2026-12-08T19:08:00+01:00",
-    "starts_at": "2026-12-08T19:08:00+01:00",
-    "ends_at": null,
-    "_identity": "wl|störung|L=30|D=2026-12-08|TK=rettungseinsatz",
-    "_wl_ids": [
-      "I20261208-0021"
-    ],
-    "_incident_start": "2026-12-08T19:08:00+01:00"
-  },
-  {
-    "source": "Wiener Linien",
-    "category": "Störung",
     "title": "37A: Busse halten Pasettistraße vor Hellwagstraße (bei Linie 5A)",
     "description": "Bauarbeiten\nBusse halten Pasettistraße vor Hellwagstraße (bei Linie 5A)",
     "link": "https://www.wienerlinien.at/betriebsinfo",
@@ -663,29 +647,57 @@
     "source": "Wiener Linien",
     "category": "Störung",
     "title": "38A: Aktuelle Wetterlage",
-    "description": "Linie 38A: Betrieb nur zwischen Bahnhof Heiligenstadt S U und Grinzing. Grund: Aktuelle Wetterlage.",
+    "description": "Linie 38A: Betrieb nur zwischen Bahnhof Heiligenstadt S U und Wagenwiese. Grund: Aktuelle Wetterlage.",
     "link": "https://www.wienerlinien.at/betriebsinfo",
     "guid": "94db80dcdaca0d2188e87c991f544884ab2e0990fa47b46c51577b520c88b2f1",
-    "pubDate": "2026-12-08T19:05:00+01:00",
-    "starts_at": "2026-12-08T19:05:00+01:00",
+    "pubDate": "2026-12-08T20:55:00+01:00",
+    "starts_at": "2026-12-08T20:55:00+01:00",
     "ends_at": null,
     "_identity": "wl|störung|L=38A|D=2026-12-08|TK=38a aktuelle wetterlage",
     "_wl_ids": [
-      "I20261208-0020"
+      "I20261208-0025"
     ],
-    "_incident_start": "2026-12-08T19:05:00+01:00"
+    "_incident_start": "2026-12-08T20:55:00+01:00"
   },
   {
     "source": "Wiener Linien",
     "category": "Störung",
-    "title": "38A: Fahrtbehinderung Schlechte Wetterverhältnisse",
-    "description": "Fahrtbehinderung\nSchlechte Wetterverhältnisse",
+    "title": "38A: Kein Betrieb zw. Wagenwiese und Kahlenberg",
+    "description": "Kein Betrieb zw.\nWagenwiese und Kahlenberg",
     "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "a9ef9d3499bfbb93865408f58fe78bd11ed8854d387694c5d1020accfd46582d",
-    "pubDate": "2026-12-08T19:35:55+01:00",
-    "starts_at": "2026-12-08T19:35:55+01:00",
-    "ends_at": "2026-12-08T20:33:00+01:00",
-    "_identity": "wl|störung|L=38A|D=2026-12-08|TK=fahrtbehinderung schlechte wetterverhältnisse"
+    "guid": "b898b9817915563fe470788b177f63bbedfc178530d9f448baa5781dcc95fc50",
+    "pubDate": "2026-12-08T20:36:01+01:00",
+    "starts_at": "2026-12-08T20:36:01+01:00",
+    "ends_at": "2026-12-08T22:15:00+01:00",
+    "_identity": "wl|störung|L=38A|D=2026-12-08|TK=kein betrieb zw wagenwiese und kahlenberg"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
+    "title": "38A: Wetterlage Derzeit kein Betrieb!",
+    "description": "Wetterlage\nDerzeit kein Betrieb!",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "6970569cc32bf741199e4a663bf1745da90ac064d5ece02f8776f6de517f687a",
+    "pubDate": "2026-12-08T20:37:01+01:00",
+    "starts_at": "2026-12-08T20:37:01+01:00",
+    "ends_at": "2026-12-08T23:59:59+01:00",
+    "_identity": "wl|störung|L=38A|D=2026-12-08|TK=wetterlage derzeit kein betrieb"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
+    "title": "40/41: Falschparker",
+    "description": "Linie 40: Fahrtbehinderung in Richtung Gersthof, Herbeckstraße. Linie 41: Fahrtbehinderung in Richtung Pötzleinsdorf. Voraussichtliche Dauer: 21:30 Uhr. Grund: Falschparker im Bereich Währinger Straße 156.",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "46770cbdcca7b3b0724e5953b64353d0a982642ac049261e3dfdc906c581b130",
+    "pubDate": "2026-12-08T20:53:00+01:00",
+    "starts_at": "2026-12-08T20:53:00+01:00",
+    "ends_at": null,
+    "_identity": "wl|störung|L=40,41|D=2026-12-08|TK=falschparker",
+    "_wl_ids": [
+      "I20261208-0024"
+    ],
+    "_incident_start": "2026-12-08T20:53:00+01:00"
   },
   {
     "source": "Wiener Linien",
