@@ -3,29 +3,53 @@
  "description": "Display-board tickers (stoerungkurz) of Wiener-Linien incidents WL marked resolved. src/providers/wl_resolved.py drops them while WL still sends them; key = name|start|title. owners: name|start of each ticker -> the incident its start dates, the ticker's title then and, for a ticker rewritten for a newer incident, that incident's begin (rewritten_starts).",
  "tickers": [],
  "owners": {
-  "R545-109|2026-12-08T13:32:46.000+0100": {
-   "incident": "I20261208-0014",
-   "title": "Fahrtbehinderung\nFalschparker"
+  "R2420-118|2026-12-08T14:48:55.000+0100": {
+   "incident": "I20261208-0016",
+   "title": "Fahrtbehinderung\nSchadhafter Zug"
   },
-  "R546-109|2026-12-08T13:32:46.000+0100": {
-   "incident": "I20261208-0014",
-   "title": "Fahrtbehinderung\nFalschparker"
+  "R2422-118|2026-12-08T14:53:26.000+0100": {
+   "incident": "I20261208-0016",
+   "title": "Schadhafter Zug\nBetrieb ab Schlachthausgasse U"
   },
-  "R547-109|2026-12-08T13:32:46.000+0100": {
-   "incident": "I20261208-0014",
-   "title": "Fahrtbehinderung\nFalschparker"
+  "R2632-118|2026-12-08T14:48:58.000+0100": {
+   "incident": "I20261208-0016",
+   "title": "Fahrtbehinderung\nSchadhafter Zug"
   },
-  "R548-109|2026-12-08T13:32:46.000+0100": {
-   "incident": "I20261208-0014",
-   "title": "Fahrtbehinderung\nFalschparker"
+  "R2750-118|2026-12-08T14:53:29.000+0100": {
+   "incident": "I20261208-0016",
+   "title": "Schadhafter Zug\nBetrieb ab Schlachthausgasse U"
   },
-  "R550-109|2026-12-08T13:32:46.000+0100": {
-   "incident": "I20261208-0014",
-   "title": "Fahrtbehinderung\nFalschparker"
+  "R3602-118|2026-12-08T14:48:58.000+0100": {
+   "incident": "I20261208-0016",
+   "title": "Fahrtbehinderung\nSchadhafter Zug"
   },
-  "R552-109|2026-12-08T13:32:46.000+0100": {
-   "incident": "I20261208-0014",
-   "title": "Fahrtbehinderung\nFalschparker"
+  "R3603-118|2026-12-08T14:48:58.000+0100": {
+   "incident": "I20261208-0016",
+   "title": "Fahrtbehinderung\nSchadhafter Zug"
+  },
+  "R3604-118|2026-12-08T14:48:58.000+0100": {
+   "incident": "I20261208-0016",
+   "title": "Fahrtbehinderung\nSchadhafter Zug"
+  },
+  "R3605-118|2026-12-08T14:53:29.000+0100": {
+   "incident": "I20261208-0016",
+   "title": "Schadhafter Zug\nBetrieb ab Schlachthausgasse U"
+  },
+  "R3606-118|2026-12-08T14:53:29.000+0100": {
+   "incident": "I20261208-0016",
+   "title": "Schadhafter Zug\nBetrieb ab Schlachthausgasse U"
+  },
+  "R3607-118|2026-12-08T14:53:29.000+0100": {
+   "incident": "I20261208-0016",
+   "title": "Schadhafter Zug\nBetrieb ab Schlachthausgasse U"
+  },
+  "R3608-118|2026-12-08T14:53:29.000+0100": {
+   "incident": "I20261208-0016",
+   "title": "Schadhafter Zug\nBetrieb ab Schlachthausgasse U"
+  },
+  "R3609-118|2026-12-08T14:53:29.000+0100": {
+   "incident": "I20261208-0016",
+   "title": "Schadhafter Zug\nBetrieb ab Schlachthausgasse U"
   }
  }
 }
