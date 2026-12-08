@@ -6,7 +6,7 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20260925-0011, I20260909-0007, I20261208-0025, I20261208-0024-F01"
+    "trafficInfoNameList": "I20260925-0011, I20260909-0007"
    },
    {
     "id": 3,
@@ -132,96 +132,6 @@
      "start": "2026-09-25T08:55:00.000+0200"
     },
     "title": "26E: Gleisbauarbeiten"
-   },
-   {
-    "alertCause": "vehicle on the line",
-    "alertCauseId": 71,
-    "attributes": {
-     "relatedLineTypes": {
-      "40": "ptTram"
-     }
-    },
-    "description": "Linie 40: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 40: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 40: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 40: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "40: Falschparker"
-      }
-     }
-    ],
-    "location": "Währinger Straße 156",
-    "name": "I20261208-0024-F01",
-    "owner": "WL",
-    "parentName": "I20261208-0024",
-    "priority": "1",
-    "reasonId": 25,
-    "reasonName": "Falschparker",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "40"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 140,
-      "lineName": "40",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-08T21:14:00.000+0100",
-     "lastUpdate": "2026-12-08T21:14:00.000+0100",
-     "resume": "2026-12-08T21:14:00.000+0100",
-     "start": "2026-12-08T20:53:00.000+0100"
-    },
-    "title": "40: Falschparker"
-   },
-   {
-    "alertCause": "poor weather",
-    "alertCauseId": 85,
-    "attributes": {
-     "relatedLineTypes": {
-      "38A": "ptBusCity"
-     }
-    },
-    "description": "Linie 38A: Betrieb nur zwischen Bahnhof Heiligenstadt S U und Wagenwiese. Grund: Aktuelle Wetterlage.",
-    "descriptionHTML": "<p>Linie 38A:<br>Betrieb nur zwischen Bahnhof Heiligenstadt S U und Wagenwiese.</p><p>Grund: Aktuelle Wetterlage.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 38A:<br>Betrieb nur zwischen Bahnhof Heiligenstadt S U und Wagenwiese.</p><p>Grund: Aktuelle Wetterlage.</p>",
-       "descriptionPlain": "Linie 38A: Betrieb nur zwischen Bahnhof Heiligenstadt S U und Wagenwiese. Grund: Aktuelle Wetterlage.",
-       "title": "38A: Aktuelle Wetterlage"
-      }
-     }
-    ],
-    "name": "I20261208-0025",
-    "owner": "WL",
-    "parentName": "I20261208-0025",
-    "priority": "1",
-    "reasonId": 40,
-    "reasonName": "Aktuelle Wetterlage",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "38A"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 438,
-      "lineName": "38A",
-      "vehicleType": "ptBusCity"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-08T20:56:00.000+0100",
-     "lastUpdate": "2026-12-08T20:56:00.000+0100",
-     "start": "2026-12-08T20:55:00.000+0100"
-    },
-    "title": "38A: Aktuelle Wetterlage"
    },
    {
     "alertCause": "undefined alert cause",
