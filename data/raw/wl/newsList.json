@@ -13,7 +13,7 @@
     "name": "aufzugsservice",
     "refPoiCategoryGroupId": -1,
     "title": "Aufzugsservice",
-    "trafficInfoNameList": "ftazW_97, ftazW_114, ftazW_1031270, ftazW_488, ftazW_1351712, ftazW_1016902, ftazW_2, ftazW_112, ftazW_582, ftazW_1031272, ftazW_3, ftazW_1031273, ftazW_1016903, ftazW_581, ftazW_283, ftazW_485, ftazW_146, ftazW_727, ftazW_1031267, ftazW_484, ftazW_147, ftazW_29, ftazW_1031268, ftazW_728"
+    "trafficInfoNameList": "ftazW_97, ftazW_114, ftazW_1031270, ftazW_488, ftazW_1351712, ftazW_1016902, ftazW_2, ftazW_112, ftazW_582, ftazW_1031272, ftazW_3, ftazW_1031273, ftazW_1016903, ftazW_581, ftazW_283, ftazW_485, ftazW_146, ftazW_727, ftazW_1031267, ftazW_484, ftazW_147, ftazW_29, ftazW_1031268, ftazW_728, ftazW_746, ftazW_1031285, ftazW_41"
    }
   ],
   "poiCategoryGroups": [
@@ -2698,6 +2698,45 @@
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
     "attributes": {
+     "ausBis": "11.12.2026 00:45",
+     "ausVon": "10.12.2026 20:45",
+     "location": "U2 Mittelbahnsteig - Ausgang Kapellenweg",
+     "rbls": [
+      4252,
+      4271
+     ],
+     "reason": "",
+     "relatedLines": [
+      "U2"
+     ],
+     "station": "Donauspital",
+     "status": "geplante Wartung",
+     "towards": "U2 beide Richtungen"
+    },
+    "description": "U2 Mittelbahnsteig - Ausgang Kapellenweg",
+    "elevatorId": "DP 02",
+    "name": "ftazW_1031285",
+    "parentName": "ftazW_1031285",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refPoiCategoryId": -1,
+    "relatedLines": [
+     "U2"
+    ],
+    "relatedStops": [
+     4252,
+     4271
+    ],
+    "time": {
+     "end": "2026-12-11T00:45:00.000+0100",
+     "start": "2026-12-10T20:45:00.000+0100"
+    },
+    "title": "Donauspital"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "attributes": {
      "ausBis": "09.12.2026 00:45",
      "ausVon": "08.12.2026 20:45",
      "location": "U1 Mittelbahnsteig - Zwischengeschoss Zugang Aufzug U4 - Ausgang Schwedenplatz",
@@ -2741,7 +2780,7 @@
     "attributes": {
      "ausBis": "08.12.2026 05:15",
      "ausVon": "08.12.2026 01:15",
-     "location": "Zwischengeschoss Zugang U4 - U1 Mittelbahnsteig",
+     "location": "U1 Mittelbahnsteig - Zwischengeschoss Zugang U4",
      "rbls": [
       4113,
       4116
@@ -2754,7 +2793,7 @@
      "status": "geplante Wartung",
      "towards": "U1 beide Richtungen"
     },
-    "description": "Zwischengeschoss Zugang U4 - U1 Mittelbahnsteig",
+    "description": "U1 Mittelbahnsteig - Zwischengeschoss Zugang U4",
     "elevatorId": "SP 03",
     "name": "ftazW_114",
     "parentName": "ftazW_114",
@@ -3040,6 +3079,43 @@
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
     "attributes": {
+     "ausBis": "11.12.2026 00:45",
+     "ausVon": "10.12.2026 20:45",
+     "location": "U1 Bahnsteig Richtung Leopoldau - Ausgang Schüttaustraße",
+     "rbls": [
+      4123
+     ],
+     "reason": "",
+     "relatedLines": [
+      "U1"
+     ],
+     "station": "Kaisermühlen-VIC",
+     "status": "geplante Wartung",
+     "towards": "U1 Leopoldau"
+    },
+    "description": "U1 Bahnsteig Richtung Leopoldau - Ausgang Schüttaustraße",
+    "elevatorId": "KM 01",
+    "name": "ftazW_41",
+    "parentName": "ftazW_41",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refPoiCategoryId": -1,
+    "relatedLines": [
+     "U1"
+    ],
+    "relatedStops": [
+     4123
+    ],
+    "time": {
+     "end": "2026-12-11T00:45:00.000+0100",
+     "start": "2026-12-10T20:45:00.000+0100"
+    },
+    "title": "Kaisermühlen-VIC"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "attributes": {
      "ausBis": "10.12.2026 05:15",
      "ausVon": "10.12.2026 01:15",
      "location": "U6 Bahnsteig Richtung Siebenhirten - Passage - Ausgang Anton Baumgartner Straße",
@@ -3124,8 +3200,8 @@
      ],
      "reason": "",
      "relatedLines": [
-      "U6",
-      "U4"
+      "U4",
+      "U6"
      ],
      "station": "Spittelau",
      "status": "geplante Wartung",
@@ -3139,8 +3215,8 @@
     "reasonName": "undefined",
     "refPoiCategoryId": -1,
     "relatedLines": [
-     "U6",
-     "U4"
+     "U4",
+     "U6"
     ],
     "relatedStops": [
      4439,
@@ -3163,8 +3239,8 @@
      "rbls": [],
      "reason": "",
      "relatedLines": [
-      "U1",
       "U2",
+      "U1",
       "U4"
      ],
      "station": "Karlsplatz",
@@ -3179,8 +3255,8 @@
     "reasonName": "undefined",
     "refPoiCategoryId": -1,
     "relatedLines": [
-     "U1",
      "U2",
+     "U1",
      "U4"
     ],
     "time": {
@@ -3289,6 +3365,45 @@
      "start": "2026-12-10T01:15:00.000+0100"
     },
     "title": "Roßauer Lände"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "attributes": {
+     "ausBis": "11.12.2026 00:45",
+     "ausVon": "10.12.2026 20:45",
+     "location": "U3 Mittelbahnsteig - Ausgang Kaiserebersdorfer Straße/Strachegasse",
+     "rbls": [
+      4937,
+      4938
+     ],
+     "reason": "",
+     "relatedLines": [
+      "U3"
+     ],
+     "station": "Simmering",
+     "status": "geplante Wartung",
+     "towards": "U3 beide Richtungen"
+    },
+    "description": "U3 Mittelbahnsteig - Ausgang Kaiserebersdorfer Straße/Strachegasse",
+    "elevatorId": "SA 03",
+    "name": "ftazW_746",
+    "parentName": "ftazW_746",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refPoiCategoryId": -1,
+    "relatedLines": [
+     "U3"
+    ],
+    "relatedStops": [
+     4937,
+     4938
+    ],
+    "time": {
+     "end": "2026-12-11T00:45:00.000+0100",
+     "start": "2026-12-10T20:45:00.000+0100"
+    },
+    "title": "Simmering"
    },
    {
     "alertCause": "undefined alert cause",

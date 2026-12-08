@@ -3,51 +3,7 @@
  "description": "Display-board tickers (stoerungkurz) of Wiener-Linien incidents WL marked resolved. src/providers/wl_resolved.py drops them while WL still sends them; key = name|start|title. owners: name|start of each ticker -> the incident its start dates, the ticker's title then and, for a ticker rewritten for a newer incident, that incident's begin (rewritten_starts).",
  "tickers": [],
  "owners": {
-  "R1538-152|2026-12-07T23:55:39.000+0100": {
-   "incident": "I20261207-0044",
-   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
-  },
-  "R1539-152|2026-12-07T23:55:39.000+0100": {
-   "incident": "I20261207-0044",
-   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
-  },
-  "R1540-152|2026-12-07T23:55:39.000+0100": {
-   "incident": "I20261207-0044",
-   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
-  },
-  "R1541-152|2026-12-07T23:55:39.000+0100": {
-   "incident": "I20261207-0044",
-   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
-  },
-  "R1542-152|2026-12-07T23:55:39.000+0100": {
-   "incident": "I20261207-0044",
-   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
-  },
-  "R1543-152|2026-12-07T23:55:39.000+0100": {
-   "incident": "I20261207-0044",
-   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
-  },
-  "R364-105|2026-12-08T00:01:38.000+0100": {
-   "incident": "I20261207-0045",
-   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
-  },
   "R367-105|2026-12-08T00:04:38.000+0100": {
-   "incident": "I20261207-0045",
-   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
-  },
-  "R370-105|2026-12-08T00:01:38.000+0100": {
-   "incident": "I20261207-0045",
-   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
-  },
-  "R373-105|2026-12-08T00:01:38.000+0100": {
-   "incident": "I20261207-0045",
-   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
-  },
-  "R374-105|2026-12-08T00:01:38.000+0100": {
-   "incident": "I20261207-0045",
-   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
-  },
-  "R375-105|2026-12-08T00:01:38.000+0100": {
    "incident": "I20261207-0045",
    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
   },
