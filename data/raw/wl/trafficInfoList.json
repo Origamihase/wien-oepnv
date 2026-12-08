@@ -6,7 +6,7 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261208-0005, I20261208-0006-F01, I20260925-0011, I20260909-0007, I20261208-0007-F01"
+    "trafficInfoNameList": "I20261208-0005, I20261208-0008, I20260925-0011, I20260909-0007, I20261208-0007-F01"
    },
    {
     "id": 3,
@@ -186,52 +186,6 @@
     "alertCauseId": 14,
     "attributes": {
      "relatedLineTypes": {
-      "66A": "ptBusCity"
-     }
-    },
-    "description": "Linie 66A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 66A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 66A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 66A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "66A: Rettungseinsatz"
-      }
-     }
-    ],
-    "location": "Anton-Krieger-Gasse",
-    "name": "I20261208-0006-F01",
-    "owner": "WL",
-    "parentName": "I20261208-0006",
-    "priority": "1",
-    "reasonId": 9,
-    "reasonName": "Rettungseinsatz",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "66A"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 466,
-      "lineName": "66A",
-      "vehicleType": "ptBusCity"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-08T06:14:00.000+0100",
-     "lastUpdate": "2026-12-08T06:14:00.000+0100",
-     "resume": "2026-12-08T06:14:00.000+0100",
-     "start": "2026-12-08T06:01:00.000+0100"
-    },
-    "title": "66A: Rettungseinsatz"
-   },
-   {
-    "alertCause": "emergency medical services",
-    "alertCauseId": 14,
-    "attributes": {
-     "relatedLineTypes": {
       "10": "ptTram"
      }
     },
@@ -272,6 +226,51 @@
      "start": "2026-12-08T06:05:00.000+0100"
     },
     "title": "10: Rettungseinsatz"
+   },
+   {
+    "alertCause": "emergency medical services",
+    "alertCauseId": 14,
+    "attributes": {
+     "relatedLineTypes": {
+      "35A": "ptBusCity"
+     }
+    },
+    "description": "Linie 35A: Unregelmäßige Intervalle in Richtung Salmannsdorf. Grund: Rettungseinsatz.",
+    "descriptionHTML": "<p>Linie 35A:<br>Unregelmäßige Intervalle in Richtung Salmannsdorf. <br><br>Grund: Rettungseinsatz.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 35A:<br>Unregelmäßige Intervalle in Richtung Salmannsdorf. <br><br>Grund: Rettungseinsatz.</p>",
+       "descriptionPlain": "Linie 35A: Unregelmäßige Intervalle in Richtung Salmannsdorf. Grund: Rettungseinsatz.",
+       "title": "35A: Rettungseinsatz"
+      }
+     }
+    ],
+    "name": "I20261208-0008",
+    "owner": "WL",
+    "parentName": "I20261208-0008",
+    "priority": "1",
+    "reasonId": 9,
+    "reasonName": "Rettungseinsatz",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "35A"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 435,
+      "lineName": "35A",
+      "vehicleType": "ptBusCity"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-08T06:39:00.000+0100",
+     "lastUpdate": "2026-12-08T06:39:00.000+0100",
+     "resume": "2026-12-08T06:38:00.000+0100",
+     "start": "2026-12-08T06:38:00.000+0100"
+    },
+    "title": "35A: Rettungseinsatz"
    },
    {
     "alertCause": "undefined alert cause",

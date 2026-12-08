@@ -650,6 +650,22 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
+    "title": "35A: Rettungseinsatz",
+    "description": "Linie 35A: Unregelmäßige Intervalle in Richtung Salmannsdorf. Grund: Rettungseinsatz.",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "03b7d773a613c65dc47884517046d555d006e6e24abebc2d3c4c6a50e91e901f",
+    "pubDate": "2026-12-08T06:38:00+01:00",
+    "starts_at": "2026-12-08T06:38:00+01:00",
+    "ends_at": null,
+    "_identity": "wl|störung|L=35A|D=2026-12-08|TK=rettungseinsatz",
+    "_wl_ids": [
+      "I20261208-0008"
+    ],
+    "_incident_start": "2026-12-08T06:38:00+01:00"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
     "title": "37A: Busse halten Pasettistraße vor Hellwagstraße (bei Linie 5A)",
     "description": "Bauarbeiten\nBusse halten Pasettistraße vor Hellwagstraße (bei Linie 5A)",
     "link": "https://www.wienerlinien.at/betriebsinfo",
@@ -675,17 +691,13 @@
     "source": "Wiener Linien",
     "category": "Störung",
     "title": "66A: Fahrtbehinderung wegen Rettungseinsatz",
-    "description": "Linie 66A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
     "link": "https://www.wienerlinien.at/betriebsinfo",
     "guid": "2be107df443404dfd7763972ed03f089ed27efef3882059c9e0f9e78ee115107",
-    "pubDate": "2026-12-08T06:01:00+01:00",
+    "pubDate": "2026-12-08T06:02:35+01:00",
     "starts_at": "2026-12-08T06:02:35+01:00",
-    "ends_at": null,
-    "_identity": "wl|störung|L=66A|D=2026-12-08|TK=rettungseinsatz",
-    "_wl_ids": [
-      "I20261208-0006"
-    ],
-    "_incident_start": "2026-12-08T06:01:00+01:00"
+    "ends_at": "2026-12-08T07:02:00+01:00",
+    "_identity": "wl|störung|L=66A|D=2026-12-08|TK=rettungseinsatz"
   },
   {
     "source": "Wiener Linien",
