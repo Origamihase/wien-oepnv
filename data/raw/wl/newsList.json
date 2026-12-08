@@ -13,7 +13,7 @@
     "name": "aufzugsservice",
     "refPoiCategoryGroupId": -1,
     "title": "Aufzugsservice",
-    "trafficInfoNameList": "ftazW_1016902, ftazW_2, ftazW_112, ftazW_582, ftazW_1031272, ftazW_3, ftazW_1031273, ftazW_1016903, ftazW_581, ftazW_283, ftazW_485, ftazW_146, ftazW_727, ftazW_1031267, ftazW_484, ftazW_147, ftazW_29, ftazW_1031268, ftazW_728, ftazW_746, ftazW_1031285, ftazW_41"
+    "trafficInfoNameList": "ftazW_1016902, ftazW_2, ftazW_112, ftazW_582, ftazW_1031272, ftazW_3, ftazW_1031273, ftazW_1016903, ftazW_581, ftazW_283, ftazW_485, ftazW_146, ftazW_727, ftazW_1031267, ftazW_484, ftazW_147, ftazW_29, ftazW_1031268, ftazW_728, ftazW_746, ftazW_1031285, ftazW_41, ftazW_766, ftazW_42, ftazW_82, ftazW_1031271"
    }
   ],
   "poiCategoryGroups": [
@@ -2592,6 +2592,43 @@
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
     "attributes": {
+     "ausBis": "11.12.2026 05:15",
+     "ausVon": "11.12.2026 01:15",
+     "location": "U2 Bahnsteig Richtung Karlsplatz - Ausgang Kaisermühlendamm",
+     "rbls": [
+      4256
+     ],
+     "reason": "",
+     "relatedLines": [
+      "U2"
+     ],
+     "station": "Donaustadtbrücke",
+     "status": "geplante Wartung",
+     "towards": "U2 Karlsplatz"
+    },
+    "description": "U2 Bahnsteig Richtung Karlsplatz - Ausgang Kaisermühlendamm",
+    "elevatorId": "DT 03",
+    "name": "ftazW_1031271",
+    "parentName": "ftazW_1031271",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refPoiCategoryId": -1,
+    "relatedLines": [
+     "U2"
+    ],
+    "relatedStops": [
+     4256
+    ],
+    "time": {
+     "end": "2026-12-11T05:15:00.000+0100",
+     "start": "2026-12-11T01:15:00.000+0100"
+    },
+    "title": "Donaustadtbrücke"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "attributes": {
      "ausBis": "09.12.2026 00:45",
      "ausVon": "08.12.2026 20:45",
      "location": "U2 Bahnsteig Richtung Seestadt - Ausgang Kaisermühlendamm",
@@ -3001,6 +3038,43 @@
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
     "attributes": {
+     "ausBis": "11.12.2026 05:15",
+     "ausVon": "11.12.2026 01:15",
+     "location": "U1 Bahnsteig Richtung Oberlaa - Ausgang Schüttaustraße",
+     "rbls": [
+      4106
+     ],
+     "reason": "",
+     "relatedLines": [
+      "U1"
+     ],
+     "station": "Kaisermühlen-VIC",
+     "status": "geplante Wartung",
+     "towards": "U1 Oberlaa"
+    },
+    "description": "U1 Bahnsteig Richtung Oberlaa - Ausgang Schüttaustraße",
+    "elevatorId": "KM 02",
+    "name": "ftazW_42",
+    "parentName": "ftazW_42",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refPoiCategoryId": -1,
+    "relatedLines": [
+     "U1"
+    ],
+    "relatedStops": [
+     4106
+    ],
+    "time": {
+     "end": "2026-12-11T05:15:00.000+0100",
+     "start": "2026-12-11T01:15:00.000+0100"
+    },
+    "title": "Kaisermühlen-VIC"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "attributes": {
      "ausBis": "10.12.2026 05:15",
      "ausVon": "10.12.2026 01:15",
      "location": "U6 Bahnsteig Richtung Siebenhirten - Passage - Ausgang Anton Baumgartner Straße",
@@ -3246,6 +3320,81 @@
      "start": "2026-12-10T20:45:00.000+0100"
     },
     "title": "Simmering"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "attributes": {
+     "ausBis": "11.12.2026 05:15",
+     "ausVon": "11.12.2026 01:15",
+     "location": "Zwischengeschoss - Ausgang Strachegasse",
+     "rbls": [],
+     "reason": "",
+     "relatedLines": [
+      "U3"
+     ],
+     "station": "Simmering",
+     "status": "geplante Wartung",
+     "towards": ""
+    },
+    "description": "Zwischengeschoss - Ausgang Strachegasse",
+    "elevatorId": "SA 04",
+    "name": "ftazW_766",
+    "parentName": "ftazW_766",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refPoiCategoryId": -1,
+    "relatedLines": [
+     "U3"
+    ],
+    "time": {
+     "end": "2026-12-11T05:15:00.000+0100",
+     "start": "2026-12-11T01:15:00.000+0100"
+    },
+    "title": "Simmering"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "attributes": {
+     "ausBis": "11.12.2026 05:15",
+     "ausVon": "11.12.2026 01:15",
+     "location": "U3 Mittelbahnsteig - U2 Bahnsteig Richtung Seestadt - Ausgang Bellariastraße",
+     "rbls": [
+      4909,
+      4908,
+      4206
+     ],
+     "reason": "",
+     "relatedLines": [
+      "U2",
+      "U3"
+     ],
+     "station": "Volkstheater",
+     "status": "geplante Wartung",
+     "towards": "U3 beide Richtungen, U2 Seestadt"
+    },
+    "description": "U3 Mittelbahnsteig - U2 Bahnsteig Richtung Seestadt - Ausgang Bellariastraße",
+    "elevatorId": "VT 03",
+    "name": "ftazW_82",
+    "parentName": "ftazW_82",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refPoiCategoryId": -1,
+    "relatedLines": [
+     "U2",
+     "U3"
+    ],
+    "relatedStops": [
+     4909,
+     4908,
+     4206
+    ],
+    "time": {
+     "end": "2026-12-11T05:15:00.000+0100",
+     "start": "2026-12-11T01:15:00.000+0100"
+    },
+    "title": "Volkstheater"
    }
   ]
  },
