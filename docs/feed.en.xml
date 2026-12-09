@@ -8,7 +8,7 @@
     <atom:link rel="self" type="application/rss+xml" href="https://origamihase.github.io/wien-oepnv/feed.en.xml" />
     <language>en</language>
     <copyright>Unofficial project, not affiliated with Wiener Linien, ÖBB, the City of Vienna or VOR/VAO; the linked original notices are authoritative. Code: MIT licence. Notice texts remain with their sources and are shortened, edited and machine-translated for this feed: Wiener Linien and City of Vienna – data.wien.gv.at (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/), ÖBB (© ÖBB, not openly licensed). GeoRSS coordinates: Datenquelle: ÖBB-Infrastruktur AG (https://infrastruktur.oebb.at/de/; GeoNetz, CC BY 3.0 AT, https://creativecommons.org/licenses/by/3.0/at/deed.de), Wiener Linien (OGD stops) and City of Vienna – data.wien.gv.at (CC BY 4.0). S-Bahn trunk-line data: based on the VAO “Start” access of Verkehrsauskunft Österreich VAO GmbH. Details: https://github.com/Origamihase/wien-oepnv/blob/main/NOTICE.md</copyright>
-    <lastBuildDate>Wed, 09 Dec 2026 19:00:45 +0100</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 19:30:42 +0100</lastBuildDate>
     <ttl>15</ttl>
     <item>
       <title><![CDATA[43: Rescue operation]]></title>
@@ -39,7 +39,7 @@
       <content:encoded><![CDATA[Trains stop at the stop of line 10 direction Unter St. Veit.<br/>[Since 18:33]]]></content:encoded>
     </item>
     <item>
-      <title><![CDATA[O: Illegally parked vehicle]]></title>
+      <title><![CDATA[1/O: Illegally parked vehicle]]></title>
       <link>https://www.wienerlinien.at/betriebsinfo</link>
       <guid isPermaLink="false">7b539910fd447f3d7170391ecef0552b333fc908f5d21ceb81b6c72ca7172ee2</guid>
       <pubDate>Wed, 09 Dec 2026 18:22:00 +0100</pubDate>
@@ -47,9 +47,9 @@
       <enclosure url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" length="281823" type="image/jpeg" />
       <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
       <ext:first_seen>Wed, 09 Dec 2026 18:30:34 +0100</ext:first_seen>
-      <ext:starts_at>Wed, 09 Dec 2026 18:23:30 +0100</ext:starts_at>
-      <description>Service from Hintere Zollamtsstraße. After a service obstruction, there are irregular intervals. [Since 18:22]</description>
-      <content:encoded><![CDATA[Service from Hintere Zollamtsstraße. After a service obstruction, there are irregular intervals.<br/>[Since 18:22]]]></content:encoded>
+      <ext:starts_at>Wed, 09 Dec 2026 18:22:00 +0100</ext:starts_at>
+      <description>After a service obstruction, there are irregular intervals. [Since 18:22]</description>
+      <content:encoded><![CDATA[After a service obstruction, there are irregular intervals.<br/>[Since 18:22]]]></content:encoded>
     </item>
     <item>
       <title><![CDATA[10A: Road damage, road damage]]></title>
@@ -79,7 +79,7 @@
       <content:encoded><![CDATA[After a service obstruction, there are irregular intervals.<br/>[Since 18:29]]]></content:encoded>
     </item>
     <item>
-      <title><![CDATA[1/37: Illegally parked vehicle]]></title>
+      <title><![CDATA[37: Illegally parked vehicle]]></title>
       <link>https://www.wienerlinien.at/betriebsinfo</link>
       <guid isPermaLink="false">34fe70062a4c511a8923f4e42a1fb39cc7788c496f3c9af7f97e66d332f7277f</guid>
       <pubDate>Wed, 09 Dec 2026 18:21:00 +0100</pubDate>
@@ -90,19 +90,6 @@
       <ext:starts_at>Wed, 09 Dec 2026 18:44:30 +0100</ext:starts_at>
       <description>After a service obstruction, there are irregular intervals. [Since 18:21]</description>
       <content:encoded><![CDATA[After a service obstruction, there are irregular intervals.<br/>[Since 18:21]]]></content:encoded>
-    </item>
-    <item>
-      <title><![CDATA[11A/31A: Traffic congestion]]></title>
-      <link>https://www.wienerlinien.at/betriebsinfo</link>
-      <guid isPermaLink="false">9d0a7e4b9b87021faced5a5e0994d1adbea3b271fc48868ad2b14e038ee2871b</guid>
-      <pubDate>Wed, 09 Dec 2026 17:38:00 +0100</pubDate>
-      <source url="https://www.wienerlinien.at/betriebsinfo">Wiener Linien</source>
-      <enclosure url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" length="281823" type="image/jpeg" />
-      <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
-      <ext:first_seen>Wed, 09 Dec 2026 17:38:00 +0100</ext:first_seen>
-      <ext:starts_at>Wed, 09 Dec 2026 17:38:00 +0100</ext:starts_at>
-      <description>Irregular intervals in both directions. Reason: traffic congestion. [Since 17:38]</description>
-      <content:encoded><![CDATA[Irregular intervals in both directions. Reason: traffic congestion.<br/>[Since 17:38]]]></content:encoded>
     </item>
     <item>
       <title><![CDATA[10A/40A: Damaged road]]></title>
@@ -143,6 +130,19 @@
       <ext:ends_at>Wed, 09 Dec 2026 22:45:00 +0100</ext:ends_at>
       <description>Car on track: service from Raxstraße. Car on track: service obstruction. [Since 17:06]</description>
       <content:encoded><![CDATA[Car on track: service from Raxstraße. Car on track: service obstruction.<br/>[Since 17:06]]]></content:encoded>
+    </item>
+    <item>
+      <title><![CDATA[59A: Traffic congestion]]></title>
+      <link>https://www.wienerlinien.at/betriebsinfo</link>
+      <guid isPermaLink="false">305d31fe55b01aa5bd221769c51589222f0e1ba541273be2c21941ef6215f7d5</guid>
+      <pubDate>Wed, 09 Dec 2026 17:03:00 +0100</pubDate>
+      <source url="https://www.wienerlinien.at/betriebsinfo">Wiener Linien</source>
+      <enclosure url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" length="281823" type="image/jpeg" />
+      <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
+      <ext:first_seen>Wed, 09 Dec 2026 17:03:00 +0100</ext:first_seen>
+      <ext:starts_at>Wed, 09 Dec 2026 17:03:00 +0100</ext:starts_at>
+      <description>Irregular intervals in both directions. Reason: traffic congestion. [Since 17:03]</description>
+      <content:encoded><![CDATA[Irregular intervals in both directions. Reason: traffic congestion.<br/>[Since 17:03]]]></content:encoded>
     </item>
   </channel>
 </rss>
