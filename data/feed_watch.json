@@ -1,15 +1,23 @@
 {
  "version": 1,
  "description": "Feed-Wächter (scripts/feed_watch.py): the rules the last Update run broke, with the state the next run needs. A finding is a note; the feed is never changed. See docs/reference/feed_watch.md.",
- "updated": "2026-12-09T17:30:51.628987+00:00",
- "built": "2026-12-09T18:30:34+01:00",
+ "updated": "2026-12-09T18:00:58.701539+00:00",
+ "built": "2026-12-09T19:00:45+01:00",
  "findings": [],
  "rules": {},
  "previous_feed": {
-  "built": "2026-12-09T18:30:34+01:00",
+  "built": "2026-12-09T19:00:45+01:00",
   "items": [
    {
-    "title": "1/O: Falschparker",
+    "title": "43: Rettungseinsatz",
+    "time_line": "Seit 18:37"
+   },
+   {
+    "title": "10: Rettungseinsatz",
+    "time_line": "Seit 18:33"
+   },
+   {
+    "title": "O: Falschparker",
     "time_line": "Seit 18:22"
    },
    {
@@ -21,7 +29,7 @@
     "time_line": "Seit 18:29"
    },
    {
-    "title": "37: Falschparker",
+    "title": "1/37: Falschparker",
     "time_line": "Seit 18:21"
    },
    {
@@ -39,39 +47,11 @@
    {
     "title": "11: PKW im Gleis, PKW im Gleisbereich",
     "time_line": "Seit 17:06"
-   },
-   {
-    "title": "59A: Verkehrsüberlastung",
-    "time_line": "Seit 17:03"
-   },
-   {
-    "title": "12A: Fremder Verkehrsunfall",
-    "time_line": "Seit 16:36"
    }
   ]
  },
  "seit_zu_frueh": [],
  "samples": [
-  {
-   "t": "2026-12-02T18:00:28.087269+00:00",
-   "raw": {
-    "wl-stoerungen": 89,
-    "wl-hinweise": 74,
-    "oebb": 163,
-    "baustellen-linien": 41,
-    "baustellen-punkte": 10
-   },
-   "discarded": {
-    "wl": 21,
-    "oebb": 142,
-    "baustellen": 48
-   },
-   "cache": {
-    "baustellen": 1,
-    "oebb": 11,
-    "wl": 85
-   }
-  },
   {
    "t": "2026-12-02T18:09:49.772610+00:00",
    "raw": {
@@ -6871,17 +6851,37 @@
     "oebb": 9,
     "wl": 87
    }
+  },
+  {
+   "t": "2026-12-09T18:00:58.701539+00:00",
+   "raw": {
+    "wl-stoerungen": 123,
+    "wl-hinweise": 68,
+    "oebb": 139,
+    "baustellen-linien": 40,
+    "baustellen-punkte": 10
+   },
+   "discarded": {
+    "wl": 17,
+    "oebb": 119,
+    "baustellen": 46
+   },
+   "cache": {
+    "baustellen": 2,
+    "oebb": 9,
+    "wl": 89
+   }
   }
  ],
  "fetch": {
   "wl": {
-   "last_ok": "2026-12-09T17:30:51.628987+00:00"
+   "last_ok": "2026-12-09T18:00:58.701539+00:00"
   },
   "oebb": {
-   "last_ok": "2026-12-09T17:30:51.628987+00:00"
+   "last_ok": "2026-12-09T18:00:58.701539+00:00"
   },
   "baustellen": {
-   "last_ok": "2026-12-09T17:30:51.628987+00:00"
+   "last_ok": "2026-12-09T18:00:58.701539+00:00"
   }
  }
 }

@@ -506,22 +506,6 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
-    "title": "1/O: Falschparker",
-    "description": "Linie 1: Betrieb nur zwischen Stefan-Fadinger-Platz und Hintere Zollamtsstraße. Linie O: Betrieb nur zwischen Raxstraße und Matthäusgasse. Voraussichtliche Dauer: 19:00 Uhr. Grund: Falschparker im Bereich Radetzkystraße 8.",
-    "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "7b539910fd447f3d7170391ecef0552b333fc908f5d21ceb81b6c72ca7172ee2",
-    "pubDate": "2026-12-09T18:22:00+01:00",
-    "starts_at": "2026-12-09T18:22:00+01:00",
-    "ends_at": null,
-    "_identity": "wl|störung|L=1,O|D=2026-12-09|TK=falschparker",
-    "_wl_ids": [
-      "I20261209-0049"
-    ],
-    "_incident_start": "2026-12-09T18:22:00+01:00"
-  },
-  {
-    "source": "Wiener Linien",
-    "category": "Störung",
     "title": "10A/40A: Beschädigte Fahrbahn",
     "description": "Die Linie 10A wird in Richtung Niederhofstraße U zwischen Chimanistraße und Türkenschanzplatz über Gregor-Mendel-Straße, Hasenauerstraße umgeleitet. Die Linie 40A wird in Richtung Felix-Dahn-Straße zwischen Cottagegasse und Borkowskigasse über Hasenauerstraße, Max-Emanuel-Straße umgeleitet. Voraussichtliche Dauer: Nicht absehbar. Grund: Beschädigte Fahrbahn im Bereich Peter-Jordan-Straße.",
     "link": "https://www.wienerlinien.at/betriebsinfo",
@@ -558,6 +542,18 @@
     "starts_at": "2026-12-09T18:12:28+01:00",
     "ends_at": "2026-12-09T23:59:59+01:00",
     "_identity": "wl|störung|L=10A|D=2026-12-09|TK=strassenschaden betrieb ab türkenschanzplatz"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
+    "title": "10: Rettungseinsatz Züge halten bei Linie 10 Richtung Unter St. Veit",
+    "description": "Rettungseinsatz\nZüge halten bei Linie 10 Richtung Unter St. Veit",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "8b481d00f597d403fd733652ccb119b371560c14fdfc76dab913cf850ab4d9f9",
+    "pubDate": "2026-12-09T18:33:27+01:00",
+    "starts_at": "2026-12-09T18:33:27+01:00",
+    "ends_at": "2026-12-09T19:32:00+01:00",
+    "_identity": "wl|störung|L=10|D=2026-12-09|TK=rettungseinsatz"
   },
   {
     "source": "Wiener Linien",
@@ -642,6 +638,22 @@
     "starts_at": "2026-07-13T14:07:00+02:00",
     "ends_at": "2026-12-31T14:07:00+01:00",
     "_identity": "wl|störung|L=18|D=2026-07-13|TK=haltestelle stadionbrücke im rahmen des strassenbahn neubaus der linie 18 aufgelassen bitte auf nahegelegene haltestellen ausweichen"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
+    "title": "1: Fahrtbehinderung Falschparker",
+    "description": "Linie 1: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "9e09b54fb6a6adba307fdb3eeae7dbc14d8ef807496d6c53b12926ff7656d9e1",
+    "pubDate": "2026-12-09T18:22:00+01:00",
+    "starts_at": "2026-12-09T18:25:58+01:00",
+    "ends_at": null,
+    "_identity": "wl|störung|L=1|D=2026-12-09|TK=falschparker",
+    "_wl_ids": [
+      "I20261209-0049"
+    ],
+    "_incident_start": "2026-12-09T18:22:00+01:00"
   },
   {
     "source": "Wiener Linien",
@@ -786,18 +798,6 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
-    "title": "2: Rettungseinsatz Umleitung über die Linien 1, O und 5 bis zur Heinestraße",
-    "description": "Rettungseinsatz\nUmleitung über die Linien 1, O und 5 bis zur Heinestraße",
-    "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "33d3bbee00dd7688592665c62f3ddf6eb71a57b3c43790b3c70b9462ae3b3111",
-    "pubDate": "2026-12-09T12:40:53+01:00",
-    "starts_at": "2026-12-09T12:40:53+01:00",
-    "ends_at": "2026-12-09T18:45:00+01:00",
-    "_identity": "wl|störung|L=2|D=2026-12-09|TK=rettungseinsatz umleitung"
-  },
-  {
-    "source": "Wiener Linien",
-    "category": "Störung",
     "title": "31A: Verkehrsüberlastung",
     "description": "Linie 31A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsüberlastung.",
     "link": "https://www.wienerlinien.at/betriebsinfo",
@@ -827,11 +827,11 @@
     "source": "Wiener Linien",
     "category": "Störung",
     "title": "37: Fahrtbehinderung Falschparker",
-    "description": "Linie 37:Fahrtbehinderung in Richtung Schottentor U.Voraussichtliche Dauer: 18:50 Uhr.Grund: Falschparker im Bereich Geweygasse 3.",
+    "description": "Linie 37: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
     "link": "https://www.wienerlinien.at/betriebsinfo",
     "guid": "34fe70062a4c511a8923f4e42a1fb39cc7788c496f3c9af7f97e66d332f7277f",
     "pubDate": "2026-12-09T18:21:00+01:00",
-    "starts_at": "2026-12-09T18:26:58+01:00",
+    "starts_at": "2026-12-09T18:44:30+01:00",
     "ends_at": null,
     "_identity": "wl|störung|L=37|D=2026-12-09|TK=falschparker",
     "_wl_ids": [
@@ -894,6 +894,18 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
+    "title": "43: Fahrtbehinderung wegen Rettungseinsatz",
+    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "17e9a7fed1e0eaa8f6fe38b93eacaf76eb3ca142bc9e11cc7a41ff2d3a0a9991",
+    "pubDate": "2026-12-09T18:37:59+01:00",
+    "starts_at": "2026-12-09T18:37:59+01:00",
+    "ends_at": "2026-12-09T19:37:00+01:00",
+    "_identity": "wl|störung|L=43|D=2026-12-09|TK=rettungseinsatz"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
     "title": "4A: Verkehrsunfall",
     "description": "Linie 4A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsunfall.",
     "link": "https://www.wienerlinien.at/betriebsinfo",
@@ -911,13 +923,17 @@
     "source": "Wiener Linien",
     "category": "Störung",
     "title": "52: Fahrtbehinderung wegen Rettungseinsatz",
-    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
+    "description": "Linie 52: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
     "link": "https://www.wienerlinien.at/betriebsinfo",
     "guid": "135dc138ba98273ad144d64ca134b6893a89c99daba5bd7077ef978a587e1c53",
     "pubDate": "2026-12-09T18:29:56+01:00",
-    "starts_at": "2026-12-09T18:29:59+01:00",
-    "ends_at": "2026-12-09T19:29:00+01:00",
-    "_identity": "wl|störung|L=52|D=2026-12-09|TK=rettungseinsatz"
+    "starts_at": "2026-12-09T18:32:57+01:00",
+    "ends_at": null,
+    "_identity": "wl|störung|L=52|D=2026-12-09|TK=rettungseinsatz",
+    "_wl_ids": [
+      "I20261209-0050"
+    ],
+    "_incident_start": "2026-12-09T18:30:00+01:00"
   },
   {
     "source": "Wiener Linien",
@@ -1022,6 +1038,22 @@
     "starts_at": "2026-12-09T15:47:13+01:00",
     "ends_at": "2026-12-09T20:00:00+01:00",
     "_identity": "wl|störung|L=9|D=2026-12-09|TK=fahrtbehinderung schadhafter pkw"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
+    "title": "O: Falschparker Betrieb ab Hintere Zollamtsstraße",
+    "description": "Linie O: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "a90305646f013b3987fb55ef5dab8d20d35b0e58b3f412f792bb39c48c2fa5a8",
+    "pubDate": "2026-12-09T18:22:00+01:00",
+    "starts_at": "2026-12-09T18:23:30+01:00",
+    "ends_at": null,
+    "_identity": "wl|störung|L=O|D=2026-12-09|TK=falschparker",
+    "_wl_ids": [
+      "I20261209-0049"
+    ],
+    "_incident_start": "2026-12-09T18:22:00+01:00"
   },
   {
     "source": "Wiener Linien",
