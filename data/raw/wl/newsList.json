@@ -13,7 +13,7 @@
     "name": "aufzugsservice",
     "refPoiCategoryGroupId": -1,
     "title": "Aufzugsservice",
-    "trafficInfoNameList": "ftazW_485, ftazW_146, ftazW_727, ftazW_1031267, ftazW_484, ftazW_147, ftazW_29, ftazW_1031268, ftazW_728, ftazW_746, ftazW_1031285, ftazW_41, ftazW_766, ftazW_42, ftazW_82, ftazW_1031271"
+    "trafficInfoNameList": "ftazW_484, ftazW_147, ftazW_29, ftazW_1031268, ftazW_746, ftazW_1031285, ftazW_41, ftazW_766, ftazW_42, ftazW_82, ftazW_1031271"
    }
   ],
   "poiCategoryGroups": [
@@ -2530,43 +2530,6 @@
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
     "attributes": {
-     "ausBis": "10.12.2026 00:45",
-     "ausVon": "09.12.2026 20:45",
-     "location": "U2 Bahnsteig Richtung Karlsplatz - Ausgang Donaumarina",
-     "rbls": [
-      4255
-     ],
-     "reason": "",
-     "relatedLines": [
-      "U2"
-     ],
-     "station": "Donaumarina",
-     "status": "geplante Wartung",
-     "towards": "U2 Karlsplatz"
-    },
-    "description": "U2 Bahnsteig Richtung Karlsplatz - Ausgang Donaumarina",
-    "elevatorId": "DM 05",
-    "name": "ftazW_1031267",
-    "parentName": "ftazW_1031267",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refPoiCategoryId": -1,
-    "relatedLines": [
-     "U2"
-    ],
-    "relatedStops": [
-     4255
-    ],
-    "time": {
-     "end": "2026-12-10T00:45:00.000+0100",
-     "start": "2026-12-09T20:45:00.000+0100"
-    },
-    "title": "Donaumarina"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "attributes": {
      "ausBis": "10.12.2026 05:15",
      "ausVon": "10.12.2026 01:15",
      "location": "U2 Bahnsteig Richtung Seestadt - Ausgang Donaumarina",
@@ -2675,45 +2638,6 @@
      "start": "2026-12-10T20:45:00.000+0100"
     },
     "title": "Donauspital"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "attributes": {
-     "ausBis": "10.12.2026 00:45",
-     "ausVon": "09.12.2026 20:45",
-     "location": "U3 Mittelbahnsteig - Ausgang Hainburger Straße",
-     "rbls": [
-      4914,
-      4903
-     ],
-     "reason": "",
-     "relatedLines": [
-      "U3"
-     ],
-     "station": "Rochusgasse",
-     "status": "geplante Wartung",
-     "towards": "U3 beide Richtungen"
-    },
-    "description": "U3 Mittelbahnsteig - Ausgang Hainburger Straße",
-    "elevatorId": "RG 01",
-    "name": "ftazW_146",
-    "parentName": "ftazW_146",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refPoiCategoryId": -1,
-    "relatedLines": [
-     "U3"
-    ],
-    "relatedStops": [
-     4914,
-     4903
-    ],
-    "time": {
-     "end": "2026-12-10T00:45:00.000+0100",
-     "start": "2026-12-09T20:45:00.000+0100"
-    },
-    "title": "Rochusgasse"
    },
    {
     "alertCause": "undefined alert cause",
@@ -2896,117 +2820,6 @@
      "start": "2026-12-10T01:15:00.000+0100"
     },
     "title": "Alterlaa"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "attributes": {
-     "ausBis": "10.12.2026 00:45",
-     "ausVon": "09.12.2026 20:45",
-     "location": "U6 Bahnsteig Richtung Floridsdorf - Ausgang Anton Baumgartner Straße",
-     "rbls": [
-      4638
-     ],
-     "reason": "",
-     "relatedLines": [
-      "U6"
-     ],
-     "station": "Alterlaa",
-     "status": "geplante Wartung",
-     "towards": "U6 Floridsdorf"
-    },
-    "description": "U6 Bahnsteig Richtung Floridsdorf - Ausgang Anton Baumgartner Straße",
-    "elevatorId": "AE 01",
-    "name": "ftazW_485",
-    "parentName": "ftazW_485",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refPoiCategoryId": -1,
-    "relatedLines": [
-     "U6"
-    ],
-    "relatedStops": [
-     4638
-    ],
-    "time": {
-     "end": "2026-12-10T00:45:00.000+0100",
-     "start": "2026-12-09T20:45:00.000+0100"
-    },
-    "title": "Alterlaa"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "attributes": {
-     "ausBis": "10.12.2026 00:45",
-     "ausVon": "09.12.2026 20:45",
-     "location": "U4 Bahnsteig Richtung Heiligenstadt - Ausgang Seegasse",
-     "rbls": [
-      4431
-     ],
-     "reason": "",
-     "relatedLines": [
-      "U4"
-     ],
-     "station": "Roßauer Lände",
-     "status": "geplante Wartung",
-     "towards": "U4 Heiligenstadt"
-    },
-    "description": "U4 Bahnsteig Richtung Heiligenstadt - Ausgang Seegasse",
-    "elevatorId": "RL 01",
-    "name": "ftazW_727",
-    "parentName": "ftazW_727",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refPoiCategoryId": -1,
-    "relatedLines": [
-     "U4"
-    ],
-    "relatedStops": [
-     4431
-    ],
-    "time": {
-     "end": "2026-12-10T00:45:00.000+0100",
-     "start": "2026-12-09T20:45:00.000+0100"
-    },
-    "title": "Roßauer Lände"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "attributes": {
-     "ausBis": "10.12.2026 05:15",
-     "ausVon": "10.12.2026 01:15",
-     "location": "U4 Bahnsteig Richtung Hütteldorf - Ausgang Seegasse",
-     "rbls": [
-      4406
-     ],
-     "reason": "",
-     "relatedLines": [
-      "U4"
-     ],
-     "station": "Roßauer Lände",
-     "status": "geplante Wartung",
-     "towards": "U4 Hütteldorf"
-    },
-    "description": "U4 Bahnsteig Richtung Hütteldorf - Ausgang Seegasse",
-    "elevatorId": "RL 02",
-    "name": "ftazW_728",
-    "parentName": "ftazW_728",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refPoiCategoryId": -1,
-    "relatedLines": [
-     "U4"
-    ],
-    "relatedStops": [
-     4406
-    ],
-    "time": {
-     "end": "2026-12-10T05:15:00.000+0100",
-     "start": "2026-12-10T01:15:00.000+0100"
-    },
-    "title": "Roßauer Lände"
    },
    {
     "alertCause": "undefined alert cause",
