@@ -6,7 +6,7 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261209-0007, I20260925-0011, I20261208-0028, I20260909-0007, I20261209-0008-F01"
+    "trafficInfoNameList": "I20261209-0007, I20261209-0009, I20260925-0011, I20261208-0028, I20260909-0007, I20261209-0008-F01"
    },
    {
     "id": 3,
@@ -270,6 +270,54 @@
      "start": "2026-12-09T06:38:00.000+0100"
     },
     "title": "46: Rettungseinsatz"
+   },
+   {
+    "alertCause": "defective vehicle",
+    "alertCauseId": 53,
+    "attributes": {
+     "relatedLineTypes": {
+      "U3": "ptMetro"
+     }
+    },
+    "description": "Linie U3: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
+    "descriptionHTML": "<p><strong>Linie U3:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Schadhaftes Fahrzeug.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p><strong>Linie U3:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Schadhaftes Fahrzeug.</p>",
+       "descriptionPlain": "Linie U3: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
+       "title": "U3: Schadhaftes Fahrzeug"
+      }
+     }
+    ],
+    "name": "I20261209-0009",
+    "owner": "WL",
+    "parentName": "I20261209-0009",
+    "priority": "1",
+    "reasonId": 20,
+    "reasonName": "Schadhaftes Fahrzeug",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "U3"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 303,
+      "lineName": "U3",
+      "vehicleType": "ptMetro"
+     }
+    ],
+    "relatedStops": [
+     4926
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-09T07:21:00.000+0100",
+     "lastUpdate": "2026-12-09T07:21:00.000+0100",
+     "resume": "2026-12-09T07:20:00.000+0100",
+     "start": "2026-12-09T07:20:00.000+0100"
+    },
+    "title": "U3: Schadhaftes Fahrzeug"
    },
    {
     "alertCause": "undefined alert cause",
