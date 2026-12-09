@@ -1,8 +1,38 @@
 {
  "version": 1,
  "description": "Display-board tickers (stoerungkurz) of Wiener-Linien incidents WL marked resolved. src/providers/wl_resolved.py drops them while WL still sends them; key = name|start|title. owners: name|start of each ticker -> the incident its start dates, the ticker's title then and, for a ticker rewritten for a newer incident, that incident's begin (rewritten_starts).",
- "tickers": [],
+ "tickers": [
+  {
+   "key": "R361-105|2026-12-09T11:52:19.000+0100|Fahrtbehinderung\nwegen Feuerwehreinsatz",
+   "name": "R361-105",
+   "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz",
+   "end": "2026-12-09T16:45:00.000+0100",
+   "incident": "I20261209-0023-F01"
+  },
+  {
+   "key": "R362-105|2026-12-09T11:52:19.000+0100|Fahrtbehinderung\nwegen Feuerwehreinsatz",
+   "name": "R362-105",
+   "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz",
+   "end": "2026-12-09T16:45:00.000+0100",
+   "incident": "I20261209-0023-F01"
+  },
+  {
+   "key": "R366-105|2026-12-09T11:52:19.000+0100|Fahrtbehinderung\nwegen Feuerwehreinsatz",
+   "name": "R366-105",
+   "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz",
+   "end": "2026-12-09T16:45:00.000+0100",
+   "incident": "I20261209-0023-F01"
+  }
+ ],
  "owners": {
+  "R1001-102|2026-12-09T12:39:23.000+0100": {
+   "incident": "I20261209-0027",
+   "title": "Rettungseinsatz\nBetrieb ab Heinestraße"
+  },
+  "R1002-102|2026-12-09T12:39:23.000+0100": {
+   "incident": "I20261209-0027",
+   "title": "Rettungseinsatz\nBetrieb ab Heinestraße"
+  },
   "R1315-141|2026-12-09T11:21:46.000+0100": {
    "incident": "I20261209-0021",
    "title": "Gleisschaden\nBetrieb ab Gersthof"
@@ -10,6 +40,10 @@
   "R1316-141|2026-12-09T11:21:46.000+0100": {
    "incident": "I20261209-0021",
    "title": "Gleisschaden\nBetrieb ab Gersthof"
+  },
+  "R134-102|2026-12-09T12:39:22.000+0100": {
+   "incident": "I20261209-0027",
+   "title": "Rettungseinsatz\nBetrieb ab Heinestraße"
   },
   "R1630-160|2026-12-09T11:25:16.000+0100": {
    "incident": "I20261209-0022",
@@ -50,6 +84,10 @@
   "R366-105|2026-12-09T11:52:19.000+0100": {
    "incident": "I20261209-0023",
    "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz"
+  },
+  "R55-102|2026-12-09T12:40:53.000+0100": {
+   "incident": "I20261209-0027",
+   "title": "Rettungseinsatz\nUmleitung über die Linien 1, O und 5 bis zur Heinestraße"
   }
  }
 }
