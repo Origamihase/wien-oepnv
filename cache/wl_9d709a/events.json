@@ -739,17 +739,13 @@
     "source": "Wiener Linien",
     "category": "Störung",
     "title": "5: Fahrtbehinderung Falschparker",
-    "description": "Linie 5: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "description": "Fahrtbehinderung\nFalschparker",
     "link": "https://www.wienerlinien.at/betriebsinfo",
     "guid": "640e4ca4efdbfef0a155fa52b7f4ecf6eb12034e52fd20e8e21388ce8954f7a5",
-    "pubDate": "2026-12-09T14:14:00+01:00",
+    "pubDate": "2026-12-09T14:15:33+01:00",
     "starts_at": "2026-12-09T14:15:33+01:00",
     "ends_at": "2026-12-09T19:15:00+01:00",
-    "_identity": "wl|störung|L=5|D=2026-12-09|TK=falschparker",
-    "_wl_ids": [
-      "I20261209-0029"
-    ],
-    "_incident_start": "2026-12-09T14:14:00+01:00"
+    "_identity": "wl|störung|L=5|D=2026-12-09|TK=falschparker"
   },
   {
     "source": "Wiener Linien",
@@ -774,6 +770,22 @@
     "starts_at": "2026-12-09T04:40:07+01:00",
     "ends_at": "2026-12-10T01:00:00+01:00",
     "_identity": "wl|störung|L=66A|D=2026-12-09|TK=busse halten salvatorianerplatz"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
+    "title": "71: Fahrtbehinderung wegen Feuerwehreinsatz",
+    "description": "Linie 71: Fahrtbehinderung in Richtung Schottenring U. Voraussichtliche Dauer: 15:30 Uhr. Grund: Feuerwehreinsatz im Bereich Rennweg 83.",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "e32ccd6a0a749ef3b07a82d3180da76bf31bc078e19e26a7a5ca5f1a98cd7189",
+    "pubDate": "2026-12-09T14:47:00+01:00",
+    "starts_at": "2026-12-09T14:59:06+01:00",
+    "ends_at": null,
+    "_identity": "wl|störung|L=71|D=2026-12-09|TK=feuerwehreinsatz",
+    "_wl_ids": [
+      "I20261209-0030"
+    ],
+    "_incident_start": "2026-12-09T14:47:00+01:00"
   },
   {
     "source": "Wiener Linien",
