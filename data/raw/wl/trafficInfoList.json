@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20260925-0011, I20261209-0030, I20261208-0028, I20260909-0007, I20261209-0021"
+    "trafficInfoNameList": "I20261209-0032-F01, I20260925-0011, I20261208-0028, I20261209-0030-F01, I20261209-0031-F01, I20261209-0031, I20260909-0007, I20261209-0021"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R318-437, R293-474, R2343-626, R2378-626, R2558-125, R2372-125, R2371-125, R2370-125, R2359-125, R2343-125, R2345-127, R2380-626, R2379-626, R2373-126, R2373-127, R2373-125, R3886-480, R1974-466, R1315-141, R1316-141, R193-141, R1631-160, R1633-160, R1634-160, R1630-160, R1632-160, R1636-160, R362-105, R366-105, R361-105, R55-102, R382-105, R381-105, R380-105, R379-105, R377-105, R81-171, R2047-171, R2046-171, R2045-171, R2641-171, R17-171, R15-171, R14-171, R13-171, R18-171, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R318-437, R293-474, R2373-126, R2373-127, R2373-125, R2372-125, R2371-125, R2370-125, R2359-125, R2343-626, R2343-125, R2378-626, R2558-125, R2345-127, R2380-626, R2379-626, R3886-480, R1974-466, R1316-141, R1315-141, R193-141, R1631-160, R1634-160, R1630-160, R1632-160, R1633-160, R1636-160, R361-105, R362-105, R366-105, R55-102, R382-105, R381-105, R377-105, R379-105, R380-105, R81-171, R2047-171, R2046-171, R2045-171, R2641-171, R17-171, R18-171, R13-171, R14-171, R15-171, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -231,19 +231,19 @@
       "71": "ptTram"
      }
     },
-    "description": "Linie 71: Fahrtbehinderung in Richtung Schottenring U. Voraussichtliche Dauer: 15:30 Uhr. Grund: Feuerwehreinsatz im Bereich Rennweg 83.",
-    "descriptionHTML": "<p><strong>Linie 71:</strong><br>Fahrtbehinderung in Richtung Schottenring U.<br></p><p>Voraussichtliche Dauer: 15:30 Uhr.</p><p>Grund: Feuerwehreinsatz im Bereich Rennweg 83.</p>",
+    "description": "Linie 71: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 71: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p><strong>Linie 71:</strong><br>Fahrtbehinderung in Richtung Schottenring U.<br></p><p>Voraussichtliche Dauer: 15:30 Uhr.</p><p>Grund: Feuerwehreinsatz im Bereich Rennweg 83.</p>",
-       "descriptionPlain": "Linie 71: Fahrtbehinderung in Richtung Schottenring U. Voraussichtliche Dauer: 15:30 Uhr. Grund: Feuerwehreinsatz im Bereich Rennweg 83.",
+       "descriptionHtml": "<p>Linie 71: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 71: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
        "title": "71: Feuerwehreinsatz"
       }
      }
     ],
     "location": "Rennweg 83",
-    "name": "I20261209-0030",
+    "name": "I20261209-0030-F01",
     "owner": "WL",
     "parentName": "I20261209-0030",
     "priority": "1",
@@ -262,11 +262,157 @@
     ],
     "status": "active",
     "time": {
-     "created": "2026-12-09T14:48:00.000+0100",
-     "lastUpdate": "2026-12-09T14:48:00.000+0100",
+     "created": "2026-12-09T15:07:00.000+0100",
+     "lastUpdate": "2026-12-09T15:07:00.000+0100",
+     "resume": "2026-12-09T15:07:00.000+0100",
      "start": "2026-12-09T14:47:00.000+0100"
     },
     "title": "71: Feuerwehreinsatz"
+   },
+   {
+    "alertCause": "emergency medical services",
+    "alertCauseId": 14,
+    "attributes": {
+     "relatedLineTypes": {
+      "U6": "ptMetro"
+     }
+    },
+    "description": "Die Linie U6 fährt derzeit in der Station Jägerstraße in beiden Richtungen über Gleis 2 und fährt daher unregelmäßig. Voraussichtliche Dauer: 15:45 Uhr. Grund: Rettungseinsatz im Haltestellenbereich Jägerstraße.",
+    "descriptionHTML": "<p>Die Linie U6 fährt derzeit in der Station Jägerstraße in beiden Richtungen über Gleis 2 und fährt daher unregelmäßig.</p><p>Voraussichtliche Dauer: 15:45 Uhr.</p><p>Grund: Rettungseinsatz im Haltestellenbereich Jägerstraße.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Die Linie U6 fährt derzeit in der Station Jägerstraße in beiden Richtungen über Gleis 2 und fährt daher unregelmäßig.</p><p>Voraussichtliche Dauer: 15:45 Uhr.</p><p>Grund: Rettungseinsatz im Haltestellenbereich Jägerstraße.</p>",
+       "descriptionPlain": "Die Linie U6 fährt derzeit in der Station Jägerstraße in beiden Richtungen über Gleis 2 und fährt daher unregelmäßig. Voraussichtliche Dauer: 15:45 Uhr. Grund: Rettungseinsatz im Haltestellenbereich Jägerstraße.",
+       "title": "U6: Rettungseinsatz"
+      }
+     }
+    ],
+    "name": "I20261209-0031",
+    "owner": "WL",
+    "parentName": "I20261209-0031",
+    "priority": "1",
+    "reasonId": 9,
+    "reasonName": "Rettungseinsatz",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "U6"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 306,
+      "lineName": "U6",
+      "vehicleType": "ptMetro"
+     }
+    ],
+    "relatedStops": [
+     4641
+    ],
+    "status": "resolved",
+    "time": {
+     "created": "2026-12-09T15:13:00.000+0100",
+     "end": "2026-12-09T15:27:00.000+0100",
+     "lastUpdate": "2026-12-09T15:27:00.000+0100",
+     "resume": "2026-12-09T15:27:00.000+0100",
+     "start": "2026-12-09T15:12:00.000+0100"
+    },
+    "title": "U6: Rettungseinsatz"
+   },
+   {
+    "alertCause": "emergency medical services",
+    "alertCauseId": 14,
+    "attributes": {
+     "relatedLineTypes": {
+      "U6": "ptMetro"
+     }
+    },
+    "description": "Linie U6: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie U6: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie U6: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie U6: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "U6: Rettungseinsatz"
+      }
+     }
+    ],
+    "name": "I20261209-0031-F01",
+    "owner": "WL",
+    "parentName": "I20261209-0031",
+    "priority": "1",
+    "reasonId": 9,
+    "reasonName": "Rettungseinsatz",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "U6"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 306,
+      "lineName": "U6",
+      "vehicleType": "ptMetro"
+     }
+    ],
+    "relatedStops": [
+     4641
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-09T15:27:00.000+0100",
+     "lastUpdate": "2026-12-09T15:27:00.000+0100",
+     "resume": "2026-12-09T15:27:00.000+0100",
+     "start": "2026-12-09T15:12:00.000+0100"
+    },
+    "title": "U6: Rettungseinsatz"
+   },
+   {
+    "alertCause": "defective vehicle",
+    "alertCauseId": 53,
+    "attributes": {
+     "relatedLineTypes": {
+      "U4": "ptMetro"
+     }
+    },
+    "description": "Linie U4: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie U4: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie U4: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie U4: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "U4: Schadhaftes Fahrzeug"
+      }
+     }
+    ],
+    "name": "I20261209-0032-F01",
+    "owner": "WL",
+    "parentName": "I20261209-0032",
+    "priority": "1",
+    "reasonId": 20,
+    "reasonName": "Schadhaftes Fahrzeug",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "U4"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 304,
+      "lineName": "U4",
+      "vehicleType": "ptMetro"
+     }
+    ],
+    "relatedStops": [
+     4415
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-09T15:16:00.000+0100",
+     "lastUpdate": "2026-12-09T15:16:00.000+0100",
+     "resume": "2026-12-09T15:16:00.000+0100",
+     "start": "2026-12-09T15:15:00.000+0100"
+    },
+    "title": "U4: Schadhaftes Fahrzeug"
    },
    {
     "alertCause": "undefined alert cause",
