@@ -13,7 +13,7 @@
     "name": "aufzugsservice",
     "refPoiCategoryGroupId": -1,
     "title": "Aufzugsservice",
-    "trafficInfoNameList": "ftazW_485, ftazW_146, ftazW_727, ftazW_1031267, ftazW_484, ftazW_147, ftazW_29, ftazW_1031268, ftazW_728, ftazW_746, ftazW_1031285, ftazW_41, ftazW_766, ftazW_42, ftazW_82, ftazW_1031271"
+    "trafficInfoNameList": "ftazW_485, ftazW_146, ftazW_727, ftazW_1031267, ftazW_484, ftazW_147, ftazW_29, ftazW_1031268, ftazW_728, ftazW_746, ftazW_41, ftazW_766, ftazW_42, ftazW_82, ftazW_1031271"
    }
   ],
   "poiCategoryGroups": [
@@ -2550,45 +2550,6 @@
      "start": "2026-12-11T01:15:00.000+0100"
     },
     "title": "Donaustadtbrücke"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "attributes": {
-     "ausBis": "11.12.2026 00:45",
-     "ausVon": "10.12.2026 20:45",
-     "location": "U2 Mittelbahnsteig - Ausgang Kapellenweg",
-     "rbls": [
-      4252,
-      4271
-     ],
-     "reason": "",
-     "relatedLines": [
-      "U2"
-     ],
-     "station": "Donauspital",
-     "status": "geplante Wartung",
-     "towards": "U2 beide Richtungen"
-    },
-    "description": "U2 Mittelbahnsteig - Ausgang Kapellenweg",
-    "elevatorId": "DP 02",
-    "name": "ftazW_1031285",
-    "parentName": "ftazW_1031285",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refPoiCategoryId": -1,
-    "relatedLines": [
-     "U2"
-    ],
-    "relatedStops": [
-     4252,
-     4271
-    ],
-    "time": {
-     "end": "2026-12-11T00:45:00.000+0100",
-     "start": "2026-12-10T20:45:00.000+0100"
-    },
-    "title": "Donauspital"
    },
    {
     "alertCause": "undefined alert cause",
