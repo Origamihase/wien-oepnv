@@ -6,7 +6,7 @@
     "name": "aktuelles",
     "refPoiCategoryGroupId": 61,
     "title": "Aktuelles",
-    "trafficInfoNameList": "N20260209-0049, N20260209-3802, N20260209-4915, N20260211-5254, N20260210-5248, N20260223-5335, N20260224-5338, N20260513-5839, N20260610-5908, N20260610-5910, N20260610-5909, N20260623-5935, N20260625-5942, N20260702-5991, N20260813-6092, N20260808-6083, N20260808-6084, N20260817-6129, N20260820-6141, N20260821-6143, N20260825-6151, N20260831-6164, N20260831-6162, N20260831-6161, N20260908-6177, N20260918-6191, N20260923-6203, N20261006-6258, N20261007-6260, N20261009-6270, N20261023-0001, N20261104-0002, N20261104-0004, N20261105-0002, N20261111-0001, N20261111-0003, N20261111-0004, N20261111-0005, N20261111-0007, N20261012-6272, N20261118-0003, N20261118-0004, N20261119-0001, N20261120-0001, N20261123-0001, N20261124-0002, N20261130-0002, N20261130-0001, N20261203-0001, N20261204-0001"
+    "trafficInfoNameList": "N20260209-0049, N20260209-3802, N20260209-4915, N20260211-5254, N20260210-5248, N20260223-5335, N20260224-5338, N20260513-5839, N20260610-5908, N20260610-5910, N20260610-5909, N20260623-5935, N20260625-5942, N20260702-5991, N20260813-6092, N20260808-6083, N20260808-6084, N20260817-6129, N20260820-6141, N20260821-6143, N20260825-6151, N20260831-6164, N20260831-6162, N20260831-6161, N20260908-6177, N20260918-6191, N20260923-6203, N20261006-6258, N20261007-6260, N20261009-6270, N20261023-0001, N20261104-0002, N20261104-0004, N20261105-0002, N20261111-0001, N20261111-0003, N20261111-0004, N20261111-0005, N20261111-0007, N20261012-6272, N20261118-0003, N20261118-0004, N20261119-0001, N20261120-0001, N20261123-0001, N20261124-0002, N20261130-0002, N20261130-0001, N20261203-0001, N20261204-0001, N20261209-0001, N20261209-0002"
    },
    {
     "id": -1,
@@ -2439,6 +2439,91 @@
      "validFrom": "2026-12-04T14:16:00.000+0100"
     },
     "title": "93A, 96A, Rufbus N91: Haltestellenverlegung"
+   },
+   {
+    "alertCause": "demonstration",
+    "alertCauseId": 122,
+    "description": "<h2>Demonstration</h2><p>Wegen einer Demonstration im Bereich Schönburgstraße wird die Linie 13A umgeleitet.</p><p><span><strong><u>Zeitraum:</u></strong></span><br>Donnerstag, 10. Dezember 2026, von etwa 10: 30 Uhr bis etwa 15:00 Uhr</p><p><span><strong><u>Maßnahmen:</u></strong></span></p><p><span><u>Linie 13A</u></span></p><p><span>Umleitung in Richtung Alser Straße, Skodagasse <br>zwischen Karl-Popper-Straße und Johann-Strauß-Gasse<br>über Wiedner Gürtel und Wiedner Hauptstraße.</span></p><p><br></p>",
+    "id": "N20261209-0001",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<h2>Demonstration</h2><p>Wegen einer Demonstration im Bereich Schönburgstraße wird die Linie 13A umgeleitet.</p><p><span><strong><u>Zeitraum:</u></strong></span><br>Donnerstag, 10. Dezember 2026, von etwa 10: 30 Uhr bis etwa 15:00 Uhr</p><p><span><strong><u>Maßnahmen:</u></strong></span></p><p><span><u>Linie 13A</u></span></p><p><span>Umleitung in Richtung Alser Straße, Skodagasse <br>zwischen Karl-Popper-Straße und Johann-Strauß-Gasse<br>über Wiedner Gürtel und Wiedner Hauptstraße.</span></p><p><br></p>",
+       "descriptionPlain": "DemonstrationWegen einer Demonstration im Bereich Schönburgstraße wird die Linie 13A umgeleitet. Zeitraum: Donnerstag, 10. Dezember 2026, von etwa 10: 30 Uhr bis etwa 15:00 Uhr Maßnahmen: Linie 13A Umleitung in Richtung Alser Straße, Skodagasse zwischen Karl-Popper-Straße und Johann-Strauß-Gasse über Wiedner Gürtel und Wiedner Hauptstraße.",
+       "title": "13A: Demonstration"
+      }
+     }
+    ],
+    "location": {
+     "properties": {
+      "attributes": {},
+      "coordName": "WGS84",
+      "type": "news"
+     },
+     "type": "Feature"
+    },
+    "name": "N20261209-0001",
+    "reasonId": 22,
+    "reasonName": "Demonstration",
+    "refPoiCategoryId": 13296,
+    "relatedLines": [
+     "13A"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 413,
+      "lineName": "13A",
+      "vehicleType": "ptBusCity"
+     }
+    ],
+    "time": {
+     "end": "2026-12-10T15:00:00.000+0100",
+     "start": "2026-12-09T11:31:00.000+0100",
+     "validFrom": "2026-12-09T11:31:00.000+0100"
+    },
+    "title": "13A: Demonstration"
+   },
+   {
+    "alertCause": "demonstration",
+    "alertCauseId": 122,
+    "description": "<h2>Demonstration</h2><p>Wegen einer Demonstration im Bereich Rennweg wird die Linie 71 umgeleitet.</p><p><span><strong><u>Zeitraum:</u></strong></span><br>Samstag, 12. Dezember 2026, von etwa 14:00 Uhr bis etwa 17:00 Uhr</p><p><span><strong><u>Maßnahmen:</u></strong></span></p><p><span><u>Linie 71 in Richtung Schottenring</u></span></p><p>Umleitung in Richtung Schottenring U<br>zwischen Rennweg S und Schwarzenbergplatz<br>über die Linien O, 1 und 2.</p><p><u>Linie 71 in Richtung Kaiserebersdorf</u></p><p>Umleitung in Richtung Kaiserebersdorf<br>zwischen Schwarzenbergplatz und Rennweg S<br>über die Linien 2, 1 und O.</p>",
+    "id": "N20261209-0002",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<h2>Demonstration</h2><p>Wegen einer Demonstration im Bereich Rennweg wird die Linie 71 umgeleitet.</p><p><span><strong><u>Zeitraum:</u></strong></span><br>Samstag, 12. Dezember 2026, von etwa 14:00 Uhr bis etwa 17:00 Uhr</p><p><span><strong><u>Maßnahmen:</u></strong></span></p><p><span><u>Linie 71 in Richtung Schottenring</u></span></p><p>Umleitung in Richtung Schottenring U<br>zwischen Rennweg S und Schwarzenbergplatz<br>über die Linien O, 1 und 2.</p><p><u>Linie 71 in Richtung Kaiserebersdorf</u></p><p>Umleitung in Richtung Kaiserebersdorf<br>zwischen Schwarzenbergplatz und Rennweg S<br>über die Linien 2, 1 und O.</p>",
+       "descriptionPlain": "DemonstrationWegen einer Demonstration im Bereich Rennweg wird die Linie 71 umgeleitet. Zeitraum: Samstag, 12. Dezember 2026, von etwa 14:00 Uhr bis etwa 17:00 Uhr Maßnahmen: Linie 71 in Richtung Schottenring Umleitung in Richtung Schottenring U zwischen Rennweg S und Schwarzenbergplatz über die Linien O, 1 und 2. Linie 71 in Richtung Kaiserebersdorf Umleitung in Richtung Kaiserebersdorf zwischen Schwarzenbergplatz und Rennweg S über die Linien 2, 1 und O.",
+       "title": "71: Demonstration"
+      }
+     }
+    ],
+    "location": {
+     "properties": {
+      "attributes": {},
+      "coordName": "WGS84",
+      "type": "news"
+     },
+     "type": "Feature"
+    },
+    "name": "N20261209-0002",
+    "reasonId": 22,
+    "reasonName": "Demonstration",
+    "refPoiCategoryId": 13296,
+    "relatedLines": [
+     "71"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 171,
+      "lineName": "71",
+      "vehicleType": "ptTram"
+     }
+    ],
+    "time": {
+     "start": "2026-12-09T11:37:00.000+0100",
+     "validFrom": "2026-12-09T11:37:00.000+0100"
+    },
+    "title": "71: Demonstration"
    },
    {
     "alertCause": "undefined alert cause",

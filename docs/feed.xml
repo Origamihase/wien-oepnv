@@ -8,8 +8,34 @@
     <atom:link rel="self" type="application/rss+xml" href="https://origamihase.github.io/wien-oepnv/feed.xml" />
     <language>de</language>
     <copyright>Inoffizielles Projekt ohne Verbindung zu Wiener Linien, ÖBB, Stadt Wien und VOR/VAO; maßgeblich sind die verlinkten Originalmeldungen. Code: MIT-Lizenz. Die Meldungstexte bleiben bei ihren Quellen und sind für den Feed gekürzt und bearbeitet: Wiener Linien und Stadt Wien – data.wien.gv.at (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/), ÖBB (© ÖBB, keine offene Lizenz). GeoRSS-Koordinaten: Datenquelle: ÖBB-Infrastruktur AG (https://infrastruktur.oebb.at/de/; GeoNetz, CC BY 3.0 AT, https://creativecommons.org/licenses/by/3.0/at/deed.de), Wiener Linien (OGD-Haltestellen) und Stadt Wien – data.wien.gv.at (CC BY 4.0). Stammstrecken-Daten: Grundlage ist der VAO-„Start“-Zugang der Verkehrsauskunft Österreich VAO GmbH. Details: https://github.com/Origamihase/wien-oepnv/blob/main/NOTICE.md</copyright>
-    <lastBuildDate>Wed, 09 Dec 2026 11:30:33 +0100</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 12:00:41 +0100</lastBuildDate>
     <ttl>15</ttl>
+    <item>
+      <title><![CDATA[U3: Verspätungen]]></title>
+      <link>https://www.wienerlinien.at/betriebsinfo</link>
+      <guid isPermaLink="false">4ebe4fd6bb521a383e433389a9ca22167c52d8ae91c269c548b85e8733e8bc6c</guid>
+      <pubDate>Wed, 09 Dec 2026 11:57:00 +0100</pubDate>
+      <source url="https://www.wienerlinien.at/betriebsinfo">Wiener Linien</source>
+      <enclosure url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" length="281823" type="image/jpeg" />
+      <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
+      <ext:first_seen>Wed, 09 Dec 2026 11:57:00 +0100</ext:first_seen>
+      <ext:starts_at>Wed, 09 Dec 2026 11:57:00 +0100</ext:starts_at>
+      <description>Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug. [Seit 11:57]</description>
+      <content:encoded><![CDATA[Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.<br/>[Seit 11:57]]]></content:encoded>
+    </item>
+    <item>
+      <title><![CDATA[5: Feuerwehreinsatz]]></title>
+      <link>https://www.wienerlinien.at/betriebsinfo</link>
+      <guid isPermaLink="false">1e75a876ba5d2fb19bc3545856b422cbe2876b7c531c7e805168d1258018e030</guid>
+      <pubDate>Wed, 09 Dec 2026 11:50:00 +0100</pubDate>
+      <source url="https://www.wienerlinien.at/betriebsinfo">Wiener Linien</source>
+      <enclosure url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" length="281823" type="image/jpeg" />
+      <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
+      <ext:first_seen>Wed, 09 Dec 2026 11:50:00 +0100</ext:first_seen>
+      <ext:starts_at>Wed, 09 Dec 2026 11:52:19 +0100</ext:starts_at>
+      <description>Fahrtbehinderung in beiden Richtungen. Voraussichtlich bis 12:30 Uhr. Grund: Feuerwehreinsatz im Bereich Kaiserstraße 101. [Seit 11:50]</description>
+      <content:encoded><![CDATA[Fahrtbehinderung in beiden Richtungen. Voraussichtlich bis 12:30 Uhr. Grund: Feuerwehreinsatz im Bereich Kaiserstraße 101.<br/>[Seit 11:50]]]></content:encoded>
+    </item>
     <item>
       <title><![CDATA[60: Falschparker]]></title>
       <link>https://www.wienerlinien.at/betriebsinfo</link>
@@ -19,10 +45,9 @@
       <enclosure url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" length="281823" type="image/jpeg" />
       <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
       <ext:first_seen>Wed, 09 Dec 2026 11:25:16 +0100</ext:first_seen>
-      <ext:starts_at>Wed, 09 Dec 2026 11:25:16 +0100</ext:starts_at>
-      <ext:ends_at>Wed, 09 Dec 2026 12:24:00 +0100</ext:ends_at>
-      <description>Fahrtbehinderung. [Seit 11:25]</description>
-      <content:encoded><![CDATA[Fahrtbehinderung.<br/>[Seit 11:25]]]></content:encoded>
+      <ext:starts_at>Wed, 09 Dec 2026 11:32:17 +0100</ext:starts_at>
+      <description>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen. [Seit 11:25]</description>
+      <content:encoded><![CDATA[Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.<br/>[Seit 11:25]]]></content:encoded>
     </item>
     <item>
       <title><![CDATA[41: Gleisschaden]]></title>
@@ -46,35 +71,9 @@
       <enclosure url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" length="281823" type="image/jpeg" />
       <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
       <ext:first_seen>Wed, 09 Dec 2026 10:47:00 +0100</ext:first_seen>
-      <ext:starts_at>Wed, 09 Dec 2026 10:47:43 +0100</ext:starts_at>
+      <ext:starts_at>Wed, 09 Dec 2026 10:47:00 +0100</ext:starts_at>
       <description>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen. [Seit 10:47]</description>
       <content:encoded><![CDATA[Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.<br/>[Seit 10:47]]]></content:encoded>
-    </item>
-    <item>
-      <title><![CDATA[93A/98A: Verkehrsüberlastung]]></title>
-      <link>https://www.wienerlinien.at/betriebsinfo</link>
-      <guid isPermaLink="false">ba1e66d7f216e3196d2a2aede6647a362004ffdd63d0733a072403b7c98b945b</guid>
-      <pubDate>Wed, 09 Dec 2026 08:50:00 +0100</pubDate>
-      <source url="https://www.wienerlinien.at/betriebsinfo">Wiener Linien</source>
-      <enclosure url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" length="281823" type="image/jpeg" />
-      <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
-      <ext:first_seen>Wed, 09 Dec 2026 09:00:39 +0100</ext:first_seen>
-      <ext:starts_at>Wed, 09 Dec 2026 08:50:00 +0100</ext:starts_at>
-      <description>Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsüberlastung. [Seit 08:50]</description>
-      <content:encoded><![CDATA[Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsüberlastung.<br/>[Seit 08:50]]]></content:encoded>
-    </item>
-    <item>
-      <title><![CDATA[63A: Verkehrsüberlastung]]></title>
-      <link>https://www.wienerlinien.at/betriebsinfo</link>
-      <guid isPermaLink="false">e7e896d63b9b23989d8440713ce15b7c04d68a1b0098210082b12613484ee8b8</guid>
-      <pubDate>Wed, 09 Dec 2026 08:12:00 +0100</pubDate>
-      <source url="https://www.wienerlinien.at/betriebsinfo">Wiener Linien</source>
-      <enclosure url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" length="281823" type="image/jpeg" />
-      <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
-      <ext:first_seen>Wed, 09 Dec 2026 08:12:00 +0100</ext:first_seen>
-      <ext:starts_at>Wed, 09 Dec 2026 08:12:00 +0100</ext:starts_at>
-      <description>Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsüberlastung. [Seit 08:12]</description>
-      <content:encoded><![CDATA[Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsüberlastung.<br/>[Seit 08:12]]]></content:encoded>
     </item>
     <item>
       <title><![CDATA[U6: Verspätungen]]></title>
@@ -103,6 +102,20 @@
       <content:encoded><![CDATA[Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.<br/>[Seit 08.12.]]]></content:encoded>
     </item>
     <item>
+      <title><![CDATA[13A: Demonstration]]></title>
+      <link>https://www.wienerlinien.at/betriebsinfo</link>
+      <guid isPermaLink="false">bcc3089606a29bfb5930ea458c76ca20e27b2dcf27ec9c0ed65c687287ec87e9</guid>
+      <pubDate>Wed, 09 Dec 2026 11:31:00 +0100</pubDate>
+      <source url="https://www.wienerlinien.at/betriebsinfo">Wiener Linien</source>
+      <enclosure url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" length="281823" type="image/jpeg" />
+      <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
+      <ext:first_seen>Wed, 09 Dec 2026 12:00:41 +0100</ext:first_seen>
+      <ext:starts_at>Thu, 10 Dec 2026 00:00:00 +0100</ext:starts_at>
+      <ext:ends_at>Thu, 10 Dec 2026 15:00:00 +0100</ext:ends_at>
+      <description>Wegen einer Demonstration im Bereich Schönburgstraße wird die Linie 13A umgeleitet. [Am Do 10.12.]</description>
+      <content:encoded><![CDATA[Wegen einer Demonstration im Bereich Schönburgstraße wird die Linie 13A umgeleitet.<br/>[Am Do 10.12.]]]></content:encoded>
+    </item>
+    <item>
       <title><![CDATA[60A/66A/58B/N66: Haltestellenverlegung]]></title>
       <link>https://www.wienerlinien.at/betriebsinfo</link>
       <guid isPermaLink="false">3e85d7bd343b247e1f5128d149e9fbfa2b19f97cbec5afc4f413f66ca28245be</guid>
@@ -128,19 +141,6 @@
       <ext:ends_at>Sat, 04 Dec 2027 07:59:00 +0100</ext:ends_at>
       <description>Kanalstraße 59-61 → Kanalstraße 55-57. Haltestellenverlegung der Linien 93A in Richtung Kagran, 96A in Richtung Erzherzog-Karl-Straße und Rufbus N91 … [Bis 04.12.2027]</description>
       <content:encoded><![CDATA[Kanalstraße 59-61 → Kanalstraße 55-57. Haltestellenverlegung der Linien 93A in Richtung Kagran, 96A in Richtung Erzherzog-Karl-Straße und Rufbus N91 …<br/>[Bis 04.12.2027]]]></content:encoded>
-    </item>
-    <item>
-      <title><![CDATA[N67: Geänderte Linienführung]]></title>
-      <link>https://www.wienerlinien.at/betriebsinfo</link>
-      <guid isPermaLink="false">fa6c829a6f2c553546d167e72a5fae670230d5caa1fb22d84e1f715e5b4d0bfe</guid>
-      <pubDate>Wed, 04 Nov 2026 12:39:00 +0100</pubDate>
-      <source url="https://www.wienerlinien.at/betriebsinfo">Wiener Linien</source>
-      <enclosure url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" length="281823" type="image/jpeg" />
-      <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
-      <ext:first_seen>Fri, 04 Dec 2026 00:00:37 +0100</ext:first_seen>
-      <ext:starts_at>Sat, 05 Dec 2026 00:00:00 +0100</ext:starts_at>
-      <description>Die Linienführung der Linie N67 wird im Bereich Jochen-Rindt-Straße angepasst. [Seit 05.12.]</description>
-      <content:encoded><![CDATA[Die Linienführung der Linie N67 wird im Bereich Jochen-Rindt-Straße angepasst.<br/>[Seit 05.12.]]]></content:encoded>
     </item>
   </channel>
 </rss>
