@@ -1,31 +1,107 @@
 {
  "version": 1,
  "description": "Display-board tickers (stoerungkurz) of Wiener-Linien incidents WL marked resolved. src/providers/wl_resolved.py drops them while WL still sends them; key = name|start|title. owners: name|start of each ticker -> the incident its start dates, the ticker's title then and, for a ticker rewritten for a newer incident, that incident's begin (rewritten_starts).",
- "tickers": [],
+ "tickers": [
+  {
+   "key": "R411-106|2026-12-09T07:54:25.000+0100|Fahrtbehinderung\nSchadhafter Zug",
+   "name": "R411-106",
+   "title": "Fahrtbehinderung\nSchadhafter Zug",
+   "end": "2026-12-09T08:54:00.000+0100",
+   "incident": "I20261209-0010"
+  },
+  {
+   "key": "R423-106|2026-12-09T07:54:25.000+0100|Fahrtbehinderung\nSchadhafter Zug",
+   "name": "R423-106",
+   "title": "Fahrtbehinderung\nSchadhafter Zug",
+   "end": "2026-12-09T08:54:00.000+0100",
+   "incident": "I20261209-0010"
+  },
+  {
+   "key": "R424-106|2026-12-09T07:54:25.000+0100|Fahrtbehinderung\nSchadhafter Zug",
+   "name": "R424-106",
+   "title": "Fahrtbehinderung\nSchadhafter Zug",
+   "end": "2026-12-09T08:54:00.000+0100",
+   "incident": "I20261209-0010"
+  },
+  {
+   "key": "R425-106|2026-12-09T07:54:25.000+0100|Fahrtbehinderung\nSchadhafter Zug",
+   "name": "R425-106",
+   "title": "Fahrtbehinderung\nSchadhafter Zug",
+   "end": "2026-12-09T08:54:00.000+0100",
+   "incident": "I20261209-0010"
+  },
+  {
+   "key": "R426-106|2026-12-09T07:54:25.000+0100|Fahrtbehinderung\nSchadhafter Zug",
+   "name": "R426-106",
+   "title": "Fahrtbehinderung\nSchadhafter Zug",
+   "end": "2026-12-09T08:54:00.000+0100",
+   "incident": "I20261209-0010"
+  },
+  {
+   "key": "R427-106|2026-12-09T07:54:25.000+0100|Fahrtbehinderung\nSchadhafter Zug",
+   "name": "R427-106",
+   "title": "Fahrtbehinderung\nSchadhafter Zug",
+   "end": "2026-12-09T08:54:00.000+0100",
+   "incident": "I20261209-0010"
+  },
+  {
+   "key": "R428-106|2026-12-09T07:54:25.000+0100|Fahrtbehinderung\nSchadhafter Zug",
+   "name": "R428-106",
+   "title": "Fahrtbehinderung\nSchadhafter Zug",
+   "end": "2026-12-09T08:54:00.000+0100",
+   "incident": "I20261209-0010"
+  },
+  {
+   "key": "R429-106|2026-12-09T07:54:25.000+0100|Fahrtbehinderung\nSchadhafter Zug",
+   "name": "R429-106",
+   "title": "Fahrtbehinderung\nSchadhafter Zug",
+   "end": "2026-12-09T08:54:00.000+0100",
+   "incident": "I20261209-0010"
+  },
+  {
+   "key": "R430-106|2026-12-09T07:54:25.000+0100|Fahrtbehinderung\nSchadhafter Zug",
+   "name": "R430-106",
+   "title": "Fahrtbehinderung\nSchadhafter Zug",
+   "end": "2026-12-09T08:54:00.000+0100",
+   "incident": "I20261209-0010"
+  }
+ ],
  "owners": {
-  "R1379-146|2026-12-09T06:36:49.000+0100": {
-   "incident": "I20261209-0008",
-   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  "R411-106|2026-12-09T07:54:25.000+0100": {
+   "incident": "I20261209-0010",
+   "title": "Fahrtbehinderung\nSchadhafter Zug"
   },
-  "R1380-146|2026-12-09T06:36:49.000+0100": {
-   "incident": "I20261209-0008",
-   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  "R423-106|2026-12-09T07:54:25.000+0100": {
+   "incident": "I20261209-0010",
+   "title": "Fahrtbehinderung\nSchadhafter Zug"
   },
-  "R1381-146|2026-12-09T06:36:49.000+0100": {
-   "incident": "I20261209-0008",
-   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  "R424-106|2026-12-09T07:54:25.000+0100": {
+   "incident": "I20261209-0010",
+   "title": "Fahrtbehinderung\nSchadhafter Zug"
   },
-  "R1382-146|2026-12-09T06:36:49.000+0100": {
-   "incident": "I20261209-0008",
-   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  "R425-106|2026-12-09T07:54:25.000+0100": {
+   "incident": "I20261209-0010",
+   "title": "Fahrtbehinderung\nSchadhafter Zug"
   },
-  "R1383-146|2026-12-09T06:36:49.000+0100": {
-   "incident": "I20261209-0008",
-   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  "R426-106|2026-12-09T07:54:25.000+0100": {
+   "incident": "I20261209-0010",
+   "title": "Fahrtbehinderung\nSchadhafter Zug"
   },
-  "R1384-146|2026-12-09T06:36:49.000+0100": {
-   "incident": "I20261209-0008",
-   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  "R427-106|2026-12-09T07:54:25.000+0100": {
+   "incident": "I20261209-0010",
+   "title": "Fahrtbehinderung\nSchadhafter Zug"
+  },
+  "R428-106|2026-12-09T07:54:25.000+0100": {
+   "incident": "I20261209-0010",
+   "title": "Fahrtbehinderung\nSchadhafter Zug"
+  },
+  "R429-106|2026-12-09T07:54:25.000+0100": {
+   "incident": "I20261209-0010",
+   "title": "Fahrtbehinderung\nSchadhafter Zug"
+  },
+  "R430-106|2026-12-09T07:54:25.000+0100": {
+   "incident": "I20261209-0010",
+   "title": "Fahrtbehinderung\nSchadhafter Zug"
   }
  }
 }
