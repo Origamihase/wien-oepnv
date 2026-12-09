@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261209-0028, I20261209-0011, I20261209-0026-F01, I20261209-0027-F01, I20260925-0011, I20261208-0028, I20260909-0007, I20261209-0024, I20261209-0021"
+    "trafficInfoNameList": "I20261209-0027-F01, I20261209-0011, I20261209-0026-F01, I20260925-0011, I20261208-0028, I20260909-0007, I20261209-0024, I20261209-0021"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R318-437, R293-474, R2380-626, R2379-626, R2373-126, R2373-127, R2373-125, R2372-125, R2371-125, R2370-125, R2359-125, R2343-626, R2343-125, R2378-626, R2558-125, R2345-127, R3886-480, R1974-466, R1315-141, R1316-141, R193-141, R1634-160, R1630-160, R1631-160, R1632-160, R1633-160, R1636-160, R366-105, R362-105, R361-105, R134-102, R1001-102, R1002-102, R55-102, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R318-437, R293-474, R2380-626, R2379-626, R2373-126, R2373-127, R2373-125, R2372-125, R2371-125, R2370-125, R2359-125, R2343-626, R2343-125, R2378-626, R2558-125, R2345-127, R3886-480, R1974-466, R1316-141, R1315-141, R193-141, R1634-160, R1630-160, R1631-160, R1632-160, R1633-160, R1636-160, R366-105, R362-105, R361-105, R134-102, R1001-102, R1002-102, R55-102, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -401,56 +401,11 @@
     "status": "active",
     "time": {
      "created": "2026-12-09T12:46:00.000+0100",
-     "lastUpdate": "2026-12-09T12:46:00.000+0100",
-     "resume": "2026-12-09T12:46:00.000+0100",
+     "end": "2026-12-09T14:12:00.000+0100",
+     "lastUpdate": "2026-12-09T13:40:00.000+0100",
      "start": "2026-12-09T12:36:00.000+0100"
     },
     "title": "2: Rettungseinsatz"
-   },
-   {
-    "alertCause": "accident",
-    "alertCauseId": 77,
-    "attributes": {
-     "relatedLineTypes": {
-      "64A": "ptBusCity"
-     }
-    },
-    "description": "Linie 64A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsunfall.",
-    "descriptionHTML": "<p>Linie 64A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Verkehrsunfall.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 64A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Verkehrsunfall.</p>",
-       "descriptionPlain": "Linie 64A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsunfall.",
-       "title": "64A: Verkehrsunfall"
-      }
-     }
-    ],
-    "name": "I20261209-0028",
-    "owner": "WL",
-    "parentName": "I20261209-0028",
-    "priority": "1",
-    "reasonId": 12,
-    "reasonName": "Verkehrsunfall",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "64A"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 464,
-      "lineName": "64A",
-      "vehicleType": "ptBusCity"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-09T12:52:00.000+0100",
-     "lastUpdate": "2026-12-09T12:52:00.000+0100",
-     "resume": "2026-12-09T12:52:00.000+0100",
-     "start": "2026-12-09T12:52:00.000+0100"
-    },
-    "title": "64A: Verkehrsunfall"
    },
    {
     "alertCause": "undefined alert cause",
