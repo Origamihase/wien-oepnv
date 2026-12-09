@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261209-0054-F01, I20261209-0052-F01, I20261209-0021, I20261209-0045, I20260925-0011, I20260909-0007"
+    "trafficInfoNameList": "I20261209-0057, I20261209-0021, I20261209-0045, I20260925-0011, I20261209-0052-F01, I20260909-0007"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R318-437, R293-474, R2380-626, R2379-626, R2373-126, R2373-127, R2373-125, R2372-125, R2343-125, R2345-127, R2378-626, R2371-125, R2558-125, R2370-125, R2359-125, R2343-626, R3886-480, R1974-466, R1315-141, R1316-141, R193-141, R2254-111, R2244-111, R2231-111, R898-410, R1792-410, R2977-410, R2973-410, R2971-410, R2968-410, R2880-410, R2966-410, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R318-437, R293-474, R2379-626, R2380-626, R2345-127, R2373-127, R2373-126, R2343-125, R2343-626, R2359-125, R2370-125, R2371-125, R2372-125, R2373-125, R2558-125, R2378-626, R3886-480, R1974-466, R1315-141, R1316-141, R193-141, R898-410, R1792-410, R2977-410, R2880-410, R2968-410, R2971-410, R2973-410, R2966-410, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -270,38 +270,37 @@
     "status": "active",
     "time": {
      "created": "2026-12-09T20:02:00.000+0100",
-     "lastUpdate": "2026-12-09T20:02:00.000+0100",
-     "resume": "2026-12-09T20:02:00.000+0100",
+     "end": "2026-12-09T23:15:00.000+0100",
+     "lastUpdate": "2026-12-09T22:38:00.000+0100",
      "start": "2026-12-09T19:53:00.000+0100"
     },
     "title": "U4: Polizeieinsatz"
    },
    {
-    "alertCause": "fire",
-    "alertCauseId": 5,
+    "alertCause": "defective vehicle",
+    "alertCauseId": 53,
     "attributes": {
      "relatedLineTypes": {
       "14A": "ptBusCity"
      }
     },
-    "description": "Linie 14A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 14A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "description": "Linie 14A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
+    "descriptionHTML": "<p>Linie 14A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Schadhaftes Fahrzeug.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p>Linie 14A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 14A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "14A: Feuerwehreinsatz"
+       "descriptionHtml": "<p>Linie 14A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Schadhaftes Fahrzeug.</p>",
+       "descriptionPlain": "Linie 14A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
+       "title": "14A: Schadhaftes Fahrzeug"
       }
      }
     ],
-    "location": "Reinprechtsdorfer Straße 36",
-    "name": "I20261209-0054-F01",
+    "name": "I20261209-0057",
     "owner": "WL",
-    "parentName": "I20261209-0054",
+    "parentName": "I20261209-0057",
     "priority": "1",
-    "reasonId": 11,
-    "reasonName": "Feuerwehreinsatz",
+    "reasonId": 20,
+    "reasonName": "Schadhaftes Fahrzeug",
     "refTrafficInfoCategoryId": 2,
     "relatedLines": [
      "14A"
@@ -315,12 +314,12 @@
     ],
     "status": "active",
     "time": {
-     "created": "2026-12-09T21:45:00.000+0100",
-     "end": "2026-12-09T22:35:00.000+0100",
-     "lastUpdate": "2026-12-09T21:45:00.000+0100",
-     "start": "2026-12-09T20:37:00.000+0100"
+     "created": "2026-12-09T22:49:00.000+0100",
+     "lastUpdate": "2026-12-09T22:49:00.000+0100",
+     "resume": "2026-12-09T22:49:00.000+0100",
+     "start": "2026-12-09T22:49:00.000+0100"
     },
-    "title": "14A: Feuerwehreinsatz"
+    "title": "14A: Schadhaftes Fahrzeug"
    },
    {
     "alertCause": "undefined alert cause",
@@ -436,75 +435,6 @@
      "start": "2026-12-09T04:40:07.000+0100"
     },
     "title": "Bauarbeiten\nBusse halten Salvatorianerplatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "PKW im Gleis\nBetrieb ab Raxstraße",
-    "name": "R2231-111",
-    "owner": "WL",
-    "parentName": "R2231-111",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "11"
-    ],
-    "relatedStops": [
-     2231
-    ],
-    "time": {
-     "end": "2026-12-09T22:45:00.000+0100",
-     "start": "2026-12-09T17:09:52.000+0100"
-    },
-    "title": "PKW im Gleis\nBetrieb ab Raxstraße"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "PKW im Gleis\nBetrieb ab Raxstraße",
-    "name": "R2244-111",
-    "owner": "WL",
-    "parentName": "R2244-111",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "11"
-    ],
-    "relatedStops": [
-     2244
-    ],
-    "time": {
-     "end": "2026-12-09T22:45:00.000+0100",
-     "start": "2026-12-09T17:09:52.000+0100"
-    },
-    "title": "PKW im Gleis\nBetrieb ab Raxstraße"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nwegen PKW im Gleisbereich",
-    "name": "R2254-111",
-    "owner": "WL",
-    "parentName": "R2254-111",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "11"
-    ],
-    "relatedStops": [
-     2254
-    ],
-    "time": {
-     "end": "2026-12-09T22:45:00.000+0100",
-     "start": "2026-12-09T17:08:52.000+0100"
-    },
-    "title": "Fahrtbehinderung\nwegen PKW im Gleisbereich"
    },
    {
     "alertCause": "undefined alert cause",
