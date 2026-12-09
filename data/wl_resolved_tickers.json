@@ -1,29 +1,7 @@
 {
  "version": 1,
  "description": "Display-board tickers (stoerungkurz) of Wiener-Linien incidents WL marked resolved. src/providers/wl_resolved.py drops them while WL still sends them; key = name|start|title. owners: name|start of each ticker -> the incident its start dates, the ticker's title then and, for a ticker rewritten for a newer incident, that incident's begin (rewritten_starts).",
- "tickers": [
-  {
-   "key": "R361-105|2026-12-09T11:52:19.000+0100|Fahrtbehinderung\nwegen Feuerwehreinsatz",
-   "name": "R361-105",
-   "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz",
-   "end": "2026-12-09T16:45:00.000+0100",
-   "incident": "I20261209-0023-F01"
-  },
-  {
-   "key": "R362-105|2026-12-09T11:52:19.000+0100|Fahrtbehinderung\nwegen Feuerwehreinsatz",
-   "name": "R362-105",
-   "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz",
-   "end": "2026-12-09T16:45:00.000+0100",
-   "incident": "I20261209-0023-F01"
-  },
-  {
-   "key": "R366-105|2026-12-09T11:52:19.000+0100|Fahrtbehinderung\nwegen Feuerwehreinsatz",
-   "name": "R366-105",
-   "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz",
-   "end": "2026-12-09T16:45:00.000+0100",
-   "incident": "I20261209-0023-F01"
-  }
- ],
+ "tickers": [],
  "owners": {
   "R1315-141|2026-12-09T11:21:46.000+0100": {
    "incident": "I20261209-0021",
@@ -37,9 +15,25 @@
    "incident": "I20261209-0036",
    "title": "Fahrtbehinderung\nSchadhafter PKW"
   },
+  "R1427-412|2026-12-09T16:40:18.000+0100": {
+   "incident": "I20261209-0039",
+   "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
+  },
   "R143-109|2026-12-09T15:48:43.000+0100": {
    "incident": "I20261209-0036",
    "title": "Schadhafter PKW\nBetrieb ab Rosensteingasse"
+  },
+  "R1448-412|2026-12-09T16:40:18.000+0100": {
+   "incident": "I20261209-0039",
+   "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
+  },
+  "R1449-412|2026-12-09T16:40:18.000+0100": {
+   "incident": "I20261209-0039",
+   "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
+  },
+  "R1473-412|2026-12-09T16:40:18.000+0100": {
+   "incident": "I20261209-0039",
+   "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
   },
   "R148-142|2026-12-09T15:44:13.000+0100": {
    "incident": "I20261209-0036",
@@ -77,10 +71,6 @@
    "incident": "I20261209-0021",
    "title": "Gleisschaden\nUmleitung zur Herbeckstraße"
   },
-  "R1952-462|2026-12-09T15:35:41.000+0100": {
-   "incident": "I20261209-0033",
-   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
-  },
   "R2045-171|2026-12-09T14:49:08.000+0100": {
    "incident": "I20261209-0030",
    "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz"
@@ -97,20 +87,9 @@
    "incident": "I20261209-0030",
    "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz"
   },
-  "R361-105|2026-12-09T11:52:19.000+0100": {
-   "incident": "I20261209-0029",
-   "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz",
-   "begin": "2026-12-09T14:14:00+01:00"
-  },
-  "R362-105|2026-12-09T11:52:19.000+0100": {
-   "incident": "I20261209-0029",
-   "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz",
-   "begin": "2026-12-09T14:14:00+01:00"
-  },
-  "R366-105|2026-12-09T11:52:19.000+0100": {
-   "incident": "I20261209-0029",
-   "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz",
-   "begin": "2026-12-09T14:14:00+01:00"
+  "R2880-412|2026-12-09T16:40:18.000+0100": {
+   "incident": "I20261209-0039",
+   "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
   },
   "R377-105|2026-12-09T14:15:33.000+0100": {
    "incident": "I20261209-0029",
@@ -163,10 +142,6 @@
   "R552-109|2026-12-09T15:47:13.000+0100": {
    "incident": "I20261209-0036",
    "title": "Fahrtbehinderung\nSchadhafter PKW"
-  },
-  "R5592-462|2026-12-09T15:35:42.000+0100": {
-   "incident": "I20261209-0033",
-   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
   },
   "R81-171|2026-12-09T14:49:05.000+0100": {
    "incident": "I20261209-0030",
