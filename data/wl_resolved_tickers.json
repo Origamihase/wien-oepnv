@@ -3,49 +3,21 @@
  "description": "Display-board tickers (stoerungkurz) of Wiener-Linien incidents WL marked resolved. src/providers/wl_resolved.py drops them while WL still sends them; key = name|start|title. owners: name|start of each ticker -> the incident its start dates, the ticker's title then and, for a ticker rewritten for a newer incident, that incident's begin (rewritten_starts).",
  "tickers": [],
  "owners": {
-  "R1315-141|2026-12-09T11:21:46.000+0100": {
+  "R1315-141|2026-12-10T00:00:03.000+0100": {
    "incident": "I20261209-0021",
-   "title": "Gleisschaden\nBetrieb ab Gersthof"
+   "title": "Wasserrohrbruch\nBetrieb ab Gersthof"
   },
-  "R1316-141|2026-12-09T11:21:46.000+0100": {
+  "R1316-141|2026-12-10T00:00:03.000+0100": {
    "incident": "I20261209-0021",
-   "title": "Gleisschaden\nBetrieb ab Gersthof"
+   "title": "Wasserrohrbruch\nBetrieb ab Gersthof"
   },
-  "R1792-410|2026-12-09T17:26:22.000+0100": {
-   "incident": "I20261209-0045",
-   "title": "Fahrtbehinderung\nFahrbahnschaden"
-  },
-  "R193-141|2026-12-09T11:22:46.000+0100": {
+  "R193-141|2026-12-10T00:00:01.000+0100": {
    "incident": "I20261209-0021",
-   "title": "Gleisschaden\nUmleitung zur Herbeckstraße"
+   "title": "Wasserrohrbruch\nUmleitung zur Herbeckstraße"
   },
-  "R2880-410|2026-12-09T17:26:23.000+0100": {
-   "incident": "I20261209-0045",
-   "title": "Fahrtbehinderung\nFahrbahnschaden"
-  },
-  "R2966-410|2026-12-09T18:12:28.000+0100": {
+  "R2966-410|2026-12-10T00:00:01.000+0100": {
    "incident": "I20261209-0045",
    "title": "Straßenschaden\nBetrieb ab Türkenschanzplatz"
-  },
-  "R2968-410|2026-12-09T17:26:23.000+0100": {
-   "incident": "I20261209-0045",
-   "title": "Fahrtbehinderung\nFahrbahnschaden"
-  },
-  "R2971-410|2026-12-09T17:26:23.000+0100": {
-   "incident": "I20261209-0045",
-   "title": "Fahrtbehinderung\nFahrbahnschaden"
-  },
-  "R2973-410|2026-12-09T17:26:23.000+0100": {
-   "incident": "I20261209-0045",
-   "title": "Fahrtbehinderung\nFahrbahnschaden"
-  },
-  "R2977-410|2026-12-09T17:26:23.000+0100": {
-   "incident": "I20261209-0045",
-   "title": "Fahrtbehinderung\nFahrbahnschaden"
-  },
-  "R898-410|2026-12-09T17:26:20.000+0100": {
-   "incident": "I20261209-0045",
-   "title": "Fahrtbehinderung\nFahrbahnschaden"
   }
  }
 }
