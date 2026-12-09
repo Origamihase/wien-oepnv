@@ -6,7 +6,7 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261209-0013, I20261209-0015, I20261209-0016-F01, I20261209-0016, I20261209-0009, I20261209-0011, I20261209-0012, I20261209-0014, I20260925-0011, I20261208-0028, I20260909-0007"
+    "trafficInfoNameList": "I20261209-0013, I20261209-0016-F01, I20261209-0009, I20261209-0011, I20261209-0012, I20261209-0014, I20260925-0011, I20261209-0015-F01, I20261208-0028, I20260909-0007"
    },
    {
     "id": 3,
@@ -421,18 +421,18 @@
       "48A": "ptBusCity"
      }
     },
-    "description": "Linie 48A: Betrieb nur zwischen Parlament, U Volkstheater und Otto-Wagner-Areal. Voraussichtliche Dauer: 09:40 Uhr. Grund: Aktuelle Wetterlage im Haltestellenbereich Klinik Penzing.",
-    "descriptionHTML": "<p>Linie 48A:<br>Betrieb nur zwischen Parlament, U Volkstheater und Otto-Wagner-Areal.</p><p>Voraussichtliche Dauer: 09:40 Uhr.</p><p>Grund: Aktuelle Wetterlage im Haltestellenbereich Klinik Penzing.</p>",
+    "description": "Linie 48A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 48A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p>Linie 48A:<br>Betrieb nur zwischen Parlament, U Volkstheater und Otto-Wagner-Areal.</p><p>Voraussichtliche Dauer: 09:40 Uhr.</p><p>Grund: Aktuelle Wetterlage im Haltestellenbereich Klinik Penzing.</p>",
-       "descriptionPlain": "Linie 48A: Betrieb nur zwischen Parlament, U Volkstheater und Otto-Wagner-Areal. Voraussichtliche Dauer: 09:40 Uhr. Grund: Aktuelle Wetterlage im Haltestellenbereich Klinik Penzing.",
+       "descriptionHtml": "<p>Linie 48A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 48A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
        "title": "48A: Aktuelle Wetterlage"
       }
      }
     ],
-    "name": "I20261209-0015",
+    "name": "I20261209-0015-F01",
     "owner": "WL",
     "parentName": "I20261209-0015",
     "priority": "1",
@@ -454,58 +454,12 @@
     ],
     "status": "active",
     "time": {
-     "created": "2026-12-09T09:06:00.000+0100",
-     "lastUpdate": "2026-12-09T09:06:00.000+0100",
+     "created": "2026-12-09T09:44:00.000+0100",
+     "lastUpdate": "2026-12-09T09:44:00.000+0100",
+     "resume": "2026-12-09T09:44:00.000+0100",
      "start": "2026-12-09T09:05:00.000+0100"
     },
     "title": "48A: Aktuelle Wetterlage"
-   },
-   {
-    "alertCause": "vehicle on the line",
-    "alertCauseId": 71,
-    "attributes": {
-     "relatedLineTypes": {
-      "9": "ptTram"
-     }
-    },
-    "description": "Linie 9: Fahrtbehinderung in Richtung Westbahnhof S U. Voraussichtliche Dauer: 10:00 Uhr. Grund: Falschparker im Bereich Hormayrgasse.",
-    "descriptionHTML": "<p><strong>Linie 9:</strong><br>Fahrtbehinderung in Richtung Westbahnhof S U.</p><p>Voraussichtliche Dauer: 10:00 Uhr.</p><p>Grund: Falschparker im Bereich Hormayrgasse.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p><strong>Linie 9:</strong><br>Fahrtbehinderung in Richtung Westbahnhof S U.</p><p>Voraussichtliche Dauer: 10:00 Uhr.</p><p>Grund: Falschparker im Bereich Hormayrgasse.</p>",
-       "descriptionPlain": "Linie 9: Fahrtbehinderung in Richtung Westbahnhof S U. Voraussichtliche Dauer: 10:00 Uhr. Grund: Falschparker im Bereich Hormayrgasse.",
-       "title": "9: Falschparker"
-      }
-     }
-    ],
-    "location": "Hormayrgasse",
-    "name": "I20261209-0016",
-    "owner": "WL",
-    "parentName": "I20261209-0016",
-    "priority": "1",
-    "reasonId": 25,
-    "reasonName": "Falschparker",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "9"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 109,
-      "lineName": "9",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "status": "resolved",
-    "time": {
-     "created": "2026-12-09T09:23:00.000+0100",
-     "end": "2026-12-09T09:27:00.000+0100",
-     "lastUpdate": "2026-12-09T09:27:00.000+0100",
-     "resume": "2026-12-09T09:27:00.000+0100",
-     "start": "2026-12-09T09:22:00.000+0100"
-    },
-    "title": "9: Falschparker"
    },
    {
     "alertCause": "vehicle on the line",
