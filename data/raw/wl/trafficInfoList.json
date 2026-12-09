@@ -6,7 +6,7 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261209-0057, I20261209-0021, I20261209-0045, I20260925-0011, I20261209-0052-F01, I20260909-0007"
+    "trafficInfoNameList": "I20261209-0057, I20261209-0021, I20261209-0045, I20260925-0011, I20260909-0007"
    },
    {
     "id": 3,
@@ -229,52 +229,6 @@
      "start": "2026-12-09T17:20:00.000+0100"
     },
     "title": "10A, 40A: Beschädigte Fahrbahn"
-   },
-   {
-    "alertCause": "police activity",
-    "alertCauseId": 3,
-    "attributes": {
-     "relatedLineTypes": {
-      "U4": "ptMetro"
-     }
-    },
-    "description": "Linie U4: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie U4: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie U4: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie U4: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "U4: Polizeieinsatz"
-      }
-     }
-    ],
-    "location": "Längenfeldgasse",
-    "name": "I20261209-0052-F01",
-    "owner": "WL",
-    "parentName": "I20261209-0052",
-    "priority": "1",
-    "reasonId": 47,
-    "reasonName": "Polizeieinsatz",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "U4"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 304,
-      "lineName": "U4",
-      "vehicleType": "ptMetro"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-09T20:02:00.000+0100",
-     "end": "2026-12-09T23:15:00.000+0100",
-     "lastUpdate": "2026-12-09T22:38:00.000+0100",
-     "start": "2026-12-09T19:53:00.000+0100"
-    },
-    "title": "U4: Polizeieinsatz"
    },
    {
     "alertCause": "defective vehicle",
