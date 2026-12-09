@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261209-0052, I20261209-0021, I20261209-0045, I20261209-0049-F01, I20260925-0011, I20261209-0049-F02, I20261209-0050-F01, I20261209-0051-F01, I20260909-0007, I20261209-0042"
+    "trafficInfoNameList": "I20261209-0052-F01, I20261209-0021, I20261209-0045, I20261209-0049-F01, I20260925-0011, I20261209-0049-F02, I20261209-0051-F01, I20260909-0007, I20261209-0053-F01, I20261209-0042"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R318-437, R293-474, R2378-626, R2345-127, R2380-626, R2379-626, R2373-126, R2373-127, R2373-125, R2372-125, R2371-125, R2370-125, R2359-125, R2343-626, R2343-125, R2558-125, R3886-480, R1974-466, R1316-141, R1315-141, R193-141, R493-142, R524-142, R148-142, R150-142, R1342-142, R2254-111, R2244-111, R2231-111, R898-410, R1792-410, R2968-410, R2971-410, R2973-410, R2977-410, R2880-410, R2966-410, R1448-149, R1458-149, R1457-149, R1456-149, R1455-149, R1454-149, R1453-149, R1452-149, R1449-149, R3375-149, R1462-149, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R293-474, R318-437, R2345-127, R2380-626, R2379-626, R2373-126, R2373-127, R2373-125, R2372-125, R2371-125, R2370-125, R2359-125, R2343-626, R2343-125, R2378-626, R2558-125, R3886-480, R1974-466, R1316-141, R1315-141, R193-141, R524-142, R493-142, R1342-142, R148-142, R150-142, R2254-111, R2231-111, R2244-111, R898-410, R1792-410, R2977-410, R2973-410, R2880-410, R2971-410, R2968-410, R2966-410, R1456-149, R1458-149, R1457-149, R1455-149, R1454-149, R1453-149, R1452-149, R1449-149, R1448-149, R3375-149, R1462-149, R588-102, R560-102, R561-102, R1363-102, R1365-102, R1364-102, R562-102, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -370,52 +370,6 @@
     "title": "O: Falschparker"
    },
    {
-    "alertCause": "emergency medical services",
-    "alertCauseId": 14,
-    "attributes": {
-     "relatedLineTypes": {
-      "52": "ptTram"
-     }
-    },
-    "description": "Linie 52: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 52: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 52: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 52: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "52: Rettungseinsatz"
-      }
-     }
-    ],
-    "location": "Linzer Straße / Pachmanngasse",
-    "name": "I20261209-0050-F01",
-    "owner": "WL",
-    "parentName": "I20261209-0050",
-    "priority": "1",
-    "reasonId": 9,
-    "reasonName": "Rettungseinsatz",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "52"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 152,
-      "lineName": "52",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-09T18:52:00.000+0100",
-     "lastUpdate": "2026-12-09T18:52:00.000+0100",
-     "resume": "2026-12-09T18:52:00.000+0100",
-     "start": "2026-12-09T18:30:00.000+0100"
-    },
-    "title": "52: Rettungseinsatz"
-   },
-   {
     "alertCause": "vehicle on the line",
     "alertCauseId": 71,
     "attributes": {
@@ -462,31 +416,31 @@
     "title": "49: Falschparker"
    },
    {
-    "alertCause": "miscellaneous",
-    "alertCauseId": 137,
+    "alertCause": "police activity",
+    "alertCauseId": 3,
     "attributes": {
      "relatedLineTypes": {
       "U4": "ptMetro"
      }
     },
-    "description": "Linie U4: Fahrtbehinderung in Richtung Heiligenstadt. Voraussichtliche Dauer: 20:10 Uhr. Grund: Betriebsstörung im Bereich Längenfeldgasse.",
-    "descriptionHTML": "<p><strong>Linie U4:</strong><br>Fahrtbehinderung in Richtung Heiligenstadt.<br></p><p>Voraussichtliche Dauer: 20:10 Uhr.</p><p>Grund: Betriebsstörung im Bereich Längenfeldgasse.</p>",
+    "description": "Linie U4: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie U4: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p><strong>Linie U4:</strong><br>Fahrtbehinderung in Richtung Heiligenstadt.<br></p><p>Voraussichtliche Dauer: 20:10 Uhr.</p><p>Grund: Betriebsstörung im Bereich Längenfeldgasse.</p>",
-       "descriptionPlain": "Linie U4: Fahrtbehinderung in Richtung Heiligenstadt. Voraussichtliche Dauer: 20:10 Uhr. Grund: Betriebsstörung im Bereich Längenfeldgasse.",
-       "title": "U4: Betriebsstörung"
+       "descriptionHtml": "<p>Linie U4: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie U4: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "U4: Polizeieinsatz"
       }
      }
     ],
     "location": "Längenfeldgasse",
-    "name": "I20261209-0052",
+    "name": "I20261209-0052-F01",
     "owner": "WL",
     "parentName": "I20261209-0052",
     "priority": "1",
-    "reasonId": 14,
-    "reasonName": "Betriebsstörung",
+    "reasonId": 47,
+    "reasonName": "Polizeieinsatz",
     "refTrafficInfoCategoryId": 2,
     "relatedLines": [
      "U4"
@@ -500,11 +454,58 @@
     ],
     "status": "active",
     "time": {
-     "created": "2026-12-09T19:54:00.000+0100",
-     "lastUpdate": "2026-12-09T19:54:00.000+0100",
+     "created": "2026-12-09T20:02:00.000+0100",
+     "lastUpdate": "2026-12-09T20:02:00.000+0100",
+     "resume": "2026-12-09T20:02:00.000+0100",
      "start": "2026-12-09T19:53:00.000+0100"
     },
-    "title": "U4: Betriebsstörung"
+    "title": "U4: Polizeieinsatz"
+   },
+   {
+    "alertCause": "vehicle on the line",
+    "alertCauseId": 71,
+    "attributes": {
+     "relatedLineTypes": {
+      "2": "ptTram"
+     }
+    },
+    "description": "Linie 2: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 2: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 2: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 2: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "2: Falschparker"
+      }
+     }
+    ],
+    "location": "Wilhelminenstraße",
+    "name": "I20261209-0053-F01",
+    "owner": "WL",
+    "parentName": "I20261209-0053",
+    "priority": "1",
+    "reasonId": 25,
+    "reasonName": "Falschparker",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "2"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 102,
+      "lineName": "2",
+      "vehicleType": "ptTram"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-09T20:19:00.000+0100",
+     "lastUpdate": "2026-12-09T20:19:00.000+0100",
+     "resume": "2026-12-09T20:19:00.000+0100",
+     "start": "2026-12-09T20:17:00.000+0100"
+    },
+    "title": "2: Falschparker"
    },
    {
     "alertCause": "undefined alert cause",
@@ -574,6 +575,75 @@
      "start": "2026-12-09T15:44:13.000+0100"
     },
     "title": "Fahrtbehinderung\nSchadhafter PKW"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nFalschparker",
+    "name": "R1363-102",
+    "owner": "WL",
+    "parentName": "R1363-102",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "2"
+    ],
+    "relatedStops": [
+     1363
+    ],
+    "time": {
+     "end": "2026-12-09T21:17:00.000+0100",
+     "start": "2026-12-09T20:17:10.000+0100"
+    },
+    "title": "Fahrtbehinderung\nFalschparker"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nFalschparker",
+    "name": "R1364-102",
+    "owner": "WL",
+    "parentName": "R1364-102",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "2"
+    ],
+    "relatedStops": [
+     1364
+    ],
+    "time": {
+     "end": "2026-12-09T21:17:00.000+0100",
+     "start": "2026-12-09T20:17:10.000+0100"
+    },
+    "title": "Fahrtbehinderung\nFalschparker"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nFalschparker",
+    "name": "R1365-102",
+    "owner": "WL",
+    "parentName": "R1365-102",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "2"
+    ],
+    "relatedStops": [
+     1365
+    ],
+    "time": {
+     "end": "2026-12-09T21:17:00.000+0100",
+     "start": "2026-12-09T20:17:10.000+0100"
+    },
+    "title": "Fahrtbehinderung\nFalschparker"
    },
    {
     "alertCause": "undefined alert cause",
@@ -1586,6 +1656,98 @@
      "start": "2026-12-09T15:44:12.000+0100"
     },
     "title": "Fahrtbehinderung\nSchadhafter PKW"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nFalschparker",
+    "name": "R560-102",
+    "owner": "WL",
+    "parentName": "R560-102",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "2"
+    ],
+    "relatedStops": [
+     560
+    ],
+    "time": {
+     "end": "2026-12-09T21:17:00.000+0100",
+     "start": "2026-12-09T20:17:08.000+0100"
+    },
+    "title": "Fahrtbehinderung\nFalschparker"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nFalschparker",
+    "name": "R561-102",
+    "owner": "WL",
+    "parentName": "R561-102",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "2"
+    ],
+    "relatedStops": [
+     561
+    ],
+    "time": {
+     "end": "2026-12-09T21:17:00.000+0100",
+     "start": "2026-12-09T20:17:08.000+0100"
+    },
+    "title": "Fahrtbehinderung\nFalschparker"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nFalschparker",
+    "name": "R562-102",
+    "owner": "WL",
+    "parentName": "R562-102",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "2"
+    ],
+    "relatedStops": [
+     562
+    ],
+    "time": {
+     "end": "2026-12-09T21:17:00.000+0100",
+     "start": "2026-12-09T20:18:08.000+0100"
+    },
+    "title": "Fahrtbehinderung\nFalschparker"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nFalschparker",
+    "name": "R588-102",
+    "owner": "WL",
+    "parentName": "R588-102",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "2"
+    ],
+    "relatedStops": [
+     588
+    ],
+    "time": {
+     "end": "2026-12-09T21:17:00.000+0100",
+     "start": "2026-12-09T20:17:08.000+0100"
+    },
+    "title": "Fahrtbehinderung\nFalschparker"
    },
    {
     "alertCause": "undefined alert cause",

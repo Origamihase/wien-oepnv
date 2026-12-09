@@ -1,15 +1,19 @@
 {
  "version": 1,
  "description": "Feed-Wächter (scripts/feed_watch.py): the rules the last Update run broke, with the state the next run needs. A finding is a note; the feed is never changed. See docs/reference/feed_watch.md.",
- "updated": "2026-12-09T19:01:07.233537+00:00",
- "built": "2026-12-09T20:00:51+01:00",
+ "updated": "2026-12-09T19:30:52.417009+00:00",
+ "built": "2026-12-09T20:30:40+01:00",
  "findings": [],
  "rules": {},
  "previous_feed": {
-  "built": "2026-12-09T20:00:51+01:00",
+  "built": "2026-12-09T20:30:40+01:00",
   "items": [
    {
-    "title": "U4: Betriebsstörung",
+    "title": "2: Falschparker",
+    "time_line": "Seit 20:17"
+   },
+   {
+    "title": "U4: Polizeieinsatz",
     "time_line": "Seit 19:53"
    },
    {
@@ -23,10 +27,6 @@
    {
     "title": "10A: Straßenschaden, Fahrbahnschaden",
     "time_line": "Seit 18:12"
-   },
-   {
-    "title": "52: Rettungseinsatz",
-    "time_line": "Seit 18:29"
    },
    {
     "title": "10A/40A: Beschädigte Fahrbahn",
@@ -52,46 +52,6 @@
  },
  "seit_zu_frueh": [],
  "samples": [
-  {
-   "t": "2026-12-02T19:10:21.511754+00:00",
-   "raw": {
-    "wl-stoerungen": 55,
-    "wl-hinweise": 74,
-    "oebb": 163,
-    "baustellen-linien": 41,
-    "baustellen-punkte": 10
-   },
-   "discarded": {
-    "wl": 17,
-    "oebb": 142,
-    "baustellen": 48
-   },
-   "cache": {
-    "baustellen": 1,
-    "oebb": 11,
-    "wl": 78
-   }
-  },
-  {
-   "t": "2026-12-02T19:11:35.854189+00:00",
-   "raw": {
-    "wl-stoerungen": 55,
-    "wl-hinweise": 74,
-    "oebb": 163,
-    "baustellen-linien": 41,
-    "baustellen-punkte": 10
-   },
-   "discarded": {
-    "wl": 17,
-    "oebb": 142,
-    "baustellen": 48
-   },
-   "cache": {
-    "baustellen": 1,
-    "oebb": 11,
-    "wl": 78
-   }
-  },
   {
    "t": "2026-12-02T19:31:01.965020+00:00",
    "raw": {
@@ -6851,17 +6811,37 @@
     "oebb": 9,
     "wl": 75
    }
+  },
+  {
+   "t": "2026-12-09T19:30:52.417009+00:00",
+   "raw": {
+    "wl-stoerungen": 70,
+    "wl-hinweise": 68,
+    "oebb": 140,
+    "baustellen-linien": 40,
+    "baustellen-punkte": 10
+   },
+   "discarded": {
+    "wl": 17,
+    "oebb": 120,
+    "baustellen": 46
+   },
+   "cache": {
+    "baustellen": 2,
+    "oebb": 9,
+    "wl": 75
+   }
   }
  ],
  "fetch": {
   "wl": {
-   "last_ok": "2026-12-09T19:01:07.233537+00:00"
+   "last_ok": "2026-12-09T19:30:52.417009+00:00"
   },
   "oebb": {
-   "last_ok": "2026-12-09T19:01:07.233537+00:00"
+   "last_ok": "2026-12-09T19:30:52.417009+00:00"
   },
   "baustellen": {
-   "last_ok": "2026-12-09T19:01:07.233537+00:00"
+   "last_ok": "2026-12-09T19:30:52.417009+00:00"
   }
  }
 }
