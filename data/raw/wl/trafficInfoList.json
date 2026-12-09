@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261209-0032-F01, I20261209-0035, I20261209-0033-F01, I20261209-0033-F02, I20260925-0011, I20261208-0028, I20261209-0030-F01, I20261209-0031-F01, I20261209-0034, I20260909-0007, I20261209-0036-F01, I20261209-0036-F02, I20261209-0021"
+    "trafficInfoNameList": "I20261209-0032-F01, I20261209-0035, I20261209-0033-F01, I20261209-0033-F02, I20261209-0038, I20260925-0011, I20261209-0030-F01, I20261209-0031-F01, I20261209-0034, I20260909-0007, I20261209-0036-F01, I20261209-0036-F02, I20261209-0037, I20261209-0021"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R293-474, R318-437, R2558-125, R2379-626, R2373-126, R2373-127, R2373-125, R2372-125, R2371-125, R2370-125, R2359-125, R2343-626, R2343-125, R2378-626, R2345-127, R2380-626, R3886-480, R1974-466, R1315-141, R1316-141, R193-141, R1632-160, R1634-160, R1631-160, R1630-160, R1633-160, R1636-160, R362-105, R361-105, R366-105, R55-102, R377-105, R381-105, R382-105, R379-105, R380-105, R81-171, R2046-171, R2641-171, R2045-171, R2047-171, R1616-160, R1728-160, R1952-462, R5592-462, R493-142, R524-142, R1342-142, R148-142, R150-142, R521-109, R552-109, R550-109, R524-109, R526-109, R143-109, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R293-474, R318-437, R2558-125, R2379-626, R2373-126, R2373-127, R2373-125, R2372-125, R2371-125, R2370-125, R2359-125, R2343-626, R2343-125, R2378-626, R2345-127, R2380-626, R3886-480, R1974-466, R1315-141, R1316-141, R193-141, R1632-160, R1634-160, R1631-160, R1630-160, R1633-160, R1636-160, R362-105, R361-105, R366-105, R55-102, R382-105, R377-105, R381-105, R379-105, R380-105, R81-171, R2046-171, R2641-171, R2045-171, R2047-171, R1616-160, R1728-160, R1952-462, R5592-462, R493-142, R524-142, R1342-142, R148-142, R150-142, R521-109, R552-109, R550-109, R524-109, R526-109, R143-109, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -132,51 +132,6 @@
      "start": "2026-09-25T08:55:00.000+0200"
     },
     "title": "26E: Gleisbauarbeiten"
-   },
-   {
-    "alertCause": "defective vehicle",
-    "alertCauseId": 53,
-    "attributes": {
-     "relatedLineTypes": {
-      "10A": "ptBusCity"
-     }
-    },
-    "description": "Linie 10A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
-    "descriptionHTML": "<p>Linie 10A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Schadhaftes Fahrzeug.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 10A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Schadhaftes Fahrzeug.</p>",
-       "descriptionPlain": "Linie 10A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
-       "title": "10A: Verspätungen"
-      }
-     }
-    ],
-    "name": "I20261208-0028",
-    "owner": "WL",
-    "parentName": "I20261208-0028",
-    "priority": "1",
-    "reasonId": 20,
-    "reasonName": "Schadhaftes Fahrzeug",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "10A"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 410,
-      "lineName": "10A",
-      "vehicleType": "ptBusCity"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-08T23:43:00.000+0100",
-     "lastUpdate": "2026-12-08T23:43:00.000+0100",
-     "resume": "2026-12-08T23:43:00.000+0100",
-     "start": "2026-12-08T23:43:00.000+0100"
-    },
-    "title": "10A: Verspätungen"
    },
    {
     "alertCause": "roadway damage",
@@ -642,6 +597,96 @@
      "start": "2026-12-09T15:43:00.000+0100"
     },
     "title": "9: Schadhafter PKW"
+   },
+   {
+    "alertCause": "accident",
+    "alertCauseId": 77,
+    "attributes": {
+     "relatedLineTypes": {
+      "13A": "ptBusCity"
+     }
+    },
+    "description": "Linie 13A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsunfall.",
+    "descriptionHTML": "<p>Linie 13A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Verkehrsunfall.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 13A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Verkehrsunfall.</p>",
+       "descriptionPlain": "Linie 13A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsunfall.",
+       "title": "13A: Verkehrsunfall"
+      }
+     }
+    ],
+    "name": "I20261209-0037",
+    "owner": "WL",
+    "parentName": "I20261209-0037",
+    "priority": "1",
+    "reasonId": 12,
+    "reasonName": "Verkehrsunfall",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "13A"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 413,
+      "lineName": "13A",
+      "vehicleType": "ptBusCity"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-09T16:20:00.000+0100",
+     "lastUpdate": "2026-12-09T16:20:00.000+0100",
+     "resume": "2026-12-09T16:20:00.000+0100",
+     "start": "2026-12-09T16:20:00.000+0100"
+    },
+    "title": "13A: Verkehrsunfall"
+   },
+   {
+    "alertCause": "defective vehicle",
+    "alertCauseId": 53,
+    "attributes": {
+     "relatedLineTypes": {
+      "U3": "ptMetro"
+     }
+    },
+    "description": "Linie U3: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
+    "descriptionHTML": "<p><strong>Linie U3:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Schadhaftes Fahrzeug.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p><strong>Linie U3:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Schadhaftes Fahrzeug.</p>",
+       "descriptionPlain": "Linie U3: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
+       "title": "U3: Verspätungen"
+      }
+     }
+    ],
+    "name": "I20261209-0038",
+    "owner": "WL",
+    "parentName": "I20261209-0038",
+    "priority": "1",
+    "reasonId": 20,
+    "reasonName": "Schadhaftes Fahrzeug",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "U3"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 303,
+      "lineName": "U3",
+      "vehicleType": "ptMetro"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-09T16:24:00.000+0100",
+     "lastUpdate": "2026-12-09T16:24:00.000+0100",
+     "resume": "2026-12-09T16:23:00.000+0100",
+     "start": "2026-12-09T16:23:00.000+0100"
+    },
+    "title": "U3: Verspätungen"
    },
    {
     "alertCause": "undefined alert cause",
