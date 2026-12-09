@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261209-0057, I20261209-0021, I20261209-0045, I20260925-0011, I20260909-0007"
+    "trafficInfoNameList": "I20261209-0021, I20261209-0045, I20260925-0011, I20260909-0007"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R1974-466, R193-141, R2966-410, R293-474, R1316-141, R1315-141, R3886-480, R2343-125, R2343-626, R2359-125, R2370-125, R2371-125, R2372-125, R2373-125, R2373-127, R2373-126, R2379-626, R2380-626, R2345-127, R2378-626, R2558-125, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R1974-466, R193-141, R2966-410, R293-474, R1316-141, R1315-141, R2371-125, R2372-125, R2373-125, R2373-127, R2373-126, R2379-626, R2380-626, R2345-127, R2370-125, R3886-480, R2378-626, R2343-125, R2343-626, R2359-125, R2558-125, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -229,51 +229,6 @@
      "start": "2026-12-09T17:20:00.000+0100"
     },
     "title": "10A, 40A: Beschädigte Fahrbahn"
-   },
-   {
-    "alertCause": "defective vehicle",
-    "alertCauseId": 53,
-    "attributes": {
-     "relatedLineTypes": {
-      "14A": "ptBusCity"
-     }
-    },
-    "description": "Linie 14A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
-    "descriptionHTML": "<p>Linie 14A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Schadhaftes Fahrzeug.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 14A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Schadhaftes Fahrzeug.</p>",
-       "descriptionPlain": "Linie 14A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
-       "title": "14A: Schadhaftes Fahrzeug"
-      }
-     }
-    ],
-    "name": "I20261209-0057",
-    "owner": "WL",
-    "parentName": "I20261209-0057",
-    "priority": "1",
-    "reasonId": 20,
-    "reasonName": "Schadhaftes Fahrzeug",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "14A"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 414,
-      "lineName": "14A",
-      "vehicleType": "ptBusCity"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-09T22:49:00.000+0100",
-     "lastUpdate": "2026-12-09T22:49:00.000+0100",
-     "resume": "2026-12-09T22:49:00.000+0100",
-     "start": "2026-12-09T22:49:00.000+0100"
-    },
-    "title": "14A: Schadhaftes Fahrzeug"
    },
    {
     "alertCause": "undefined alert cause",
