@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261209-0052-F01, I20261209-0021, I20261209-0042, I20261209-0045, I20260925-0011, I20260909-0007, I20261209-0054, I20261209-0056, I20261209-0055-F01"
+    "trafficInfoNameList": "I20261209-0056-F01, I20261209-0056-F02, I20261209-0054-F01, I20261209-0052-F01, I20261209-0021, I20261209-0045, I20260925-0011, I20260909-0007, I20261209-0055-F01"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R318-437, R293-474, R2343-626, R2378-626, R2558-125, R2345-127, R2380-626, R2379-626, R2373-126, R2373-127, R2373-125, R2372-125, R2371-125, R2370-125, R2359-125, R2343-125, R3886-480, R1974-466, R1315-141, R1316-141, R193-141, R2254-111, R2244-111, R2231-111, R898-410, R1792-410, R2973-410, R2977-410, R2880-410, R2968-410, R2971-410, R2966-410, R3571-112, R3570-112, R3572-112, R3574-112, R3573-112, R707-413, R695-413, R696-413, R697-413, R698-413, R699-413, R705-413, R706-413, R694-413, R773-413, R3529-413, R3528-413, R3527-413, R3577-112, R3576-112, R3575-112, R2691-411, R2689-411, R2747-411, R3574-411, R2420-411, R2422-411, R3573-411, R3571-411, R3570-411, R619-411, R621-411, R620-411, R598-411, R615-411, R616-411, R618-411, R5755-411, R2975-411, R623-411, R617-411, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R293-474, R318-437, R2378-626, R2558-125, R2345-127, R2380-626, R2379-626, R2373-126, R2373-127, R2373-125, R2372-125, R2371-125, R2370-125, R2359-125, R2343-626, R2343-125, R3886-480, R1974-466, R1316-141, R1315-141, R193-141, R2254-111, R2244-111, R2231-111, R898-410, R1792-410, R2880-410, R2973-410, R2971-410, R2977-410, R2968-410, R2966-410, R3571-112, R3570-112, R3572-112, R3574-112, R3573-112, R707-413, R695-413, R696-413, R697-413, R698-413, R699-413, R705-413, R706-413, R694-413, R773-413, R3529-413, R3527-413, R3528-413, R3577-112, R3575-112, R3576-112, R2689-411, R2691-411, R3573-411, R2747-411, R3574-411, R3570-411, R2420-411, R3571-411, R2422-411, R621-411, R598-411, R615-411, R616-411, R618-411, R619-411, R620-411, R5755-411, R2975-411, R623-411, R617-411, R318-112, R316-112, R317-112, R319-112, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -179,55 +179,6 @@
     "title": "41: Wasserrohrbruch"
    },
    {
-    "alertCause": "defective vehicle",
-    "alertCauseId": 53,
-    "attributes": {
-     "relatedLineTypes": {
-      "U2": "ptMetro"
-     }
-    },
-    "description": "Linie U2: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug im Haltestellenbereich Messe.",
-    "descriptionHTML": "<p><strong>Linie U2:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br></p><p>Grund: Schadhaftes Fahrzeug im Haltestellenbereich Messe.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p><strong>Linie U2:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br></p><p>Grund: Schadhaftes Fahrzeug im Haltestellenbereich Messe.</p>",
-       "descriptionPlain": "Linie U2: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug im Haltestellenbereich Messe.",
-       "title": "U2: Schadhaftes Fahrzeug"
-      }
-     }
-    ],
-    "name": "I20261209-0042",
-    "owner": "WL",
-    "parentName": "I20261209-0042",
-    "priority": "1",
-    "reasonId": 20,
-    "reasonName": "Schadhaftes Fahrzeug",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "U2"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 302,
-      "lineName": "U2",
-      "vehicleType": "ptMetro"
-     }
-    ],
-    "relatedStops": [
-     4259
-    ],
-    "status": "resolved",
-    "time": {
-     "created": "2026-12-09T17:07:00.000+0100",
-     "end": "2026-12-09T21:28:00.000+0100",
-     "lastUpdate": "2026-12-09T21:28:00.000+0100",
-     "resume": "2026-12-09T21:28:00.000+0100",
-     "start": "2026-12-09T17:06:00.000+0100"
-    },
-    "title": "U2: Schadhaftes Fahrzeug"
-   },
-   {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
     "attributes": {
@@ -333,19 +284,19 @@
       "14A": "ptBusCity"
      }
     },
-    "description": "Die Linie 14A wird in Richtung Reumannplatz U zwischen Reinprechtsdorfer Straße / Arbeitergasse und Matzleinsdorfer Platz S über Arbeitergasse, Gaudenzdorfer Gürtel, Margaretengürtel umgeleitet. Voraussichtliche Dauer: Nicht absehbar. Grund: Feuerwehreinsatz im Bereich Reinprechtsdorfer Straße 36.",
-    "descriptionHTML": "<p>Die Linie 14A wird in Richtung Reumannplatz U zwischen Reinprechtsdorfer Straße / Arbeitergasse und Matzleinsdorfer Platz S über Arbeitergasse, Gaudenzdorfer Gürtel, Margaretengürtel umgeleitet.</p><p>Voraussichtliche Dauer: Nicht absehbar.</p><p>Grund: Feuerwehreinsatz im Bereich Reinprechtsdorfer Straße 36.</p>",
+    "description": "Linie 14A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 14A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p>Die Linie 14A wird in Richtung Reumannplatz U zwischen Reinprechtsdorfer Straße / Arbeitergasse und Matzleinsdorfer Platz S über Arbeitergasse, Gaudenzdorfer Gürtel, Margaretengürtel umgeleitet.</p><p>Voraussichtliche Dauer: Nicht absehbar.</p><p>Grund: Feuerwehreinsatz im Bereich Reinprechtsdorfer Straße 36.</p>",
-       "descriptionPlain": "Die Linie 14A wird in Richtung Reumannplatz U zwischen Reinprechtsdorfer Straße / Arbeitergasse und Matzleinsdorfer Platz S über Arbeitergasse, Gaudenzdorfer Gürtel, Margaretengürtel umgeleitet. Voraussichtliche Dauer: Nicht absehbar. Grund: Feuerwehreinsatz im Bereich Reinprechtsdorfer Straße 36.",
+       "descriptionHtml": "<p>Linie 14A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 14A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
        "title": "14A: Feuerwehreinsatz"
       }
      }
     ],
     "location": "Reinprechtsdorfer Straße 36",
-    "name": "I20261209-0054",
+    "name": "I20261209-0054-F01",
     "owner": "WL",
     "parentName": "I20261209-0054",
     "priority": "1",
@@ -364,8 +315,9 @@
     ],
     "status": "active",
     "time": {
-     "created": "2026-12-09T20:40:00.000+0100",
-     "lastUpdate": "2026-12-09T20:58:00.000+0100",
+     "created": "2026-12-09T21:45:00.000+0100",
+     "end": "2026-12-09T22:35:00.000+0100",
+     "lastUpdate": "2026-12-09T21:45:00.000+0100",
      "start": "2026-12-09T20:37:00.000+0100"
     },
     "title": "14A: Feuerwehreinsatz"
@@ -421,23 +373,22 @@
     "alertCauseId": 53,
     "attributes": {
      "relatedLineTypes": {
-      "11A": "ptBusCity",
       "12": "ptTram"
      }
     },
-    "description": "Linie 12: Fahrtbehinderung in Richtung Hillerstraße. Linie 11A: Fahrtbehinderung in Richtung Stadion U. Voraussichtliche Dauer: 21:45 Uhr. Grund: Schadhafter PKW im Bereich Vorgartenstraße # Lassallestraße.",
-    "descriptionHTML": "<p><strong>Linie 12:</strong><br>Fahrtbehinderung in Richtung Hillerstraße.<br>Linie 11A:<br>Fahrtbehinderung in Richtung Stadion U.</p><p>Voraussichtliche Dauer: 21:45 Uhr.</p><p>Grund: Schadhafter PKW im Bereich Vorgartenstraße # Lassallestraße.</p>",
+    "description": "Linie 12: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 12: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p><strong>Linie 12:</strong><br>Fahrtbehinderung in Richtung Hillerstraße.<br>Linie 11A:<br>Fahrtbehinderung in Richtung Stadion U.</p><p>Voraussichtliche Dauer: 21:45 Uhr.</p><p>Grund: Schadhafter PKW im Bereich Vorgartenstraße # Lassallestraße.</p>",
-       "descriptionPlain": "Linie 12: Fahrtbehinderung in Richtung Hillerstraße. Linie 11A: Fahrtbehinderung in Richtung Stadion U. Voraussichtliche Dauer: 21:45 Uhr. Grund: Schadhafter PKW im Bereich Vorgartenstraße # Lassallestraße.",
-       "title": "12, 11A: Schadhafter PKW"
+       "descriptionHtml": "<p>Linie 12: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 12: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "12: Schadhafter PKW"
       }
      }
     ],
     "location": "Vorgartenstraße / Lassallestraße",
-    "name": "I20261209-0056",
+    "name": "I20261209-0056-F01",
     "owner": "WL",
     "parentName": "I20261209-0056",
     "priority": "1",
@@ -445,15 +396,55 @@
     "reasonName": "Schadhafter PKW",
     "refTrafficInfoCategoryId": 2,
     "relatedLines": [
-     "12",
-     "11A"
+     "12"
     ],
     "relatedLinesDetails": [
      {
       "lineId": 112,
       "lineName": "12",
       "vehicleType": "ptTram"
-     },
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-09T21:33:00.000+0100",
+     "lastUpdate": "2026-12-09T21:33:00.000+0100",
+     "resume": "2026-12-09T21:33:00.000+0100",
+     "start": "2026-12-09T21:13:00.000+0100"
+    },
+    "title": "12: Schadhafter PKW"
+   },
+   {
+    "alertCause": "defective vehicle",
+    "alertCauseId": 53,
+    "attributes": {
+     "relatedLineTypes": {
+      "11A": "ptBusCity"
+     }
+    },
+    "description": "Linie 11A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 11A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 11A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 11A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "11A: Schadhafter PKW"
+      }
+     }
+    ],
+    "location": "Vorgartenstraße / Lassallestraße",
+    "name": "I20261209-0056-F02",
+    "owner": "WL",
+    "parentName": "I20261209-0056",
+    "priority": "1",
+    "reasonId": 18,
+    "reasonName": "Schadhafter PKW",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "11A"
+    ],
+    "relatedLinesDetails": [
      {
       "lineId": 411,
       "lineName": "11A",
@@ -462,11 +453,12 @@
     ],
     "status": "active",
     "time": {
-     "created": "2026-12-09T21:13:00.000+0100",
-     "lastUpdate": "2026-12-09T21:13:00.000+0100",
+     "created": "2026-12-09T21:33:00.000+0100",
+     "lastUpdate": "2026-12-09T21:33:00.000+0100",
+     "resume": "2026-12-09T21:33:00.000+0100",
      "start": "2026-12-09T21:13:00.000+0100"
     },
-    "title": "12, 11A: Schadhafter PKW"
+    "title": "11A: Schadhafter PKW"
    },
    {
     "alertCause": "undefined alert cause",
@@ -486,7 +478,7 @@
      1315
     ],
     "time": {
-     "end": "2026-12-09T23:45:00.000+0100",
+     "end": "2026-12-09T23:59:59.000+0100",
      "start": "2026-12-09T11:21:46.000+0100"
     },
     "title": "Wasserrohrbruch\nBetrieb ab Gersthof"
@@ -509,7 +501,7 @@
      1316
     ],
     "time": {
-     "end": "2026-12-09T23:45:00.000+0100",
+     "end": "2026-12-09T23:59:59.000+0100",
      "start": "2026-12-09T11:21:46.000+0100"
     },
     "title": "Wasserrohrbruch\nBetrieb ab Gersthof"
@@ -555,7 +547,7 @@
      193
     ],
     "time": {
-     "end": "2026-12-09T23:45:00.000+0100",
+     "end": "2026-12-09T23:59:59.000+0100",
      "start": "2026-12-09T11:22:46.000+0100"
     },
     "title": "Wasserrohrbruch\nUmleitung zur Herbeckstraße"
@@ -1276,6 +1268,75 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nSchadhafter PKW",
+    "name": "R316-112",
+    "owner": "WL",
+    "parentName": "R316-112",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "12"
+    ],
+    "relatedStops": [
+     316
+    ],
+    "time": {
+     "end": "2026-12-09T22:30:00.000+0100",
+     "start": "2026-12-09T21:31:17.000+0100"
+    },
+    "title": "Fahrtbehinderung\nSchadhafter PKW"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nSchadhafter PKW",
+    "name": "R317-112",
+    "owner": "WL",
+    "parentName": "R317-112",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "12"
+    ],
+    "relatedStops": [
+     317
+    ],
+    "time": {
+     "end": "2026-12-09T22:30:00.000+0100",
+     "start": "2026-12-09T21:31:17.000+0100"
+    },
+    "title": "Fahrtbehinderung\nSchadhafter PKW"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nSchadhafter PKW",
+    "name": "R318-112",
+    "owner": "WL",
+    "parentName": "R318-112",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "12"
+    ],
+    "relatedStops": [
+     318
+    ],
+    "time": {
+     "end": "2026-12-09T22:30:00.000+0100",
+     "start": "2026-12-09T21:31:17.000+0100"
+    },
+    "title": "Fahrtbehinderung\nSchadhafter PKW"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
     "description": "Bauarbeiten\nBusse halten Pasettistraße vor Hellwagstraße (bei Linie 5A)",
     "name": "R318-437",
     "owner": "WL",
@@ -1295,6 +1356,29 @@
      "start": "2026-12-03T00:00:21.000+0100"
     },
     "title": "Bauarbeiten\nBusse halten Pasettistraße vor Hellwagstraße (bei Linie 5A)"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nSchadhafter PKW",
+    "name": "R319-112",
+    "owner": "WL",
+    "parentName": "R319-112",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "12"
+    ],
+    "relatedStops": [
+     319
+    ],
+    "time": {
+     "end": "2026-12-09T22:30:00.000+0100",
+     "start": "2026-12-09T21:31:17.000+0100"
+    },
+    "title": "Fahrtbehinderung\nSchadhafter PKW"
    },
    {
     "alertCause": "undefined alert cause",

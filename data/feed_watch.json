@@ -1,15 +1,19 @@
 {
  "version": 1,
  "description": "Feed-Wächter (scripts/feed_watch.py): the rules the last Update run broke, with the state the next run needs. A finding is a note; the feed is never changed. See docs/reference/feed_watch.md.",
- "updated": "2026-12-09T20:30:41.149854+00:00",
- "built": "2026-12-09T21:30:31+01:00",
+ "updated": "2026-12-09T21:01:00.303881+00:00",
+ "built": "2026-12-09T22:00:46+01:00",
  "findings": [],
  "rules": {},
  "previous_feed": {
-  "built": "2026-12-09T21:30:31+01:00",
+  "built": "2026-12-09T22:00:46+01:00",
   "items": [
    {
-    "title": "12/11A: Schadhafter PKW",
+    "title": "11A: Schadhafter PKW",
+    "time_line": "Seit 21:13"
+   },
+   {
+    "title": "12: Schadhafter PKW",
     "time_line": "Seit 21:13"
    },
    {
@@ -43,55 +47,11 @@
    {
     "title": "13A: Demonstration",
     "time_line": "Am Do 10.12."
-   },
-   {
-    "title": "60A/66A/58B/N66: Haltestellenverlegung",
-    "time_line": "Seit heute"
    }
   ]
  },
  "seit_zu_frueh": [],
  "samples": [
-  {
-   "t": "2026-12-02T20:30:54.464061+00:00",
-   "raw": {
-    "wl-stoerungen": 55,
-    "wl-hinweise": 70,
-    "oebb": 101,
-    "baustellen-linien": 41,
-    "baustellen-punkte": 10
-   },
-   "discarded": {
-    "wl": 16,
-    "oebb": 87,
-    "baustellen": 48
-   },
-   "cache": {
-    "baustellen": 1,
-    "oebb": 8,
-    "wl": 76
-   }
-  },
-  {
-   "t": "2026-12-02T21:00:38.955373+00:00",
-   "raw": {
-    "wl-stoerungen": 40,
-    "wl-hinweise": 70,
-    "oebb": 102,
-    "baustellen-linien": 41,
-    "baustellen-punkte": 10
-   },
-   "discarded": {
-    "wl": 16,
-    "oebb": 88,
-    "baustellen": 48
-   },
-   "cache": {
-    "baustellen": 1,
-    "oebb": 8,
-    "wl": 71
-   }
-  },
   {
    "t": "2026-12-02T21:30:48.026583+00:00",
    "raw": {
@@ -6831,17 +6791,37 @@
     "oebb": 9,
     "wl": 72
    }
+  },
+  {
+   "t": "2026-12-09T21:01:00.303881+00:00",
+   "raw": {
+    "wl-stoerungen": 91,
+    "wl-hinweise": 63,
+    "oebb": 140,
+    "baustellen-linien": 40,
+    "baustellen-punkte": 10
+   },
+   "discarded": {
+    "wl": 16,
+    "oebb": 120,
+    "baustellen": 46
+   },
+   "cache": {
+    "baustellen": 2,
+    "oebb": 9,
+    "wl": 75
+   }
   }
  ],
  "fetch": {
   "wl": {
-   "last_ok": "2026-12-09T20:30:41.149854+00:00"
+   "last_ok": "2026-12-09T21:01:00.303881+00:00"
   },
   "oebb": {
-   "last_ok": "2026-12-09T20:30:41.149854+00:00"
+   "last_ok": "2026-12-09T21:01:00.303881+00:00"
   },
   "baustellen": {
-   "last_ok": "2026-12-09T20:30:41.149854+00:00"
+   "last_ok": "2026-12-09T21:01:00.303881+00:00"
   }
  }
 }
