@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261209-0032-F01, I20261209-0035, I20261209-0038, I20261209-0039-F01, I20260925-0011, I20261209-0031-F01, I20261209-0034, I20260909-0007, I20261209-0036-F01, I20261209-0036-F02, I20261209-0037, I20261209-0021"
+    "trafficInfoNameList": "I20261209-0032-F01, I20261209-0035, I20261209-0038, I20261209-0039-F01, I20261209-0021, I20261209-0043, I20261209-0041, I20260925-0011, I20261209-0031-F01, I20261209-0034, I20260909-0007, I20261209-0036-F02, I20261209-0037, I20261209-0040, I20261209-0042, I20261209-0044, I20261209-0045"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R318-437, R293-474, R2558-125, R2345-127, R2380-626, R2379-626, R2373-126, R2373-127, R2373-125, R2372-125, R2371-125, R2370-125, R2359-125, R2343-626, R2343-125, R2378-626, R3886-480, R1974-466, R1315-141, R1316-141, R193-141, R1633-160, R1634-160, R1630-160, R1631-160, R1632-160, R1636-160, R55-102, R377-105, R379-105, R380-105, R381-105, R382-105, R81-171, R2641-171, R2045-171, R2046-171, R2047-171, R524-142, R493-142, R148-142, R150-142, R1342-142, R521-109, R552-109, R550-109, R524-109, R526-109, R143-109, R1449-412, R1473-412, R2880-412, R1427-412, R1448-412, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R318-437, R293-474, R2343-125, R2558-125, R2371-125, R2370-125, R2359-125, R2343-626, R2378-626, R2345-127, R2380-626, R2379-626, R2373-126, R2373-127, R2373-125, R2372-125, R3886-480, R1974-466, R1315-141, R1316-141, R193-141, R1630-160, R1631-160, R1632-160, R1633-160, R1634-160, R1636-160, R55-102, R380-105, R377-105, R379-105, R381-105, R382-105, R81-171, R2641-171, R2045-171, R2047-171, R2046-171, R493-142, R524-142, R1342-142, R148-142, R150-142, R521-109, R550-109, R552-109, R143-109, R524-109, R526-109, R1427-412, R1449-412, R2880-412, R1448-412, R1473-412, R2254-111, R2244-111, R2231-111, R898-410, R1792-410, R2977-410, R2973-410, R2971-410, R2968-410, R2880-410, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -134,21 +134,21 @@
     "title": "26E: Gleisbauarbeiten"
    },
    {
-    "alertCause": "roadway damage",
-    "alertCauseId": 67,
+    "alertCause": "flooding",
+    "alertCauseId": 93,
     "attributes": {
      "relatedLineTypes": {
       "41": "ptTram"
      }
     },
-    "description": "Linie 41: Betrieb nur zwischen Schottentor U und Gersthof S. Weiterfahrt über Linie 40 bis Gersthof, Herbeckstraße. Ein Schienenersatzverkehr zwischen Gersthof und Pötzleinsdorf mit Bussen wurde eingerichtet. Voraussichtliche Dauer: Nicht absehbar. Grund: Gleisschaden im Bereich Gersthofer Straße 134.",
-    "descriptionHTML": "<p>Linie 41:<br>Betrieb nur zwischen Schottentor U und Gersthof S.<br>Weiterfahrt über Linie 40 bis Gersthof, Herbeckstraße.</p><p>Ein Schienenersatzverkehr zwischen Gersthof und Pötzleinsdorf mit Bussen wurde eingerichtet.</p><p>Voraussichtliche Dauer: Nicht absehbar.</p><p>Grund: Gleisschaden im Bereich Gersthofer Straße 134.</p>",
+    "description": "Linie 41: Betrieb nur zwischen Schottentor U und Gersthof S. Weiterfahrt über Linie 40 bis Gersthof, Herbeckstraße. Ersatz: Linien Ein Ersatzverkehr mit Bussen wurde zwischen Gersthof und Pötzleinsdorf eingerichtet.. Voraussichtliche Dauer: Bis Betriebsschluss. Grund: Wasserrohrbruch im Bereich Gersthofer Straße 134.",
+    "descriptionHTML": "<p>Linie 41:<br>Betrieb nur zwischen Schottentor U und Gersthof S.<br>Weiterfahrt über Linie 40 bis Gersthof, Herbeckstraße.</p><p>Ersatz: Linien Ein Ersatzverkehr mit Bussen wurde zwischen Gersthof und Pötzleinsdorf eingerichtet..</p><p>Voraussichtliche Dauer: Bis Betriebsschluss.</p><p>Grund: Wasserrohrbruch im Bereich Gersthofer Straße 134.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p>Linie 41:<br>Betrieb nur zwischen Schottentor U und Gersthof S.<br>Weiterfahrt über Linie 40 bis Gersthof, Herbeckstraße.</p><p>Ein Schienenersatzverkehr zwischen Gersthof und Pötzleinsdorf mit Bussen wurde eingerichtet.</p><p>Voraussichtliche Dauer: Nicht absehbar.</p><p>Grund: Gleisschaden im Bereich Gersthofer Straße 134.</p>",
-       "descriptionPlain": "Linie 41: Betrieb nur zwischen Schottentor U und Gersthof S. Weiterfahrt über Linie 40 bis Gersthof, Herbeckstraße. Ein Schienenersatzverkehr zwischen Gersthof und Pötzleinsdorf mit Bussen wurde eingerichtet. Voraussichtliche Dauer: Nicht absehbar. Grund: Gleisschaden im Bereich Gersthofer Straße 134.",
-       "title": "41: Gleisschaden"
+       "descriptionHtml": "<p>Linie 41:<br>Betrieb nur zwischen Schottentor U und Gersthof S.<br>Weiterfahrt über Linie 40 bis Gersthof, Herbeckstraße.</p><p>Ersatz: Linien Ein Ersatzverkehr mit Bussen wurde zwischen Gersthof und Pötzleinsdorf eingerichtet..</p><p>Voraussichtliche Dauer: Bis Betriebsschluss.</p><p>Grund: Wasserrohrbruch im Bereich Gersthofer Straße 134.</p>",
+       "descriptionPlain": "Linie 41: Betrieb nur zwischen Schottentor U und Gersthof S. Weiterfahrt über Linie 40 bis Gersthof, Herbeckstraße. Ersatz: Linien Ein Ersatzverkehr mit Bussen wurde zwischen Gersthof und Pötzleinsdorf eingerichtet.. Voraussichtliche Dauer: Bis Betriebsschluss. Grund: Wasserrohrbruch im Bereich Gersthofer Straße 134.",
+       "title": "41: Wasserrohrbruch"
       }
      }
     ],
@@ -157,8 +157,8 @@
     "owner": "WL",
     "parentName": "I20261209-0021",
     "priority": "1",
-    "reasonId": 28,
-    "reasonName": "Gleisschaden",
+    "reasonId": 37,
+    "reasonName": "Wasserrohrbruch",
     "refTrafficInfoCategoryId": 2,
     "relatedLines": [
      "41"
@@ -173,10 +173,10 @@
     "status": "active",
     "time": {
      "created": "2026-12-09T11:22:00.000+0100",
-     "lastUpdate": "2026-12-09T12:44:00.000+0100",
+     "lastUpdate": "2026-12-09T17:04:00.000+0100",
      "start": "2026-12-09T11:20:00.000+0100"
     },
-    "title": "41: Gleisschaden"
+    "title": "41: Wasserrohrbruch"
    },
    {
     "alertCause": "emergency medical services",
@@ -369,52 +369,6 @@
     "alertCauseId": 53,
     "attributes": {
      "relatedLineTypes": {
-      "42": "ptTram"
-     }
-    },
-    "description": "Linie 42: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 42: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 42: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 42: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "42: Schadhafter PKW"
-      }
-     }
-    ],
-    "location": "Kreuzgasse 63",
-    "name": "I20261209-0036-F01",
-    "owner": "WL",
-    "parentName": "I20261209-0036",
-    "priority": "1",
-    "reasonId": 18,
-    "reasonName": "Schadhafter PKW",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "42"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 142,
-      "lineName": "42",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-09T15:54:00.000+0100",
-     "lastUpdate": "2026-12-09T15:54:00.000+0100",
-     "resume": "2026-12-09T15:54:00.000+0100",
-     "start": "2026-12-09T15:43:00.000+0100"
-    },
-    "title": "42: Schadhafter PKW"
-   },
-   {
-    "alertCause": "defective vehicle",
-    "alertCauseId": 53,
-    "attributes": {
-     "relatedLineTypes": {
       "9": "ptTram"
      }
     },
@@ -593,9 +547,281 @@
     "title": "12A: Fremder Verkehrsunfall"
    },
    {
+    "alertCause": "heavy traffic",
+    "alertCauseId": 60,
+    "attributes": {
+     "relatedLineTypes": {
+      "59A": "ptBusCity"
+     }
+    },
+    "description": "Linie 59A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsüberlastung.",
+    "descriptionHTML": "<p>Linie 59A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Verkehrsüberlastung.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 59A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Verkehrsüberlastung.</p>",
+       "descriptionPlain": "Linie 59A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsüberlastung.",
+       "title": "59A: Verkehrsüberlastung"
+      }
+     }
+    ],
+    "name": "I20261209-0040",
+    "owner": "WL",
+    "parentName": "I20261209-0040",
+    "priority": "1",
+    "reasonId": 46,
+    "reasonName": "Verkehrsüberlastung",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "59A"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 459,
+      "lineName": "59A",
+      "vehicleType": "ptBusCity"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-09T17:04:00.000+0100",
+     "lastUpdate": "2026-12-09T17:04:00.000+0100",
+     "resume": "2026-12-09T17:03:00.000+0100",
+     "start": "2026-12-09T17:03:00.000+0100"
+    },
+    "title": "59A: Verkehrsüberlastung"
+   },
+   {
+    "alertCause": "heavy traffic",
+    "alertCauseId": 60,
+    "attributes": {
+     "relatedLineTypes": {
+      "10A": "ptBusCity"
+     }
+    },
+    "description": "Linie 10A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsüberlastung.",
+    "descriptionHTML": "<p>Linie 10A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Verkehrsüberlastung.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 10A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Verkehrsüberlastung.</p>",
+       "descriptionPlain": "Linie 10A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsüberlastung.",
+       "title": "10A: Verkehrsüberlastung"
+      }
+     }
+    ],
+    "name": "I20261209-0041",
+    "owner": "WL",
+    "parentName": "I20261209-0041",
+    "priority": "1",
+    "reasonId": 46,
+    "reasonName": "Verkehrsüberlastung",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "10A"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 410,
+      "lineName": "10A",
+      "vehicleType": "ptBusCity"
+     }
+    ],
+    "status": "resolved",
+    "time": {
+     "created": "2026-12-09T17:04:00.000+0100",
+     "end": "2026-12-09T17:28:00.000+0100",
+     "lastUpdate": "2026-12-09T17:28:00.000+0100",
+     "resume": "2026-12-09T17:04:00.000+0100",
+     "start": "2026-12-09T17:04:00.000+0100"
+    },
+    "title": "10A: Verkehrsüberlastung"
+   },
+   {
+    "alertCause": "defective vehicle",
+    "alertCauseId": 53,
+    "attributes": {
+     "relatedLineTypes": {
+      "U2": "ptMetro"
+     }
+    },
+    "description": "Linie U2: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug im Haltestellenbereich Messe.",
+    "descriptionHTML": "<p><strong>Linie U2:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br></p><p>Grund: Schadhaftes Fahrzeug im Haltestellenbereich Messe.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p><strong>Linie U2:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br></p><p>Grund: Schadhaftes Fahrzeug im Haltestellenbereich Messe.</p>",
+       "descriptionPlain": "Linie U2: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug im Haltestellenbereich Messe.",
+       "title": "U2: Schadhaftes Fahrzeug"
+      }
+     }
+    ],
+    "name": "I20261209-0042",
+    "owner": "WL",
+    "parentName": "I20261209-0042",
+    "priority": "1",
+    "reasonId": 20,
+    "reasonName": "Schadhaftes Fahrzeug",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "U2"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 302,
+      "lineName": "U2",
+      "vehicleType": "ptMetro"
+     }
+    ],
+    "relatedStops": [
+     4259
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-09T17:07:00.000+0100",
+     "lastUpdate": "2026-12-09T17:07:00.000+0100",
+     "start": "2026-12-09T17:06:00.000+0100"
+    },
+    "title": "U2: Schadhaftes Fahrzeug"
+   },
+   {
+    "alertCause": "vehicle on the line",
+    "alertCauseId": 71,
+    "attributes": {
+     "relatedLineTypes": {
+      "11": "ptTram"
+     }
+    },
+    "description": "Linie 11: Betrieb nur zwischen Kaiserebersdorf, Zinnergasse und Raxstraße. Ersatz: Linien 15A, 16A, 66A. Voraussichtliche Dauer: 18:30 Uhr. Grund: Fahrzeug im Gleis im Bereich Neilreichgasse # Sibeliusstraße.",
+    "descriptionHTML": "<p><strong>Linie 11:</strong><br>Betrieb nur zwischen Kaiserebersdorf, Zinnergasse und Raxstraße.</p><p>Ersatz: Linien 15A, 16A, 66A.</p><p>Voraussichtliche Dauer: 18:30 Uhr.</p><p>Grund: Fahrzeug im Gleis im Bereich Neilreichgasse # Sibeliusstraße.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p><strong>Linie 11:</strong><br>Betrieb nur zwischen Kaiserebersdorf, Zinnergasse und Raxstraße.</p><p>Ersatz: Linien 15A, 16A, 66A.</p><p>Voraussichtliche Dauer: 18:30 Uhr.</p><p>Grund: Fahrzeug im Gleis im Bereich Neilreichgasse # Sibeliusstraße.</p>",
+       "descriptionPlain": "Linie 11: Betrieb nur zwischen Kaiserebersdorf, Zinnergasse und Raxstraße. Ersatz: Linien 15A, 16A, 66A. Voraussichtliche Dauer: 18:30 Uhr. Grund: Fahrzeug im Gleis im Bereich Neilreichgasse # Sibeliusstraße.",
+       "title": "11: Fahrzeug im Gleis"
+      }
+     }
+    ],
+    "location": "Neilreichgasse / Sibeliusstraße",
+    "name": "I20261209-0043",
+    "owner": "WL",
+    "parentName": "I20261209-0043",
+    "priority": "1",
+    "reasonId": 45,
+    "reasonName": "Fahrzeug im Gleis",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "11"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 111,
+      "lineName": "11",
+      "vehicleType": "ptTram"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-09T17:07:00.000+0100",
+     "lastUpdate": "2026-12-09T17:12:00.000+0100",
+     "start": "2026-12-09T17:06:00.000+0100"
+    },
+    "title": "11: Fahrzeug im Gleis"
+   },
+   {
+    "alertCause": "accident",
+    "alertCauseId": 77,
+    "attributes": {
+     "relatedLineTypes": {
+      "40A": "ptBusCity"
+     }
+    },
+    "description": "Linie 40A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Fremder Verkehrsunfall.",
+    "descriptionHTML": "<p>Linie 40A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Fremder Verkehrsunfall.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 40A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Fremder Verkehrsunfall.</p>",
+       "descriptionPlain": "Linie 40A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Fremder Verkehrsunfall.",
+       "title": "40A: Fremder Verkehrsunfall"
+      }
+     }
+    ],
+    "name": "I20261209-0044",
+    "owner": "WL",
+    "parentName": "I20261209-0044",
+    "priority": "1",
+    "reasonId": 13,
+    "reasonName": "Fremder Verkehrsunfall",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "40A"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 440,
+      "lineName": "40A",
+      "vehicleType": "ptBusCity"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-09T17:12:00.000+0100",
+     "lastUpdate": "2026-12-09T17:12:00.000+0100",
+     "resume": "2026-12-09T17:12:00.000+0100",
+     "start": "2026-12-09T17:12:00.000+0100"
+    },
+    "title": "40A: Fremder Verkehrsunfall"
+   },
+   {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Gleisschaden\nBetrieb ab Gersthof",
+    "attributes": {
+     "relatedLineTypes": {
+      "10A": "ptBusCity"
+     }
+    },
+    "description": "Die Linie 10A wird in Richtung Niederhofstraße U zwischen Chimanistraße und Türkenschanzplatz über Gregor-Mendel-Straße, Hasenauerstraße umgeleitet. Voraussichtliche Dauer: 19:00 Uhr. Grund: Beschädigte Fahrbahn.",
+    "descriptionHTML": "<p>Die Linie 10A wird in Richtung Niederhofstraße U zwischen Chimanistraße und Türkenschanzplatz über Gregor-Mendel-Straße, Hasenauerstraße umgeleitet.</p><p>Voraussichtliche Dauer: 19:00 Uhr.</p><p>Grund: Beschädigte Fahrbahn.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Die Linie 10A wird in Richtung Niederhofstraße U zwischen Chimanistraße und Türkenschanzplatz über Gregor-Mendel-Straße, Hasenauerstraße umgeleitet.</p><p>Voraussichtliche Dauer: 19:00 Uhr.</p><p>Grund: Beschädigte Fahrbahn.</p>",
+       "descriptionPlain": "Die Linie 10A wird in Richtung Niederhofstraße U zwischen Chimanistraße und Türkenschanzplatz über Gregor-Mendel-Straße, Hasenauerstraße umgeleitet. Voraussichtliche Dauer: 19:00 Uhr. Grund: Beschädigte Fahrbahn.",
+       "title": "10A: Beschädigte Fahrbahn"
+      }
+     }
+    ],
+    "name": "I20261209-0045",
+    "owner": "WL",
+    "parentName": "I20261209-0045",
+    "priority": "1",
+    "reasonId": 292,
+    "reasonName": "Beschädigte Fahrbahn",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "10A"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 410,
+      "lineName": "10A",
+      "vehicleType": "ptBusCity"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-09T17:24:00.000+0100",
+     "lastUpdate": "2026-12-09T17:24:00.000+0100",
+     "start": "2026-12-09T17:20:00.000+0100"
+    },
+    "title": "10A: Beschädigte Fahrbahn"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Wasserrohrbruch\nBetrieb ab Gersthof",
     "name": "R1315-141",
     "owner": "WL",
     "parentName": "R1315-141",
@@ -613,12 +839,12 @@
      "end": "2026-12-09T23:45:00.000+0100",
      "start": "2026-12-09T11:21:46.000+0100"
     },
-    "title": "Gleisschaden\nBetrieb ab Gersthof"
+    "title": "Wasserrohrbruch\nBetrieb ab Gersthof"
    },
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Gleisschaden\nBetrieb ab Gersthof",
+    "description": "Wasserrohrbruch\nBetrieb ab Gersthof",
     "name": "R1316-141",
     "owner": "WL",
     "parentName": "R1316-141",
@@ -636,7 +862,7 @@
      "end": "2026-12-09T23:45:00.000+0100",
      "start": "2026-12-09T11:21:46.000+0100"
     },
-    "title": "Gleisschaden\nBetrieb ab Gersthof"
+    "title": "Wasserrohrbruch\nBetrieb ab Gersthof"
    },
    {
     "alertCause": "undefined alert cause",
@@ -963,7 +1189,30 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Gleisschaden\nUmleitung zur Herbeckstraße",
+    "description": "Fahrtbehinderung\nFahrbahnschaden",
+    "name": "R1792-410",
+    "owner": "WL",
+    "parentName": "R1792-410",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "10A"
+    ],
+    "relatedStops": [
+     1792
+    ],
+    "time": {
+     "end": "2026-12-09T23:45:00.000+0100",
+     "start": "2026-12-09T17:26:22.000+0100"
+    },
+    "title": "Fahrtbehinderung\nFahrbahnschaden"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Wasserrohrbruch\nUmleitung zur Herbeckstraße",
     "name": "R193-141",
     "owner": "WL",
     "parentName": "R193-141",
@@ -981,7 +1230,7 @@
      "end": "2026-12-09T23:45:00.000+0100",
      "start": "2026-12-09T11:22:46.000+0100"
     },
-    "title": "Gleisschaden\nUmleitung zur Herbeckstraße"
+    "title": "Wasserrohrbruch\nUmleitung zur Herbeckstraße"
    },
    {
     "alertCause": "undefined alert cause",
@@ -1074,6 +1323,75 @@
      "start": "2026-12-09T14:49:08.000+0100"
     },
     "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "PKW im Gleis\nBetrieb ab Raxstraße",
+    "name": "R2231-111",
+    "owner": "WL",
+    "parentName": "R2231-111",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "11"
+    ],
+    "relatedStops": [
+     2231
+    ],
+    "time": {
+     "end": "2026-12-09T22:45:00.000+0100",
+     "start": "2026-12-09T17:09:52.000+0100"
+    },
+    "title": "PKW im Gleis\nBetrieb ab Raxstraße"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "PKW im Gleis\nBetrieb ab Raxstraße",
+    "name": "R2244-111",
+    "owner": "WL",
+    "parentName": "R2244-111",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "11"
+    ],
+    "relatedStops": [
+     2244
+    ],
+    "time": {
+     "end": "2026-12-09T22:45:00.000+0100",
+     "start": "2026-12-09T17:09:52.000+0100"
+    },
+    "title": "PKW im Gleis\nBetrieb ab Raxstraße"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen PKW im Gleisbereich",
+    "name": "R2254-111",
+    "owner": "WL",
+    "parentName": "R2254-111",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "11"
+    ],
+    "relatedStops": [
+     2254
+    ],
+    "time": {
+     "end": "2026-12-09T22:45:00.000+0100",
+     "start": "2026-12-09T17:08:52.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen PKW im Gleisbereich"
    },
    {
     "alertCause": "undefined alert cause",
@@ -1423,6 +1741,29 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nFahrbahnschaden",
+    "name": "R2880-410",
+    "owner": "WL",
+    "parentName": "R2880-410",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "10A"
+    ],
+    "relatedStops": [
+     2880
+    ],
+    "time": {
+     "end": "2026-12-09T23:45:00.000+0100",
+     "start": "2026-12-09T17:26:23.000+0100"
+    },
+    "title": "Fahrtbehinderung\nFahrbahnschaden"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
     "description": "Fahrtbehinderung\nFremder Verkehrsunfall",
     "name": "R2880-412",
     "owner": "WL",
@@ -1465,6 +1806,98 @@
      "start": "2026-12-03T00:00:21.000+0100"
     },
     "title": "Bauarbeiten\nEinstieg Leberstraße vor S-Bahn-Gebäude"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nFahrbahnschaden",
+    "name": "R2968-410",
+    "owner": "WL",
+    "parentName": "R2968-410",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "10A"
+    ],
+    "relatedStops": [
+     2968
+    ],
+    "time": {
+     "end": "2026-12-09T23:45:00.000+0100",
+     "start": "2026-12-09T17:26:23.000+0100"
+    },
+    "title": "Fahrtbehinderung\nFahrbahnschaden"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nFahrbahnschaden",
+    "name": "R2971-410",
+    "owner": "WL",
+    "parentName": "R2971-410",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "10A"
+    ],
+    "relatedStops": [
+     2971
+    ],
+    "time": {
+     "end": "2026-12-09T23:45:00.000+0100",
+     "start": "2026-12-09T17:26:23.000+0100"
+    },
+    "title": "Fahrtbehinderung\nFahrbahnschaden"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nFahrbahnschaden",
+    "name": "R2973-410",
+    "owner": "WL",
+    "parentName": "R2973-410",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "10A"
+    ],
+    "relatedStops": [
+     2973
+    ],
+    "time": {
+     "end": "2026-12-09T23:45:00.000+0100",
+     "start": "2026-12-09T17:26:23.000+0100"
+    },
+    "title": "Fahrtbehinderung\nFahrbahnschaden"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nFahrbahnschaden",
+    "name": "R2977-410",
+    "owner": "WL",
+    "parentName": "R2977-410",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "10A"
+    ],
+    "relatedStops": [
+     2977
+    ],
+    "time": {
+     "end": "2026-12-09T23:45:00.000+0100",
+     "start": "2026-12-09T17:26:23.000+0100"
+    },
+    "title": "Fahrtbehinderung\nFahrbahnschaden"
    },
    {
     "alertCause": "undefined alert cause",
@@ -1833,6 +2266,29 @@
      "start": "2026-12-09T14:49:05.000+0100"
     },
     "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nFahrbahnschaden",
+    "name": "R898-410",
+    "owner": "WL",
+    "parentName": "R898-410",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "10A"
+    ],
+    "relatedStops": [
+     898
+    ],
+    "time": {
+     "end": "2026-12-09T23:45:00.000+0100",
+     "start": "2026-12-09T17:26:20.000+0100"
+    },
+    "title": "Fahrtbehinderung\nFahrbahnschaden"
    },
    {
     "alertCause": "undefined alert cause",
