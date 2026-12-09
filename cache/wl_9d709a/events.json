@@ -506,14 +506,30 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
-    "title": "10A: Beschädigte Fahrbahn",
-    "description": "Die Linie 10A wird in Richtung Niederhofstraße U zwischen Chimanistraße und Türkenschanzplatz über Gregor-Mendel-Straße, Hasenauerstraße umgeleitet. Voraussichtliche Dauer: 19:00 Uhr. Grund: Beschädigte Fahrbahn.",
+    "title": "1/O: Falschparker",
+    "description": "Linie 1: Betrieb nur zwischen Stefan-Fadinger-Platz und Hintere Zollamtsstraße. Linie O: Betrieb nur zwischen Raxstraße und Matthäusgasse. Voraussichtliche Dauer: 19:00 Uhr. Grund: Falschparker im Bereich Radetzkystraße 8.",
     "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "e74dfe2770916ac6eb0541b365c93af0f30992769d46b234281d7f6e5fb4b23e",
+    "guid": "7b539910fd447f3d7170391ecef0552b333fc908f5d21ceb81b6c72ca7172ee2",
+    "pubDate": "2026-12-09T18:22:00+01:00",
+    "starts_at": "2026-12-09T18:22:00+01:00",
+    "ends_at": null,
+    "_identity": "wl|störung|L=1,O|D=2026-12-09|TK=falschparker",
+    "_wl_ids": [
+      "I20261209-0049"
+    ],
+    "_incident_start": "2026-12-09T18:22:00+01:00"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
+    "title": "10A/40A: Beschädigte Fahrbahn",
+    "description": "Die Linie 10A wird in Richtung Niederhofstraße U zwischen Chimanistraße und Türkenschanzplatz über Gregor-Mendel-Straße, Hasenauerstraße umgeleitet. Die Linie 40A wird in Richtung Felix-Dahn-Straße zwischen Cottagegasse und Borkowskigasse über Hasenauerstraße, Max-Emanuel-Straße umgeleitet. Voraussichtliche Dauer: Nicht absehbar. Grund: Beschädigte Fahrbahn im Bereich Peter-Jordan-Straße.",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "d5882105a071cd9fc56d563b1fbf59e8eda6758789af1a9d825ab890acb16e9f",
     "pubDate": "2026-12-09T17:20:00+01:00",
     "starts_at": "2026-12-09T17:20:00+01:00",
     "ends_at": null,
-    "_identity": "wl|störung|L=10A|D=2026-12-09|TK=10a beschädigte fahrbahn",
+    "_identity": "wl|störung|L=10A,40A|D=2026-12-09|TK=10a 40a beschädigte fahrbahn",
     "_wl_ids": [
       "I20261209-0045"
     ],
@@ -530,6 +546,18 @@
     "starts_at": "2026-12-09T17:26:23+01:00",
     "ends_at": "2026-12-09T23:45:00+01:00",
     "_identity": "wl|störung|L=10A|D=2026-12-09|TK=fahrtbehinderung fahrbahnschaden"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
+    "title": "10A: Straßenschaden Betrieb ab Türkenschanzplatz",
+    "description": "Straßenschaden\nBetrieb ab Türkenschanzplatz",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "c98db57b446e6bc1909ccf104974b1eda93257713d2fe54171aea9f64505287c",
+    "pubDate": "2026-12-09T18:12:28+01:00",
+    "starts_at": "2026-12-09T18:12:28+01:00",
+    "ends_at": "2026-12-09T23:59:59+01:00",
+    "_identity": "wl|störung|L=10A|D=2026-12-09|TK=strassenschaden betrieb ab türkenschanzplatz"
   },
   {
     "source": "Wiener Linien",
@@ -654,22 +682,6 @@
     "starts_at": "2026-12-03T00:00:22+01:00",
     "ends_at": "2026-12-09T23:59:59+01:00",
     "_identity": "wl|störung|L=25|D=2026-12-03|TK=züge halten donaufelder strasse 175 177"
-  },
-  {
-    "source": "Wiener Linien",
-    "category": "Störung",
-    "title": "26A: Rettungseinsatz",
-    "description": "Linie 26A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Rettungseinsatz.",
-    "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "0245b6164e8aeaf5bf219cd1cff1358fe2406e2c522e5ac88f5e5fc5c5e87abe",
-    "pubDate": "2026-12-09T15:34:00+01:00",
-    "starts_at": "2026-12-09T15:34:00+01:00",
-    "ends_at": null,
-    "_identity": "wl|störung|L=26A|D=2026-12-09|TK=rettungseinsatz",
-    "_wl_ids": [
-      "I20261209-0034"
-    ],
-    "_incident_start": "2026-12-09T15:34:00+01:00"
   },
   {
     "source": "Wiener Linien",
@@ -814,6 +826,22 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
+    "title": "37: Fahrtbehinderung Falschparker",
+    "description": "Linie 37:Fahrtbehinderung in Richtung Schottentor U.Voraussichtliche Dauer: 18:50 Uhr.Grund: Falschparker im Bereich Geweygasse 3.",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "34fe70062a4c511a8923f4e42a1fb39cc7788c496f3c9af7f97e66d332f7277f",
+    "pubDate": "2026-12-09T18:21:00+01:00",
+    "starts_at": "2026-12-09T18:26:58+01:00",
+    "ends_at": null,
+    "_identity": "wl|störung|L=37|D=2026-12-09|TK=falschparker",
+    "_wl_ids": [
+      "I20261209-0048"
+    ],
+    "_incident_start": "2026-12-09T18:21:00+01:00"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
     "title": "41: Wasserrohrbruch",
     "description": "Linie 41: Betrieb nur zwischen Schottentor U und Gersthof S. Weiterfahrt über Linie 40 bis Gersthof, Herbeckstraße. Ersatz: Linien Ein Ersatzverkehr mit Bussen wurde zwischen Gersthof und Pötzleinsdorf eingerichtet.. Voraussichtliche Dauer: Bis Betriebsschluss. Grund: Wasserrohrbruch im Bereich Gersthofer Straße 134.",
     "link": "https://www.wienerlinien.at/betriebsinfo",
@@ -878,6 +906,18 @@
       "I20261209-0035"
     ],
     "_incident_start": "2026-12-09T15:39:00+01:00"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
+    "title": "52: Fahrtbehinderung wegen Rettungseinsatz",
+    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "135dc138ba98273ad144d64ca134b6893a89c99daba5bd7077ef978a587e1c53",
+    "pubDate": "2026-12-09T18:29:56+01:00",
+    "starts_at": "2026-12-09T18:29:59+01:00",
+    "ends_at": "2026-12-09T19:29:00+01:00",
+    "_identity": "wl|störung|L=52|D=2026-12-09|TK=rettungseinsatz"
   },
   {
     "source": "Wiener Linien",
