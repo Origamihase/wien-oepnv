@@ -1,13 +1,21 @@
 {
  "version": 1,
  "description": "Feed-Wächter (scripts/feed_watch.py): the rules the last Update run broke, with the state the next run needs. A finding is a note; the feed is never changed. See docs/reference/feed_watch.md.",
- "updated": "2026-12-09T08:00:52.300529+00:00",
- "built": "2026-12-09T09:00:39+01:00",
+ "updated": "2026-12-09T08:30:55.923512+00:00",
+ "built": "2026-12-09T09:30:42+01:00",
  "findings": [],
  "rules": {},
  "previous_feed": {
-  "built": "2026-12-09T09:00:39+01:00",
+  "built": "2026-12-09T09:30:42+01:00",
   "items": [
+   {
+    "title": "9: Falschparker",
+    "time_line": "Seit 09:22"
+   },
+   {
+    "title": "48A: Aktuelle Wetterlage",
+    "time_line": "Seit 09:05"
+   },
    {
     "title": "93A/98A: Verkehrsüberlastung",
     "time_line": "Seit 08:50"
@@ -39,39 +47,11 @@
    {
     "title": "93A/96A/N91R: Haltestellenverlegung",
     "time_line": "Bis 04.12.2027"
-   },
-   {
-    "title": "N67: Geänderte Linienführung",
-    "time_line": "Seit 05.12."
-   },
-   {
-    "title": "1A/2A/3A/13A: Weihnachtseinkaufstage 2026",
-    "time_line": "Bis 19.12."
    }
   ]
  },
  "seit_zu_frueh": [],
  "samples": [
-  {
-   "t": "2026-12-02T08:00:59.410856+00:00",
-   "raw": {
-    "wl-stoerungen": 64,
-    "wl-hinweise": 74,
-    "oebb": 170,
-    "baustellen-linien": 42,
-    "baustellen-punkte": 10
-   },
-   "discarded": {
-    "wl": 18,
-    "oebb": 150,
-    "baustellen": 49
-   },
-   "cache": {
-    "baustellen": 1,
-    "oebb": 10,
-    "wl": 89
-   }
-  },
   {
    "t": "2026-12-02T08:31:00.423623+00:00",
    "raw": {
@@ -6891,17 +6871,37 @@
     "oebb": 6,
     "wl": 64
    }
+  },
+  {
+   "t": "2026-12-09T08:30:55.923512+00:00",
+   "raw": {
+    "wl-stoerungen": 37,
+    "wl-hinweise": 65,
+    "oebb": 115,
+    "baustellen-linien": 40,
+    "baustellen-punkte": 10
+   },
+   "discarded": {
+    "wl": 18,
+    "oebb": 103,
+    "baustellen": 46
+   },
+   "cache": {
+    "baustellen": 2,
+    "oebb": 6,
+    "wl": 66
+   }
   }
  ],
  "fetch": {
   "wl": {
-   "last_ok": "2026-12-09T08:00:52.300529+00:00"
+   "last_ok": "2026-12-09T08:30:55.923512+00:00"
   },
   "oebb": {
-   "last_ok": "2026-12-09T08:00:52.300529+00:00"
+   "last_ok": "2026-12-09T08:30:55.923512+00:00"
   },
   "baustellen": {
-   "last_ok": "2026-12-09T08:00:52.300529+00:00"
+   "last_ok": "2026-12-09T08:30:55.923512+00:00"
   }
  }
 }
