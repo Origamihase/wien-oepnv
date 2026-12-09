@@ -2,7 +2,7 @@
   "archive_years": [],
   "ausfaelle": {
     "by_direction": {
-      "Meidling": 1117,
+      "Meidling": 1118,
       "Praterstern": 911
     },
     "by_hour": {
@@ -11,7 +11,7 @@
       "02": 3,
       "03": 1,
       "04": 38,
-      "05": 79,
+      "05": 80,
       "06": 91,
       "07": 122,
       "08": 151,
@@ -39,7 +39,7 @@
       "REX2": 6,
       "REX3": 195,
       "REX92": 3,
-      "S1": 488,
+      "S1": 489,
       "S2": 303,
       "S3": 250,
       "S4": 149
@@ -48,14 +48,14 @@
       "Di": 309,
       "Do": 342,
       "Fr": 406,
-      "Mi": 327,
+      "Mi": 328,
       "Mo": 304,
       "Sa": 163,
       "So": 177
     },
-    "total": 2028
+    "total": 2029
   },
-  "generated_at": "2026-12-09T05:30:43+01:00",
+  "generated_at": "2026-12-09T06:00:55+01:00",
   "schema_version": 1,
   "stammstrecke": {
     "avg_delay_minutes": 0.85,
@@ -104,7 +104,7 @@
         "Meidling": {
           "last_seen": "2026-12-09T05:25:00+01:00",
           "peer_rows_since": 0,
-          "rows_in_window": 1231
+          "rows_in_window": 1230
         },
         "Praterstern": {
           "last_seen": "2026-08-14T13:57:00+02:00",
@@ -114,7 +114,7 @@
       },
       "peer_rows_required": 6,
       "poll": {
-        "last_success": "2026-12-09T05:30:31+01:00",
+        "last_success": "2026-12-09T06:00:42+01:00",
         "stale_hours": 3.0
       },
       "silence_hours": 1.0,
@@ -122,7 +122,7 @@
     },
     "live": {
       "avg_delay_minutes": 0.0,
-      "observations": 2,
+      "observations": 1,
       "window_minutes": 60
     },
     "max_delay_minutes": 203.0,
@@ -138,7 +138,7 @@
       "03": 32,
       "04": 97,
       "05": 182,
-      "06": 206,
+      "06": 207,
       "07": 244,
       "08": 348,
       "09": 336,
@@ -160,19 +160,19 @@
     "by_provider": {
       "Stadt Wien – Baustellen": 180,
       "VOR/VAO": 13,
-      "Wiener Linien": 6164,
+      "Wiener Linien": 6165,
       "ÖBB": 355
     },
     "by_weekday": {
       "Di": 1003,
       "Do": 1130,
       "Fr": 1113,
-      "Mi": 969,
+      "Mi": 970,
       "Mo": 912,
       "Sa": 856,
       "So": 729
     },
-    "total": 6712
+    "total": 6713
   },
   "year": 2026
 }

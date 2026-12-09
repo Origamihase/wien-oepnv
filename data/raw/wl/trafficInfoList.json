@@ -6,7 +6,7 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20260909-0007, I20260925-0011, I20261208-0028, I20261209-0004"
+    "trafficInfoNameList": "I20261209-0006-F01, I20261209-0005-F01, I20260925-0011, I20261208-0028, I20260909-0007"
    },
    {
     "id": 3,
@@ -183,45 +183,96 @@
     "alertCauseId": 53,
     "attributes": {
      "relatedLineTypes": {
-      "U3": "ptMetro"
+      "U6": "ptMetro"
      }
     },
-    "description": "Linie U3: Unregelmäßige Intervalle in Richtung Simmering. Grund: Schadhaftes Fahrzeug.",
-    "descriptionHTML": "<p><strong>Linie U3:</strong><br>Unregelmäßige Intervalle in Richtung Simmering.<br> <br><br>Grund: Schadhaftes Fahrzeug.</p>",
+    "description": "Linie U6: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie U6: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p><strong>Linie U3:</strong><br>Unregelmäßige Intervalle in Richtung Simmering.<br> <br><br>Grund: Schadhaftes Fahrzeug.</p>",
-       "descriptionPlain": "Linie U3: Unregelmäßige Intervalle in Richtung Simmering. Grund: Schadhaftes Fahrzeug.",
-       "title": "U3: Verspätungen"
+       "descriptionHtml": "<p>Linie U6: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie U6: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "U6: Schadhaftes Fahrzeug"
       }
      }
     ],
-    "name": "I20261209-0004",
+    "name": "I20261209-0005-F01",
     "owner": "WL",
-    "parentName": "I20261209-0004",
+    "parentName": "I20261209-0005",
     "priority": "1",
     "reasonId": 20,
     "reasonName": "Schadhaftes Fahrzeug",
     "refTrafficInfoCategoryId": 2,
     "relatedLines": [
-     "U3"
+     "U6"
     ],
     "relatedLinesDetails": [
      {
-      "lineId": 303,
-      "lineName": "U3",
+      "lineId": 306,
+      "lineName": "U6",
       "vehicleType": "ptMetro"
      }
     ],
+    "relatedStops": [
+     4635
+    ],
     "status": "active",
     "time": {
-     "created": "2026-12-09T05:02:00.000+0100",
-     "lastUpdate": "2026-12-09T05:02:00.000+0100",
-     "resume": "2026-12-09T05:02:00.000+0100",
-     "start": "2026-12-09T05:02:00.000+0100"
+     "created": "2026-12-09T05:53:00.000+0100",
+     "lastUpdate": "2026-12-09T05:53:00.000+0100",
+     "resume": "2026-12-09T05:53:00.000+0100",
+     "start": "2026-12-09T05:41:00.000+0100"
     },
-    "title": "U3: Verspätungen"
+    "title": "U6: Schadhaftes Fahrzeug"
+   },
+   {
+    "alertCause": "defective vehicle",
+    "alertCauseId": 53,
+    "attributes": {
+     "relatedLineTypes": {
+      "U2": "ptMetro"
+     }
+    },
+    "description": "Linie U2: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie U2: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie U2: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie U2: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "U2: Schadhaftes Fahrzeug"
+      }
+     }
+    ],
+    "name": "I20261209-0006-F01",
+    "owner": "WL",
+    "parentName": "I20261209-0006",
+    "priority": "1",
+    "reasonId": 20,
+    "reasonName": "Schadhaftes Fahrzeug",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "U2"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 302,
+      "lineName": "U2",
+      "vehicleType": "ptMetro"
+     }
+    ],
+    "relatedStops": [
+     4213
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-09T05:53:00.000+0100",
+     "lastUpdate": "2026-12-09T05:53:00.000+0100",
+     "resume": "2026-12-09T05:53:00.000+0100",
+     "start": "2026-12-09T05:43:00.000+0100"
+    },
+    "title": "U2: Schadhaftes Fahrzeug"
    },
    {
     "alertCause": "undefined alert cause",
