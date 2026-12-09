@@ -3,14 +3,6 @@
  "description": "Display-board tickers (stoerungkurz) of Wiener-Linien incidents WL marked resolved. src/providers/wl_resolved.py drops them while WL still sends them; key = name|start|title. owners: name|start of each ticker -> the incident its start dates, the ticker's title then and, for a ticker rewritten for a newer incident, that incident's begin (rewritten_starts).",
  "tickers": [],
  "owners": {
-  "R1212-137|2026-12-09T18:37:00.000+0100": {
-   "incident": "I20261209-0048",
-   "title": "Fahrtbehinderung\nFalschparker"
-  },
-  "R1213-137|2026-12-09T18:40:30.000+0100": {
-   "incident": "I20261209-0048",
-   "title": "Fahrtbehinderung\nFalschparker"
-  },
   "R1315-141|2026-12-09T11:21:46.000+0100": {
    "incident": "I20261209-0021",
    "title": "Gleisschaden\nBetrieb ab Gersthof"
@@ -23,113 +15,61 @@
    "incident": "I20261209-0036",
    "title": "Fahrtbehinderung\nSchadhafter PKW"
   },
-  "R1465-152|2026-12-09T18:29:59.000+0100": {
-   "incident": "I20261209-0050",
-   "title": "Rettungseinsatz\nBetrieb ab Reinlgasse"
+  "R1448-149|2026-12-09T19:38:05.000+0100": {
+   "incident": "I20261209-0051",
+   "title": "Fahrtbehinderung\nFalschparker"
+  },
+  "R1449-149|2026-12-09T19:38:05.000+0100": {
+   "incident": "I20261209-0051",
+   "title": "Fahrtbehinderung\nFalschparker"
+  },
+  "R1452-149|2026-12-09T19:38:05.000+0100": {
+   "incident": "I20261209-0051",
+   "title": "Fahrtbehinderung\nFalschparker"
+  },
+  "R1453-149|2026-12-09T19:38:05.000+0100": {
+   "incident": "I20261209-0051",
+   "title": "Fahrtbehinderung\nFalschparker"
+  },
+  "R1454-149|2026-12-09T19:38:05.000+0100": {
+   "incident": "I20261209-0051",
+   "title": "Fahrtbehinderung\nFalschparker"
+  },
+  "R1455-149|2026-12-09T19:38:05.000+0100": {
+   "incident": "I20261209-0051",
+   "title": "Fahrtbehinderung\nFalschparker"
+  },
+  "R1456-149|2026-12-09T19:38:05.000+0100": {
+   "incident": "I20261209-0051",
+   "title": "Fahrtbehinderung\nFalschparker"
+  },
+  "R1457-149|2026-12-09T19:38:05.000+0100": {
+   "incident": "I20261209-0051",
+   "title": "Fahrtbehinderung\nFalschparker"
+  },
+  "R1458-149|2026-12-09T19:38:05.000+0100": {
+   "incident": "I20261209-0051",
+   "title": "Fahrtbehinderung\nFalschparker"
+  },
+  "R1462-149|2026-12-09T19:44:36.000+0100": {
+   "incident": "I20261209-0051",
+   "title": "Fahrtbehinderung\nFalschparker"
   },
   "R148-142|2026-12-09T15:44:13.000+0100": {
    "incident": "I20261209-0036",
    "title": "Fahrtbehinderung\nSchadhafter PKW"
   },
-  "R149-137|2026-12-09T18:36:59.000+0100": {
-   "incident": "I20261209-0048",
-   "title": "Fahrtbehinderung\nFalschparker"
-  },
-  "R150-137|2026-12-09T18:36:59.000+0100": {
-   "incident": "I20261209-0048",
-   "title": "Fahrtbehinderung\nFalschparker"
-  },
   "R150-142|2026-12-09T15:44:13.000+0100": {
    "incident": "I20261209-0036",
    "title": "Fahrtbehinderung\nSchadhafter PKW"
-  },
-  "R1538-152|2026-12-09T18:31:56.000+0100": {
-   "incident": "I20261209-0050",
-   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
-  },
-  "R1539-152|2026-12-09T18:31:56.000+0100": {
-   "incident": "I20261209-0050",
-   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
-  },
-  "R1540-152|2026-12-09T18:31:56.000+0100": {
-   "incident": "I20261209-0050",
-   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
-  },
-  "R1541-152|2026-12-09T18:31:56.000+0100": {
-   "incident": "I20261209-0050",
-   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
-  },
-  "R1542-152|2026-12-09T18:31:56.000+0100": {
-   "incident": "I20261209-0050",
-   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
-  },
-  "R1551-152|2026-12-09T18:29:56.000+0100": {
-   "incident": "I20261209-0050",
-   "title": "Rettungseinsatz\nBetrieb ab Reinlgasse"
-  },
-  "R1552-152|2026-12-09T18:29:56.000+0100": {
-   "incident": "I20261209-0050",
-   "title": "Rettungseinsatz\nBetrieb ab Reinlgasse"
-  },
-  "R1553-152|2026-12-09T18:29:56.000+0100": {
-   "incident": "I20261209-0050",
-   "title": "Rettungseinsatz\nBetrieb ab Reinlgasse"
-  },
-  "R1554-152|2026-12-09T18:29:56.000+0100": {
-   "incident": "I20261209-0050",
-   "title": "Rettungseinsatz\nBetrieb ab Reinlgasse"
-  },
-  "R1555-152|2026-12-09T18:29:56.000+0100": {
-   "incident": "I20261209-0050",
-   "title": "Rettungseinsatz\nBetrieb ab Reinlgasse"
-  },
-  "R1556-152|2026-12-09T18:29:56.000+0100": {
-   "incident": "I20261209-0050",
-   "title": "Rettungseinsatz\nBetrieb ab Reinlgasse"
-  },
-  "R1557-152|2026-12-09T18:32:57.000+0100": {
-   "incident": "I20261209-0050",
-   "title": "Rettungseinsatz\nBetrieb ab Reinlgasse"
   },
   "R1792-410|2026-12-09T17:26:22.000+0100": {
    "incident": "I20261209-0045",
    "title": "Fahrtbehinderung\nFahrbahnschaden"
   },
-  "R188-137|2026-12-09T18:40:29.000+0100": {
-   "incident": "I20261209-0048",
-   "title": "Fahrtbehinderung\nFalschparker"
-  },
   "R193-141|2026-12-09T11:22:46.000+0100": {
    "incident": "I20261209-0021",
    "title": "Gleisschaden\nUmleitung zur Herbeckstraße"
-  },
-  "R2045-171|2026-12-09T14:49:08.000+0100": {
-   "incident": "I20261209-0030",
-   "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz"
-  },
-  "R2046-171|2026-12-09T14:49:08.000+0100": {
-   "incident": "I20261209-0030",
-   "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz"
-  },
-  "R2047-171|2026-12-09T14:49:08.000+0100": {
-   "incident": "I20261209-0030",
-   "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz"
-  },
-  "R211-137|2026-12-09T18:36:59.000+0100": {
-   "incident": "I20261209-0048",
-   "title": "Fahrtbehinderung\nFalschparker"
-  },
-  "R213-137|2026-12-09T18:44:30.000+0100": {
-   "incident": "I20261209-0048",
-   "title": "Fahrtbehinderung\nFalschparker"
-  },
-  "R214-137|2026-12-09T18:44:30.000+0100": {
-   "incident": "I20261209-0048",
-   "title": "Fahrtbehinderung\nFalschparker"
-  },
-  "R215-137|2026-12-09T18:44:30.000+0100": {
-   "incident": "I20261209-0048",
-   "title": "Fahrtbehinderung\nFalschparker"
   },
   "R2231-111|2026-12-09T17:09:52.000+0100": {
    "incident": "I20261209-0043",
@@ -142,10 +82,6 @@
   "R2254-111|2026-12-09T17:08:52.000+0100": {
    "incident": "I20261209-0043",
    "title": "Fahrtbehinderung\nwegen PKW im Gleisbereich"
-  },
-  "R2641-171|2026-12-09T14:49:08.000+0100": {
-   "incident": "I20261209-0030",
-   "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz"
   },
   "R2880-410|2026-12-09T17:26:23.000+0100": {
    "incident": "I20261209-0045",
@@ -171,33 +107,17 @@
    "incident": "I20261209-0045",
    "title": "Fahrtbehinderung\nFahrbahnschaden"
   },
-  "R493-142|2026-12-09T15:44:12.000+0100": {
-   "incident": "I20261209-0036",
-   "title": "Fahrtbehinderung\nSchadhafter PKW"
+  "R3375-149|2026-12-09T19:40:38.000+0100": {
+   "incident": "I20261209-0051",
+   "title": "Fahrtbehinderung\nFalschparker"
   },
-  "R521-109|2026-12-09T15:47:12.000+0100": {
+  "R493-142|2026-12-09T15:44:12.000+0100": {
    "incident": "I20261209-0036",
    "title": "Fahrtbehinderung\nSchadhafter PKW"
   },
   "R524-142|2026-12-09T15:44:12.000+0100": {
    "incident": "I20261209-0036",
    "title": "Fahrtbehinderung\nSchadhafter PKW"
-  },
-  "R550-109|2026-12-09T15:47:13.000+0100": {
-   "incident": "I20261209-0036",
-   "title": "Fahrtbehinderung\nSchadhafter PKW"
-  },
-  "R552-109|2026-12-09T15:47:13.000+0100": {
-   "incident": "I20261209-0036",
-   "title": "Fahrtbehinderung\nSchadhafter PKW"
-  },
-  "R579-152|2026-12-09T18:31:58.000+0100": {
-   "incident": "I20261209-0050",
-   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
-  },
-  "R81-171|2026-12-09T14:49:05.000+0100": {
-   "incident": "I20261209-0030",
-   "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz"
   },
   "R898-410|2026-12-09T17:26:20.000+0100": {
    "incident": "I20261209-0045",
