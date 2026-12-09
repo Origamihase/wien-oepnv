@@ -662,34 +662,34 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
+    "title": "37: Fahrtbehinderung Falschparker",
+    "description": "Linie 37: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "34fe70062a4c511a8923f4e42a1fb39cc7788c496f3c9af7f97e66d332f7277f",
+    "pubDate": "2026-12-09T10:47:00+01:00",
+    "starts_at": "2026-12-09T10:47:43+01:00",
+    "ends_at": null,
+    "_identity": "wl|störung|L=37|D=2026-12-09|TK=falschparker",
+    "_wl_ids": [
+      "I20261209-0019"
+    ],
+    "_incident_start": "2026-12-09T10:47:00+01:00"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
     "title": "48A: Aktuelle Wetterlage",
     "description": "Linie 48A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
     "link": "https://www.wienerlinien.at/betriebsinfo",
     "guid": "ebf2b7e196c21988989e2dd04923be097378896318f0aace48afc593aa20cf0c",
     "pubDate": "2026-12-09T09:05:00+01:00",
     "starts_at": "2026-12-09T09:05:00+01:00",
-    "ends_at": null,
+    "ends_at": "2026-12-09T11:28:00+01:00",
     "_identity": "wl|störung|L=48A|D=2026-12-09|TK=48a aktuelle wetterlage",
     "_wl_ids": [
       "I20261209-0015"
     ],
     "_incident_start": "2026-12-09T09:05:00+01:00"
-  },
-  {
-    "source": "Wiener Linien",
-    "category": "Störung",
-    "title": "4A: Betriebsstörung",
-    "description": "Linie 4A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "832357233e65bcaa6620e85e7746d1262fe141eabe0440ebadc3b495b4ad3714",
-    "pubDate": "2026-12-09T10:03:00+01:00",
-    "starts_at": "2026-12-09T10:03:00+01:00",
-    "ends_at": null,
-    "_identity": "wl|störung|L=4A|D=2026-12-09|TK=4a betriebsstörung",
-    "_wl_ids": [
-      "I20261209-0017"
-    ],
-    "_incident_start": "2026-12-09T10:03:00+01:00"
   },
   {
     "source": "Wiener Linien",
@@ -706,18 +706,18 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
-    "title": "57A: Fahrtbehinderung Falschparker",
-    "description": "Linie 57A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "title": "58A/58B: Feuerwehreinsatz",
+    "description": "Linie 58B: Unregelmäßige Intervalle in beiden Richtungen. Linie 58A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Feuerwehreinsatz.",
     "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "ea62c449327bf335e63a7d607bb714e6ac14750aff28e2890f1af90455e231e6",
-    "pubDate": "2026-12-09T10:14:00+01:00",
-    "starts_at": "2026-12-09T10:14:39+01:00",
+    "guid": "44f9da22efe9cfb4ed7ce823abbfdfe2781e2b1acc7a0155048fe45c1b2003fa",
+    "pubDate": "2026-12-09T10:52:00+01:00",
+    "starts_at": "2026-12-09T10:52:00+01:00",
     "ends_at": null,
-    "_identity": "wl|störung|L=57A|D=2026-12-09|TK=falschparker",
+    "_identity": "wl|störung|L=58A,58B|D=2026-12-09|TK=feuerwehreinsatz",
     "_wl_ids": [
-      "I20261209-0018"
+      "I20261209-0020"
     ],
-    "_incident_start": "2026-12-09T10:14:00+01:00"
+    "_incident_start": "2026-12-09T10:52:00+01:00"
   },
   {
     "source": "Wiener Linien",
@@ -802,22 +802,6 @@
       "I20261209-0016"
     ],
     "_incident_start": "2026-12-09T09:22:00+01:00"
-  },
-  {
-    "source": "Wiener Linien",
-    "category": "Störung",
-    "title": "U3: Schadhaftes Fahrzeug",
-    "description": "Linie U3: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
-    "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "8e76790224576dfdae9b3e9aecc059199c8985a83a797cc102d6a192509bdbc3",
-    "pubDate": "2026-12-09T07:20:00+01:00",
-    "starts_at": "2026-12-09T07:20:00+01:00",
-    "ends_at": null,
-    "_identity": "wl|störung|L=U3|D=2026-12-09|TK=u3 schadhaftes fahrzeug",
-    "_wl_ids": [
-      "I20261209-0009"
-    ],
-    "_incident_start": "2026-12-09T07:20:00+01:00"
   },
   {
     "source": "Wiener Linien",

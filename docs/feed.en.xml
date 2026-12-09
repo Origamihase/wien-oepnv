@@ -8,20 +8,33 @@
     <atom:link rel="self" type="application/rss+xml" href="https://origamihase.github.io/wien-oepnv/feed.en.xml" />
     <language>en</language>
     <copyright>Unofficial project, not affiliated with Wiener Linien, ÖBB, the City of Vienna or VOR/VAO; the linked original notices are authoritative. Code: MIT licence. Notice texts remain with their sources and are shortened, edited and machine-translated for this feed: Wiener Linien and City of Vienna – data.wien.gv.at (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/), ÖBB (© ÖBB, not openly licensed). GeoRSS coordinates: Datenquelle: ÖBB-Infrastruktur AG (https://infrastruktur.oebb.at/de/; GeoNetz, CC BY 3.0 AT, https://creativecommons.org/licenses/by/3.0/at/deed.de), Wiener Linien (OGD stops) and City of Vienna – data.wien.gv.at (CC BY 4.0). S-Bahn trunk-line data: based on the VAO “Start” access of Verkehrsauskunft Österreich VAO GmbH. Details: https://github.com/Origamihase/wien-oepnv/blob/main/NOTICE.md</copyright>
-    <lastBuildDate>Wed, 09 Dec 2026 10:30:45 +0100</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 11:00:43 +0100</lastBuildDate>
     <ttl>15</ttl>
     <item>
-      <title><![CDATA[57A: Illegally parked vehicle]]></title>
+      <title><![CDATA[58A/58B: Fire-brigade operation]]></title>
       <link>https://www.wienerlinien.at/betriebsinfo</link>
-      <guid isPermaLink="false">ea62c449327bf335e63a7d607bb714e6ac14750aff28e2890f1af90455e231e6</guid>
-      <pubDate>Wed, 09 Dec 2026 10:14:00 +0100</pubDate>
+      <guid isPermaLink="false">44f9da22efe9cfb4ed7ce823abbfdfe2781e2b1acc7a0155048fe45c1b2003fa</guid>
+      <pubDate>Wed, 09 Dec 2026 10:52:00 +0100</pubDate>
       <source url="https://www.wienerlinien.at/betriebsinfo">Wiener Linien</source>
       <enclosure url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" length="281823" type="image/jpeg" />
       <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
-      <ext:first_seen>Wed, 09 Dec 2026 10:14:00 +0100</ext:first_seen>
-      <ext:starts_at>Wed, 09 Dec 2026 10:14:39 +0100</ext:starts_at>
-      <description>After a service obstruction, there are irregular intervals. [Since 10:14]</description>
-      <content:encoded><![CDATA[After a service obstruction, there are irregular intervals.<br/>[Since 10:14]]]></content:encoded>
+      <ext:first_seen>Wed, 09 Dec 2026 11:00:43 +0100</ext:first_seen>
+      <ext:starts_at>Wed, 09 Dec 2026 10:52:00 +0100</ext:starts_at>
+      <description>Irregular intervals in both directions. Reason: fire-brigade operation. [Since 10:52]</description>
+      <content:encoded><![CDATA[Irregular intervals in both directions. Reason: fire-brigade operation.<br/>[Since 10:52]]]></content:encoded>
+    </item>
+    <item>
+      <title><![CDATA[37: Illegally parked vehicle]]></title>
+      <link>https://www.wienerlinien.at/betriebsinfo</link>
+      <guid isPermaLink="false">34fe70062a4c511a8923f4e42a1fb39cc7788c496f3c9af7f97e66d332f7277f</guid>
+      <pubDate>Wed, 09 Dec 2026 10:47:00 +0100</pubDate>
+      <source url="https://www.wienerlinien.at/betriebsinfo">Wiener Linien</source>
+      <enclosure url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" length="281823" type="image/jpeg" />
+      <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
+      <ext:first_seen>Wed, 09 Dec 2026 10:47:00 +0100</ext:first_seen>
+      <ext:starts_at>Wed, 09 Dec 2026 10:47:43 +0100</ext:starts_at>
+      <description>After a service obstruction, there are irregular intervals. [Since 10:47]</description>
+      <content:encoded><![CDATA[After a service obstruction, there are irregular intervals.<br/>[Since 10:47]]]></content:encoded>
     </item>
     <item>
       <title><![CDATA[4A: Service disruption]]></title>
@@ -32,9 +45,10 @@
       <enclosure url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" length="281823" type="image/jpeg" />
       <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
       <ext:first_seen>Wed, 09 Dec 2026 10:03:00 +0100</ext:first_seen>
-      <ext:starts_at>Wed, 09 Dec 2026 10:03:00 +0100</ext:starts_at>
-      <description>After a service obstruction, there are irregular intervals. [Since 10:03]</description>
-      <content:encoded><![CDATA[After a service obstruction, there are irregular intervals.<br/>[Since 10:03]]]></content:encoded>
+      <ext:starts_at>Wed, 09 Dec 2026 10:05:09 +0100</ext:starts_at>
+      <ext:ends_at>Wed, 09 Dec 2026 11:04:00 +0100</ext:ends_at>
+      <description>Service obstruction. [Since 10:03]</description>
+      <content:encoded><![CDATA[Service obstruction.<br/>[Since 10:03]]]></content:encoded>
     </item>
     <item>
       <title><![CDATA[9: Illegally parked vehicle]]></title>
@@ -59,6 +73,7 @@
       <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
       <ext:first_seen>Wed, 09 Dec 2026 09:05:00 +0100</ext:first_seen>
       <ext:starts_at>Wed, 09 Dec 2026 09:05:00 +0100</ext:starts_at>
+      <ext:ends_at>Wed, 09 Dec 2026 11:28:00 +0100</ext:ends_at>
       <description>After a service obstruction, there are irregular intervals. [Since 09:05]</description>
       <content:encoded><![CDATA[After a service obstruction, there are irregular intervals.<br/>[Since 09:05]]]></content:encoded>
     </item>
@@ -100,19 +115,6 @@
       <ext:starts_at>Wed, 09 Dec 2026 07:59:00 +0100</ext:starts_at>
       <description>Irregular intervals in both directions. Reason: service disruption. [Since 07:59]</description>
       <content:encoded><![CDATA[Irregular intervals in both directions. Reason: service disruption.<br/>[Since 07:59]]]></content:encoded>
-    </item>
-    <item>
-      <title><![CDATA[U3: Defective vehicle]]></title>
-      <link>https://www.wienerlinien.at/betriebsinfo</link>
-      <guid isPermaLink="false">8e76790224576dfdae9b3e9aecc059199c8985a83a797cc102d6a192509bdbc3</guid>
-      <pubDate>Wed, 09 Dec 2026 07:20:00 +0100</pubDate>
-      <source url="https://www.wienerlinien.at/betriebsinfo">Wiener Linien</source>
-      <enclosure url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" length="281823" type="image/jpeg" />
-      <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
-      <ext:first_seen>Wed, 09 Dec 2026 07:20:00 +0100</ext:first_seen>
-      <ext:starts_at>Wed, 09 Dec 2026 07:20:00 +0100</ext:starts_at>
-      <description>Irregular intervals in both directions. Reason: defective vehicle. [Since 07:20]</description>
-      <content:encoded><![CDATA[Irregular intervals in both directions. Reason: defective vehicle.<br/>[Since 07:20]]]></content:encoded>
     </item>
     <item>
       <title><![CDATA[U4: Delays]]></title>
