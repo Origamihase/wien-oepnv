@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261210-0009, I20261210-0011, I20261210-0012-F01, I20261210-0008-F01, I20261210-0008-F02, I20260925-0011, I20261210-0010-F01, I20261210-0013, I20260909-0007"
+    "trafficInfoNameList": "I20261210-0009, I20261210-0011, I20261210-0012-F01, I20261210-0014-F01, I20261210-0016-F01, I20261210-0010-F01, I20260925-0011, I20261210-0013-F01, I20261210-0013-F02, I20260909-0007, I20261210-0015-F01, I20261210-0015-F02"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R293-474, R2966-410, R2372-125, R2373-125, R2373-127, R2373-126, R2379-626, R2380-626, R2345-127, R3886-480, R2371-125, R2343-626, R2343-125, R2378-626, R2370-125, R2359-125, R2558-125, R1974-466, R693-413, R223-109, R531-109, R533-109, R532-109, R526-109, R530-109, R1476-109, R1475-109, R556-109, R458-112, R272-112, R361-105, R362-105, R272-105, R366-105, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R2966-410, R293-474, R2359-125, R2343-626, R2343-125, R2378-626, R3886-480, R2345-127, R2370-125, R2373-127, R2373-126, R2379-626, R2380-626, R2371-125, R2372-125, R2373-125, R2558-125, R1974-466, R693-413, R223-109, R533-109, R526-109, R530-109, R531-109, R532-109, R1476-109, R1475-109, R556-109, R458-112, R272-112, R362-105, R361-105, R366-105, R272-105, R377-105, R379-105, R357-105, R211-112, R356-112, R354-112, R355-112, R357-112, R379-112, R380-112, R383-112, R382-112, R381-112, R2164-131, R2165-131, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -134,98 +134,6 @@
     "title": "26E: Gleisbauarbeiten"
    },
    {
-    "alertCause": "emergency medical services",
-    "alertCauseId": 14,
-    "attributes": {
-     "relatedLineTypes": {
-      "6": "ptTram"
-     }
-    },
-    "description": "Linie 6: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 6: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 6: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 6: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "6: Rettungseinsatz"
-      }
-     }
-    ],
-    "location": "Gellertplatz",
-    "name": "I20261210-0008-F01",
-    "owner": "WL",
-    "parentName": "I20261210-0008",
-    "priority": "1",
-    "reasonId": 9,
-    "reasonName": "Rettungseinsatz",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "6"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 106,
-      "lineName": "6",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-10T10:23:00.000+0100",
-     "lastUpdate": "2026-12-10T10:23:00.000+0100",
-     "resume": "2026-12-10T10:23:00.000+0100",
-     "start": "2026-12-10T10:01:00.000+0100"
-    },
-    "title": "6: Rettungseinsatz"
-   },
-   {
-    "alertCause": "emergency medical services",
-    "alertCauseId": 14,
-    "attributes": {
-     "relatedLineTypes": {
-      "11": "ptTram"
-     }
-    },
-    "description": "Linie 11: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 11: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 11: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 11: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "11: Rettungseinsatz"
-      }
-     }
-    ],
-    "location": "Gellertplatz",
-    "name": "I20261210-0008-F02",
-    "owner": "WL",
-    "parentName": "I20261210-0008",
-    "priority": "1",
-    "reasonId": 9,
-    "reasonName": "Rettungseinsatz",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "11"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 111,
-      "lineName": "11",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-10T10:23:00.000+0100",
-     "lastUpdate": "2026-12-10T10:23:00.000+0100",
-     "resume": "2026-12-10T10:23:00.000+0100",
-     "start": "2026-12-10T10:01:00.000+0100"
-    },
-    "title": "11: Rettungseinsatz"
-   },
-   {
     "alertCause": "demonstration",
     "alertCauseId": 122,
     "attributes": {
@@ -307,11 +215,12 @@
       "vehicleType": "ptTram"
      }
     ],
-    "status": "active",
+    "status": "resolved",
     "time": {
      "created": "2026-12-10T10:35:00.000+0100",
-     "lastUpdate": "2026-12-10T10:35:00.000+0100",
-     "resume": "2026-12-10T10:35:00.000+0100",
+     "end": "2026-12-10T11:58:00.000+0100",
+     "lastUpdate": "2026-12-10T11:58:00.000+0100",
+     "resume": "2026-12-10T11:58:00.000+0100",
      "start": "2026-12-10T10:33:00.000+0100"
     },
     "title": "D: Feuerwehreinsatz"
@@ -412,22 +321,21 @@
     "alertCauseId": 14,
     "attributes": {
      "relatedLineTypes": {
-      "12": "ptTram",
       "5": "ptTram"
      }
     },
-    "description": "Linie 5: Kein Betrieb zwischen Lange Gasse und Lerchenfelder Straße. Weiterfahrt ab Lange Gasse bis Alser Straße U, Zimmermannplatz. Weiterfahrt ab Lerchenfelderstraße bis Josefstädter Straße U. Linie 12: Betrieb nur zwischen Hillerstraße und Franz-Josefs-Bahnhof S. Weiterfahrt bis Augasse. Voraussichtliche Dauer: 11:50 Uhr. Grund: Rettungseinsatz im Haltestellenbereich Albertgasse.",
-    "descriptionHTML": "<p><strong>Linie 5: </strong><br>Kein Betrieb zwischen Lange Gasse und Lerchenfelder Straße. <br>Weiterfahrt ab Lange Gasse bis Alser Straße U, Zimmermannplatz.<br>Weiterfahrt ab Lerchenfelderstraße bis Josefstädter Straße U.<br><strong>Linie 12:</strong><br>Betrieb nur zwischen Hillerstraße und Franz-Josefs-Bahnhof S.<br>Weiterfahrt bis Augasse.</p><p>Voraussichtliche Dauer: 11:50 Uhr.</p><p>Grund: Rettungseinsatz im Haltestellenbereich Albertgasse.</p>",
+    "description": "Linie 5: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 5: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p><strong>Linie 5: </strong><br>Kein Betrieb zwischen Lange Gasse und Lerchenfelder Straße. <br>Weiterfahrt ab Lange Gasse bis Alser Straße U, Zimmermannplatz.<br>Weiterfahrt ab Lerchenfelderstraße bis Josefstädter Straße U.<br><strong>Linie 12:</strong><br>Betrieb nur zwischen Hillerstraße und Franz-Josefs-Bahnhof S.<br>Weiterfahrt bis Augasse.</p><p>Voraussichtliche Dauer: 11:50 Uhr.</p><p>Grund: Rettungseinsatz im Haltestellenbereich Albertgasse.</p>",
-       "descriptionPlain": "Linie 5: Kein Betrieb zwischen Lange Gasse und Lerchenfelder Straße. Weiterfahrt ab Lange Gasse bis Alser Straße U, Zimmermannplatz. Weiterfahrt ab Lerchenfelderstraße bis Josefstädter Straße U. Linie 12: Betrieb nur zwischen Hillerstraße und Franz-Josefs-Bahnhof S. Weiterfahrt bis Augasse. Voraussichtliche Dauer: 11:50 Uhr. Grund: Rettungseinsatz im Haltestellenbereich Albertgasse.",
-       "title": "5, 12: Rettungseinsatz"
+       "descriptionHtml": "<p>Linie 5: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 5: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "5: Rettungseinsatz"
       }
      }
     ],
-    "name": "I20261210-0013",
+    "name": "I20261210-0013-F01",
     "owner": "WL",
     "parentName": "I20261210-0013",
     "priority": "1",
@@ -435,15 +343,57 @@
     "reasonName": "Rettungseinsatz",
     "refTrafficInfoCategoryId": 2,
     "relatedLines": [
-     "5",
-     "12"
+     "5"
     ],
     "relatedLinesDetails": [
      {
       "lineId": 105,
       "lineName": "5",
       "vehicleType": "ptTram"
-     },
+     }
+    ],
+    "relatedStops": [
+     359
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-10T11:41:00.000+0100",
+     "lastUpdate": "2026-12-10T11:41:00.000+0100",
+     "resume": "2026-12-10T11:41:00.000+0100",
+     "start": "2026-12-10T11:18:00.000+0100"
+    },
+    "title": "5: Rettungseinsatz"
+   },
+   {
+    "alertCause": "emergency medical services",
+    "alertCauseId": 14,
+    "attributes": {
+     "relatedLineTypes": {
+      "12": "ptTram"
+     }
+    },
+    "description": "Linie 12: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 12: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 12: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 12: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "12: Rettungseinsatz"
+      }
+     }
+    ],
+    "name": "I20261210-0013-F02",
+    "owner": "WL",
+    "parentName": "I20261210-0013",
+    "priority": "1",
+    "reasonId": 9,
+    "reasonName": "Rettungseinsatz",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "12"
+    ],
+    "relatedLinesDetails": [
      {
       "lineId": 112,
       "lineName": "12",
@@ -455,11 +405,202 @@
     ],
     "status": "active",
     "time": {
-     "created": "2026-12-10T11:19:00.000+0100",
-     "lastUpdate": "2026-12-10T11:26:00.000+0100",
+     "created": "2026-12-10T11:41:00.000+0100",
+     "lastUpdate": "2026-12-10T11:41:00.000+0100",
+     "resume": "2026-12-10T11:41:00.000+0100",
      "start": "2026-12-10T11:18:00.000+0100"
     },
-    "title": "5, 12: Rettungseinsatz"
+    "title": "12: Rettungseinsatz"
+   },
+   {
+    "alertCause": "defective vehicle",
+    "alertCauseId": 53,
+    "attributes": {
+     "relatedLineTypes": {
+      "U2": "ptMetro"
+     }
+    },
+    "description": "Linie U2: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie U2: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie U2: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie U2: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "U2: Schadhaftes Fahrzeug"
+      }
+     }
+    ],
+    "name": "I20261210-0014-F01",
+    "owner": "WL",
+    "parentName": "I20261210-0014",
+    "priority": "1",
+    "reasonId": 20,
+    "reasonName": "Schadhaftes Fahrzeug",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "U2"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 302,
+      "lineName": "U2",
+      "vehicleType": "ptMetro"
+     }
+    ],
+    "relatedStops": [
+     4201
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-10T11:47:00.000+0100",
+     "lastUpdate": "2026-12-10T11:47:00.000+0100",
+     "resume": "2026-12-10T11:47:00.000+0100",
+     "start": "2026-12-10T11:42:00.000+0100"
+    },
+    "title": "U2: Schadhaftes Fahrzeug"
+   },
+   {
+    "alertCause": "emergency medical services",
+    "alertCauseId": 14,
+    "attributes": {
+     "relatedLineTypes": {
+      "6": "ptTram"
+     }
+    },
+    "description": "Linie 6: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 6: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 6: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 6: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "6: Rettungseinsatz"
+      }
+     }
+    ],
+    "name": "I20261210-0015-F01",
+    "owner": "WL",
+    "parentName": "I20261210-0015",
+    "priority": "1",
+    "reasonId": 9,
+    "reasonName": "Rettungseinsatz",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "6"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 106,
+      "lineName": "6",
+      "vehicleType": "ptTram"
+     }
+    ],
+    "relatedStops": [
+     404
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-10T11:52:00.000+0100",
+     "lastUpdate": "2026-12-10T11:52:00.000+0100",
+     "resume": "2026-12-10T11:52:00.000+0100",
+     "start": "2026-12-10T11:45:00.000+0100"
+    },
+    "title": "6: Rettungseinsatz"
+   },
+   {
+    "alertCause": "emergency medical services",
+    "alertCauseId": 14,
+    "attributes": {
+     "relatedLineTypes": {
+      "11": "ptTram"
+     }
+    },
+    "description": "Linie 11: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 11: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 11: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 11: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "11: Rettungseinsatz"
+      }
+     }
+    ],
+    "name": "I20261210-0015-F02",
+    "owner": "WL",
+    "parentName": "I20261210-0015",
+    "priority": "1",
+    "reasonId": 9,
+    "reasonName": "Rettungseinsatz",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "11"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 111,
+      "lineName": "11",
+      "vehicleType": "ptTram"
+     }
+    ],
+    "relatedStops": [
+     404
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-10T11:52:00.000+0100",
+     "lastUpdate": "2026-12-10T11:52:00.000+0100",
+     "resume": "2026-12-10T11:52:00.000+0100",
+     "start": "2026-12-10T11:45:00.000+0100"
+    },
+    "title": "11: Rettungseinsatz"
+   },
+   {
+    "alertCause": "emergency medical services",
+    "alertCauseId": 14,
+    "attributes": {
+     "relatedLineTypes": {
+      "31": "ptTram"
+     }
+    },
+    "description": "Linie 31: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 31: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 31: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 31: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "31: Rettungseinsatz"
+      }
+     }
+    ],
+    "location": "Klosterneuburger Straße 24",
+    "name": "I20261210-0016-F01",
+    "owner": "WL",
+    "parentName": "I20261210-0016",
+    "priority": "1",
+    "reasonId": 9,
+    "reasonName": "Rettungseinsatz",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "31"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 131,
+      "lineName": "31",
+      "vehicleType": "ptTram"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-10T11:51:00.000+0100",
+     "lastUpdate": "2026-12-10T11:51:00.000+0100",
+     "resume": "2026-12-10T11:51:00.000+0100",
+     "start": "2026-12-10T11:48:00.000+0100"
+    },
+    "title": "31: Rettungseinsatz"
    },
    {
     "alertCause": "undefined alert cause",
@@ -529,6 +670,75 @@
      "start": "2026-12-10T04:40:17.000+0100"
     },
     "title": "Bauarbeiten\nBusse halten Salvatorianerplatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
+    "name": "R211-112",
+    "owner": "WL",
+    "parentName": "R211-112",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "12"
+    ],
+    "relatedStops": [
+     211
+    ],
+    "time": {
+     "end": "2026-12-10T12:32:00.000+0100",
+     "start": "2026-12-10T11:33:26.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Rettungseinsatz\nBetrieb ab Jägerstraße U",
+    "name": "R2164-131",
+    "owner": "WL",
+    "parentName": "R2164-131",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "31"
+    ],
+    "relatedStops": [
+     2164
+    ],
+    "time": {
+     "end": "2026-12-10T12:49:00.000+0100",
+     "start": "2026-12-10T11:49:58.000+0100"
+    },
+    "title": "Rettungseinsatz\nBetrieb ab Jägerstraße U"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Rettungseinsatz\nBetrieb ab Jägerstraße U",
+    "name": "R2165-131",
+    "owner": "WL",
+    "parentName": "R2165-131",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "31"
+    ],
+    "relatedStops": [
+     2165
+    ],
+    "time": {
+     "end": "2026-12-10T12:49:00.000+0100",
+     "start": "2026-12-10T11:49:58.000+0100"
+    },
+    "title": "Rettungseinsatz\nBetrieb ab Jägerstraße U"
    },
    {
     "alertCause": "undefined alert cause",
@@ -878,7 +1088,7 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
+    "description": "Rettungseinsatz\nBetrieb ab Lerchenfelder Straße",
     "name": "R272-105",
     "owner": "WL",
     "parentName": "R272-105",
@@ -893,10 +1103,10 @@
      272
     ],
     "time": {
-     "end": "2026-12-10T12:21:00.000+0100",
+     "end": "2026-12-10T12:30:00.000+0100",
      "start": "2026-12-10T11:21:57.000+0100"
     },
-    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+    "title": "Rettungseinsatz\nBetrieb ab Lerchenfelder Straße"
    },
    {
     "alertCause": "undefined alert cause",
@@ -916,7 +1126,7 @@
      272
     ],
     "time": {
-     "end": "2026-12-10T12:21:00.000+0100",
+     "end": "2026-12-10T12:32:00.000+0100",
      "start": "2026-12-10T11:21:27.000+0100"
     },
     "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
@@ -966,6 +1176,121 @@
      "start": "2026-12-10T00:00:01.000+0100"
     },
     "title": "Straßenschaden\nBetrieb ab Türkenschanzplatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
+    "name": "R354-112",
+    "owner": "WL",
+    "parentName": "R354-112",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "12"
+    ],
+    "relatedStops": [
+     354
+    ],
+    "time": {
+     "end": "2026-12-10T12:32:00.000+0100",
+     "start": "2026-12-10T11:33:28.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
+    "name": "R355-112",
+    "owner": "WL",
+    "parentName": "R355-112",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "12"
+    ],
+    "relatedStops": [
+     355
+    ],
+    "time": {
+     "end": "2026-12-10T12:32:00.000+0100",
+     "start": "2026-12-10T11:33:28.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
+    "name": "R356-112",
+    "owner": "WL",
+    "parentName": "R356-112",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "12"
+    ],
+    "relatedStops": [
+     356
+    ],
+    "time": {
+     "end": "2026-12-10T12:32:00.000+0100",
+     "start": "2026-12-10T11:33:28.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Rettungseinsatz\nBetrieb ab Lerchenfelder Straße",
+    "name": "R357-105",
+    "owner": "WL",
+    "parentName": "R357-105",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "5"
+    ],
+    "relatedStops": [
+     357
+    ],
+    "time": {
+     "end": "2026-12-10T12:30:00.000+0100",
+     "start": "2026-12-10T11:31:28.000+0100"
+    },
+    "title": "Rettungseinsatz\nBetrieb ab Lerchenfelder Straße"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
+    "name": "R357-112",
+    "owner": "WL",
+    "parentName": "R357-112",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "12"
+    ],
+    "relatedStops": [
+     357
+    ],
+    "time": {
+     "end": "2026-12-10T12:32:00.000+0100",
+     "start": "2026-12-10T11:33:28.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
    },
    {
     "alertCause": "undefined alert cause",
@@ -1039,6 +1364,167 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
+    "description": "Rettungseinsatz\nBetrieb ab Lange Gasse",
+    "name": "R377-105",
+    "owner": "WL",
+    "parentName": "R377-105",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "5"
+    ],
+    "relatedStops": [
+     377
+    ],
+    "time": {
+     "end": "2026-12-10T12:29:00.000+0100",
+     "start": "2026-12-10T11:30:27.000+0100"
+    },
+    "title": "Rettungseinsatz\nBetrieb ab Lange Gasse"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Rettungseinsatz\nBetrieb ab Lange Gasse",
+    "name": "R379-105",
+    "owner": "WL",
+    "parentName": "R379-105",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "5"
+    ],
+    "relatedStops": [
+     379
+    ],
+    "time": {
+     "end": "2026-12-10T12:29:00.000+0100",
+     "start": "2026-12-10T11:30:27.000+0100"
+    },
+    "title": "Rettungseinsatz\nBetrieb ab Lange Gasse"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Rettungseinsatz\nBetrieb ab Franz Josefs Bahnhof S",
+    "name": "R379-112",
+    "owner": "WL",
+    "parentName": "R379-112",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "12"
+    ],
+    "relatedStops": [
+     379
+    ],
+    "time": {
+     "end": "2026-12-10T12:33:00.000+0100",
+     "start": "2026-12-10T11:33:57.000+0100"
+    },
+    "title": "Rettungseinsatz\nBetrieb ab Franz Josefs Bahnhof S"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Rettungseinsatz\nBetrieb ab Franz Josefs Bahnhof S",
+    "name": "R380-112",
+    "owner": "WL",
+    "parentName": "R380-112",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "12"
+    ],
+    "relatedStops": [
+     380
+    ],
+    "time": {
+     "end": "2026-12-10T12:33:00.000+0100",
+     "start": "2026-12-10T11:33:57.000+0100"
+    },
+    "title": "Rettungseinsatz\nBetrieb ab Franz Josefs Bahnhof S"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Rettungseinsatz\nBetrieb ab Franz Josefs Bahnhof S",
+    "name": "R381-112",
+    "owner": "WL",
+    "parentName": "R381-112",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "12"
+    ],
+    "relatedStops": [
+     381
+    ],
+    "time": {
+     "end": "2026-12-10T12:33:00.000+0100",
+     "start": "2026-12-10T11:33:57.000+0100"
+    },
+    "title": "Rettungseinsatz\nBetrieb ab Franz Josefs Bahnhof S"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Rettungseinsatz\nBetrieb ab Franz Josefs Bahnhof S",
+    "name": "R382-112",
+    "owner": "WL",
+    "parentName": "R382-112",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "12"
+    ],
+    "relatedStops": [
+     382
+    ],
+    "time": {
+     "end": "2026-12-10T12:33:00.000+0100",
+     "start": "2026-12-10T11:33:57.000+0100"
+    },
+    "title": "Rettungseinsatz\nBetrieb ab Franz Josefs Bahnhof S"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Rettungseinsatz\nBetrieb ab Franz Josefs Bahnhof S",
+    "name": "R383-112",
+    "owner": "WL",
+    "parentName": "R383-112",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "12"
+    ],
+    "relatedStops": [
+     383
+    ],
+    "time": {
+     "end": "2026-12-10T12:33:00.000+0100",
+     "start": "2026-12-10T11:33:57.000+0100"
+    },
+    "title": "Rettungseinsatz\nBetrieb ab Franz Josefs Bahnhof S"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
     "description": "Bauarbeiten\nBetrieb ab Vivariumstraße 2",
     "name": "R3886-480",
     "owner": "WL",
@@ -1062,7 +1548,7 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
+    "description": "Rettungseinsatz\nBetrieb ab Franz Josefs Bahnhof S",
     "name": "R458-112",
     "owner": "WL",
     "parentName": "R458-112",
@@ -1077,10 +1563,10 @@
      458
     ],
     "time": {
-     "end": "2026-12-10T12:21:00.000+0100",
+     "end": "2026-12-10T12:33:00.000+0100",
      "start": "2026-12-10T11:21:26.000+0100"
     },
-    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+    "title": "Rettungseinsatz\nBetrieb ab Franz Josefs Bahnhof S"
    },
    {
     "alertCause": "undefined alert cause",
