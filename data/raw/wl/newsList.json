@@ -6,7 +6,7 @@
     "name": "aktuelles",
     "refPoiCategoryGroupId": 61,
     "title": "Aktuelles",
-    "trafficInfoNameList": "N20260209-0049, N20260209-3802, N20260209-4915, N20260211-5254, N20260210-5248, N20260223-5335, N20260224-5338, N20260513-5839, N20260610-5908, N20260610-5910, N20260610-5909, N20260623-5935, N20260625-5942, N20260702-5991, N20260813-6092, N20260808-6083, N20260808-6084, N20260817-6129, N20260820-6141, N20260821-6143, N20260825-6151, N20260831-6164, N20260831-6162, N20260831-6161, N20260908-6177, N20260918-6191, N20260923-6203, N20261006-6258, N20261007-6260, N20261009-6270, N20261023-0001, N20261104-0002, N20261104-0004, N20261105-0002, N20261111-0003, N20261111-0004, N20261111-0005, N20261111-0007, N20261012-6272, N20261118-0003, N20261119-0001, N20261120-0001, N20261123-0001, N20261124-0002, N20261130-0002, N20261130-0001, N20261203-0001, N20261204-0001, N20261209-0002"
+    "trafficInfoNameList": "N20260209-0049, N20260209-3802, N20260209-4915, N20260211-5254, N20260210-5248, N20260223-5335, N20260224-5338, N20260513-5839, N20260610-5908, N20260610-5910, N20260610-5909, N20260623-5935, N20260625-5942, N20260702-5991, N20260813-6092, N20260808-6083, N20260808-6084, N20260817-6129, N20260820-6141, N20260821-6143, N20260825-6151, N20260831-6164, N20260831-6162, N20260831-6161, N20260908-6177, N20260918-6191, N20260923-6203, N20261006-6258, N20261007-6260, N20261009-6270, N20261023-0001, N20261104-0002, N20261104-0004, N20261105-0002, N20261111-0003, N20261111-0004, N20261111-0005, N20261111-0007, N20261012-6272, N20261118-0003, N20261119-0001, N20261120-0001, N20261123-0001, N20261124-0002, N20261130-0002, N20261130-0001, N20261203-0001, N20261204-0001, N20261209-0002, N20261210-0001"
    },
    {
     "id": -1,
@@ -2388,6 +2388,51 @@
      "validFrom": "2026-12-09T11:37:00.000+0100"
     },
     "title": "71: Demonstration"
+   },
+   {
+    "alertCause": "unknown",
+    "alertCauseId": 0,
+    "description": "<p><span><strong><u>Haltestellenverlegung der Linie 47A in Richtung Unter-St.-Veit</u></strong></span></p><p><span style=\"color: rgba(0, 0, 0, 0.87);\"><br></span></p><p><span><strong><u>Haltestelle:</u></strong>&nbsp;Klinik Penzing</span></p><p><span><strong><u>Von:</u></strong>&nbsp;Sanatoriumstraße ggü. 2</span></p><p><span><strong><u>Nach:</u></strong>&nbsp;etwa 50 Meter in Richtung Raimannstraße</span></p><p><span><strong><u>Dauer:</u></strong>&nbsp;14. Dezember 2026, etwa 07:00 Uhr, etwa 5 Tage</span></p><p><span><strong><u>Grund:</u></strong>&nbsp;Straßenbau</span></p>",
+    "id": "N20261210-0001",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p><span><strong><u>Haltestellenverlegung der Linie 47A in Richtung Unter-St.-Veit</u></strong></span></p><p><span style=\"color: rgba(0, 0, 0, 0.87);\"><br></span></p><p><span><strong><u>Haltestelle:</u></strong>&nbsp;Klinik Penzing</span></p><p><span><strong><u>Von:</u></strong>&nbsp;Sanatoriumstraße ggü. 2</span></p><p><span><strong><u>Nach:</u></strong>&nbsp;etwa 50 Meter in Richtung Raimannstraße</span></p><p><span><strong><u>Dauer:</u></strong>&nbsp;14. Dezember 2026, etwa 07:00 Uhr, etwa 5 Tage</span></p><p><span><strong><u>Grund:</u></strong>&nbsp;Straßenbau</span></p>",
+       "descriptionPlain": "Haltestellenverlegung der Linie 47A in Richtung Unter-St.-Veit Haltestelle: Klinik Penzing Von: Sanatoriumstraße ggü. 2 Nach: etwa 50 Meter in Richtung Raimannstraße Dauer: 14. Dezember 2026, etwa 07:00 Uhr, etwa 5 Tage Grund: Straßenbau",
+       "title": "47A: Klinik Penzing"
+      }
+     }
+    ],
+    "location": {
+     "properties": {
+      "attributes": {},
+      "coordName": "WGS84",
+      "type": "news"
+     },
+     "type": "Feature"
+    },
+    "name": "N20261210-0001",
+    "reasonId": 223,
+    "reasonName": "Haltestellenverlegung",
+    "refPoiCategoryId": 13296,
+    "relatedLines": [
+     "47A"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 447,
+      "lineName": "47A",
+      "vehicleType": "ptBusCity"
+     }
+    ],
+    "relatedStops": [
+     2262
+    ],
+    "time": {
+     "start": "2026-12-10T16:08:00.000+0100",
+     "validFrom": "2026-12-14T07:00:00.000+0100"
+    },
+    "title": "47A: Klinik Penzing"
    },
    {
     "alertCause": "undefined alert cause",
