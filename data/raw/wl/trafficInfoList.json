@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20260925-0011, I20260909-0007"
+    "trafficInfoNameList": "I20261210-0009, I20261210-0008-F01, I20261210-0008-F02, I20260925-0011, I20260909-0007"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R2966-410, R293-474, R2372-125, R2373-125, R2373-127, R2373-126, R2379-626, R2380-626, R2345-127, R2370-125, R2371-125, R2343-626, R2359-125, R3886-480, R2378-626, R2343-125, R2558-125, R1974-466, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R293-474, R2966-410, R2359-125, R2343-626, R2371-125, R2372-125, R2373-125, R3886-480, R2373-126, R2379-626, R2380-626, R2345-127, R2343-125, R2378-626, R2373-127, R2370-125, R2558-125, R1974-466, R404-106, R405-106, R406-106, R418-111, R420-111, R421-111, R422-111, R3434-111, R423-111, R693-413, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -132,6 +132,143 @@
      "start": "2026-09-25T08:55:00.000+0200"
     },
     "title": "26E: Gleisbauarbeiten"
+   },
+   {
+    "alertCause": "emergency medical services",
+    "alertCauseId": 14,
+    "attributes": {
+     "relatedLineTypes": {
+      "6": "ptTram"
+     }
+    },
+    "description": "Linie 6: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 6: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 6: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 6: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "6: Rettungseinsatz"
+      }
+     }
+    ],
+    "location": "Gellertplatz",
+    "name": "I20261210-0008-F01",
+    "owner": "WL",
+    "parentName": "I20261210-0008",
+    "priority": "1",
+    "reasonId": 9,
+    "reasonName": "Rettungseinsatz",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "6"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 106,
+      "lineName": "6",
+      "vehicleType": "ptTram"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-10T10:23:00.000+0100",
+     "lastUpdate": "2026-12-10T10:23:00.000+0100",
+     "resume": "2026-12-10T10:23:00.000+0100",
+     "start": "2026-12-10T10:01:00.000+0100"
+    },
+    "title": "6: Rettungseinsatz"
+   },
+   {
+    "alertCause": "emergency medical services",
+    "alertCauseId": 14,
+    "attributes": {
+     "relatedLineTypes": {
+      "11": "ptTram"
+     }
+    },
+    "description": "Linie 11: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 11: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 11: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 11: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "11: Rettungseinsatz"
+      }
+     }
+    ],
+    "location": "Gellertplatz",
+    "name": "I20261210-0008-F02",
+    "owner": "WL",
+    "parentName": "I20261210-0008",
+    "priority": "1",
+    "reasonId": 9,
+    "reasonName": "Rettungseinsatz",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "11"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 111,
+      "lineName": "11",
+      "vehicleType": "ptTram"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-10T10:23:00.000+0100",
+     "lastUpdate": "2026-12-10T10:23:00.000+0100",
+     "resume": "2026-12-10T10:23:00.000+0100",
+     "start": "2026-12-10T10:01:00.000+0100"
+    },
+    "title": "11: Rettungseinsatz"
+   },
+   {
+    "alertCause": "demonstration",
+    "alertCauseId": 122,
+    "attributes": {
+     "relatedLineTypes": {
+      "13A": "ptBusCity"
+     }
+    },
+    "description": "Linie 13A: Umleitung in Richtung Alser Straße, Skodagasse zwischen Karl-Popper-Straße und Johann-Strauß-Gasse über Wiedner Gürtel und Wiedner Hauptstraße. Voraussichtliche Dauer: 15:00 Uhr. Grund: Demonstration im Bereich Schönburgstraße.",
+    "descriptionHTML": "<p>Linie 13A:<br>Umleitung in Richtung Alser Straße, Skodagasse <br>zwischen Karl-Popper-Straße und Johann-Strauß-Gasse<br>über Wiedner Gürtel und Wiedner Hauptstraße.</p><p>Voraussichtliche Dauer: 15:00 Uhr.</p><p>Grund: Demonstration im Bereich Schönburgstraße.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 13A:<br>Umleitung in Richtung Alser Straße, Skodagasse <br>zwischen Karl-Popper-Straße und Johann-Strauß-Gasse<br>über Wiedner Gürtel und Wiedner Hauptstraße.</p><p>Voraussichtliche Dauer: 15:00 Uhr.</p><p>Grund: Demonstration im Bereich Schönburgstraße.</p>",
+       "descriptionPlain": "Linie 13A: Umleitung in Richtung Alser Straße, Skodagasse zwischen Karl-Popper-Straße und Johann-Strauß-Gasse über Wiedner Gürtel und Wiedner Hauptstraße. Voraussichtliche Dauer: 15:00 Uhr. Grund: Demonstration im Bereich Schönburgstraße.",
+       "title": "13A: Demonstration"
+      }
+     }
+    ],
+    "location": "Schönburgstraße",
+    "name": "I20261210-0009",
+    "owner": "WL",
+    "parentName": "I20261210-0009",
+    "priority": "1",
+    "reasonId": 22,
+    "reasonName": "Demonstration",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "13A"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 413,
+      "lineName": "13A",
+      "vehicleType": "ptBusCity"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-10T10:23:00.000+0100",
+     "lastUpdate": "2026-12-10T10:23:00.000+0100",
+     "start": "2026-12-10T10:21:00.000+0100"
+    },
+    "title": "13A: Demonstration"
    },
    {
     "alertCause": "undefined alert cause",
@@ -527,6 +664,29 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
+    "description": "Rettungseinsatz\nBetrieb ab Quellenplatz",
+    "name": "R3434-111",
+    "owner": "WL",
+    "parentName": "R3434-111",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "11"
+    ],
+    "relatedStops": [
+     3434
+    ],
+    "time": {
+     "end": "2026-12-10T11:08:00.000+0100",
+     "start": "2026-12-10T10:08:51.000+0100"
+    },
+    "title": "Rettungseinsatz\nBetrieb ab Quellenplatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
     "description": "Bauarbeiten\nBetrieb ab Vivariumstraße 2",
     "name": "R3886-480",
     "owner": "WL",
@@ -546,6 +706,213 @@
      "start": "2026-12-10T00:00:03.000+0100"
     },
     "title": "Bauarbeiten\nBetrieb ab Vivariumstraße 2"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
+    "name": "R404-106",
+    "owner": "WL",
+    "parentName": "R404-106",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "6"
+    ],
+    "relatedStops": [
+     404
+    ],
+    "time": {
+     "end": "2026-12-10T11:06:00.000+0100",
+     "start": "2026-12-10T10:07:19.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
+    "name": "R405-106",
+    "owner": "WL",
+    "parentName": "R405-106",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "6"
+    ],
+    "relatedStops": [
+     405
+    ],
+    "time": {
+     "end": "2026-12-10T11:06:00.000+0100",
+     "start": "2026-12-10T10:07:19.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
+    "name": "R406-106",
+    "owner": "WL",
+    "parentName": "R406-106",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "6"
+    ],
+    "relatedStops": [
+     406
+    ],
+    "time": {
+     "end": "2026-12-10T11:06:00.000+0100",
+     "start": "2026-12-10T10:07:19.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Rettungseinsatz\nBetrieb ab Quellenplatz",
+    "name": "R418-111",
+    "owner": "WL",
+    "parentName": "R418-111",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "11"
+    ],
+    "relatedStops": [
+     418
+    ],
+    "time": {
+     "end": "2026-12-10T11:08:00.000+0100",
+     "start": "2026-12-10T10:08:49.000+0100"
+    },
+    "title": "Rettungseinsatz\nBetrieb ab Quellenplatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Rettungseinsatz\nBetrieb ab Quellenplatz",
+    "name": "R420-111",
+    "owner": "WL",
+    "parentName": "R420-111",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "11"
+    ],
+    "relatedStops": [
+     420
+    ],
+    "time": {
+     "end": "2026-12-10T11:08:00.000+0100",
+     "start": "2026-12-10T10:08:49.000+0100"
+    },
+    "title": "Rettungseinsatz\nBetrieb ab Quellenplatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Rettungseinsatz\nBetrieb ab Quellenplatz",
+    "name": "R421-111",
+    "owner": "WL",
+    "parentName": "R421-111",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "11"
+    ],
+    "relatedStops": [
+     421
+    ],
+    "time": {
+     "end": "2026-12-10T11:08:00.000+0100",
+     "start": "2026-12-10T10:08:49.000+0100"
+    },
+    "title": "Rettungseinsatz\nBetrieb ab Quellenplatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Rettungseinsatz\nBetrieb ab Quellenplatz",
+    "name": "R422-111",
+    "owner": "WL",
+    "parentName": "R422-111",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "11"
+    ],
+    "relatedStops": [
+     422
+    ],
+    "time": {
+     "end": "2026-12-10T11:08:00.000+0100",
+     "start": "2026-12-10T10:08:49.000+0100"
+    },
+    "title": "Rettungseinsatz\nBetrieb ab Quellenplatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Rettungseinsatz\nZüge halten bei Linie O",
+    "name": "R423-111",
+    "owner": "WL",
+    "parentName": "R423-111",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "11"
+    ],
+    "relatedStops": [
+     423
+    ],
+    "time": {
+     "end": "2026-12-10T11:08:00.000+0100",
+     "start": "2026-12-10T10:09:19.000+0100"
+    },
+    "title": "Rettungseinsatz\nZüge halten bei Linie O"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Demonstration\nBetrieb ab Johann Strauß Gasse",
+    "name": "R693-413",
+    "owner": "WL",
+    "parentName": "R693-413",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "13A"
+    ],
+    "relatedStops": [
+     693
+    ],
+    "time": {
+     "end": "2026-12-10T15:30:00.000+0100",
+     "start": "2026-12-10T10:29:20.000+0100"
+    },
+    "title": "Demonstration\nBetrieb ab Johann Strauß Gasse"
    },
    {
     "alertCause": "undefined alert cause",
