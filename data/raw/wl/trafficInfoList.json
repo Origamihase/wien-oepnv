@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261210-0009, I20261210-0014-F01, I20261210-0012-F01, I20261210-0017, I20260925-0011, I20261210-0013-F01, I20261210-0013-F02, I20260909-0007, I20261210-0015-F01, I20261210-0015-F02, I20261210-0011"
+    "trafficInfoNameList": "I20261210-0009, I20261210-0014-F01, I20261210-0019, I20260925-0011, I20261210-0013-F01, I20261210-0013-F02, I20260909-0007, I20261210-0015-F01, I20261210-0015-F02, I20261210-0017, I20261210-0018, I20261210-0011"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R2966-410, R293-474, R2372-125, R2373-125, R2373-127, R2373-126, R2379-626, R2380-626, R2345-127, R2370-125, R2359-125, R2343-626, R2343-125, R2378-626, R3886-480, R2371-125, R2558-125, R1974-466, R693-413, R458-112, R272-112, R211-112, R356-112, R354-112, R355-112, R357-112, R379-112, R380-112, R381-112, R382-112, R383-112, R2164-131, R2165-131, R404-0, R670-412, R771-412, R1473-412, R1474-412, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R293-474, R2966-410, R2373-125, R2373-127, R2373-126, R2379-626, R2380-626, R2345-127, R2371-125, R2372-125, R3886-480, R2378-626, R2343-125, R2343-626, R2359-125, R2370-125, R2558-125, R1974-466, R693-413, R404-0, R670-412, R771-412, R1473-412, R1474-412, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -214,61 +214,15 @@
       "vehicleType": "ptBusCity"
      }
     ],
-    "status": "active",
+    "status": "resolved",
     "time": {
      "created": "2026-12-10T11:11:00.000+0100",
      "end": "2026-12-10T12:59:00.000+0100",
-     "lastUpdate": "2026-12-10T12:21:00.000+0100",
+     "lastUpdate": "2026-12-10T12:59:00.000+0100",
      "resume": "2026-12-10T11:10:00.000+0100",
      "start": "2026-12-10T11:10:00.000+0100"
     },
     "title": "31A: Verkehrsunfall"
-   },
-   {
-    "alertCause": "vehicle on the line",
-    "alertCauseId": 71,
-    "attributes": {
-     "relatedLineTypes": {
-      "9": "ptTram"
-     }
-    },
-    "description": "Linie 9: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 9: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 9: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 9: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "9: Falschparker"
-      }
-     }
-    ],
-    "location": "Hormayrgasse 16",
-    "name": "I20261210-0012-F01",
-    "owner": "WL",
-    "parentName": "I20261210-0012",
-    "priority": "1",
-    "reasonId": 25,
-    "reasonName": "Falschparker",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "9"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 109,
-      "lineName": "9",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-10T11:26:00.000+0100",
-     "end": "2026-12-10T12:40:00.000+0100",
-     "lastUpdate": "2026-12-10T12:20:00.000+0100",
-     "start": "2026-12-10T11:11:00.000+0100"
-    },
-    "title": "9: Falschparker"
    },
    {
     "alertCause": "emergency medical services",
@@ -518,13 +472,13 @@
       "12A": "ptBusCity"
      }
     },
-    "description": "Linie 12A: Fahrtbehinderung in Richtung Eichenstraße. Voraussichtliche Dauer: 13:00 Uhr. Grund: Rettungseinsatz im Bereich Schanzstraße.",
-    "descriptionHTML": "<p>Linie 12A:<br>Fahrtbehinderung in Richtung Eichenstraße.</p><p>Voraussichtliche Dauer: 13:00 Uhr.</p><p>Grund: Rettungseinsatz im Bereich Schanzstraße.</p>",
+    "description": "Die Linie 12A wird in Richtung Eichenstraße zwischen Auf der Schmelz und Grenzgasse über Johnstraße - Felberstraße umgeleitet. Voraussichtliche Dauer: 13:30 Uhr. Grund: Rettungseinsatz im Bereich Schanzstraße.",
+    "descriptionHTML": "<p>Die Linie 12A wird in Richtung Eichenstraße zwischen Auf der Schmelz und Grenzgasse über Johnstraße - Felberstraße umgeleitet.</p><p>Voraussichtliche Dauer: 13:30 Uhr.</p><p>Grund: Rettungseinsatz im Bereich Schanzstraße.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p>Linie 12A:<br>Fahrtbehinderung in Richtung Eichenstraße.</p><p>Voraussichtliche Dauer: 13:00 Uhr.</p><p>Grund: Rettungseinsatz im Bereich Schanzstraße.</p>",
-       "descriptionPlain": "Linie 12A: Fahrtbehinderung in Richtung Eichenstraße. Voraussichtliche Dauer: 13:00 Uhr. Grund: Rettungseinsatz im Bereich Schanzstraße.",
+       "descriptionHtml": "<p>Die Linie 12A wird in Richtung Eichenstraße zwischen Auf der Schmelz und Grenzgasse über Johnstraße - Felberstraße umgeleitet.</p><p>Voraussichtliche Dauer: 13:30 Uhr.</p><p>Grund: Rettungseinsatz im Bereich Schanzstraße.</p>",
+       "descriptionPlain": "Die Linie 12A wird in Richtung Eichenstraße zwischen Auf der Schmelz und Grenzgasse über Johnstraße - Felberstraße umgeleitet. Voraussichtliche Dauer: 13:30 Uhr. Grund: Rettungseinsatz im Bereich Schanzstraße.",
        "title": "12A: Rettungseinsatz"
       }
      }
@@ -550,15 +504,108 @@
     "status": "active",
     "time": {
      "created": "2026-12-10T12:28:00.000+0100",
-     "lastUpdate": "2026-12-10T12:28:00.000+0100",
+     "lastUpdate": "2026-12-10T12:36:00.000+0100",
      "start": "2026-12-10T12:27:00.000+0100"
     },
     "title": "12A: Rettungseinsatz"
    },
    {
+    "alertCause": "accident",
+    "alertCauseId": 77,
+    "attributes": {
+     "relatedLineTypes": {
+      "11A": "ptBusCity"
+     }
+    },
+    "description": "Die Linie 11A fährt derzeit nicht zwischen Friedrich-Engels-Platz und Allerheiligengasse. Voraussichtliche Dauer: 13:30 Uhr. Grund: Verkehrsunfall im Bereich Engerthstraße # Stromstraße.",
+    "descriptionHTML": "<p>Die Linie 11A fährt derzeit nicht zwischen Friedrich-Engels-Platz und Allerheiligengasse.</p><p>Voraussichtliche Dauer: 13:30 Uhr.</p><p>Grund: Verkehrsunfall im Bereich Engerthstraße # Stromstraße.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Die Linie 11A fährt derzeit nicht zwischen Friedrich-Engels-Platz und Allerheiligengasse.</p><p>Voraussichtliche Dauer: 13:30 Uhr.</p><p>Grund: Verkehrsunfall im Bereich Engerthstraße # Stromstraße.</p>",
+       "descriptionPlain": "Die Linie 11A fährt derzeit nicht zwischen Friedrich-Engels-Platz und Allerheiligengasse. Voraussichtliche Dauer: 13:30 Uhr. Grund: Verkehrsunfall im Bereich Engerthstraße # Stromstraße.",
+       "title": "11A: Verkehrsunfall"
+      }
+     }
+    ],
+    "location": "Engerthstraße / Stromstraße",
+    "name": "I20261210-0018",
+    "owner": "WL",
+    "parentName": "I20261210-0018",
+    "priority": "1",
+    "reasonId": 12,
+    "reasonName": "Verkehrsunfall",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "11A"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 411,
+      "lineName": "11A",
+      "vehicleType": "ptBusCity"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-10T12:49:00.000+0100",
+     "lastUpdate": "2026-12-10T12:49:00.000+0100",
+     "start": "2026-12-10T12:42:00.000+0100"
+    },
+    "title": "11A: Verkehrsunfall"
+   },
+   {
+    "alertCause": "emergency medical services",
+    "alertCauseId": 14,
+    "attributes": {
+     "relatedLineTypes": {
+      "U3": "ptMetro"
+     }
+    },
+    "description": "Linie U3: Unregelmäßige Intervalle in beiden Richtungen. Grund: Rettungseinsatz.",
+    "descriptionHTML": "<p><strong>Linie U3:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Rettungseinsatz.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p><strong>Linie U3:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Rettungseinsatz.</p>",
+       "descriptionPlain": "Linie U3: Unregelmäßige Intervalle in beiden Richtungen. Grund: Rettungseinsatz.",
+       "title": "U3: Rettungseinsatz"
+      }
+     }
+    ],
+    "name": "I20261210-0019",
+    "owner": "WL",
+    "parentName": "I20261210-0019",
+    "priority": "1",
+    "reasonId": 9,
+    "reasonName": "Rettungseinsatz",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "U3"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 303,
+      "lineName": "U3",
+      "vehicleType": "ptMetro"
+     }
+    ],
+    "relatedStops": [
+     4917
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-10T12:51:00.000+0100",
+     "lastUpdate": "2026-12-10T12:51:00.000+0100",
+     "resume": "2026-12-10T12:50:00.000+0100",
+     "start": "2026-12-10T12:50:00.000+0100"
+    },
+    "title": "U3: Rettungseinsatz"
+   },
+   {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
+    "description": "Rettungseinsatz\nBetrieb ab Grenzgasse",
     "name": "R1473-412",
     "owner": "WL",
     "parentName": "R1473-412",
@@ -573,15 +620,15 @@
      1473
     ],
     "time": {
-     "end": "2026-12-10T13:28:00.000+0100",
+     "end": "2026-12-10T13:45:00.000+0100",
      "start": "2026-12-10T12:29:03.000+0100"
     },
-    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+    "title": "Rettungseinsatz\nBetrieb ab Grenzgasse"
    },
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
+    "description": "Rettungseinsatz\nBetrieb ab Grenzgasse",
     "name": "R1474-412",
     "owner": "WL",
     "parentName": "R1474-412",
@@ -596,10 +643,10 @@
      1474
     ],
     "time": {
-     "end": "2026-12-10T13:28:00.000+0100",
+     "end": "2026-12-10T13:45:00.000+0100",
      "start": "2026-12-10T12:29:03.000+0100"
     },
-    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+    "title": "Rettungseinsatz\nBetrieb ab Grenzgasse"
    },
    {
     "alertCause": "undefined alert cause",
@@ -623,75 +670,6 @@
      "start": "2026-12-10T04:40:17.000+0100"
     },
     "title": "Bauarbeiten\nBusse halten Salvatorianerplatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
-    "name": "R211-112",
-    "owner": "WL",
-    "parentName": "R211-112",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "12"
-    ],
-    "relatedStops": [
-     211
-    ],
-    "time": {
-     "end": "2026-12-10T12:32:00.000+0100",
-     "start": "2026-12-10T11:33:26.000+0100"
-    },
-    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Rettungseinsatz\nBetrieb ab Jägerstraße U",
-    "name": "R2164-131",
-    "owner": "WL",
-    "parentName": "R2164-131",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "31"
-    ],
-    "relatedStops": [
-     2164
-    ],
-    "time": {
-     "end": "2026-12-10T12:49:00.000+0100",
-     "start": "2026-12-10T11:49:58.000+0100"
-    },
-    "title": "Rettungseinsatz\nBetrieb ab Jägerstraße U"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Rettungseinsatz\nBetrieb ab Jägerstraße U",
-    "name": "R2165-131",
-    "owner": "WL",
-    "parentName": "R2165-131",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "31"
-    ],
-    "relatedStops": [
-     2165
-    ],
-    "time": {
-     "end": "2026-12-10T12:49:00.000+0100",
-     "start": "2026-12-10T11:49:58.000+0100"
-    },
-    "title": "Rettungseinsatz\nBetrieb ab Jägerstraße U"
    },
    {
     "alertCause": "undefined alert cause",
@@ -1018,29 +996,6 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
-    "name": "R272-112",
-    "owner": "WL",
-    "parentName": "R272-112",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "12"
-    ],
-    "relatedStops": [
-     272
-    ],
-    "time": {
-     "end": "2026-12-10T12:32:00.000+0100",
-     "start": "2026-12-10T11:21:27.000+0100"
-    },
-    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
     "description": "Bauarbeiten\nEinstieg Leberstraße vor S-Bahn-Gebäude",
     "name": "R293-474",
     "owner": "WL",
@@ -1087,213 +1042,6 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
-    "name": "R354-112",
-    "owner": "WL",
-    "parentName": "R354-112",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "12"
-    ],
-    "relatedStops": [
-     354
-    ],
-    "time": {
-     "end": "2026-12-10T12:32:00.000+0100",
-     "start": "2026-12-10T11:33:28.000+0100"
-    },
-    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
-    "name": "R355-112",
-    "owner": "WL",
-    "parentName": "R355-112",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "12"
-    ],
-    "relatedStops": [
-     355
-    ],
-    "time": {
-     "end": "2026-12-10T12:32:00.000+0100",
-     "start": "2026-12-10T11:33:28.000+0100"
-    },
-    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
-    "name": "R356-112",
-    "owner": "WL",
-    "parentName": "R356-112",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "12"
-    ],
-    "relatedStops": [
-     356
-    ],
-    "time": {
-     "end": "2026-12-10T12:32:00.000+0100",
-     "start": "2026-12-10T11:33:28.000+0100"
-    },
-    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
-    "name": "R357-112",
-    "owner": "WL",
-    "parentName": "R357-112",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "12"
-    ],
-    "relatedStops": [
-     357
-    ],
-    "time": {
-     "end": "2026-12-10T12:32:00.000+0100",
-     "start": "2026-12-10T11:33:28.000+0100"
-    },
-    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Rettungseinsatz\nBetrieb ab Franz Josefs Bahnhof S",
-    "name": "R379-112",
-    "owner": "WL",
-    "parentName": "R379-112",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "12"
-    ],
-    "relatedStops": [
-     379
-    ],
-    "time": {
-     "end": "2026-12-10T12:33:00.000+0100",
-     "start": "2026-12-10T11:33:57.000+0100"
-    },
-    "title": "Rettungseinsatz\nBetrieb ab Franz Josefs Bahnhof S"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Rettungseinsatz\nBetrieb ab Franz Josefs Bahnhof S",
-    "name": "R380-112",
-    "owner": "WL",
-    "parentName": "R380-112",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "12"
-    ],
-    "relatedStops": [
-     380
-    ],
-    "time": {
-     "end": "2026-12-10T12:33:00.000+0100",
-     "start": "2026-12-10T11:33:57.000+0100"
-    },
-    "title": "Rettungseinsatz\nBetrieb ab Franz Josefs Bahnhof S"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Rettungseinsatz\nBetrieb ab Franz Josefs Bahnhof S",
-    "name": "R381-112",
-    "owner": "WL",
-    "parentName": "R381-112",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "12"
-    ],
-    "relatedStops": [
-     381
-    ],
-    "time": {
-     "end": "2026-12-10T12:33:00.000+0100",
-     "start": "2026-12-10T11:33:57.000+0100"
-    },
-    "title": "Rettungseinsatz\nBetrieb ab Franz Josefs Bahnhof S"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Rettungseinsatz\nBetrieb ab Franz Josefs Bahnhof S",
-    "name": "R382-112",
-    "owner": "WL",
-    "parentName": "R382-112",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "12"
-    ],
-    "relatedStops": [
-     382
-    ],
-    "time": {
-     "end": "2026-12-10T12:33:00.000+0100",
-     "start": "2026-12-10T11:33:57.000+0100"
-    },
-    "title": "Rettungseinsatz\nBetrieb ab Franz Josefs Bahnhof S"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Rettungseinsatz\nBetrieb ab Franz Josefs Bahnhof S",
-    "name": "R383-112",
-    "owner": "WL",
-    "parentName": "R383-112",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "12"
-    ],
-    "relatedStops": [
-     383
-    ],
-    "time": {
-     "end": "2026-12-10T12:33:00.000+0100",
-     "start": "2026-12-10T11:33:57.000+0100"
-    },
-    "title": "Rettungseinsatz\nBetrieb ab Franz Josefs Bahnhof S"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
     "description": "Bauarbeiten\nBetrieb ab Vivariumstraße 2",
     "name": "R3886-480",
     "owner": "WL",
@@ -1333,29 +1081,6 @@
      "start": "2026-12-10T12:07:31.000+0100"
     },
     "title": "Rettungseinsatz\nZüge halten in der Favoritenstraße\n\n"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Rettungseinsatz\nBetrieb ab Franz Josefs Bahnhof S",
-    "name": "R458-112",
-    "owner": "WL",
-    "parentName": "R458-112",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "12"
-    ],
-    "relatedStops": [
-     458
-    ],
-    "time": {
-     "end": "2026-12-10T12:33:00.000+0100",
-     "start": "2026-12-10T11:21:26.000+0100"
-    },
-    "title": "Rettungseinsatz\nBetrieb ab Franz Josefs Bahnhof S"
    },
    {
     "alertCause": "undefined alert cause",
