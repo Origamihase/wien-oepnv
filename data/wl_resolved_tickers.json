@@ -3,57 +3,9 @@
  "description": "Display-board tickers (stoerungkurz) of Wiener-Linien incidents WL marked resolved. src/providers/wl_resolved.py drops them while WL still sends them; key = name|start|title. owners: name|start of each ticker -> the incident its start dates, the ticker's title then and, for a ticker rewritten for a newer incident, that incident's begin (rewritten_starts).",
  "tickers": [],
  "owners": {
-  "R1748-162|2026-12-10T14:50:46.000+0100": {
-   "incident": "I20261210-0024",
-   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
-  },
-  "R1748-399|2026-12-10T14:51:46.000+0100": {
-   "incident": "I20261210-0024",
-   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
-  },
-  "R1749-162|2026-12-10T14:50:46.000+0100": {
-   "incident": "I20261210-0024",
-   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
-  },
-  "R1749-399|2026-12-10T14:51:46.000+0100": {
-   "incident": "I20261210-0024",
-   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
-  },
-  "R1751-399|2026-12-10T14:51:46.000+0100": {
-   "incident": "I20261210-0024",
-   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
-  },
-  "R1752-399|2026-12-10T14:51:46.000+0100": {
-   "incident": "I20261210-0024",
-   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
-  },
-  "R1753-399|2026-12-10T14:51:46.000+0100": {
-   "incident": "I20261210-0024",
-   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
-  },
   "R2966-410|2026-12-10T00:00:01.000+0100": {
    "incident": "I20261209-0045",
    "title": "Straßenschaden\nBetrieb ab Türkenschanzplatz"
-  },
-  "R399-162|2026-12-10T14:50:46.000+0100": {
-   "incident": "I20261210-0024",
-   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
-  },
-  "R399-399|2026-12-10T14:51:46.000+0100": {
-   "incident": "I20261210-0024",
-   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
-  },
-  "R400-162|2026-12-10T14:50:46.000+0100": {
-   "incident": "I20261210-0024",
-   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
-  },
-  "R400-399|2026-12-10T14:51:46.000+0100": {
-   "incident": "I20261210-0024",
-   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
-  },
-  "R831-399|2026-12-10T14:51:46.000+0100": {
-   "incident": "I20261210-0024",
-   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
   }
  }
 }
