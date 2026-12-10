@@ -6,7 +6,7 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261210-0009, I20261210-0014-F01, I20261210-0019, I20261210-0018-F01, I20261210-0023, I20261210-0018-F02, I20260925-0011, I20260909-0007, I20261210-0020, I20261210-0022, I20261210-0017-F01"
+    "trafficInfoNameList": "I20261210-0009, I20261210-0019, I20261210-0018-F01, I20260925-0011, I20260909-0007, I20261210-0020, I20261210-0022"
    },
    {
     "id": 3,
@@ -179,100 +179,6 @@
     "title": "13A: Demonstration"
    },
    {
-    "alertCause": "defective vehicle",
-    "alertCauseId": 53,
-    "attributes": {
-     "relatedLineTypes": {
-      "U2": "ptMetro"
-     }
-    },
-    "description": "Linie U2: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie U2: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie U2: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie U2: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "U2: Schadhaftes Fahrzeug"
-      }
-     }
-    ],
-    "name": "I20261210-0014-F01",
-    "owner": "WL",
-    "parentName": "I20261210-0014",
-    "priority": "1",
-    "reasonId": 20,
-    "reasonName": "Schadhaftes Fahrzeug",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "U2"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 302,
-      "lineName": "U2",
-      "vehicleType": "ptMetro"
-     }
-    ],
-    "relatedStops": [
-     4201
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-10T11:47:00.000+0100",
-     "lastUpdate": "2026-12-10T11:47:00.000+0100",
-     "resume": "2026-12-10T11:47:00.000+0100",
-     "start": "2026-12-10T11:42:00.000+0100"
-    },
-    "title": "U2: Schadhaftes Fahrzeug"
-   },
-   {
-    "alertCause": "emergency medical services",
-    "alertCauseId": 14,
-    "attributes": {
-     "relatedLineTypes": {
-      "12A": "ptBusCity"
-     }
-    },
-    "description": "Linie 12A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 12A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 12A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 12A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "12A: Rettungseinsatz"
-      }
-     }
-    ],
-    "location": "Schanzstraße",
-    "name": "I20261210-0017-F01",
-    "owner": "WL",
-    "parentName": "I20261210-0017",
-    "priority": "1",
-    "reasonId": 9,
-    "reasonName": "Rettungseinsatz",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "12A"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 412,
-      "lineName": "12A",
-      "vehicleType": "ptBusCity"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-10T13:07:00.000+0100",
-     "end": "2026-12-10T14:20:00.000+0100",
-     "lastUpdate": "2026-12-10T13:56:00.000+0100",
-     "start": "2026-12-10T12:27:00.000+0100"
-    },
-    "title": "12A: Rettungseinsatz"
-   },
-   {
     "alertCause": "accident",
     "alertCauseId": 77,
     "attributes": {
@@ -317,53 +223,6 @@
      "start": "2026-12-10T12:42:00.000+0100"
     },
     "title": "11A: Verkehrsunfall"
-   },
-   {
-    "alertCause": "accident",
-    "alertCauseId": 77,
-    "attributes": {
-     "relatedLineTypes": {
-      "5A": "ptBusCity"
-     }
-    },
-    "description": "Linie 5A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 5A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 5A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 5A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "5A: Verkehrsunfall"
-      }
-     }
-    ],
-    "location": "Engerthstraße / Stromstraße",
-    "name": "I20261210-0018-F02",
-    "owner": "WL",
-    "parentName": "I20261210-0018",
-    "priority": "1",
-    "reasonId": 12,
-    "reasonName": "Verkehrsunfall",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "5A"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 405,
-      "lineName": "5A",
-      "vehicleType": "ptBusCity"
-     }
-    ],
-    "status": "resolved",
-    "time": {
-     "created": "2026-12-10T13:13:00.000+0100",
-     "end": "2026-12-10T13:59:00.000+0100",
-     "lastUpdate": "2026-12-10T13:59:00.000+0100",
-     "resume": "2026-12-10T13:59:00.000+0100",
-     "start": "2026-12-10T12:42:00.000+0100"
-    },
-    "title": "5A: Verkehrsunfall"
    },
    {
     "alertCause": "emergency medical services",
@@ -502,58 +361,6 @@
      "start": "2026-12-10T13:38:00.000+0100"
     },
     "title": "5B: Verspätungen"
-   },
-   {
-    "alertCause": "emergency medical services",
-    "alertCauseId": 14,
-    "attributes": {
-     "relatedLineTypes": {
-      "30": "ptTram",
-      "31": "ptTram"
-     }
-    },
-    "description": "Linie 30: Unregelmäßige Intervalle in beiden Richtungen. Linie 31: Unregelmäßige Intervalle in beiden Richtungen. Grund: Rettungseinsatz.",
-    "descriptionHTML": "<p><strong>Linie 30:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br><br><strong>Linie 31:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Rettungseinsatz.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p><strong>Linie 30:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br><br><strong>Linie 31:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Rettungseinsatz.</p>",
-       "descriptionPlain": "Linie 30: Unregelmäßige Intervalle in beiden Richtungen. Linie 31: Unregelmäßige Intervalle in beiden Richtungen. Grund: Rettungseinsatz.",
-       "title": "30, 31: Rettungseinsatz"
-      }
-     }
-    ],
-    "name": "I20261210-0023",
-    "owner": "WL",
-    "parentName": "I20261210-0023",
-    "priority": "1",
-    "reasonId": 9,
-    "reasonName": "Rettungseinsatz",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "30",
-     "31"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 130,
-      "lineName": "30",
-      "vehicleType": "ptTram"
-     },
-     {
-      "lineId": 131,
-      "lineName": "31",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-10T13:42:00.000+0100",
-     "lastUpdate": "2026-12-10T13:42:00.000+0100",
-     "resume": "2026-12-10T13:40:00.000+0100",
-     "start": "2026-12-10T13:40:00.000+0100"
-    },
-    "title": "30, 31: Rettungseinsatz"
    },
    {
     "alertCause": "undefined alert cause",
