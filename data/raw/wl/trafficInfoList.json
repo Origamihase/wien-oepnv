@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261210-0009, I20261210-0008-F01, I20261210-0008-F02, I20260925-0011, I20260909-0007"
+    "trafficInfoNameList": "I20261210-0009, I20261210-0008-F01, I20261210-0008-F02, I20260925-0011, I20261210-0010-F01, I20260909-0007"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R293-474, R2966-410, R2359-125, R2343-626, R2371-125, R2372-125, R2373-125, R3886-480, R2373-126, R2379-626, R2380-626, R2345-127, R2343-125, R2378-626, R2373-127, R2370-125, R2558-125, R1974-466, R404-106, R405-106, R406-106, R418-111, R420-111, R421-111, R422-111, R3434-111, R423-111, R693-413, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R293-474, R2966-410, R2372-125, R2373-125, R2373-127, R2373-126, R2379-626, R2380-626, R2345-127, R2370-125, R2359-125, R2343-626, R2343-125, R2378-626, R3886-480, R2371-125, R2558-125, R1974-466, R406-106, R405-106, R404-106, R418-111, R420-111, R421-111, R422-111, R3434-111, R423-111, R693-413, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -269,6 +269,52 @@
      "start": "2026-12-10T10:21:00.000+0100"
     },
     "title": "13A: Demonstration"
+   },
+   {
+    "alertCause": "fire",
+    "alertCauseId": 5,
+    "attributes": {
+     "relatedLineTypes": {
+      "D": "ptTram"
+     }
+    },
+    "description": "Linie D: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie D: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie D: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie D: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "D: Feuerwehreinsatz"
+      }
+     }
+    ],
+    "location": "Prinz Eugen-Straße 2",
+    "name": "I20261210-0010-F01",
+    "owner": "WL",
+    "parentName": "I20261210-0010",
+    "priority": "1",
+    "reasonId": 11,
+    "reasonName": "Feuerwehreinsatz",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "D"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 136,
+      "lineName": "D",
+      "vehicleType": "ptTram"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-10T10:35:00.000+0100",
+     "lastUpdate": "2026-12-10T10:35:00.000+0100",
+     "resume": "2026-12-10T10:35:00.000+0100",
+     "start": "2026-12-10T10:33:00.000+0100"
+    },
+    "title": "D: Feuerwehreinsatz"
    },
    {
     "alertCause": "undefined alert cause",

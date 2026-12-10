@@ -1670,14 +1670,14 @@
    {
     "alertCause": "unknown",
     "alertCauseId": 0,
-    "description": "<p><strong><u>Haltestellenverlegung der Linie 65A in Richtung Wienerberg City (Inzersdorf)</u></strong></p><p><strong><u>Haltestelle:</u></strong> Triester Straße, Rossakgasse</p><p><strong><u>Von:</u></strong> Triester Straße 164</p><p><strong><u>Nach:</u></strong> Triester Straße 162</p><p><strong><u>Dauer:</u></strong> Ab 11. November 2026, 16:00 Uhr für etwa 2 Wochen</p><p><strong><u>Grund:</u></strong> Straßenbauarbeiten</p>",
+    "description": "<p><strong><u>Haltestellenverlegung der Linie 65A in Richtung Wienerberg City (Inzersdorf)</u></strong></p><p><strong><u>Haltestelle:</u></strong> Triester Straße, Rossakgasse</p><p><strong><u>Von:</u></strong> Triester Straße 164</p><p><strong><u>Nach:</u></strong> Triester Straße 162</p><p><strong><u>Dauer:</u></strong> Ab 11. November 2026, 16:00 Uhr bis 10. Dezember, 12:30 Uhr</p><p><strong><u>Grund:</u></strong> Straßenbauarbeiten</p>",
     "id": "N20261111-0001",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p><strong><u>Haltestellenverlegung der Linie 65A in Richtung Wienerberg City (Inzersdorf)</u></strong></p><p><strong><u>Haltestelle:</u></strong> Triester Straße, Rossakgasse</p><p><strong><u>Von:</u></strong> Triester Straße 164</p><p><strong><u>Nach:</u></strong> Triester Straße 162</p><p><strong><u>Dauer:</u></strong> Ab 11. November 2026, 16:00 Uhr für etwa 2 Wochen</p><p><strong><u>Grund:</u></strong> Straßenbauarbeiten</p>",
-       "descriptionPlain": "Haltestellenverlegung der Linie 65A in Richtung Wienerberg City (Inzersdorf) Haltestelle: Triester Straße, Rossakgasse Von: Triester Straße 164 Nach: Triester Straße 162 Dauer: Ab 11. November 2026, 16:00 Uhr für etwa 2 Wochen Grund: Straßenbauarbeiten",
-       "title": "65A: Triester Straße, Rossakgasse"
+       "descriptionHtml": "<p><strong><u>Haltestellenverlegung der Linie 65A in Richtung Wienerberg City (Inzersdorf)</u></strong></p><p><strong><u>Haltestelle:</u></strong> Triester Straße, Rossakgasse</p><p><strong><u>Von:</u></strong> Triester Straße 164</p><p><strong><u>Nach:</u></strong> Triester Straße 162</p><p><strong><u>Dauer:</u></strong> Ab 11. November 2026, 16:00 Uhr bis 10. Dezember, 12:30 Uhr</p><p><strong><u>Grund:</u></strong> Straßenbauarbeiten</p>",
+       "descriptionPlain": "Haltestellenverlegung der Linie 65A in Richtung Wienerberg City (Inzersdorf) Haltestelle: Triester Straße, Rossakgasse Von: Triester Straße 164 Nach: Triester Straße 162 Dauer: Ab 11. November 2026, 16:00 Uhr bis 10. Dezember, 12:30 Uhr Grund: Straßenbauarbeiten",
+       "title": "65A: Haltestellenverlegung"
       }
      }
     ],
@@ -1707,10 +1707,11 @@
      1920
     ],
     "time": {
+     "end": "2026-12-10T12:30:00.000+0100",
      "start": "2026-11-11T09:38:00.000+0100",
      "validFrom": "2026-11-11T09:38:00.000+0100"
     },
-    "title": "65A: Triester Straße, Rossakgasse"
+    "title": "65A: Haltestellenverlegung"
    },
    {
     "alertCause": "unknown",
