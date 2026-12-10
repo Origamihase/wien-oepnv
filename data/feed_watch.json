@@ -1,12 +1,12 @@
 {
  "version": 1,
  "description": "Feed-Wächter (scripts/feed_watch.py): the rules the last Update run broke, with the state the next run needs. A finding is a note; the feed is never changed. See docs/reference/feed_watch.md.",
- "updated": "2026-12-10T22:00:53.552992+00:00",
- "built": "2026-12-10T23:00:46+01:00",
+ "updated": "2026-12-10T22:30:35.811915+00:00",
+ "built": "2026-12-10T23:30:31+01:00",
  "findings": [],
  "rules": {},
  "previous_feed": {
-  "built": "2026-12-10T23:00:46+01:00",
+  "built": "2026-12-10T23:30:31+01:00",
   "items": [
    {
     "title": "9: Feuerwehreinsatz",
@@ -52,26 +52,6 @@
  },
  "seit_zu_frueh": [],
  "samples": [
-  {
-   "t": "2026-12-03T22:01:22.100382+00:00",
-   "raw": {
-    "wl-stoerungen": 38,
-    "wl-hinweise": 61,
-    "oebb": 115,
-    "baustellen-linien": 42,
-    "baustellen-punkte": 10
-   },
-   "discarded": {
-    "wl": 13,
-    "oebb": 102,
-    "baustellen": 48
-   },
-   "cache": {
-    "baustellen": 2,
-    "oebb": 7,
-    "wl": 71
-   }
-  },
   {
    "t": "2026-12-03T22:30:57.391150+00:00",
    "raw": {
@@ -6831,17 +6811,37 @@
     "oebb": 9,
     "wl": 60
    }
+  },
+  {
+   "t": "2026-12-10T22:30:35.811915+00:00",
+   "raw": {
+    "wl-stoerungen": 27,
+    "wl-hinweise": 53,
+    "oebb": 118,
+    "baustellen-linien": 39,
+    "baustellen-punkte": 10
+   },
+   "discarded": {
+    "wl": 10,
+    "oebb": 98,
+    "baustellen": 45
+   },
+   "cache": {
+    "baustellen": 2,
+    "oebb": 9,
+    "wl": 60
+   }
   }
  ],
  "fetch": {
   "wl": {
-   "last_ok": "2026-12-10T22:00:53.552992+00:00"
+   "last_ok": "2026-12-10T22:30:35.811915+00:00"
   },
   "oebb": {
-   "last_ok": "2026-12-10T22:00:53.552992+00:00"
+   "last_ok": "2026-12-10T22:30:35.811915+00:00"
   },
   "baustellen": {
-   "last_ok": "2026-12-10T22:00:53.552992+00:00"
+   "last_ok": "2026-12-10T22:30:35.811915+00:00"
   }
  }
 }
