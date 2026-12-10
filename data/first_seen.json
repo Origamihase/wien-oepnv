@@ -2292,13 +2292,24 @@
     }
   },
   "0ccd96dc4e0e3090404b9600f3b932ad41c9caa07f11c214d06ca658c3f86047": {
-    "first_seen": "2026-08-16T01:00:59.660598+00:00",
+    "earliest_published": "2026-12-10T00:27:00+00:00",
+    "first_seen": "2026-12-10T00:27:00+00:00",
+    "last_seen": "2026-12-10T00:30:54.096754+00:00",
+    "members": [
+      "0ccd96dc4e0e3090404b9600f3b932ad41c9caa07f11c214d06ca658c3f86047",
+      "wl:I20261210-0002"
+    ],
+    "members_seen": "2026-12-10T00:30:54.096754+00:00",
     "translations": {
       "en": {
         "summary": "irregular intervals in both directions. Reason: defective vehicle.",
         "title": "N20: delays"
       },
-      "epoch": 3
+      "en_src": {
+        "summary": "76287fe6ee55c803",
+        "title": "85b2f3a3f7aa0493"
+      },
+      "epoch": 36
     }
   },
   "0ce9f2781db436f91e8ffa1364347a2d50f723aec31a83a4eae467cb0206e937": {
@@ -2702,11 +2713,11 @@
   "0f48935e95b229ada01317d43dcef5fe0ca4a5664a8658d1c728212fe235fb80": {
     "announced_start": "2026-11-15T23:00:00+00:00",
     "first_seen": "2026-11-11T09:22:00+00:00",
-    "last_seen": "2026-12-10T00:00:41.549065+00:00",
+    "last_seen": "2026-12-10T00:30:54.096754+00:00",
     "members": [
       "0f48935e95b229ada01317d43dcef5fe0ca4a5664a8658d1c728212fe235fb80"
     ],
-    "members_seen": "2026-12-10T00:00:41.549065+00:00",
+    "members_seen": "2026-12-10T00:30:54.096754+00:00",
     "translations": {
       "en": {
         "summary": "Lannesstra\u00dfe before Arztgasse \u2192 Arztgasse 107 - 109. stop relocation of line 98A towards Aspernstra\u00dfe. Reason: conversion of the stop.",
@@ -4980,11 +4991,11 @@
   },
   "1c0944c7ba72cc6ec5dbef5498f0536cdeebf208be76b4556119ca563f709087": {
     "first_seen": "2026-08-25T10:01:02.184688+00:00",
-    "last_seen": "2026-12-10T00:00:41.549065+00:00",
+    "last_seen": "2026-12-10T00:30:54.096754+00:00",
     "members": [
       "1c0944c7ba72cc6ec5dbef5498f0536cdeebf208be76b4556119ca563f709087"
     ],
-    "members_seen": "2026-12-10T00:00:41.549065+00:00",
+    "members_seen": "2026-12-10T00:30:54.096754+00:00",
     "translations": {
       "en": {
         "summary": "Because of construction works in the area of highway Hauptstra\u00dfe the buses of the line 74A are redirected.",
@@ -5729,7 +5740,7 @@
   },
   "2008cbaf36893e0d453fc689a916eff611bcdc08a4fc946ad2a11efd0db1eb3c": {
     "first_seen": "2026-09-22T22:00:28+00:00",
-    "last_seen": "2026-12-10T00:00:41.549065+00:00",
+    "last_seen": "2026-12-10T00:30:54.096754+00:00",
     "translations": {
       "en": {
         "title": "26E: Buses stop Satzingerweg 41"
@@ -5921,11 +5932,11 @@
   "209cb31a62c904eb68902d303a11723d91ea5136757eeb08ef5b96f69caa1c73": {
     "announced_start": "2026-11-15T23:00:00+00:00",
     "first_seen": "2026-11-05T14:47:00+00:00",
-    "last_seen": "2026-12-10T00:00:41.549065+00:00",
+    "last_seen": "2026-12-10T00:30:54.096754+00:00",
     "members": [
       "209cb31a62c904eb68902d303a11723d91ea5136757eeb08ef5b96f69caa1c73"
     ],
-    "members_seen": "2026-12-10T00:00:41.549065+00:00",
+    "members_seen": "2026-12-10T00:30:54.096754+00:00",
     "translations": {
       "en": {
         "summary": "Landstra\u00dfer Hauptstra\u00dfe 148 before Schlachthausgasse \u2192 Landstra\u00dfer Hauptstra\u00dfe opposite 173-175. stop relocation of line 74A towards St. Marx. Reason: roadworks.",
@@ -6056,11 +6067,11 @@
   },
   "213d51762c51c0889ab9a4a34328e7b3245279259b35acb8575e9a76ec72d882": {
     "first_seen": "2026-11-11T08:38:00+00:00",
-    "last_seen": "2026-12-10T00:00:41.549065+00:00",
+    "last_seen": "2026-12-10T00:30:54.096754+00:00",
     "members": [
       "213d51762c51c0889ab9a4a34328e7b3245279259b35acb8575e9a76ec72d882"
     ],
-    "members_seen": "2026-12-10T00:00:41.549065+00:00",
+    "members_seen": "2026-12-10T00:30:54.096754+00:00",
     "translations": {
       "en": {
         "summary": "Triester Stra\u00dfe 164 \u2192 Triester Stra\u00dfe 162. stop relocation of line 65A towards Wienerberg City (Inzersdorf). Reason: roadworks.",
@@ -6465,14 +6476,14 @@
     }
   },
   "2465b8f495aa09c30a1900425c8f402136474c4599d6f3677d4f46d051c9c4ae": {
-    "earliest_published": "2026-12-09T00:16:26+00:00",
+    "earliest_published": "2026-12-10T00:16:10+00:00",
     "first_seen": "2026-10-02T23:16:07+00:00",
-    "last_seen": "2026-12-09T03:30:34.780981+00:00",
+    "last_seen": "2026-12-10T00:30:54.096754+00:00",
     "members": [
       "2465b8f495aa09c30a1900425c8f402136474c4599d6f3677d4f46d051c9c4ae",
       "f3142d4f32419f4772ec66186ea9d3101fb32548016973434774ef3660ca4236"
     ],
-    "members_seen": "2026-12-09T03:30:34.780981+00:00",
+    "members_seen": "2026-12-10T00:30:54.096754+00:00",
     "translations": {
       "en": {
         "summary": "Buses stop on the main carriageway, Bessemerstra\u00dfe 1-3.",
@@ -6563,11 +6574,11 @@
   "24aa68a100b6cf9da31697ad90c76566903c00e84cace4ff88a183b77a6b231c": {
     "earliest_published": "2026-12-10T00:00:07+00:00",
     "first_seen": "2026-10-02T23:00:05+00:00",
-    "last_seen": "2026-12-10T00:00:41.549065+00:00",
+    "last_seen": "2026-12-10T00:30:54.096754+00:00",
     "members": [
       "24aa68a100b6cf9da31697ad90c76566903c00e84cace4ff88a183b77a6b231c"
     ],
-    "members_seen": "2026-12-10T00:00:41.549065+00:00",
+    "members_seen": "2026-12-10T00:30:54.096754+00:00",
     "translations": {
       "en": {
         "summary": "Reason: construction works.",
@@ -7171,7 +7182,7 @@
   },
   "2797d59462910f71456b76916229f0a7dc623a8edebf6f4ac24269030a87606e": {
     "first_seen": "2026-09-24T22:00:29+00:00",
-    "last_seen": "2026-12-10T00:00:41.549065+00:00",
+    "last_seen": "2026-12-10T00:30:54.096754+00:00",
     "translations": {
       "en": {
         "summary": "Reason: construction works.",
@@ -8511,19 +8522,19 @@
   "2ff3864248c7d1ac649550e5b399000ef2be10af9fb7220ea72ea4db90bded5c": {
     "earliest_published": "2026-12-09T23:37:00+00:00",
     "first_seen": "2026-12-09T23:37:00+00:00",
-    "last_seen": "2026-12-10T00:00:41.549065+00:00",
+    "last_seen": "2026-12-10T00:30:54.096754+00:00",
     "members": [
       "2ff3864248c7d1ac649550e5b399000ef2be10af9fb7220ea72ea4db90bded5c",
       "wl:I20261210-0001"
     ],
-    "members_seen": "2026-12-10T00:00:41.549065+00:00",
+    "members_seen": "2026-12-10T00:30:54.096754+00:00",
     "translations": {
       "en": {
-        "summary": "service obstruction towards Kaiserebersdorf, Zinnergasse. Reason: rescue operation in the stop area of Molitorgasse.",
+        "summary": "After a service obstruction, there are irregular intervals.",
         "title": "71: rescue operation"
       },
       "en_src": {
-        "summary": "dbfbc9fb5ae57493",
+        "summary": "eb1bdc2703fe6f1b",
         "title": "6262d265b352f233"
       },
       "epoch": 36
@@ -9530,11 +9541,11 @@
   },
   "35bf402812b713b3ca2cfb4047d0416c127ab0dbb7894e5338139bfc3a930f18": {
     "first_seen": "2026-09-18T12:31:03.156806+00:00",
-    "last_seen": "2026-12-10T00:00:41.549065+00:00",
+    "last_seen": "2026-12-10T00:30:54.096754+00:00",
     "members": [
       "35bf402812b713b3ca2cfb4047d0416c127ab0dbb7894e5338139bfc3a930f18"
     ],
-    "members_seen": "2026-12-10T00:00:41.549065+00:00",
+    "members_seen": "2026-12-10T00:30:54.096754+00:00",
     "translations": {
       "en": {
         "summary": "stop relocation of line 72A towards Hasenleiten Stop: Kraftwerk Simmering From: 1. Haidequerstra\u00dfe 2 To: 1. Haidequerstra\u00dfe 510 Duration: From 22 September \u2026",
@@ -11128,13 +11139,13 @@
   },
   "3e1d11937d825307b73e5648ab1bb3565749be3c6e0a3d31611f44791ada2c5a": {
     "first_seen": "2026-08-13T10:01:01.010197+00:00",
-    "last_seen": "2026-12-10T00:00:41.549065+00:00",
+    "last_seen": "2026-12-10T00:30:54.096754+00:00",
     "members": [
       "0fca9d61ab81aa6343aae6055a868a6348f6d6697b0541dd5b7f17e0249d4a7b",
       "3e1d11937d825307b73e5648ab1bb3565749be3c6e0a3d31611f44791ada2c5a",
       "wl:I20260909-0007"
     ],
-    "members_seen": "2026-12-10T00:00:41.549065+00:00",
+    "members_seen": "2026-12-10T00:30:54.096754+00:00",
     "translations": {
       "en": {
         "summary": "The tracks in Donaufelder Stra\u00dfe are being renewed, therefore there are restrictions on the lines 25, 26 and 27. Plan about 15 minutes more driving time. Period \u2026",
@@ -11229,11 +11240,11 @@
   "3e85d7bd343b247e1f5128d149e9fbfa2b19f97cbec5afc4f413f66ca28245be": {
     "announced_start": "2026-12-08T23:00:00+00:00",
     "first_seen": "2026-12-03T11:00:00+00:00",
-    "last_seen": "2026-12-10T00:00:41.549065+00:00",
+    "last_seen": "2026-12-10T00:30:54.096754+00:00",
     "members": [
       "3e85d7bd343b247e1f5128d149e9fbfa2b19f97cbec5afc4f413f66ca28245be"
     ],
-    "members_seen": "2026-12-10T00:00:41.549065+00:00",
+    "members_seen": "2026-12-10T00:30:54.096754+00:00",
     "translations": {
       "en": {
         "summary": "Endresstra\u00dfe 32-34 \u2192 Endresstra\u00dfe before Schemberggasse. stop relocation of lines 60A, 66A and N66 towards Liesing, and 58B towards Hietzing. \u2026",
@@ -12051,11 +12062,11 @@
   "432610a1a84c5df7321f5b3c6d7c22747fb72c77280ba92d4381e4575838fded": {
     "announced_start": "2026-12-12T23:00:00+00:00",
     "first_seen": "2026-12-03T23:00:37.430898+00:00",
-    "last_seen": "2026-12-10T00:00:41.549065+00:00",
+    "last_seen": "2026-12-10T00:30:54.096754+00:00",
     "members": [
       "432610a1a84c5df7321f5b3c6d7c22747fb72c77280ba92d4381e4575838fded"
     ],
-    "members_seen": "2026-12-10T00:00:41.549065+00:00",
+    "members_seen": "2026-12-10T00:30:54.096754+00:00",
     "translations": {
       "en": {
         "summary": "Line 18: service only between Burggasse, Stadthalle and Schlachthausgasse. Replacement: Lines U2 and U3.",
@@ -12782,11 +12793,11 @@
   },
   "4709ccad0bd67a1a5c563657780111ec616fa6c7d47f7d024810829b5bde0a50": {
     "first_seen": "2026-08-21T14:30:52.498690+00:00",
-    "last_seen": "2026-12-10T00:00:41.549065+00:00",
+    "last_seen": "2026-12-10T00:30:54.096754+00:00",
     "members": [
       "4709ccad0bd67a1a5c563657780111ec616fa6c7d47f7d024810829b5bde0a50"
     ],
-    "members_seen": "2026-12-10T00:00:41.549065+00:00",
+    "members_seen": "2026-12-10T00:30:54.096754+00:00",
     "translations": {
       "en": {
         "summary": "Stop transfer of line 31A towards Kagraner Platz U Stop: Kagraner Friedhof From: Eipeldauer Stra\u00dfe before Wagramer Stra\u00dfe To: Eipeldauer Stra\u00dfe 52 to \u2026",
@@ -13647,11 +13658,11 @@
   "4b133e0a2bf2849867177ba0646eb9eec8984fee0146b9475c8c15c934464586": {
     "announced_start": "2026-11-15T23:00:00+00:00",
     "first_seen": "2026-11-09T06:13:00+00:00",
-    "last_seen": "2026-12-10T00:00:41.549065+00:00",
+    "last_seen": "2026-12-10T00:30:54.096754+00:00",
     "members": [
       "4b133e0a2bf2849867177ba0646eb9eec8984fee0146b9475c8c15c934464586"
     ],
-    "members_seen": "2026-12-10T00:00:41.549065+00:00",
+    "members_seen": "2026-12-10T00:30:54.096754+00:00",
     "translations": {
       "en": {
         "summary": "Untere Augartenstra\u00dfe 40 \u2192 Obere Augartenstra\u00dfe 42. stop relocation of lines 5A and N31 towards Griegstra\u00dfe and Stammersdorf respectively.",
@@ -15371,11 +15382,11 @@
   "54250045568ba6372ffa5afbce409bc57aa1fc0e12bad9ebcb94794122b19614": {
     "announced_start": "2026-11-27T23:00:00+00:00",
     "first_seen": "2026-11-26T23:00:59.087764+00:00",
-    "last_seen": "2026-12-10T00:00:41.549065+00:00",
+    "last_seen": "2026-12-10T00:30:54.096754+00:00",
     "members": [
       "54250045568ba6372ffa5afbce409bc57aa1fc0e12bad9ebcb94794122b19614"
     ],
-    "members_seen": "2026-12-10T00:00:41.549065+00:00",
+    "members_seen": "2026-12-10T00:30:54.096754+00:00",
     "translations": {
       "en": {
         "summary": "On Saturdays before Christmas as well as on 8 December there are line and interval adjustments across the network.",
@@ -15391,11 +15402,11 @@
   "544df376802b1177e5b0248149f682aaa8e4c43cffba470c30fbb130a531b8d8": {
     "earliest_published": "2026-12-09T23:00:03+00:00",
     "first_seen": "2026-09-22T22:00:28+00:00",
-    "last_seen": "2026-12-10T00:00:41.549065+00:00",
+    "last_seen": "2026-12-10T00:30:54.096754+00:00",
     "members": [
       "544df376802b1177e5b0248149f682aaa8e4c43cffba470c30fbb130a531b8d8"
     ],
-    "members_seen": "2026-12-10T00:00:41.549065+00:00",
+    "members_seen": "2026-12-10T00:30:54.096754+00:00",
     "translations": {
       "en": {
         "title": "26: Trains stop in Tokiostra\u00dfe"
@@ -15633,11 +15644,11 @@
   },
   "56120f290569772124420487a0363d6016a3d90ca83cc5dffef0021e22bb6206": {
     "first_seen": "2026-09-08T08:30:53.549203+00:00",
-    "last_seen": "2026-12-10T00:00:41.549065+00:00",
+    "last_seen": "2026-12-10T00:30:54.096754+00:00",
     "members": [
       "56120f290569772124420487a0363d6016a3d90ca83cc5dffef0021e22bb6206"
     ],
-    "members_seen": "2026-12-10T00:00:41.549065+00:00",
+    "members_seen": "2026-12-10T00:30:54.096754+00:00",
     "translations": {
       "en": {
         "summary": "The tracks in Donaufelder Stra\u00dfe are renewed, therefore there are restrictions on the N20 line. Period: Friday,11. September 2026 to the end of 2026. Measure: Line \u2026",
@@ -16239,11 +16250,11 @@
   "5a68b1fc449f7041118da0ac6c6652cede40d8eb9c245e412fcac285c52db7c7": {
     "announced_start": "2026-10-19T22:00:00+00:00",
     "first_seen": "2026-10-18T22:00:57.024229+00:00",
-    "last_seen": "2026-12-10T00:00:41.549065+00:00",
+    "last_seen": "2026-12-10T00:30:54.096754+00:00",
     "members": [
       "5a68b1fc449f7041118da0ac6c6652cede40d8eb9c245e412fcac285c52db7c7"
     ],
-    "members_seen": "2026-12-10T00:00:41.549065+00:00",
+    "members_seen": "2026-12-10T00:30:54.096754+00:00",
     "translations": {
       "en": {
         "summary": "Monday-Friday, line 80A towards Schlachthausgasse U: diversion from Praterstern / Franzensbr\u00fcckenstra\u00dfe via Praterstern - Hauptallee - Sportklubstra\u00dfe.",
@@ -17510,11 +17521,11 @@
   },
   "60f024349a5b7567ffb161e741e1f27a7ae248401b022b3cdd6de8e1659e7d7a": {
     "first_seen": "2026-06-10T19:00:50.762008+00:00",
-    "last_seen": "2026-12-10T00:00:41.549065+00:00",
+    "last_seen": "2026-12-10T00:30:54.096754+00:00",
     "members": [
       "60f024349a5b7567ffb161e741e1f27a7ae248401b022b3cdd6de8e1659e7d7a"
     ],
-    "members_seen": "2026-12-10T00:00:41.549065+00:00",
+    "members_seen": "2026-12-10T00:30:54.096754+00:00",
     "translations": {
       "en": {
         "summary": "S80 Due to construction works partial failures of S80. Period: Phase 1X: From Saturday, 4. July 2026 to Sunday, 6. September 2026. Phase 2: From Monday, 7. September 2026 to \u2026",
@@ -18539,7 +18550,7 @@
   },
   "65ba91c9ad3212cf9699f4930b16f23c05c678ab5cf7575ab4e562f2f003cfbc": {
     "first_seen": "2026-10-02T22:55:02+00:00",
-    "last_seen": "2026-12-10T00:00:41.549065+00:00",
+    "last_seen": "2026-12-10T00:30:54.096754+00:00",
     "translations": {
       "en": {
         "summary": "Buses stop at Neilreichgasse20-22 construction works Buses stop at Quellenstra\u00dfeXX189",
@@ -18839,11 +18850,11 @@
   },
   "67c0b1af9eae6dd360bd21ec2def6f7f39283688065bd9a68672ea714d41cbc7": {
     "first_seen": "2026-06-10T19:00:50.762008+00:00",
-    "last_seen": "2026-12-10T00:00:41.549065+00:00",
+    "last_seen": "2026-12-10T00:30:54.096754+00:00",
     "members": [
       "67c0b1af9eae6dd360bd21ec2def6f7f39283688065bd9a68672ea714d41cbc7"
     ],
-    "members_seen": "2026-12-10T00:00:41.549065+00:00",
+    "members_seen": "2026-12-10T00:30:54.096754+00:00",
     "translations": {
       "en": {
         "summary": "construction works Vienna StammstreckeX Phase 2 Period: From Monday, 7. September 2026 to October 2027. Measures: Due to construction worksX, the railway section between Praterstern and \u2026",
@@ -20204,11 +20215,11 @@
   "6fcb2dbdc801695dc786479b97e858eebba95bec899f518ed2c7d0bd66d9f3fa": {
     "announced_start": "2026-10-26T23:00:00+00:00",
     "first_seen": "2026-10-23T06:25:00+00:00",
-    "last_seen": "2026-12-10T00:00:41.549065+00:00",
+    "last_seen": "2026-12-10T00:30:54.096754+00:00",
     "members": [
       "6fcb2dbdc801695dc786479b97e858eebba95bec899f518ed2c7d0bd66d9f3fa"
     ],
-    "members_seen": "2026-12-10T00:00:41.549065+00:00",
+    "members_seen": "2026-12-10T00:30:54.096754+00:00",
     "translations": {
       "en": {
         "summary": "Neilreichgasse 139C - 141 \u2192 Neilreichgasse 139A- 139B. stop relocation of line 11 towards Kaiserebersdorf, Zinnergasse. Reason: track construction works.",
@@ -20315,12 +20326,12 @@
   "702d63d7625c3038f025628d02f9115371cb86897a042af3fea6ba3fa90b5500": {
     "earliest_published": "2026-12-09T23:54:07+00:00",
     "first_seen": "2026-10-02T22:54:02+00:00",
-    "last_seen": "2026-12-10T00:00:41.549065+00:00",
+    "last_seen": "2026-12-10T00:30:54.096754+00:00",
     "members": [
       "65ba91c9ad3212cf9699f4930b16f23c05c678ab5cf7575ab4e562f2f003cfbc",
       "702d63d7625c3038f025628d02f9115371cb86897a042af3fea6ba3fa90b5500"
     ],
-    "members_seen": "2026-12-10T00:00:41.549065+00:00",
+    "members_seen": "2026-12-10T00:30:54.096754+00:00",
     "translations": {
       "en": {
         "summary": "buses stop at Quellenstra\u00dfe 189, Neilreichgasse 20-22.",
@@ -21385,11 +21396,11 @@
   },
   "747d54fbd4c0aad685b21596a0c44cb67d41165e556ee43b1bc3e8636920f551": {
     "first_seen": "2026-10-04T14:30:37.071648+00:00",
-    "last_seen": "2026-12-10T00:00:41.549065+00:00",
+    "last_seen": "2026-12-10T00:30:54.096754+00:00",
     "members": [
       "747d54fbd4c0aad685b21596a0c44cb67d41165e556ee43b1bc3e8636920f551"
     ],
-    "members_seen": "2026-12-10T00:00:41.549065+00:00",
+    "members_seen": "2026-12-10T00:30:54.096754+00:00",
     "translations": {
       "en": {
         "summary": "Due to renovation of the platform, line U6 stops at the station Neue Donau U only in the direction of Siebenhirten U. You can reach the station Neue Donau with the U6 of Floridsdorf.",
@@ -21578,11 +21589,11 @@
   },
   "758352da9a275a08c35e0ac339917edb5294738f80bc3b48cb3a315a38f43d8b": {
     "first_seen": "2026-09-04T05:01:06.905609+00:00",
-    "last_seen": "2026-12-10T00:00:41.549065+00:00",
+    "last_seen": "2026-12-10T00:30:54.096754+00:00",
     "members": [
       "758352da9a275a08c35e0ac339917edb5294738f80bc3b48cb3a315a38f43d8b"
     ],
-    "members_seen": "2026-12-10T00:00:41.549065+00:00",
+    "members_seen": "2026-12-10T00:30:54.096754+00:00",
     "translations": {
       "en": {
         "summary": "Stop change of line 4A towards Wittelsbachstra\u00dfe Stop: Rasumofskygasse From: 37-39 To: Marxergasse 37-39 Duration: From 27 August 2026, ca. 07:00 \u2026",
@@ -22515,11 +22526,11 @@
   "7aa6585f41de1e31a87cb7ac606b8cf2e987267b647c972f06a0b4d63e94b1a8": {
     "earliest_published": "2026-07-13T12:07:00+00:00",
     "first_seen": "2026-07-13T12:30:47.985722+00:00",
-    "last_seen": "2026-12-10T00:00:41.549065+00:00",
+    "last_seen": "2026-12-10T00:30:54.096754+00:00",
     "members": [
       "7aa6585f41de1e31a87cb7ac606b8cf2e987267b647c972f06a0b4d63e94b1a8"
     ],
-    "members_seen": "2026-12-10T00:00:41.549065+00:00",
+    "members_seen": "2026-12-10T00:30:54.096754+00:00",
     "translations": {
       "en": {
         "title": "18: Stop Stadionbr\u00fccke as part of the new tram construction of the line 18 Discontinued. Please avoid at nearby stops."
@@ -22642,11 +22653,11 @@
   },
   "7bac5f3db07dcedf88a5372392753818a4a819bd3f8ed77f1f0251a2a718c76b": {
     "first_seen": "2026-05-24T02:00:55.629662+00:00",
-    "last_seen": "2026-12-10T00:00:41.549065+00:00",
+    "last_seen": "2026-12-10T00:30:54.096754+00:00",
     "members": [
       "7bac5f3db07dcedf88a5372392753818a4a819bd3f8ed77f1f0251a2a718c76b"
     ],
-    "members_seen": "2026-12-10T00:00:41.549065+00:00",
+    "members_seen": "2026-12-10T00:30:54.096754+00:00",
     "translations": {
       "en": {
         "summary": "Due to construction works in the Maxingstra\u00dfe through the Vienna networks, the lines 56A, 56B, 58A and 58B must be redirected.",
@@ -24453,12 +24464,12 @@
   "850d1ea5a2f242340850bbce64f4516a1e196325253cc145d45d09c3a0832c88": {
     "earliest_published": "2026-12-09T23:00:03+00:00",
     "first_seen": "2026-09-22T22:00:28+00:00",
-    "last_seen": "2026-12-10T00:00:41.549065+00:00",
+    "last_seen": "2026-12-10T00:30:54.096754+00:00",
     "members": [
       "850d1ea5a2f242340850bbce64f4516a1e196325253cc145d45d09c3a0832c88",
       "a31338a0ecb32781b4cf40a6af8ec75d291bf050aaaa43964e8ab0ac144747a7"
     ],
-    "members_seen": "2026-12-10T00:00:41.549065+00:00",
+    "members_seen": "2026-12-10T00:30:54.096754+00:00",
     "translations": {
       "en": {
         "title": "27: Line 25 in Tokiostra\u00dfe"
@@ -25552,11 +25563,11 @@
   "8b53fb5a344796ca3ed900926c78ca0ae73b8735e3dc3859a1286705933af314": {
     "announced_start": "2026-11-12T23:00:00+00:00",
     "first_seen": "2026-11-06T05:00:00+00:00",
-    "last_seen": "2026-12-10T00:00:41.549065+00:00",
+    "last_seen": "2026-12-10T00:30:54.096754+00:00",
     "members": [
       "8b53fb5a344796ca3ed900926c78ca0ae73b8735e3dc3859a1286705933af314"
     ],
-    "members_seen": "2026-12-10T00:00:41.549065+00:00",
+    "members_seen": "2026-12-10T00:30:54.096754+00:00",
     "translations": {
       "en": {
         "summary": "stop closure of lines D, 1 and 71 in both directions, on Fridays, Saturdays, Sundays and on December 08 each from about 15:00 to 22:30. \u2026",
@@ -26098,11 +26109,11 @@
   "8e826a05334bacaf00c52d8a2230774e868655b74d3d813152577c71bbf07797": {
     "announced_start": "2026-10-08T22:00:00+00:00",
     "first_seen": "2026-10-06T22:00:00+00:00",
-    "last_seen": "2026-12-10T00:00:41.549065+00:00",
+    "last_seen": "2026-12-10T00:30:54.096754+00:00",
     "members": [
       "8e826a05334bacaf00c52d8a2230774e868655b74d3d813152577c71bbf07797"
     ],
-    "members_seen": "2026-12-10T00:00:41.549065+00:00",
+    "members_seen": "2026-12-10T00:30:54.096754+00:00",
     "translations": {
       "en": {
         "summary": "Wipplingerstra\u00dfe 14-16 \u2192 Wipplingerstra\u00dfe 18. stop relocation of lines 1A and 3A towards Schottentor U or Schottenring U. Reason: house renovation.",
@@ -26740,11 +26751,11 @@
   },
   "9191a97257abb1d342127da061b463fd8a11a22387f3b662cf85c8d2e69dc64d": {
     "first_seen": "2026-09-12T10:01:06.772906+00:00",
-    "last_seen": "2026-12-10T00:00:41.549065+00:00",
+    "last_seen": "2026-12-10T00:30:54.096754+00:00",
     "members": [
       "9191a97257abb1d342127da061b463fd8a11a22387f3b662cf85c8d2e69dc64d"
     ],
-    "members_seen": "2026-12-10T00:00:41.549065+00:00",
+    "members_seen": "2026-12-10T00:30:54.096754+00:00",
     "translations": {
       "en": {
         "summary": "Station relocation of lines 49A and 50B towards Wolfersberg and Auhof Stop: H\u00fcttergasse From: Anzengruberstra\u00dfe opposite 77 a After: H\u00fcttergasseX 6A-6B \u2026",
@@ -27025,12 +27036,12 @@
   "92b3e1526626662f64af03a055d226fd12ea9f9ee7f18ad3adc6d69e6127aa8f": {
     "earliest_published": "2026-12-09T23:00:03+00:00",
     "first_seen": "2026-09-22T22:00:28+00:00",
-    "last_seen": "2026-12-10T00:00:41.549065+00:00",
+    "last_seen": "2026-12-10T00:30:54.096754+00:00",
     "members": [
       "92b3e1526626662f64af03a055d226fd12ea9f9ee7f18ad3adc6d69e6127aa8f",
       "b1de336024668692cfc392366c00463863c75ca201ea3e3f1095df9b15711853"
     ],
-    "members_seen": "2026-12-10T00:00:41.549065+00:00",
+    "members_seen": "2026-12-10T00:30:54.096754+00:00",
     "translations": {
       "en": {
         "title": "25: replacement bus 26E stops Karl-Waldbrunner-Platz in front of Schlo\u00dfhofer Stra\u00dfe"
@@ -30110,11 +30121,11 @@
   "a283d0e2e437795796c0e7a743565b30ce8fddbc07070af76ea09899ed55a1e7": {
     "announced_start": "2026-11-15T23:00:00+00:00",
     "first_seen": "2026-11-11T14:24:00+00:00",
-    "last_seen": "2026-12-10T00:00:41.549065+00:00",
+    "last_seen": "2026-12-10T00:30:54.096754+00:00",
     "members": [
       "a283d0e2e437795796c0e7a743565b30ce8fddbc07070af76ea09899ed55a1e7"
     ],
-    "members_seen": "2026-12-10T00:00:41.549065+00:00",
+    "members_seen": "2026-12-10T00:30:54.096754+00:00",
     "translations": {
       "en": {
         "summary": "Landstra\u00dfer Hauptstra\u00dfe 140 -144 \u2192 Landstra\u00dfer Hauptstra\u00dfe opposite 146. stop relocation of line 74A towards St. Marx. Reason: roadworks.",
@@ -30249,7 +30260,7 @@
   },
   "a31338a0ecb32781b4cf40a6af8ec75d291bf050aaaa43964e8ab0ac144747a7": {
     "first_seen": "2026-09-22T22:00:28+00:00",
-    "last_seen": "2026-12-10T00:00:41.549065+00:00",
+    "last_seen": "2026-12-10T00:30:54.096754+00:00",
     "translations": {
       "en": {
         "title": "27: Trains stop at line 31"
@@ -30878,11 +30889,11 @@
   },
   "a81d82b6d869e3db2b4fddf799f8cabe26f099ed42627482b057dd9c8a926de1": {
     "first_seen": "2026-11-18T13:35:00+00:00",
-    "last_seen": "2026-12-10T00:00:41.549065+00:00",
+    "last_seen": "2026-12-10T00:30:54.096754+00:00",
     "members": [
       "a81d82b6d869e3db2b4fddf799f8cabe26f099ed42627482b057dd9c8a926de1"
     ],
-    "members_seen": "2026-12-10T00:00:41.549065+00:00",
+    "members_seen": "2026-12-10T00:30:54.096754+00:00",
     "translations": {
       "en": {
         "summary": "Sanatoriumstra\u00dfe 2 \u2192 Sanatoriumstra\u00dfe 2 before the hospital entrance. stop relocation of line 48A towards Klinik Penzing. Stop: Klinik Penzing. Reason: roadworks.",
@@ -32522,7 +32533,7 @@
   },
   "b1de336024668692cfc392366c00463863c75ca201ea3e3f1095df9b15711853": {
     "first_seen": "2026-09-22T22:00:28+00:00",
-    "last_seen": "2026-12-10T00:00:41.549065+00:00",
+    "last_seen": "2026-12-10T00:30:54.096754+00:00",
     "translations": {
       "en": {
         "title": "25: Trains stop Donaufelder Stra\u00dfe 175-177"
@@ -34325,11 +34336,11 @@
   "bcc3089606a29bfb5930ea458c76ca20e27b2dcf27ec9c0ed65c687287ec87e9": {
     "announced_start": "2026-12-09T23:00:00+00:00",
     "first_seen": "2026-12-09T11:00:41.694601+00:00",
-    "last_seen": "2026-12-10T00:00:41.549065+00:00",
+    "last_seen": "2026-12-10T00:30:54.096754+00:00",
     "members": [
       "bcc3089606a29bfb5930ea458c76ca20e27b2dcf27ec9c0ed65c687287ec87e9"
     ],
-    "members_seen": "2026-12-10T00:00:41.549065+00:00",
+    "members_seen": "2026-12-10T00:30:54.096754+00:00",
     "translations": {
       "en": {
         "summary": "Due to a demonstration in the area of Sch\u00f6nburgstra\u00dfe, line 13A is redirected.",
@@ -35329,11 +35340,11 @@
   },
   "c3374c59195b6311aa06b44b63f1c26904cf31748794260c7925796afeac897e": {
     "first_seen": "2026-11-18T13:22:00+00:00",
-    "last_seen": "2026-12-10T00:00:41.549065+00:00",
+    "last_seen": "2026-12-10T00:30:54.096754+00:00",
     "members": [
       "c3374c59195b6311aa06b44b63f1c26904cf31748794260c7925796afeac897e"
     ],
-    "members_seen": "2026-12-10T00:00:41.549065+00:00",
+    "members_seen": "2026-12-10T00:30:54.096754+00:00",
     "translations": {
       "en": {
         "summary": "H\u00fcttelbergstra\u00dfe opposite 117 \u2192 H\u00fcttelbergstra\u00dfe opposite 105-109. stop relocation of lines 43B towards Neustift, Agnesgasse, 52A towards J\u00e4gerwaldsiedlung \u2026",
@@ -35928,11 +35939,11 @@
   },
   "c6414f05e0d7316905e3faa36cf0ae3462bb94b5012ef094ee688e0b738e70df": {
     "first_seen": "2026-09-23T12:30:56.393760+00:00",
-    "last_seen": "2026-12-10T00:00:41.549065+00:00",
+    "last_seen": "2026-12-10T00:30:54.096754+00:00",
     "members": [
       "c6414f05e0d7316905e3faa36cf0ae3462bb94b5012ef094ee688e0b738e70df"
     ],
-    "members_seen": "2026-12-10T00:00:41.549065+00:00",
+    "members_seen": "2026-12-10T00:30:54.096754+00:00",
     "translations": {
       "en": {
         "summary": "stop closure of line N31 towards Schwedenplatz U. Stop: Stammersdorf. From: Br\u00fcnner Stra\u00dfe opposite 262. closed without replacement. \u2026",
@@ -36436,11 +36447,11 @@
   "c98db57b446e6bc1909ccf104974b1eda93257713d2fe54171aea9f64505287c": {
     "earliest_published": "2026-12-09T23:00:01+00:00",
     "first_seen": "2026-12-09T17:30:34.053675+00:00",
-    "last_seen": "2026-12-10T00:00:41.549065+00:00",
+    "last_seen": "2026-12-10T00:30:54.096754+00:00",
     "members": [
       "c98db57b446e6bc1909ccf104974b1eda93257713d2fe54171aea9f64505287c"
     ],
-    "members_seen": "2026-12-10T00:00:41.549065+00:00",
+    "members_seen": "2026-12-10T00:30:54.096754+00:00",
     "translations": {
       "en": {
         "summary": "service from T\u00fcrkenschanzplatz.",
@@ -37046,11 +37057,11 @@
   "cdff8b05c55300908c52c699e1c432a54ef6ee2d3a14ab4139d4744f9e32f9e1": {
     "announced_start": "2026-11-08T23:00:00+00:00",
     "first_seen": "2026-11-04T13:21:00+00:00",
-    "last_seen": "2026-12-10T00:00:41.549065+00:00",
+    "last_seen": "2026-12-10T00:30:54.096754+00:00",
     "members": [
       "cdff8b05c55300908c52c699e1c432a54ef6ee2d3a14ab4139d4744f9e32f9e1"
     ],
-    "members_seen": "2026-12-10T00:00:41.549065+00:00",
+    "members_seen": "2026-12-10T00:30:54.096754+00:00",
     "translations": {
       "en": {
         "summary": "Perfektastra\u00dfe 6-8 \u2192 Perfektastra\u00dfe 10-12. stop relocation of line 64A towards Liesing and call bus N64 towards Siebenhirten. Reason: pipe laying work.",
@@ -37217,7 +37228,7 @@
   },
   "cf73c65995ea0c4918cc88d67855f7a7749c1551a4fef3f02ba7c54c8550d609": {
     "first_seen": "2026-09-22T22:00:28+00:00",
-    "last_seen": "2026-12-10T00:00:41.549065+00:00",
+    "last_seen": "2026-12-10T00:30:54.096754+00:00",
     "translations": {
       "en": {
         "summary": "replacement bus stops Karl-Waldbrunner-Platz in front of Schlo\u00dfhofer Stra\u00dfe replacement bus stops Kurt-Waldbrunner-Platz in front of Schlo\u00dfhofer Stra\u00dfe",
@@ -38851,11 +38862,11 @@
   },
   "d91cedbac341ce49ec2f93d8eed790f41f92cea5a53eb9790a924b64b4a0004e": {
     "first_seen": "2026-12-07T06:00:00+00:00",
-    "last_seen": "2026-12-10T00:00:41.549065+00:00",
+    "last_seen": "2026-12-10T00:30:54.096754+00:00",
     "members": [
       "d91cedbac341ce49ec2f93d8eed790f41f92cea5a53eb9790a924b64b4a0004e"
     ],
-    "members_seen": "2026-12-10T00:00:41.549065+00:00",
+    "members_seen": "2026-12-10T00:30:54.096754+00:00",
     "translations": {
       "en": {
         "summary": "Kanalstra\u00dfe 59-61 \u2192 Kanalstra\u00dfe 55-57. stop relocation of lines 93A towards Kagran, 96A towards Erzherzog-Karl-Stra\u00dfe and call bus N91 \u2026",
@@ -39227,7 +39238,7 @@
   "dac4be805e97a1ee16cc914e8b4797565e65f97545fca29a6e2a1cbb7fe0bf00": {
     "earliest_published": "2026-09-25T06:55:00+00:00",
     "first_seen": "2026-09-25T07:30:54.007911+00:00",
-    "last_seen": "2026-12-10T00:00:41.549065+00:00",
+    "last_seen": "2026-12-10T00:30:54.096754+00:00",
     "members": [
       "2008cbaf36893e0d453fc689a916eff611bcdc08a4fc946ad2a11efd0db1eb3c",
       "74ed68a20871c9df99a595b2acb24eda6475c9b75f4c5324e420a36b068f03d7",
@@ -39236,7 +39247,7 @@
       "dac4be805e97a1ee16cc914e8b4797565e65f97545fca29a6e2a1cbb7fe0bf00",
       "wl:I20260925-0011"
     ],
-    "members_seen": "2026-12-10T00:00:41.549065+00:00",
+    "members_seen": "2026-12-10T00:30:54.096754+00:00",
     "translations": {
       "en": {
         "summary": "buses stop Satzingerweg 41, Bessemerstra\u00dfe 1-3, main carriageway, Ho\u00dfplatz 11; replacement bus stops Karl-Waldbrunner-Platz before Schlo\u00dfhofer Stra\u00dfe.",
@@ -39368,11 +39379,11 @@
   },
   "dbe752b13863e833c77ad89fbbdb28c622e773159aa2cad49c1f64055e069013": {
     "first_seen": "2026-08-13T12:30:58.404489+00:00",
-    "last_seen": "2026-12-10T00:00:41.549065+00:00",
+    "last_seen": "2026-12-10T00:30:54.096754+00:00",
     "members": [
       "dbe752b13863e833c77ad89fbbdb28c622e773159aa2cad49c1f64055e069013"
     ],
-    "members_seen": "2026-12-10T00:00:41.549065+00:00",
+    "members_seen": "2026-12-10T00:30:54.096754+00:00",
     "translations": {
       "en": {
         "summary": "Stop transfer of line 29A towards Gro\u00dffeldsiedlung Stop: Serpentingasse From: Leopoldauer Stra\u00dfe 132-134 To: Leopoldauer Stra\u00dfe 126-128 Duration: From \u2026",
@@ -43779,7 +43790,7 @@
   "f3142d4f32419f4772ec66186ea9d3101fb32548016973434774ef3660ca4236": {
     "earliest_published": "2026-11-02T00:30:26+00:00",
     "first_seen": "2026-10-05T23:30:49.680499+00:00",
-    "last_seen": "2026-12-09T03:30:34.780981+00:00",
+    "last_seen": "2026-12-10T00:30:54.096754+00:00",
     "members": [
       "f3142d4f32419f4772ec66186ea9d3101fb32548016973434774ef3660ca4236"
     ],
@@ -44897,11 +44908,11 @@
   "fa6c829a6f2c553546d167e72a5fae670230d5caa1fb22d84e1f715e5b4d0bfe": {
     "announced_start": "2026-12-04T23:00:00+00:00",
     "first_seen": "2026-12-03T23:00:37.430898+00:00",
-    "last_seen": "2026-12-10T00:00:41.549065+00:00",
+    "last_seen": "2026-12-10T00:30:54.096754+00:00",
     "members": [
       "fa6c829a6f2c553546d167e72a5fae670230d5caa1fb22d84e1f715e5b4d0bfe"
     ],
-    "members_seen": "2026-12-10T00:00:41.549065+00:00",
+    "members_seen": "2026-12-10T00:30:54.096754+00:00",
     "translations": {
       "en": {
         "summary": "The route of line N67 is adjusted in the area of Jochen-Rindt-Stra\u00dfe.",
@@ -45133,7 +45144,7 @@
   "fbb2a8ec5e05f8147afc547298621b5aa410a4dd847efd2a4b79524c0dfd7460": {
     "earliest_published": "2026-10-28T00:10:27+00:00",
     "first_seen": "2026-10-06T23:30:58.017452+00:00",
-    "last_seen": "2026-12-09T03:30:34.780981+00:00",
+    "last_seen": "2026-12-10T00:30:54.096754+00:00",
     "members": [
       "2465b8f495aa09c30a1900425c8f402136474c4599d6f3677d4f46d051c9c4ae",
       "fbb2a8ec5e05f8147afc547298621b5aa410a4dd847efd2a4b79524c0dfd7460"
