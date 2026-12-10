@@ -6,7 +6,7 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261210-0004-F01, I20260925-0011, I20260909-0007"
+    "trafficInfoNameList": "I20261210-0004-F01, I20261210-0006, I20260925-0011, I20260909-0007"
    },
    {
     "id": 3,
@@ -180,6 +180,51 @@
      "start": "2026-12-10T06:49:00.000+0100"
     },
     "title": "U6: Betriebsstörung"
+   },
+   {
+    "alertCause": "miscellaneous",
+    "alertCauseId": 137,
+    "attributes": {
+     "relatedLineTypes": {
+      "U2": "ptMetro"
+     }
+    },
+    "description": "Linie U2: Unregelmäßige Intervalle in beiden Richtungen. Grund: Betriebsstörung.",
+    "descriptionHTML": "<p><strong>Linie U2:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Betriebsstörung.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p><strong>Linie U2:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Betriebsstörung.</p>",
+       "descriptionPlain": "Linie U2: Unregelmäßige Intervalle in beiden Richtungen. Grund: Betriebsstörung.",
+       "title": "U2: Betriebsstörung"
+      }
+     }
+    ],
+    "name": "I20261210-0006",
+    "owner": "WL",
+    "parentName": "I20261210-0006",
+    "priority": "1",
+    "reasonId": 14,
+    "reasonName": "Betriebsstörung",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "U2"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 302,
+      "lineName": "U2",
+      "vehicleType": "ptMetro"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-10T07:55:00.000+0100",
+     "lastUpdate": "2026-12-10T07:55:00.000+0100",
+     "resume": "2026-12-10T07:54:00.000+0100",
+     "start": "2026-12-10T07:54:00.000+0100"
+    },
+    "title": "U2: Betriebsstörung"
    },
    {
     "alertCause": "undefined alert cause",
