@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261210-0009, I20261210-0019, I20261210-0018-F01, I20260925-0011, I20260909-0007, I20261210-0020, I20261210-0022"
+    "trafficInfoNameList": "I20261210-0009-F01, I20261210-0022, I20261210-0018-F01, I20260925-0011, I20261210-0024, I20260909-0007"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R293-474, R2966-410, R2372-125, R2373-125, R2373-127, R2373-126, R2379-626, R2380-626, R2345-127, R2370-125, R2359-125, R2371-125, R2343-125, R2343-626, R3886-480, R2378-626, R2558-125, R1974-466, R693-413, R2205-0, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R293-474, R2966-410, R2373-125, R2373-127, R2373-126, R2379-626, R2380-626, R2345-127, R2371-125, R2372-125, R3886-480, R2378-626, R2343-125, R2343-626, R2359-125, R2370-125, R2558-125, R1974-466, R693-413, R1748-162, R400-162, R399-162, R1749-162, R1749-399, R1751-399, R1752-399, R399-399, R1753-399, R400-399, R831-399, R1748-399, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -141,19 +141,19 @@
       "13A": "ptBusCity"
      }
     },
-    "description": "Linie 13A: Umleitung in Richtung Alser Straße, Skodagasse zwischen Karl-Popper-Straße und Johann-Strauß-Gasse über Wiedner Gürtel und Wiedner Hauptstraße. Voraussichtliche Dauer: 15:00 Uhr. Grund: Demonstration im Bereich Schönburgstraße.",
-    "descriptionHTML": "<p>Linie 13A:<br>Umleitung in Richtung Alser Straße, Skodagasse <br>zwischen Karl-Popper-Straße und Johann-Strauß-Gasse<br>über Wiedner Gürtel und Wiedner Hauptstraße.</p><p>Voraussichtliche Dauer: 15:00 Uhr.</p><p>Grund: Demonstration im Bereich Schönburgstraße.</p>",
+    "description": "Linie 13A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 13A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p>Linie 13A:<br>Umleitung in Richtung Alser Straße, Skodagasse <br>zwischen Karl-Popper-Straße und Johann-Strauß-Gasse<br>über Wiedner Gürtel und Wiedner Hauptstraße.</p><p>Voraussichtliche Dauer: 15:00 Uhr.</p><p>Grund: Demonstration im Bereich Schönburgstraße.</p>",
-       "descriptionPlain": "Linie 13A: Umleitung in Richtung Alser Straße, Skodagasse zwischen Karl-Popper-Straße und Johann-Strauß-Gasse über Wiedner Gürtel und Wiedner Hauptstraße. Voraussichtliche Dauer: 15:00 Uhr. Grund: Demonstration im Bereich Schönburgstraße.",
+       "descriptionHtml": "<p>Linie 13A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 13A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
        "title": "13A: Demonstration"
       }
      }
     ],
     "location": "Schönburgstraße",
-    "name": "I20261210-0009",
+    "name": "I20261210-0009-F01",
     "owner": "WL",
     "parentName": "I20261210-0009",
     "priority": "1",
@@ -172,8 +172,9 @@
     ],
     "status": "active",
     "time": {
-     "created": "2026-12-10T10:23:00.000+0100",
-     "lastUpdate": "2026-12-10T10:23:00.000+0100",
+     "created": "2026-12-10T14:34:00.000+0100",
+     "lastUpdate": "2026-12-10T14:34:00.000+0100",
+     "resume": "2026-12-10T14:34:00.000+0100",
      "start": "2026-12-10T10:21:00.000+0100"
     },
     "title": "13A: Demonstration"
@@ -225,99 +226,6 @@
     "title": "11A: Verkehrsunfall"
    },
    {
-    "alertCause": "emergency medical services",
-    "alertCauseId": 14,
-    "attributes": {
-     "relatedLineTypes": {
-      "U3": "ptMetro"
-     }
-    },
-    "description": "Linie U3: Unregelmäßige Intervalle in beiden Richtungen. Grund: Rettungseinsatz.",
-    "descriptionHTML": "<p><strong>Linie U3:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Rettungseinsatz.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p><strong>Linie U3:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Rettungseinsatz.</p>",
-       "descriptionPlain": "Linie U3: Unregelmäßige Intervalle in beiden Richtungen. Grund: Rettungseinsatz.",
-       "title": "U3: Rettungseinsatz"
-      }
-     }
-    ],
-    "name": "I20261210-0019",
-    "owner": "WL",
-    "parentName": "I20261210-0019",
-    "priority": "1",
-    "reasonId": 9,
-    "reasonName": "Rettungseinsatz",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "U3"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 303,
-      "lineName": "U3",
-      "vehicleType": "ptMetro"
-     }
-    ],
-    "relatedStops": [
-     4917
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-10T12:51:00.000+0100",
-     "lastUpdate": "2026-12-10T12:51:00.000+0100",
-     "resume": "2026-12-10T12:50:00.000+0100",
-     "start": "2026-12-10T12:50:00.000+0100"
-    },
-    "title": "U3: Rettungseinsatz"
-   },
-   {
-    "alertCause": "vandalism",
-    "alertCauseId": 16,
-    "attributes": {
-     "relatedLineTypes": {
-      "U1": "ptMetro"
-     }
-    },
-    "description": "Linie U1: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verunreinigung.",
-    "descriptionHTML": "<p><strong>Linie U1:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Verunreinigung.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p><strong>Linie U1:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Verunreinigung.</p>",
-       "descriptionPlain": "Linie U1: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verunreinigung.",
-       "title": "U1: Fahrzeugausfall wegen Verunreinigung"
-      }
-     }
-    ],
-    "name": "I20261210-0020",
-    "owner": "WL",
-    "parentName": "I20261210-0020",
-    "priority": "1",
-    "reasonId": 36,
-    "reasonName": "Verunreinigung",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "U1"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 301,
-      "lineName": "U1",
-      "vehicleType": "ptMetro"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-10T13:16:00.000+0100",
-     "lastUpdate": "2026-12-10T13:16:00.000+0100",
-     "resume": "2026-12-10T13:15:00.000+0100",
-     "start": "2026-12-10T13:15:00.000+0100"
-    },
-    "title": "U1: Fahrzeugausfall wegen Verunreinigung"
-   },
-   {
     "alertCause": "miscellaneous",
     "alertCauseId": 137,
     "attributes": {
@@ -353,14 +261,230 @@
       "vehicleType": "ptBusCity"
      }
     ],
-    "status": "active",
+    "status": "resolved",
     "time": {
      "created": "2026-12-10T13:38:00.000+0100",
-     "lastUpdate": "2026-12-10T13:38:00.000+0100",
+     "end": "2026-12-10T14:59:00.000+0100",
+     "lastUpdate": "2026-12-10T14:59:00.000+0100",
      "resume": "2026-12-10T13:38:00.000+0100",
      "start": "2026-12-10T13:38:00.000+0100"
     },
     "title": "5B: Verspätungen"
+   },
+   {
+    "alertCause": "emergency medical services",
+    "alertCauseId": 14,
+    "attributes": {
+     "relatedLineTypes": {
+      "62": "ptTram",
+      "LB": "ptTramWLB"
+     }
+    },
+    "description": "Linie 62: Fahrtbehinderung in Richtung Quartier Belvedere S. Badner Bahn: Fahrtbehinderung in Richtung Wien Oper. Voraussichtliche Dauer: 15:20 Uhr. Grund: Rettungseinsatz im Haltestellenbereich Bahnhof Meidling S U.",
+    "descriptionHTML": "<p>Linie 62:<br>Fahrtbehinderung in Richtung Quartier Belvedere S.<br>Badner Bahn:<br>Fahrtbehinderung in Richtung Wien Oper.</p><p>Voraussichtliche Dauer: 15:20 Uhr.</p><p>Grund: Rettungseinsatz im Haltestellenbereich Bahnhof Meidling S U.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 62:<br>Fahrtbehinderung in Richtung Quartier Belvedere S.<br>Badner Bahn:<br>Fahrtbehinderung in Richtung Wien Oper.</p><p>Voraussichtliche Dauer: 15:20 Uhr.</p><p>Grund: Rettungseinsatz im Haltestellenbereich Bahnhof Meidling S U.</p>",
+       "descriptionPlain": "Linie 62: Fahrtbehinderung in Richtung Quartier Belvedere S. Badner Bahn: Fahrtbehinderung in Richtung Wien Oper. Voraussichtliche Dauer: 15:20 Uhr. Grund: Rettungseinsatz im Haltestellenbereich Bahnhof Meidling S U.",
+       "title": "62, Badner Bahn: Rettungseinsatz"
+      }
+     }
+    ],
+    "name": "I20261210-0024",
+    "owner": "WL",
+    "parentName": "I20261210-0024",
+    "priority": "1",
+    "reasonId": 9,
+    "reasonName": "Rettungseinsatz",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "62",
+     "LB"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 162,
+      "lineName": "62",
+      "vehicleType": "ptTram"
+     },
+     {
+      "lineId": 399,
+      "lineName": "LB",
+      "vehicleType": "ptTramWLB"
+     }
+    ],
+    "relatedStops": [
+     477
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-10T14:50:00.000+0100",
+     "lastUpdate": "2026-12-10T14:50:00.000+0100",
+     "start": "2026-12-10T14:48:00.000+0100"
+    },
+    "title": "62, Badner Bahn: Rettungseinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
+    "name": "R1748-162",
+    "owner": "WL",
+    "parentName": "R1748-162",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "62"
+    ],
+    "relatedStops": [
+     1748
+    ],
+    "time": {
+     "end": "2026-12-10T15:50:00.000+0100",
+     "start": "2026-12-10T14:50:46.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
+    "name": "R1748-399",
+    "owner": "WL",
+    "parentName": "R1748-399",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "LB"
+    ],
+    "relatedStops": [
+     1748
+    ],
+    "time": {
+     "end": "2026-12-10T15:50:00.000+0100",
+     "start": "2026-12-10T14:51:46.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
+    "name": "R1749-162",
+    "owner": "WL",
+    "parentName": "R1749-162",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "62"
+    ],
+    "relatedStops": [
+     1749
+    ],
+    "time": {
+     "end": "2026-12-10T15:50:00.000+0100",
+     "start": "2026-12-10T14:50:46.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
+    "name": "R1749-399",
+    "owner": "WL",
+    "parentName": "R1749-399",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "LB"
+    ],
+    "relatedStops": [
+     1749
+    ],
+    "time": {
+     "end": "2026-12-10T15:50:00.000+0100",
+     "start": "2026-12-10T14:51:46.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
+    "name": "R1751-399",
+    "owner": "WL",
+    "parentName": "R1751-399",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "LB"
+    ],
+    "relatedStops": [
+     1751
+    ],
+    "time": {
+     "end": "2026-12-10T15:50:00.000+0100",
+     "start": "2026-12-10T14:51:46.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
+    "name": "R1752-399",
+    "owner": "WL",
+    "parentName": "R1752-399",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "LB"
+    ],
+    "relatedStops": [
+     1752
+    ],
+    "time": {
+     "end": "2026-12-10T15:50:00.000+0100",
+     "start": "2026-12-10T14:51:46.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
+    "name": "R1753-399",
+    "owner": "WL",
+    "parentName": "R1753-399",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "LB"
+    ],
+    "relatedStops": [
+     1753
+    ],
+    "time": {
+     "end": "2026-12-10T15:50:00.000+0100",
+     "start": "2026-12-10T14:51:46.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
    },
    {
     "alertCause": "undefined alert cause",
@@ -384,26 +508,6 @@
      "start": "2026-12-10T04:40:17.000+0100"
     },
     "title": "Bauarbeiten\nBusse halten Salvatorianerplatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Rettungseinsatz\nEinstieg Peitlgasse\n\n",
-    "name": "R2205-0",
-    "owner": "WL",
-    "parentName": "R2205-0",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedStops": [
-     2205
-    ],
-    "time": {
-     "end": "2026-12-10T14:40:00.000+0100",
-     "start": "2026-12-10T13:42:39.000+0100"
-    },
-    "title": "Rettungseinsatz\nEinstieg Peitlgasse\n\n"
    },
    {
     "alertCause": "undefined alert cause",
@@ -799,6 +903,98 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
+    "name": "R399-162",
+    "owner": "WL",
+    "parentName": "R399-162",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "62"
+    ],
+    "relatedStops": [
+     399
+    ],
+    "time": {
+     "end": "2026-12-10T15:50:00.000+0100",
+     "start": "2026-12-10T14:50:46.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
+    "name": "R399-399",
+    "owner": "WL",
+    "parentName": "R399-399",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "LB"
+    ],
+    "relatedStops": [
+     399
+    ],
+    "time": {
+     "end": "2026-12-10T15:50:00.000+0100",
+     "start": "2026-12-10T14:51:46.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
+    "name": "R400-162",
+    "owner": "WL",
+    "parentName": "R400-162",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "62"
+    ],
+    "relatedStops": [
+     400
+    ],
+    "time": {
+     "end": "2026-12-10T15:50:00.000+0100",
+     "start": "2026-12-10T14:50:46.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
+    "name": "R400-399",
+    "owner": "WL",
+    "parentName": "R400-399",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "LB"
+    ],
+    "relatedStops": [
+     400
+    ],
+    "time": {
+     "end": "2026-12-10T15:50:00.000+0100",
+     "start": "2026-12-10T14:51:46.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
     "description": "Demonstration\nBetrieb ab Johann Strauß Gasse",
     "name": "R693-413",
     "owner": "WL",
@@ -818,6 +1014,29 @@
      "start": "2026-12-10T10:29:20.000+0100"
     },
     "title": "Demonstration\nBetrieb ab Johann Strauß Gasse"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
+    "name": "R831-399",
+    "owner": "WL",
+    "parentName": "R831-399",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "LB"
+    ],
+    "relatedStops": [
+     831
+    ],
+    "time": {
+     "end": "2026-12-10T15:50:00.000+0100",
+     "start": "2026-12-10T14:51:46.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
    },
    {
     "alertCause": "undefined alert cause",
