@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261210-0009-F01, I20260925-0011, I20261210-0018-F01, I20261210-0025-F01, I20260909-0007"
+    "trafficInfoNameList": "I20260925-0011, I20261210-0025-F01, I20260909-0007"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R293-474, R2966-410, R2373-125, R2373-127, R2373-126, R2379-626, R2380-626, R2345-127, R2371-125, R2372-125, R3886-480, R2378-626, R2343-125, R2343-626, R2359-125, R2370-125, R2558-125, R1974-466, R49-102, R50-102, R51-102, R248-102, R251-102, R249-102, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R293-474, R2966-410, R2373-125, R2373-127, R2373-126, R2379-626, R2380-626, R2345-127, R2371-125, R2372-125, R3886-480, R2378-626, R2343-125, R2343-626, R2359-125, R2370-125, R2558-125, R1974-466, R49-102, R50-102, R51-102, R249-102, R248-102, R251-102, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -132,98 +132,6 @@
      "start": "2026-09-25T08:55:00.000+0200"
     },
     "title": "26E: Gleisbauarbeiten"
-   },
-   {
-    "alertCause": "demonstration",
-    "alertCauseId": 122,
-    "attributes": {
-     "relatedLineTypes": {
-      "13A": "ptBusCity"
-     }
-    },
-    "description": "Linie 13A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 13A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 13A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 13A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "13A: Demonstration"
-      }
-     }
-    ],
-    "location": "Schönburgstraße",
-    "name": "I20261210-0009-F01",
-    "owner": "WL",
-    "parentName": "I20261210-0009",
-    "priority": "1",
-    "reasonId": 22,
-    "reasonName": "Demonstration",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "13A"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 413,
-      "lineName": "13A",
-      "vehicleType": "ptBusCity"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-10T14:34:00.000+0100",
-     "end": "2026-12-10T16:40:00.000+0100",
-     "lastUpdate": "2026-12-10T16:18:00.000+0100",
-     "start": "2026-12-10T10:21:00.000+0100"
-    },
-    "title": "13A: Demonstration"
-   },
-   {
-    "alertCause": "accident",
-    "alertCauseId": 77,
-    "attributes": {
-     "relatedLineTypes": {
-      "11A": "ptBusCity"
-     }
-    },
-    "description": "Linie 11A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 11A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 11A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 11A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "11A: Verkehrsunfall"
-      }
-     }
-    ],
-    "location": "Engerthstraße / Stromstraße",
-    "name": "I20261210-0018-F01",
-    "owner": "WL",
-    "parentName": "I20261210-0018",
-    "priority": "1",
-    "reasonId": 12,
-    "reasonName": "Verkehrsunfall",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "11A"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 411,
-      "lineName": "11A",
-      "vehicleType": "ptBusCity"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-10T13:13:00.000+0100",
-     "end": "2026-12-10T16:45:00.000+0100",
-     "lastUpdate": "2026-12-10T16:18:00.000+0100",
-     "start": "2026-12-10T12:42:00.000+0100"
-    },
-    "title": "11A: Verkehrsunfall"
    },
    {
     "alertCause": "police activity",
