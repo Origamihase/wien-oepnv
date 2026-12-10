@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20260925-0011, I20260909-0007, I20261210-0031-F01, I20261210-0031-F02, I20261210-0031-F04, I20261210-0030-F01"
+    "trafficInfoNameList": "I20261210-0032, I20260925-0011, I20260909-0007"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R293-474, R2966-410, R2373-125, R2373-127, R2373-126, R2379-626, R2380-626, R2345-127, R2371-125, R2372-125, R2359-125, R2370-125, R3886-480, R2378-626, R2343-125, R2343-626, R2558-125, R1974-466, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R293-474, R2966-410, R2373-125, R2373-127, R2373-126, R2379-626, R2380-626, R2345-127, R2370-125, R2372-125, R3886-480, R2378-626, R2343-125, R2343-626, R2359-125, R2371-125, R2558-125, R1974-466, R401-101, R1875-101, R1876-101, R1880-101, R1883-101, R1884-101, R1882-101, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -134,189 +134,187 @@
     "title": "26E: Gleisbauarbeiten"
    },
    {
-    "alertCause": "fire",
-    "alertCauseId": 5,
+    "alertCause": "roadway damage",
+    "alertCauseId": 67,
     "attributes": {
      "relatedLineTypes": {
-      "12A": "ptBusCity"
+      "1": "ptTram"
      }
     },
-    "description": "Linie 12A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 12A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "description": "Linie 1: Betrieb nur zwischen Prater Hauptallee und Knöllgasse. Weiterfahrt zum Reumannplatz U. Ersatz: Linien 7A und 15A. Voraussichtliche Dauer: 22:00 Uhr. Grund: Gleisschaden im Bereich Knöllgasse.",
+    "descriptionHTML": "<p><strong>Linie 1: </strong><br>Betrieb nur zwischen Prater Hauptallee und Knöllgasse.<br>Weiterfahrt zum Reumannplatz U.</p><p>Ersatz: Linien 7A und 15A.</p><p>Voraussichtliche Dauer: 22:00 Uhr.</p><p>Grund: Gleisschaden im Bereich Knöllgasse.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p>Linie 12A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 12A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "12A: Feuerwehreinsatz"
+       "descriptionHtml": "<p><strong>Linie 1: </strong><br>Betrieb nur zwischen Prater Hauptallee und Knöllgasse.<br>Weiterfahrt zum Reumannplatz U.</p><p>Ersatz: Linien 7A und 15A.</p><p>Voraussichtliche Dauer: 22:00 Uhr.</p><p>Grund: Gleisschaden im Bereich Knöllgasse.</p>",
+       "descriptionPlain": "Linie 1: Betrieb nur zwischen Prater Hauptallee und Knöllgasse. Weiterfahrt zum Reumannplatz U. Ersatz: Linien 7A und 15A. Voraussichtliche Dauer: 22:00 Uhr. Grund: Gleisschaden im Bereich Knöllgasse.",
+       "title": "1: Gleisschaden"
       }
      }
     ],
-    "location": "Margaretenstraße / Ramperstorffergasse",
-    "name": "I20261210-0030-F01",
+    "location": "Knöllgasse",
+    "name": "I20261210-0032",
     "owner": "WL",
-    "parentName": "I20261210-0030",
+    "parentName": "I20261210-0032",
     "priority": "1",
-    "reasonId": 11,
-    "reasonName": "Feuerwehreinsatz",
+    "reasonId": 28,
+    "reasonName": "Gleisschaden",
     "refTrafficInfoCategoryId": 2,
     "relatedLines": [
-     "12A"
+     "1"
     ],
     "relatedLinesDetails": [
      {
-      "lineId": 412,
-      "lineName": "12A",
-      "vehicleType": "ptBusCity"
-     }
-    ],
-    "status": "resolved",
-    "time": {
-     "created": "2026-12-10T19:24:00.000+0100",
-     "end": "2026-12-10T20:28:00.000+0100",
-     "lastUpdate": "2026-12-10T20:28:00.000+0100",
-     "resume": "2026-12-10T20:28:00.000+0100",
-     "start": "2026-12-10T19:17:00.000+0100"
-    },
-    "title": "12A: Feuerwehreinsatz"
-   },
-   {
-    "alertCause": "level crossing failure",
-    "alertCauseId": 40,
-    "attributes": {
-     "relatedLineTypes": {
-      "16A": "ptBusCity"
-     }
-    },
-    "description": "Linie 16A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 16A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 16A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 16A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "16A: Störung an einem Bahnübergang"
-      }
-     }
-    ],
-    "location": "Himberger Straße",
-    "name": "I20261210-0031-F01",
-    "owner": "WL",
-    "parentName": "I20261210-0031",
-    "priority": "1",
-    "reasonId": 42,
-    "reasonName": "Störung an einem Bahnübergang",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "16A"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 416,
-      "lineName": "16A",
-      "vehicleType": "ptBusCity"
+      "lineId": 101,
+      "lineName": "1",
+      "vehicleType": "ptTram"
      }
     ],
     "status": "active",
     "time": {
-     "created": "2026-12-10T20:25:00.000+0100",
-     "lastUpdate": "2026-12-10T20:25:00.000+0100",
-     "resume": "2026-12-10T20:25:00.000+0100",
-     "start": "2026-12-10T20:23:00.000+0100"
+     "created": "2026-12-10T20:56:00.000+0100",
+     "lastUpdate": "2026-12-10T20:56:00.000+0100",
+     "start": "2026-12-10T20:55:00.000+0100"
     },
-    "title": "16A: Störung an einem Bahnübergang"
+    "title": "1: Gleisschaden"
    },
    {
-    "alertCause": "level crossing failure",
-    "alertCauseId": 40,
-    "attributes": {
-     "relatedLineTypes": {
-      "17A": "ptBusCity"
-     }
-    },
-    "description": "Linie 17A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 17A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 17A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 17A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "17A: Störung an einem Bahnübergang"
-      }
-     }
-    ],
-    "location": "Himberger Straße",
-    "name": "I20261210-0031-F02",
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nGleisschaden",
+    "name": "R1875-101",
     "owner": "WL",
-    "parentName": "I20261210-0031",
+    "parentName": "R1875-101",
     "priority": "1",
-    "reasonId": 42,
-    "reasonName": "Störung an einem Bahnübergang",
-    "refTrafficInfoCategoryId": 2,
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
     "relatedLines": [
-     "17A"
+     "1"
     ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 417,
-      "lineName": "17A",
-      "vehicleType": "ptBusCity"
-     }
+    "relatedStops": [
+     1875
     ],
-    "status": "active",
     "time": {
-     "created": "2026-12-10T20:25:00.000+0100",
-     "lastUpdate": "2026-12-10T20:25:00.000+0100",
-     "resume": "2026-12-10T20:25:00.000+0100",
-     "start": "2026-12-10T20:23:00.000+0100"
+     "end": "2026-12-10T22:30:00.000+0100",
+     "start": "2026-12-10T20:57:57.000+0100"
     },
-    "title": "17A: Störung an einem Bahnübergang"
+    "title": "Fahrtbehinderung\nGleisschaden"
    },
    {
-    "alertCause": "level crossing failure",
-    "alertCauseId": 40,
-    "attributes": {
-     "relatedLineTypes": {
-      "67B": "ptBusCity"
-     }
-    },
-    "description": "Linie 67B: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 67B: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 67B: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 67B: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "67B: Störung an einem Bahnübergang"
-      }
-     }
-    ],
-    "location": "Himberger Straße",
-    "name": "I20261210-0031-F04",
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nGleisschaden",
+    "name": "R1876-101",
     "owner": "WL",
-    "parentName": "I20261210-0031",
+    "parentName": "R1876-101",
     "priority": "1",
-    "reasonId": 42,
-    "reasonName": "Störung an einem Bahnübergang",
-    "refTrafficInfoCategoryId": 2,
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
     "relatedLines": [
-     "67B"
+     "1"
     ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 267,
-      "lineName": "67B",
-      "vehicleType": "ptBusCity"
-     }
+    "relatedStops": [
+     1876
     ],
-    "status": "active",
     "time": {
-     "created": "2026-12-10T20:25:00.000+0100",
-     "lastUpdate": "2026-12-10T20:25:00.000+0100",
-     "resume": "2026-12-10T20:25:00.000+0100",
-     "start": "2026-12-10T20:23:00.000+0100"
+     "end": "2026-12-10T22:30:00.000+0100",
+     "start": "2026-12-10T20:57:57.000+0100"
     },
-    "title": "67B: Störung an einem Bahnübergang"
+    "title": "Fahrtbehinderung\nGleisschaden"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Gleisschaden\nBetrieb ab Knöllgasse ",
+    "name": "R1880-101",
+    "owner": "WL",
+    "parentName": "R1880-101",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "1"
+    ],
+    "relatedStops": [
+     1880
+    ],
+    "time": {
+     "end": "2026-12-10T22:30:00.000+0100",
+     "start": "2026-12-10T20:58:27.000+0100"
+    },
+    "title": "Gleisschaden\nBetrieb ab Knöllgasse "
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Gleisschaden\nBetrieb ab Knöllgasse ",
+    "name": "R1882-101",
+    "owner": "WL",
+    "parentName": "R1882-101",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "1"
+    ],
+    "relatedStops": [
+     1882
+    ],
+    "time": {
+     "end": "2026-12-10T22:30:00.000+0100",
+     "start": "2026-12-10T20:58:27.000+0100"
+    },
+    "title": "Gleisschaden\nBetrieb ab Knöllgasse "
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Gleisschaden\nBetrieb ab Knöllgasse ",
+    "name": "R1883-101",
+    "owner": "WL",
+    "parentName": "R1883-101",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "1"
+    ],
+    "relatedStops": [
+     1883
+    ],
+    "time": {
+     "end": "2026-12-10T22:30:00.000+0100",
+     "start": "2026-12-10T20:58:27.000+0100"
+    },
+    "title": "Gleisschaden\nBetrieb ab Knöllgasse "
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Gleisschaden\nZüge halten bei Linie 6",
+    "name": "R1884-101",
+    "owner": "WL",
+    "parentName": "R1884-101",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "1"
+    ],
+    "relatedStops": [
+     1884
+    ],
+    "time": {
+     "end": "2026-12-10T22:30:00.000+0100",
+     "start": "2026-12-10T20:58:27.000+0100"
+    },
+    "title": "Gleisschaden\nZüge halten bei Linie 6"
    },
    {
     "alertCause": "undefined alert cause",
@@ -731,6 +729,29 @@
      "start": "2026-12-10T00:00:03.000+0100"
     },
     "title": "Bauarbeiten\nBetrieb ab Vivariumstraße 2"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Gleisschaden \nUmleitung zum Reumannplatz ",
+    "name": "R401-101",
+    "owner": "WL",
+    "parentName": "R401-101",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "1"
+    ],
+    "relatedStops": [
+     401
+    ],
+    "time": {
+     "end": "2026-12-10T22:30:00.000+0100",
+     "start": "2026-12-10T20:57:24.000+0100"
+    },
+    "title": "Gleisschaden \nUmleitung zum Reumannplatz "
    },
    {
     "alertCause": "undefined alert cause",

@@ -13,7 +13,7 @@
     "name": "aufzugsservice",
     "refPoiCategoryGroupId": -1,
     "title": "Aufzugsservice",
-    "trafficInfoNameList": "ftazW_1031285, ftazW_41, ftazW_42, ftazW_82, ftazW_1031271"
+    "trafficInfoNameList": "ftazW_42, ftazW_82, ftazW_1031271"
    }
   ],
   "poiCategoryGroups": [
@@ -2470,82 +2470,6 @@
      "start": "2026-12-11T01:15:00.000+0100"
     },
     "title": "Donaustadtbrücke"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "attributes": {
-     "ausBis": "11.12.2026 00:45",
-     "ausVon": "10.12.2026 20:45",
-     "location": "U2 Mittelbahnsteig - Ausgang Kapellenweg",
-     "rbls": [
-      4252,
-      4271
-     ],
-     "reason": "",
-     "relatedLines": [
-      "U2"
-     ],
-     "station": "Donauspital",
-     "status": "geplante Wartung",
-     "towards": "U2 beide Richtungen"
-    },
-    "description": "U2 Mittelbahnsteig - Ausgang Kapellenweg",
-    "elevatorId": "DP 02",
-    "name": "ftazW_1031285",
-    "parentName": "ftazW_1031285",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refPoiCategoryId": -1,
-    "relatedLines": [
-     "U2"
-    ],
-    "relatedStops": [
-     4252,
-     4271
-    ],
-    "time": {
-     "end": "2026-12-11T00:45:00.000+0100",
-     "start": "2026-12-10T20:45:00.000+0100"
-    },
-    "title": "Donauspital"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "attributes": {
-     "ausBis": "11.12.2026 00:45",
-     "ausVon": "10.12.2026 20:45",
-     "location": "U1 Bahnsteig Richtung Leopoldau - Ausgang Schüttaustraße",
-     "rbls": [
-      4123
-     ],
-     "reason": "",
-     "relatedLines": [
-      "U1"
-     ],
-     "station": "Kaisermühlen-VIC",
-     "status": "geplante Wartung",
-     "towards": "U1 Leopoldau"
-    },
-    "description": "U1 Bahnsteig Richtung Leopoldau - Ausgang Schüttaustraße",
-    "elevatorId": "KM 01",
-    "name": "ftazW_41",
-    "parentName": "ftazW_41",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refPoiCategoryId": -1,
-    "relatedLines": [
-     "U1"
-    ],
-    "relatedStops": [
-     4123
-    ],
-    "time": {
-     "end": "2026-12-11T00:45:00.000+0100",
-     "start": "2026-12-10T20:45:00.000+0100"
-    },
-    "title": "Kaisermühlen-VIC"
    },
    {
     "alertCause": "undefined alert cause",
