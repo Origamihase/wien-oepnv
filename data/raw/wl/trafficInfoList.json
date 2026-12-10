@@ -6,7 +6,7 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261210-0004-F01, I20261210-0006, I20260925-0011, I20260909-0007"
+    "trafficInfoNameList": "I20261210-0004-F01, I20261210-0006, I20260925-0011, I20260909-0007, I20261210-0007"
    },
    {
     "id": 3,
@@ -225,6 +225,75 @@
      "start": "2026-12-10T07:54:00.000+0100"
     },
     "title": "U2: Betriebsstörung"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "attributes": {
+     "relatedLineTypes": {
+      "1": "ptTram",
+      "2": "ptTram",
+      "71": "ptTram",
+      "D": "ptTram"
+     }
+    },
+    "description": "Linie 1: Unregelmäßige Intervalle in beiden Richtungen. Linie 2: Unregelmäßige Intervalle in beiden Richtungen. Linie D: Unregelmäßige Intervalle in beiden Richtungen. Linie 71: Unregelmäßige Intervalle in beiden Richtungen. Grund: Ampelstörung.",
+    "descriptionHTML": "<p><strong>Linie 1:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br><br><strong>Linie 2:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br><br><strong>Linie D:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br><br><strong>Linie 71:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Ampelstörung.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p><strong>Linie 1:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br><br><strong>Linie 2:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br><br><strong>Linie D:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br><br><strong>Linie 71:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Ampelstörung.</p>",
+       "descriptionPlain": "Linie 1: Unregelmäßige Intervalle in beiden Richtungen. Linie 2: Unregelmäßige Intervalle in beiden Richtungen. Linie D: Unregelmäßige Intervalle in beiden Richtungen. Linie 71: Unregelmäßige Intervalle in beiden Richtungen. Grund: Ampelstörung.",
+       "title": "1, 2, D, 71: Ampelstörung"
+      }
+     }
+    ],
+    "name": "I20261210-0007",
+    "owner": "WL",
+    "parentName": "I20261210-0007",
+    "priority": "1",
+    "reasonId": 30,
+    "reasonName": "Ampelstörung",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "1",
+     "2",
+     "D",
+     "71"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 101,
+      "lineName": "1",
+      "vehicleType": "ptTram"
+     },
+     {
+      "lineId": 102,
+      "lineName": "2",
+      "vehicleType": "ptTram"
+     },
+     {
+      "lineId": 136,
+      "lineName": "D",
+      "vehicleType": "ptTram"
+     },
+     {
+      "lineId": 171,
+      "lineName": "71",
+      "vehicleType": "ptTram"
+     }
+    ],
+    "relatedStops": [
+     55
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-10T08:06:00.000+0100",
+     "lastUpdate": "2026-12-10T08:26:00.000+0100",
+     "resume": "2026-12-10T08:03:00.000+0100",
+     "start": "2026-12-10T08:03:00.000+0100"
+    },
+    "title": "1, 2, D, 71: Ampelstörung"
    },
    {
     "alertCause": "undefined alert cause",
