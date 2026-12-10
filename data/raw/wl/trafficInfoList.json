@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261210-0009, I20261210-0014-F01, I20261210-0019, I20260925-0011, I20261210-0013-F01, I20261210-0013-F02, I20260909-0007, I20261210-0015-F01, I20261210-0015-F02, I20261210-0017, I20261210-0018, I20261210-0011"
+    "trafficInfoNameList": "I20261210-0009, I20261210-0014-F01, I20261210-0019, I20261210-0018-F01, I20261210-0018-F02, I20261210-0021, I20260925-0011, I20260909-0007, I20261210-0017-F01, I20261210-0020, I20261210-0015-F02"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R293-474, R2966-410, R2373-125, R2373-127, R2373-126, R2379-626, R2380-626, R2345-127, R2371-125, R2372-125, R3886-480, R2378-626, R2343-125, R2343-626, R2359-125, R2370-125, R2558-125, R1974-466, R693-413, R404-0, R670-412, R771-412, R1473-412, R1474-412, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R293-474, R2966-410, R2373-125, R2373-127, R2373-126, R2379-626, R2380-626, R2345-127, R2371-125, R2372-125, R2378-626, R2343-125, R2343-626, R2359-125, R2370-125, R3886-480, R2558-125, R1974-466, R693-413, R1473-412, R1474-412, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -179,148 +179,6 @@
     "title": "13A: Demonstration"
    },
    {
-    "alertCause": "accident",
-    "alertCauseId": 77,
-    "attributes": {
-     "relatedLineTypes": {
-      "31A": "ptBusCity"
-     }
-    },
-    "description": "Linie 31A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsunfall.",
-    "descriptionHTML": "<p>Linie 31A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Verkehrsunfall.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 31A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Verkehrsunfall.</p>",
-       "descriptionPlain": "Linie 31A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsunfall.",
-       "title": "31A: Verkehrsunfall"
-      }
-     }
-    ],
-    "name": "I20261210-0011",
-    "owner": "WL",
-    "parentName": "I20261210-0011",
-    "priority": "1",
-    "reasonId": 12,
-    "reasonName": "Verkehrsunfall",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "31A"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 431,
-      "lineName": "31A",
-      "vehicleType": "ptBusCity"
-     }
-    ],
-    "status": "resolved",
-    "time": {
-     "created": "2026-12-10T11:11:00.000+0100",
-     "end": "2026-12-10T12:59:00.000+0100",
-     "lastUpdate": "2026-12-10T12:59:00.000+0100",
-     "resume": "2026-12-10T11:10:00.000+0100",
-     "start": "2026-12-10T11:10:00.000+0100"
-    },
-    "title": "31A: Verkehrsunfall"
-   },
-   {
-    "alertCause": "emergency medical services",
-    "alertCauseId": 14,
-    "attributes": {
-     "relatedLineTypes": {
-      "5": "ptTram"
-     }
-    },
-    "description": "Linie 5: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 5: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 5: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 5: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "5: Rettungseinsatz"
-      }
-     }
-    ],
-    "name": "I20261210-0013-F01",
-    "owner": "WL",
-    "parentName": "I20261210-0013",
-    "priority": "1",
-    "reasonId": 9,
-    "reasonName": "Rettungseinsatz",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "5"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 105,
-      "lineName": "5",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "relatedStops": [
-     359
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-10T11:41:00.000+0100",
-     "lastUpdate": "2026-12-10T11:41:00.000+0100",
-     "resume": "2026-12-10T11:41:00.000+0100",
-     "start": "2026-12-10T11:18:00.000+0100"
-    },
-    "title": "5: Rettungseinsatz"
-   },
-   {
-    "alertCause": "emergency medical services",
-    "alertCauseId": 14,
-    "attributes": {
-     "relatedLineTypes": {
-      "12": "ptTram"
-     }
-    },
-    "description": "Linie 12: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 12: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 12: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 12: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "12: Rettungseinsatz"
-      }
-     }
-    ],
-    "name": "I20261210-0013-F02",
-    "owner": "WL",
-    "parentName": "I20261210-0013",
-    "priority": "1",
-    "reasonId": 9,
-    "reasonName": "Rettungseinsatz",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "12"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 112,
-      "lineName": "12",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "relatedStops": [
-     359
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-10T11:41:00.000+0100",
-     "lastUpdate": "2026-12-10T11:41:00.000+0100",
-     "resume": "2026-12-10T11:41:00.000+0100",
-     "start": "2026-12-10T11:18:00.000+0100"
-    },
-    "title": "12: Rettungseinsatz"
-   },
-   {
     "alertCause": "defective vehicle",
     "alertCauseId": 53,
     "attributes": {
@@ -373,54 +231,6 @@
     "alertCauseId": 14,
     "attributes": {
      "relatedLineTypes": {
-      "6": "ptTram"
-     }
-    },
-    "description": "Linie 6: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 6: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 6: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 6: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "6: Rettungseinsatz"
-      }
-     }
-    ],
-    "name": "I20261210-0015-F01",
-    "owner": "WL",
-    "parentName": "I20261210-0015",
-    "priority": "1",
-    "reasonId": 9,
-    "reasonName": "Rettungseinsatz",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "6"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 106,
-      "lineName": "6",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "relatedStops": [
-     404
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-10T11:52:00.000+0100",
-     "lastUpdate": "2026-12-10T11:52:00.000+0100",
-     "resume": "2026-12-10T11:52:00.000+0100",
-     "start": "2026-12-10T11:45:00.000+0100"
-    },
-    "title": "6: Rettungseinsatz"
-   },
-   {
-    "alertCause": "emergency medical services",
-    "alertCauseId": 14,
-    "attributes": {
-     "relatedLineTypes": {
       "11": "ptTram"
      }
     },
@@ -455,11 +265,12 @@
     "relatedStops": [
      404
     ],
-    "status": "active",
+    "status": "resolved",
     "time": {
      "created": "2026-12-10T11:52:00.000+0100",
-     "lastUpdate": "2026-12-10T11:52:00.000+0100",
-     "resume": "2026-12-10T11:52:00.000+0100",
+     "end": "2026-12-10T13:27:00.000+0100",
+     "lastUpdate": "2026-12-10T13:27:00.000+0100",
+     "resume": "2026-12-10T13:27:00.000+0100",
      "start": "2026-12-10T11:45:00.000+0100"
     },
     "title": "11: Rettungseinsatz"
@@ -472,19 +283,19 @@
       "12A": "ptBusCity"
      }
     },
-    "description": "Die Linie 12A wird in Richtung Eichenstraße zwischen Auf der Schmelz und Grenzgasse über Johnstraße - Felberstraße umgeleitet. Voraussichtliche Dauer: 13:30 Uhr. Grund: Rettungseinsatz im Bereich Schanzstraße.",
-    "descriptionHTML": "<p>Die Linie 12A wird in Richtung Eichenstraße zwischen Auf der Schmelz und Grenzgasse über Johnstraße - Felberstraße umgeleitet.</p><p>Voraussichtliche Dauer: 13:30 Uhr.</p><p>Grund: Rettungseinsatz im Bereich Schanzstraße.</p>",
+    "description": "Linie 12A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 12A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p>Die Linie 12A wird in Richtung Eichenstraße zwischen Auf der Schmelz und Grenzgasse über Johnstraße - Felberstraße umgeleitet.</p><p>Voraussichtliche Dauer: 13:30 Uhr.</p><p>Grund: Rettungseinsatz im Bereich Schanzstraße.</p>",
-       "descriptionPlain": "Die Linie 12A wird in Richtung Eichenstraße zwischen Auf der Schmelz und Grenzgasse über Johnstraße - Felberstraße umgeleitet. Voraussichtliche Dauer: 13:30 Uhr. Grund: Rettungseinsatz im Bereich Schanzstraße.",
+       "descriptionHtml": "<p>Linie 12A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 12A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
        "title": "12A: Rettungseinsatz"
       }
      }
     ],
     "location": "Schanzstraße",
-    "name": "I20261210-0017",
+    "name": "I20261210-0017-F01",
     "owner": "WL",
     "parentName": "I20261210-0017",
     "priority": "1",
@@ -503,8 +314,9 @@
     ],
     "status": "active",
     "time": {
-     "created": "2026-12-10T12:28:00.000+0100",
-     "lastUpdate": "2026-12-10T12:36:00.000+0100",
+     "created": "2026-12-10T13:07:00.000+0100",
+     "lastUpdate": "2026-12-10T13:07:00.000+0100",
+     "resume": "2026-12-10T13:07:00.000+0100",
      "start": "2026-12-10T12:27:00.000+0100"
     },
     "title": "12A: Rettungseinsatz"
@@ -517,19 +329,19 @@
       "11A": "ptBusCity"
      }
     },
-    "description": "Die Linie 11A fährt derzeit nicht zwischen Friedrich-Engels-Platz und Allerheiligengasse. Voraussichtliche Dauer: 13:30 Uhr. Grund: Verkehrsunfall im Bereich Engerthstraße # Stromstraße.",
-    "descriptionHTML": "<p>Die Linie 11A fährt derzeit nicht zwischen Friedrich-Engels-Platz und Allerheiligengasse.</p><p>Voraussichtliche Dauer: 13:30 Uhr.</p><p>Grund: Verkehrsunfall im Bereich Engerthstraße # Stromstraße.</p>",
+    "description": "Linie 11A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 11A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p>Die Linie 11A fährt derzeit nicht zwischen Friedrich-Engels-Platz und Allerheiligengasse.</p><p>Voraussichtliche Dauer: 13:30 Uhr.</p><p>Grund: Verkehrsunfall im Bereich Engerthstraße # Stromstraße.</p>",
-       "descriptionPlain": "Die Linie 11A fährt derzeit nicht zwischen Friedrich-Engels-Platz und Allerheiligengasse. Voraussichtliche Dauer: 13:30 Uhr. Grund: Verkehrsunfall im Bereich Engerthstraße # Stromstraße.",
+       "descriptionHtml": "<p>Linie 11A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 11A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
        "title": "11A: Verkehrsunfall"
       }
      }
     ],
     "location": "Engerthstraße / Stromstraße",
-    "name": "I20261210-0018",
+    "name": "I20261210-0018-F01",
     "owner": "WL",
     "parentName": "I20261210-0018",
     "priority": "1",
@@ -548,11 +360,58 @@
     ],
     "status": "active",
     "time": {
-     "created": "2026-12-10T12:49:00.000+0100",
-     "lastUpdate": "2026-12-10T12:49:00.000+0100",
+     "created": "2026-12-10T13:13:00.000+0100",
+     "lastUpdate": "2026-12-10T13:13:00.000+0100",
+     "resume": "2026-12-10T13:13:00.000+0100",
      "start": "2026-12-10T12:42:00.000+0100"
     },
     "title": "11A: Verkehrsunfall"
+   },
+   {
+    "alertCause": "accident",
+    "alertCauseId": 77,
+    "attributes": {
+     "relatedLineTypes": {
+      "5A": "ptBusCity"
+     }
+    },
+    "description": "Linie 5A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 5A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 5A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 5A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "5A: Verkehrsunfall"
+      }
+     }
+    ],
+    "location": "Engerthstraße / Stromstraße",
+    "name": "I20261210-0018-F02",
+    "owner": "WL",
+    "parentName": "I20261210-0018",
+    "priority": "1",
+    "reasonId": 12,
+    "reasonName": "Verkehrsunfall",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "5A"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 405,
+      "lineName": "5A",
+      "vehicleType": "ptBusCity"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-10T13:13:00.000+0100",
+     "end": "2026-12-10T13:59:00.000+0100",
+     "lastUpdate": "2026-12-10T13:25:00.000+0100",
+     "start": "2026-12-10T12:42:00.000+0100"
+    },
+    "title": "5A: Verkehrsunfall"
    },
    {
     "alertCause": "emergency medical services",
@@ -601,6 +460,96 @@
      "start": "2026-12-10T12:50:00.000+0100"
     },
     "title": "U3: Rettungseinsatz"
+   },
+   {
+    "alertCause": "vandalism",
+    "alertCauseId": 16,
+    "attributes": {
+     "relatedLineTypes": {
+      "U1": "ptMetro"
+     }
+    },
+    "description": "Linie U1: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verunreinigung.",
+    "descriptionHTML": "<p><strong>Linie U1:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Verunreinigung.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p><strong>Linie U1:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Verunreinigung.</p>",
+       "descriptionPlain": "Linie U1: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verunreinigung.",
+       "title": "U1: Fahrzeugausfall wegen Verunreinigung"
+      }
+     }
+    ],
+    "name": "I20261210-0020",
+    "owner": "WL",
+    "parentName": "I20261210-0020",
+    "priority": "1",
+    "reasonId": 36,
+    "reasonName": "Verunreinigung",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "U1"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 301,
+      "lineName": "U1",
+      "vehicleType": "ptMetro"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-10T13:16:00.000+0100",
+     "lastUpdate": "2026-12-10T13:16:00.000+0100",
+     "resume": "2026-12-10T13:15:00.000+0100",
+     "start": "2026-12-10T13:15:00.000+0100"
+    },
+    "title": "U1: Fahrzeugausfall wegen Verunreinigung"
+   },
+   {
+    "alertCause": "vehicle on the line",
+    "alertCauseId": 71,
+    "attributes": {
+     "relatedLineTypes": {
+      "9": "ptTram"
+     }
+    },
+    "description": "Linie 9: Fahrtbehinderung in Richtung Gersthof S. Voraussichtliche Dauer: 14:00 Uhr. Grund: Falschparker im Bereich Vinzenzgasse 1.",
+    "descriptionHTML": "<p><strong>Linie 9:</strong><br>Fahrtbehinderung in Richtung Gersthof S.</p><p>Voraussichtliche Dauer: 14:00 Uhr.</p><p>Grund: Falschparker im Bereich Vinzenzgasse 1.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p><strong>Linie 9:</strong><br>Fahrtbehinderung in Richtung Gersthof S.</p><p>Voraussichtliche Dauer: 14:00 Uhr.</p><p>Grund: Falschparker im Bereich Vinzenzgasse 1.</p>",
+       "descriptionPlain": "Linie 9: Fahrtbehinderung in Richtung Gersthof S. Voraussichtliche Dauer: 14:00 Uhr. Grund: Falschparker im Bereich Vinzenzgasse 1.",
+       "title": "9: Falschparker"
+      }
+     }
+    ],
+    "location": "Vinzenzgasse 1",
+    "name": "I20261210-0021",
+    "owner": "WL",
+    "parentName": "I20261210-0021",
+    "priority": "1",
+    "reasonId": 25,
+    "reasonName": "Falschparker",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "9"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 109,
+      "lineName": "9",
+      "vehicleType": "ptTram"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-10T13:30:00.000+0100",
+     "lastUpdate": "2026-12-10T13:30:00.000+0100",
+     "start": "2026-12-10T13:29:00.000+0100"
+    },
+    "title": "9: Falschparker"
    },
    {
     "alertCause": "undefined alert cause",
@@ -1065,49 +1014,6 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Rettungseinsatz\nZüge halten in der Favoritenstraße\n\n",
-    "name": "R404-0",
-    "owner": "WL",
-    "parentName": "R404-0",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedStops": [
-     404
-    ],
-    "time": {
-     "end": "2026-12-10T13:06:00.000+0100",
-     "start": "2026-12-10T12:07:31.000+0100"
-    },
-    "title": "Rettungseinsatz\nZüge halten in der Favoritenstraße\n\n"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
-    "name": "R670-412",
-    "owner": "WL",
-    "parentName": "R670-412",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "12A"
-    ],
-    "relatedStops": [
-     670
-    ],
-    "time": {
-     "end": "2026-12-10T13:28:00.000+0100",
-     "start": "2026-12-10T12:29:01.000+0100"
-    },
-    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
     "description": "Demonstration\nBetrieb ab Johann Strauß Gasse",
     "name": "R693-413",
     "owner": "WL",
@@ -1127,29 +1033,6 @@
      "start": "2026-12-10T10:29:20.000+0100"
     },
     "title": "Demonstration\nBetrieb ab Johann Strauß Gasse"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
-    "name": "R771-412",
-    "owner": "WL",
-    "parentName": "R771-412",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "12A"
-    ],
-    "relatedStops": [
-     771
-    ],
-    "time": {
-     "end": "2026-12-10T13:28:00.000+0100",
-     "start": "2026-12-10T12:29:01.000+0100"
-    },
-    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
    },
    {
     "alertCause": "undefined alert cause",
