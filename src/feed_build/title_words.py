@@ -126,6 +126,9 @@ _BOARD_JOINING_WORDS = frozenset({
 })
 
 
+_CLOSING_MARKS = ".!? "
+
+
 def _board_lines(text: str) -> str:
     """*text* as one line, without the display's arrows."""
     return " ".join(word for word in text.split() if word not in ("<", ">"))
@@ -151,7 +154,12 @@ def _board_split(title_out: str, board: str) -> tuple[str, str] | None:
         return None
     match = _TITLE_BODY_RE.match(title_out)
     body = match.group(1) if match else title_out
-    if _board_lines(body).casefold() != f"{cause} {fragment}".casefold():
+    # The title has lost the board's closing mark by now
+    # (``_first_title_sentence``), the board keeps it: "38A: Wetterlage
+    # Derzeit kein Betrieb" over "Wetterlage\nDerzeit kein Betrieb!"
+    # (08.12.2026) did not split, and the duplicate check left the text only
+    # "[Seit 20:37]". The comparison ignores the closing mark on both sides.
+    if _board_lines(body).rstrip(_CLOSING_MARKS).casefold() != f"{cause} {fragment}".rstrip(_CLOSING_MARKS).casefold():
         return None
     return f"{title_out[: match.start(1)] if match else ''}{cause}", fragment
 

@@ -6,7 +6,7 @@ issues #2228 and #2229. Texts from the WL cache of 26.11.2026.
 
 from __future__ import annotations
 
-from src.feed_build.title_words import _board_split, _reason_and_fragment
+from src.feed_build.title_words import _board_split, _finish_reason_title, _reason_and_fragment
 
 
 def test_the_first_board_line_is_the_cause() -> None:
@@ -50,3 +50,15 @@ def test_board_lines_that_are_no_cause_stay_one_line() -> None:
 def test_the_board_must_be_the_title() -> None:
     # A description that says more than the title is WL's text, not the board.
     assert _board_split("31: Witterung", "Witterung\nEinstieg bei Linie 1") is None
+
+
+def test_the_closing_mark_the_title_lost_still_splits() -> None:
+    # 38A on 08.12.2026 (KI-Wächter issue #2258): the title had lost the "!"
+    # the board keeps, the split failed and the text read only "[Seit 20:37]".
+    title = "38A: Wetterlage Derzeit kein Betrieb"
+    board = "Wetterlage\nDerzeit kein Betrieb!"
+    assert _reason_and_fragment(title, board) == ("38A: Wetterlage", "Derzeit kein Betrieb!")
+    short_title, summary = _finish_reason_title(title, "", "", split=True, board=board)
+    assert (short_title, summary) == ("38A: Wetterlage", "Derzeit kein Betrieb!")
+    # Another text is still no board, closing mark or not.
+    assert _board_split(title, "Wetterlage\nDerzeit kein Betrieb, bitte warten!") is None

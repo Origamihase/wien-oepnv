@@ -50,7 +50,10 @@ verdrängt eine andere Störung.
   beginnt, auf einem Substantiv oder einer Zahl endet (nicht „Derzeit
   längere\nWartezeiten!“), nicht auf einem Bindewort und selbst keine Maßnahme
   oder Linie nennt („Züge halten bei\nLinie 31“ und „Linien 25 und 26\nBetrieb ab …“
-  bleiben eine Zeile). Vorher stand der ganze Ticker im Titel und der Text nur
+  bleiben eine Zeile). Das Satzzeichen am Ende zählt beim Vergleich von Titel
+  und Tafel nicht: Der Titel hat es zu diesem Zeitpunkt schon verloren
+  („38A: Wetterlage Derzeit kein Betrieb“ unter „Wetterlage\nDerzeit kein
+  Betrieb!“, 08.12.2026, KI-Wächter #2258). Vorher stand der ganze Ticker im Titel und der Text nur
   aus der Zeitzeile („[Seit 10:18]“, KI-Wächter #2228, #2229). Nennt die Beschreibung die Folge
   schon, bleibt sie, wie sie ist. Wiederholt sie nur Ursache und Folge, ersetzt
   die Folge sie. Sonst steht die Folge vorn, und gekürzt wird hinter dem letzten
