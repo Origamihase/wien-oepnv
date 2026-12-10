@@ -6,7 +6,7 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261210-0028, I20260925-0011, I20261210-0025-F01, I20261210-0027-F01, I20260909-0007"
+    "trafficInfoNameList": "I20261210-0028, I20260925-0011, I20261210-0027-F01, I20260909-0007, I20261210-0029"
    },
    {
     "id": 3,
@@ -134,52 +134,6 @@
     "title": "26E: Gleisbauarbeiten"
    },
    {
-    "alertCause": "police activity",
-    "alertCauseId": 3,
-    "attributes": {
-     "relatedLineTypes": {
-      "2": "ptTram"
-     }
-    },
-    "description": "Linie 2: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 2: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 2: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 2: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "2: Polizeieinsatz"
-      }
-     }
-    ],
-    "location": "Neulerchenfelder Straße 49",
-    "name": "I20261210-0025-F01",
-    "owner": "WL",
-    "parentName": "I20261210-0025",
-    "priority": "1",
-    "reasonId": 47,
-    "reasonName": "Polizeieinsatz",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "2"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 102,
-      "lineName": "2",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-10T16:20:00.000+0100",
-     "lastUpdate": "2026-12-10T16:20:00.000+0100",
-     "resume": "2026-12-10T16:20:00.000+0100",
-     "start": "2026-12-10T16:18:00.000+0100"
-    },
-    "title": "2: Polizeieinsatz"
-   },
-   {
     "alertCause": "heavy traffic",
     "alertCauseId": 60,
     "attributes": {
@@ -274,6 +228,51 @@
      "start": "2026-12-10T17:08:00.000+0100"
     },
     "title": "U2: Betriebsstörung"
+   },
+   {
+    "alertCause": "emergency medical services",
+    "alertCauseId": 14,
+    "attributes": {
+     "relatedLineTypes": {
+      "58A": "ptBusCity"
+     }
+    },
+    "description": "Linie 58A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Rettungseinsatz.",
+    "descriptionHTML": "<p>Linie 58A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Rettungseinsatz.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 58A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Rettungseinsatz.</p>",
+       "descriptionPlain": "Linie 58A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Rettungseinsatz.",
+       "title": "58A: Rettungseinsatz"
+      }
+     }
+    ],
+    "name": "I20261210-0029",
+    "owner": "WL",
+    "parentName": "I20261210-0029",
+    "priority": "1",
+    "reasonId": 9,
+    "reasonName": "Rettungseinsatz",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "58A"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 458,
+      "lineName": "58A",
+      "vehicleType": "ptBusCity"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-10T18:50:00.000+0100",
+     "lastUpdate": "2026-12-10T18:50:00.000+0100",
+     "resume": "2026-12-10T18:50:00.000+0100",
+     "start": "2026-12-10T18:50:00.000+0100"
+    },
+    "title": "58A: Rettungseinsatz"
    },
    {
     "alertCause": "undefined alert cause",
