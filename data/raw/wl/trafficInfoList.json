@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261210-0009, I20261210-0014-F01, I20261210-0019, I20261210-0018-F01, I20261210-0018-F02, I20261210-0021, I20260925-0011, I20260909-0007, I20261210-0017-F01, I20261210-0020, I20261210-0015-F02"
+    "trafficInfoNameList": "I20261210-0009, I20261210-0014-F01, I20261210-0019, I20261210-0018-F01, I20261210-0023, I20261210-0018-F02, I20260925-0011, I20260909-0007, I20261210-0020, I20261210-0022, I20261210-0017-F01"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R293-474, R2966-410, R2373-125, R2373-127, R2373-126, R2379-626, R2380-626, R2345-127, R2371-125, R2372-125, R2378-626, R2343-125, R2343-626, R2359-125, R2370-125, R3886-480, R2558-125, R1974-466, R693-413, R1473-412, R1474-412, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R293-474, R2966-410, R2372-125, R2373-125, R2373-127, R2373-126, R2379-626, R2380-626, R2345-127, R2370-125, R2359-125, R2371-125, R2343-125, R2343-626, R3886-480, R2378-626, R2558-125, R1974-466, R693-413, R2205-0, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -231,55 +231,6 @@
     "alertCauseId": 14,
     "attributes": {
      "relatedLineTypes": {
-      "11": "ptTram"
-     }
-    },
-    "description": "Linie 11: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 11: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 11: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 11: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "11: Rettungseinsatz"
-      }
-     }
-    ],
-    "name": "I20261210-0015-F02",
-    "owner": "WL",
-    "parentName": "I20261210-0015",
-    "priority": "1",
-    "reasonId": 9,
-    "reasonName": "Rettungseinsatz",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "11"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 111,
-      "lineName": "11",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "relatedStops": [
-     404
-    ],
-    "status": "resolved",
-    "time": {
-     "created": "2026-12-10T11:52:00.000+0100",
-     "end": "2026-12-10T13:27:00.000+0100",
-     "lastUpdate": "2026-12-10T13:27:00.000+0100",
-     "resume": "2026-12-10T13:27:00.000+0100",
-     "start": "2026-12-10T11:45:00.000+0100"
-    },
-    "title": "11: Rettungseinsatz"
-   },
-   {
-    "alertCause": "emergency medical services",
-    "alertCauseId": 14,
-    "attributes": {
-     "relatedLineTypes": {
       "12A": "ptBusCity"
      }
     },
@@ -315,8 +266,8 @@
     "status": "active",
     "time": {
      "created": "2026-12-10T13:07:00.000+0100",
-     "lastUpdate": "2026-12-10T13:07:00.000+0100",
-     "resume": "2026-12-10T13:07:00.000+0100",
+     "end": "2026-12-10T14:20:00.000+0100",
+     "lastUpdate": "2026-12-10T13:56:00.000+0100",
      "start": "2026-12-10T12:27:00.000+0100"
     },
     "title": "12A: Rettungseinsatz"
@@ -404,11 +355,12 @@
       "vehicleType": "ptBusCity"
      }
     ],
-    "status": "active",
+    "status": "resolved",
     "time": {
      "created": "2026-12-10T13:13:00.000+0100",
      "end": "2026-12-10T13:59:00.000+0100",
-     "lastUpdate": "2026-12-10T13:25:00.000+0100",
+     "lastUpdate": "2026-12-10T13:59:00.000+0100",
+     "resume": "2026-12-10T13:59:00.000+0100",
      "start": "2026-12-10T12:42:00.000+0100"
     },
     "title": "5A: Verkehrsunfall"
@@ -507,95 +459,101 @@
     "title": "U1: Fahrzeugausfall wegen Verunreinigung"
    },
    {
-    "alertCause": "vehicle on the line",
-    "alertCauseId": 71,
+    "alertCause": "miscellaneous",
+    "alertCauseId": 137,
     "attributes": {
      "relatedLineTypes": {
-      "9": "ptTram"
+      "5B": "ptBusCity"
      }
     },
-    "description": "Linie 9: Fahrtbehinderung in Richtung Gersthof S. Voraussichtliche Dauer: 14:00 Uhr. Grund: Falschparker im Bereich Vinzenzgasse 1.",
-    "descriptionHTML": "<p><strong>Linie 9:</strong><br>Fahrtbehinderung in Richtung Gersthof S.</p><p>Voraussichtliche Dauer: 14:00 Uhr.</p><p>Grund: Falschparker im Bereich Vinzenzgasse 1.</p>",
+    "description": "Linie 5B: Unregelmäßige Intervalle in beiden Richtungen. Grund: Betriebsstörung.",
+    "descriptionHTML": "<p>Linie 5B:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Betriebsstörung.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p><strong>Linie 9:</strong><br>Fahrtbehinderung in Richtung Gersthof S.</p><p>Voraussichtliche Dauer: 14:00 Uhr.</p><p>Grund: Falschparker im Bereich Vinzenzgasse 1.</p>",
-       "descriptionPlain": "Linie 9: Fahrtbehinderung in Richtung Gersthof S. Voraussichtliche Dauer: 14:00 Uhr. Grund: Falschparker im Bereich Vinzenzgasse 1.",
-       "title": "9: Falschparker"
+       "descriptionHtml": "<p>Linie 5B:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Betriebsstörung.</p>",
+       "descriptionPlain": "Linie 5B: Unregelmäßige Intervalle in beiden Richtungen. Grund: Betriebsstörung.",
+       "title": "5B: Verspätungen"
       }
      }
     ],
-    "location": "Vinzenzgasse 1",
-    "name": "I20261210-0021",
+    "name": "I20261210-0022",
     "owner": "WL",
-    "parentName": "I20261210-0021",
+    "parentName": "I20261210-0022",
     "priority": "1",
-    "reasonId": 25,
-    "reasonName": "Falschparker",
+    "reasonId": 14,
+    "reasonName": "Betriebsstörung",
     "refTrafficInfoCategoryId": 2,
     "relatedLines": [
-     "9"
+     "5B"
     ],
     "relatedLinesDetails": [
      {
-      "lineId": 109,
-      "lineName": "9",
+      "lineId": 205,
+      "lineName": "5B",
+      "vehicleType": "ptBusCity"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-10T13:38:00.000+0100",
+     "lastUpdate": "2026-12-10T13:38:00.000+0100",
+     "resume": "2026-12-10T13:38:00.000+0100",
+     "start": "2026-12-10T13:38:00.000+0100"
+    },
+    "title": "5B: Verspätungen"
+   },
+   {
+    "alertCause": "emergency medical services",
+    "alertCauseId": 14,
+    "attributes": {
+     "relatedLineTypes": {
+      "30": "ptTram",
+      "31": "ptTram"
+     }
+    },
+    "description": "Linie 30: Unregelmäßige Intervalle in beiden Richtungen. Linie 31: Unregelmäßige Intervalle in beiden Richtungen. Grund: Rettungseinsatz.",
+    "descriptionHTML": "<p><strong>Linie 30:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br><br><strong>Linie 31:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Rettungseinsatz.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p><strong>Linie 30:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br><br><strong>Linie 31:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Rettungseinsatz.</p>",
+       "descriptionPlain": "Linie 30: Unregelmäßige Intervalle in beiden Richtungen. Linie 31: Unregelmäßige Intervalle in beiden Richtungen. Grund: Rettungseinsatz.",
+       "title": "30, 31: Rettungseinsatz"
+      }
+     }
+    ],
+    "name": "I20261210-0023",
+    "owner": "WL",
+    "parentName": "I20261210-0023",
+    "priority": "1",
+    "reasonId": 9,
+    "reasonName": "Rettungseinsatz",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "30",
+     "31"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 130,
+      "lineName": "30",
+      "vehicleType": "ptTram"
+     },
+     {
+      "lineId": 131,
+      "lineName": "31",
       "vehicleType": "ptTram"
      }
     ],
     "status": "active",
     "time": {
-     "created": "2026-12-10T13:30:00.000+0100",
-     "lastUpdate": "2026-12-10T13:30:00.000+0100",
-     "start": "2026-12-10T13:29:00.000+0100"
+     "created": "2026-12-10T13:42:00.000+0100",
+     "lastUpdate": "2026-12-10T13:42:00.000+0100",
+     "resume": "2026-12-10T13:40:00.000+0100",
+     "start": "2026-12-10T13:40:00.000+0100"
     },
-    "title": "9: Falschparker"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Rettungseinsatz\nBetrieb ab Grenzgasse",
-    "name": "R1473-412",
-    "owner": "WL",
-    "parentName": "R1473-412",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "12A"
-    ],
-    "relatedStops": [
-     1473
-    ],
-    "time": {
-     "end": "2026-12-10T13:45:00.000+0100",
-     "start": "2026-12-10T12:29:03.000+0100"
-    },
-    "title": "Rettungseinsatz\nBetrieb ab Grenzgasse"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Rettungseinsatz\nBetrieb ab Grenzgasse",
-    "name": "R1474-412",
-    "owner": "WL",
-    "parentName": "R1474-412",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "12A"
-    ],
-    "relatedStops": [
-     1474
-    ],
-    "time": {
-     "end": "2026-12-10T13:45:00.000+0100",
-     "start": "2026-12-10T12:29:03.000+0100"
-    },
-    "title": "Rettungseinsatz\nBetrieb ab Grenzgasse"
+    "title": "30, 31: Rettungseinsatz"
    },
    {
     "alertCause": "undefined alert cause",
@@ -619,6 +577,26 @@
      "start": "2026-12-10T04:40:17.000+0100"
     },
     "title": "Bauarbeiten\nBusse halten Salvatorianerplatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Rettungseinsatz\nEinstieg Peitlgasse\n\n",
+    "name": "R2205-0",
+    "owner": "WL",
+    "parentName": "R2205-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     2205
+    ],
+    "time": {
+     "end": "2026-12-10T14:40:00.000+0100",
+     "start": "2026-12-10T13:42:39.000+0100"
+    },
+    "title": "Rettungseinsatz\nEinstieg Peitlgasse\n\n"
    },
    {
     "alertCause": "undefined alert cause",
