@@ -3,13 +3,13 @@
  "description": "Display-board tickers (stoerungkurz) of Wiener-Linien incidents WL marked resolved. src/providers/wl_resolved.py drops them while WL still sends them; key = name|start|title. owners: name|start of each ticker -> the incident its start dates, the ticker's title then and, for a ticker rewritten for a newer incident, that incident's begin (rewritten_starts).",
  "tickers": [],
  "owners": {
-  "R1475-109|2026-12-10T11:15:56.000+0100": {
-   "incident": "I20261210-0012",
-   "title": "Fahrtbehinderung\nFalschparker"
+  "R1473-412|2026-12-10T12:29:03.000+0100": {
+   "incident": "I20261210-0017",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
   },
-  "R1476-109|2026-12-10T11:15:56.000+0100": {
-   "incident": "I20261210-0012",
-   "title": "Fahrtbehinderung\nFalschparker"
+  "R1474-412|2026-12-10T12:29:03.000+0100": {
+   "incident": "I20261210-0017",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
   },
   "R211-112|2026-12-10T11:33:26.000+0100": {
    "incident": "I20261210-0013",
@@ -22,14 +22,6 @@
   "R2165-131|2026-12-10T11:49:58.000+0100": {
    "incident": "I20261210-0016",
    "title": "Rettungseinsatz\nBetrieb ab Jägerstraße U"
-  },
-  "R223-109|2026-12-10T11:15:54.000+0100": {
-   "incident": "I20261210-0012",
-   "title": "Fahrtbehinderung\nFalschparker"
-  },
-  "R272-105|2026-12-10T11:21:57.000+0100": {
-   "incident": "I20261210-0013",
-   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
   },
   "R272-112|2026-12-10T11:21:27.000+0100": {
    "incident": "I20261210-0013",
@@ -51,33 +43,9 @@
    "incident": "I20261210-0013",
    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
   },
-  "R357-105|2026-12-10T11:31:28.000+0100": {
-   "incident": "I20261210-0013",
-   "title": "Rettungseinsatz\nBetrieb ab Lerchenfelder Straße"
-  },
   "R357-112|2026-12-10T11:33:28.000+0100": {
    "incident": "I20261210-0013",
    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
-  },
-  "R361-105|2026-12-10T11:21:57.000+0100": {
-   "incident": "I20261210-0013",
-   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
-  },
-  "R362-105|2026-12-10T11:21:57.000+0100": {
-   "incident": "I20261210-0013",
-   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
-  },
-  "R366-105|2026-12-10T11:21:57.000+0100": {
-   "incident": "I20261210-0013",
-   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
-  },
-  "R377-105|2026-12-10T11:30:27.000+0100": {
-   "incident": "I20261210-0013",
-   "title": "Rettungseinsatz\nBetrieb ab Lange Gasse"
-  },
-  "R379-105|2026-12-10T11:30:27.000+0100": {
-   "incident": "I20261210-0013",
-   "title": "Rettungseinsatz\nBetrieb ab Lange Gasse"
   },
   "R379-112|2026-12-10T11:33:57.000+0100": {
    "incident": "I20261210-0013",
@@ -103,29 +71,13 @@
    "incident": "I20261210-0013",
    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
   },
-  "R526-109|2026-12-10T11:15:55.000+0100": {
-   "incident": "I20261210-0012",
-   "title": "Fahrtbehinderung\nFalschparker"
+  "R670-412|2026-12-10T12:29:01.000+0100": {
+   "incident": "I20261210-0017",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
   },
-  "R530-109|2026-12-10T11:15:55.000+0100": {
-   "incident": "I20261210-0012",
-   "title": "Fahrtbehinderung\nFalschparker"
-  },
-  "R531-109|2026-12-10T11:15:55.000+0100": {
-   "incident": "I20261210-0012",
-   "title": "Fahrtbehinderung\nFalschparker"
-  },
-  "R532-109|2026-12-10T11:15:55.000+0100": {
-   "incident": "I20261210-0012",
-   "title": "Fahrtbehinderung\nFalschparker"
-  },
-  "R533-109|2026-12-10T11:15:55.000+0100": {
-   "incident": "I20261210-0012",
-   "title": "Fahrtbehinderung\nFalschparker"
-  },
-  "R556-109|2026-12-10T11:15:57.000+0100": {
-   "incident": "I20261210-0012",
-   "title": "Fahrtbehinderung\nFalschparker"
+  "R771-412|2026-12-10T12:29:01.000+0100": {
+   "incident": "I20261210-0017",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
   }
  }
 }
