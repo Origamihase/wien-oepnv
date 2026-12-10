@@ -6,7 +6,7 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261210-0028, I20260925-0011, I20261210-0025-F01, I20261210-0027-F01, I20260909-0007, I20261210-0026-F01"
+    "trafficInfoNameList": "I20261210-0028, I20260925-0011, I20261210-0025-F01, I20261210-0027-F01, I20260909-0007"
    },
    {
     "id": 3,
@@ -178,54 +178,6 @@
      "start": "2026-12-10T16:18:00.000+0100"
     },
     "title": "2: Polizeieinsatz"
-   },
-   {
-    "alertCause": "heavy traffic",
-    "alertCauseId": 60,
-    "attributes": {
-     "relatedLineTypes": {
-      "24A": "ptBusCity"
-     }
-    },
-    "description": "Linie 24A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 24A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 24A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 24A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "24A: Verkehrsüberlastung"
-      }
-     }
-    ],
-    "name": "I20261210-0026-F01",
-    "owner": "WL",
-    "parentName": "I20261210-0026",
-    "priority": "1",
-    "reasonId": 46,
-    "reasonName": "Verkehrsüberlastung",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "24A"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 424,
-      "lineName": "24A",
-      "vehicleType": "ptBusCity"
-     }
-    ],
-    "relatedStops": [
-     3066
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-10T17:17:00.000+0100",
-     "lastUpdate": "2026-12-10T17:17:00.000+0100",
-     "resume": "2026-12-10T17:17:00.000+0100",
-     "start": "2026-12-10T17:15:00.000+0100"
-    },
-    "title": "24A: Verkehrsüberlastung"
    },
    {
     "alertCause": "heavy traffic",
