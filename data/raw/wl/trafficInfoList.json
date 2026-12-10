@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261210-0032-F01, I20260925-0011, I20261210-0034-F01, I20260909-0007"
+    "trafficInfoNameList": "I20261210-0035-F01, I20260925-0011, I20260909-0007"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R293-474, R2966-410, R2373-125, R2373-127, R2373-126, R2379-626, R2380-626, R2345-127, R2371-125, R2372-125, R2359-125, R2370-125, R3886-480, R2378-626, R2343-125, R2343-626, R2558-125, R1974-466, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R1974-466, R2343-125, R2343-626, R2359-125, R2370-125, R2371-125, R2372-125, R2373-125, R2373-127, R2373-126, R2379-626, R2380-626, R2345-127, R293-474, R2378-626, R2558-125, R3886-480, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -134,96 +134,49 @@
     "title": "26E: Gleisbauarbeiten"
    },
    {
-    "alertCause": "roadway damage",
-    "alertCauseId": 67,
+    "alertCause": "emergency medical services",
+    "alertCauseId": 14,
     "attributes": {
      "relatedLineTypes": {
-      "1": "ptTram"
+      "U4": "ptMetro"
      }
     },
-    "description": "Linie 1: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 1: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "description": "Linie U4: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie U4: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p>Linie 1: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 1: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "1: Gleisschaden"
+       "descriptionHtml": "<p>Linie U4: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie U4: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "U4: Rettungseinsatz"
       }
      }
     ],
-    "location": "Knöllgasse",
-    "name": "I20261210-0032-F01",
+    "name": "I20261210-0035-F01",
     "owner": "WL",
-    "parentName": "I20261210-0032",
+    "parentName": "I20261210-0035",
     "priority": "1",
-    "reasonId": 28,
-    "reasonName": "Gleisschaden",
+    "reasonId": 9,
+    "reasonName": "Rettungseinsatz",
     "refTrafficInfoCategoryId": 2,
     "relatedLines": [
-     "1"
+     "U4"
     ],
     "relatedLinesDetails": [
      {
-      "lineId": 101,
-      "lineName": "1",
-      "vehicleType": "ptTram"
+      "lineId": 304,
+      "lineName": "U4",
+      "vehicleType": "ptMetro"
      }
     ],
     "status": "active",
     "time": {
-     "created": "2026-12-10T22:14:00.000+0100",
-     "lastUpdate": "2026-12-10T22:14:00.000+0100",
-     "resume": "2026-12-10T22:14:00.000+0100",
-     "start": "2026-12-10T20:55:00.000+0100"
+     "created": "2026-12-10T23:54:00.000+0100",
+     "lastUpdate": "2026-12-10T23:54:00.000+0100",
+     "resume": "2026-12-10T23:54:00.000+0100",
+     "start": "2026-12-10T23:50:00.000+0100"
     },
-    "title": "1: Gleisschaden"
-   },
-   {
-    "alertCause": "fire",
-    "alertCauseId": 5,
-    "attributes": {
-     "relatedLineTypes": {
-      "9": "ptTram"
-     }
-    },
-    "description": "Linie 9: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 9: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 9: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 9: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "9: Feuerwehreinsatz"
-      }
-     }
-    ],
-    "location": "Taubergasse 58",
-    "name": "I20261210-0034-F01",
-    "owner": "WL",
-    "parentName": "I20261210-0034",
-    "priority": "1",
-    "reasonId": 11,
-    "reasonName": "Feuerwehreinsatz",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "9"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 109,
-      "lineName": "9",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-10T22:24:00.000+0100",
-     "lastUpdate": "2026-12-10T22:24:00.000+0100",
-     "resume": "2026-12-10T22:24:00.000+0100",
-     "start": "2026-12-10T21:25:00.000+0100"
-    },
-    "title": "9: Feuerwehreinsatz"
+    "title": "U4: Rettungseinsatz"
    },
    {
     "alertCause": "undefined alert cause",
@@ -266,8 +219,8 @@
      2343
     ],
     "time": {
-     "end": "2026-12-10T23:59:59.000+0100",
-     "start": "2026-12-10T00:00:03.000+0100"
+     "end": "2026-12-11T23:59:59.000+0100",
+     "start": "2026-12-11T00:00:11.000+0100"
     },
     "title": "Linien 25 und 26\nBetrieb ab Josef-Baumann-Gasse"
    },
@@ -289,8 +242,8 @@
      2343
     ],
     "time": {
-     "end": "2026-12-10T23:59:59.000+0100",
-     "start": "2026-12-10T00:00:03.000+0100"
+     "end": "2026-12-11T23:59:59.000+0100",
+     "start": "2026-12-11T00:00:11.000+0100"
     },
     "title": "Ersatzbus\nhält Karl-Waldbrunner-Platz vor Schloßhofer Straße"
    },
@@ -312,8 +265,8 @@
      2345
     ],
     "time": {
-     "end": "2026-12-10T23:59:59.000+0100",
-     "start": "2026-12-10T00:00:03.000+0100"
+     "end": "2026-12-11T23:59:59.000+0100",
+     "start": "2026-12-11T00:00:11.000+0100"
     },
     "title": "Züge halten bei\nLinie 31"
    },
@@ -335,8 +288,8 @@
      2359
     ],
     "time": {
-     "end": "2026-12-10T23:59:59.000+0100",
-     "start": "2026-12-10T00:00:03.000+0100"
+     "end": "2026-12-11T23:59:59.000+0100",
+     "start": "2026-12-11T00:00:11.000+0100"
     },
     "title": "Ersatzbus 26E\nhält Karl-Waldbrunner-Platz vor Schloßhofer Straße"
    },
@@ -358,8 +311,8 @@
      2370
     ],
     "time": {
-     "end": "2026-12-10T23:59:59.000+0100",
-     "start": "2026-12-10T00:00:03.000+0100"
+     "end": "2026-12-11T23:59:59.000+0100",
+     "start": "2026-12-11T00:00:11.000+0100"
     },
     "title": "Linien 25 und 26\nBetrieb ab Josef-Baumann-Gasse"
    },
@@ -381,8 +334,8 @@
      2371
     ],
     "time": {
-     "end": "2026-12-10T23:59:59.000+0100",
-     "start": "2026-12-10T00:00:03.000+0100"
+     "end": "2026-12-11T23:59:59.000+0100",
+     "start": "2026-12-11T00:00:11.000+0100"
     },
     "title": "Linien 25 und 26\nBetrieb ab Josef-Baumann-Gasse"
    },
@@ -404,8 +357,8 @@
      2372
     ],
     "time": {
-     "end": "2026-12-10T23:59:59.000+0100",
-     "start": "2026-12-10T00:00:03.000+0100"
+     "end": "2026-12-11T23:59:59.000+0100",
+     "start": "2026-12-11T00:00:11.000+0100"
     },
     "title": "Linien 25 und 26\nBetrieb ab Josef-Baumann-Gasse"
    },
@@ -427,8 +380,8 @@
      2373
     ],
     "time": {
-     "end": "2026-12-10T23:59:59.000+0100",
-     "start": "2026-12-10T00:00:03.000+0100"
+     "end": "2026-12-11T23:59:59.000+0100",
+     "start": "2026-12-11T00:00:11.000+0100"
     },
     "title": "Züge halten\nDonaufelder Straße 175-177"
    },
@@ -450,8 +403,8 @@
      2373
     ],
     "time": {
-     "end": "2026-12-10T23:59:59.000+0100",
-     "start": "2026-12-10T00:00:03.000+0100"
+     "end": "2026-12-11T23:59:59.000+0100",
+     "start": "2026-12-11T00:00:11.000+0100"
     },
     "title": "Züge halten in\nTokiostraße"
    },
@@ -473,8 +426,8 @@
      2373
     ],
     "time": {
-     "end": "2026-12-10T23:59:59.000+0100",
-     "start": "2026-12-10T00:00:03.000+0100"
+     "end": "2026-12-11T23:59:59.000+0100",
+     "start": "2026-12-11T00:00:11.000+0100"
     },
     "title": "Linie 25 in\nTokiostraße benützen"
    },
@@ -496,8 +449,8 @@
      2378
     ],
     "time": {
-     "end": "2026-12-10T23:59:59.000+0100",
-     "start": "2026-12-10T00:00:03.000+0100"
+     "end": "2026-12-11T23:59:59.000+0100",
+     "start": "2026-12-11T00:00:11.000+0100"
     },
     "title": "Busse halten\nSatzingerweg 41"
    },
@@ -519,8 +472,8 @@
      2379
     ],
     "time": {
-     "end": "2026-12-10T23:59:59.000+0100",
-     "start": "2026-12-10T00:00:03.000+0100"
+     "end": "2026-12-11T23:59:59.000+0100",
+     "start": "2026-12-11T00:00:11.000+0100"
     },
     "title": "Busse halten\nBessemerstraße 1-3"
    },
@@ -542,8 +495,8 @@
      2380
     ],
     "time": {
-     "end": "2026-12-10T23:59:59.000+0100",
-     "start": "2026-12-10T00:00:03.000+0100"
+     "end": "2026-12-11T23:59:59.000+0100",
+     "start": "2026-12-11T00:00:11.000+0100"
     },
     "title": "Busse halten\nHoßplatz 11"
    },
@@ -565,8 +518,8 @@
      2558
     ],
     "time": {
-     "end": "2026-12-10T23:59:59.000+0100",
-     "start": "2026-12-10T00:00:04.000+0100"
+     "end": "2026-12-11T23:59:59.000+0100",
+     "start": "2026-12-11T00:00:12.000+0100"
     },
     "title": "Gleisbauarbeiten\nLinie 26E hält Donaufelder Straße 148"
    },
@@ -588,33 +541,10 @@
      293
     ],
     "time": {
-     "end": "2026-12-10T23:59:59.000+0100",
-     "start": "2026-12-10T00:00:01.000+0100"
+     "end": "2026-12-11T23:59:59.000+0100",
+     "start": "2026-12-11T00:00:11.000+0100"
     },
     "title": "Bauarbeiten\nEinstieg Leberstraße vor S-Bahn-Gebäude"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Straßenschaden\nBetrieb ab Türkenschanzplatz",
-    "name": "R2966-410",
-    "owner": "WL",
-    "parentName": "R2966-410",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "10A"
-    ],
-    "relatedStops": [
-     2966
-    ],
-    "time": {
-     "end": "2026-12-10T23:59:59.000+0100",
-     "start": "2026-12-10T00:00:01.000+0100"
-    },
-    "title": "Straßenschaden\nBetrieb ab Türkenschanzplatz"
    },
    {
     "alertCause": "undefined alert cause",
@@ -634,8 +564,8 @@
      3886
     ],
     "time": {
-     "end": "2026-12-10T23:59:59.000+0100",
-     "start": "2026-12-10T00:00:03.000+0100"
+     "end": "2026-12-11T23:59:59.000+0100",
+     "start": "2026-12-11T00:00:13.000+0100"
     },
     "title": "Bauarbeiten\nBetrieb ab Vivariumstraße 2"
    },
