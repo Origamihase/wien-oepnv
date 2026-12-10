@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261210-0009-F01, I20261210-0022, I20261210-0018-F01, I20260925-0011, I20261210-0024, I20260909-0007"
+    "trafficInfoNameList": "I20261210-0009-F01, I20261210-0018-F01, I20260925-0011, I20261210-0024-F01, I20261210-0024-F02, I20260909-0007"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R293-474, R2966-410, R2373-125, R2373-127, R2373-126, R2379-626, R2380-626, R2345-127, R2371-125, R2372-125, R3886-480, R2378-626, R2343-125, R2343-626, R2359-125, R2370-125, R2558-125, R1974-466, R693-413, R1748-162, R400-162, R399-162, R1749-162, R1749-399, R1751-399, R1752-399, R399-399, R1753-399, R400-399, R831-399, R1748-399, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R2966-410, R293-474, R2359-125, R2343-626, R2343-125, R2378-626, R3886-480, R2371-125, R2372-125, R2373-125, R2373-127, R2373-126, R2379-626, R2380-626, R2345-127, R2370-125, R2558-125, R1974-466, R1748-162, R400-162, R399-162, R1749-162, R1752-399, R1751-399, R1749-399, R1748-399, R399-399, R400-399, R831-399, R1753-399, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -226,72 +226,25 @@
     "title": "11A: Verkehrsunfall"
    },
    {
-    "alertCause": "miscellaneous",
-    "alertCauseId": 137,
-    "attributes": {
-     "relatedLineTypes": {
-      "5B": "ptBusCity"
-     }
-    },
-    "description": "Linie 5B: Unregelmäßige Intervalle in beiden Richtungen. Grund: Betriebsstörung.",
-    "descriptionHTML": "<p>Linie 5B:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Betriebsstörung.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 5B:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Betriebsstörung.</p>",
-       "descriptionPlain": "Linie 5B: Unregelmäßige Intervalle in beiden Richtungen. Grund: Betriebsstörung.",
-       "title": "5B: Verspätungen"
-      }
-     }
-    ],
-    "name": "I20261210-0022",
-    "owner": "WL",
-    "parentName": "I20261210-0022",
-    "priority": "1",
-    "reasonId": 14,
-    "reasonName": "Betriebsstörung",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "5B"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 205,
-      "lineName": "5B",
-      "vehicleType": "ptBusCity"
-     }
-    ],
-    "status": "resolved",
-    "time": {
-     "created": "2026-12-10T13:38:00.000+0100",
-     "end": "2026-12-10T14:59:00.000+0100",
-     "lastUpdate": "2026-12-10T14:59:00.000+0100",
-     "resume": "2026-12-10T13:38:00.000+0100",
-     "start": "2026-12-10T13:38:00.000+0100"
-    },
-    "title": "5B: Verspätungen"
-   },
-   {
     "alertCause": "emergency medical services",
     "alertCauseId": 14,
     "attributes": {
      "relatedLineTypes": {
-      "62": "ptTram",
-      "LB": "ptTramWLB"
+      "62": "ptTram"
      }
     },
-    "description": "Linie 62: Fahrtbehinderung in Richtung Quartier Belvedere S. Badner Bahn: Fahrtbehinderung in Richtung Wien Oper. Voraussichtliche Dauer: 15:20 Uhr. Grund: Rettungseinsatz im Haltestellenbereich Bahnhof Meidling S U.",
-    "descriptionHTML": "<p>Linie 62:<br>Fahrtbehinderung in Richtung Quartier Belvedere S.<br>Badner Bahn:<br>Fahrtbehinderung in Richtung Wien Oper.</p><p>Voraussichtliche Dauer: 15:20 Uhr.</p><p>Grund: Rettungseinsatz im Haltestellenbereich Bahnhof Meidling S U.</p>",
+    "description": "Linie 62: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 62: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p>Linie 62:<br>Fahrtbehinderung in Richtung Quartier Belvedere S.<br>Badner Bahn:<br>Fahrtbehinderung in Richtung Wien Oper.</p><p>Voraussichtliche Dauer: 15:20 Uhr.</p><p>Grund: Rettungseinsatz im Haltestellenbereich Bahnhof Meidling S U.</p>",
-       "descriptionPlain": "Linie 62: Fahrtbehinderung in Richtung Quartier Belvedere S. Badner Bahn: Fahrtbehinderung in Richtung Wien Oper. Voraussichtliche Dauer: 15:20 Uhr. Grund: Rettungseinsatz im Haltestellenbereich Bahnhof Meidling S U.",
-       "title": "62, Badner Bahn: Rettungseinsatz"
+       "descriptionHtml": "<p>Linie 62: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 62: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "62: Rettungseinsatz"
       }
      }
     ],
-    "name": "I20261210-0024",
+    "name": "I20261210-0024-F01",
     "owner": "WL",
     "parentName": "I20261210-0024",
     "priority": "1",
@@ -299,15 +252,57 @@
     "reasonName": "Rettungseinsatz",
     "refTrafficInfoCategoryId": 2,
     "relatedLines": [
-     "62",
-     "LB"
+     "62"
     ],
     "relatedLinesDetails": [
      {
       "lineId": 162,
       "lineName": "62",
       "vehicleType": "ptTram"
-     },
+     }
+    ],
+    "relatedStops": [
+     477
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-10T15:01:00.000+0100",
+     "lastUpdate": "2026-12-10T15:01:00.000+0100",
+     "resume": "2026-12-10T15:01:00.000+0100",
+     "start": "2026-12-10T14:48:00.000+0100"
+    },
+    "title": "62: Rettungseinsatz"
+   },
+   {
+    "alertCause": "emergency medical services",
+    "alertCauseId": 14,
+    "attributes": {
+     "relatedLineTypes": {
+      "LB": "ptTramWLB"
+     }
+    },
+    "description": "Linie Badner Bahn: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie Badner Bahn: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie Badner Bahn: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie Badner Bahn: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "Badner Bahn: Rettungseinsatz"
+      }
+     }
+    ],
+    "name": "I20261210-0024-F02",
+    "owner": "WL",
+    "parentName": "I20261210-0024",
+    "priority": "1",
+    "reasonId": 9,
+    "reasonName": "Rettungseinsatz",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "LB"
+    ],
+    "relatedLinesDetails": [
      {
       "lineId": 399,
       "lineName": "LB",
@@ -319,11 +314,12 @@
     ],
     "status": "active",
     "time": {
-     "created": "2026-12-10T14:50:00.000+0100",
-     "lastUpdate": "2026-12-10T14:50:00.000+0100",
+     "created": "2026-12-10T15:01:00.000+0100",
+     "lastUpdate": "2026-12-10T15:01:00.000+0100",
+     "resume": "2026-12-10T15:01:00.000+0100",
      "start": "2026-12-10T14:48:00.000+0100"
     },
-    "title": "62, Badner Bahn: Rettungseinsatz"
+    "title": "Badner Bahn: Rettungseinsatz"
    },
    {
     "alertCause": "undefined alert cause",
@@ -991,29 +987,6 @@
      "start": "2026-12-10T14:51:46.000+0100"
     },
     "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Demonstration\nBetrieb ab Johann Strauß Gasse",
-    "name": "R693-413",
-    "owner": "WL",
-    "parentName": "R693-413",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "13A"
-    ],
-    "relatedStops": [
-     693
-    ],
-    "time": {
-     "end": "2026-12-10T15:30:00.000+0100",
-     "start": "2026-12-10T10:29:20.000+0100"
-    },
-    "title": "Demonstration\nBetrieb ab Johann Strauß Gasse"
    },
    {
     "alertCause": "undefined alert cause",
