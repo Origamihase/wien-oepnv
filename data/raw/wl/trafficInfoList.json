@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261211-0052, I20261211-0053, I20260909-0007, I20261211-0050, I20261211-0046-F01, I20261211-0024, I20260925-0011"
+    "trafficInfoNameList": "I20261211-0053, I20260909-0007, I20261211-0024, I20260925-0011"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R2372-125, R2373-125, R2373-126, R2380-626, R2345-127, R2359-125, R2370-125, R2371-125, R2373-127, R293-474, R2379-626, R2378-626, R2343-125, R2343-626, R2558-125, R3886-480, R1974-466, R17-0, R47-0, R660-413, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R2372-125, R2373-125, R2373-126, R2380-626, R2345-127, R2359-125, R2370-125, R2371-125, R2373-127, R293-474, R2379-626, R2378-626, R2343-125, R2343-626, R2558-125, R3886-480, R1974-466, R17-0, R47-0, R1490-404, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -179,163 +179,6 @@
     "title": "20A: Wasserrohrbruch"
    },
    {
-    "alertCause": "fire brigade order",
-    "alertCauseId": 10,
-    "attributes": {
-     "relatedLineTypes": {
-      "7A": "ptBusCity"
-     }
-    },
-    "description": "Linie 7A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 7A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 7A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 7A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "7A: Gasrohrbruch"
-      }
-     }
-    ],
-    "location": "Inzersdorfer Straße",
-    "name": "I20261211-0046-F01",
-    "owner": "WL",
-    "parentName": "I20261211-0046",
-    "priority": "1",
-    "reasonId": 26,
-    "reasonName": "Gasrohrbruch",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "7A"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 407,
-      "lineName": "7A",
-      "vehicleType": "ptBusCity"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-11T20:25:00.000+0100",
-     "lastUpdate": "2026-12-11T20:25:00.000+0100",
-     "resume": "2026-12-11T20:25:00.000+0100",
-     "start": "2026-12-11T18:10:00.000+0100"
-    },
-    "title": "7A: Gasrohrbruch"
-   },
-   {
-    "alertCause": "emergency medical services",
-    "alertCauseId": 14,
-    "attributes": {
-     "relatedLineTypes": {
-      "50A": "ptBusCity"
-     }
-    },
-    "description": "Linie 50A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Rettungseinsatz.",
-    "descriptionHTML": "<p>Linie 50A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Rettungseinsatz.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 50A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Rettungseinsatz.</p>",
-       "descriptionPlain": "Linie 50A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Rettungseinsatz.",
-       "title": "50A: Rettungseinsatz"
-      }
-     }
-    ],
-    "name": "I20261211-0050",
-    "owner": "WL",
-    "parentName": "I20261211-0050",
-    "priority": "1",
-    "reasonId": 9,
-    "reasonName": "Rettungseinsatz",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "50A"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 450,
-      "lineName": "50A",
-      "vehicleType": "ptBusCity"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-11T19:51:00.000+0100",
-     "lastUpdate": "2026-12-11T19:51:00.000+0100",
-     "resume": "2026-12-11T19:51:00.000+0100",
-     "start": "2026-12-11T19:51:00.000+0100"
-    },
-    "title": "50A: Rettungseinsatz"
-   },
-   {
-    "alertCause": "poor weather",
-    "alertCauseId": 85,
-    "attributes": {
-     "relatedLineTypes": {
-      "1": "ptTram",
-      "2": "ptTram",
-      "38": "ptTram",
-      "42": "ptTram"
-     }
-    },
-    "description": "Linie 1: Unregelmäßige Intervalle in beiden Richtungen. Linie 2: Unregelmäßige Intervalle in beiden Richtungen. Linie 38: Unregelmäßige Intervalle in beiden Richtungen. Linie 42: Unregelmäßige Intervalle in beiden Richtungen. Grund: Aktuelle Wetterlage.",
-    "descriptionHTML": "<p><strong>Linie 1:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br><br><strong>Linie 2:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br><br><strong>Linie 38:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br><br><strong>Linie 42:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Aktuelle Wetterlage.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p><strong>Linie 1:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br><br><strong>Linie 2:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br><br><strong>Linie 38:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br><br><strong>Linie 42:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Aktuelle Wetterlage.</p>",
-       "descriptionPlain": "Linie 1: Unregelmäßige Intervalle in beiden Richtungen. Linie 2: Unregelmäßige Intervalle in beiden Richtungen. Linie 38: Unregelmäßige Intervalle in beiden Richtungen. Linie 42: Unregelmäßige Intervalle in beiden Richtungen. Grund: Aktuelle Wetterlage.",
-       "title": "1, 2, 42, 38: Aktuelle Wetterlage"
-      }
-     }
-    ],
-    "name": "I20261211-0052",
-    "owner": "WL",
-    "parentName": "I20261211-0052",
-    "priority": "1",
-    "reasonId": 40,
-    "reasonName": "Aktuelle Wetterlage",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "1",
-     "2",
-     "38",
-     "42"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 101,
-      "lineName": "1",
-      "vehicleType": "ptTram"
-     },
-     {
-      "lineId": 102,
-      "lineName": "2",
-      "vehicleType": "ptTram"
-     },
-     {
-      "lineId": 138,
-      "lineName": "38",
-      "vehicleType": "ptTram"
-     },
-     {
-      "lineId": 142,
-      "lineName": "42",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-11T20:44:00.000+0100",
-     "lastUpdate": "2026-12-11T20:44:00.000+0100",
-     "resume": "2026-12-11T20:42:00.000+0100",
-     "start": "2026-12-11T20:42:00.000+0100"
-    },
-    "title": "1, 2, 42, 38: Aktuelle Wetterlage"
-   },
-   {
     "alertCause": "accident",
     "alertCauseId": 77,
     "attributes": {
@@ -382,6 +225,29 @@
      "start": "2026-12-11T20:52:00.000+0100"
     },
     "title": "4A: Verkehrsunfall"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Verkehrsunfall\nBetrieb ab Akademietheater ",
+    "name": "R1490-404",
+    "owner": "WL",
+    "parentName": "R1490-404",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "4A"
+    ],
+    "relatedStops": [
+     1490
+    ],
+    "time": {
+     "end": "2026-12-11T22:02:00.000+0100",
+     "start": "2026-12-11T21:03:34.000+0100"
+    },
+    "title": "Verkehrsunfall\nBetrieb ab Akademietheater "
    },
    {
     "alertCause": "undefined alert cause",
@@ -813,29 +679,6 @@
      "start": "2026-12-11T14:49:56.000+0100"
     },
     "title": "Kein Halt\nbis 22:30 Uhr\nNo Stop\nuntil 10:30 PM"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Feuerwehreinsatz\nBetrieb ab Lederergasse ",
-    "name": "R660-413",
-    "owner": "WL",
-    "parentName": "R660-413",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "13A"
-    ],
-    "relatedStops": [
-     660
-    ],
-    "time": {
-     "end": "2026-12-11T21:09:00.000+0100",
-     "start": "2026-12-11T20:12:00.000+0100"
-    },
-    "title": "Feuerwehreinsatz\nBetrieb ab Lederergasse "
    },
    {
     "alertCause": "undefined alert cause",
