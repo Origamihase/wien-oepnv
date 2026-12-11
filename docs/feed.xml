@@ -8,7 +8,7 @@
     <atom:link rel="self" type="application/rss+xml" href="https://origamihase.github.io/wien-oepnv/feed.xml" />
     <language>de</language>
     <copyright>Inoffizielles Projekt ohne Verbindung zu Wiener Linien, ÖBB, Stadt Wien und VOR/VAO; maßgeblich sind die verlinkten Originalmeldungen. Code: MIT-Lizenz. Die Meldungstexte bleiben bei ihren Quellen und sind für den Feed gekürzt und bearbeitet: Wiener Linien und Stadt Wien – data.wien.gv.at (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/), ÖBB (© ÖBB, keine offene Lizenz). GeoRSS-Koordinaten: Datenquelle: ÖBB-Infrastruktur AG (https://infrastruktur.oebb.at/de/; GeoNetz, CC BY 3.0 AT, https://creativecommons.org/licenses/by/3.0/at/deed.de), Wiener Linien (OGD-Haltestellen) und Stadt Wien – data.wien.gv.at (CC BY 4.0). Stammstrecken-Daten: Grundlage ist der VAO-„Start“-Zugang der Verkehrsauskunft Österreich VAO GmbH. Details: https://github.com/Origamihase/wien-oepnv/blob/main/NOTICE.md</copyright>
-    <lastBuildDate>Fri, 11 Dec 2026 23:30:48 +0100</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 00:00:40 +0100</lastBuildDate>
     <ttl>15</ttl>
     <item>
       <title><![CDATA[46: Rettungseinsatz]]></title>
@@ -19,9 +19,9 @@
       <enclosure url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" length="281823" type="image/jpeg" />
       <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
       <ext:first_seen>Fri, 11 Dec 2026 23:28:00 +0100</ext:first_seen>
-      <ext:starts_at>Fri, 11 Dec 2026 23:28:00 +0100</ext:starts_at>
-      <description>Fahrtbehinderung in Richtung Joachimsthalerplatz. Voraussichtlich bis 00:15 Uhr. Grund: Rettungseinsatz im Haltestellenbereich Thaliastraße, Haberlgasse. [Seit 23:28]</description>
-      <content:encoded><![CDATA[Fahrtbehinderung in Richtung Joachimsthalerplatz. Voraussichtlich bis 00:15 Uhr. Grund: Rettungseinsatz im Haltestellenbereich Thaliastraße, Haberlgasse.<br/>[Seit 23:28]]]></content:encoded>
+      <ext:starts_at>Sat, 12 Dec 2026 00:00:24 +0100</ext:starts_at>
+      <description>Fahrtbehinderung in Richtung Joachimsthalerplatz. Voraussichtlich bis 00:15 Uhr. Grund: Rettungseinsatz im Haltestellenbereich Thaliastraße, Haberlgasse. [Seit 00:00]</description>
+      <content:encoded><![CDATA[Fahrtbehinderung in Richtung Joachimsthalerplatz. Voraussichtlich bis 00:15 Uhr. Grund: Rettungseinsatz im Haltestellenbereich Thaliastraße, Haberlgasse.<br/>[Seit 00:00]]]></content:encoded>
     </item>
     <item>
       <title><![CDATA[U1: Feuerwehreinsatz]]></title>
@@ -33,8 +33,8 @@
       <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
       <ext:first_seen>Fri, 11 Dec 2026 22:55:00 +0100</ext:first_seen>
       <ext:starts_at>Fri, 11 Dec 2026 22:55:00 +0100</ext:starts_at>
-      <description>Betrieb nur zwischen Oberlaa und Rennbahnweg. Voraussichtlich bis 23:45 Uhr. Grund: Feuerwehreinsatz. [Seit 22:55]</description>
-      <content:encoded><![CDATA[Betrieb nur zwischen Oberlaa und Rennbahnweg. Voraussichtlich bis 23:45 Uhr. Grund: Feuerwehreinsatz.<br/>[Seit 22:55]]]></content:encoded>
+      <description>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen. [Seit 11.12.]</description>
+      <content:encoded><![CDATA[Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.<br/>[Seit 11.12.]]]></content:encoded>
     </item>
     <item>
       <title><![CDATA[20A: Wasserrohrbruch]]></title>
@@ -46,8 +46,22 @@
       <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
       <ext:first_seen>Fri, 11 Dec 2026 14:00:47 +0100</ext:first_seen>
       <ext:starts_at>Fri, 11 Dec 2026 13:26:00 +0100</ext:starts_at>
-      <description>Die Linie 20A wird in Richtung Kaisermühlen-VIC zwischen Josef-Melichar-Gasse und Donaupark Nord über Friedstraße und Arbeiterstrandbadstraße umgeleitet. [Seit 13:26]</description>
-      <content:encoded><![CDATA[Die Linie 20A wird in Richtung Kaisermühlen-VIC zwischen Josef-Melichar-Gasse und Donaupark Nord über Friedstraße und Arbeiterstrandbadstraße umgeleitet.<br/>[Seit 13:26]]]></content:encoded>
+      <description>Die Linie 20A wird in Richtung Kaisermühlen-VIC zwischen Josef-Melichar-Gasse und Donaupark Nord über Friedstraße und Arbeiterstrandbadstraße umgeleitet. [Seit 11.12.]</description>
+      <content:encoded><![CDATA[Die Linie 20A wird in Richtung Kaisermühlen-VIC zwischen Josef-Melichar-Gasse und Donaupark Nord über Friedstraße und Arbeiterstrandbadstraße umgeleitet.<br/>[Seit 11.12.]]]></content:encoded>
+    </item>
+    <item>
+      <title><![CDATA[71: Demonstration]]></title>
+      <link>https://www.wienerlinien.at/betriebsinfo</link>
+      <guid isPermaLink="false">a72a134c2a8482611bce2917d887d9b55fabf08b3c74656f48940e4c60daea79</guid>
+      <pubDate>Wed, 09 Dec 2026 11:37:00 +0100</pubDate>
+      <source url="https://www.wienerlinien.at/betriebsinfo">Wiener Linien</source>
+      <enclosure url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" length="281823" type="image/jpeg" />
+      <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
+      <ext:first_seen>Fri, 11 Dec 2026 00:00:46 +0100</ext:first_seen>
+      <ext:starts_at>Sat, 12 Dec 2026 00:00:00 +0100</ext:starts_at>
+      <ext:ends_at>Sat, 12 Dec 2026 17:00:00 +0100</ext:ends_at>
+      <description>Wegen einer Demonstration im Bereich Rennweg wird die Linie 71 umgeleitet. Maßnahmen: Linie 71 in Richtung Schottenring. [Heute]</description>
+      <content:encoded><![CDATA[Wegen einer Demonstration im Bereich Rennweg wird die Linie 71 umgeleitet. Maßnahmen: Linie 71 in Richtung Schottenring.<br/>[Heute]]]></content:encoded>
     </item>
     <item>
       <title><![CDATA[S80: Wien Hütteldorf ↔ Wien Meidling]]></title>
@@ -63,20 +77,6 @@
       <georss:line>48.197671 16.261209 48.174500 16.333796</georss:line>
       <description>Wegen Bauarbeiten können von 13.12.2026 bis 11.12.2027 keine S80-Züge fahren. Ein Schienenersatzverkehr mit Autobussen wird für Sie eingerichtet. [Ab So 13.12. bis 11.12.2027]</description>
       <content:encoded><![CDATA[Wegen Bauarbeiten können von 13.12.2026 bis 11.12.2027 keine S80-Züge fahren. Ein Schienenersatzverkehr mit Autobussen wird für Sie eingerichtet.<br/>[Ab So 13.12. bis 11.12.2027]]]></content:encoded>
-    </item>
-    <item>
-      <title><![CDATA[71: Demonstration]]></title>
-      <link>https://www.wienerlinien.at/betriebsinfo</link>
-      <guid isPermaLink="false">a72a134c2a8482611bce2917d887d9b55fabf08b3c74656f48940e4c60daea79</guid>
-      <pubDate>Wed, 09 Dec 2026 11:37:00 +0100</pubDate>
-      <source url="https://www.wienerlinien.at/betriebsinfo">Wiener Linien</source>
-      <enclosure url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" length="281823" type="image/jpeg" />
-      <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
-      <ext:first_seen>Fri, 11 Dec 2026 00:00:46 +0100</ext:first_seen>
-      <ext:starts_at>Sat, 12 Dec 2026 00:00:00 +0100</ext:starts_at>
-      <ext:ends_at>Sat, 12 Dec 2026 17:00:00 +0100</ext:ends_at>
-      <description>Wegen einer Demonstration im Bereich Rennweg wird die Linie 71 umgeleitet. Maßnahmen: Linie 71 in Richtung Schottenring. [Am Sa 12.12.]</description>
-      <content:encoded><![CDATA[Wegen einer Demonstration im Bereich Rennweg wird die Linie 71 umgeleitet. Maßnahmen: Linie 71 in Richtung Schottenring.<br/>[Am Sa 12.12.]]]></content:encoded>
     </item>
     <item>
       <title><![CDATA[47A: Klinik Penzing]]></title>

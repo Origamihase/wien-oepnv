@@ -1,32 +1,32 @@
 {
  "version": 1,
  "description": "Feed-Wächter (scripts/feed_watch.py): the rules the last Update run broke, with the state the next run needs. A finding is a note; the feed is never changed. See docs/reference/feed_watch.md.",
- "updated": "2026-12-11T22:31:04.187294+00:00",
- "built": "2026-12-11T23:30:48+01:00",
+ "updated": "2026-12-11T23:00:50.662537+00:00",
+ "built": "2026-12-12T00:00:40+01:00",
  "findings": [],
  "rules": {},
  "previous_feed": {
-  "built": "2026-12-11T23:30:48+01:00",
+  "built": "2026-12-12T00:00:40+01:00",
   "items": [
    {
     "title": "46: Rettungseinsatz",
-    "time_line": "Seit 23:28"
+    "time_line": "Seit 00:00"
    },
    {
     "title": "U1: Feuerwehreinsatz",
-    "time_line": "Seit 22:55"
+    "time_line": "Seit 11.12."
    },
    {
     "title": "20A: Wasserrohrbruch",
-    "time_line": "Seit 13:26"
+    "time_line": "Seit 11.12."
+   },
+   {
+    "title": "71: Demonstration",
+    "time_line": "Heute"
    },
    {
     "title": "S80: Wien Hütteldorf ↔ Wien Meidling",
     "time_line": "Ab So 13.12. bis 11.12.2027"
-   },
-   {
-    "title": "71: Demonstration",
-    "time_line": "Am Sa 12.12."
    },
    {
     "title": "47A: Klinik Penzing",
@@ -6791,17 +6791,37 @@
     "oebb": 9,
     "wl": 60
    }
+  },
+  {
+   "t": "2026-12-11T23:00:50.662537+00:00",
+   "raw": {
+    "wl-stoerungen": 51,
+    "wl-hinweise": 61,
+    "oebb": 120,
+    "baustellen-linien": 37,
+    "baustellen-punkte": 10
+   },
+   "discarded": {
+    "wl": 15,
+    "oebb": 101,
+    "baustellen": 43
+   },
+   "cache": {
+    "baustellen": 2,
+    "oebb": 9,
+    "wl": 59
+   }
   }
  ],
  "fetch": {
   "wl": {
-   "last_ok": "2026-12-11T22:31:04.187294+00:00"
+   "last_ok": "2026-12-11T23:00:50.662537+00:00"
   },
   "oebb": {
-   "last_ok": "2026-12-11T22:31:04.187294+00:00"
+   "last_ok": "2026-12-11T23:00:50.662537+00:00"
   },
   "baustellen": {
-   "last_ok": "2026-12-11T22:31:04.187294+00:00"
+   "last_ok": "2026-12-11T23:00:50.662537+00:00"
   }
  }
 }
