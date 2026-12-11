@@ -6,7 +6,7 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261211-0049-F01, I20260909-0007, I20261211-0050, I20261211-0051-F01, I20261211-0046-F01, I20261211-0040-F01, I20261211-0024, I20260925-0011"
+    "trafficInfoNameList": "I20261211-0052, I20261211-0053, I20260909-0007, I20261211-0050, I20261211-0046-F01, I20261211-0024, I20260925-0011"
    },
    {
     "id": 3,
@@ -179,52 +179,6 @@
     "title": "20A: Wasserrohrbruch"
    },
    {
-    "alertCause": "accident",
-    "alertCauseId": 77,
-    "attributes": {
-     "relatedLineTypes": {
-      "2": "ptTram"
-     }
-    },
-    "description": "Linie 2: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 2: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 2: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 2: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "2: Fremder Verkehrsunfall"
-      }
-     }
-    ],
-    "location": "Neulerchenfelder Straße",
-    "name": "I20261211-0040-F01",
-    "owner": "WL",
-    "parentName": "I20261211-0040",
-    "priority": "1",
-    "reasonId": 13,
-    "reasonName": "Fremder Verkehrsunfall",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "2"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 102,
-      "lineName": "2",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-11T17:44:00.000+0100",
-     "lastUpdate": "2026-12-11T17:44:00.000+0100",
-     "resume": "2026-12-11T17:44:00.000+0100",
-     "start": "2026-12-11T17:04:00.000+0100"
-    },
-    "title": "2: Fremder Verkehrsunfall"
-   },
-   {
     "alertCause": "fire brigade order",
     "alertCauseId": 10,
     "attributes": {
@@ -269,53 +223,6 @@
      "start": "2026-12-11T18:10:00.000+0100"
     },
     "title": "7A: Gasrohrbruch"
-   },
-   {
-    "alertCause": "accident",
-    "alertCauseId": 77,
-    "attributes": {
-     "relatedLineTypes": {
-      "41": "ptTram"
-     }
-    },
-    "description": "Linie 41: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 41: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 41: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 41: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "41: Verkehrsunfall"
-      }
-     }
-    ],
-    "location": "Gersthofer Straße",
-    "name": "I20261211-0049-F01",
-    "owner": "WL",
-    "parentName": "I20261211-0049",
-    "priority": "1",
-    "reasonId": 12,
-    "reasonName": "Verkehrsunfall",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "41"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 141,
-      "lineName": "41",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "status": "resolved",
-    "time": {
-     "created": "2026-12-11T19:27:00.000+0100",
-     "end": "2026-12-11T20:29:00.000+0100",
-     "lastUpdate": "2026-12-11T20:29:00.000+0100",
-     "resume": "2026-12-11T20:29:00.000+0100",
-     "start": "2026-12-11T19:06:00.000+0100"
-    },
-    "title": "41: Verkehrsunfall"
    },
    {
     "alertCause": "emergency medical services",
@@ -363,50 +270,118 @@
     "title": "50A: Rettungseinsatz"
    },
    {
-    "alertCause": "fire",
-    "alertCauseId": 5,
+    "alertCause": "poor weather",
+    "alertCauseId": 85,
     "attributes": {
      "relatedLineTypes": {
-      "13A": "ptBusCity"
+      "1": "ptTram",
+      "2": "ptTram",
+      "38": "ptTram",
+      "42": "ptTram"
      }
     },
-    "description": "Linie 13A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 13A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "description": "Linie 1: Unregelmäßige Intervalle in beiden Richtungen. Linie 2: Unregelmäßige Intervalle in beiden Richtungen. Linie 38: Unregelmäßige Intervalle in beiden Richtungen. Linie 42: Unregelmäßige Intervalle in beiden Richtungen. Grund: Aktuelle Wetterlage.",
+    "descriptionHTML": "<p><strong>Linie 1:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br><br><strong>Linie 2:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br><br><strong>Linie 38:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br><br><strong>Linie 42:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Aktuelle Wetterlage.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p>Linie 13A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 13A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "13A: Feuerwehreinsatz"
+       "descriptionHtml": "<p><strong>Linie 1:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br><br><strong>Linie 2:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br><br><strong>Linie 38:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br><br><strong>Linie 42:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Aktuelle Wetterlage.</p>",
+       "descriptionPlain": "Linie 1: Unregelmäßige Intervalle in beiden Richtungen. Linie 2: Unregelmäßige Intervalle in beiden Richtungen. Linie 38: Unregelmäßige Intervalle in beiden Richtungen. Linie 42: Unregelmäßige Intervalle in beiden Richtungen. Grund: Aktuelle Wetterlage.",
+       "title": "1, 2, 42, 38: Aktuelle Wetterlage"
       }
      }
     ],
-    "location": "Laudongasse",
-    "name": "I20261211-0051-F01",
+    "name": "I20261211-0052",
     "owner": "WL",
-    "parentName": "I20261211-0051",
+    "parentName": "I20261211-0052",
     "priority": "1",
-    "reasonId": 11,
-    "reasonName": "Feuerwehreinsatz",
+    "reasonId": 40,
+    "reasonName": "Aktuelle Wetterlage",
     "refTrafficInfoCategoryId": 2,
     "relatedLines": [
-     "13A"
+     "1",
+     "2",
+     "38",
+     "42"
     ],
     "relatedLinesDetails": [
      {
-      "lineId": 413,
-      "lineName": "13A",
-      "vehicleType": "ptBusCity"
+      "lineId": 101,
+      "lineName": "1",
+      "vehicleType": "ptTram"
+     },
+     {
+      "lineId": 102,
+      "lineName": "2",
+      "vehicleType": "ptTram"
+     },
+     {
+      "lineId": 138,
+      "lineName": "38",
+      "vehicleType": "ptTram"
+     },
+     {
+      "lineId": 142,
+      "lineName": "42",
+      "vehicleType": "ptTram"
      }
     ],
     "status": "active",
     "time": {
-     "created": "2026-12-11T20:17:00.000+0100",
-     "lastUpdate": "2026-12-11T20:17:00.000+0100",
-     "resume": "2026-12-11T20:17:00.000+0100",
-     "start": "2026-12-11T20:03:00.000+0100"
+     "created": "2026-12-11T20:44:00.000+0100",
+     "lastUpdate": "2026-12-11T20:44:00.000+0100",
+     "resume": "2026-12-11T20:42:00.000+0100",
+     "start": "2026-12-11T20:42:00.000+0100"
     },
-    "title": "13A: Feuerwehreinsatz"
+    "title": "1, 2, 42, 38: Aktuelle Wetterlage"
+   },
+   {
+    "alertCause": "accident",
+    "alertCauseId": 77,
+    "attributes": {
+     "relatedLineTypes": {
+      "4A": "ptBusCity"
+     }
+    },
+    "description": "Linie 4A: Betrieb nur zwischen Wittelsbachstraße und Akademietheater. Voraussichtliche Dauer: 21:30 Uhr. Grund: Verkehrsunfall im Haltestellenbereich Karlsplatz U.",
+    "descriptionHTML": "<p>Linie 4A:<br>Betrieb nur zwischen Wittelsbachstraße und Akademietheater.</p><p>Voraussichtliche Dauer: 21:30 Uhr.</p><p>Grund: Verkehrsunfall im Haltestellenbereich Karlsplatz U.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 4A:<br>Betrieb nur zwischen Wittelsbachstraße und Akademietheater.</p><p>Voraussichtliche Dauer: 21:30 Uhr.</p><p>Grund: Verkehrsunfall im Haltestellenbereich Karlsplatz U.</p>",
+       "descriptionPlain": "Linie 4A: Betrieb nur zwischen Wittelsbachstraße und Akademietheater. Voraussichtliche Dauer: 21:30 Uhr. Grund: Verkehrsunfall im Haltestellenbereich Karlsplatz U.",
+       "title": "4A: Verkehrsunfall"
+      }
+     }
+    ],
+    "location": "Karlsplatz",
+    "name": "I20261211-0053",
+    "owner": "WL",
+    "parentName": "I20261211-0053",
+    "priority": "1",
+    "reasonId": 12,
+    "reasonName": "Verkehrsunfall",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "4A"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 404,
+      "lineName": "4A",
+      "vehicleType": "ptBusCity"
+     }
+    ],
+    "relatedStops": [
+     1490
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-11T20:53:00.000+0100",
+     "lastUpdate": "2026-12-11T20:58:00.000+0100",
+     "start": "2026-12-11T20:52:00.000+0100"
+    },
+    "title": "4A: Verkehrsunfall"
    },
    {
     "alertCause": "undefined alert cause",

@@ -1,13 +1,25 @@
 {
  "version": 1,
  "description": "Feed-Wächter (scripts/feed_watch.py): the rules the last Update run broke, with the state the next run needs. A finding is a note; the feed is never changed. See docs/reference/feed_watch.md.",
- "updated": "2026-12-11T19:30:57.235783+00:00",
- "built": "2026-12-11T20:30:41+01:00",
+ "updated": "2026-12-11T20:00:58.655713+00:00",
+ "built": "2026-12-11T21:00:46+01:00",
  "findings": [],
  "rules": {},
  "previous_feed": {
-  "built": "2026-12-11T20:30:41+01:00",
+  "built": "2026-12-11T21:00:46+01:00",
   "items": [
+   {
+    "title": "Wien Liesing ↔ Mödling",
+    "time_line": "Seit 20:56"
+   },
+   {
+    "title": "1/2/38/42: Aktuelle Wetterlage",
+    "time_line": "Seit 20:42"
+   },
+   {
+    "title": "4A: Verkehrsunfall",
+    "time_line": "Seit 20:52"
+   },
    {
     "title": "13A: Feuerwehreinsatz",
     "time_line": "Seit 20:03"
@@ -19,10 +31,6 @@
    {
     "title": "7A: Gasrohrbruch",
     "time_line": "Seit 18:10"
-   },
-   {
-    "title": "2: Fremder Verkehrsunfall",
-    "time_line": "Seit 17:04"
    },
    {
     "title": "20A: Wasserrohrbruch",
@@ -39,14 +47,6 @@
    {
     "title": "47A: Klinik Penzing",
     "time_line": "Ab Mo 14.12."
-   },
-   {
-    "title": "60A/66A/58B/N66: Haltestellenverlegung",
-    "time_line": "Seit 09.12."
-   },
-   {
-    "title": "93A/96A/N91R: Haltestellenverlegung",
-    "time_line": "Bis 04.12.2027"
    }
   ]
  },
@@ -6791,17 +6791,37 @@
     "oebb": 9,
     "wl": 63
    }
+  },
+  {
+   "t": "2026-12-11T20:00:58.655713+00:00",
+   "raw": {
+    "wl-stoerungen": 32,
+    "wl-hinweise": 62,
+    "oebb": 126,
+    "baustellen-linien": 39,
+    "baustellen-punkte": 10
+   },
+   "discarded": {
+    "wl": 15,
+    "oebb": 105,
+    "baustellen": 45
+   },
+   "cache": {
+    "baustellen": 2,
+    "oebb": 10,
+    "wl": 64
+   }
   }
  ],
  "fetch": {
   "wl": {
-   "last_ok": "2026-12-11T19:30:57.235783+00:00"
+   "last_ok": "2026-12-11T20:00:58.655713+00:00"
   },
   "oebb": {
-   "last_ok": "2026-12-11T19:30:57.235783+00:00"
+   "last_ok": "2026-12-11T20:00:58.655713+00:00"
   },
   "baustellen": {
-   "last_ok": "2026-12-11T19:30:57.235783+00:00"
+   "last_ok": "2026-12-11T20:00:58.655713+00:00"
   }
  }
 }
