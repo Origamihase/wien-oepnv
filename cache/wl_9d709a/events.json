@@ -638,18 +638,30 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
+    "title": "37: Verspätungen",
+    "description": "Linie 37: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "9040060fea39cb7d3436643ce1c4d51e3533ef5c3d9cbee55087c1d271c2a2bb",
+    "pubDate": "2026-12-11T10:56:00+01:00",
+    "starts_at": "2026-12-11T10:56:00+01:00",
+    "ends_at": null,
+    "_identity": "wl|störung|L=37|D=2026-12-11|TK=37 verspätungen",
+    "_wl_ids": [
+      "I20261211-0016"
+    ],
+    "_incident_start": "2026-12-11T10:56:00+01:00"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
     "title": "42: Fahrtbehinderung Falschparker",
-    "description": "Linie 42: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "description": "Fahrtbehinderung\nFalschparker",
     "link": "https://www.wienerlinien.at/betriebsinfo",
     "guid": "7f4e7478bc96a696c709e2e41742f066fa8bf7bf22aa3d9f4035d606ad94551c",
-    "pubDate": "2026-12-11T09:53:00+01:00",
+    "pubDate": "2026-12-11T10:12:59+01:00",
     "starts_at": "2026-12-11T10:15:03+01:00",
-    "ends_at": null,
-    "_identity": "wl|störung|L=42|D=2026-12-11|TK=falschparker",
-    "_wl_ids": [
-      "I20261211-0013"
-    ],
-    "_incident_start": "2026-12-11T09:53:00+01:00"
+    "ends_at": "2026-12-11T11:14:00+01:00",
+    "_identity": "wl|störung|L=42|D=2026-12-11|TK=falschparker"
   },
   {
     "source": "Wiener Linien",
@@ -702,6 +714,18 @@
     "starts_at": "2026-12-11T00:00:13+01:00",
     "ends_at": "2026-12-11T23:59:59+01:00",
     "_identity": "wl|störung|L=80A|D=2026-12-11|TK=betrieb ab vivariumstrasse 2"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
+    "title": "D: Fahrtbehinderung Fremder Verkehrsunfall",
+    "description": "Fahrtbehinderung\nFremder Verkehrsunfall",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "c4d5ef0c25b44b7246d48ec4d938e77441185b7dcca81b50ad6b2cc945ac9595",
+    "pubDate": "2026-12-11T10:43:03+01:00",
+    "starts_at": "2026-12-11T10:43:03+01:00",
+    "ends_at": "2026-12-11T11:42:00+01:00",
+    "_identity": "wl|störung|L=D|D=2026-12-11|TK=fahrtbehinderung fremder verkehrsunfall"
   },
   {
     "source": "Wiener Linien",
