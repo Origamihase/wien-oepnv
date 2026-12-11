@@ -482,18 +482,30 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
-    "title": "2/10: Beschädigte Fahrbahn",
-    "description": "Linie 2: Umleitung in Richtung Friedrich-Engels-Platz zwischen Dornbach und Mayssengasse über die Strecke der Linien 43 und 9. Haltestelle Mayssengasse: Es wird die Haltestelle der Linie 9 Richtung Westbahnhof eingehalten. Linie 10: Betrieb nur zwischen Unter St. Veit, Hummelgasse und Ottakring, Maroltingergasse. Voraussichtliche Dauer: 12:45 Uhr. Grund: Beschädigte Fahrbahn im Bereich Güpferlingstraße.",
+    "title": "10: Beschädigte Fahrbahn",
+    "description": "Linie 10: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
     "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "f55ef02eab8ca950eb591f749c27ed97c75ac4a36cd33082be8d58e311684498",
+    "guid": "a853a849ff2efdb0467412bf1c510af760716a35fdf81edf9dcdb795749b1ea2",
     "pubDate": "2026-12-11T12:14:00+01:00",
     "starts_at": "2026-12-11T12:14:00+01:00",
     "ends_at": null,
-    "_identity": "wl|störung|L=10,2|D=2026-12-11|TK=2 10 beschädigte fahrbahn",
+    "_identity": "wl|störung|L=10|D=2026-12-11|TK=10 beschädigte fahrbahn",
     "_wl_ids": [
       "I20261211-0020"
     ],
     "_incident_start": "2026-12-11T12:14:00+01:00"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
+    "title": "10: Fahrtbehinderung Beschädigte Fahrbahn",
+    "description": "Fahrtbehinderung\nBeschädigte Fahrbahn",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "9e094489c609c8a0b8ed7eb39f1fb8e51360d03dcc8e8465eaa2e149df36e4b2",
+    "pubDate": "2026-12-11T12:25:45+01:00",
+    "starts_at": "2026-12-11T12:25:45+01:00",
+    "ends_at": "2026-12-11T13:24:00+01:00",
+    "_identity": "wl|störung|L=10|D=2026-12-11|TK=fahrtbehinderung beschädigte fahrbahn"
   },
   {
     "source": "Wiener Linien",
@@ -510,18 +522,18 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
-    "title": "18/62/O: Rettungseinsatz",
-    "description": "Linie 18: Kein Betrieb zwischen Quartier Belvedere S und Matzleinsdorfer Platz S. Weiterfahrt ab Matzleinsdorfer Platz S bis Stefan-Fadinger-Platz. Linie 62: Betrieb nur zwischen Lainz, Wolkersbergenstraße und Bahnhof Meidling S U, Dörfelstraße. Linie O: Umleitung in Richtung Bruno-Marek-Allee zwischen Quellenplatz und Quartier Belvedere S über Reumannplatz U und Hauptbahnhof Ost S. Voraussichtliche Dauer: 12:45 Uhr. Grund: Rettungseinsatz im Haltestellenbereich Quartier Belvedere S.",
+    "title": "13A: Rettungseinsatz",
+    "description": "Linie 13A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Rettungseinsatz.",
     "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "2c0c6d97357323915b648d5ad009fb779cca623b6a0f5a5572bfe1210afe8528",
-    "pubDate": "2026-12-11T12:10:00+01:00",
-    "starts_at": "2026-12-11T12:10:00+01:00",
+    "guid": "a1b528fec1967205d003f5fcaca847ac9c5054a2a190049bc6ff10dbfc5db5d0",
+    "pubDate": "2026-12-11T12:48:00+01:00",
+    "starts_at": "2026-12-11T12:48:00+01:00",
     "ends_at": null,
-    "_identity": "wl|störung|L=18,62,O|D=2026-12-11|TK=rettungseinsatz",
+    "_identity": "wl|störung|L=13A|D=2026-12-11|TK=rettungseinsatz",
     "_wl_ids": [
-      "I20261211-0019"
+      "I20261211-0022"
     ],
-    "_incident_start": "2026-12-11T12:10:00+01:00"
+    "_incident_start": "2026-12-11T12:48:00+01:00"
   },
   {
     "source": "Wiener Linien",
@@ -538,6 +550,22 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
+    "title": "18: Rettungseinsatz Betrieb ab Matzleinsdorfer Platz",
+    "description": "Linie 18: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "421ba2969cd14cb5112a5a584151b7d4a85739e61c9ae54c85cf5d23129ea723",
+    "pubDate": "2026-12-11T12:10:00+01:00",
+    "starts_at": "2026-12-11T12:41:44+01:00",
+    "ends_at": null,
+    "_identity": "wl|störung|L=18|D=2026-12-11|TK=rettungseinsatz",
+    "_wl_ids": [
+      "I20261211-0019"
+    ],
+    "_incident_start": "2026-12-11T12:10:00+01:00"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
     "title": "25/26/27: Gleisbauarbeiten",
     "description": "Linie 25: Betrieb nur zwischen Aspern, Oberdorfstraße und Josef-Baumann-Gasse. Weiterfahrt über Linie 27 bis Aspern Nord S U. Linie 26: Betrieb nur zwischen Hausfeldstraße U und Josef-Baumann-Gasse. Weiterfahrt nach Kagran U. Linie 27: Betrieb nur zwischen Strebersdorf, Meriangasse und Floridsdorf S U. Weichen Sie daher nach Möglichkeit großräumig auf die U1 und S-Bahn über Leopoldau S U oder Praterstern S U aus. Zwischen Kagraner Platz U und Floridsdorf S U können Sie auch auf die Linien 31A und anschließend 29A/29B oder 31A und S-Bahn ausweichen. Zwischen Kagran U und Floridsdorf S U können Sie auch auf die Linien 27A und anschließend 29A/29B ausweichen. Zwischen Floridsdorf S U und Josef-Baumann-Gasse fährt der Ersatzbus 26E. Beachten Sie, der 26E hat nicht die gleichen Kapazitäten wie eine Straßenbahn. Voraussichtliche Dauer: 12. Dezember 2026, 04:00 Uhr. Grund: Gleisbauarbeiten im Bereich Donaufelder Straße.",
     "link": "https://www.wienerlinien.at/betriebsinfo",
@@ -550,22 +578,6 @@
       "I20260909-0007"
     ],
     "_incident_start": "2026-09-14T04:30:00+02:00"
-  },
-  {
-    "source": "Wiener Linien",
-    "category": "Störung",
-    "title": "25: Fremder Verkehrsunfall",
-    "description": "Linie 25: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "330dc148f49aca3cde6745d2572b9d45f0a7796289fb8cea925864353ecdf49b",
-    "pubDate": "2026-12-11T11:19:00+01:00",
-    "starts_at": "2026-12-11T11:19:00+01:00",
-    "ends_at": null,
-    "_identity": "wl|störung|L=25|D=2026-12-11|TK=25 fremder verkehrsunfall",
-    "_wl_ids": [
-      "I20261211-0018"
-    ],
-    "_incident_start": "2026-12-11T11:19:00+01:00"
   },
   {
     "source": "Wiener Linien",
@@ -694,6 +706,46 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
+    "title": "2: Beschädigte Fahrbahn",
+    "description": "Linie 2: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "2c5e8d3c817cfb5fcf36b7cf76ac34a0196c88e4d1d5ce5239bd663c3e41bac1",
+    "pubDate": "2026-12-11T12:14:00+01:00",
+    "starts_at": "2026-12-11T12:14:00+01:00",
+    "ends_at": null,
+    "_identity": "wl|störung|L=2|D=2026-12-11|TK=2 beschädigte fahrbahn",
+    "_wl_ids": [
+      "I20261211-0020"
+    ],
+    "_incident_start": "2026-12-11T12:14:00+01:00"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
+    "title": "2: Fahrtbehinderung Verkehrsstörung",
+    "description": "Fahrtbehinderung\nVerkehrsstörung",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "3f219bcd244b0e72938cf0b9d998597ea1d3fe6bdee481c9a5b2a96be9c5dbbe",
+    "pubDate": "2026-12-11T12:32:46+01:00",
+    "starts_at": "2026-12-11T12:32:46+01:00",
+    "ends_at": "2026-12-11T13:32:00+01:00",
+    "_identity": "wl|störung|L=2|D=2026-12-11|TK=fahrtbehinderung verkehrsstörung"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
+    "title": "2: Verkehrsstörung Betrieb ab Johann-Nepomuk-Berger-Platz",
+    "description": "Verkehrsstörung\nBetrieb ab Johann-Nepomuk-Berger-Platz",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "322f2a2cc7fd28e5a3173aae0466498b3bf848f942f3eb5e88a30d43bb24d362",
+    "pubDate": "2026-12-11T12:34:46+01:00",
+    "starts_at": "2026-12-11T12:34:46+01:00",
+    "ends_at": "2026-12-11T13:33:00+01:00",
+    "_identity": "wl|störung|L=2|D=2026-12-11|TK=verkehrsstörung betrieb ab johann nepomuk berger platz"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
     "title": "34A: Verkehrsunfall",
     "description": "Linie 34A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsunfall.",
     "link": "https://www.wienerlinien.at/betriebsinfo",
@@ -706,6 +758,22 @@
       "I20261211-0014"
     ],
     "_incident_start": "2026-12-11T10:06:00+01:00"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
+    "title": "62: Rettungseinsatz Betrieb ab Dörfelstraße",
+    "description": "Linie 62: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "73e6763bf77433e60999e908b2301cf330fc6c42a4bd56f8c86bbd49ca14a12d",
+    "pubDate": "2026-12-11T12:10:00+01:00",
+    "starts_at": "2026-12-11T12:29:16+01:00",
+    "ends_at": null,
+    "_identity": "wl|störung|L=62|D=2026-12-11|TK=rettungseinsatz",
+    "_wl_ids": [
+      "I20261211-0019"
+    ],
+    "_incident_start": "2026-12-11T12:10:00+01:00"
   },
   {
     "source": "Wiener Linien",
@@ -742,6 +810,38 @@
     "starts_at": "2026-12-11T00:00:13+01:00",
     "ends_at": "2026-12-11T23:59:59+01:00",
     "_identity": "wl|störung|L=80A|D=2026-12-11|TK=betrieb ab vivariumstrasse 2"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
+    "title": "O: Rettungseinsatz Betrieb ab Quartier Belvedere",
+    "description": "Linie O: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "011d5e8498133bc00e1bdf3e9fc71ce953ee78ab3f1b6b1f28b0860bcee4fb84",
+    "pubDate": "2026-12-11T12:10:00+01:00",
+    "starts_at": "2026-12-11T12:36:14+01:00",
+    "ends_at": null,
+    "_identity": "wl|störung|L=O|D=2026-12-11|TK=rettungseinsatz",
+    "_wl_ids": [
+      "I20261211-0019"
+    ],
+    "_incident_start": "2026-12-11T12:10:00+01:00"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
+    "title": "U1: Schadhaftes Fahrzeug",
+    "description": "Linie U1: Betrieb in der Station Alte Donau in beiden Richtungen über Gleis 1. Voraussichtliche Dauer: 13:15 Uhr. Grund: Schadhaftes Fahrzeug.",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "0c795d72d38d86de68cac97683c0dde7ede32198c79705a36abe49edf678d2c7",
+    "pubDate": "2026-12-11T12:44:00+01:00",
+    "starts_at": "2026-12-11T12:44:00+01:00",
+    "ends_at": null,
+    "_identity": "wl|störung|L=U1|D=2026-12-11|TK=u1 schadhaftes fahrzeug",
+    "_wl_ids": [
+      "I20261211-0021"
+    ],
+    "_incident_start": "2026-12-11T12:44:00+01:00"
   },
   {
     "source": "Wiener Linien",

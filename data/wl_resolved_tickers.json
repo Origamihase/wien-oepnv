@@ -3,6 +3,34 @@
  "description": "Display-board tickers (stoerungkurz) of Wiener-Linien incidents WL marked resolved. src/providers/wl_resolved.py drops them while WL still sends them; key = name|start|title. owners: name|start of each ticker -> the incident its start dates, the ticker's title then and, for a ticker rewritten for a newer incident, that incident's begin (rewritten_starts).",
  "tickers": [],
  "owners": {
+  "R1362-102|2026-12-11T12:32:46.000+0100": {
+   "incident": "I20261211-0020",
+   "title": "Fahrtbehinderung\nVerkehrsstörung"
+  },
+  "R1363-102|2026-12-11T12:32:46.000+0100": {
+   "incident": "I20261211-0020",
+   "title": "Fahrtbehinderung\nVerkehrsstörung"
+  },
+  "R1364-102|2026-12-11T12:32:46.000+0100": {
+   "incident": "I20261211-0020",
+   "title": "Fahrtbehinderung\nVerkehrsstörung"
+  },
+  "R1365-102|2026-12-11T12:32:46.000+0100": {
+   "incident": "I20261211-0020",
+   "title": "Fahrtbehinderung\nVerkehrsstörung"
+  },
+  "R1366-102|2026-12-11T12:34:46.000+0100": {
+   "incident": "I20261211-0020",
+   "title": "Verkehrsstörung\nBetrieb ab Johann-Nepomuk-Berger-Platz"
+  },
+  "R1367-102|2026-12-11T12:34:46.000+0100": {
+   "incident": "I20261211-0020",
+   "title": "Verkehrsstörung\nBetrieb ab Johann-Nepomuk-Berger-Platz"
+  },
+  "R1368-102|2026-12-11T12:34:46.000+0100": {
+   "incident": "I20261211-0020",
+   "title": "Verkehrsstörung\nBetrieb ab Johann-Nepomuk-Berger-Platz"
+  },
   "R1717-162|2026-12-11T12:29:16.000+0100": {
    "incident": "I20261211-0019",
    "title": "Rettungseinsatz\nBetrieb ab Dörfelstraße"
@@ -23,9 +51,21 @@
    "incident": "I20261211-0019",
    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
   },
+  "R301-170|2026-12-11T12:31:14.000+0100": {
+   "incident": "I20261211-0019",
+   "title": "Rettungseinsatz\nBetrieb ab Quartier Belvedere"
+  },
+  "R302-170|2026-12-11T12:31:14.000+0100": {
+   "incident": "I20261211-0019",
+   "title": "Rettungseinsatz\nBetrieb ab Quartier Belvedere"
+  },
   "R303-118|2026-12-11T12:17:12.000+0100": {
    "incident": "I20261211-0019",
    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  },
+  "R303-170|2026-12-11T12:32:14.000+0100": {
+   "incident": "I20261211-0019",
+   "title": "Rettungseinsatz\nZüge halten bei Linie D"
   },
   "R304-118|2026-12-11T12:17:12.000+0100": {
    "incident": "I20261211-0019",
@@ -38,6 +78,22 @@
   "R339-162|2026-12-11T12:29:14.000+0100": {
    "incident": "I20261211-0019",
    "title": "Rettungseinsatz\nBetrieb ab Dörfelstraße"
+  },
+  "R339-170|2026-12-11T12:30:44.000+0100": {
+   "incident": "I20261211-0019",
+   "title": "Rettungseinsatz\nBetrieb ab Quellenplatz"
+  },
+  "R340-170|2026-12-11T12:30:44.000+0100": {
+   "incident": "I20261211-0019",
+   "title": "Rettungseinsatz\nBetrieb ab Quellenplatz"
+  },
+  "R341-170|2026-12-11T12:30:44.000+0100": {
+   "incident": "I20261211-0019",
+   "title": "Rettungseinsatz\nBetrieb ab Quellenplatz"
+  },
+  "R343-170|2026-12-11T12:36:14.000+0100": {
+   "incident": "I20261211-0019",
+   "title": "Rettungseinsatz\nZüge ha´lten bei Linie 11"
   },
   "R3468-110|2026-12-11T12:26:46.000+0100": {
    "incident": "I20261211-0020",
@@ -55,9 +111,17 @@
    "incident": "I20261211-0019",
    "title": "Rettungseinsatz\nBetrieb ab Dörfelstraße"
   },
+  "R561-102|2026-12-11T12:34:46.000+0100": {
+   "incident": "I20261211-0020",
+   "title": "Verkehrsstörung\nBetrieb ab Johann-Nepomuk-Berger-Platz"
+  },
   "R561-110|2026-12-11T12:26:45.000+0100": {
    "incident": "I20261211-0020",
    "title": "Verkehrsstörung\nBetrieb ab Maroltingergasse"
+  },
+  "R562-102|2026-12-11T12:34:46.000+0100": {
+   "incident": "I20261211-0020",
+   "title": "Verkehrsstörung\nBetrieb ab Johann-Nepomuk-Berger-Platz"
   },
   "R562-110|2026-12-11T12:26:45.000+0100": {
    "incident": "I20261211-0020",
@@ -70,6 +134,10 @@
   "R587-110|2026-12-11T12:25:45.000+0100": {
    "incident": "I20261211-0020",
    "title": "Fahrtbehinderung\nBeschädigte Fahrbahn"
+  },
+  "R588-102|2026-12-11T12:32:46.000+0100": {
+   "incident": "I20261211-0020",
+   "title": "Fahrtbehinderung\nVerkehrsstörung"
   },
   "R588-110|2026-12-11T12:25:45.000+0100": {
    "incident": "I20261211-0020",
@@ -130,6 +198,10 @@
   "R849-162|2026-12-11T12:29:13.000+0100": {
    "incident": "I20261211-0019",
    "title": "Rettungseinsatz\nBetrieb ab Dörfelstraße"
+  },
+  "R851-118|2026-12-11T12:41:44.000+0100": {
+   "incident": "I20261211-0019",
+   "title": "Rettungseinsatz\nZüge halten bei Linie 6"
   },
   "R851-162|2026-12-11T12:29:13.000+0100": {
    "incident": "I20261211-0019",
