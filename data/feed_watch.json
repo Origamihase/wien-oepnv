@@ -1,13 +1,25 @@
 {
  "version": 1,
  "description": "Feed-Wächter (scripts/feed_watch.py): the rules the last Update run broke, with the state the next run needs. A finding is a note; the feed is never changed. See docs/reference/feed_watch.md.",
- "updated": "2026-12-11T11:01:07.911466+00:00",
- "built": "2026-12-11T12:00:56+01:00",
+ "updated": "2026-12-11T11:30:53.776121+00:00",
+ "built": "2026-12-11T12:30:39+01:00",
  "findings": [],
  "rules": {},
  "previous_feed": {
-  "built": "2026-12-11T12:00:56+01:00",
+  "built": "2026-12-11T12:30:39+01:00",
   "items": [
+   {
+    "title": "10: Verkehrsstörung",
+    "time_line": "Seit 12:26"
+   },
+   {
+    "title": "2/10: Beschädigte Fahrbahn",
+    "time_line": "Seit 12:14"
+   },
+   {
+    "title": "18/62/O: Rettungseinsatz",
+    "time_line": "Seit 12:10"
+   },
    {
     "title": "25: Fremder Verkehrsunfall",
     "time_line": "Seit 11:18"
@@ -15,10 +27,6 @@
    {
     "title": "34A: Verkehrsunfall",
     "time_line": "Seit 10:06"
-   },
-   {
-    "title": "U1: Betriebsstörung",
-    "time_line": "Seit 06:57"
    },
    {
     "title": "S80: Wien Hütteldorf ↔ Wien Meidling",
@@ -39,14 +47,6 @@
    {
     "title": "93A/96A/N91R: Haltestellenverlegung",
     "time_line": "Bis 04.12.2027"
-   },
-   {
-    "title": "N67: Geänderte Linienführung",
-    "time_line": "Seit 05.12."
-   },
-   {
-    "title": "18: Laufveranstaltung",
-    "time_line": "Am So 13.12."
    }
   ]
  },
@@ -6791,17 +6791,37 @@
     "oebb": 9,
     "wl": 60
    }
+  },
+  {
+   "t": "2026-12-11T11:30:53.776121+00:00",
+   "raw": {
+    "wl-stoerungen": 61,
+    "wl-hinweise": 62,
+    "oebb": 123,
+    "baustellen-linien": 39,
+    "baustellen-punkte": 10
+   },
+   "discarded": {
+    "wl": 15,
+    "oebb": 103,
+    "baustellen": 45
+   },
+   "cache": {
+    "baustellen": 2,
+    "oebb": 9,
+    "wl": 62
+   }
   }
  ],
  "fetch": {
   "wl": {
-   "last_ok": "2026-12-11T11:01:07.911466+00:00"
+   "last_ok": "2026-12-11T11:30:53.776121+00:00"
   },
   "oebb": {
-   "last_ok": "2026-12-11T11:01:07.911466+00:00"
+   "last_ok": "2026-12-11T11:30:53.776121+00:00"
   },
   "baustellen": {
-   "last_ok": "2026-12-11T11:01:07.911466+00:00"
+   "last_ok": "2026-12-11T11:30:53.776121+00:00"
   }
  }
 }

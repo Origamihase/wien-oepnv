@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261211-0017-F01, I20261211-0006-F01, I20261211-0014, I20260925-0011, I20261211-0018-F01, I20261211-0012, I20260909-0007"
+    "trafficInfoNameList": "I20261211-0019, I20261211-0014, I20260925-0011, I20261211-0018-F01, I20260909-0007, I20261211-0020"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R2378-626, R2343-626, R2343-125, R293-474, R2345-127, R2380-626, R2379-626, R2373-126, R2373-127, R2373-125, R2372-125, R2371-125, R2370-125, R2359-125, R2558-125, R3886-480, R1974-466, R51-0, R1000-0, R826-0, R852-0, R121-0, R124-0, R13-0, R134-0, R20-0, R22-0, R42-0, R44-0, R95-0, R98-0, R385-0, R397-0, R429-0, R176-0, R576-0, R574-0, R573-0, R352-0, R1596-0, R1610-0, R572-0, R1462-0, R1678-0, R1710-0, R669-0, R679-0, R699-0, R725-0, R751-0, R161-0, R1207-0, R2940-0, R2923-0, R3135-0, R2160-0, R1850-0, R1246-0, R3207-0, R5607-0, R1015-125, R966-125, R880-125, R1006-125, R1005-125, R894-125, R893-125, R2596-125, R1018-125, R1013-125, R1012-125, R1021-125, R1017-125, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R2372-125, R2373-125, R2373-127, R293-474, R2345-127, R2380-626, R2379-626, R2373-126, R2378-626, R2343-125, R2343-626, R2359-125, R2370-125, R2371-125, R2558-125, R3886-480, R1974-466, R834-118, R835-118, R303-118, R304-118, R2619-118, R831-118, R833-118, R832-118, R848-118, R847-118, R849-118, R339-118, R587-110, R586-110, R588-110, R562-110, R561-110, R3468-110, R399-162, R400-162, R832-162, R833-162, R831-162, R1749-162, R1748-162, R427-162, R847-162, R848-162, R849-162, R851-162, R339-162, R1717-162, R1718-162, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -134,100 +134,6 @@
     "title": "26E: Gleisbauarbeiten"
    },
    {
-    "alertCause": "miscellaneous",
-    "alertCauseId": 137,
-    "attributes": {
-     "relatedLineTypes": {
-      "U1": "ptMetro"
-     }
-    },
-    "description": "Linie U1: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie U1: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie U1: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie U1: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "U1: Betriebsstörung"
-      }
-     }
-    ],
-    "name": "I20261211-0006-F01",
-    "owner": "WL",
-    "parentName": "I20261211-0006",
-    "priority": "1",
-    "reasonId": 14,
-    "reasonName": "Betriebsstörung",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "U1"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 301,
-      "lineName": "U1",
-      "vehicleType": "ptMetro"
-     }
-    ],
-    "relatedStops": [
-     4123
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-11T07:38:00.000+0100",
-     "lastUpdate": "2026-12-11T07:38:00.000+0100",
-     "resume": "2026-12-11T07:38:00.000+0100",
-     "start": "2026-12-11T06:57:00.000+0100"
-    },
-    "title": "U1: Betriebsstörung"
-   },
-   {
-    "alertCause": "accident",
-    "alertCauseId": 77,
-    "attributes": {
-     "relatedLineTypes": {
-      "71A": "ptBusCity"
-     }
-    },
-    "description": "Linie 71A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsunfall.",
-    "descriptionHTML": "<p>Linie 71A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Verkehrsunfall.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 71A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Verkehrsunfall.</p>",
-       "descriptionPlain": "Linie 71A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsunfall.",
-       "title": "71A: Verkehrsunfall"
-      }
-     }
-    ],
-    "name": "I20261211-0012",
-    "owner": "WL",
-    "parentName": "I20261211-0012",
-    "priority": "1",
-    "reasonId": 12,
-    "reasonName": "Verkehrsunfall",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "71A"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 471,
-      "lineName": "71A",
-      "vehicleType": "ptBusCity"
-     }
-    ],
-    "status": "resolved",
-    "time": {
-     "created": "2026-12-11T09:36:00.000+0100",
-     "end": "2026-12-11T11:57:00.000+0100",
-     "lastUpdate": "2026-12-11T11:57:00.000+0100",
-     "resume": "2026-12-11T09:35:00.000+0100",
-     "start": "2026-12-11T09:35:00.000+0100"
-    },
-    "title": "71A: Verkehrsunfall"
-   },
-   {
     "alertCause": "accident",
     "alertCauseId": 77,
     "attributes": {
@@ -271,53 +177,6 @@
      "start": "2026-12-11T10:06:00.000+0100"
     },
     "title": "34A: Verkehrsunfall"
-   },
-   {
-    "alertCause": "accident",
-    "alertCauseId": 77,
-    "attributes": {
-     "relatedLineTypes": {
-      "61A": "ptBusCity"
-     }
-    },
-    "description": "Linie 61A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 61A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 61A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 61A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "61A: Fremder Verkehrsunfall"
-      }
-     }
-    ],
-    "location": "Leo-Mathauser-Gasse",
-    "name": "I20261211-0017-F01",
-    "owner": "WL",
-    "parentName": "I20261211-0017",
-    "priority": "1",
-    "reasonId": 13,
-    "reasonName": "Fremder Verkehrsunfall",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "61A"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 461,
-      "lineName": "61A",
-      "vehicleType": "ptBusCity"
-     }
-    ],
-    "status": "resolved",
-    "time": {
-     "created": "2026-12-11T11:23:00.000+0100",
-     "end": "2026-12-11T11:57:00.000+0100",
-     "lastUpdate": "2026-12-11T11:57:00.000+0100",
-     "resume": "2026-12-11T11:57:00.000+0100",
-     "start": "2026-12-11T11:18:00.000+0100"
-    },
-    "title": "61A: Fremder Verkehrsunfall"
    },
    {
     "alertCause": "accident",
@@ -368,488 +227,209 @@
     "title": "25: Fremder Verkehrsunfall"
    },
    {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
-    "name": "R1000-0",
-    "owner": "WL",
-    "parentName": "R1000-0",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedStops": [
-     1000
-    ],
-    "time": {
-     "end": "2026-12-11T12:30:00.000+0100",
-     "start": "2026-12-11T06:49:40.000+0100"
+    "alertCause": "emergency medical services",
+    "alertCauseId": 14,
+    "attributes": {
+     "relatedLineTypes": {
+      "18": "ptTram",
+      "62": "ptTram",
+      "O": "ptTram"
+     }
     },
-    "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf"
+    "description": "Linie 18: Kein Betrieb zwischen Quartier Belvedere S und Matzleinsdorfer Platz S. Weiterfahrt ab Matzleinsdorfer Platz S bis Stefan-Fadinger-Platz. Linie 62: Betrieb nur zwischen Lainz, Wolkersbergenstraße und Bahnhof Meidling S U, Dörfelstraße. Linie O: Umleitung in Richtung Bruno-Marek-Allee zwischen Quellenplatz und Quartier Belvedere S über Reumannplatz U und Hauptbahnhof Ost S. Voraussichtliche Dauer: 12:45 Uhr. Grund: Rettungseinsatz im Haltestellenbereich Quartier Belvedere S.",
+    "descriptionHTML": "<p><strong>Linie 18:</strong><br>Kein Betrieb zwischen Quartier Belvedere S und Matzleinsdorfer Platz S. <br>Weiterfahrt ab Matzleinsdorfer Platz S bis Stefan-Fadinger-Platz.<br>Linie 62:<br>Betrieb nur zwischen Lainz, Wolkersbergenstraße und Bahnhof Meidling S U, Dörfelstraße.<br>Linie O:<br>Umleitung in Richtung Bruno-Marek-Allee<br>zwischen Quellenplatz und Quartier Belvedere S<br>über Reumannplatz U und Hauptbahnhof Ost S.</p><p>Voraussichtliche Dauer: 12:45 Uhr.</p><p>Grund: Rettungseinsatz im Haltestellenbereich Quartier Belvedere S.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p><strong>Linie 18:</strong><br>Kein Betrieb zwischen Quartier Belvedere S und Matzleinsdorfer Platz S. <br>Weiterfahrt ab Matzleinsdorfer Platz S bis Stefan-Fadinger-Platz.<br>Linie 62:<br>Betrieb nur zwischen Lainz, Wolkersbergenstraße und Bahnhof Meidling S U, Dörfelstraße.<br>Linie O:<br>Umleitung in Richtung Bruno-Marek-Allee<br>zwischen Quellenplatz und Quartier Belvedere S<br>über Reumannplatz U und Hauptbahnhof Ost S.</p><p>Voraussichtliche Dauer: 12:45 Uhr.</p><p>Grund: Rettungseinsatz im Haltestellenbereich Quartier Belvedere S.</p>",
+       "descriptionPlain": "Linie 18: Kein Betrieb zwischen Quartier Belvedere S und Matzleinsdorfer Platz S. Weiterfahrt ab Matzleinsdorfer Platz S bis Stefan-Fadinger-Platz. Linie 62: Betrieb nur zwischen Lainz, Wolkersbergenstraße und Bahnhof Meidling S U, Dörfelstraße. Linie O: Umleitung in Richtung Bruno-Marek-Allee zwischen Quellenplatz und Quartier Belvedere S über Reumannplatz U und Hauptbahnhof Ost S. Voraussichtliche Dauer: 12:45 Uhr. Grund: Rettungseinsatz im Haltestellenbereich Quartier Belvedere S.",
+       "title": "18, O, 62: Rettungseinsatz"
+      }
+     }
+    ],
+    "name": "I20261211-0019",
+    "owner": "WL",
+    "parentName": "I20261211-0019",
+    "priority": "1",
+    "reasonId": 9,
+    "reasonName": "Rettungseinsatz",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "18",
+     "62",
+     "O"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 118,
+      "lineName": "18",
+      "vehicleType": "ptTram"
+     },
+     {
+      "lineId": 162,
+      "lineName": "62",
+      "vehicleType": "ptTram"
+     },
+     {
+      "lineId": 170,
+      "lineName": "O",
+      "vehicleType": "ptTram"
+     }
+    ],
+    "relatedStops": [
+     303
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-11T12:14:00.000+0100",
+     "lastUpdate": "2026-12-11T12:22:00.000+0100",
+     "start": "2026-12-11T12:10:00.000+0100"
+    },
+    "title": "18, O, 62: Rettungseinsatz"
    },
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Fremdunfall\nBetrieb ab Stadlau, Sozialmedizinisches Zentrum",
-    "name": "R1005-125",
+    "attributes": {
+     "relatedLineTypes": {
+      "10": "ptTram",
+      "2": "ptTram"
+     }
+    },
+    "description": "Linie 2: Umleitung in Richtung Friedrich-Engels-Platz zwischen Dornbach und Mayssengasse über die Strecke der Linien 43 und 9. Haltestelle Mayssengasse: Es wird die Haltestelle der Linie 9 Richtung Westbahnhof eingehalten. Linie 10: Betrieb nur zwischen Unter St. Veit, Hummelgasse und Ottakring, Maroltingergasse. Voraussichtliche Dauer: 12:45 Uhr. Grund: Beschädigte Fahrbahn im Bereich Güpferlingstraße.",
+    "descriptionHTML": "<p><strong>Linie 2: </strong><br>Umleitung in Richtung Friedrich-Engels-Platz <br>zwischen Dornbach und Mayssengasse <br>über die Strecke der Linien 43 und 9.<br>Haltestelle Mayssengasse: Es wird die Haltestelle der Linie 9 Richtung Westbahnhof eingehalten.<br><strong>Linie 10:</strong><br>Betrieb nur zwischen Unter St. Veit, Hummelgasse und Ottakring, Maroltingergasse.</p><p>Voraussichtliche Dauer: 12:45 Uhr.</p><p>Grund: Beschädigte Fahrbahn im Bereich Güpferlingstraße.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p><strong>Linie 2: </strong><br>Umleitung in Richtung Friedrich-Engels-Platz <br>zwischen Dornbach und Mayssengasse <br>über die Strecke der Linien 43 und 9.<br>Haltestelle Mayssengasse: Es wird die Haltestelle der Linie 9 Richtung Westbahnhof eingehalten.<br><strong>Linie 10:</strong><br>Betrieb nur zwischen Unter St. Veit, Hummelgasse und Ottakring, Maroltingergasse.</p><p>Voraussichtliche Dauer: 12:45 Uhr.</p><p>Grund: Beschädigte Fahrbahn im Bereich Güpferlingstraße.</p>",
+       "descriptionPlain": "Linie 2: Umleitung in Richtung Friedrich-Engels-Platz zwischen Dornbach und Mayssengasse über die Strecke der Linien 43 und 9. Haltestelle Mayssengasse: Es wird die Haltestelle der Linie 9 Richtung Westbahnhof eingehalten. Linie 10: Betrieb nur zwischen Unter St. Veit, Hummelgasse und Ottakring, Maroltingergasse. Voraussichtliche Dauer: 12:45 Uhr. Grund: Beschädigte Fahrbahn im Bereich Güpferlingstraße.",
+       "title": "2, 10: Beschädigte Fahrbahn"
+      }
+     }
+    ],
+    "location": "Güpferlingstraße",
+    "name": "I20261211-0020",
     "owner": "WL",
-    "parentName": "R1005-125",
+    "parentName": "I20261211-0020",
+    "priority": "1",
+    "reasonId": 292,
+    "reasonName": "Beschädigte Fahrbahn",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "2",
+     "10"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 102,
+      "lineName": "2",
+      "vehicleType": "ptTram"
+     },
+     {
+      "lineId": 110,
+      "lineName": "10",
+      "vehicleType": "ptTram"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-11T12:17:00.000+0100",
+     "lastUpdate": "2026-12-11T12:25:00.000+0100",
+     "start": "2026-12-11T12:14:00.000+0100"
+    },
+    "title": "2, 10: Beschädigte Fahrbahn"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Rettungseinsatz\nBetrieb ab Dörfelstraße",
+    "name": "R1717-162",
+    "owner": "WL",
+    "parentName": "R1717-162",
     "priority": "1",
     "reasonId": 0,
     "reasonName": "undefined",
     "refTrafficInfoCategoryId": 3,
     "relatedLines": [
-     "25"
+     "62"
     ],
     "relatedStops": [
-     1005
+     1717
     ],
     "time": {
-     "end": "2026-12-11T12:21:00.000+0100",
-     "start": "2026-12-11T11:25:07.000+0100"
+     "end": "2026-12-11T13:28:00.000+0100",
+     "start": "2026-12-11T12:29:16.000+0100"
     },
-    "title": "Fremdunfall\nBetrieb ab Stadlau, Sozialmedizinisches Zentrum"
+    "title": "Rettungseinsatz\nBetrieb ab Dörfelstraße"
    },
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Fremdunfall\nBetrieb ab Stadlau, Sozialmedizinisches Zentrum",
-    "name": "R1006-125",
+    "description": "Rettungseinsatz\nBetrieb ab Dörfelstraße",
+    "name": "R1718-162",
     "owner": "WL",
-    "parentName": "R1006-125",
+    "parentName": "R1718-162",
     "priority": "1",
     "reasonId": 0,
     "reasonName": "undefined",
     "refTrafficInfoCategoryId": 3,
     "relatedLines": [
-     "25"
+     "62"
     ],
     "relatedStops": [
-     1006
+     1718
     ],
     "time": {
-     "end": "2026-12-11T12:21:00.000+0100",
-     "start": "2026-12-11T11:25:07.000+0100"
+     "end": "2026-12-11T13:28:00.000+0100",
+     "start": "2026-12-11T12:29:16.000+0100"
     },
-    "title": "Fremdunfall\nBetrieb ab Stadlau, Sozialmedizinisches Zentrum"
+    "title": "Rettungseinsatz\nBetrieb ab Dörfelstraße"
    },
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Fremdunfall\nBetrieb ab Kagran",
-    "name": "R1012-125",
+    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
+    "name": "R1748-162",
     "owner": "WL",
-    "parentName": "R1012-125",
+    "parentName": "R1748-162",
     "priority": "1",
     "reasonId": 0,
     "reasonName": "undefined",
     "refTrafficInfoCategoryId": 3,
     "relatedLines": [
-     "25"
+     "62"
     ],
     "relatedStops": [
-     1012
+     1748
     ],
     "time": {
-     "end": "2026-12-11T12:25:00.000+0100",
-     "start": "2026-12-11T11:26:07.000+0100"
+     "end": "2026-12-11T13:27:00.000+0100",
+     "start": "2026-12-11T12:28:16.000+0100"
     },
-    "title": "Fremdunfall\nBetrieb ab Kagran"
+    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
    },
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Fremdunfall\nBetrieb ab Kagran",
-    "name": "R1013-125",
+    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
+    "name": "R1749-162",
     "owner": "WL",
-    "parentName": "R1013-125",
+    "parentName": "R1749-162",
     "priority": "1",
     "reasonId": 0,
     "reasonName": "undefined",
     "refTrafficInfoCategoryId": 3,
     "relatedLines": [
-     "25"
+     "62"
     ],
     "relatedStops": [
-     1013
+     1749
     ],
     "time": {
-     "end": "2026-12-11T12:25:00.000+0100",
-     "start": "2026-12-11T11:26:07.000+0100"
+     "end": "2026-12-11T13:27:00.000+0100",
+     "start": "2026-12-11T12:28:16.000+0100"
     },
-    "title": "Fremdunfall\nBetrieb ab Kagran"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fremdunfall\nBetrieb ab Kagran",
-    "name": "R1015-125",
-    "owner": "WL",
-    "parentName": "R1015-125",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "25"
-    ],
-    "relatedStops": [
-     1015
-    ],
-    "time": {
-     "end": "2026-12-11T12:25:00.000+0100",
-     "start": "2026-12-11T11:20:37.000+0100"
-    },
-    "title": "Fremdunfall\nBetrieb ab Kagran"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fremdunfall\nBetrieb ab Kagran",
-    "name": "R1017-125",
-    "owner": "WL",
-    "parentName": "R1017-125",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "25"
-    ],
-    "relatedStops": [
-     1017
-    ],
-    "time": {
-     "end": "2026-12-11T12:25:00.000+0100",
-     "start": "2026-12-11T11:26:07.000+0100"
-    },
-    "title": "Fremdunfall\nBetrieb ab Kagran"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fremdunfall\nBetrieb ab Kagran",
-    "name": "R1018-125",
-    "owner": "WL",
-    "parentName": "R1018-125",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "25"
-    ],
-    "relatedStops": [
-     1018
-    ],
-    "time": {
-     "end": "2026-12-11T12:25:00.000+0100",
-     "start": "2026-12-11T11:26:07.000+0100"
-    },
-    "title": "Fremdunfall\nBetrieb ab Kagran"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fremdunfall\nBetrieb ab Kagran",
-    "name": "R1021-125",
-    "owner": "WL",
-    "parentName": "R1021-125",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "25"
-    ],
-    "relatedStops": [
-     1021
-    ],
-    "time": {
-     "end": "2026-12-11T12:25:00.000+0100",
-     "start": "2026-12-11T11:26:07.000+0100"
-    },
-    "title": "Fremdunfall\nBetrieb ab Kagran"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
-    "name": "R1207-0",
-    "owner": "WL",
-    "parentName": "R1207-0",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedStops": [
-     1207
-    ],
-    "time": {
-     "end": "2026-12-11T12:30:00.000+0100",
-     "start": "2026-12-11T06:49:42.000+0100"
-    },
-    "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
-    "name": "R121-0",
-    "owner": "WL",
-    "parentName": "R121-0",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedStops": [
-     121
-    ],
-    "time": {
-     "end": "2026-12-11T12:30:00.000+0100",
-     "start": "2026-12-11T06:49:40.000+0100"
-    },
-    "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
-    "name": "R124-0",
-    "owner": "WL",
-    "parentName": "R124-0",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedStops": [
-     124
-    ],
-    "time": {
-     "end": "2026-12-11T12:30:00.000+0100",
-     "start": "2026-12-11T06:49:40.000+0100"
-    },
-    "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
-    "name": "R1246-0",
-    "owner": "WL",
-    "parentName": "R1246-0",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedStops": [
-     1246
-    ],
-    "time": {
-     "end": "2026-12-11T12:30:00.000+0100",
-     "start": "2026-12-11T06:49:42.000+0100"
-    },
-    "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
-    "name": "R13-0",
-    "owner": "WL",
-    "parentName": "R13-0",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedStops": [
-     13
-    ],
-    "time": {
-     "end": "2026-12-11T12:30:00.000+0100",
-     "start": "2026-12-11T06:49:40.000+0100"
-    },
-    "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
-    "name": "R134-0",
-    "owner": "WL",
-    "parentName": "R134-0",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedStops": [
-     134
-    ],
-    "time": {
-     "end": "2026-12-11T12:30:00.000+0100",
-     "start": "2026-12-11T06:49:40.000+0100"
-    },
-    "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
-    "name": "R1462-0",
-    "owner": "WL",
-    "parentName": "R1462-0",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedStops": [
-     1462
-    ],
-    "time": {
-     "end": "2026-12-11T12:30:00.000+0100",
-     "start": "2026-12-11T06:49:41.000+0100"
-    },
-    "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
-    "name": "R1596-0",
-    "owner": "WL",
-    "parentName": "R1596-0",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedStops": [
-     1596
-    ],
-    "time": {
-     "end": "2026-12-11T12:30:00.000+0100",
-     "start": "2026-12-11T06:49:41.000+0100"
-    },
-    "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
-    "name": "R161-0",
-    "owner": "WL",
-    "parentName": "R161-0",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedStops": [
-     161
-    ],
-    "time": {
-     "end": "2026-12-11T12:30:00.000+0100",
-     "start": "2026-12-11T06:49:41.000+0100"
-    },
-    "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
-    "name": "R1610-0",
-    "owner": "WL",
-    "parentName": "R1610-0",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedStops": [
-     1610
-    ],
-    "time": {
-     "end": "2026-12-11T12:30:00.000+0100",
-     "start": "2026-12-11T06:49:41.000+0100"
-    },
-    "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
-    "name": "R1678-0",
-    "owner": "WL",
-    "parentName": "R1678-0",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedStops": [
-     1678
-    ],
-    "time": {
-     "end": "2026-12-11T12:30:00.000+0100",
-     "start": "2026-12-11T06:49:41.000+0100"
-    },
-    "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
-    "name": "R1710-0",
-    "owner": "WL",
-    "parentName": "R1710-0",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedStops": [
-     1710
-    ],
-    "time": {
-     "end": "2026-12-11T12:30:00.000+0100",
-     "start": "2026-12-11T06:49:41.000+0100"
-    },
-    "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
-    "name": "R176-0",
-    "owner": "WL",
-    "parentName": "R176-0",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedStops": [
-     176
-    ],
-    "time": {
-     "end": "2026-12-11T12:30:00.000+0100",
-     "start": "2026-12-11T06:49:41.000+0100"
-    },
-    "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
-    "name": "R1850-0",
-    "owner": "WL",
-    "parentName": "R1850-0",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedStops": [
-     1850
-    ],
-    "time": {
-     "end": "2026-12-11T12:30:00.000+0100",
-     "start": "2026-12-11T06:49:42.000+0100"
-    },
-    "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf"
+    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
    },
    {
     "alertCause": "undefined alert cause",
@@ -873,66 +453,6 @@
      "start": "2026-12-11T04:40:28.000+0100"
     },
     "title": "Bauarbeiten\nBusse halten Salvatorianerplatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
-    "name": "R20-0",
-    "owner": "WL",
-    "parentName": "R20-0",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedStops": [
-     20
-    ],
-    "time": {
-     "end": "2026-12-11T12:30:00.000+0100",
-     "start": "2026-12-11T06:49:40.000+0100"
-    },
-    "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
-    "name": "R2160-0",
-    "owner": "WL",
-    "parentName": "R2160-0",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedStops": [
-     2160
-    ],
-    "time": {
-     "end": "2026-12-11T12:30:00.000+0100",
-     "start": "2026-12-11T06:49:42.000+0100"
-    },
-    "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
-    "name": "R22-0",
-    "owner": "WL",
-    "parentName": "R22-0",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedStops": [
-     22
-    ],
-    "time": {
-     "end": "2026-12-11T12:30:00.000+0100",
-     "start": "2026-12-11T06:49:40.000+0100"
-    },
-    "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf"
    },
    {
     "alertCause": "undefined alert cause",
@@ -1259,45 +779,25 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Fremdunfall\nBetrieb ab Kagran",
-    "name": "R2596-125",
+    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
+    "name": "R2619-118",
     "owner": "WL",
-    "parentName": "R2596-125",
+    "parentName": "R2619-118",
     "priority": "1",
     "reasonId": 0,
     "reasonName": "undefined",
     "refTrafficInfoCategoryId": 3,
     "relatedLines": [
-     "25"
+     "18"
     ],
     "relatedStops": [
-     2596
+     2619
     ],
     "time": {
-     "end": "2026-12-11T12:25:00.000+0100",
-     "start": "2026-12-11T11:25:40.000+0100"
+     "end": "2026-12-11T13:15:00.000+0100",
+     "start": "2026-12-11T12:17:16.000+0100"
     },
-    "title": "Fremdunfall\nBetrieb ab Kagran"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
-    "name": "R2923-0",
-    "owner": "WL",
-    "parentName": "R2923-0",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedStops": [
-     2923
-    ],
-    "time": {
-     "end": "2026-12-11T12:30:00.000+0100",
-     "start": "2026-12-11T06:49:42.000+0100"
-    },
-    "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf"
+    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
    },
    {
     "alertCause": "undefined alert cause",
@@ -1325,102 +825,117 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
-    "name": "R2940-0",
+    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
+    "name": "R303-118",
     "owner": "WL",
-    "parentName": "R2940-0",
+    "parentName": "R303-118",
     "priority": "1",
     "reasonId": 0,
     "reasonName": "undefined",
     "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "18"
+    ],
     "relatedStops": [
-     2940
+     303
     ],
     "time": {
-     "end": "2026-12-11T12:30:00.000+0100",
-     "start": "2026-12-11T06:49:42.000+0100"
+     "end": "2026-12-11T13:15:00.000+0100",
+     "start": "2026-12-11T12:17:12.000+0100"
     },
-    "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf"
+    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
    },
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
-    "name": "R3135-0",
+    "description": "Rettungseinsatz\nZüge halten in der Schleife",
+    "name": "R304-118",
     "owner": "WL",
-    "parentName": "R3135-0",
+    "parentName": "R304-118",
     "priority": "1",
     "reasonId": 0,
     "reasonName": "undefined",
     "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "18"
+    ],
     "relatedStops": [
-     3135
+     304
     ],
     "time": {
-     "end": "2026-12-11T12:30:00.000+0100",
-     "start": "2026-12-11T06:49:42.000+0100"
+     "end": "2026-12-11T13:23:00.000+0100",
+     "start": "2026-12-11T12:17:12.000+0100"
     },
-    "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf"
+    "title": "Rettungseinsatz\nZüge halten in der Schleife"
    },
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
-    "name": "R3207-0",
+    "description": "Rettungseinsatz\nBetrieb ab Matzleinsdorfer Platz",
+    "name": "R339-118",
     "owner": "WL",
-    "parentName": "R3207-0",
+    "parentName": "R339-118",
     "priority": "1",
     "reasonId": 0,
     "reasonName": "undefined",
     "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "18"
+    ],
     "relatedStops": [
-     3207
+     339
     ],
     "time": {
-     "end": "2026-12-11T12:30:00.000+0100",
-     "start": "2026-12-11T06:49:43.000+0100"
+     "end": "2026-12-11T13:23:00.000+0100",
+     "start": "2026-12-11T12:24:43.000+0100"
     },
-    "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf"
+    "title": "Rettungseinsatz\nBetrieb ab Matzleinsdorfer Platz"
    },
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
-    "name": "R352-0",
+    "description": "Rettungseinsatz\nBetrieb ab Dörfelstraße",
+    "name": "R339-162",
     "owner": "WL",
-    "parentName": "R352-0",
+    "parentName": "R339-162",
     "priority": "1",
     "reasonId": 0,
     "reasonName": "undefined",
     "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "62"
+    ],
     "relatedStops": [
-     352
+     339
     ],
     "time": {
-     "end": "2026-12-11T12:30:00.000+0100",
-     "start": "2026-12-11T06:49:41.000+0100"
+     "end": "2026-12-11T13:28:00.000+0100",
+     "start": "2026-12-11T12:29:14.000+0100"
     },
-    "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf"
+    "title": "Rettungseinsatz\nBetrieb ab Dörfelstraße"
    },
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
-    "name": "R385-0",
+    "description": "Verkehrsstörung\nBetrieb ab Maroltingergasse",
+    "name": "R3468-110",
     "owner": "WL",
-    "parentName": "R385-0",
+    "parentName": "R3468-110",
     "priority": "1",
     "reasonId": 0,
     "reasonName": "undefined",
     "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "10"
+    ],
     "relatedStops": [
-     385
+     3468
     ],
     "time": {
-     "end": "2026-12-11T12:30:00.000+0100",
-     "start": "2026-12-11T06:49:40.000+0100"
+     "end": "2026-12-11T13:25:00.000+0100",
+     "start": "2026-12-11T12:26:46.000+0100"
     },
-    "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf"
+    "title": "Verkehrsstörung\nBetrieb ab Maroltingergasse"
    },
    {
     "alertCause": "undefined alert cause",
@@ -1448,474 +963,531 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
-    "name": "R397-0",
+    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
+    "name": "R399-162",
     "owner": "WL",
-    "parentName": "R397-0",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedStops": [
-     397
-    ],
-    "time": {
-     "end": "2026-12-11T12:30:00.000+0100",
-     "start": "2026-12-11T06:49:40.000+0100"
-    },
-    "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
-    "name": "R42-0",
-    "owner": "WL",
-    "parentName": "R42-0",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedStops": [
-     42
-    ],
-    "time": {
-     "end": "2026-12-11T12:30:00.000+0100",
-     "start": "2026-12-11T06:49:40.000+0100"
-    },
-    "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
-    "name": "R429-0",
-    "owner": "WL",
-    "parentName": "R429-0",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedStops": [
-     429
-    ],
-    "time": {
-     "end": "2026-12-11T12:30:00.000+0100",
-     "start": "2026-12-11T06:49:40.000+0100"
-    },
-    "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
-    "name": "R44-0",
-    "owner": "WL",
-    "parentName": "R44-0",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedStops": [
-     44
-    ],
-    "time": {
-     "end": "2026-12-11T12:30:00.000+0100",
-     "start": "2026-12-11T06:49:40.000+0100"
-    },
-    "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
-    "name": "R51-0",
-    "owner": "WL",
-    "parentName": "R51-0",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedStops": [
-     51
-    ],
-    "time": {
-     "end": "2026-12-11T12:30:00.000+0100",
-     "start": "2026-12-11T06:49:40.000+0100"
-    },
-    "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
-    "name": "R5607-0",
-    "owner": "WL",
-    "parentName": "R5607-0",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedStops": [
-     5607
-    ],
-    "time": {
-     "end": "2026-12-11T12:30:00.000+0100",
-     "start": "2026-12-11T06:49:44.000+0100"
-    },
-    "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
-    "name": "R572-0",
-    "owner": "WL",
-    "parentName": "R572-0",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedStops": [
-     572
-    ],
-    "time": {
-     "end": "2026-12-11T12:30:00.000+0100",
-     "start": "2026-12-11T06:49:41.000+0100"
-    },
-    "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
-    "name": "R573-0",
-    "owner": "WL",
-    "parentName": "R573-0",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedStops": [
-     573
-    ],
-    "time": {
-     "end": "2026-12-11T12:30:00.000+0100",
-     "start": "2026-12-11T06:49:41.000+0100"
-    },
-    "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
-    "name": "R574-0",
-    "owner": "WL",
-    "parentName": "R574-0",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedStops": [
-     574
-    ],
-    "time": {
-     "end": "2026-12-11T12:30:00.000+0100",
-     "start": "2026-12-11T06:49:41.000+0100"
-    },
-    "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
-    "name": "R576-0",
-    "owner": "WL",
-    "parentName": "R576-0",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedStops": [
-     576
-    ],
-    "time": {
-     "end": "2026-12-11T12:30:00.000+0100",
-     "start": "2026-12-11T06:49:41.000+0100"
-    },
-    "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
-    "name": "R669-0",
-    "owner": "WL",
-    "parentName": "R669-0",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedStops": [
-     669
-    ],
-    "time": {
-     "end": "2026-12-11T12:30:00.000+0100",
-     "start": "2026-12-11T06:49:41.000+0100"
-    },
-    "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
-    "name": "R679-0",
-    "owner": "WL",
-    "parentName": "R679-0",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedStops": [
-     679
-    ],
-    "time": {
-     "end": "2026-12-11T12:30:00.000+0100",
-     "start": "2026-12-11T06:49:41.000+0100"
-    },
-    "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
-    "name": "R699-0",
-    "owner": "WL",
-    "parentName": "R699-0",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedStops": [
-     699
-    ],
-    "time": {
-     "end": "2026-12-11T12:30:00.000+0100",
-     "start": "2026-12-11T06:49:41.000+0100"
-    },
-    "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
-    "name": "R725-0",
-    "owner": "WL",
-    "parentName": "R725-0",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedStops": [
-     725
-    ],
-    "time": {
-     "end": "2026-12-11T12:30:00.000+0100",
-     "start": "2026-12-11T06:49:41.000+0100"
-    },
-    "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
-    "name": "R751-0",
-    "owner": "WL",
-    "parentName": "R751-0",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedStops": [
-     751
-    ],
-    "time": {
-     "end": "2026-12-11T12:30:00.000+0100",
-     "start": "2026-12-11T06:49:41.000+0100"
-    },
-    "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
-    "name": "R826-0",
-    "owner": "WL",
-    "parentName": "R826-0",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedStops": [
-     826
-    ],
-    "time": {
-     "end": "2026-12-11T12:30:00.000+0100",
-     "start": "2026-12-11T06:49:40.000+0100"
-    },
-    "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
-    "name": "R852-0",
-    "owner": "WL",
-    "parentName": "R852-0",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedStops": [
-     852
-    ],
-    "time": {
-     "end": "2026-12-11T12:30:00.000+0100",
-     "start": "2026-12-11T06:49:40.000+0100"
-    },
-    "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fremdunfall\nBetrieb ab Stadlau, Sozialmedizinisches Zentrum",
-    "name": "R880-125",
-    "owner": "WL",
-    "parentName": "R880-125",
+    "parentName": "R399-162",
     "priority": "1",
     "reasonId": 0,
     "reasonName": "undefined",
     "refTrafficInfoCategoryId": 3,
     "relatedLines": [
-     "25"
+     "62"
     ],
     "relatedStops": [
-     880
+     399
     ],
     "time": {
-     "end": "2026-12-11T12:21:00.000+0100",
-     "start": "2026-12-11T11:25:07.000+0100"
+     "end": "2026-12-11T13:27:00.000+0100",
+     "start": "2026-12-11T12:28:12.000+0100"
     },
-    "title": "Fremdunfall\nBetrieb ab Stadlau, Sozialmedizinisches Zentrum"
+    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
    },
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Fremdunfall\nBetrieb ab Stadlau, Sozialmedizinisches Zentrum",
-    "name": "R893-125",
+    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
+    "name": "R400-162",
     "owner": "WL",
-    "parentName": "R893-125",
+    "parentName": "R400-162",
     "priority": "1",
     "reasonId": 0,
     "reasonName": "undefined",
     "refTrafficInfoCategoryId": 3,
     "relatedLines": [
-     "25"
+     "62"
     ],
     "relatedStops": [
-     893
+     400
     ],
     "time": {
-     "end": "2026-12-11T12:21:00.000+0100",
-     "start": "2026-12-11T11:25:07.000+0100"
+     "end": "2026-12-11T13:27:00.000+0100",
+     "start": "2026-12-11T12:28:12.000+0100"
     },
-    "title": "Fremdunfall\nBetrieb ab Stadlau, Sozialmedizinisches Zentrum"
+    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
    },
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Fremdunfall\nBetrieb ab Stadlau, Sozialmedizinisches Zentrum",
-    "name": "R894-125",
+    "description": "Rettungseinsatz\nBetrieb ab Dörfelstraße",
+    "name": "R427-162",
     "owner": "WL",
-    "parentName": "R894-125",
+    "parentName": "R427-162",
     "priority": "1",
     "reasonId": 0,
     "reasonName": "undefined",
     "refTrafficInfoCategoryId": 3,
     "relatedLines": [
-     "25"
+     "62"
     ],
     "relatedStops": [
-     894
+     427
     ],
     "time": {
-     "end": "2026-12-11T12:21:00.000+0100",
-     "start": "2026-12-11T11:25:07.000+0100"
+     "end": "2026-12-11T13:28:00.000+0100",
+     "start": "2026-12-11T12:29:12.000+0100"
     },
-    "title": "Fremdunfall\nBetrieb ab Stadlau, Sozialmedizinisches Zentrum"
+    "title": "Rettungseinsatz\nBetrieb ab Dörfelstraße"
    },
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
-    "name": "R95-0",
+    "description": "Verkehrsstörung\nBetrieb ab Maroltingergasse",
+    "name": "R561-110",
     "owner": "WL",
-    "parentName": "R95-0",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedStops": [
-     95
-    ],
-    "time": {
-     "end": "2026-12-11T12:30:00.000+0100",
-     "start": "2026-12-11T06:49:40.000+0100"
-    },
-    "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fremdunfall\nBetrieb ab Kagran",
-    "name": "R966-125",
-    "owner": "WL",
-    "parentName": "R966-125",
+    "parentName": "R561-110",
     "priority": "1",
     "reasonId": 0,
     "reasonName": "undefined",
     "refTrafficInfoCategoryId": 3,
     "relatedLines": [
-     "25"
+     "10"
     ],
     "relatedStops": [
-     966
+     561
     ],
     "time": {
-     "end": "2026-12-11T12:25:00.000+0100",
-     "start": "2026-12-11T11:20:37.000+0100"
+     "end": "2026-12-11T13:25:00.000+0100",
+     "start": "2026-12-11T12:26:45.000+0100"
     },
-    "title": "Fremdunfall\nBetrieb ab Kagran"
+    "title": "Verkehrsstörung\nBetrieb ab Maroltingergasse"
    },
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
-    "name": "R98-0",
+    "description": "Verkehrsstörung\nBetrieb ab Maroltingergasse",
+    "name": "R562-110",
     "owner": "WL",
-    "parentName": "R98-0",
+    "parentName": "R562-110",
     "priority": "1",
     "reasonId": 0,
     "reasonName": "undefined",
     "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "10"
+    ],
     "relatedStops": [
-     98
+     562
     ],
     "time": {
-     "end": "2026-12-11T12:30:00.000+0100",
-     "start": "2026-12-11T06:49:40.000+0100"
+     "end": "2026-12-11T13:25:00.000+0100",
+     "start": "2026-12-11T12:26:45.000+0100"
     },
-    "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf"
+    "title": "Verkehrsstörung\nBetrieb ab Maroltingergasse"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nBeschädigte Fahrbahn",
+    "name": "R586-110",
+    "owner": "WL",
+    "parentName": "R586-110",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "10"
+    ],
+    "relatedStops": [
+     586
+    ],
+    "time": {
+     "end": "2026-12-11T13:24:00.000+0100",
+     "start": "2026-12-11T12:25:45.000+0100"
+    },
+    "title": "Fahrtbehinderung\nBeschädigte Fahrbahn"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nBeschädigte Fahrbahn",
+    "name": "R587-110",
+    "owner": "WL",
+    "parentName": "R587-110",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "10"
+    ],
+    "relatedStops": [
+     587
+    ],
+    "time": {
+     "end": "2026-12-11T13:24:00.000+0100",
+     "start": "2026-12-11T12:25:45.000+0100"
+    },
+    "title": "Fahrtbehinderung\nBeschädigte Fahrbahn"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nBeschädigte Fahrbahn",
+    "name": "R588-110",
+    "owner": "WL",
+    "parentName": "R588-110",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "10"
+    ],
+    "relatedStops": [
+     588
+    ],
+    "time": {
+     "end": "2026-12-11T13:24:00.000+0100",
+     "start": "2026-12-11T12:25:45.000+0100"
+    },
+    "title": "Fahrtbehinderung\nBeschädigte Fahrbahn"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Rettungseinsatz\nBetrieb ab Quartier Belvedere",
+    "name": "R831-118",
+    "owner": "WL",
+    "parentName": "R831-118",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "18"
+    ],
+    "relatedStops": [
+     831
+    ],
+    "time": {
+     "end": "2026-12-11T13:20:00.000+0100",
+     "start": "2026-12-11T12:22:12.000+0100"
+    },
+    "title": "Rettungseinsatz\nBetrieb ab Quartier Belvedere"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
+    "name": "R831-162",
+    "owner": "WL",
+    "parentName": "R831-162",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "62"
+    ],
+    "relatedStops": [
+     831
+    ],
+    "time": {
+     "end": "2026-12-11T13:27:00.000+0100",
+     "start": "2026-12-11T12:28:13.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Rettungseinsatz\nBetrieb ab Quartier Belvedere",
+    "name": "R832-118",
+    "owner": "WL",
+    "parentName": "R832-118",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "18"
+    ],
+    "relatedStops": [
+     832
+    ],
+    "time": {
+     "end": "2026-12-11T13:20:00.000+0100",
+     "start": "2026-12-11T12:22:12.000+0100"
+    },
+    "title": "Rettungseinsatz\nBetrieb ab Quartier Belvedere"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
+    "name": "R832-162",
+    "owner": "WL",
+    "parentName": "R832-162",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "62"
+    ],
+    "relatedStops": [
+     832
+    ],
+    "time": {
+     "end": "2026-12-11T13:27:00.000+0100",
+     "start": "2026-12-11T12:28:13.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Rettungseinsatz\nBetrieb ab Quartier Belvedere",
+    "name": "R833-118",
+    "owner": "WL",
+    "parentName": "R833-118",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "18"
+    ],
+    "relatedStops": [
+     833
+    ],
+    "time": {
+     "end": "2026-12-11T13:20:00.000+0100",
+     "start": "2026-12-11T12:22:12.000+0100"
+    },
+    "title": "Rettungseinsatz\nBetrieb ab Quartier Belvedere"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
+    "name": "R833-162",
+    "owner": "WL",
+    "parentName": "R833-162",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "62"
+    ],
+    "relatedStops": [
+     833
+    ],
+    "time": {
+     "end": "2026-12-11T13:27:00.000+0100",
+     "start": "2026-12-11T12:28:13.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
+    "name": "R834-118",
+    "owner": "WL",
+    "parentName": "R834-118",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "18"
+    ],
+    "relatedStops": [
+     834
+    ],
+    "time": {
+     "end": "2026-12-11T13:15:00.000+0100",
+     "start": "2026-12-11T12:17:12.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
+    "name": "R835-118",
+    "owner": "WL",
+    "parentName": "R835-118",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "18"
+    ],
+    "relatedStops": [
+     835
+    ],
+    "time": {
+     "end": "2026-12-11T13:15:00.000+0100",
+     "start": "2026-12-11T12:17:12.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Rettungseinsatz\nBetrieb ab Matzleinsdorfer Platz",
+    "name": "R847-118",
+    "owner": "WL",
+    "parentName": "R847-118",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "18"
+    ],
+    "relatedStops": [
+     847
+    ],
+    "time": {
+     "end": "2026-12-11T13:23:00.000+0100",
+     "start": "2026-12-11T12:24:43.000+0100"
+    },
+    "title": "Rettungseinsatz\nBetrieb ab Matzleinsdorfer Platz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Rettungseinsatz\nBetrieb ab Dörfelstraße",
+    "name": "R847-162",
+    "owner": "WL",
+    "parentName": "R847-162",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "62"
+    ],
+    "relatedStops": [
+     847
+    ],
+    "time": {
+     "end": "2026-12-11T13:28:00.000+0100",
+     "start": "2026-12-11T12:29:13.000+0100"
+    },
+    "title": "Rettungseinsatz\nBetrieb ab Dörfelstraße"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Rettungseinsatz\nBetrieb ab Matzleinsdorfer Platz",
+    "name": "R848-118",
+    "owner": "WL",
+    "parentName": "R848-118",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "18"
+    ],
+    "relatedStops": [
+     848
+    ],
+    "time": {
+     "end": "2026-12-11T13:23:00.000+0100",
+     "start": "2026-12-11T12:24:43.000+0100"
+    },
+    "title": "Rettungseinsatz\nBetrieb ab Matzleinsdorfer Platz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Rettungseinsatz\nBetrieb ab Dörfelstraße",
+    "name": "R848-162",
+    "owner": "WL",
+    "parentName": "R848-162",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "62"
+    ],
+    "relatedStops": [
+     848
+    ],
+    "time": {
+     "end": "2026-12-11T13:28:00.000+0100",
+     "start": "2026-12-11T12:29:13.000+0100"
+    },
+    "title": "Rettungseinsatz\nBetrieb ab Dörfelstraße"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Rettungseinsatz\nBetrieb ab Matzleinsdorfer Platz",
+    "name": "R849-118",
+    "owner": "WL",
+    "parentName": "R849-118",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "18"
+    ],
+    "relatedStops": [
+     849
+    ],
+    "time": {
+     "end": "2026-12-11T13:23:00.000+0100",
+     "start": "2026-12-11T12:24:43.000+0100"
+    },
+    "title": "Rettungseinsatz\nBetrieb ab Matzleinsdorfer Platz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Rettungseinsatz\nBetrieb ab Dörfelstraße",
+    "name": "R849-162",
+    "owner": "WL",
+    "parentName": "R849-162",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "62"
+    ],
+    "relatedStops": [
+     849
+    ],
+    "time": {
+     "end": "2026-12-11T13:28:00.000+0100",
+     "start": "2026-12-11T12:29:13.000+0100"
+    },
+    "title": "Rettungseinsatz\nBetrieb ab Dörfelstraße"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Rettungseinsatz\nBetrieb ab Dörfelstraße",
+    "name": "R851-162",
+    "owner": "WL",
+    "parentName": "R851-162",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "62"
+    ],
+    "relatedStops": [
+     851
+    ],
+    "time": {
+     "end": "2026-12-11T13:28:00.000+0100",
+     "start": "2026-12-11T12:29:13.000+0100"
+    },
+    "title": "Rettungseinsatz\nBetrieb ab Dörfelstraße"
    },
    {
     "alertCause": "undefined alert cause",

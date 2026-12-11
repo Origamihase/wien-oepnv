@@ -1,624 +1,139 @@
 {
  "version": 1,
  "description": "Display-board tickers (stoerungkurz) of Wiener-Linien incidents WL marked resolved. src/providers/wl_resolved.py drops them while WL still sends them; key = name|start|title. owners: name|start of each ticker -> the incident its start dates, the ticker's title then and, for a ticker rewritten for a newer incident, that incident's begin (rewritten_starts).",
- "tickers": [
-  {
-   "key": "R1000-0|2026-12-11T06:49:40.000+0100|Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
-   "name": "R1000-0",
-   "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
-   "end": "2026-12-11T12:30:00.000+0100",
-   "incident": "I20261211-0005-F01"
-  },
-  {
-   "key": "R1005-125|2026-12-11T11:25:07.000+0100|Fremdunfall\nBetrieb ab Stadlau, Sozialmedizinisches Zentrum",
-   "name": "R1005-125",
-   "title": "Fremdunfall\nBetrieb ab Stadlau, Sozialmedizinisches Zentrum",
-   "end": "2026-12-11T12:21:00.000+0100",
-   "incident": "I20261211-0018"
-  },
-  {
-   "key": "R1006-125|2026-12-11T11:25:07.000+0100|Fremdunfall\nBetrieb ab Stadlau, Sozialmedizinisches Zentrum",
-   "name": "R1006-125",
-   "title": "Fremdunfall\nBetrieb ab Stadlau, Sozialmedizinisches Zentrum",
-   "end": "2026-12-11T12:21:00.000+0100",
-   "incident": "I20261211-0018"
-  },
-  {
-   "key": "R1012-125|2026-12-11T11:26:07.000+0100|Fremdunfall\nBetrieb ab Kagran",
-   "name": "R1012-125",
-   "title": "Fremdunfall\nBetrieb ab Kagran",
-   "end": "2026-12-11T12:25:00.000+0100",
-   "incident": "I20261211-0018"
-  },
-  {
-   "key": "R1013-125|2026-12-11T11:26:07.000+0100|Fremdunfall\nBetrieb ab Kagran",
-   "name": "R1013-125",
-   "title": "Fremdunfall\nBetrieb ab Kagran",
-   "end": "2026-12-11T12:25:00.000+0100",
-   "incident": "I20261211-0018"
-  },
-  {
-   "key": "R1015-125|2026-12-11T11:20:37.000+0100|Fremdunfall\nBetrieb ab Kagran",
-   "name": "R1015-125",
-   "title": "Fremdunfall\nBetrieb ab Kagran",
-   "end": "2026-12-11T12:25:00.000+0100",
-   "incident": "I20261211-0018"
-  },
-  {
-   "key": "R1017-125|2026-12-11T11:26:07.000+0100|Fremdunfall\nBetrieb ab Kagran",
-   "name": "R1017-125",
-   "title": "Fremdunfall\nBetrieb ab Kagran",
-   "end": "2026-12-11T12:25:00.000+0100",
-   "incident": "I20261211-0018"
-  },
-  {
-   "key": "R1018-125|2026-12-11T11:26:07.000+0100|Fremdunfall\nBetrieb ab Kagran",
-   "name": "R1018-125",
-   "title": "Fremdunfall\nBetrieb ab Kagran",
-   "end": "2026-12-11T12:25:00.000+0100",
-   "incident": "I20261211-0018"
-  },
-  {
-   "key": "R1021-125|2026-12-11T11:26:07.000+0100|Fremdunfall\nBetrieb ab Kagran",
-   "name": "R1021-125",
-   "title": "Fremdunfall\nBetrieb ab Kagran",
-   "end": "2026-12-11T12:25:00.000+0100",
-   "incident": "I20261211-0018"
-  },
-  {
-   "key": "R1207-0|2026-12-11T06:49:42.000+0100|Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
-   "name": "R1207-0",
-   "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
-   "end": "2026-12-11T12:30:00.000+0100",
-   "incident": "I20261211-0005-F01"
-  },
-  {
-   "key": "R121-0|2026-12-11T06:49:40.000+0100|Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
-   "name": "R121-0",
-   "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
-   "end": "2026-12-11T12:30:00.000+0100",
-   "incident": "I20261211-0005-F01"
-  },
-  {
-   "key": "R124-0|2026-12-11T06:49:40.000+0100|Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
-   "name": "R124-0",
-   "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
-   "end": "2026-12-11T12:30:00.000+0100",
-   "incident": "I20261211-0005-F01"
-  },
-  {
-   "key": "R1246-0|2026-12-11T06:49:42.000+0100|Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
-   "name": "R1246-0",
-   "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
-   "end": "2026-12-11T12:30:00.000+0100",
-   "incident": "I20261211-0005-F01"
-  },
-  {
-   "key": "R13-0|2026-12-11T06:49:40.000+0100|Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
-   "name": "R13-0",
-   "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
-   "end": "2026-12-11T12:30:00.000+0100",
-   "incident": "I20261211-0005-F01"
-  },
-  {
-   "key": "R134-0|2026-12-11T06:49:40.000+0100|Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
-   "name": "R134-0",
-   "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
-   "end": "2026-12-11T12:30:00.000+0100",
-   "incident": "I20261211-0005-F01"
-  },
-  {
-   "key": "R1462-0|2026-12-11T06:49:41.000+0100|Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
-   "name": "R1462-0",
-   "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
-   "end": "2026-12-11T12:30:00.000+0100",
-   "incident": "I20261211-0005-F01"
-  },
-  {
-   "key": "R1596-0|2026-12-11T06:49:41.000+0100|Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
-   "name": "R1596-0",
-   "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
-   "end": "2026-12-11T12:30:00.000+0100",
-   "incident": "I20261211-0005-F01"
-  },
-  {
-   "key": "R161-0|2026-12-11T06:49:41.000+0100|Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
-   "name": "R161-0",
-   "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
-   "end": "2026-12-11T12:30:00.000+0100",
-   "incident": "I20261211-0005-F01"
-  },
-  {
-   "key": "R1610-0|2026-12-11T06:49:41.000+0100|Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
-   "name": "R1610-0",
-   "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
-   "end": "2026-12-11T12:30:00.000+0100",
-   "incident": "I20261211-0005-F01"
-  },
-  {
-   "key": "R1678-0|2026-12-11T06:49:41.000+0100|Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
-   "name": "R1678-0",
-   "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
-   "end": "2026-12-11T12:30:00.000+0100",
-   "incident": "I20261211-0005-F01"
-  },
-  {
-   "key": "R1710-0|2026-12-11T06:49:41.000+0100|Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
-   "name": "R1710-0",
-   "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
-   "end": "2026-12-11T12:30:00.000+0100",
-   "incident": "I20261211-0005-F01"
-  },
-  {
-   "key": "R176-0|2026-12-11T06:49:41.000+0100|Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
-   "name": "R176-0",
-   "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
-   "end": "2026-12-11T12:30:00.000+0100",
-   "incident": "I20261211-0005-F01"
-  },
-  {
-   "key": "R1850-0|2026-12-11T06:49:42.000+0100|Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
-   "name": "R1850-0",
-   "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
-   "end": "2026-12-11T12:30:00.000+0100",
-   "incident": "I20261211-0005-F01"
-  },
-  {
-   "key": "R20-0|2026-12-11T06:49:40.000+0100|Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
-   "name": "R20-0",
-   "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
-   "end": "2026-12-11T12:30:00.000+0100",
-   "incident": "I20261211-0005-F01"
-  },
-  {
-   "key": "R2160-0|2026-12-11T06:49:42.000+0100|Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
-   "name": "R2160-0",
-   "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
-   "end": "2026-12-11T12:30:00.000+0100",
-   "incident": "I20261211-0005-F01"
-  },
-  {
-   "key": "R22-0|2026-12-11T06:49:40.000+0100|Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
-   "name": "R22-0",
-   "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
-   "end": "2026-12-11T12:30:00.000+0100",
-   "incident": "I20261211-0005-F01"
-  },
-  {
-   "key": "R2596-125|2026-12-11T11:25:40.000+0100|Fremdunfall\nBetrieb ab Kagran",
-   "name": "R2596-125",
-   "title": "Fremdunfall\nBetrieb ab Kagran",
-   "end": "2026-12-11T12:25:00.000+0100",
-   "incident": "I20261211-0018"
-  },
-  {
-   "key": "R2923-0|2026-12-11T06:49:42.000+0100|Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
-   "name": "R2923-0",
-   "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
-   "end": "2026-12-11T12:30:00.000+0100",
-   "incident": "I20261211-0005-F01"
-  },
-  {
-   "key": "R2940-0|2026-12-11T06:49:42.000+0100|Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
-   "name": "R2940-0",
-   "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
-   "end": "2026-12-11T12:30:00.000+0100",
-   "incident": "I20261211-0005-F01"
-  },
-  {
-   "key": "R3135-0|2026-12-11T06:49:42.000+0100|Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
-   "name": "R3135-0",
-   "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
-   "end": "2026-12-11T12:30:00.000+0100",
-   "incident": "I20261211-0005-F01"
-  },
-  {
-   "key": "R3207-0|2026-12-11T06:49:43.000+0100|Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
-   "name": "R3207-0",
-   "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
-   "end": "2026-12-11T12:30:00.000+0100",
-   "incident": "I20261211-0005-F01"
-  },
-  {
-   "key": "R352-0|2026-12-11T06:49:41.000+0100|Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
-   "name": "R352-0",
-   "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
-   "end": "2026-12-11T12:30:00.000+0100",
-   "incident": "I20261211-0005-F01"
-  },
-  {
-   "key": "R385-0|2026-12-11T06:49:40.000+0100|Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
-   "name": "R385-0",
-   "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
-   "end": "2026-12-11T12:30:00.000+0100",
-   "incident": "I20261211-0005-F01"
-  },
-  {
-   "key": "R397-0|2026-12-11T06:49:40.000+0100|Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
-   "name": "R397-0",
-   "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
-   "end": "2026-12-11T12:30:00.000+0100",
-   "incident": "I20261211-0005-F01"
-  },
-  {
-   "key": "R42-0|2026-12-11T06:49:40.000+0100|Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
-   "name": "R42-0",
-   "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
-   "end": "2026-12-11T12:30:00.000+0100",
-   "incident": "I20261211-0005-F01"
-  },
-  {
-   "key": "R429-0|2026-12-11T06:49:40.000+0100|Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
-   "name": "R429-0",
-   "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
-   "end": "2026-12-11T12:30:00.000+0100",
-   "incident": "I20261211-0005-F01"
-  },
-  {
-   "key": "R44-0|2026-12-11T06:49:40.000+0100|Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
-   "name": "R44-0",
-   "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
-   "end": "2026-12-11T12:30:00.000+0100",
-   "incident": "I20261211-0005-F01"
-  },
-  {
-   "key": "R51-0|2026-12-11T06:49:40.000+0100|Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
-   "name": "R51-0",
-   "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
-   "end": "2026-12-11T12:30:00.000+0100",
-   "incident": "I20261211-0005-F01"
-  },
-  {
-   "key": "R5607-0|2026-12-11T06:49:44.000+0100|Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
-   "name": "R5607-0",
-   "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
-   "end": "2026-12-11T12:30:00.000+0100",
-   "incident": "I20261211-0005-F01"
-  },
-  {
-   "key": "R572-0|2026-12-11T06:49:41.000+0100|Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
-   "name": "R572-0",
-   "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
-   "end": "2026-12-11T12:30:00.000+0100",
-   "incident": "I20261211-0005-F01"
-  },
-  {
-   "key": "R573-0|2026-12-11T06:49:41.000+0100|Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
-   "name": "R573-0",
-   "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
-   "end": "2026-12-11T12:30:00.000+0100",
-   "incident": "I20261211-0005-F01"
-  },
-  {
-   "key": "R574-0|2026-12-11T06:49:41.000+0100|Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
-   "name": "R574-0",
-   "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
-   "end": "2026-12-11T12:30:00.000+0100",
-   "incident": "I20261211-0005-F01"
-  },
-  {
-   "key": "R576-0|2026-12-11T06:49:41.000+0100|Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
-   "name": "R576-0",
-   "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
-   "end": "2026-12-11T12:30:00.000+0100",
-   "incident": "I20261211-0005-F01"
-  },
-  {
-   "key": "R669-0|2026-12-11T06:49:41.000+0100|Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
-   "name": "R669-0",
-   "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
-   "end": "2026-12-11T12:30:00.000+0100",
-   "incident": "I20261211-0005-F01"
-  },
-  {
-   "key": "R679-0|2026-12-11T06:49:41.000+0100|Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
-   "name": "R679-0",
-   "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
-   "end": "2026-12-11T12:30:00.000+0100",
-   "incident": "I20261211-0005-F01"
-  },
-  {
-   "key": "R699-0|2026-12-11T06:49:41.000+0100|Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
-   "name": "R699-0",
-   "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
-   "end": "2026-12-11T12:30:00.000+0100",
-   "incident": "I20261211-0005-F01"
-  },
-  {
-   "key": "R725-0|2026-12-11T06:49:41.000+0100|Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
-   "name": "R725-0",
-   "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
-   "end": "2026-12-11T12:30:00.000+0100",
-   "incident": "I20261211-0005-F01"
-  },
-  {
-   "key": "R751-0|2026-12-11T06:49:41.000+0100|Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
-   "name": "R751-0",
-   "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
-   "end": "2026-12-11T12:30:00.000+0100",
-   "incident": "I20261211-0005-F01"
-  },
-  {
-   "key": "R826-0|2026-12-11T06:49:40.000+0100|Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
-   "name": "R826-0",
-   "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
-   "end": "2026-12-11T12:30:00.000+0100",
-   "incident": "I20261211-0005-F01"
-  },
-  {
-   "key": "R852-0|2026-12-11T06:49:40.000+0100|Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
-   "name": "R852-0",
-   "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
-   "end": "2026-12-11T12:30:00.000+0100",
-   "incident": "I20261211-0005-F01"
-  },
-  {
-   "key": "R880-125|2026-12-11T11:25:07.000+0100|Fremdunfall\nBetrieb ab Stadlau, Sozialmedizinisches Zentrum",
-   "name": "R880-125",
-   "title": "Fremdunfall\nBetrieb ab Stadlau, Sozialmedizinisches Zentrum",
-   "end": "2026-12-11T12:21:00.000+0100",
-   "incident": "I20261211-0018"
-  },
-  {
-   "key": "R893-125|2026-12-11T11:25:07.000+0100|Fremdunfall\nBetrieb ab Stadlau, Sozialmedizinisches Zentrum",
-   "name": "R893-125",
-   "title": "Fremdunfall\nBetrieb ab Stadlau, Sozialmedizinisches Zentrum",
-   "end": "2026-12-11T12:21:00.000+0100",
-   "incident": "I20261211-0018"
-  },
-  {
-   "key": "R894-125|2026-12-11T11:25:07.000+0100|Fremdunfall\nBetrieb ab Stadlau, Sozialmedizinisches Zentrum",
-   "name": "R894-125",
-   "title": "Fremdunfall\nBetrieb ab Stadlau, Sozialmedizinisches Zentrum",
-   "end": "2026-12-11T12:21:00.000+0100",
-   "incident": "I20261211-0018"
-  },
-  {
-   "key": "R95-0|2026-12-11T06:49:40.000+0100|Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
-   "name": "R95-0",
-   "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
-   "end": "2026-12-11T12:30:00.000+0100",
-   "incident": "I20261211-0005-F01"
-  },
-  {
-   "key": "R966-125|2026-12-11T11:20:37.000+0100|Fremdunfall\nBetrieb ab Kagran",
-   "name": "R966-125",
-   "title": "Fremdunfall\nBetrieb ab Kagran",
-   "end": "2026-12-11T12:25:00.000+0100",
-   "incident": "I20261211-0018"
-  },
-  {
-   "key": "R98-0|2026-12-11T06:49:40.000+0100|Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
-   "name": "R98-0",
-   "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
-   "end": "2026-12-11T12:30:00.000+0100",
-   "incident": "I20261211-0005-F01"
-  }
- ],
+ "tickers": [],
  "owners": {
-  "R1000-0|2026-12-11T06:49:40.000+0100": {
-   "incident": "I20261211-0005",
-   "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf"
+  "R1717-162|2026-12-11T12:29:16.000+0100": {
+   "incident": "I20261211-0019",
+   "title": "Rettungseinsatz\nBetrieb ab Dörfelstraße"
   },
-  "R1005-125|2026-12-11T11:25:07.000+0100": {
-   "incident": "I20261211-0018",
-   "title": "Fremdunfall\nBetrieb ab Stadlau, Sozialmedizinisches Zentrum"
+  "R1718-162|2026-12-11T12:29:16.000+0100": {
+   "incident": "I20261211-0019",
+   "title": "Rettungseinsatz\nBetrieb ab Dörfelstraße"
   },
-  "R1006-125|2026-12-11T11:25:07.000+0100": {
-   "incident": "I20261211-0018",
-   "title": "Fremdunfall\nBetrieb ab Stadlau, Sozialmedizinisches Zentrum"
+  "R1748-162|2026-12-11T12:28:16.000+0100": {
+   "incident": "I20261211-0019",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
   },
-  "R1012-125|2026-12-11T11:26:07.000+0100": {
-   "incident": "I20261211-0018",
-   "title": "Fremdunfall\nBetrieb ab Kagran"
+  "R1749-162|2026-12-11T12:28:16.000+0100": {
+   "incident": "I20261211-0019",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
   },
-  "R1013-125|2026-12-11T11:26:07.000+0100": {
-   "incident": "I20261211-0018",
-   "title": "Fremdunfall\nBetrieb ab Kagran"
+  "R2619-118|2026-12-11T12:17:16.000+0100": {
+   "incident": "I20261211-0019",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
   },
-  "R1015-125|2026-12-11T11:20:37.000+0100": {
-   "incident": "I20261211-0018",
-   "title": "Fremdunfall\nBetrieb ab Kagran"
+  "R303-118|2026-12-11T12:17:12.000+0100": {
+   "incident": "I20261211-0019",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
   },
-  "R1017-125|2026-12-11T11:26:07.000+0100": {
-   "incident": "I20261211-0018",
-   "title": "Fremdunfall\nBetrieb ab Kagran"
+  "R304-118|2026-12-11T12:17:12.000+0100": {
+   "incident": "I20261211-0019",
+   "title": "Rettungseinsatz\nZüge halten in der Schleife"
   },
-  "R1018-125|2026-12-11T11:26:07.000+0100": {
-   "incident": "I20261211-0018",
-   "title": "Fremdunfall\nBetrieb ab Kagran"
+  "R339-118|2026-12-11T12:24:43.000+0100": {
+   "incident": "I20261211-0019",
+   "title": "Rettungseinsatz\nBetrieb ab Matzleinsdorfer Platz"
   },
-  "R1021-125|2026-12-11T11:26:07.000+0100": {
-   "incident": "I20261211-0018",
-   "title": "Fremdunfall\nBetrieb ab Kagran"
+  "R339-162|2026-12-11T12:29:14.000+0100": {
+   "incident": "I20261211-0019",
+   "title": "Rettungseinsatz\nBetrieb ab Dörfelstraße"
   },
-  "R1207-0|2026-12-11T06:49:42.000+0100": {
-   "incident": "I20261211-0005",
-   "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf"
+  "R3468-110|2026-12-11T12:26:46.000+0100": {
+   "incident": "I20261211-0020",
+   "title": "Verkehrsstörung\nBetrieb ab Maroltingergasse"
   },
-  "R121-0|2026-12-11T06:49:40.000+0100": {
-   "incident": "I20261211-0005",
-   "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf"
+  "R399-162|2026-12-11T12:28:12.000+0100": {
+   "incident": "I20261211-0019",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
   },
-  "R124-0|2026-12-11T06:49:40.000+0100": {
-   "incident": "I20261211-0005",
-   "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf"
+  "R400-162|2026-12-11T12:28:12.000+0100": {
+   "incident": "I20261211-0019",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
   },
-  "R1246-0|2026-12-11T06:49:42.000+0100": {
-   "incident": "I20261211-0005",
-   "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf"
+  "R427-162|2026-12-11T12:29:12.000+0100": {
+   "incident": "I20261211-0019",
+   "title": "Rettungseinsatz\nBetrieb ab Dörfelstraße"
   },
-  "R13-0|2026-12-11T06:49:40.000+0100": {
-   "incident": "I20261211-0005",
-   "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf"
+  "R561-110|2026-12-11T12:26:45.000+0100": {
+   "incident": "I20261211-0020",
+   "title": "Verkehrsstörung\nBetrieb ab Maroltingergasse"
   },
-  "R134-0|2026-12-11T06:49:40.000+0100": {
-   "incident": "I20261211-0005",
-   "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf"
+  "R562-110|2026-12-11T12:26:45.000+0100": {
+   "incident": "I20261211-0020",
+   "title": "Verkehrsstörung\nBetrieb ab Maroltingergasse"
   },
-  "R1462-0|2026-12-11T06:49:41.000+0100": {
-   "incident": "I20261211-0005",
-   "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf"
+  "R586-110|2026-12-11T12:25:45.000+0100": {
+   "incident": "I20261211-0020",
+   "title": "Fahrtbehinderung\nBeschädigte Fahrbahn"
   },
-  "R1596-0|2026-12-11T06:49:41.000+0100": {
-   "incident": "I20261211-0005",
-   "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf"
+  "R587-110|2026-12-11T12:25:45.000+0100": {
+   "incident": "I20261211-0020",
+   "title": "Fahrtbehinderung\nBeschädigte Fahrbahn"
   },
-  "R161-0|2026-12-11T06:49:41.000+0100": {
-   "incident": "I20261211-0005",
-   "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf"
+  "R588-110|2026-12-11T12:25:45.000+0100": {
+   "incident": "I20261211-0020",
+   "title": "Fahrtbehinderung\nBeschädigte Fahrbahn"
   },
-  "R1610-0|2026-12-11T06:49:41.000+0100": {
-   "incident": "I20261211-0005",
-   "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf"
+  "R831-118|2026-12-11T12:22:12.000+0100": {
+   "incident": "I20261211-0019",
+   "title": "Rettungseinsatz\nBetrieb ab Quartier Belvedere"
   },
-  "R1678-0|2026-12-11T06:49:41.000+0100": {
-   "incident": "I20261211-0005",
-   "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf"
+  "R831-162|2026-12-11T12:28:13.000+0100": {
+   "incident": "I20261211-0019",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
   },
-  "R1710-0|2026-12-11T06:49:41.000+0100": {
-   "incident": "I20261211-0005",
-   "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf"
+  "R832-118|2026-12-11T12:22:12.000+0100": {
+   "incident": "I20261211-0019",
+   "title": "Rettungseinsatz\nBetrieb ab Quartier Belvedere"
   },
-  "R176-0|2026-12-11T06:49:41.000+0100": {
-   "incident": "I20261211-0005",
-   "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf"
+  "R832-162|2026-12-11T12:28:13.000+0100": {
+   "incident": "I20261211-0019",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
   },
-  "R1850-0|2026-12-11T06:49:42.000+0100": {
-   "incident": "I20261211-0005",
-   "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf"
+  "R833-118|2026-12-11T12:22:12.000+0100": {
+   "incident": "I20261211-0019",
+   "title": "Rettungseinsatz\nBetrieb ab Quartier Belvedere"
   },
-  "R20-0|2026-12-11T06:49:40.000+0100": {
-   "incident": "I20261211-0005",
-   "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf"
+  "R833-162|2026-12-11T12:28:13.000+0100": {
+   "incident": "I20261211-0019",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
   },
-  "R2160-0|2026-12-11T06:49:42.000+0100": {
-   "incident": "I20261211-0005",
-   "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf"
+  "R834-118|2026-12-11T12:17:12.000+0100": {
+   "incident": "I20261211-0019",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
   },
-  "R22-0|2026-12-11T06:49:40.000+0100": {
-   "incident": "I20261211-0005",
-   "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf"
+  "R835-118|2026-12-11T12:17:12.000+0100": {
+   "incident": "I20261211-0019",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
   },
-  "R2596-125|2026-12-11T11:25:40.000+0100": {
-   "incident": "I20261211-0018",
-   "title": "Fremdunfall\nBetrieb ab Kagran"
+  "R847-118|2026-12-11T12:24:43.000+0100": {
+   "incident": "I20261211-0019",
+   "title": "Rettungseinsatz\nBetrieb ab Matzleinsdorfer Platz"
   },
-  "R2923-0|2026-12-11T06:49:42.000+0100": {
-   "incident": "I20261211-0005",
-   "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf"
+  "R847-162|2026-12-11T12:29:13.000+0100": {
+   "incident": "I20261211-0019",
+   "title": "Rettungseinsatz\nBetrieb ab Dörfelstraße"
   },
-  "R2940-0|2026-12-11T06:49:42.000+0100": {
-   "incident": "I20261211-0005",
-   "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf"
+  "R848-118|2026-12-11T12:24:43.000+0100": {
+   "incident": "I20261211-0019",
+   "title": "Rettungseinsatz\nBetrieb ab Matzleinsdorfer Platz"
   },
-  "R3135-0|2026-12-11T06:49:42.000+0100": {
-   "incident": "I20261211-0005",
-   "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf"
+  "R848-162|2026-12-11T12:29:13.000+0100": {
+   "incident": "I20261211-0019",
+   "title": "Rettungseinsatz\nBetrieb ab Dörfelstraße"
   },
-  "R3207-0|2026-12-11T06:49:43.000+0100": {
-   "incident": "I20261211-0005",
-   "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf"
+  "R849-118|2026-12-11T12:24:43.000+0100": {
+   "incident": "I20261211-0019",
+   "title": "Rettungseinsatz\nBetrieb ab Matzleinsdorfer Platz"
   },
-  "R352-0|2026-12-11T06:49:41.000+0100": {
-   "incident": "I20261211-0005",
-   "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf"
+  "R849-162|2026-12-11T12:29:13.000+0100": {
+   "incident": "I20261211-0019",
+   "title": "Rettungseinsatz\nBetrieb ab Dörfelstraße"
   },
-  "R385-0|2026-12-11T06:49:40.000+0100": {
-   "incident": "I20261211-0005",
-   "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf"
-  },
-  "R397-0|2026-12-11T06:49:40.000+0100": {
-   "incident": "I20261211-0005",
-   "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf"
-  },
-  "R42-0|2026-12-11T06:49:40.000+0100": {
-   "incident": "I20261211-0005",
-   "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf"
-  },
-  "R429-0|2026-12-11T06:49:40.000+0100": {
-   "incident": "I20261211-0005",
-   "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf"
-  },
-  "R44-0|2026-12-11T06:49:40.000+0100": {
-   "incident": "I20261211-0005",
-   "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf"
-  },
-  "R51-0|2026-12-11T06:49:40.000+0100": {
-   "incident": "I20261211-0005",
-   "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf"
-  },
-  "R5607-0|2026-12-11T06:49:44.000+0100": {
-   "incident": "I20261211-0005",
-   "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf"
-  },
-  "R572-0|2026-12-11T06:49:41.000+0100": {
-   "incident": "I20261211-0005",
-   "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf"
-  },
-  "R573-0|2026-12-11T06:49:41.000+0100": {
-   "incident": "I20261211-0005",
-   "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf"
-  },
-  "R574-0|2026-12-11T06:49:41.000+0100": {
-   "incident": "I20261211-0005",
-   "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf"
-  },
-  "R576-0|2026-12-11T06:49:41.000+0100": {
-   "incident": "I20261211-0005",
-   "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf"
-  },
-  "R669-0|2026-12-11T06:49:41.000+0100": {
-   "incident": "I20261211-0005",
-   "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf"
-  },
-  "R679-0|2026-12-11T06:49:41.000+0100": {
-   "incident": "I20261211-0005",
-   "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf"
-  },
-  "R699-0|2026-12-11T06:49:41.000+0100": {
-   "incident": "I20261211-0005",
-   "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf"
-  },
-  "R725-0|2026-12-11T06:49:41.000+0100": {
-   "incident": "I20261211-0005",
-   "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf"
-  },
-  "R751-0|2026-12-11T06:49:41.000+0100": {
-   "incident": "I20261211-0005",
-   "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf"
-  },
-  "R826-0|2026-12-11T06:49:40.000+0100": {
-   "incident": "I20261211-0005",
-   "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf"
-  },
-  "R852-0|2026-12-11T06:49:40.000+0100": {
-   "incident": "I20261211-0005",
-   "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf"
-  },
-  "R880-125|2026-12-11T11:25:07.000+0100": {
-   "incident": "I20261211-0018",
-   "title": "Fremdunfall\nBetrieb ab Stadlau, Sozialmedizinisches Zentrum"
-  },
-  "R893-125|2026-12-11T11:25:07.000+0100": {
-   "incident": "I20261211-0018",
-   "title": "Fremdunfall\nBetrieb ab Stadlau, Sozialmedizinisches Zentrum"
-  },
-  "R894-125|2026-12-11T11:25:07.000+0100": {
-   "incident": "I20261211-0018",
-   "title": "Fremdunfall\nBetrieb ab Stadlau, Sozialmedizinisches Zentrum"
-  },
-  "R95-0|2026-12-11T06:49:40.000+0100": {
-   "incident": "I20261211-0005",
-   "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf"
-  },
-  "R966-125|2026-12-11T11:20:37.000+0100": {
-   "incident": "I20261211-0018",
-   "title": "Fremdunfall\nBetrieb ab Kagran"
-  },
-  "R98-0|2026-12-11T06:49:40.000+0100": {
-   "incident": "I20261211-0005",
-   "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf"
+  "R851-162|2026-12-11T12:29:13.000+0100": {
+   "incident": "I20261211-0019",
+   "title": "Rettungseinsatz\nBetrieb ab Dörfelstraße"
   }
  }
 }
