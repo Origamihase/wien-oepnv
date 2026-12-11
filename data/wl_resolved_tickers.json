@@ -3,6 +3,30 @@
  "description": "Display-board tickers (stoerungkurz) of Wiener-Linien incidents WL marked resolved. src/providers/wl_resolved.py drops them while WL still sends them; key = name|start|title. owners: name|start of each ticker -> the incident its start dates, the ticker's title then and, for a ticker rewritten for a newer incident, that incident's begin (rewritten_starts).",
  "tickers": [],
  "owners": {
+  "R247-102|2026-12-11T17:06:11.000+0100": {
+   "incident": "I20261211-0040",
+   "title": "Fremdunfall\nBetrieb ab Josefstädter Straße"
+  },
+  "R248-102|2026-12-11T17:06:11.000+0100": {
+   "incident": "I20261211-0040",
+   "title": "Fremdunfall\nBetrieb ab Josefstädter Straße"
+  },
+  "R249-102|2026-12-11T17:06:41.000+0100": {
+   "incident": "I20261211-0040",
+   "title": "Fremdunfall\nZüge halten bei Linie 12"
+  },
+  "R274-102|2026-12-11T17:05:11.000+0100": {
+   "incident": "I20261211-0040",
+   "title": "Fremdunfall\nBetrieb ab Johann-Nepomuk-Berger-Platz"
+  },
+  "R275-102|2026-12-11T17:05:11.000+0100": {
+   "incident": "I20261211-0040",
+   "title": "Fremdunfall\nBetrieb ab Johann-Nepomuk-Berger-Platz"
+  },
+  "R521-109|2026-12-11T17:09:39.000+0100": {
+   "incident": "I20261211-0039",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  },
   "R544-109|2026-12-11T16:59:42.000+0100": {
    "incident": "I20261211-0039",
    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
@@ -26,6 +50,22 @@
   "R550-109|2026-12-11T16:59:42.000+0100": {
    "incident": "I20261211-0039",
    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  },
+  "R552-109|2026-12-11T17:09:42.000+0100": {
+   "incident": "I20261211-0039",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  },
+  "R553-109|2026-12-11T17:09:42.000+0100": {
+   "incident": "I20261211-0039",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  },
+  "R554-109|2026-12-11T17:09:42.000+0100": {
+   "incident": "I20261211-0039",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  },
+  "R556-102|2026-12-11T17:06:12.000+0100": {
+   "incident": "I20261211-0040",
+   "title": "Fremdunfall\nBetrieb ab Josefstädter Straße"
   }
  }
 }
