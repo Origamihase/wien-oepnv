@@ -6,7 +6,7 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261211-0054-F01, I20261211-0054-F02, I20261211-0054-F03, I20261211-0024, I20260909-0007, I20261211-0055, I20260925-0011"
+    "trafficInfoNameList": "I20261211-0024, I20260909-0007, I20261211-0055, I20261211-0056, I20260925-0011"
    },
    {
     "id": 3,
@@ -179,150 +179,6 @@
     "title": "20A: Wasserrohrbruch"
    },
    {
-    "alertCause": "emergency medical services",
-    "alertCauseId": 14,
-    "attributes": {
-     "relatedLineTypes": {
-      "O": "ptTram"
-     }
-    },
-    "description": "Linie O: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie O: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie O: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie O: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "O: Rettungseinsatz"
-      }
-     }
-    ],
-    "name": "I20261211-0054-F01",
-    "owner": "WL",
-    "parentName": "I20261211-0054",
-    "priority": "1",
-    "reasonId": 9,
-    "reasonName": "Rettungseinsatz",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "O"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 170,
-      "lineName": "O",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "relatedStops": [
-     303
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-11T22:01:00.000+0100",
-     "lastUpdate": "2026-12-11T22:01:00.000+0100",
-     "resume": "2026-12-11T22:01:00.000+0100",
-     "start": "2026-12-11T21:51:00.000+0100"
-    },
-    "title": "O: Rettungseinsatz"
-   },
-   {
-    "alertCause": "emergency medical services",
-    "alertCauseId": 14,
-    "attributes": {
-     "relatedLineTypes": {
-      "18": "ptTram"
-     }
-    },
-    "description": "Linie 18: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 18: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 18: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 18: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "18: Rettungseinsatz"
-      }
-     }
-    ],
-    "name": "I20261211-0054-F02",
-    "owner": "WL",
-    "parentName": "I20261211-0054",
-    "priority": "1",
-    "reasonId": 9,
-    "reasonName": "Rettungseinsatz",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "18"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 118,
-      "lineName": "18",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "relatedStops": [
-     303
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-11T22:01:00.000+0100",
-     "lastUpdate": "2026-12-11T22:01:00.000+0100",
-     "resume": "2026-12-11T22:01:00.000+0100",
-     "start": "2026-12-11T21:51:00.000+0100"
-    },
-    "title": "18: Rettungseinsatz"
-   },
-   {
-    "alertCause": "emergency medical services",
-    "alertCauseId": 14,
-    "attributes": {
-     "relatedLineTypes": {
-      "62": "ptTram"
-     }
-    },
-    "description": "Linie 62: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 62: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 62: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 62: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "62: Rettungseinsatz"
-      }
-     }
-    ],
-    "name": "I20261211-0054-F03",
-    "owner": "WL",
-    "parentName": "I20261211-0054",
-    "priority": "1",
-    "reasonId": 9,
-    "reasonName": "Rettungseinsatz",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "62"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 162,
-      "lineName": "62",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "relatedStops": [
-     303
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-11T22:01:00.000+0100",
-     "lastUpdate": "2026-12-11T22:01:00.000+0100",
-     "resume": "2026-12-11T22:01:00.000+0100",
-     "start": "2026-12-11T21:51:00.000+0100"
-    },
-    "title": "62: Rettungseinsatz"
-   },
-   {
     "alertCause": "fire",
     "alertCauseId": 5,
     "attributes": {
@@ -365,6 +221,53 @@
      "start": "2026-12-11T22:55:00.000+0100"
     },
     "title": "U1: Feuerwehreinsatz"
+   },
+   {
+    "alertCause": "emergency medical services",
+    "alertCauseId": 14,
+    "attributes": {
+     "relatedLineTypes": {
+      "46": "ptTram"
+     }
+    },
+    "description": "Linie 46: Fahrtbehinderung in Richtung Joachimsthalerplatz. Voraussichtliche Dauer: 00:15 Uhr. Grund: Rettungseinsatz im Haltestellenbereich Thaliastraße, Haberlgasse.",
+    "descriptionHTML": "<p><strong>Linie 46:</strong><br>Fahrtbehinderung in Richtung Joachimsthalerplatz.<br></p><p>Voraussichtliche Dauer: 00:15 Uhr.</p><p>Grund: Rettungseinsatz im Haltestellenbereich Thaliastraße, Haberlgasse.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p><strong>Linie 46:</strong><br>Fahrtbehinderung in Richtung Joachimsthalerplatz.<br></p><p>Voraussichtliche Dauer: 00:15 Uhr.</p><p>Grund: Rettungseinsatz im Haltestellenbereich Thaliastraße, Haberlgasse.</p>",
+       "descriptionPlain": "Linie 46: Fahrtbehinderung in Richtung Joachimsthalerplatz. Voraussichtliche Dauer: 00:15 Uhr. Grund: Rettungseinsatz im Haltestellenbereich Thaliastraße, Haberlgasse.",
+       "title": "46: Rettungseinsatz"
+      }
+     }
+    ],
+    "name": "I20261211-0056",
+    "owner": "WL",
+    "parentName": "I20261211-0056",
+    "priority": "1",
+    "reasonId": 9,
+    "reasonName": "Rettungseinsatz",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "46"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 146,
+      "lineName": "46",
+      "vehicleType": "ptTram"
+     }
+    ],
+    "relatedStops": [
+     1381
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-11T23:29:00.000+0100",
+     "lastUpdate": "2026-12-11T23:29:00.000+0100",
+     "start": "2026-12-11T23:28:00.000+0100"
+    },
+    "title": "46: Rettungseinsatz"
    },
    {
     "alertCause": "undefined alert cause",

@@ -8,8 +8,21 @@
     <atom:link rel="self" type="application/rss+xml" href="https://origamihase.github.io/wien-oepnv/feed.en.xml" />
     <language>en</language>
     <copyright>Unofficial project, not affiliated with Wiener Linien, ÖBB, the City of Vienna or VOR/VAO; the linked original notices are authoritative. Code: MIT licence. Notice texts remain with their sources and are shortened, edited and machine-translated for this feed: Wiener Linien and City of Vienna – data.wien.gv.at (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/), ÖBB (© ÖBB, not openly licensed). GeoRSS coordinates: Datenquelle: ÖBB-Infrastruktur AG (https://infrastruktur.oebb.at/de/; GeoNetz, CC BY 3.0 AT, https://creativecommons.org/licenses/by/3.0/at/deed.de), Wiener Linien (OGD stops) and City of Vienna – data.wien.gv.at (CC BY 4.0). S-Bahn trunk-line data: based on the VAO “Start” access of Verkehrsauskunft Österreich VAO GmbH. Details: https://github.com/Origamihase/wien-oepnv/blob/main/NOTICE.md</copyright>
-    <lastBuildDate>Fri, 11 Dec 2026 23:00:56 +0100</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 23:30:48 +0100</lastBuildDate>
     <ttl>15</ttl>
+    <item>
+      <title><![CDATA[46: Rescue operation]]></title>
+      <link>https://www.wienerlinien.at/betriebsinfo</link>
+      <guid isPermaLink="false">e1715d10748fce73b172c45e54dd3e25af3065fc6c95c6e107df041384e060fc</guid>
+      <pubDate>Fri, 11 Dec 2026 23:28:00 +0100</pubDate>
+      <source url="https://www.wienerlinien.at/betriebsinfo">Wiener Linien</source>
+      <enclosure url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" length="281823" type="image/jpeg" />
+      <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
+      <ext:first_seen>Fri, 11 Dec 2026 23:28:00 +0100</ext:first_seen>
+      <ext:starts_at>Fri, 11 Dec 2026 23:28:00 +0100</ext:starts_at>
+      <description>Service obstruction towards Joachimsthalerplatz. Expected until 00:15. Reason: rescue operation in the stop area of Thaliastraße, Haberlgasse. [Since 23:28]</description>
+      <content:encoded><![CDATA[Service obstruction towards Joachimsthalerplatz. Expected until 00:15. Reason: rescue operation in the stop area of Thaliastraße, Haberlgasse.<br/>[Since 23:28]]]></content:encoded>
+    </item>
     <item>
       <title><![CDATA[U1: Fire-brigade operation]]></title>
       <link>https://www.wienerlinien.at/betriebsinfo</link>
@@ -22,19 +35,6 @@
       <ext:starts_at>Fri, 11 Dec 2026 22:55:00 +0100</ext:starts_at>
       <description>Service only between Oberlaa and Rennbahnweg. Expected until 23:45. Reason: fire-brigade operation. [Since 22:55]</description>
       <content:encoded><![CDATA[Service only between Oberlaa and Rennbahnweg. Expected until 23:45. Reason: fire-brigade operation.<br/>[Since 22:55]]]></content:encoded>
-    </item>
-    <item>
-      <title><![CDATA[18/62/O: Rescue operation]]></title>
-      <link>https://www.wienerlinien.at/betriebsinfo</link>
-      <guid isPermaLink="false">011d5e8498133bc00e1bdf3e9fc71ce953ee78ab3f1b6b1f28b0860bcee4fb84</guid>
-      <pubDate>Fri, 11 Dec 2026 21:51:00 +0100</pubDate>
-      <source url="https://www.wienerlinien.at/betriebsinfo">Wiener Linien</source>
-      <enclosure url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" length="281823" type="image/jpeg" />
-      <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
-      <ext:first_seen>Fri, 11 Dec 2026 21:51:00 +0100</ext:first_seen>
-      <ext:starts_at>Fri, 11 Dec 2026 21:51:00 +0100</ext:starts_at>
-      <description>After a service obstruction, there are irregular intervals. [Since 21:51]</description>
-      <content:encoded><![CDATA[After a service obstruction, there are irregular intervals.<br/>[Since 21:51]]]></content:encoded>
     </item>
     <item>
       <title><![CDATA[20A: Burst water pipe]]></title>
