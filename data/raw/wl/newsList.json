@@ -13,7 +13,7 @@
     "name": "aufzugsservice",
     "refPoiCategoryGroupId": -1,
     "title": "Aufzugsservice",
-    "trafficInfoNameList": "ftazW_42, ftazW_82, ftazW_1031271, ftazW_352, ftazW_519, ftazW_1017117, ftazW_476, ftazW_281"
+    "trafficInfoNameList": "ftazW_352, ftazW_519, ftazW_1017117, ftazW_476, ftazW_281"
    }
   ],
   "poiCategoryGroups": [
@@ -2477,43 +2477,6 @@
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
     "attributes": {
-     "ausBis": "11.12.2026 05:15",
-     "ausVon": "11.12.2026 01:15",
-     "location": "U2 Bahnsteig Richtung Karlsplatz - Ausgang Kaisermühlendamm",
-     "rbls": [
-      4256
-     ],
-     "reason": "",
-     "relatedLines": [
-      "U2"
-     ],
-     "station": "Donaustadtbrücke",
-     "status": "geplante Wartung",
-     "towards": "U2 Karlsplatz"
-    },
-    "description": "U2 Bahnsteig Richtung Karlsplatz - Ausgang Kaisermühlendamm",
-    "elevatorId": "DT 03",
-    "name": "ftazW_1031271",
-    "parentName": "ftazW_1031271",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refPoiCategoryId": -1,
-    "relatedLines": [
-     "U2"
-    ],
-    "relatedStops": [
-     4256
-    ],
-    "time": {
-     "end": "2026-12-11T05:15:00.000+0100",
-     "start": "2026-12-11T01:15:00.000+0100"
-    },
-    "title": "Donaustadtbrücke"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "attributes": {
      "ausBis": "14.12.2026 00:45",
      "ausVon": "13.12.2026 20:45",
      "location": "U6 Bahnsteig Richtung Floridsdorf - Ausgang Währingerstraße, Volksoper",
@@ -2583,43 +2546,6 @@
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
     "attributes": {
-     "ausBis": "11.12.2026 05:15",
-     "ausVon": "11.12.2026 01:15",
-     "location": "U1 Bahnsteig Richtung Oberlaa - Ausgang Schüttaustraße",
-     "rbls": [
-      4106
-     ],
-     "reason": "",
-     "relatedLines": [
-      "U1"
-     ],
-     "station": "Kaisermühlen-VIC",
-     "status": "geplante Wartung",
-     "towards": "U1 Oberlaa"
-    },
-    "description": "U1 Bahnsteig Richtung Oberlaa - Ausgang Schüttaustraße",
-    "elevatorId": "KM 02",
-    "name": "ftazW_42",
-    "parentName": "ftazW_42",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refPoiCategoryId": -1,
-    "relatedLines": [
-     "U1"
-    ],
-    "relatedStops": [
-     4106
-    ],
-    "time": {
-     "end": "2026-12-11T05:15:00.000+0100",
-     "start": "2026-12-11T01:15:00.000+0100"
-    },
-    "title": "Kaisermühlen-VIC"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "attributes": {
      "ausBis": "14.12.2026 00:45",
      "ausVon": "13.12.2026 20:45",
      "location": "U6 Bahnsteig Richtung Floridsdorf - Ausgang Am Schöpfwerk",
@@ -2684,49 +2610,6 @@
      "start": "2026-12-13T20:45:00.000+0100"
     },
     "title": "Handelskai"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "attributes": {
-     "ausBis": "11.12.2026 05:15",
-     "ausVon": "11.12.2026 01:15",
-     "location": "U3 Mittelbahnsteig - U2 Bahnsteig Richtung Seestadt - Ausgang Bellariastraße",
-     "rbls": [
-      4909,
-      4908,
-      4206
-     ],
-     "reason": "",
-     "relatedLines": [
-      "U2",
-      "U3"
-     ],
-     "station": "Volkstheater",
-     "status": "geplante Wartung",
-     "towards": "U3 beide Richtungen, U2 Seestadt"
-    },
-    "description": "U3 Mittelbahnsteig - U2 Bahnsteig Richtung Seestadt - Ausgang Bellariastraße",
-    "elevatorId": "VT 03",
-    "name": "ftazW_82",
-    "parentName": "ftazW_82",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refPoiCategoryId": -1,
-    "relatedLines": [
-     "U2",
-     "U3"
-    ],
-    "relatedStops": [
-     4909,
-     4908,
-     4206
-    ],
-    "time": {
-     "end": "2026-12-11T05:15:00.000+0100",
-     "start": "2026-12-11T01:15:00.000+0100"
-    },
-    "title": "Volkstheater"
    }
   ]
  },
