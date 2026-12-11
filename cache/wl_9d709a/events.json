@@ -498,30 +498,6 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
-    "title": "10: Fahrtbehinderung Beschädigte Fahrbahn",
-    "description": "Fahrtbehinderung\nBeschädigte Fahrbahn",
-    "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "9e094489c609c8a0b8ed7eb39f1fb8e51360d03dcc8e8465eaa2e149df36e4b2",
-    "pubDate": "2026-12-11T12:25:45+01:00",
-    "starts_at": "2026-12-11T12:25:45+01:00",
-    "ends_at": "2026-12-11T13:24:00+01:00",
-    "_identity": "wl|störung|L=10|D=2026-12-11|TK=fahrtbehinderung beschädigte fahrbahn"
-  },
-  {
-    "source": "Wiener Linien",
-    "category": "Störung",
-    "title": "10: Verkehrsstörung Betrieb ab Maroltingergasse",
-    "description": "Verkehrsstörung\nBetrieb ab Maroltingergasse",
-    "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "0dc98a8caca6d7387b6a464ab3dec61763ecbf0f1515780b0ef1f54a5869b7df",
-    "pubDate": "2026-12-11T12:26:45+01:00",
-    "starts_at": "2026-12-11T12:26:46+01:00",
-    "ends_at": "2026-12-11T13:25:00+01:00",
-    "_identity": "wl|störung|L=10|D=2026-12-11|TK=verkehrsstörung betrieb ab maroltingergasse"
-  },
-  {
-    "source": "Wiener Linien",
-    "category": "Störung",
     "title": "13A: Rettungseinsatz",
     "description": "Linie 13A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Rettungseinsatz.",
     "link": "https://www.wienerlinien.at/betriebsinfo",
@@ -550,7 +526,7 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
-    "title": "18: Rettungseinsatz Betrieb ab Matzleinsdorfer Platz",
+    "title": "18: Rettungseinsatz Züge halten bei Linie 6",
     "description": "Linie 18: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
     "link": "https://www.wienerlinien.at/betriebsinfo",
     "guid": "421ba2969cd14cb5112a5a584151b7d4a85739e61c9ae54c85cf5d23129ea723",
@@ -762,12 +738,28 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
-    "title": "62: Rettungseinsatz Betrieb ab Dörfelstraße",
+    "title": "4A: Verkehrsüberlastung",
+    "description": "Linie 4A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsüberlastung.",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "c56de491edf41d83da857f489a91726653fbe3100222ed7e7ce91bebf0b5453c",
+    "pubDate": "2026-12-11T13:14:00+01:00",
+    "starts_at": "2026-12-11T13:14:00+01:00",
+    "ends_at": null,
+    "_identity": "wl|störung|L=4A|D=2026-12-11|TK=4a verkehrsüberlastung",
+    "_wl_ids": [
+      "I20261211-0023"
+    ],
+    "_incident_start": "2026-12-11T13:14:00+01:00"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
+    "title": "62: Rettungseinsatz",
     "description": "Linie 62: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
     "link": "https://www.wienerlinien.at/betriebsinfo",
     "guid": "73e6763bf77433e60999e908b2301cf330fc6c42a4bd56f8c86bbd49ca14a12d",
     "pubDate": "2026-12-11T12:10:00+01:00",
-    "starts_at": "2026-12-11T12:29:16+01:00",
+    "starts_at": "2026-12-11T12:10:00+01:00",
     "ends_at": null,
     "_identity": "wl|störung|L=62|D=2026-12-11|TK=rettungseinsatz",
     "_wl_ids": [
@@ -814,13 +806,13 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
-    "title": "O: Rettungseinsatz Betrieb ab Quartier Belvedere",
+    "title": "O: Rettungseinsatz Züge ha´lten bei Linie 11",
     "description": "Linie O: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
     "link": "https://www.wienerlinien.at/betriebsinfo",
     "guid": "011d5e8498133bc00e1bdf3e9fc71ce953ee78ab3f1b6b1f28b0860bcee4fb84",
     "pubDate": "2026-12-11T12:10:00+01:00",
     "starts_at": "2026-12-11T12:36:14+01:00",
-    "ends_at": null,
+    "ends_at": "2026-12-11T15:00:00+01:00",
     "_identity": "wl|störung|L=O|D=2026-12-11|TK=rettungseinsatz",
     "_wl_ids": [
       "I20261211-0019"
@@ -831,7 +823,7 @@
     "source": "Wiener Linien",
     "category": "Störung",
     "title": "U1: Schadhaftes Fahrzeug",
-    "description": "Linie U1: Betrieb in der Station Alte Donau in beiden Richtungen über Gleis 1. Voraussichtliche Dauer: 13:15 Uhr. Grund: Schadhaftes Fahrzeug.",
+    "description": "Linie U1: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
     "link": "https://www.wienerlinien.at/betriebsinfo",
     "guid": "0c795d72d38d86de68cac97683c0dde7ede32198c79705a36abe49edf678d2c7",
     "pubDate": "2026-12-11T12:44:00+01:00",

@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261211-0022, I20260909-0007, I20261211-0019-F01, I20261211-0019-F02, I20261211-0019-F03, I20261211-0014, I20261211-0020-F01, I20261211-0020-F02, I20261211-0021, I20260925-0011"
+    "trafficInfoNameList": "I20261211-0022, I20261211-0023, I20260909-0007, I20261211-0019-F01, I20261211-0019-F03, I20261211-0019-F02, I20261211-0014, I20261211-0020-F01, I20261211-0020-F02, I20261211-0021-F01, I20260925-0011"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R2378-626, R293-474, R2345-127, R2380-626, R2379-626, R2373-126, R2373-127, R2373-125, R2372-125, R2371-125, R2370-125, R2359-125, R2343-626, R2343-125, R2558-125, R3886-480, R1974-466, R835-118, R303-118, R834-118, R304-118, R2619-118, R832-118, R833-118, R831-118, R848-118, R339-118, R847-118, R849-118, R588-110, R586-110, R587-110, R562-110, R561-110, R3468-110, R399-162, R400-162, R833-162, R832-162, R831-162, R1749-162, R1748-162, R427-162, R847-162, R849-162, R848-162, R851-162, R339-162, R1717-162, R1718-162, R341-170, R340-170, R339-170, R301-170, R302-170, R303-170, R1363-102, R1365-102, R1362-102, R1364-102, R588-102, R562-102, R1367-102, R1368-102, R561-102, R1366-102, R343-170, R851-118, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R2373-127, R2373-126, R293-474, R2345-127, R2380-626, R2379-626, R2378-626, R2343-125, R2343-626, R2359-125, R2370-125, R2371-125, R2372-125, R2373-125, R2558-125, R3886-480, R1974-466, R303-170, R1362-102, R588-102, R1364-102, R1363-102, R1365-102, R1368-102, R561-102, R1366-102, R1367-102, R562-102, R343-170, R851-118, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -268,8 +268,8 @@
     "status": "active",
     "time": {
      "created": "2026-12-11T12:50:00.000+0100",
-     "lastUpdate": "2026-12-11T12:50:00.000+0100",
-     "resume": "2026-12-11T12:50:00.000+0100",
+     "end": "2026-12-11T15:00:00.000+0100",
+     "lastUpdate": "2026-12-11T13:22:00.000+0100",
      "start": "2026-12-11T12:10:00.000+0100"
     },
     "title": "O: Rettungseinsatz"
@@ -422,18 +422,18 @@
       "U1": "ptMetro"
      }
     },
-    "description": "Linie U1: Betrieb in der Station Alte Donau in beiden Richtungen über Gleis 1. Voraussichtliche Dauer: 13:15 Uhr. Grund: Schadhaftes Fahrzeug.",
-    "descriptionHTML": "<p>Linie U1:<br>Betrieb in der Station Alte Donau in beiden Richtungen über Gleis 1.</p><p>Voraussichtliche Dauer: 13:15 Uhr.</p><p>Grund: Schadhaftes Fahrzeug.</p>",
+    "description": "Linie U1: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie U1: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p>Linie U1:<br>Betrieb in der Station Alte Donau in beiden Richtungen über Gleis 1.</p><p>Voraussichtliche Dauer: 13:15 Uhr.</p><p>Grund: Schadhaftes Fahrzeug.</p>",
-       "descriptionPlain": "Linie U1: Betrieb in der Station Alte Donau in beiden Richtungen über Gleis 1. Voraussichtliche Dauer: 13:15 Uhr. Grund: Schadhaftes Fahrzeug.",
+       "descriptionHtml": "<p>Linie U1: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie U1: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
        "title": "U1: Schadhaftes Fahrzeug"
       }
      }
     ],
-    "name": "I20261211-0021",
+    "name": "I20261211-0021-F01",
     "owner": "WL",
     "parentName": "I20261211-0021",
     "priority": "1",
@@ -452,8 +452,9 @@
     ],
     "status": "active",
     "time": {
-     "created": "2026-12-11T12:45:00.000+0100",
-     "lastUpdate": "2026-12-11T12:46:00.000+0100",
+     "created": "2026-12-11T13:12:00.000+0100",
+     "lastUpdate": "2026-12-11T13:12:00.000+0100",
+     "resume": "2026-12-11T13:12:00.000+0100",
      "start": "2026-12-11T12:44:00.000+0100"
     },
     "title": "U1: Schadhaftes Fahrzeug"
@@ -502,6 +503,51 @@
      "start": "2026-12-11T12:48:00.000+0100"
     },
     "title": "13A: Rettungseinsatz"
+   },
+   {
+    "alertCause": "heavy traffic",
+    "alertCauseId": 60,
+    "attributes": {
+     "relatedLineTypes": {
+      "4A": "ptBusCity"
+     }
+    },
+    "description": "Linie 4A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsüberlastung.",
+    "descriptionHTML": "<p>Linie 4A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Verkehrsüberlastung.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 4A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Verkehrsüberlastung.</p>",
+       "descriptionPlain": "Linie 4A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsüberlastung.",
+       "title": "4A: Verkehrsüberlastung"
+      }
+     }
+    ],
+    "name": "I20261211-0023",
+    "owner": "WL",
+    "parentName": "I20261211-0023",
+    "priority": "1",
+    "reasonId": 46,
+    "reasonName": "Verkehrsüberlastung",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "4A"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 404,
+      "lineName": "4A",
+      "vehicleType": "ptBusCity"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-11T13:14:00.000+0100",
+     "lastUpdate": "2026-12-11T13:14:00.000+0100",
+     "resume": "2026-12-11T13:14:00.000+0100",
+     "start": "2026-12-11T13:14:00.000+0100"
+    },
+    "title": "4A: Verkehrsüberlastung"
    },
    {
     "alertCause": "undefined alert cause",
@@ -663,98 +709,6 @@
      "start": "2026-12-11T12:34:46.000+0100"
     },
     "title": "Verkehrsstörung\nBetrieb ab Johann-Nepomuk-Berger-Platz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Rettungseinsatz\nBetrieb ab Dörfelstraße",
-    "name": "R1717-162",
-    "owner": "WL",
-    "parentName": "R1717-162",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "62"
-    ],
-    "relatedStops": [
-     1717
-    ],
-    "time": {
-     "end": "2026-12-11T13:28:00.000+0100",
-     "start": "2026-12-11T12:29:16.000+0100"
-    },
-    "title": "Rettungseinsatz\nBetrieb ab Dörfelstraße"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Rettungseinsatz\nBetrieb ab Dörfelstraße",
-    "name": "R1718-162",
-    "owner": "WL",
-    "parentName": "R1718-162",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "62"
-    ],
-    "relatedStops": [
-     1718
-    ],
-    "time": {
-     "end": "2026-12-11T13:28:00.000+0100",
-     "start": "2026-12-11T12:29:16.000+0100"
-    },
-    "title": "Rettungseinsatz\nBetrieb ab Dörfelstraße"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
-    "name": "R1748-162",
-    "owner": "WL",
-    "parentName": "R1748-162",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "62"
-    ],
-    "relatedStops": [
-     1748
-    ],
-    "time": {
-     "end": "2026-12-11T13:27:00.000+0100",
-     "start": "2026-12-11T12:28:16.000+0100"
-    },
-    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
-    "name": "R1749-162",
-    "owner": "WL",
-    "parentName": "R1749-162",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "62"
-    ],
-    "relatedStops": [
-     1749
-    ],
-    "time": {
-     "end": "2026-12-11T13:27:00.000+0100",
-     "start": "2026-12-11T12:28:16.000+0100"
-    },
-    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
    },
    {
     "alertCause": "undefined alert cause",
@@ -1104,29 +1058,6 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
-    "name": "R2619-118",
-    "owner": "WL",
-    "parentName": "R2619-118",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "18"
-    ],
-    "relatedStops": [
-     2619
-    ],
-    "time": {
-     "end": "2026-12-11T13:15:00.000+0100",
-     "start": "2026-12-11T12:17:16.000+0100"
-    },
-    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
     "description": "Bauarbeiten\nEinstieg Leberstraße vor S-Bahn-Gebäude",
     "name": "R293-474",
     "owner": "WL",
@@ -1146,75 +1077,6 @@
      "start": "2026-12-11T00:00:11.000+0100"
     },
     "title": "Bauarbeiten\nEinstieg Leberstraße vor S-Bahn-Gebäude"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Rettungseinsatz\nBetrieb ab Quartier Belvedere",
-    "name": "R301-170",
-    "owner": "WL",
-    "parentName": "R301-170",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "O"
-    ],
-    "relatedStops": [
-     301
-    ],
-    "time": {
-     "end": "2026-12-11T13:30:00.000+0100",
-     "start": "2026-12-11T12:31:14.000+0100"
-    },
-    "title": "Rettungseinsatz\nBetrieb ab Quartier Belvedere"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Rettungseinsatz\nBetrieb ab Quartier Belvedere",
-    "name": "R302-170",
-    "owner": "WL",
-    "parentName": "R302-170",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "O"
-    ],
-    "relatedStops": [
-     302
-    ],
-    "time": {
-     "end": "2026-12-11T13:30:00.000+0100",
-     "start": "2026-12-11T12:31:14.000+0100"
-    },
-    "title": "Rettungseinsatz\nBetrieb ab Quartier Belvedere"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
-    "name": "R303-118",
-    "owner": "WL",
-    "parentName": "R303-118",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "18"
-    ],
-    "relatedStops": [
-     303
-    ],
-    "time": {
-     "end": "2026-12-11T13:15:00.000+0100",
-     "start": "2026-12-11T12:17:12.000+0100"
-    },
-    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
    },
    {
     "alertCause": "undefined alert cause",
@@ -1242,144 +1104,6 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Rettungseinsatz\nZüge halten in der Schleife",
-    "name": "R304-118",
-    "owner": "WL",
-    "parentName": "R304-118",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "18"
-    ],
-    "relatedStops": [
-     304
-    ],
-    "time": {
-     "end": "2026-12-11T13:23:00.000+0100",
-     "start": "2026-12-11T12:17:12.000+0100"
-    },
-    "title": "Rettungseinsatz\nZüge halten in der Schleife"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Rettungseinsatz\nBetrieb ab Matzleinsdorfer Platz",
-    "name": "R339-118",
-    "owner": "WL",
-    "parentName": "R339-118",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "18"
-    ],
-    "relatedStops": [
-     339
-    ],
-    "time": {
-     "end": "2026-12-11T13:23:00.000+0100",
-     "start": "2026-12-11T12:24:43.000+0100"
-    },
-    "title": "Rettungseinsatz\nBetrieb ab Matzleinsdorfer Platz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Rettungseinsatz\nBetrieb ab Dörfelstraße",
-    "name": "R339-162",
-    "owner": "WL",
-    "parentName": "R339-162",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "62"
-    ],
-    "relatedStops": [
-     339
-    ],
-    "time": {
-     "end": "2026-12-11T13:28:00.000+0100",
-     "start": "2026-12-11T12:29:14.000+0100"
-    },
-    "title": "Rettungseinsatz\nBetrieb ab Dörfelstraße"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Rettungseinsatz\nBetrieb ab Quellenplatz",
-    "name": "R339-170",
-    "owner": "WL",
-    "parentName": "R339-170",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "O"
-    ],
-    "relatedStops": [
-     339
-    ],
-    "time": {
-     "end": "2026-12-11T13:29:00.000+0100",
-     "start": "2026-12-11T12:30:44.000+0100"
-    },
-    "title": "Rettungseinsatz\nBetrieb ab Quellenplatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Rettungseinsatz\nBetrieb ab Quellenplatz",
-    "name": "R340-170",
-    "owner": "WL",
-    "parentName": "R340-170",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "O"
-    ],
-    "relatedStops": [
-     340
-    ],
-    "time": {
-     "end": "2026-12-11T13:29:00.000+0100",
-     "start": "2026-12-11T12:30:44.000+0100"
-    },
-    "title": "Rettungseinsatz\nBetrieb ab Quellenplatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Rettungseinsatz\nBetrieb ab Quellenplatz",
-    "name": "R341-170",
-    "owner": "WL",
-    "parentName": "R341-170",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "O"
-    ],
-    "relatedStops": [
-     341
-    ],
-    "time": {
-     "end": "2026-12-11T13:29:00.000+0100",
-     "start": "2026-12-11T12:30:44.000+0100"
-    },
-    "title": "Rettungseinsatz\nBetrieb ab Quellenplatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
     "description": "Rettungseinsatz\nZüge ha´lten bei Linie 11",
     "name": "R343-170",
     "owner": "WL",
@@ -1399,29 +1123,6 @@
      "start": "2026-12-11T12:36:14.000+0100"
     },
     "title": "Rettungseinsatz\nZüge ha´lten bei Linie 11"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Verkehrsstörung\nBetrieb ab Maroltingergasse",
-    "name": "R3468-110",
-    "owner": "WL",
-    "parentName": "R3468-110",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "10"
-    ],
-    "relatedStops": [
-     3468
-    ],
-    "time": {
-     "end": "2026-12-11T13:25:00.000+0100",
-     "start": "2026-12-11T12:26:46.000+0100"
-    },
-    "title": "Verkehrsstörung\nBetrieb ab Maroltingergasse"
    },
    {
     "alertCause": "undefined alert cause",
@@ -1449,75 +1150,6 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
-    "name": "R399-162",
-    "owner": "WL",
-    "parentName": "R399-162",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "62"
-    ],
-    "relatedStops": [
-     399
-    ],
-    "time": {
-     "end": "2026-12-11T13:27:00.000+0100",
-     "start": "2026-12-11T12:28:12.000+0100"
-    },
-    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
-    "name": "R400-162",
-    "owner": "WL",
-    "parentName": "R400-162",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "62"
-    ],
-    "relatedStops": [
-     400
-    ],
-    "time": {
-     "end": "2026-12-11T13:27:00.000+0100",
-     "start": "2026-12-11T12:28:12.000+0100"
-    },
-    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Rettungseinsatz\nBetrieb ab Dörfelstraße",
-    "name": "R427-162",
-    "owner": "WL",
-    "parentName": "R427-162",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "62"
-    ],
-    "relatedStops": [
-     427
-    ],
-    "time": {
-     "end": "2026-12-11T13:28:00.000+0100",
-     "start": "2026-12-11T12:29:12.000+0100"
-    },
-    "title": "Rettungseinsatz\nBetrieb ab Dörfelstraße"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
     "description": "Verkehrsstörung\nBetrieb ab Johann-Nepomuk-Berger-Platz",
     "name": "R561-102",
     "owner": "WL",
@@ -1537,29 +1169,6 @@
      "start": "2026-12-11T12:34:46.000+0100"
     },
     "title": "Verkehrsstörung\nBetrieb ab Johann-Nepomuk-Berger-Platz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Verkehrsstörung\nBetrieb ab Maroltingergasse",
-    "name": "R561-110",
-    "owner": "WL",
-    "parentName": "R561-110",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "10"
-    ],
-    "relatedStops": [
-     561
-    ],
-    "time": {
-     "end": "2026-12-11T13:25:00.000+0100",
-     "start": "2026-12-11T12:26:45.000+0100"
-    },
-    "title": "Verkehrsstörung\nBetrieb ab Maroltingergasse"
    },
    {
     "alertCause": "undefined alert cause",
@@ -1587,75 +1196,6 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Verkehrsstörung\nBetrieb ab Maroltingergasse",
-    "name": "R562-110",
-    "owner": "WL",
-    "parentName": "R562-110",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "10"
-    ],
-    "relatedStops": [
-     562
-    ],
-    "time": {
-     "end": "2026-12-11T13:25:00.000+0100",
-     "start": "2026-12-11T12:26:45.000+0100"
-    },
-    "title": "Verkehrsstörung\nBetrieb ab Maroltingergasse"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nBeschädigte Fahrbahn",
-    "name": "R586-110",
-    "owner": "WL",
-    "parentName": "R586-110",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "10"
-    ],
-    "relatedStops": [
-     586
-    ],
-    "time": {
-     "end": "2026-12-11T13:24:00.000+0100",
-     "start": "2026-12-11T12:25:45.000+0100"
-    },
-    "title": "Fahrtbehinderung\nBeschädigte Fahrbahn"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nBeschädigte Fahrbahn",
-    "name": "R587-110",
-    "owner": "WL",
-    "parentName": "R587-110",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "10"
-    ],
-    "relatedStops": [
-     587
-    ],
-    "time": {
-     "end": "2026-12-11T13:24:00.000+0100",
-     "start": "2026-12-11T12:25:45.000+0100"
-    },
-    "title": "Fahrtbehinderung\nBeschädigte Fahrbahn"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
     "description": "Fahrtbehinderung\nVerkehrsstörung",
     "name": "R588-102",
     "owner": "WL",
@@ -1679,351 +1219,6 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nBeschädigte Fahrbahn",
-    "name": "R588-110",
-    "owner": "WL",
-    "parentName": "R588-110",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "10"
-    ],
-    "relatedStops": [
-     588
-    ],
-    "time": {
-     "end": "2026-12-11T13:24:00.000+0100",
-     "start": "2026-12-11T12:25:45.000+0100"
-    },
-    "title": "Fahrtbehinderung\nBeschädigte Fahrbahn"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Rettungseinsatz\nBetrieb ab Quartier Belvedere",
-    "name": "R831-118",
-    "owner": "WL",
-    "parentName": "R831-118",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "18"
-    ],
-    "relatedStops": [
-     831
-    ],
-    "time": {
-     "end": "2026-12-11T13:20:00.000+0100",
-     "start": "2026-12-11T12:22:12.000+0100"
-    },
-    "title": "Rettungseinsatz\nBetrieb ab Quartier Belvedere"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
-    "name": "R831-162",
-    "owner": "WL",
-    "parentName": "R831-162",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "62"
-    ],
-    "relatedStops": [
-     831
-    ],
-    "time": {
-     "end": "2026-12-11T13:27:00.000+0100",
-     "start": "2026-12-11T12:28:13.000+0100"
-    },
-    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Rettungseinsatz\nBetrieb ab Quartier Belvedere",
-    "name": "R832-118",
-    "owner": "WL",
-    "parentName": "R832-118",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "18"
-    ],
-    "relatedStops": [
-     832
-    ],
-    "time": {
-     "end": "2026-12-11T13:20:00.000+0100",
-     "start": "2026-12-11T12:22:12.000+0100"
-    },
-    "title": "Rettungseinsatz\nBetrieb ab Quartier Belvedere"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
-    "name": "R832-162",
-    "owner": "WL",
-    "parentName": "R832-162",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "62"
-    ],
-    "relatedStops": [
-     832
-    ],
-    "time": {
-     "end": "2026-12-11T13:27:00.000+0100",
-     "start": "2026-12-11T12:28:13.000+0100"
-    },
-    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Rettungseinsatz\nBetrieb ab Quartier Belvedere",
-    "name": "R833-118",
-    "owner": "WL",
-    "parentName": "R833-118",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "18"
-    ],
-    "relatedStops": [
-     833
-    ],
-    "time": {
-     "end": "2026-12-11T13:20:00.000+0100",
-     "start": "2026-12-11T12:22:12.000+0100"
-    },
-    "title": "Rettungseinsatz\nBetrieb ab Quartier Belvedere"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
-    "name": "R833-162",
-    "owner": "WL",
-    "parentName": "R833-162",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "62"
-    ],
-    "relatedStops": [
-     833
-    ],
-    "time": {
-     "end": "2026-12-11T13:27:00.000+0100",
-     "start": "2026-12-11T12:28:13.000+0100"
-    },
-    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
-    "name": "R834-118",
-    "owner": "WL",
-    "parentName": "R834-118",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "18"
-    ],
-    "relatedStops": [
-     834
-    ],
-    "time": {
-     "end": "2026-12-11T13:15:00.000+0100",
-     "start": "2026-12-11T12:17:12.000+0100"
-    },
-    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
-    "name": "R835-118",
-    "owner": "WL",
-    "parentName": "R835-118",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "18"
-    ],
-    "relatedStops": [
-     835
-    ],
-    "time": {
-     "end": "2026-12-11T13:15:00.000+0100",
-     "start": "2026-12-11T12:17:12.000+0100"
-    },
-    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Rettungseinsatz\nBetrieb ab Matzleinsdorfer Platz",
-    "name": "R847-118",
-    "owner": "WL",
-    "parentName": "R847-118",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "18"
-    ],
-    "relatedStops": [
-     847
-    ],
-    "time": {
-     "end": "2026-12-11T13:23:00.000+0100",
-     "start": "2026-12-11T12:24:43.000+0100"
-    },
-    "title": "Rettungseinsatz\nBetrieb ab Matzleinsdorfer Platz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Rettungseinsatz\nBetrieb ab Dörfelstraße",
-    "name": "R847-162",
-    "owner": "WL",
-    "parentName": "R847-162",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "62"
-    ],
-    "relatedStops": [
-     847
-    ],
-    "time": {
-     "end": "2026-12-11T13:28:00.000+0100",
-     "start": "2026-12-11T12:29:13.000+0100"
-    },
-    "title": "Rettungseinsatz\nBetrieb ab Dörfelstraße"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Rettungseinsatz\nBetrieb ab Matzleinsdorfer Platz",
-    "name": "R848-118",
-    "owner": "WL",
-    "parentName": "R848-118",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "18"
-    ],
-    "relatedStops": [
-     848
-    ],
-    "time": {
-     "end": "2026-12-11T13:23:00.000+0100",
-     "start": "2026-12-11T12:24:43.000+0100"
-    },
-    "title": "Rettungseinsatz\nBetrieb ab Matzleinsdorfer Platz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Rettungseinsatz\nBetrieb ab Dörfelstraße",
-    "name": "R848-162",
-    "owner": "WL",
-    "parentName": "R848-162",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "62"
-    ],
-    "relatedStops": [
-     848
-    ],
-    "time": {
-     "end": "2026-12-11T13:28:00.000+0100",
-     "start": "2026-12-11T12:29:13.000+0100"
-    },
-    "title": "Rettungseinsatz\nBetrieb ab Dörfelstraße"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Rettungseinsatz\nBetrieb ab Matzleinsdorfer Platz",
-    "name": "R849-118",
-    "owner": "WL",
-    "parentName": "R849-118",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "18"
-    ],
-    "relatedStops": [
-     849
-    ],
-    "time": {
-     "end": "2026-12-11T13:23:00.000+0100",
-     "start": "2026-12-11T12:24:43.000+0100"
-    },
-    "title": "Rettungseinsatz\nBetrieb ab Matzleinsdorfer Platz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Rettungseinsatz\nBetrieb ab Dörfelstraße",
-    "name": "R849-162",
-    "owner": "WL",
-    "parentName": "R849-162",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "62"
-    ],
-    "relatedStops": [
-     849
-    ],
-    "time": {
-     "end": "2026-12-11T13:28:00.000+0100",
-     "start": "2026-12-11T12:29:13.000+0100"
-    },
-    "title": "Rettungseinsatz\nBetrieb ab Dörfelstraße"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
     "description": "Rettungseinsatz\nZüge halten bei Linie 6",
     "name": "R851-118",
     "owner": "WL",
@@ -2043,29 +1238,6 @@
      "start": "2026-12-11T12:41:44.000+0100"
     },
     "title": "Rettungseinsatz\nZüge halten bei Linie 6"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Rettungseinsatz\nBetrieb ab Dörfelstraße",
-    "name": "R851-162",
-    "owner": "WL",
-    "parentName": "R851-162",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "62"
-    ],
-    "relatedStops": [
-     851
-    ],
-    "time": {
-     "end": "2026-12-11T13:28:00.000+0100",
-     "start": "2026-12-11T12:29:13.000+0100"
-    },
-    "title": "Rettungseinsatz\nBetrieb ab Dörfelstraße"
    },
    {
     "alertCause": "undefined alert cause",
