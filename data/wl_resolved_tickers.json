@@ -3,6 +3,406 @@
  "description": "Display-board tickers (stoerungkurz) of Wiener-Linien incidents WL marked resolved. src/providers/wl_resolved.py drops them while WL still sends them; key = name|start|title. owners: name|start of each ticker -> the incident its start dates, the ticker's title then and, for a ticker rewritten for a newer incident, that incident's begin (rewritten_starts).",
  "tickers": [],
  "owners": {
+  "R1002-0|2026-12-11T14:49:57.000+0100": {
+   "incident": "I20261211-0029",
+   "title": "U2 Störung\nKein Betrieb zwischen Rathaus und Schottenring"
+  },
+  "R1003-0|2026-12-11T14:49:57.000+0100": {
+   "incident": "I20261211-0029",
+   "title": "U2 Störung\nKein Betrieb zwischen Rathaus und Schottenring"
+  },
+  "R1010-0|2026-12-11T14:49:57.000+0100": {
+   "incident": "I20261211-0029",
+   "title": "U2 Störung\nKein Betrieb zwischen Rathaus und Schottenring"
+  },
+  "R1011-0|2026-12-11T14:49:57.000+0100": {
+   "incident": "I20261211-0029",
+   "title": "U2 Störung\nKein Betrieb zwischen Rathaus und Schottenring"
+  },
+  "R1012-0|2026-12-11T14:49:57.000+0100": {
+   "incident": "I20261211-0029",
+   "title": "U2 Störung\nKein Betrieb zwischen Rathaus und Schottenring"
+  },
+  "R1019-0|2026-12-11T14:49:57.000+0100": {
+   "incident": "I20261211-0029",
+   "title": "U2 Störung\nKein Betrieb zwischen Rathaus und Schottenring"
+  },
+  "R1021-0|2026-12-11T14:49:57.000+0100": {
+   "incident": "I20261211-0029",
+   "title": "U2 Störung\nKein Betrieb zwischen Rathaus und Schottenring"
+  },
+  "R1024-0|2026-12-11T14:49:57.000+0100": {
+   "incident": "I20261211-0029",
+   "title": "U2 Störung\nKein Betrieb zwischen Rathaus und Schottenring"
+  },
+  "R1052-0|2026-12-11T14:49:59.000+0100": {
+   "incident": "I20261211-0029",
+   "title": "U2 Störung\nKein Betrieb zwischen Rathaus und Schottenring"
+  },
+  "R1212-0|2026-12-11T14:49:59.000+0100": {
+   "incident": "I20261211-0029",
+   "title": "U2 Störung\nKein Betrieb zwischen Rathaus und Schottenring"
+  },
+  "R13-0|2026-12-11T14:49:56.000+0100": {
+   "incident": "I20261211-0029",
+   "title": "U2 Störung\nKein Betrieb zwischen Rathaus und Schottenring"
+  },
+  "R1303-0|2026-12-11T14:49:59.000+0100": {
+   "incident": "I20261211-0029",
+   "title": "U2 Störung\nKein Betrieb zwischen Rathaus und Schottenring"
+  },
+  "R1325-0|2026-12-11T14:49:59.000+0100": {
+   "incident": "I20261211-0029",
+   "title": "U2 Störung\nKein Betrieb zwischen Rathaus und Schottenring"
+  },
+  "R1345-0|2026-12-11T14:49:59.000+0100": {
+   "incident": "I20261211-0029",
+   "title": "U2 Störung\nKein Betrieb zwischen Rathaus und Schottenring"
+  },
+  "R1375-0|2026-12-11T14:49:59.000+0100": {
+   "incident": "I20261211-0029",
+   "title": "U2 Störung\nKein Betrieb zwischen Rathaus und Schottenring"
+  },
+  "R1401-0|2026-12-11T14:49:58.000+0100": {
+   "incident": "I20261211-0029",
+   "title": "U2 Störung\nKein Betrieb zwischen Rathaus und Schottenring"
+  },
+  "R1440-0|2026-12-11T14:49:58.000+0100": {
+   "incident": "I20261211-0029",
+   "title": "U2 Störung\nKein Betrieb zwischen Rathaus und Schottenring"
+  },
+  "R1482-0|2026-12-11T14:49:58.000+0100": {
+   "incident": "I20261211-0029",
+   "title": "U2 Störung\nKein Betrieb zwischen Rathaus und Schottenring"
+  },
+  "R1490-0|2026-12-11T14:49:58.000+0100": {
+   "incident": "I20261211-0029",
+   "title": "U2 Störung\nKein Betrieb zwischen Rathaus und Schottenring"
+  },
+  "R15-0|2026-12-11T14:49:56.000+0100": {
+   "incident": "I20261211-0029",
+   "title": "U2 Störung\nKein Betrieb zwischen Rathaus und Schottenring"
+  },
+  "R1502-0|2026-12-11T14:49:58.000+0100": {
+   "incident": "I20261211-0029",
+   "title": "U2 Störung\nKein Betrieb zwischen Rathaus und Schottenring"
+  },
+  "R1569-0|2026-12-11T14:49:59.000+0100": {
+   "incident": "I20261211-0029",
+   "title": "U2 Störung\nKein Betrieb zwischen Rathaus und Schottenring"
+  },
+  "R1678-0|2026-12-11T14:50:00.000+0100": {
+   "incident": "I20261211-0029",
+   "title": "U2 Störung\nKein Betrieb zwischen Rathaus und Schottenring"
+  },
+  "R1680-0|2026-12-11T14:50:00.000+0100": {
+   "incident": "I20261211-0029",
+   "title": "U2 Störung\nKein Betrieb zwischen Rathaus und Schottenring"
+  },
+  "R1710-0|2026-12-11T14:50:00.000+0100": {
+   "incident": "I20261211-0029",
+   "title": "U2 Störung\nKein Betrieb zwischen Rathaus und Schottenring"
+  },
+  "R1756-0|2026-12-11T14:50:00.000+0100": {
+   "incident": "I20261211-0029",
+   "title": "U2 Störung\nKein Betrieb zwischen Rathaus und Schottenring"
+  },
+  "R18-0|2026-12-11T14:49:56.000+0100": {
+   "incident": "I20261211-0029",
+   "title": "U2 Störung\nKein Betrieb zwischen Rathaus und Schottenring"
+  },
+  "R1806-466|2026-12-11T14:48:29.000+0100": {
+   "incident": "I20261211-0030",
+   "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
+  },
+  "R1807-466|2026-12-11T14:48:29.000+0100": {
+   "incident": "I20261211-0030",
+   "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
+  },
+  "R1808-466|2026-12-11T14:48:29.000+0100": {
+   "incident": "I20261211-0030",
+   "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
+  },
+  "R1809-466|2026-12-11T14:48:29.000+0100": {
+   "incident": "I20261211-0030",
+   "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
+  },
+  "R1819-466|2026-12-11T14:48:29.000+0100": {
+   "incident": "I20261211-0030",
+   "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
+  },
+  "R1869-466|2026-12-11T14:49:29.000+0100": {
+   "incident": "I20261211-0030",
+   "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
+  },
+  "R1890-466|2026-12-11T14:48:29.000+0100": {
+   "incident": "I20261211-0030",
+   "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
+  },
+  "R1893-466|2026-12-11T14:49:29.000+0100": {
+   "incident": "I20261211-0030",
+   "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
+  },
+  "R1907-466|2026-12-11T14:48:28.000+0100": {
+   "incident": "I20261211-0030",
+   "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
+  },
+  "R1927-466|2026-12-11T14:48:28.000+0100": {
+   "incident": "I20261211-0030",
+   "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
+  },
+  "R1949-466|2026-12-11T14:48:28.000+0100": {
+   "incident": "I20261211-0030",
+   "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
+  },
+  "R1966-466|2026-12-11T14:48:28.000+0100": {
+   "incident": "I20261211-0030",
+   "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
+  },
+  "R1967-466|2026-12-11T14:49:28.000+0100": {
+   "incident": "I20261211-0030",
+   "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
+  },
+  "R1968-466|2026-12-11T14:49:28.000+0100": {
+   "incident": "I20261211-0030",
+   "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
+  },
+  "R1969-466|2026-12-11T14:49:28.000+0100": {
+   "incident": "I20261211-0030",
+   "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
+  },
+  "R1970-466|2026-12-11T14:49:28.000+0100": {
+   "incident": "I20261211-0030",
+   "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
+  },
+  "R1971-466|2026-12-11T14:49:28.000+0100": {
+   "incident": "I20261211-0030",
+   "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
+  },
+  "R1972-466|2026-12-11T14:49:28.000+0100": {
+   "incident": "I20261211-0030",
+   "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
+  },
+  "R2-0|2026-12-11T14:49:56.000+0100": {
+   "incident": "I20261211-0029",
+   "title": "U2 Störung\nKein Betrieb zwischen Rathaus und Schottenring"
+  },
+  "R20-0|2026-12-11T14:49:56.000+0100": {
+   "incident": "I20261211-0029",
+   "title": "U2 Störung\nKein Betrieb zwischen Rathaus und Schottenring"
+  },
+  "R2005-466|2026-12-11T14:49:28.000+0100": {
+   "incident": "I20261211-0030",
+   "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
+  },
+  "R2100-0|2026-12-11T14:50:01.000+0100": {
+   "incident": "I20261211-0029",
+   "title": "U2 Störung\nKein Betrieb zwischen Rathaus und Schottenring"
+  },
+  "R2128-466|2026-12-11T14:49:31.000+0100": {
+   "incident": "I20261211-0030",
+   "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
+  },
+  "R2129-466|2026-12-11T14:49:31.000+0100": {
+   "incident": "I20261211-0030",
+   "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
+  },
+  "R2160-0|2026-12-11T14:50:01.000+0100": {
+   "incident": "I20261211-0029",
+   "title": "U2 Störung\nKein Betrieb zwischen Rathaus und Schottenring"
+  },
+  "R2214-0|2026-12-11T14:50:00.000+0100": {
+   "incident": "I20261211-0029",
+   "title": "U2 Störung\nKein Betrieb zwischen Rathaus und Schottenring"
+  },
+  "R2404-0|2026-12-11T14:49:59.000+0100": {
+   "incident": "I20261211-0029",
+   "title": "U2 Störung\nKein Betrieb zwischen Rathaus und Schottenring"
+  },
+  "R2408-0|2026-12-11T14:49:59.000+0100": {
+   "incident": "I20261211-0029",
+   "title": "U2 Störung\nKein Betrieb zwischen Rathaus und Schottenring"
+  },
+  "R2418-0|2026-12-11T14:49:59.000+0100": {
+   "incident": "I20261211-0029",
+   "title": "U2 Störung\nKein Betrieb zwischen Rathaus und Schottenring"
+  },
+  "R2420-0|2026-12-11T14:49:59.000+0100": {
+   "incident": "I20261211-0029",
+   "title": "U2 Störung\nKein Betrieb zwischen Rathaus und Schottenring"
+  },
+  "R2422-0|2026-12-11T14:49:59.000+0100": {
+   "incident": "I20261211-0029",
+   "title": "U2 Störung\nKein Betrieb zwischen Rathaus und Schottenring"
+  },
+  "R2424-0|2026-12-11T14:49:59.000+0100": {
+   "incident": "I20261211-0029",
+   "title": "U2 Störung\nKein Betrieb zwischen Rathaus und Schottenring"
+  },
+  "R2426-0|2026-12-11T14:49:59.000+0100": {
+   "incident": "I20261211-0029",
+   "title": "U2 Störung\nKein Betrieb zwischen Rathaus und Schottenring"
+  },
+  "R252-0|2026-12-11T14:49:58.000+0100": {
+   "incident": "I20261211-0029",
+   "title": "U2 Störung\nKein Betrieb zwischen Rathaus und Schottenring"
+  },
+  "R26-0|2026-12-11T14:49:56.000+0100": {
+   "incident": "I20261211-0029",
+   "title": "U2 Störung\nKein Betrieb zwischen Rathaus und Schottenring"
+  },
+  "R2610-0|2026-12-11T14:50:01.000+0100": {
+   "incident": "I20261211-0029",
+   "title": "U2 Störung\nKein Betrieb zwischen Rathaus und Schottenring"
+  },
+  "R2611-0|2026-12-11T14:50:01.000+0100": {
+   "incident": "I20261211-0029",
+   "title": "U2 Störung\nKein Betrieb zwischen Rathaus und Schottenring"
+  },
+  "R2632-0|2026-12-11T14:50:01.000+0100": {
+   "incident": "I20261211-0029",
+   "title": "U2 Störung\nKein Betrieb zwischen Rathaus und Schottenring"
+  },
+  "R2678-0|2026-12-11T14:50:01.000+0100": {
+   "incident": "I20261211-0029",
+   "title": "U2 Störung\nKein Betrieb zwischen Rathaus und Schottenring"
+  },
+  "R2682-0|2026-12-11T14:50:01.000+0100": {
+   "incident": "I20261211-0029",
+   "title": "U2 Störung\nKein Betrieb zwischen Rathaus und Schottenring"
+  },
+  "R2684-0|2026-12-11T14:50:01.000+0100": {
+   "incident": "I20261211-0029",
+   "title": "U2 Störung\nKein Betrieb zwischen Rathaus und Schottenring"
+  },
+  "R2685-0|2026-12-11T14:50:01.000+0100": {
+   "incident": "I20261211-0029",
+   "title": "U2 Störung\nKein Betrieb zwischen Rathaus und Schottenring"
+  },
+  "R2686-0|2026-12-11T14:50:01.000+0100": {
+   "incident": "I20261211-0029",
+   "title": "U2 Störung\nKein Betrieb zwischen Rathaus und Schottenring"
+  },
+  "R269-0|2026-12-11T14:49:57.000+0100": {
+   "incident": "I20261211-0029",
+   "title": "U2 Störung\nKein Betrieb zwischen Rathaus und Schottenring"
+  },
+  "R2690-0|2026-12-11T14:50:01.000+0100": {
+   "incident": "I20261211-0029",
+   "title": "U2 Störung\nKein Betrieb zwischen Rathaus und Schottenring"
+  },
+  "R2697-0|2026-12-11T14:50:01.000+0100": {
+   "incident": "I20261211-0029",
+   "title": "U2 Störung\nKein Betrieb zwischen Rathaus und Schottenring"
+  },
+  "R2698-0|2026-12-11T14:50:01.000+0100": {
+   "incident": "I20261211-0029",
+   "title": "U2 Störung\nKein Betrieb zwischen Rathaus und Schottenring"
+  },
+  "R2700-0|2026-12-11T14:50:01.000+0100": {
+   "incident": "I20261211-0029",
+   "title": "U2 Störung\nKein Betrieb zwischen Rathaus und Schottenring"
+  },
+  "R2704-0|2026-12-11T14:50:01.000+0100": {
+   "incident": "I20261211-0029",
+   "title": "U2 Störung\nKein Betrieb zwischen Rathaus und Schottenring"
+  },
+  "R2710-0|2026-12-11T14:50:00.000+0100": {
+   "incident": "I20261211-0029",
+   "title": "U2 Störung\nKein Betrieb zwischen Rathaus und Schottenring"
+  },
+  "R2712-0|2026-12-11T14:50:00.000+0100": {
+   "incident": "I20261211-0029",
+   "title": "U2 Störung\nKein Betrieb zwischen Rathaus und Schottenring"
+  },
+  "R2714-0|2026-12-11T14:50:00.000+0100": {
+   "incident": "I20261211-0029",
+   "title": "U2 Störung\nKein Betrieb zwischen Rathaus und Schottenring"
+  },
+  "R2729-0|2026-12-11T14:50:00.000+0100": {
+   "incident": "I20261211-0029",
+   "title": "U2 Störung\nKein Betrieb zwischen Rathaus und Schottenring"
+  },
+  "R2748-0|2026-12-11T14:50:00.000+0100": {
+   "incident": "I20261211-0029",
+   "title": "U2 Störung\nKein Betrieb zwischen Rathaus und Schottenring"
+  },
+  "R2750-0|2026-12-11T14:50:00.000+0100": {
+   "incident": "I20261211-0029",
+   "title": "U2 Störung\nKein Betrieb zwischen Rathaus und Schottenring"
+  },
+  "R2759-0|2026-12-11T14:50:00.000+0100": {
+   "incident": "I20261211-0029",
+   "title": "U2 Störung\nKein Betrieb zwischen Rathaus und Schottenring"
+  },
+  "R2822-0|2026-12-11T14:50:00.000+0100": {
+   "incident": "I20261211-0029",
+   "title": "U2 Störung\nKein Betrieb zwischen Rathaus und Schottenring"
+  },
+  "R2823-0|2026-12-11T14:50:00.000+0100": {
+   "incident": "I20261211-0029",
+   "title": "U2 Störung\nKein Betrieb zwischen Rathaus und Schottenring"
+  },
+  "R2889-0|2026-12-11T14:50:00.000+0100": {
+   "incident": "I20261211-0029",
+   "title": "U2 Störung\nKein Betrieb zwischen Rathaus und Schottenring"
+  },
+  "R29-0|2026-12-11T14:49:56.000+0100": {
+   "incident": "I20261211-0029",
+   "title": "U2 Störung\nKein Betrieb zwischen Rathaus und Schottenring"
+  },
+  "R2910-0|2026-12-11T14:50:00.000+0100": {
+   "incident": "I20261211-0029",
+   "title": "U2 Störung\nKein Betrieb zwischen Rathaus und Schottenring"
+  },
+  "R2923-0|2026-12-11T14:50:00.000+0100": {
+   "incident": "I20261211-0029",
+   "title": "U2 Störung\nKein Betrieb zwischen Rathaus und Schottenring"
+  },
+  "R2940-0|2026-12-11T14:50:00.000+0100": {
+   "incident": "I20261211-0029",
+   "title": "U2 Störung\nKein Betrieb zwischen Rathaus und Schottenring"
+  },
+  "R2947-0|2026-12-11T14:50:00.000+0100": {
+   "incident": "I20261211-0029",
+   "title": "U2 Störung\nKein Betrieb zwischen Rathaus und Schottenring"
+  },
+  "R3-0|2026-12-11T14:49:56.000+0100": {
+   "incident": "I20261211-0029",
+   "title": "U2 Störung\nKein Betrieb zwischen Rathaus und Schottenring"
+  },
+  "R309-0|2026-12-11T14:49:57.000+0100": {
+   "incident": "I20261211-0029",
+   "title": "U2 Störung\nKein Betrieb zwischen Rathaus und Schottenring"
+  },
+  "R31-0|2026-12-11T14:49:56.000+0100": {
+   "incident": "I20261211-0029",
+   "title": "U2 Störung\nKein Betrieb zwischen Rathaus und Schottenring"
+  },
+  "R311-0|2026-12-11T14:49:57.000+0100": {
+   "incident": "I20261211-0029",
+   "title": "U2 Störung\nKein Betrieb zwischen Rathaus und Schottenring"
+  },
+  "R313-0|2026-12-11T14:49:57.000+0100": {
+   "incident": "I20261211-0029",
+   "title": "U2 Störung\nKein Betrieb zwischen Rathaus und Schottenring"
+  },
+  "R328-0|2026-12-11T14:49:57.000+0100": {
+   "incident": "I20261211-0029",
+   "title": "U2 Störung\nKein Betrieb zwischen Rathaus und Schottenring"
+  },
+  "R3305-0|2026-12-11T14:49:59.000+0100": {
+   "incident": "I20261211-0029",
+   "title": "U2 Störung\nKein Betrieb zwischen Rathaus und Schottenring"
+  },
+  "R3423-466|2026-12-11T14:48:31.000+0100": {
+   "incident": "I20261211-0030",
+   "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
+  },
+  "R345-0|2026-12-11T14:49:57.000+0100": {
+   "incident": "I20261211-0029",
+   "title": "U2 Störung\nKein Betrieb zwischen Rathaus und Schottenring"
+  },
   "R361-105|2026-12-11T14:26:25.000+0100": {
    "incident": "I20261211-0028",
    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
@@ -11,9 +411,205 @@
    "incident": "I20261211-0028",
    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
   },
+  "R364-105|2026-12-11T14:32:25.000+0100": {
+   "incident": "I20261211-0028",
+   "title": "Rettungseinsatz\nBetrieb ab Blindengasse"
+  },
   "R366-105|2026-12-11T14:26:25.000+0100": {
    "incident": "I20261211-0028",
    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  },
+  "R367-105|2026-12-11T14:38:56.000+0100": {
+   "incident": "I20261211-0028",
+   "title": "Rettungseinsatz\nBetrieb ab Blindengasse"
+  },
+  "R370-105|2026-12-11T14:32:25.000+0100": {
+   "incident": "I20261211-0028",
+   "title": "Rettungseinsatz\nBetrieb ab Blindengasse"
+  },
+  "R3701-0|2026-12-11T14:50:01.000+0100": {
+   "incident": "I20261211-0029",
+   "title": "U2 Störung\nKein Betrieb zwischen Rathaus und Schottenring"
+  },
+  "R3711-0|2026-12-11T14:50:01.000+0100": {
+   "incident": "I20261211-0029",
+   "title": "U2 Störung\nKein Betrieb zwischen Rathaus und Schottenring"
+  },
+  "R374-105|2026-12-11T14:38:56.000+0100": {
+   "incident": "I20261211-0028",
+   "title": "Rettungseinsatz\nBetrieb ab Blindengasse"
+  },
+  "R3748-0|2026-12-11T14:50:01.000+0100": {
+   "incident": "I20261211-0029",
+   "title": "U2 Störung\nKein Betrieb zwischen Rathaus und Schottenring"
+  },
+  "R375-105|2026-12-11T14:38:56.000+0100": {
+   "incident": "I20261211-0028",
+   "title": "Rettungseinsatz\nBetrieb ab Blindengasse"
+  },
+  "R3851-0|2026-12-11T14:50:01.000+0100": {
+   "incident": "I20261211-0029",
+   "title": "U2 Störung\nKein Betrieb zwischen Rathaus und Schottenring"
+  },
+  "R44-0|2026-12-11T14:49:56.000+0100": {
+   "incident": "I20261211-0029",
+   "title": "U2 Störung\nKein Betrieb zwischen Rathaus und Schottenring"
+  },
+  "R46-0|2026-12-11T14:49:56.000+0100": {
+   "incident": "I20261211-0029",
+   "title": "U2 Störung\nKein Betrieb zwischen Rathaus und Schottenring"
+  },
+  "R49-0|2026-12-11T14:49:56.000+0100": {
+   "incident": "I20261211-0029",
+   "title": "U2 Störung\nKein Betrieb zwischen Rathaus und Schottenring"
+  },
+  "R5062-0|2026-12-11T14:50:01.000+0100": {
+   "incident": "I20261211-0029",
+   "title": "U2 Störung\nKein Betrieb zwischen Rathaus und Schottenring"
+  },
+  "R51-0|2026-12-11T14:49:56.000+0100": {
+   "incident": "I20261211-0029",
+   "title": "U2 Störung\nKein Betrieb zwischen Rathaus und Schottenring"
+  },
+  "R5403-0|2026-12-11T14:50:01.000+0100": {
+   "incident": "I20261211-0029",
+   "title": "U2 Störung\nKein Betrieb zwischen Rathaus und Schottenring"
+  },
+  "R5545-0|2026-12-11T14:50:01.000+0100": {
+   "incident": "I20261211-0029",
+   "title": "U2 Störung\nKein Betrieb zwischen Rathaus und Schottenring"
+  },
+  "R5568-0|2026-12-11T14:50:01.000+0100": {
+   "incident": "I20261211-0029",
+   "title": "U2 Störung\nKein Betrieb zwischen Rathaus und Schottenring"
+  },
+  "R5569-0|2026-12-11T14:50:01.000+0100": {
+   "incident": "I20261211-0029",
+   "title": "U2 Störung\nKein Betrieb zwischen Rathaus und Schottenring"
+  },
+  "R5573-0|2026-12-11T14:50:01.000+0100": {
+   "incident": "I20261211-0029",
+   "title": "U2 Störung\nKein Betrieb zwischen Rathaus und Schottenring"
+  },
+  "R5607-0|2026-12-11T14:49:59.000+0100": {
+   "incident": "I20261211-0029",
+   "title": "U2 Störung\nKein Betrieb zwischen Rathaus und Schottenring"
+  },
+  "R5692-0|2026-12-11T14:49:59.000+0100": {
+   "incident": "I20261211-0029",
+   "title": "U2 Störung\nKein Betrieb zwischen Rathaus und Schottenring"
+  },
+  "R5704-0|2026-12-11T14:49:59.000+0100": {
+   "incident": "I20261211-0029",
+   "title": "U2 Störung\nKein Betrieb zwischen Rathaus und Schottenring"
+  },
+  "R5707-0|2026-12-11T14:49:59.000+0100": {
+   "incident": "I20261211-0029",
+   "title": "U2 Störung\nKein Betrieb zwischen Rathaus und Schottenring"
+  },
+  "R5710-0|2026-12-11T14:49:59.000+0100": {
+   "incident": "I20261211-0029",
+   "title": "U2 Störung\nKein Betrieb zwischen Rathaus und Schottenring"
+  },
+  "R5775-0|2026-12-11T14:50:02.000+0100": {
+   "incident": "I20261211-0029",
+   "title": "U2 Störung\nKein Betrieb zwischen Rathaus und Schottenring"
+  },
+  "R5789-0|2026-12-11T14:50:02.000+0100": {
+   "incident": "I20261211-0029",
+   "title": "U2 Störung\nKein Betrieb zwischen Rathaus und Schottenring"
+  },
+  "R5790-0|2026-12-11T14:50:02.000+0100": {
+   "incident": "I20261211-0029",
+   "title": "U2 Störung\nKein Betrieb zwischen Rathaus und Schottenring"
+  },
+  "R5943-0|2026-12-11T14:49:45.000+0100": {
+   "incident": "I20261211-0029",
+   "title": "U2 Störung\nKein Betrieb zwischen Rathaus und Schottenring"
+  },
+  "R603-0|2026-12-11T14:49:59.000+0100": {
+   "incident": "I20261211-0029",
+   "title": "U2 Störung\nKein Betrieb zwischen Rathaus und Schottenring"
+  },
+  "R604-0|2026-12-11T14:49:59.000+0100": {
+   "incident": "I20261211-0029",
+   "title": "U2 Störung\nKein Betrieb zwischen Rathaus und Schottenring"
+  },
+  "R605-0|2026-12-11T14:49:59.000+0100": {
+   "incident": "I20261211-0029",
+   "title": "U2 Störung\nKein Betrieb zwischen Rathaus und Schottenring"
+  },
+  "R612-0|2026-12-11T14:49:59.000+0100": {
+   "incident": "I20261211-0029",
+   "title": "U2 Störung\nKein Betrieb zwischen Rathaus und Schottenring"
+  },
+  "R613-0|2026-12-11T14:49:59.000+0100": {
+   "incident": "I20261211-0029",
+   "title": "U2 Störung\nKein Betrieb zwischen Rathaus und Schottenring"
+  },
+  "R614-0|2026-12-11T14:49:59.000+0100": {
+   "incident": "I20261211-0029",
+   "title": "U2 Störung\nKein Betrieb zwischen Rathaus und Schottenring"
+  },
+  "R658-0|2026-12-11T14:49:59.000+0100": {
+   "incident": "I20261211-0029",
+   "title": "U2 Störung\nKein Betrieb zwischen Rathaus und Schottenring"
+  },
+  "R659-0|2026-12-11T14:49:59.000+0100": {
+   "incident": "I20261211-0029",
+   "title": "U2 Störung\nKein Betrieb zwischen Rathaus und Schottenring"
+  },
+  "R7-0|2026-12-11T14:49:56.000+0100": {
+   "incident": "I20261211-0029",
+   "title": "U2 Störung\nKein Betrieb zwischen Rathaus und Schottenring"
+  },
+  "R7548-0|2026-12-11T14:50:02.000+0100": {
+   "incident": "I20261211-0029",
+   "title": "U2 Störung\nKein Betrieb zwischen Rathaus und Schottenring"
+  },
+  "R8044-0|2026-12-11T14:50:02.000+0100": {
+   "incident": "I20261211-0029",
+   "title": "U2 Störung\nKein Betrieb zwischen Rathaus und Schottenring"
+  },
+  "R8045-0|2026-12-11T14:50:02.000+0100": {
+   "incident": "I20261211-0029",
+   "title": "U2 Störung\nKein Betrieb zwischen Rathaus und Schottenring"
+  },
+  "R8054-0|2026-12-11T14:50:02.000+0100": {
+   "incident": "I20261211-0029",
+   "title": "U2 Störung\nKein Betrieb zwischen Rathaus und Schottenring"
+  },
+  "R8055-0|2026-12-11T14:50:02.000+0100": {
+   "incident": "I20261211-0029",
+   "title": "U2 Störung\nKein Betrieb zwischen Rathaus und Schottenring"
+  },
+  "R8507-0|2026-12-11T14:50:02.000+0100": {
+   "incident": "I20261211-0029",
+   "title": "U2 Störung\nKein Betrieb zwischen Rathaus und Schottenring"
+  },
+  "R8535-0|2026-12-11T14:50:02.000+0100": {
+   "incident": "I20261211-0029",
+   "title": "U2 Störung\nKein Betrieb zwischen Rathaus und Schottenring"
+  },
+  "R8647-0|2026-12-11T14:49:41.000+0100": {
+   "incident": "I20261211-0029",
+   "title": "U2 Störung\nKein Betrieb zwischen Rathaus und Schottenring"
+  },
+  "R8648-0|2026-12-11T14:49:41.000+0100": {
+   "incident": "I20261211-0029",
+   "title": "U2 Störung\nKein Betrieb zwischen Rathaus und Schottenring"
+  },
+  "R8683-0|2026-12-11T14:49:41.000+0100": {
+   "incident": "I20261211-0029",
+   "title": "U2 Störung\nKein Betrieb zwischen Rathaus und Schottenring"
+  },
+  "R8685-0|2026-12-11T14:49:41.000+0100": {
+   "incident": "I20261211-0029",
+   "title": "U2 Störung\nKein Betrieb zwischen Rathaus und Schottenring"
+  },
+  "R8733-0|2026-12-11T14:49:41.000+0100": {
+   "incident": "I20261211-0029",
+   "title": "U2 Störung\nKein Betrieb zwischen Rathaus und Schottenring"
   }
  }
 }
