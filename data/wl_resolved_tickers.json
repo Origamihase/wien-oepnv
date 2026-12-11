@@ -2,58 +2,5 @@
  "version": 1,
  "description": "Display-board tickers (stoerungkurz) of Wiener-Linien incidents WL marked resolved. src/providers/wl_resolved.py drops them while WL still sends them; key = name|start|title. owners: name|start of each ticker -> the incident its start dates, the ticker's title then and, for a ticker rewritten for a newer incident, that incident's begin (rewritten_starts).",
  "tickers": [],
- "owners": {
-  "R1362-102|2026-12-11T12:32:46.000+0100": {
-   "incident": "I20261211-0020",
-   "title": "Fahrtbehinderung\nVerkehrsstörung"
-  },
-  "R1363-102|2026-12-11T12:32:46.000+0100": {
-   "incident": "I20261211-0020",
-   "title": "Fahrtbehinderung\nVerkehrsstörung"
-  },
-  "R1364-102|2026-12-11T12:32:46.000+0100": {
-   "incident": "I20261211-0020",
-   "title": "Fahrtbehinderung\nVerkehrsstörung"
-  },
-  "R1365-102|2026-12-11T12:32:46.000+0100": {
-   "incident": "I20261211-0020",
-   "title": "Fahrtbehinderung\nVerkehrsstörung"
-  },
-  "R1366-102|2026-12-11T12:34:46.000+0100": {
-   "incident": "I20261211-0020",
-   "title": "Verkehrsstörung\nBetrieb ab Johann-Nepomuk-Berger-Platz"
-  },
-  "R1367-102|2026-12-11T12:34:46.000+0100": {
-   "incident": "I20261211-0020",
-   "title": "Verkehrsstörung\nBetrieb ab Johann-Nepomuk-Berger-Platz"
-  },
-  "R1368-102|2026-12-11T12:34:46.000+0100": {
-   "incident": "I20261211-0020",
-   "title": "Verkehrsstörung\nBetrieb ab Johann-Nepomuk-Berger-Platz"
-  },
-  "R303-170|2026-12-11T12:32:14.000+0100": {
-   "incident": "I20261211-0019",
-   "title": "Rettungseinsatz\nZüge halten bei Linie D"
-  },
-  "R343-170|2026-12-11T12:36:14.000+0100": {
-   "incident": "I20261211-0019",
-   "title": "Rettungseinsatz\nZüge ha´lten bei Linie 11"
-  },
-  "R561-102|2026-12-11T12:34:46.000+0100": {
-   "incident": "I20261211-0020",
-   "title": "Verkehrsstörung\nBetrieb ab Johann-Nepomuk-Berger-Platz"
-  },
-  "R562-102|2026-12-11T12:34:46.000+0100": {
-   "incident": "I20261211-0020",
-   "title": "Verkehrsstörung\nBetrieb ab Johann-Nepomuk-Berger-Platz"
-  },
-  "R588-102|2026-12-11T12:32:46.000+0100": {
-   "incident": "I20261211-0020",
-   "title": "Fahrtbehinderung\nVerkehrsstörung"
-  },
-  "R851-118|2026-12-11T12:41:44.000+0100": {
-   "incident": "I20261211-0019",
-   "title": "Rettungseinsatz\nZüge halten bei Linie 6"
-  }
- }
+ "owners": {}
 }

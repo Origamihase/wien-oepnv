@@ -526,18 +526,34 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
-    "title": "18: Rettungseinsatz Züge halten bei Linie 6",
+    "title": "18: Rettungseinsatz",
     "description": "Linie 18: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
     "link": "https://www.wienerlinien.at/betriebsinfo",
     "guid": "421ba2969cd14cb5112a5a584151b7d4a85739e61c9ae54c85cf5d23129ea723",
     "pubDate": "2026-12-11T12:10:00+01:00",
-    "starts_at": "2026-12-11T12:41:44+01:00",
+    "starts_at": "2026-12-11T12:10:00+01:00",
     "ends_at": null,
     "_identity": "wl|störung|L=18|D=2026-12-11|TK=rettungseinsatz",
     "_wl_ids": [
       "I20261211-0019"
     ],
     "_incident_start": "2026-12-11T12:10:00+01:00"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
+    "title": "20A: Wasserrohrbruch",
+    "description": "Die Linie 20A wird in Richtung Kaisermühlen-VIC U zwischen Josef-Melichar-Gasse und Donaupark Nord über Friedstraße und Arbeiterstrandbadstraße umgeleitet. Voraussichtliche Dauer: Nicht absehbar. Grund: Wasserrohrbruch im Bereich Kugelfanggasse.",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "898b9bc566dfca4465bfc7098cbf5a34e82b67745cda6eecc2233b0f2a7f8b9a",
+    "pubDate": "2026-12-11T13:26:00+01:00",
+    "starts_at": "2026-12-11T13:26:00+01:00",
+    "ends_at": null,
+    "_identity": "wl|störung|L=20A|D=2026-12-11|TK=20a wasserrohrbruch",
+    "_wl_ids": [
+      "I20261211-0024"
+    ],
+    "_incident_start": "2026-12-11T13:26:00+01:00"
   },
   {
     "source": "Wiener Linien",
@@ -698,30 +714,6 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
-    "title": "2: Fahrtbehinderung Verkehrsstörung",
-    "description": "Fahrtbehinderung\nVerkehrsstörung",
-    "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "3f219bcd244b0e72938cf0b9d998597ea1d3fe6bdee481c9a5b2a96be9c5dbbe",
-    "pubDate": "2026-12-11T12:32:46+01:00",
-    "starts_at": "2026-12-11T12:32:46+01:00",
-    "ends_at": "2026-12-11T13:32:00+01:00",
-    "_identity": "wl|störung|L=2|D=2026-12-11|TK=fahrtbehinderung verkehrsstörung"
-  },
-  {
-    "source": "Wiener Linien",
-    "category": "Störung",
-    "title": "2: Verkehrsstörung Betrieb ab Johann-Nepomuk-Berger-Platz",
-    "description": "Verkehrsstörung\nBetrieb ab Johann-Nepomuk-Berger-Platz",
-    "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "322f2a2cc7fd28e5a3173aae0466498b3bf848f942f3eb5e88a30d43bb24d362",
-    "pubDate": "2026-12-11T12:34:46+01:00",
-    "starts_at": "2026-12-11T12:34:46+01:00",
-    "ends_at": "2026-12-11T13:33:00+01:00",
-    "_identity": "wl|störung|L=2|D=2026-12-11|TK=verkehrsstörung betrieb ab johann nepomuk berger platz"
-  },
-  {
-    "source": "Wiener Linien",
-    "category": "Störung",
     "title": "34A: Verkehrsunfall",
     "description": "Linie 34A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsunfall.",
     "link": "https://www.wienerlinien.at/betriebsinfo",
@@ -734,22 +726,6 @@
       "I20261211-0014"
     ],
     "_incident_start": "2026-12-11T10:06:00+01:00"
-  },
-  {
-    "source": "Wiener Linien",
-    "category": "Störung",
-    "title": "4A: Verkehrsüberlastung",
-    "description": "Linie 4A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsüberlastung.",
-    "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "c56de491edf41d83da857f489a91726653fbe3100222ed7e7ce91bebf0b5453c",
-    "pubDate": "2026-12-11T13:14:00+01:00",
-    "starts_at": "2026-12-11T13:14:00+01:00",
-    "ends_at": null,
-    "_identity": "wl|störung|L=4A|D=2026-12-11|TK=4a verkehrsüberlastung",
-    "_wl_ids": [
-      "I20261211-0023"
-    ],
-    "_incident_start": "2026-12-11T13:14:00+01:00"
   },
   {
     "source": "Wiener Linien",
@@ -806,12 +782,12 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
-    "title": "O: Rettungseinsatz Züge ha´lten bei Linie 11",
+    "title": "O: Rettungseinsatz",
     "description": "Linie O: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
     "link": "https://www.wienerlinien.at/betriebsinfo",
     "guid": "011d5e8498133bc00e1bdf3e9fc71ce953ee78ab3f1b6b1f28b0860bcee4fb84",
     "pubDate": "2026-12-11T12:10:00+01:00",
-    "starts_at": "2026-12-11T12:36:14+01:00",
+    "starts_at": "2026-12-11T12:10:00+01:00",
     "ends_at": "2026-12-11T15:00:00+01:00",
     "_identity": "wl|störung|L=O|D=2026-12-11|TK=rettungseinsatz",
     "_wl_ids": [
@@ -834,6 +810,22 @@
       "I20261211-0021"
     ],
     "_incident_start": "2026-12-11T12:44:00+01:00"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
+    "title": "U2: Betriebsstörung",
+    "description": "Linie U2: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "fa04221bd15b193d8657be6bfd7aa78af1d8f7ab3d7531c08dad9bdbffc87aa4",
+    "pubDate": "2026-12-11T13:58:00+01:00",
+    "starts_at": "2026-12-11T13:58:00+01:00",
+    "ends_at": null,
+    "_identity": "wl|störung|L=U2|D=2026-12-11|TK=u2 betriebsstörung",
+    "_wl_ids": [
+      "I20261211-0025"
+    ],
+    "_incident_start": "2026-12-11T13:58:00+01:00"
   },
   {
     "source": "Wiener Linien",
