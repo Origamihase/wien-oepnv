@@ -6,7 +6,7 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261211-0026, I20261211-0027-F01, I20261211-0034, I20260909-0007, I20261211-0019-F01, I20261211-0029-F01, I20261211-0032-F01, I20261211-0028-F01, I20261211-0024, I20261211-0031, I20261211-0030-F01, I20261211-0033, I20260925-0011"
+    "trafficInfoNameList": "I20261211-0026, I20261211-0027-F01, I20261211-0033-F01, I20261211-0019-F01, I20260909-0007, I20261211-0029-F01, I20261211-0032-F01, I20261211-0035-F01, I20261211-0031, I20261211-0030-F01, I20261211-0024, I20260925-0011"
    },
    {
     "id": 3,
@@ -175,8 +175,8 @@
     "status": "active",
     "time": {
      "created": "2026-12-11T12:50:00.000+0100",
-     "lastUpdate": "2026-12-11T12:50:00.000+0100",
-     "resume": "2026-12-11T12:50:00.000+0100",
+     "end": "2026-12-11T16:57:00.000+0100",
+     "lastUpdate": "2026-12-11T16:25:00.000+0100",
      "start": "2026-12-11T12:10:00.000+0100"
     },
     "title": "18: Rettungseinsatz"
@@ -189,13 +189,13 @@
       "20A": "ptBusCity"
      }
     },
-    "description": "Die Linie 20A wird in Richtung Kaisermühlen-VIC U zwischen Josef-Melichar-Gasse und Donaupark Nord über Friedstraße und Arbeiterstrandbadstraße umgeleitet. Voraussichtliche Dauer: Nicht absehbar. Grund: Wasserrohrbruch im Bereich Kugelfanggasse.",
-    "descriptionHTML": "<p>Die Linie 20A wird in Richtung Kaisermühlen-VIC U zwischen Josef-Melichar-Gasse und Donaupark Nord über Friedstraße und Arbeiterstrandbadstraße umgeleitet.</p><p>Voraussichtliche Dauer: Nicht absehbar.</p><p>Grund: Wasserrohrbruch im Bereich Kugelfanggasse.</p>",
+    "description": "Die Linie 20A wird in Richtung Kaisermühlen-VIC U zwischen Josef-Melichar-Gasse und Donaupark Nord über Friedstraße und Arbeiterstrandbadstraße umgeleitet. Voraussichtliche Dauer: 22:00 Uhr. Grund: Wasserrohrbruch im Bereich Kugelfanggasse.",
+    "descriptionHTML": "<p>Die Linie 20A wird in Richtung Kaisermühlen-VIC U zwischen Josef-Melichar-Gasse und Donaupark Nord über Friedstraße und Arbeiterstrandbadstraße umgeleitet.</p><p>Voraussichtliche Dauer: 22:00 Uhr.</p><p>Grund: Wasserrohrbruch im Bereich Kugelfanggasse.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p>Die Linie 20A wird in Richtung Kaisermühlen-VIC U zwischen Josef-Melichar-Gasse und Donaupark Nord über Friedstraße und Arbeiterstrandbadstraße umgeleitet.</p><p>Voraussichtliche Dauer: Nicht absehbar.</p><p>Grund: Wasserrohrbruch im Bereich Kugelfanggasse.</p>",
-       "descriptionPlain": "Die Linie 20A wird in Richtung Kaisermühlen-VIC U zwischen Josef-Melichar-Gasse und Donaupark Nord über Friedstraße und Arbeiterstrandbadstraße umgeleitet. Voraussichtliche Dauer: Nicht absehbar. Grund: Wasserrohrbruch im Bereich Kugelfanggasse.",
+       "descriptionHtml": "<p>Die Linie 20A wird in Richtung Kaisermühlen-VIC U zwischen Josef-Melichar-Gasse und Donaupark Nord über Friedstraße und Arbeiterstrandbadstraße umgeleitet.</p><p>Voraussichtliche Dauer: 22:00 Uhr.</p><p>Grund: Wasserrohrbruch im Bereich Kugelfanggasse.</p>",
+       "descriptionPlain": "Die Linie 20A wird in Richtung Kaisermühlen-VIC U zwischen Josef-Melichar-Gasse und Donaupark Nord über Friedstraße und Arbeiterstrandbadstraße umgeleitet. Voraussichtliche Dauer: 22:00 Uhr. Grund: Wasserrohrbruch im Bereich Kugelfanggasse.",
        "title": "20A: Wasserrohrbruch"
       }
      }
@@ -221,7 +221,7 @@
     "status": "active",
     "time": {
      "created": "2026-12-11T13:32:00.000+0100",
-     "lastUpdate": "2026-12-11T13:32:00.000+0100",
+     "lastUpdate": "2026-12-11T16:18:00.000+0100",
      "start": "2026-12-11T13:26:00.000+0100"
     },
     "title": "20A: Wasserrohrbruch"
@@ -318,52 +318,6 @@
      "start": "2026-12-11T14:16:00.000+0100"
     },
     "title": "U3: Betriebsstörung"
-   },
-   {
-    "alertCause": "emergency medical services",
-    "alertCauseId": 14,
-    "attributes": {
-     "relatedLineTypes": {
-      "5": "ptTram"
-     }
-    },
-    "description": "Linie 5: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 5: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 5: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 5: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "5: Rettungseinsatz"
-      }
-     }
-    ],
-    "location": "Kaiserstraße",
-    "name": "I20261211-0028-F01",
-    "owner": "WL",
-    "parentName": "I20261211-0028",
-    "priority": "1",
-    "reasonId": 9,
-    "reasonName": "Rettungseinsatz",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "5"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 105,
-      "lineName": "5",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-11T14:51:00.000+0100",
-     "end": "2026-12-11T16:12:00.000+0100",
-     "lastUpdate": "2026-12-11T15:52:00.000+0100",
-     "start": "2026-12-11T14:23:00.000+0100"
-    },
-    "title": "5: Rettungseinsatz"
    },
    {
     "alertCause": "defective vehicle",
@@ -560,18 +514,18 @@
       "U1": "ptMetro"
      }
     },
-    "description": "Die Linie U1 fährt derzeit zwischen den Stationen Kaisermühlen-VIC und Donauinsel in beiden Richtungen über Gleis 1 und fährt daher unregelmäßig. Voraussichtliche Dauer: 16:20 Uhr. Grund: Betriebsstörung im Haltestellenbereich Kaisermühlen-VIC.",
-    "descriptionHTML": "<p>Die Linie U1 fährt derzeit zwischen den Stationen Kaisermühlen-VIC und Donauinsel in beiden Richtungen über Gleis 1 und fährt daher unregelmäßig.</p><p>Voraussichtliche Dauer: 16:20 Uhr.</p><p>Grund: Betriebsstörung im Haltestellenbereich Kaisermühlen-VIC.</p>",
+    "description": "Linie U1: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie U1: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p>Die Linie U1 fährt derzeit zwischen den Stationen Kaisermühlen-VIC und Donauinsel in beiden Richtungen über Gleis 1 und fährt daher unregelmäßig.</p><p>Voraussichtliche Dauer: 16:20 Uhr.</p><p>Grund: Betriebsstörung im Haltestellenbereich Kaisermühlen-VIC.</p>",
-       "descriptionPlain": "Die Linie U1 fährt derzeit zwischen den Stationen Kaisermühlen-VIC und Donauinsel in beiden Richtungen über Gleis 1 und fährt daher unregelmäßig. Voraussichtliche Dauer: 16:20 Uhr. Grund: Betriebsstörung im Haltestellenbereich Kaisermühlen-VIC.",
+       "descriptionHtml": "<p>Linie U1: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie U1: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
        "title": "U1: Betriebsstörung"
       }
      }
     ],
-    "name": "I20261211-0033",
+    "name": "I20261211-0033-F01",
     "owner": "WL",
     "parentName": "I20261211-0033",
     "priority": "1",
@@ -593,56 +547,60 @@
     ],
     "status": "active",
     "time": {
-     "created": "2026-12-11T15:37:00.000+0100",
-     "lastUpdate": "2026-12-11T15:53:00.000+0100",
+     "created": "2026-12-11T16:08:00.000+0100",
+     "lastUpdate": "2026-12-11T16:08:00.000+0100",
+     "resume": "2026-12-11T16:08:00.000+0100",
      "start": "2026-12-11T15:36:00.000+0100"
     },
     "title": "U1: Betriebsstörung"
    },
    {
-    "alertCause": "vandalism",
-    "alertCauseId": 16,
+    "alertCause": "police activity",
+    "alertCauseId": 3,
     "attributes": {
      "relatedLineTypes": {
-      "38": "ptTram"
+      "12A": "ptBusCity"
      }
     },
-    "description": "Linie 38: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verunreinigung.",
-    "descriptionHTML": "<p><strong>Linie 38:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Verunreinigung.</p>",
+    "description": "Linie 12A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 12A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p><strong>Linie 38:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Verunreinigung.</p>",
-       "descriptionPlain": "Linie 38: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verunreinigung.",
-       "title": "38: Fahrzeugausfall wegen Verunreinigung"
+       "descriptionHtml": "<p>Linie 12A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 12A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "12A: Polizeieinsatz"
       }
      }
     ],
-    "name": "I20261211-0034",
+    "name": "I20261211-0035-F01",
     "owner": "WL",
-    "parentName": "I20261211-0034",
+    "parentName": "I20261211-0035",
     "priority": "1",
-    "reasonId": 36,
-    "reasonName": "Verunreinigung",
+    "reasonId": 47,
+    "reasonName": "Polizeieinsatz",
     "refTrafficInfoCategoryId": 2,
     "relatedLines": [
-     "38"
+     "12A"
     ],
     "relatedLinesDetails": [
      {
-      "lineId": 138,
-      "lineName": "38",
-      "vehicleType": "ptTram"
+      "lineId": 412,
+      "lineName": "12A",
+      "vehicleType": "ptBusCity"
      }
+    ],
+    "relatedStops": [
+     3160
     ],
     "status": "active",
     "time": {
-     "created": "2026-12-11T15:50:00.000+0100",
-     "lastUpdate": "2026-12-11T15:50:00.000+0100",
-     "resume": "2026-12-11T15:50:00.000+0100",
-     "start": "2026-12-11T15:50:00.000+0100"
+     "created": "2026-12-11T16:25:00.000+0100",
+     "lastUpdate": "2026-12-11T16:25:00.000+0100",
+     "resume": "2026-12-11T16:25:00.000+0100",
+     "start": "2026-12-11T16:24:00.000+0100"
     },
-    "title": "38: Fahrzeugausfall wegen Verunreinigung"
+    "title": "12A: Polizeieinsatz"
    },
    {
     "alertCause": "undefined alert cause",
