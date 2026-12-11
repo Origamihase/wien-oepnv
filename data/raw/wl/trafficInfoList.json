@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261211-0006-F01, I20261211-0010, I20260925-0011, I20260909-0007, I20261211-0005-F01, I20261211-0009, I20261211-0011, I20261211-0007-F01"
+    "trafficInfoNameList": "I20261211-0013, I20261211-0006-F01, I20260925-0011, I20260909-0007, I20261211-0005-F01, I20261211-0011, I20261211-0012"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R2343-626, R2378-626, R2370-125, R2359-125, R2343-125, R293-474, R2345-127, R2380-626, R2379-626, R2373-126, R2373-127, R2373-125, R2372-125, R2371-125, R2558-125, R3886-480, R1974-466, R98-0, R1000-0, R826-0, R852-0, R121-0, R124-0, R13-0, R134-0, R20-0, R22-0, R42-0, R44-0, R51-0, R95-0, R385-0, R397-0, R429-0, R679-0, R669-0, R574-0, R352-0, R1596-0, R1610-0, R576-0, R572-0, R573-0, R1678-0, R1710-0, R176-0, R161-0, R1462-0, R751-0, R725-0, R699-0, R2160-0, R2923-0, R2940-0, R3135-0, R1246-0, R1207-0, R1850-0, R3207-0, R5607-0, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R2343-626, R2378-626, R2370-125, R2359-125, R2343-125, R293-474, R2345-127, R2380-626, R2379-626, R2373-126, R2373-127, R2373-125, R2372-125, R2371-125, R2558-125, R3886-480, R1974-466, R98-0, R1000-0, R826-0, R852-0, R121-0, R124-0, R13-0, R134-0, R20-0, R22-0, R42-0, R44-0, R51-0, R95-0, R385-0, R397-0, R429-0, R576-0, R573-0, R572-0, R1678-0, R1710-0, R161-0, R176-0, R751-0, R725-0, R699-0, R679-0, R669-0, R574-0, R1462-0, R352-0, R1596-0, R1610-0, R3135-0, R2160-0, R2923-0, R2940-0, R1850-0, R1246-0, R1207-0, R3207-0, R5607-0, R1338-142, R524-142, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -230,146 +230,6 @@
     "title": "U1: Betriebsstörung"
    },
    {
-    "alertCause": "accident",
-    "alertCauseId": 77,
-    "attributes": {
-     "relatedLineTypes": {
-      "31": "ptTram"
-     }
-    },
-    "description": "Linie 31: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 31: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 31: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 31: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "31: Verkehrsunfall"
-      }
-     }
-    ],
-    "name": "I20261211-0007-F01",
-    "owner": "WL",
-    "parentName": "I20261211-0007",
-    "priority": "1",
-    "reasonId": 12,
-    "reasonName": "Verkehrsunfall",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "31"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 131,
-      "lineName": "31",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "relatedStops": [
-     2166
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-11T07:57:00.000+0100",
-     "end": "2026-12-11T09:33:00.000+0100",
-     "lastUpdate": "2026-12-11T09:26:00.000+0100",
-     "start": "2026-12-11T07:54:00.000+0100"
-    },
-    "title": "31: Verkehrsunfall"
-   },
-   {
-    "alertCause": "accident",
-    "alertCauseId": 77,
-    "attributes": {
-     "relatedLineTypes": {
-      "73B": "ptBusCity"
-     }
-    },
-    "description": "Linie 73B: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsunfall.",
-    "descriptionHTML": "<p>Linie 73B:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Verkehrsunfall.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 73B:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Verkehrsunfall.</p>",
-       "descriptionPlain": "Linie 73B: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsunfall.",
-       "title": "73B: Verkehrsunfall"
-      }
-     }
-    ],
-    "name": "I20261211-0009",
-    "owner": "WL",
-    "parentName": "I20261211-0009",
-    "priority": "1",
-    "reasonId": 12,
-    "reasonName": "Verkehrsunfall",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "73B"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 273,
-      "lineName": "73B",
-      "vehicleType": "ptBusCity"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-11T08:23:00.000+0100",
-     "lastUpdate": "2026-12-11T08:23:00.000+0100",
-     "resume": "2026-12-11T08:20:00.000+0100",
-     "start": "2026-12-11T08:20:00.000+0100"
-    },
-    "title": "73B: Verkehrsunfall"
-   },
-   {
-    "alertCause": "emergency medical services",
-    "alertCauseId": 14,
-    "attributes": {
-     "relatedLineTypes": {
-      "59A": "ptBusCity"
-     }
-    },
-    "description": "Linie 59A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Rettungseinsatz.",
-    "descriptionHTML": "<p>Linie 59A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Rettungseinsatz.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 59A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Rettungseinsatz.</p>",
-       "descriptionPlain": "Linie 59A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Rettungseinsatz.",
-       "title": "59A: Rettungseinsatz"
-      }
-     }
-    ],
-    "location": "Wilhelmstraße",
-    "name": "I20261211-0010",
-    "owner": "WL",
-    "parentName": "I20261211-0010",
-    "priority": "1",
-    "reasonId": 9,
-    "reasonName": "Rettungseinsatz",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "59A"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 459,
-      "lineName": "59A",
-      "vehicleType": "ptBusCity"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-11T08:29:00.000+0100",
-     "end": "2026-12-11T09:32:00.000+0100",
-     "lastUpdate": "2026-12-11T09:20:00.000+0100",
-     "resume": "2026-12-11T08:26:00.000+0100",
-     "start": "2026-12-11T08:26:00.000+0100"
-    },
-    "title": "59A: Rettungseinsatz"
-   },
-   {
     "alertCause": "defective vehicle",
     "alertCauseId": 53,
     "attributes": {
@@ -413,6 +273,98 @@
      "start": "2026-12-11T09:07:00.000+0100"
     },
     "title": "U3: Verspätungen"
+   },
+   {
+    "alertCause": "accident",
+    "alertCauseId": 77,
+    "attributes": {
+     "relatedLineTypes": {
+      "71A": "ptBusCity"
+     }
+    },
+    "description": "Linie 71A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsunfall.",
+    "descriptionHTML": "<p>Linie 71A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Verkehrsunfall.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 71A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Verkehrsunfall.</p>",
+       "descriptionPlain": "Linie 71A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsunfall.",
+       "title": "71A: Verkehrsunfall"
+      }
+     }
+    ],
+    "name": "I20261211-0012",
+    "owner": "WL",
+    "parentName": "I20261211-0012",
+    "priority": "1",
+    "reasonId": 12,
+    "reasonName": "Verkehrsunfall",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "71A"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 471,
+      "lineName": "71A",
+      "vehicleType": "ptBusCity"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-11T09:36:00.000+0100",
+     "lastUpdate": "2026-12-11T09:36:00.000+0100",
+     "resume": "2026-12-11T09:35:00.000+0100",
+     "start": "2026-12-11T09:35:00.000+0100"
+    },
+    "title": "71A: Verkehrsunfall"
+   },
+   {
+    "alertCause": "vehicle on the line",
+    "alertCauseId": 71,
+    "attributes": {
+     "relatedLineTypes": {
+      "42": "ptTram"
+     }
+    },
+    "description": "Linie 42: Fahrtbehinderung in Richtung Antonigasse. Voraussichtliche Dauer: 10:30 Uhr. Grund: Falschparker im Haltestellenbereich Eduardgasse.",
+    "descriptionHTML": "<p><strong>Linie 42:</strong><br>Fahrtbehinderung in Richtung Antonigasse.<br></p><p>Voraussichtliche Dauer: 10:30 Uhr.</p><p>Grund: Falschparker im Haltestellenbereich Eduardgasse.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p><strong>Linie 42:</strong><br>Fahrtbehinderung in Richtung Antonigasse.<br></p><p>Voraussichtliche Dauer: 10:30 Uhr.</p><p>Grund: Falschparker im Haltestellenbereich Eduardgasse.</p>",
+       "descriptionPlain": "Linie 42: Fahrtbehinderung in Richtung Antonigasse. Voraussichtliche Dauer: 10:30 Uhr. Grund: Falschparker im Haltestellenbereich Eduardgasse.",
+       "title": "42: Falschparker"
+      }
+     }
+    ],
+    "name": "I20261211-0013",
+    "owner": "WL",
+    "parentName": "I20261211-0013",
+    "priority": "1",
+    "reasonId": 25,
+    "reasonName": "Falschparker",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "42"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 142,
+      "lineName": "42",
+      "vehicleType": "ptTram"
+     }
+    ],
+    "relatedStops": [
+     3875
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-11T09:54:00.000+0100",
+     "lastUpdate": "2026-12-11T09:54:00.000+0100",
+     "start": "2026-12-11T09:53:00.000+0100"
+    },
+    "title": "42: Falschparker"
    },
    {
     "alertCause": "undefined alert cause",
@@ -533,6 +485,29 @@
      "start": "2026-12-11T06:49:40.000+0100"
     },
     "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nFalschparker",
+    "name": "R1338-142",
+    "owner": "WL",
+    "parentName": "R1338-142",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "42"
+    ],
+    "relatedStops": [
+     1338
+    ],
+    "time": {
+     "end": "2026-12-11T10:52:00.000+0100",
+     "start": "2026-12-11T09:53:29.000+0100"
+    },
+    "title": "Fahrtbehinderung\nFalschparker"
    },
    {
     "alertCause": "undefined alert cause",
@@ -1384,6 +1359,29 @@
      "start": "2026-12-11T06:49:40.000+0100"
     },
     "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nFalschparker",
+    "name": "R524-142",
+    "owner": "WL",
+    "parentName": "R524-142",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "42"
+    ],
+    "relatedStops": [
+     524
+    ],
+    "time": {
+     "end": "2026-12-11T10:59:00.000+0100",
+     "start": "2026-12-11T10:00:28.000+0100"
+    },
+    "title": "Fahrtbehinderung\nFalschparker"
    },
    {
     "alertCause": "undefined alert cause",
