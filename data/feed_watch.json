@@ -1,16 +1,24 @@
 {
  "version": 1,
  "description": "Feed-Wächter (scripts/feed_watch.py): the rules the last Update run broke, with the state the next run needs. A finding is a note; the feed is never changed. See docs/reference/feed_watch.md.",
- "updated": "2026-12-11T05:00:55.029062+00:00",
- "built": "2026-12-11T06:00:47+01:00",
+ "updated": "2026-12-11T05:31:11.123650+00:00",
+ "built": "2026-12-11T06:31:00+01:00",
  "findings": [],
  "rules": {},
  "previous_feed": {
-  "built": "2026-12-11T06:00:47+01:00",
+  "built": "2026-12-11T06:31:00+01:00",
   "items": [
    {
+    "title": "31: Schadhaftes Fahrzeug",
+    "time_line": "Seit 06:18"
+   },
+   {
+    "title": "U2: Verspätungen",
+    "time_line": "Seit 06:04"
+   },
+   {
     "title": "U3: Verspätungen",
-    "time_line": "Seit 05:11"
+    "time_line": "Seit 06:29"
    },
    {
     "title": "S80: Wien Hütteldorf ↔ Wien Meidling",
@@ -39,39 +47,11 @@
    {
     "title": "18: Laufveranstaltung",
     "time_line": "Am So 13.12."
-   },
-   {
-    "title": "1A/2A/3A/13A: Weihnachtseinkaufstage 2026",
-    "time_line": "Bis 19.12."
-   },
-   {
-    "title": "52A/43B/52B: Ulmenstraße",
-    "time_line": "Seit 23.11."
    }
   ]
  },
  "seit_zu_frueh": [],
  "samples": [
-  {
-   "t": "2026-12-04T05:30:50.886951+00:00",
-   "raw": {
-    "wl-stoerungen": 38,
-    "wl-hinweise": 57,
-    "oebb": 113,
-    "baustellen-linien": 42,
-    "baustellen-punkte": 10
-   },
-   "discarded": {
-    "wl": 11,
-    "oebb": 100,
-    "baustellen": 48
-   },
-   "cache": {
-    "baustellen": 2,
-    "oebb": 7,
-    "wl": 68
-   }
-  },
   {
    "t": "2026-12-04T06:01:11.358343+00:00",
    "raw": {
@@ -6791,17 +6771,37 @@
     "oebb": 9,
     "wl": 57
    }
+  },
+  {
+   "t": "2026-12-11T05:31:11.123650+00:00",
+   "raw": {
+    "wl-stoerungen": 31,
+    "wl-hinweise": 61,
+    "oebb": 118,
+    "baustellen-linien": 39,
+    "baustellen-punkte": 10
+   },
+   "discarded": {
+    "wl": 14,
+    "oebb": 98,
+    "baustellen": 45
+   },
+   "cache": {
+    "baustellen": 2,
+    "oebb": 9,
+    "wl": 60
+   }
   }
  ],
  "fetch": {
   "wl": {
-   "last_ok": "2026-12-11T05:00:55.029062+00:00"
+   "last_ok": "2026-12-11T05:31:11.123650+00:00"
   },
   "oebb": {
-   "last_ok": "2026-12-11T05:00:55.029062+00:00"
+   "last_ok": "2026-12-11T05:31:11.123650+00:00"
   },
   "baustellen": {
-   "last_ok": "2026-12-11T05:00:55.029062+00:00"
+   "last_ok": "2026-12-11T05:31:11.123650+00:00"
   }
  }
 }
