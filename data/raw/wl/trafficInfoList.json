@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261211-0017-F01, I20261211-0006-F01, I20261211-0014, I20260925-0011, I20261211-0018-F01, I20261211-0018, I20260909-0007, I20261211-0012"
+    "trafficInfoNameList": "I20261211-0017-F01, I20261211-0006-F01, I20261211-0014, I20260925-0011, I20261211-0018-F01, I20261211-0012, I20260909-0007"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R2378-626, R2359-125, R2343-626, R2343-125, R293-474, R2345-127, R2380-626, R2379-626, R2373-126, R2373-127, R2373-125, R2372-125, R2371-125, R2370-125, R2558-125, R3886-480, R1974-466, R44-0, R1000-0, R826-0, R852-0, R121-0, R124-0, R13-0, R134-0, R20-0, R22-0, R42-0, R51-0, R95-0, R98-0, R385-0, R397-0, R429-0, R574-0, R573-0, R1710-0, R725-0, R699-0, R679-0, R352-0, R669-0, R1678-0, R1462-0, R572-0, R1610-0, R176-0, R161-0, R1596-0, R751-0, R576-0, R2160-0, R1246-0, R1207-0, R1850-0, R3135-0, R2923-0, R2940-0, R3207-0, R5607-0, R122-136, R120-136, R123-136, R126-136, R125-136, R124-136, R121-136, R1015-125, R966-125, R880-125, R1006-125, R1005-125, R894-125, R893-125, R2596-125, R1013-125, R1012-125, R1021-125, R1018-125, R1017-125, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R2378-626, R2343-626, R2343-125, R293-474, R2345-127, R2380-626, R2379-626, R2373-126, R2373-127, R2373-125, R2372-125, R2371-125, R2370-125, R2359-125, R2558-125, R3886-480, R1974-466, R51-0, R1000-0, R826-0, R852-0, R121-0, R124-0, R13-0, R134-0, R20-0, R22-0, R42-0, R44-0, R95-0, R98-0, R385-0, R397-0, R429-0, R176-0, R576-0, R574-0, R573-0, R352-0, R1596-0, R1610-0, R572-0, R1462-0, R1678-0, R1710-0, R669-0, R679-0, R699-0, R725-0, R751-0, R161-0, R1207-0, R2940-0, R2923-0, R3135-0, R2160-0, R1850-0, R1246-0, R3207-0, R5607-0, R1015-125, R966-125, R880-125, R1006-125, R1005-125, R894-125, R893-125, R2596-125, R1018-125, R1013-125, R1012-125, R1021-125, R1017-125, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -217,10 +217,11 @@
       "vehicleType": "ptBusCity"
      }
     ],
-    "status": "active",
+    "status": "resolved",
     "time": {
      "created": "2026-12-11T09:36:00.000+0100",
-     "lastUpdate": "2026-12-11T09:36:00.000+0100",
+     "end": "2026-12-11T11:57:00.000+0100",
+     "lastUpdate": "2026-12-11T11:57:00.000+0100",
      "resume": "2026-12-11T09:35:00.000+0100",
      "start": "2026-12-11T09:35:00.000+0100"
     },
@@ -308,63 +309,15 @@
       "vehicleType": "ptBusCity"
      }
     ],
-    "status": "active",
+    "status": "resolved",
     "time": {
      "created": "2026-12-11T11:23:00.000+0100",
-     "lastUpdate": "2026-12-11T11:23:00.000+0100",
-     "resume": "2026-12-11T11:23:00.000+0100",
+     "end": "2026-12-11T11:57:00.000+0100",
+     "lastUpdate": "2026-12-11T11:57:00.000+0100",
+     "resume": "2026-12-11T11:57:00.000+0100",
      "start": "2026-12-11T11:18:00.000+0100"
     },
     "title": "61A: Fremder Verkehrsunfall"
-   },
-   {
-    "alertCause": "accident",
-    "alertCauseId": 77,
-    "attributes": {
-     "relatedLineTypes": {
-      "25": "ptTram"
-     }
-    },
-    "description": "Linie 25: Kein Betrieb zwischen Kagran U und Donauspital U. Voraussichtliche Dauer: 11:50 Uhr. Grund: Fremder Verkehrsunfall im Haltestellenbereich Konstanziagasse.",
-    "descriptionHTML": "<p><strong>Linie 25:</strong><br>Kein Betrieb zwischen Kagran U und Donauspital U.</p><p>Voraussichtliche Dauer: 11:50 Uhr.</p><p>Grund: Fremder Verkehrsunfall im Haltestellenbereich Konstanziagasse.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p><strong>Linie 25:</strong><br>Kein Betrieb zwischen Kagran U und Donauspital U.</p><p>Voraussichtliche Dauer: 11:50 Uhr.</p><p>Grund: Fremder Verkehrsunfall im Haltestellenbereich Konstanziagasse.</p>",
-       "descriptionPlain": "Linie 25: Kein Betrieb zwischen Kagran U und Donauspital U. Voraussichtliche Dauer: 11:50 Uhr. Grund: Fremder Verkehrsunfall im Haltestellenbereich Konstanziagasse.",
-       "title": "25: Fremder Verkehrsunfall"
-      }
-     }
-    ],
-    "name": "I20261211-0018",
-    "owner": "WL",
-    "parentName": "I20261211-0018",
-    "priority": "1",
-    "reasonId": 13,
-    "reasonName": "Fremder Verkehrsunfall",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "25"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 125,
-      "lineName": "25",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "relatedStops": [
-     966
-    ],
-    "status": "resolved",
-    "time": {
-     "created": "2026-12-11T11:21:00.000+0100",
-     "end": "2026-12-11T11:30:00.000+0100",
-     "lastUpdate": "2026-12-11T11:30:00.000+0100",
-     "resume": "2026-12-11T11:30:00.000+0100",
-     "start": "2026-12-11T11:19:00.000+0100"
-    },
-    "title": "25: Fremder Verkehrsunfall"
    },
    {
     "alertCause": "accident",
@@ -621,29 +574,6 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nFremder Verkehrsunfall",
-    "name": "R120-136",
-    "owner": "WL",
-    "parentName": "R120-136",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "D"
-    ],
-    "relatedStops": [
-     120
-    ],
-    "time": {
-     "end": "2026-12-11T11:42:00.000+0100",
-     "start": "2026-12-11T10:43:03.000+0100"
-    },
-    "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
     "description": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
     "name": "R1207-0",
     "owner": "WL",
@@ -684,75 +614,6 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nFremder Verkehrsunfall",
-    "name": "R121-136",
-    "owner": "WL",
-    "parentName": "R121-136",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "D"
-    ],
-    "relatedStops": [
-     121
-    ],
-    "time": {
-     "end": "2026-12-11T11:42:00.000+0100",
-     "start": "2026-12-11T10:43:03.000+0100"
-    },
-    "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nFremder Verkehrsunfall",
-    "name": "R122-136",
-    "owner": "WL",
-    "parentName": "R122-136",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "D"
-    ],
-    "relatedStops": [
-     122
-    ],
-    "time": {
-     "end": "2026-12-11T11:42:00.000+0100",
-     "start": "2026-12-11T10:43:03.000+0100"
-    },
-    "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nFremder Verkehrsunfall",
-    "name": "R123-136",
-    "owner": "WL",
-    "parentName": "R123-136",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "D"
-    ],
-    "relatedStops": [
-     123
-    ],
-    "time": {
-     "end": "2026-12-11T11:42:00.000+0100",
-     "start": "2026-12-11T10:43:03.000+0100"
-    },
-    "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
     "description": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
     "name": "R124-0",
     "owner": "WL",
@@ -773,29 +634,6 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nFremder Verkehrsunfall",
-    "name": "R124-136",
-    "owner": "WL",
-    "parentName": "R124-136",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "D"
-    ],
-    "relatedStops": [
-     124
-    ],
-    "time": {
-     "end": "2026-12-11T11:42:00.000+0100",
-     "start": "2026-12-11T10:43:03.000+0100"
-    },
-    "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
     "description": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
     "name": "R1246-0",
     "owner": "WL",
@@ -812,52 +650,6 @@
      "start": "2026-12-11T06:49:42.000+0100"
     },
     "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nFremder Verkehrsunfall",
-    "name": "R125-136",
-    "owner": "WL",
-    "parentName": "R125-136",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "D"
-    ],
-    "relatedStops": [
-     125
-    ],
-    "time": {
-     "end": "2026-12-11T11:42:00.000+0100",
-     "start": "2026-12-11T10:43:03.000+0100"
-    },
-    "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nFremder Verkehrsunfall",
-    "name": "R126-136",
-    "owner": "WL",
-    "parentName": "R126-136",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "D"
-    ],
-    "relatedStops": [
-     126
-    ],
-    "time": {
-     "end": "2026-12-11T11:42:00.000+0100",
-     "start": "2026-12-11T10:43:03.000+0100"
-    },
-    "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
    },
    {
     "alertCause": "undefined alert cause",

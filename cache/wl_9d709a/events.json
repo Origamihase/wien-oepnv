@@ -20,8 +20,20 @@
     "guid": "6fcb2dbdc801695dc786479b97e858eebba95bec899f518ed2c7d0bd66d9f3fa",
     "pubDate": "2026-10-23T08:25:00+02:00",
     "starts_at": "2026-10-27T00:00:00+01:00",
-    "ends_at": "2026-12-18T07:00:00+01:00",
+    "ends_at": "2026-12-18T04:30:00+01:00",
     "_identity": "wl|hinweis|L=11|D=2026-10-27|TK=11 wienerfeldgasse"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Hinweis",
+    "title": "11: Haltestellenverlegung",
+    "description": "<p><strong><u>Haltestellenverlegung der Linie 11 in Richtung Otto-Probst-Platz</u></strong></p><p><strong><u>Haltestelle:</u></strong> Wienerfeldgasse</p><p><strong><u>Von:</u></strong> Neilreichgasse 139c - 141</p><p><strong><u>Nach:</u></strong> Neilreichgasse 139A - 139B</p><p><strong><u>Dauer:</u></strong> 24. November 2026, etwa 07:00 Uhr, bis 18. Dezember 2026, etwa 07:00 Uhr.</p><p><strong><u>Grund:</u></strong> Gleisbauarbeiten</p>",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "1959842406f099480abdc33112976b733f5e1b4a52d15a088ac45d44dc87497e",
+    "pubDate": "2026-11-20T14:24:00+01:00",
+    "starts_at": "2026-11-24T00:00:00+01:00",
+    "ends_at": "2026-12-18T07:00:00+01:00",
+    "_identity": "wl|hinweis|L=11|D=2026-11-24|TK=11 haltestellenverlegung"
   },
   {
     "source": "Wiener Linien",
@@ -279,7 +291,7 @@
     "source": "Wiener Linien",
     "category": "Hinweis",
     "title": "71: Demonstration",
-    "description": "<h2>Demonstration</h2><p>Wegen einer Demonstration im Bereich Rennweg wird die Linie 71 umgeleitet.</p><p><span><strong><u>Zeitraum:</u></strong></span><br>Samstag, 12. Dezember 2026, von etwa 14:00 Uhr bis etwa 17:00 Uhr</p><p><span><strong><u>Maßnahmen:</u></strong></span></p><p><span><u>Linie 71 in Richtung Schottenring</u></span></p><p>Umleitung in Richtung Schottenring U<br>zwischen Rennweg S und Schwarzenbergplatz<br>über die Linien O, 1 und 2.</p><p><u>Linie 71 in Richtung Kaiserebersdorf</u></p><p>Umleitung in Richtung Kaiserebersdorf<br>zwischen Schwarzenbergplatz und Rennweg S<br>über die Linien 2, 1 und O.</p>",
+    "description": "<h2>Demonstration</h2><p>Wegen einer Demonstration im Bereich Rennweg wird die Linie 71 umgeleitet.</p><p><strong><u>Zeitraum:</u></strong><br>Samstag, 12. Dezember 2026, von etwa 14:00 Uhr bis etwa 17:00 Uhr.</p><p><strong><u>Maßnahmen:</u></strong></p><p><u>Linie 71 in Richtung Schottenring</u></p><p>Umleitung zwischen Rennweg S und Schwarzenbergplatz<br>über die Linien O, 1 und 2.</p><p><u>Linie 71 in Richtung Kaiserebersdorf</u></p><p>Umleitung zwischen Schwarzenbergplatz und Rennweg S<br>über die Linien 2, 1 und O.</p>",
     "link": "https://www.wienerlinien.at/betriebsinfo",
     "guid": "a72a134c2a8482611bce2917d887d9b55fabf08b3c74656f48940e4c60daea79",
     "pubDate": "2026-12-09T11:37:00+01:00",
@@ -654,22 +666,6 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
-    "title": "61A: Fremder Verkehrsunfall",
-    "description": "Linie 61A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "f01f6bfc539d737cfb9352804fe8a7b3feacc86b339269e1284ac631eaa221ae",
-    "pubDate": "2026-12-11T11:18:00+01:00",
-    "starts_at": "2026-12-11T11:18:00+01:00",
-    "ends_at": null,
-    "_identity": "wl|störung|L=61A|D=2026-12-11|TK=61a fremder verkehrsunfall",
-    "_wl_ids": [
-      "I20261211-0017"
-    ],
-    "_incident_start": "2026-12-11T11:18:00+01:00"
-  },
-  {
-    "source": "Wiener Linien",
-    "category": "Störung",
     "title": "66A: Busse halten Salvatorianerplatz",
     "description": "Bauarbeiten\nBusse halten Salvatorianerplatz",
     "link": "https://www.wienerlinien.at/betriebsinfo",
@@ -678,22 +674,6 @@
     "starts_at": "2026-12-11T04:40:28+01:00",
     "ends_at": "2026-12-12T01:00:00+01:00",
     "_identity": "wl|störung|L=66A|D=2026-12-11|TK=busse halten salvatorianerplatz"
-  },
-  {
-    "source": "Wiener Linien",
-    "category": "Störung",
-    "title": "71A: Verkehrsunfall",
-    "description": "Linie 71A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsunfall.",
-    "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "36725abc8472e53a450d5a7529d9585150c8d3b6f933fd3dc0ee13dcd8082a4d",
-    "pubDate": "2026-12-11T09:35:00+01:00",
-    "starts_at": "2026-12-11T09:35:00+01:00",
-    "ends_at": null,
-    "_identity": "wl|störung|L=71A|D=2026-12-11|TK=71a verkehrsunfall",
-    "_wl_ids": [
-      "I20261211-0012"
-    ],
-    "_incident_start": "2026-12-11T09:35:00+01:00"
   },
   {
     "source": "Wiener Linien",
@@ -718,18 +698,6 @@
     "starts_at": "2026-12-11T00:00:13+01:00",
     "ends_at": "2026-12-11T23:59:59+01:00",
     "_identity": "wl|störung|L=80A|D=2026-12-11|TK=betrieb ab vivariumstrasse 2"
-  },
-  {
-    "source": "Wiener Linien",
-    "category": "Störung",
-    "title": "D: Fahrtbehinderung Fremder Verkehrsunfall",
-    "description": "Fahrtbehinderung\nFremder Verkehrsunfall",
-    "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "c4d5ef0c25b44b7246d48ec4d938e77441185b7dcca81b50ad6b2cc945ac9595",
-    "pubDate": "2026-12-11T10:43:03+01:00",
-    "starts_at": "2026-12-11T10:43:03+01:00",
-    "ends_at": "2026-12-11T11:42:00+01:00",
-    "_identity": "wl|störung|L=D|D=2026-12-11|TK=fahrtbehinderung fremder verkehrsunfall"
   },
   {
     "source": "Wiener Linien",
