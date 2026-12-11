@@ -686,6 +686,22 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
+    "title": "U1: Betriebsstörung",
+    "description": "Linie U1: Fahrtbehinderung in Richtung Oberlaa U. Voraussichtliche Dauer: 07:15 Uhr. Grund: Betriebsstörung im Haltestellenbereich Kaisermühlen-VIC.",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "d6e9b950c72cb1e138a1bdead8167c6cfb6e28c966d485bbe0fa4767d198892a",
+    "pubDate": "2026-12-11T06:57:00+01:00",
+    "starts_at": "2026-12-11T06:57:00+01:00",
+    "ends_at": null,
+    "_identity": "wl|störung|L=U1|D=2026-12-11|TK=u1 betriebsstörung",
+    "_wl_ids": [
+      "I20261211-0006"
+    ],
+    "_incident_start": "2026-12-11T06:57:00+01:00"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
     "title": "U2: Verspätungen",
     "description": "Linie U2: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
     "link": "https://www.wienerlinien.at/betriebsinfo",
@@ -714,6 +730,34 @@
       "I20261211-0004"
     ],
     "_incident_start": "2026-12-11T06:29:00+01:00"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
+    "title": "U4: Kein Betrieb zw Hietzing und Hütteldorf",
+    "description": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "7e40adf77ae3f9f285b359961f9369b50234cb7d7ddd42f924c909119af541ae",
+    "pubDate": "2026-12-11T06:49:40+01:00",
+    "starts_at": "2026-12-11T06:49:44+01:00",
+    "ends_at": "2026-12-11T12:30:00+01:00",
+    "_identity": "wl|störung|L=U4|D=2026-12-11|TK=u4 kein betrieb zw hietzing und hütteldorf"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
+    "title": "U4: Stromstörung",
+    "description": "Die Linie U4 fährt derzeit nur zwischen Heiligenstadt und Hietzing. Ersatz: Linien 10, 49, 52A, 53A, 54A und die S-Bahn. Voraussichtliche Dauer: 08:00 Uhr. Grund: Stromstörung im Haltestellenbereich Ober St. Veit.",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "0b5c534c787b3fe797f16844b7aa801b660ca4cc1e16dd6c37d9688543a9fe71",
+    "pubDate": "2026-12-11T06:37:00+01:00",
+    "starts_at": "2026-12-11T06:37:00+01:00",
+    "ends_at": null,
+    "_identity": "wl|störung|L=U4|D=2026-12-11|TK=u4 stromstörung",
+    "_wl_ids": [
+      "I20261211-0005"
+    ],
+    "_incident_start": "2026-12-11T06:37:00+01:00"
   },
   {
     "source": "Wiener Linien",

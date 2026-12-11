@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261211-0003, I20260925-0011, I20261211-0002, I20261211-0004, I20260909-0007"
+    "trafficInfoNameList": "I20261211-0003, I20261211-0005, I20260925-0011, I20261211-0002, I20261211-0004, I20261211-0006, I20260909-0007"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R2373-126, R2379-626, R293-474, R2345-127, R2380-626, R2378-626, R2343-125, R2343-626, R2359-125, R2370-125, R2371-125, R2372-125, R2373-125, R2373-127, R2558-125, R3886-480, R1974-466, R2198-131, R2197-131, R2196-131, R2195-131, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R2378-626, R2343-626, R2373-127, R2373-125, R2372-125, R2371-125, R2370-125, R2359-125, R2343-125, R293-474, R2345-127, R2380-626, R2379-626, R2373-126, R2558-125, R3886-480, R1974-466, R2195-131, R2197-131, R2196-131, R2198-131, R429-0, R1000-0, R826-0, R852-0, R121-0, R124-0, R13-0, R134-0, R20-0, R22-0, R42-0, R44-0, R51-0, R95-0, R98-0, R385-0, R397-0, R176-0, R725-0, R699-0, R679-0, R669-0, R576-0, R574-0, R573-0, R161-0, R572-0, R1678-0, R352-0, R1596-0, R1610-0, R1710-0, R1462-0, R751-0, R3135-0, R2160-0, R2923-0, R2940-0, R1246-0, R1207-0, R1850-0, R3207-0, R5607-0, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -272,6 +272,400 @@
     "title": "U3: Verspätungen"
    },
    {
+    "alertCause": "track circuit problem",
+    "alertCauseId": 48,
+    "attributes": {
+     "relatedLineTypes": {
+      "U4": "ptMetro"
+     }
+    },
+    "description": "Die Linie U4 fährt derzeit nur zwischen Heiligenstadt und Hietzing. Ersatz: Linien 10, 49, 52A, 53A, 54A und die S-Bahn. Voraussichtliche Dauer: 08:00 Uhr. Grund: Stromstörung im Haltestellenbereich Ober St. Veit.",
+    "descriptionHTML": "<p>Die Linie U4 fährt derzeit nur zwischen Heiligenstadt und Hietzing.</p><p>Ersatz: Linien 10, 49, 52A, 53A, 54A und die S-Bahn.</p><p>Voraussichtliche Dauer: 08:00 Uhr.</p><p>Grund: Stromstörung im Haltestellenbereich Ober St. Veit.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Die Linie U4 fährt derzeit nur zwischen Heiligenstadt und Hietzing.</p><p>Ersatz: Linien 10, 49, 52A, 53A, 54A und die S-Bahn.</p><p>Voraussichtliche Dauer: 08:00 Uhr.</p><p>Grund: Stromstörung im Haltestellenbereich Ober St. Veit.</p>",
+       "descriptionPlain": "Die Linie U4 fährt derzeit nur zwischen Heiligenstadt und Hietzing. Ersatz: Linien 10, 49, 52A, 53A, 54A und die S-Bahn. Voraussichtliche Dauer: 08:00 Uhr. Grund: Stromstörung im Haltestellenbereich Ober St. Veit.",
+       "title": "U4: Stromstörung"
+      }
+     }
+    ],
+    "name": "I20261211-0005",
+    "owner": "WL",
+    "parentName": "I20261211-0005",
+    "priority": "1",
+    "reasonId": 33,
+    "reasonName": "Stromstörung",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "U4"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 304,
+      "lineName": "U4",
+      "vehicleType": "ptMetro"
+     }
+    ],
+    "relatedStops": [
+     4403
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-11T06:38:00.000+0100",
+     "lastUpdate": "2026-12-11T06:56:00.000+0100",
+     "start": "2026-12-11T06:37:00.000+0100"
+    },
+    "title": "U4: Stromstörung"
+   },
+   {
+    "alertCause": "miscellaneous",
+    "alertCauseId": 137,
+    "attributes": {
+     "relatedLineTypes": {
+      "U1": "ptMetro"
+     }
+    },
+    "description": "Linie U1: Fahrtbehinderung in Richtung Oberlaa U. Voraussichtliche Dauer: 07:15 Uhr. Grund: Betriebsstörung im Haltestellenbereich Kaisermühlen-VIC.",
+    "descriptionHTML": "<p><strong>Linie U1:</strong><br>Fahrtbehinderung in Richtung Oberlaa U.<br></p><p>Voraussichtliche Dauer: 07:15 Uhr.</p><p>Grund: Betriebsstörung im Haltestellenbereich Kaisermühlen-VIC.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p><strong>Linie U1:</strong><br>Fahrtbehinderung in Richtung Oberlaa U.<br></p><p>Voraussichtliche Dauer: 07:15 Uhr.</p><p>Grund: Betriebsstörung im Haltestellenbereich Kaisermühlen-VIC.</p>",
+       "descriptionPlain": "Linie U1: Fahrtbehinderung in Richtung Oberlaa U. Voraussichtliche Dauer: 07:15 Uhr. Grund: Betriebsstörung im Haltestellenbereich Kaisermühlen-VIC.",
+       "title": "U1: Betriebsstörung"
+      }
+     }
+    ],
+    "name": "I20261211-0006",
+    "owner": "WL",
+    "parentName": "I20261211-0006",
+    "priority": "1",
+    "reasonId": 14,
+    "reasonName": "Betriebsstörung",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "U1"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 301,
+      "lineName": "U1",
+      "vehicleType": "ptMetro"
+     }
+    ],
+    "relatedStops": [
+     4123
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-11T06:57:00.000+0100",
+     "lastUpdate": "2026-12-11T06:57:00.000+0100",
+     "start": "2026-12-11T06:57:00.000+0100"
+    },
+    "title": "U1: Betriebsstörung"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
+    "name": "R1000-0",
+    "owner": "WL",
+    "parentName": "R1000-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     1000
+    ],
+    "time": {
+     "end": "2026-12-11T12:30:00.000+0100",
+     "start": "2026-12-11T06:49:40.000+0100"
+    },
+    "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
+    "name": "R1207-0",
+    "owner": "WL",
+    "parentName": "R1207-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     1207
+    ],
+    "time": {
+     "end": "2026-12-11T12:30:00.000+0100",
+     "start": "2026-12-11T06:49:42.000+0100"
+    },
+    "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
+    "name": "R121-0",
+    "owner": "WL",
+    "parentName": "R121-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     121
+    ],
+    "time": {
+     "end": "2026-12-11T12:30:00.000+0100",
+     "start": "2026-12-11T06:49:40.000+0100"
+    },
+    "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
+    "name": "R124-0",
+    "owner": "WL",
+    "parentName": "R124-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     124
+    ],
+    "time": {
+     "end": "2026-12-11T12:30:00.000+0100",
+     "start": "2026-12-11T06:49:40.000+0100"
+    },
+    "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
+    "name": "R1246-0",
+    "owner": "WL",
+    "parentName": "R1246-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     1246
+    ],
+    "time": {
+     "end": "2026-12-11T12:30:00.000+0100",
+     "start": "2026-12-11T06:49:42.000+0100"
+    },
+    "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
+    "name": "R13-0",
+    "owner": "WL",
+    "parentName": "R13-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     13
+    ],
+    "time": {
+     "end": "2026-12-11T12:30:00.000+0100",
+     "start": "2026-12-11T06:49:40.000+0100"
+    },
+    "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
+    "name": "R134-0",
+    "owner": "WL",
+    "parentName": "R134-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     134
+    ],
+    "time": {
+     "end": "2026-12-11T12:30:00.000+0100",
+     "start": "2026-12-11T06:49:40.000+0100"
+    },
+    "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
+    "name": "R1462-0",
+    "owner": "WL",
+    "parentName": "R1462-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     1462
+    ],
+    "time": {
+     "end": "2026-12-11T12:30:00.000+0100",
+     "start": "2026-12-11T06:49:41.000+0100"
+    },
+    "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
+    "name": "R1596-0",
+    "owner": "WL",
+    "parentName": "R1596-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     1596
+    ],
+    "time": {
+     "end": "2026-12-11T12:30:00.000+0100",
+     "start": "2026-12-11T06:49:41.000+0100"
+    },
+    "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
+    "name": "R161-0",
+    "owner": "WL",
+    "parentName": "R161-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     161
+    ],
+    "time": {
+     "end": "2026-12-11T12:30:00.000+0100",
+     "start": "2026-12-11T06:49:41.000+0100"
+    },
+    "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
+    "name": "R1610-0",
+    "owner": "WL",
+    "parentName": "R1610-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     1610
+    ],
+    "time": {
+     "end": "2026-12-11T12:30:00.000+0100",
+     "start": "2026-12-11T06:49:41.000+0100"
+    },
+    "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
+    "name": "R1678-0",
+    "owner": "WL",
+    "parentName": "R1678-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     1678
+    ],
+    "time": {
+     "end": "2026-12-11T12:30:00.000+0100",
+     "start": "2026-12-11T06:49:41.000+0100"
+    },
+    "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
+    "name": "R1710-0",
+    "owner": "WL",
+    "parentName": "R1710-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     1710
+    ],
+    "time": {
+     "end": "2026-12-11T12:30:00.000+0100",
+     "start": "2026-12-11T06:49:41.000+0100"
+    },
+    "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
+    "name": "R176-0",
+    "owner": "WL",
+    "parentName": "R176-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     176
+    ],
+    "time": {
+     "end": "2026-12-11T12:30:00.000+0100",
+     "start": "2026-12-11T06:49:41.000+0100"
+    },
+    "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
+    "name": "R1850-0",
+    "owner": "WL",
+    "parentName": "R1850-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     1850
+    ],
+    "time": {
+     "end": "2026-12-11T12:30:00.000+0100",
+     "start": "2026-12-11T06:49:42.000+0100"
+    },
+    "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf"
+   },
+   {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
     "description": "Bauarbeiten\nBusse halten Salvatorianerplatz",
@@ -293,6 +687,46 @@
      "start": "2026-12-11T04:40:28.000+0100"
     },
     "title": "Bauarbeiten\nBusse halten Salvatorianerplatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
+    "name": "R20-0",
+    "owner": "WL",
+    "parentName": "R20-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     20
+    ],
+    "time": {
+     "end": "2026-12-11T12:30:00.000+0100",
+     "start": "2026-12-11T06:49:40.000+0100"
+    },
+    "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
+    "name": "R2160-0",
+    "owner": "WL",
+    "parentName": "R2160-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     2160
+    ],
+    "time": {
+     "end": "2026-12-11T12:30:00.000+0100",
+     "start": "2026-12-11T06:49:42.000+0100"
+    },
+    "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf"
    },
    {
     "alertCause": "undefined alert cause",
@@ -385,6 +819,26 @@
      "start": "2026-12-11T06:18:39.000+0100"
     },
     "title": "Fahrtbehinderung\nSchadhafter Zug"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
+    "name": "R22-0",
+    "owner": "WL",
+    "parentName": "R22-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     22
+    ],
+    "time": {
+     "end": "2026-12-11T12:30:00.000+0100",
+     "start": "2026-12-11T06:49:40.000+0100"
+    },
+    "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf"
    },
    {
     "alertCause": "undefined alert cause",
@@ -711,6 +1165,26 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
+    "description": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
+    "name": "R2923-0",
+    "owner": "WL",
+    "parentName": "R2923-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     2923
+    ],
+    "time": {
+     "end": "2026-12-11T12:30:00.000+0100",
+     "start": "2026-12-11T06:49:42.000+0100"
+    },
+    "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
     "description": "Bauarbeiten\nEinstieg Leberstraße vor S-Bahn-Gebäude",
     "name": "R293-474",
     "owner": "WL",
@@ -734,6 +1208,106 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
+    "description": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
+    "name": "R2940-0",
+    "owner": "WL",
+    "parentName": "R2940-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     2940
+    ],
+    "time": {
+     "end": "2026-12-11T12:30:00.000+0100",
+     "start": "2026-12-11T06:49:42.000+0100"
+    },
+    "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
+    "name": "R3135-0",
+    "owner": "WL",
+    "parentName": "R3135-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     3135
+    ],
+    "time": {
+     "end": "2026-12-11T12:30:00.000+0100",
+     "start": "2026-12-11T06:49:42.000+0100"
+    },
+    "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
+    "name": "R3207-0",
+    "owner": "WL",
+    "parentName": "R3207-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     3207
+    ],
+    "time": {
+     "end": "2026-12-11T12:30:00.000+0100",
+     "start": "2026-12-11T06:49:43.000+0100"
+    },
+    "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
+    "name": "R352-0",
+    "owner": "WL",
+    "parentName": "R352-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     352
+    ],
+    "time": {
+     "end": "2026-12-11T12:30:00.000+0100",
+     "start": "2026-12-11T06:49:41.000+0100"
+    },
+    "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
+    "name": "R385-0",
+    "owner": "WL",
+    "parentName": "R385-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     385
+    ],
+    "time": {
+     "end": "2026-12-11T12:30:00.000+0100",
+     "start": "2026-12-11T06:49:40.000+0100"
+    },
+    "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
     "description": "Bauarbeiten\nBetrieb ab Vivariumstraße 2",
     "name": "R3886-480",
     "owner": "WL",
@@ -753,6 +1327,386 @@
      "start": "2026-12-11T00:00:13.000+0100"
     },
     "title": "Bauarbeiten\nBetrieb ab Vivariumstraße 2"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
+    "name": "R397-0",
+    "owner": "WL",
+    "parentName": "R397-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     397
+    ],
+    "time": {
+     "end": "2026-12-11T12:30:00.000+0100",
+     "start": "2026-12-11T06:49:40.000+0100"
+    },
+    "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
+    "name": "R42-0",
+    "owner": "WL",
+    "parentName": "R42-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     42
+    ],
+    "time": {
+     "end": "2026-12-11T12:30:00.000+0100",
+     "start": "2026-12-11T06:49:40.000+0100"
+    },
+    "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
+    "name": "R429-0",
+    "owner": "WL",
+    "parentName": "R429-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     429
+    ],
+    "time": {
+     "end": "2026-12-11T12:30:00.000+0100",
+     "start": "2026-12-11T06:49:40.000+0100"
+    },
+    "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
+    "name": "R44-0",
+    "owner": "WL",
+    "parentName": "R44-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     44
+    ],
+    "time": {
+     "end": "2026-12-11T12:30:00.000+0100",
+     "start": "2026-12-11T06:49:40.000+0100"
+    },
+    "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
+    "name": "R51-0",
+    "owner": "WL",
+    "parentName": "R51-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     51
+    ],
+    "time": {
+     "end": "2026-12-11T12:30:00.000+0100",
+     "start": "2026-12-11T06:49:40.000+0100"
+    },
+    "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
+    "name": "R5607-0",
+    "owner": "WL",
+    "parentName": "R5607-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     5607
+    ],
+    "time": {
+     "end": "2026-12-11T12:30:00.000+0100",
+     "start": "2026-12-11T06:49:44.000+0100"
+    },
+    "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
+    "name": "R572-0",
+    "owner": "WL",
+    "parentName": "R572-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     572
+    ],
+    "time": {
+     "end": "2026-12-11T12:30:00.000+0100",
+     "start": "2026-12-11T06:49:41.000+0100"
+    },
+    "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
+    "name": "R573-0",
+    "owner": "WL",
+    "parentName": "R573-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     573
+    ],
+    "time": {
+     "end": "2026-12-11T12:30:00.000+0100",
+     "start": "2026-12-11T06:49:41.000+0100"
+    },
+    "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
+    "name": "R574-0",
+    "owner": "WL",
+    "parentName": "R574-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     574
+    ],
+    "time": {
+     "end": "2026-12-11T12:30:00.000+0100",
+     "start": "2026-12-11T06:49:41.000+0100"
+    },
+    "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
+    "name": "R576-0",
+    "owner": "WL",
+    "parentName": "R576-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     576
+    ],
+    "time": {
+     "end": "2026-12-11T12:30:00.000+0100",
+     "start": "2026-12-11T06:49:41.000+0100"
+    },
+    "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
+    "name": "R669-0",
+    "owner": "WL",
+    "parentName": "R669-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     669
+    ],
+    "time": {
+     "end": "2026-12-11T12:30:00.000+0100",
+     "start": "2026-12-11T06:49:41.000+0100"
+    },
+    "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
+    "name": "R679-0",
+    "owner": "WL",
+    "parentName": "R679-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     679
+    ],
+    "time": {
+     "end": "2026-12-11T12:30:00.000+0100",
+     "start": "2026-12-11T06:49:41.000+0100"
+    },
+    "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
+    "name": "R699-0",
+    "owner": "WL",
+    "parentName": "R699-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     699
+    ],
+    "time": {
+     "end": "2026-12-11T12:30:00.000+0100",
+     "start": "2026-12-11T06:49:41.000+0100"
+    },
+    "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
+    "name": "R725-0",
+    "owner": "WL",
+    "parentName": "R725-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     725
+    ],
+    "time": {
+     "end": "2026-12-11T12:30:00.000+0100",
+     "start": "2026-12-11T06:49:41.000+0100"
+    },
+    "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
+    "name": "R751-0",
+    "owner": "WL",
+    "parentName": "R751-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     751
+    ],
+    "time": {
+     "end": "2026-12-11T12:30:00.000+0100",
+     "start": "2026-12-11T06:49:41.000+0100"
+    },
+    "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
+    "name": "R826-0",
+    "owner": "WL",
+    "parentName": "R826-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     826
+    ],
+    "time": {
+     "end": "2026-12-11T12:30:00.000+0100",
+     "start": "2026-12-11T06:49:40.000+0100"
+    },
+    "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
+    "name": "R852-0",
+    "owner": "WL",
+    "parentName": "R852-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     852
+    ],
+    "time": {
+     "end": "2026-12-11T12:30:00.000+0100",
+     "start": "2026-12-11T06:49:40.000+0100"
+    },
+    "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
+    "name": "R95-0",
+    "owner": "WL",
+    "parentName": "R95-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     95
+    ],
+    "time": {
+     "end": "2026-12-11T12:30:00.000+0100",
+     "start": "2026-12-11T06:49:40.000+0100"
+    },
+    "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
+    "name": "R98-0",
+    "owner": "WL",
+    "parentName": "R98-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     98
+    ],
+    "time": {
+     "end": "2026-12-11T12:30:00.000+0100",
+     "start": "2026-12-11T06:49:40.000+0100"
+    },
+    "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf"
    },
    {
     "alertCause": "undefined alert cause",
