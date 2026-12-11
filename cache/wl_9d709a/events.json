@@ -530,7 +530,7 @@
     "description": "Fahrtbehinderung\nVerkehrsunfall",
     "link": "https://www.wienerlinien.at/betriebsinfo",
     "guid": "e105ca57f2aa7daecce2d0c7b4277004ad37ec7461843c457618fc8980286aef",
-    "pubDate": "2026-12-11T17:55:47+01:00",
+    "pubDate": "2026-12-11T18:01:45+01:00",
     "starts_at": "2026-12-11T18:09:51+01:00",
     "ends_at": "2026-12-11T19:09:00+01:00",
     "_identity": "wl|störung|L=1|D=2026-12-11|TK=fahrtbehinderung verkehrsunfall"
@@ -710,11 +710,11 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
-    "title": "37: Fahrtbehinderung Falschparker",
+    "title": "37: Falschparker",
     "description": "Linie 37: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
     "link": "https://www.wienerlinien.at/betriebsinfo",
     "guid": "34fe70062a4c511a8923f4e42a1fb39cc7788c496f3c9af7f97e66d332f7277f",
-    "pubDate": "2026-12-11T17:36:44+01:00",
+    "pubDate": "2026-12-11T17:47:00+01:00",
     "starts_at": "2026-12-11T17:47:00+01:00",
     "ends_at": null,
     "_identity": "wl|störung|L=37|D=2026-12-11|TK=falschparker",
@@ -722,6 +722,50 @@
       "I20261211-0043"
     ],
     "_incident_start": "2026-12-11T17:47:00+01:00"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
+    "title": "40: Fahrtbehinderung Falschparker",
+    "description": "Linie 40: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "0b0aa3f3299c601e02b8ec8ee4e302f584612836c1e6bb3a6dcd683a3abc5919",
+    "pubDate": "2026-12-11T18:29:00+01:00",
+    "starts_at": "2026-12-11T18:30:50+01:00",
+    "ends_at": null,
+    "_identity": "wl|störung|L=40|D=2026-12-11|TK=falschparker",
+    "_wl_ids": [
+      "I20261211-0047"
+    ],
+    "_incident_start": "2026-12-11T18:29:00+01:00"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
+    "title": "41: Fahrtbehinderung Falschparker",
+    "description": "Linie 41: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "ee62a8ad49a9b94bbfb4f9c1770efb6182d582605a00cbfbac9c4e16be335aaa",
+    "pubDate": "2026-12-11T18:29:00+01:00",
+    "starts_at": "2026-12-11T18:31:21+01:00",
+    "ends_at": null,
+    "_identity": "wl|störung|L=41|D=2026-12-11|TK=falschparker",
+    "_wl_ids": [
+      "I20261211-0047"
+    ],
+    "_incident_start": "2026-12-11T18:29:00+01:00"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
+    "title": "9/42: Falschparker Umleitung über die Linien 42 und 9",
+    "description": "Falschparker\nUmleitung über die Linien 42 und 9",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "d0306412af66249baa2e50a703d32bf283d9f6320fd3f4faaa25f07a5180723d",
+    "pubDate": "2026-12-11T18:36:51+01:00",
+    "starts_at": "2026-12-11T18:36:51+01:00",
+    "ends_at": "2026-12-11T19:35:00+01:00",
+    "_identity": "wl|störung|L=42,9|D=2026-12-11|TK=falschparker umleitung"
   },
   {
     "source": "Wiener Linien",
@@ -738,18 +782,18 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
-    "title": "66A: Rettungseinsatz",
-    "description": "Linie 66A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "title": "73A: Verkehrsunfall",
+    "description": "Linie 73A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsunfall.",
     "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "2be107df443404dfd7763972ed03f089ed27efef3882059c9e0f9e78ee115107",
-    "pubDate": "2026-12-11T17:35:00+01:00",
-    "starts_at": "2026-12-11T17:35:00+01:00",
+    "guid": "dbbabc9a1034b11652086a4984d3bf03f2416a5573f1fbf33c905aaa97513395",
+    "pubDate": "2026-12-11T18:40:00+01:00",
+    "starts_at": "2026-12-11T18:40:00+01:00",
     "ends_at": null,
-    "_identity": "wl|störung|L=66A|D=2026-12-11|TK=rettungseinsatz",
+    "_identity": "wl|störung|L=73A|D=2026-12-11|TK=73a verkehrsunfall",
     "_wl_ids": [
-      "I20261211-0042"
+      "I20261211-0048"
     ],
-    "_incident_start": "2026-12-11T17:35:00+01:00"
+    "_incident_start": "2026-12-11T18:40:00+01:00"
   },
   {
     "source": "Wiener Linien",
@@ -794,70 +838,6 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
-    "title": "9: Rettungseinsatz",
-    "description": "Linie 9: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "2e47c4152d31bb4278e6a03f4a011dce15382eabcec213b716c1d8987745f509",
-    "pubDate": "2026-12-11T16:57:00+01:00",
-    "starts_at": "2026-12-11T16:57:00+01:00",
-    "ends_at": null,
-    "_identity": "wl|störung|L=9|D=2026-12-11|TK=rettungseinsatz",
-    "_wl_ids": [
-      "I20261211-0039"
-    ],
-    "_incident_start": "2026-12-11T16:57:00+01:00"
-  },
-  {
-    "source": "Wiener Linien",
-    "category": "Störung",
-    "title": "U1: Schadhaftes Fahrzeug",
-    "description": "Linie U1: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "0c795d72d38d86de68cac97683c0dde7ede32198c79705a36abe49edf678d2c7",
-    "pubDate": "2026-12-11T16:48:00+01:00",
-    "starts_at": "2026-12-11T16:48:00+01:00",
-    "ends_at": null,
-    "_identity": "wl|störung|L=U1|D=2026-12-11|TK=u1 schadhaftes fahrzeug",
-    "_wl_ids": [
-      "I20261211-0037"
-    ],
-    "_incident_start": "2026-12-11T16:48:00+01:00"
-  },
-  {
-    "source": "Wiener Linien",
-    "category": "Störung",
-    "title": "U2: Schadhaftes Fahrzeug",
-    "description": "Linie U2: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "0505b555ec2855a7d37b804362163224564a7f4070933c4fa66bf65a2a17d104",
-    "pubDate": "2026-12-11T14:32:00+01:00",
-    "starts_at": "2026-12-11T14:32:00+01:00",
-    "ends_at": null,
-    "_identity": "wl|störung|L=U2|D=2026-12-11|TK=u2 schadhaftes fahrzeug",
-    "_wl_ids": [
-      "I20261211-0029"
-    ],
-    "_incident_start": "2026-12-11T14:32:00+01:00"
-  },
-  {
-    "source": "Wiener Linien",
-    "category": "Störung",
-    "title": "U3: Betriebsstörung",
-    "description": "Linie U3: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "36cffa94f96b6e3d8a334c43e470046466e537318ef5020924c0a8c5f4e97c1f",
-    "pubDate": "2026-12-11T16:57:00+01:00",
-    "starts_at": "2026-12-11T16:57:00+01:00",
-    "ends_at": null,
-    "_identity": "wl|störung|L=U3|D=2026-12-11|TK=u3 betriebsstörung",
-    "_wl_ids": [
-      "I20261211-0038"
-    ],
-    "_incident_start": "2026-12-11T16:57:00+01:00"
-  },
-  {
-    "source": "Wiener Linien",
-    "category": "Störung",
     "title": "Haltestelle Parlament zur Beschleunigung der Straßenbahnlinien dauerhaft aufgelassen. Bitte auf nahegelegene Haltestellen ausweichen.",
     "description": "Haltestelle Parlament zur Beschleunigung der Straßenbahnlinien dauerhaft aufgelassen. Bitte auf nahegelegene Haltestellen ausweichen.",
     "link": "https://www.wienerlinien.at/betriebsinfo",
@@ -878,6 +858,18 @@
     "starts_at": "2026-09-14T04:00:00+02:00",
     "ends_at": "2026-12-31T23:59:00+01:00",
     "_identity": "wl|störung|L=|D=2026-09-14|TK=sperre"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
+    "title": "Falschparker Betrieb ab Gersthof",
+    "description": "Falschparker Betrieb ab Gersthof",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "123bfd62dc7da0ffcd0f3060d27cb4dab7826707d05ffaed1e40fdb867f626eb",
+    "pubDate": "2026-12-11T18:37:51+01:00",
+    "starts_at": "2026-12-11T18:37:51+01:00",
+    "ends_at": "2026-12-11T19:37:00+01:00",
+    "_identity": "wl|störung|L=|D=2026-12-11|TK=falschparker"
   },
   {
     "source": "Wiener Linien",
