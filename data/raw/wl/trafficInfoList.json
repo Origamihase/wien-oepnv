@@ -6,7 +6,7 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261211-0006-F01, I20261211-0010, I20260925-0011, I20260909-0007, I20261211-0005-F01, I20261211-0007-F01, I20261211-0009, I20261211-0008"
+    "trafficInfoNameList": "I20261211-0006-F01, I20261211-0010, I20260925-0011, I20260909-0007, I20261211-0005-F01, I20261211-0009, I20261211-0011, I20261211-0007-F01"
    },
    {
     "id": 3,
@@ -271,57 +271,11 @@
     "status": "active",
     "time": {
      "created": "2026-12-11T07:57:00.000+0100",
-     "lastUpdate": "2026-12-11T07:57:00.000+0100",
-     "resume": "2026-12-11T07:57:00.000+0100",
+     "end": "2026-12-11T09:33:00.000+0100",
+     "lastUpdate": "2026-12-11T09:26:00.000+0100",
      "start": "2026-12-11T07:54:00.000+0100"
     },
     "title": "31: Verkehrsunfall"
-   },
-   {
-    "alertCause": "level crossing failure",
-    "alertCauseId": 40,
-    "attributes": {
-     "relatedLineTypes": {
-      "10": "ptTram"
-     }
-    },
-    "description": "Linie 10: Unregelmäßige Intervalle in beiden Richtungen. Grund: Störung an einem Bahnübergang.",
-    "descriptionHTML": "<p><strong>Linie 10:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Störung an einem Bahnübergang.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p><strong>Linie 10:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Störung an einem Bahnübergang.</p>",
-       "descriptionPlain": "Linie 10: Unregelmäßige Intervalle in beiden Richtungen. Grund: Störung an einem Bahnübergang.",
-       "title": "10: Störung an einem Bahnübergang"
-      }
-     }
-    ],
-    "name": "I20261211-0008",
-    "owner": "WL",
-    "parentName": "I20261211-0008",
-    "priority": "1",
-    "reasonId": 42,
-    "reasonName": "Störung an einem Bahnübergang",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "10"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 110,
-      "lineName": "10",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-11T08:20:00.000+0100",
-     "end": "2026-12-11T09:07:00.000+0100",
-     "lastUpdate": "2026-12-11T08:47:00.000+0100",
-     "resume": "2026-12-11T08:19:00.000+0100",
-     "start": "2026-12-11T08:19:00.000+0100"
-    },
-    "title": "10: Störung an einem Bahnübergang"
    },
    {
     "alertCause": "accident",
@@ -408,11 +362,57 @@
     "status": "active",
     "time": {
      "created": "2026-12-11T08:29:00.000+0100",
-     "lastUpdate": "2026-12-11T08:29:00.000+0100",
+     "end": "2026-12-11T09:32:00.000+0100",
+     "lastUpdate": "2026-12-11T09:20:00.000+0100",
      "resume": "2026-12-11T08:26:00.000+0100",
      "start": "2026-12-11T08:26:00.000+0100"
     },
     "title": "59A: Rettungseinsatz"
+   },
+   {
+    "alertCause": "defective vehicle",
+    "alertCauseId": 53,
+    "attributes": {
+     "relatedLineTypes": {
+      "U3": "ptMetro"
+     }
+    },
+    "description": "Linie U3: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
+    "descriptionHTML": "<p><strong>Linie U3:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Schadhaftes Fahrzeug.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p><strong>Linie U3:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Schadhaftes Fahrzeug.</p>",
+       "descriptionPlain": "Linie U3: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
+       "title": "U3: Verspätungen"
+      }
+     }
+    ],
+    "name": "I20261211-0011",
+    "owner": "WL",
+    "parentName": "I20261211-0011",
+    "priority": "1",
+    "reasonId": 20,
+    "reasonName": "Schadhaftes Fahrzeug",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "U3"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 303,
+      "lineName": "U3",
+      "vehicleType": "ptMetro"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-11T09:07:00.000+0100",
+     "lastUpdate": "2026-12-11T09:07:00.000+0100",
+     "resume": "2026-12-11T09:07:00.000+0100",
+     "start": "2026-12-11T09:07:00.000+0100"
+    },
+    "title": "U3: Verspätungen"
    },
    {
     "alertCause": "undefined alert cause",
