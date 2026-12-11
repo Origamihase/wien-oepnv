@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261211-0006-F01, I20261211-0008, I20261211-0010, I20260925-0011, I20260909-0007, I20261211-0005-F01, I20261211-0007-F01, I20261211-0009"
+    "trafficInfoNameList": "I20261211-0006-F01, I20261211-0010, I20260925-0011, I20260909-0007, I20261211-0005-F01, I20261211-0007-F01, I20261211-0009, I20261211-0008"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R2343-626, R2378-626, R2370-125, R2359-125, R2343-125, R293-474, R2345-127, R2380-626, R2379-626, R2373-126, R2373-127, R2373-125, R2372-125, R2371-125, R2558-125, R3886-480, R1974-466, R95-0, R1000-0, R826-0, R852-0, R121-0, R124-0, R13-0, R134-0, R20-0, R22-0, R42-0, R44-0, R51-0, R98-0, R385-0, R397-0, R429-0, R725-0, R751-0, R576-0, R161-0, R176-0, R679-0, R669-0, R574-0, R573-0, R352-0, R1596-0, R1610-0, R572-0, R1462-0, R1678-0, R1710-0, R699-0, R1246-0, R1850-0, R3135-0, R2923-0, R2940-0, R2160-0, R1207-0, R3207-0, R5607-0, R2198-131, R2196-131, R2195-131, R2197-131, R2199-131, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R2343-626, R2378-626, R2370-125, R2359-125, R2343-125, R293-474, R2345-127, R2380-626, R2379-626, R2373-126, R2373-127, R2373-125, R2372-125, R2371-125, R2558-125, R3886-480, R1974-466, R98-0, R1000-0, R826-0, R852-0, R121-0, R124-0, R13-0, R134-0, R20-0, R22-0, R42-0, R44-0, R51-0, R95-0, R385-0, R397-0, R429-0, R679-0, R669-0, R574-0, R352-0, R1596-0, R1610-0, R576-0, R572-0, R573-0, R1678-0, R1710-0, R176-0, R161-0, R1462-0, R751-0, R725-0, R699-0, R2160-0, R2923-0, R2940-0, R3135-0, R1246-0, R1207-0, R1850-0, R3207-0, R5607-0, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -316,7 +316,8 @@
     "status": "active",
     "time": {
      "created": "2026-12-11T08:20:00.000+0100",
-     "lastUpdate": "2026-12-11T08:20:00.000+0100",
+     "end": "2026-12-11T09:07:00.000+0100",
+     "lastUpdate": "2026-12-11T08:47:00.000+0100",
      "resume": "2026-12-11T08:19:00.000+0100",
      "start": "2026-12-11T08:19:00.000+0100"
     },
@@ -775,121 +776,6 @@
      "start": "2026-12-11T06:49:42.000+0100"
     },
     "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nVerkehrsunfall",
-    "name": "R2195-131",
-    "owner": "WL",
-    "parentName": "R2195-131",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "31"
-    ],
-    "relatedStops": [
-     2195
-    ],
-    "time": {
-     "end": "2026-12-11T08:51:00.000+0100",
-     "start": "2026-12-11T07:51:48.000+0100"
-    },
-    "title": "Fahrtbehinderung\nVerkehrsunfall"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nVerkehrsunfall",
-    "name": "R2196-131",
-    "owner": "WL",
-    "parentName": "R2196-131",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "31"
-    ],
-    "relatedStops": [
-     2196
-    ],
-    "time": {
-     "end": "2026-12-11T08:51:00.000+0100",
-     "start": "2026-12-11T07:51:48.000+0100"
-    },
-    "title": "Fahrtbehinderung\nVerkehrsunfall"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nVerkehrsunfall",
-    "name": "R2197-131",
-    "owner": "WL",
-    "parentName": "R2197-131",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "31"
-    ],
-    "relatedStops": [
-     2197
-    ],
-    "time": {
-     "end": "2026-12-11T08:51:00.000+0100",
-     "start": "2026-12-11T07:51:48.000+0100"
-    },
-    "title": "Fahrtbehinderung\nVerkehrsunfall"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nVerkehrsunfall",
-    "name": "R2198-131",
-    "owner": "WL",
-    "parentName": "R2198-131",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "31"
-    ],
-    "relatedStops": [
-     2198
-    ],
-    "time": {
-     "end": "2026-12-11T08:51:00.000+0100",
-     "start": "2026-12-11T07:51:48.000+0100"
-    },
-    "title": "Fahrtbehinderung\nVerkehrsunfall"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nVerkehrsunfall",
-    "name": "R2199-131",
-    "owner": "WL",
-    "parentName": "R2199-131",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "31"
-    ],
-    "relatedStops": [
-     2199
-    ],
-    "time": {
-     "end": "2026-12-11T08:51:00.000+0100",
-     "start": "2026-12-11T07:51:48.000+0100"
-    },
-    "title": "Fahrtbehinderung\nVerkehrsunfall"
    },
    {
     "alertCause": "undefined alert cause",
