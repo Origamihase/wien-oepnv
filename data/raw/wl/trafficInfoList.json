@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261211-0016, I20261211-0006-F01, I20261211-0014, I20260925-0011, I20260909-0007, I20261211-0012"
+    "trafficInfoNameList": "I20261211-0017-F01, I20261211-0006-F01, I20261211-0014, I20260925-0011, I20261211-0018-F01, I20261211-0018, I20260909-0007, I20261211-0012"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R2378-626, R2359-125, R2343-626, R2343-125, R293-474, R2345-127, R2380-626, R2379-626, R2373-126, R2373-127, R2373-125, R2372-125, R2371-125, R2370-125, R2558-125, R3886-480, R1974-466, R51-0, R1000-0, R826-0, R852-0, R121-0, R124-0, R13-0, R134-0, R20-0, R22-0, R42-0, R44-0, R95-0, R98-0, R385-0, R397-0, R429-0, R1596-0, R1610-0, R572-0, R1462-0, R751-0, R576-0, R725-0, R574-0, R573-0, R1710-0, R161-0, R669-0, R699-0, R176-0, R1678-0, R679-0, R352-0, R2923-0, R1207-0, R1850-0, R2160-0, R3135-0, R2940-0, R1246-0, R3207-0, R5607-0, R493-142, R1342-142, R149-142, R148-142, R150-142, R1336-142, R188-142, R1212-142, R1213-142, R126-136, R125-136, R124-136, R123-136, R122-136, R120-136, R121-136, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R2378-626, R2359-125, R2343-626, R2343-125, R293-474, R2345-127, R2380-626, R2379-626, R2373-126, R2373-127, R2373-125, R2372-125, R2371-125, R2370-125, R2558-125, R3886-480, R1974-466, R44-0, R1000-0, R826-0, R852-0, R121-0, R124-0, R13-0, R134-0, R20-0, R22-0, R42-0, R51-0, R95-0, R98-0, R385-0, R397-0, R429-0, R574-0, R573-0, R1710-0, R725-0, R699-0, R679-0, R352-0, R669-0, R1678-0, R1462-0, R572-0, R1610-0, R176-0, R161-0, R1596-0, R751-0, R576-0, R2160-0, R1246-0, R1207-0, R1850-0, R3135-0, R2923-0, R2940-0, R3207-0, R5607-0, R122-136, R120-136, R123-136, R126-136, R125-136, R124-136, R121-136, R1015-125, R966-125, R880-125, R1006-125, R1005-125, R894-125, R893-125, R2596-125, R1013-125, R1012-125, R1021-125, R1018-125, R1017-125, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -272,49 +272,147 @@
     "title": "34A: Verkehrsunfall"
    },
    {
-    "alertCause": "defective vehicle",
-    "alertCauseId": 53,
+    "alertCause": "accident",
+    "alertCauseId": 77,
     "attributes": {
      "relatedLineTypes": {
-      "37": "ptTram"
+      "61A": "ptBusCity"
      }
     },
-    "description": "Linie 37: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
-    "descriptionHTML": "<p><strong>Linie 37:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Schadhaftes Fahrzeug.</p>",
+    "description": "Linie 61A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 61A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p><strong>Linie 37:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Schadhaftes Fahrzeug.</p>",
-       "descriptionPlain": "Linie 37: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
-       "title": "37: Verspätungen"
+       "descriptionHtml": "<p>Linie 61A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 61A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "61A: Fremder Verkehrsunfall"
       }
      }
     ],
-    "name": "I20261211-0016",
+    "location": "Leo-Mathauser-Gasse",
+    "name": "I20261211-0017-F01",
     "owner": "WL",
-    "parentName": "I20261211-0016",
+    "parentName": "I20261211-0017",
     "priority": "1",
-    "reasonId": 20,
-    "reasonName": "Schadhaftes Fahrzeug",
+    "reasonId": 13,
+    "reasonName": "Fremder Verkehrsunfall",
     "refTrafficInfoCategoryId": 2,
     "relatedLines": [
-     "37"
+     "61A"
     ],
     "relatedLinesDetails": [
      {
-      "lineId": 137,
-      "lineName": "37",
-      "vehicleType": "ptTram"
+      "lineId": 461,
+      "lineName": "61A",
+      "vehicleType": "ptBusCity"
      }
     ],
     "status": "active",
     "time": {
-     "created": "2026-12-11T10:57:00.000+0100",
-     "lastUpdate": "2026-12-11T10:57:00.000+0100",
-     "resume": "2026-12-11T10:56:00.000+0100",
-     "start": "2026-12-11T10:56:00.000+0100"
+     "created": "2026-12-11T11:23:00.000+0100",
+     "lastUpdate": "2026-12-11T11:23:00.000+0100",
+     "resume": "2026-12-11T11:23:00.000+0100",
+     "start": "2026-12-11T11:18:00.000+0100"
     },
-    "title": "37: Verspätungen"
+    "title": "61A: Fremder Verkehrsunfall"
+   },
+   {
+    "alertCause": "accident",
+    "alertCauseId": 77,
+    "attributes": {
+     "relatedLineTypes": {
+      "25": "ptTram"
+     }
+    },
+    "description": "Linie 25: Kein Betrieb zwischen Kagran U und Donauspital U. Voraussichtliche Dauer: 11:50 Uhr. Grund: Fremder Verkehrsunfall im Haltestellenbereich Konstanziagasse.",
+    "descriptionHTML": "<p><strong>Linie 25:</strong><br>Kein Betrieb zwischen Kagran U und Donauspital U.</p><p>Voraussichtliche Dauer: 11:50 Uhr.</p><p>Grund: Fremder Verkehrsunfall im Haltestellenbereich Konstanziagasse.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p><strong>Linie 25:</strong><br>Kein Betrieb zwischen Kagran U und Donauspital U.</p><p>Voraussichtliche Dauer: 11:50 Uhr.</p><p>Grund: Fremder Verkehrsunfall im Haltestellenbereich Konstanziagasse.</p>",
+       "descriptionPlain": "Linie 25: Kein Betrieb zwischen Kagran U und Donauspital U. Voraussichtliche Dauer: 11:50 Uhr. Grund: Fremder Verkehrsunfall im Haltestellenbereich Konstanziagasse.",
+       "title": "25: Fremder Verkehrsunfall"
+      }
+     }
+    ],
+    "name": "I20261211-0018",
+    "owner": "WL",
+    "parentName": "I20261211-0018",
+    "priority": "1",
+    "reasonId": 13,
+    "reasonName": "Fremder Verkehrsunfall",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "25"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 125,
+      "lineName": "25",
+      "vehicleType": "ptTram"
+     }
+    ],
+    "relatedStops": [
+     966
+    ],
+    "status": "resolved",
+    "time": {
+     "created": "2026-12-11T11:21:00.000+0100",
+     "end": "2026-12-11T11:30:00.000+0100",
+     "lastUpdate": "2026-12-11T11:30:00.000+0100",
+     "resume": "2026-12-11T11:30:00.000+0100",
+     "start": "2026-12-11T11:19:00.000+0100"
+    },
+    "title": "25: Fremder Verkehrsunfall"
+   },
+   {
+    "alertCause": "accident",
+    "alertCauseId": 77,
+    "attributes": {
+     "relatedLineTypes": {
+      "25": "ptTram"
+     }
+    },
+    "description": "Linie 25: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 25: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 25: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 25: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "25: Fremder Verkehrsunfall"
+      }
+     }
+    ],
+    "name": "I20261211-0018-F01",
+    "owner": "WL",
+    "parentName": "I20261211-0018",
+    "priority": "1",
+    "reasonId": 13,
+    "reasonName": "Fremder Verkehrsunfall",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "25"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 125,
+      "lineName": "25",
+      "vehicleType": "ptTram"
+     }
+    ],
+    "relatedStops": [
+     966
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-11T11:30:00.000+0100",
+     "lastUpdate": "2026-12-11T11:30:00.000+0100",
+     "resume": "2026-12-11T11:30:00.000+0100",
+     "start": "2026-12-11T11:19:00.000+0100"
+    },
+    "title": "25: Fremder Verkehrsunfall"
    },
    {
     "alertCause": "undefined alert cause",
@@ -335,6 +433,190 @@
      "start": "2026-12-11T06:49:40.000+0100"
     },
     "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fremdunfall\nBetrieb ab Stadlau, Sozialmedizinisches Zentrum",
+    "name": "R1005-125",
+    "owner": "WL",
+    "parentName": "R1005-125",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "25"
+    ],
+    "relatedStops": [
+     1005
+    ],
+    "time": {
+     "end": "2026-12-11T12:21:00.000+0100",
+     "start": "2026-12-11T11:25:07.000+0100"
+    },
+    "title": "Fremdunfall\nBetrieb ab Stadlau, Sozialmedizinisches Zentrum"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fremdunfall\nBetrieb ab Stadlau, Sozialmedizinisches Zentrum",
+    "name": "R1006-125",
+    "owner": "WL",
+    "parentName": "R1006-125",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "25"
+    ],
+    "relatedStops": [
+     1006
+    ],
+    "time": {
+     "end": "2026-12-11T12:21:00.000+0100",
+     "start": "2026-12-11T11:25:07.000+0100"
+    },
+    "title": "Fremdunfall\nBetrieb ab Stadlau, Sozialmedizinisches Zentrum"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fremdunfall\nBetrieb ab Kagran",
+    "name": "R1012-125",
+    "owner": "WL",
+    "parentName": "R1012-125",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "25"
+    ],
+    "relatedStops": [
+     1012
+    ],
+    "time": {
+     "end": "2026-12-11T12:25:00.000+0100",
+     "start": "2026-12-11T11:26:07.000+0100"
+    },
+    "title": "Fremdunfall\nBetrieb ab Kagran"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fremdunfall\nBetrieb ab Kagran",
+    "name": "R1013-125",
+    "owner": "WL",
+    "parentName": "R1013-125",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "25"
+    ],
+    "relatedStops": [
+     1013
+    ],
+    "time": {
+     "end": "2026-12-11T12:25:00.000+0100",
+     "start": "2026-12-11T11:26:07.000+0100"
+    },
+    "title": "Fremdunfall\nBetrieb ab Kagran"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fremdunfall\nBetrieb ab Kagran",
+    "name": "R1015-125",
+    "owner": "WL",
+    "parentName": "R1015-125",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "25"
+    ],
+    "relatedStops": [
+     1015
+    ],
+    "time": {
+     "end": "2026-12-11T12:25:00.000+0100",
+     "start": "2026-12-11T11:20:37.000+0100"
+    },
+    "title": "Fremdunfall\nBetrieb ab Kagran"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fremdunfall\nBetrieb ab Kagran",
+    "name": "R1017-125",
+    "owner": "WL",
+    "parentName": "R1017-125",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "25"
+    ],
+    "relatedStops": [
+     1017
+    ],
+    "time": {
+     "end": "2026-12-11T12:25:00.000+0100",
+     "start": "2026-12-11T11:26:07.000+0100"
+    },
+    "title": "Fremdunfall\nBetrieb ab Kagran"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fremdunfall\nBetrieb ab Kagran",
+    "name": "R1018-125",
+    "owner": "WL",
+    "parentName": "R1018-125",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "25"
+    ],
+    "relatedStops": [
+     1018
+    ],
+    "time": {
+     "end": "2026-12-11T12:25:00.000+0100",
+     "start": "2026-12-11T11:26:07.000+0100"
+    },
+    "title": "Fremdunfall\nBetrieb ab Kagran"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fremdunfall\nBetrieb ab Kagran",
+    "name": "R1021-125",
+    "owner": "WL",
+    "parentName": "R1021-125",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "25"
+    ],
+    "relatedStops": [
+     1021
+    ],
+    "time": {
+     "end": "2026-12-11T12:25:00.000+0100",
+     "start": "2026-12-11T11:26:07.000+0100"
+    },
+    "title": "Fremdunfall\nBetrieb ab Kagran"
    },
    {
     "alertCause": "undefined alert cause",
@@ -421,52 +703,6 @@
      "start": "2026-12-11T10:43:03.000+0100"
     },
     "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nFalschparker",
-    "name": "R1212-142",
-    "owner": "WL",
-    "parentName": "R1212-142",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "42"
-    ],
-    "relatedStops": [
-     1212
-    ],
-    "time": {
-     "end": "2026-12-11T11:14:00.000+0100",
-     "start": "2026-12-11T10:15:03.000+0100"
-    },
-    "title": "Fahrtbehinderung\nFalschparker"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nFalschparker",
-    "name": "R1213-142",
-    "owner": "WL",
-    "parentName": "R1213-142",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "42"
-    ],
-    "relatedStops": [
-     1213
-    ],
-    "time": {
-     "end": "2026-12-11T11:14:00.000+0100",
-     "start": "2026-12-11T10:15:03.000+0100"
-    },
-    "title": "Fahrtbehinderung\nFalschparker"
    },
    {
     "alertCause": "undefined alert cause",
@@ -646,29 +882,6 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nFalschparker",
-    "name": "R1336-142",
-    "owner": "WL",
-    "parentName": "R1336-142",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "42"
-    ],
-    "relatedStops": [
-     1336
-    ],
-    "time": {
-     "end": "2026-12-11T11:14:00.000+0100",
-     "start": "2026-12-11T10:15:01.000+0100"
-    },
-    "title": "Fahrtbehinderung\nFalschparker"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
     "description": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
     "name": "R134-0",
     "owner": "WL",
@@ -689,29 +902,6 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nFalschparker",
-    "name": "R1342-142",
-    "owner": "WL",
-    "parentName": "R1342-142",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "42"
-    ],
-    "relatedStops": [
-     1342
-    ],
-    "time": {
-     "end": "2026-12-11T11:12:00.000+0100",
-     "start": "2026-12-11T10:13:01.000+0100"
-    },
-    "title": "Fahrtbehinderung\nFalschparker"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
     "description": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
     "name": "R1462-0",
     "owner": "WL",
@@ -728,75 +918,6 @@
      "start": "2026-12-11T06:49:41.000+0100"
     },
     "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nFalschparker",
-    "name": "R148-142",
-    "owner": "WL",
-    "parentName": "R148-142",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "42"
-    ],
-    "relatedStops": [
-     148
-    ],
-    "time": {
-     "end": "2026-12-11T11:12:00.000+0100",
-     "start": "2026-12-11T10:13:02.000+0100"
-    },
-    "title": "Fahrtbehinderung\nFalschparker"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nFalschparker",
-    "name": "R149-142",
-    "owner": "WL",
-    "parentName": "R149-142",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "42"
-    ],
-    "relatedStops": [
-     149
-    ],
-    "time": {
-     "end": "2026-12-11T11:12:00.000+0100",
-     "start": "2026-12-11T10:13:02.000+0100"
-    },
-    "title": "Fahrtbehinderung\nFalschparker"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nFalschparker",
-    "name": "R150-142",
-    "owner": "WL",
-    "parentName": "R150-142",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "42"
-    ],
-    "relatedStops": [
-     150
-    ],
-    "time": {
-     "end": "2026-12-11T11:12:00.000+0100",
-     "start": "2026-12-11T10:13:02.000+0100"
-    },
-    "title": "Fahrtbehinderung\nFalschparker"
    },
    {
     "alertCause": "undefined alert cause",
@@ -937,29 +1058,6 @@
      "start": "2026-12-11T06:49:42.000+0100"
     },
     "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nFalschparker",
-    "name": "R188-142",
-    "owner": "WL",
-    "parentName": "R188-142",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "42"
-    ],
-    "relatedStops": [
-     188
-    ],
-    "time": {
-     "end": "2026-12-11T11:14:00.000+0100",
-     "start": "2026-12-11T10:15:02.000+0100"
-    },
-    "title": "Fahrtbehinderung\nFalschparker"
    },
    {
     "alertCause": "undefined alert cause",
@@ -1369,6 +1467,29 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
+    "description": "Fremdunfall\nBetrieb ab Kagran",
+    "name": "R2596-125",
+    "owner": "WL",
+    "parentName": "R2596-125",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "25"
+    ],
+    "relatedStops": [
+     2596
+    ],
+    "time": {
+     "end": "2026-12-11T12:25:00.000+0100",
+     "start": "2026-12-11T11:25:40.000+0100"
+    },
+    "title": "Fremdunfall\nBetrieb ab Kagran"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
     "description": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
     "name": "R2923-0",
     "owner": "WL",
@@ -1611,29 +1732,6 @@
      "start": "2026-12-11T06:49:40.000+0100"
     },
     "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nFalschparker",
-    "name": "R493-142",
-    "owner": "WL",
-    "parentName": "R493-142",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "42"
-    ],
-    "relatedStops": [
-     493
-    ],
-    "time": {
-     "end": "2026-12-11T11:12:00.000+0100",
-     "start": "2026-12-11T10:12:59.000+0100"
-    },
-    "title": "Fahrtbehinderung\nFalschparker"
    },
    {
     "alertCause": "undefined alert cause",
@@ -1898,6 +1996,75 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
+    "description": "Fremdunfall\nBetrieb ab Stadlau, Sozialmedizinisches Zentrum",
+    "name": "R880-125",
+    "owner": "WL",
+    "parentName": "R880-125",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "25"
+    ],
+    "relatedStops": [
+     880
+    ],
+    "time": {
+     "end": "2026-12-11T12:21:00.000+0100",
+     "start": "2026-12-11T11:25:07.000+0100"
+    },
+    "title": "Fremdunfall\nBetrieb ab Stadlau, Sozialmedizinisches Zentrum"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fremdunfall\nBetrieb ab Stadlau, Sozialmedizinisches Zentrum",
+    "name": "R893-125",
+    "owner": "WL",
+    "parentName": "R893-125",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "25"
+    ],
+    "relatedStops": [
+     893
+    ],
+    "time": {
+     "end": "2026-12-11T12:21:00.000+0100",
+     "start": "2026-12-11T11:25:07.000+0100"
+    },
+    "title": "Fremdunfall\nBetrieb ab Stadlau, Sozialmedizinisches Zentrum"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fremdunfall\nBetrieb ab Stadlau, Sozialmedizinisches Zentrum",
+    "name": "R894-125",
+    "owner": "WL",
+    "parentName": "R894-125",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "25"
+    ],
+    "relatedStops": [
+     894
+    ],
+    "time": {
+     "end": "2026-12-11T12:21:00.000+0100",
+     "start": "2026-12-11T11:25:07.000+0100"
+    },
+    "title": "Fremdunfall\nBetrieb ab Stadlau, Sozialmedizinisches Zentrum"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
     "description": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
     "name": "R95-0",
     "owner": "WL",
@@ -1914,6 +2081,29 @@
      "start": "2026-12-11T06:49:40.000+0100"
     },
     "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fremdunfall\nBetrieb ab Kagran",
+    "name": "R966-125",
+    "owner": "WL",
+    "parentName": "R966-125",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "25"
+    ],
+    "relatedStops": [
+     966
+    ],
+    "time": {
+     "end": "2026-12-11T12:25:00.000+0100",
+     "start": "2026-12-11T11:20:37.000+0100"
+    },
+    "title": "Fremdunfall\nBetrieb ab Kagran"
    },
    {
     "alertCause": "undefined alert cause",
