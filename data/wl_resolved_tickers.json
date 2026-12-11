@@ -1,71 +1,33 @@
 {
  "version": 1,
  "description": "Display-board tickers (stoerungkurz) of Wiener-Linien incidents WL marked resolved. src/providers/wl_resolved.py drops them while WL still sends them; key = name|start|title. owners: name|start of each ticker -> the incident its start dates, the ticker's title then and, for a ticker rewritten for a newer incident, that incident's begin (rewritten_starts).",
- "tickers": [],
+ "tickers": [
+  {
+   "key": "R1316-141|2026-12-11T19:10:55.000+0100|Verkehrsunfall\nBetrieb ab Gersthof ",
+   "name": "R1316-141",
+   "title": "Verkehrsunfall\nBetrieb ab Gersthof ",
+   "end": "2026-12-11T20:10:00.000+0100",
+   "incident": "I20261211-0049"
+  }
+ ],
  "owners": {
   "R1315-141|2026-12-11T18:31:21.000+0100": {
-   "incident": "I20261211-0047",
-   "title": "Fahrtbehinderung\nFalschparker"
+   "incident": "I20261211-0049",
+   "title": "Verkehrsunfall\nBetrieb ab Gersthof ",
+   "begin": "2026-12-11T19:06:00+01:00"
   },
-  "R1751-101|2026-12-11T18:01:48.000+0100": {
-   "incident": "I20261211-0044",
-   "title": "Fahrtbehinderung\nVerkehrsunfall"
-  },
-  "R1752-101|2026-12-11T18:01:48.000+0100": {
-   "incident": "I20261211-0044",
-   "title": "Fahrtbehinderung\nVerkehrsunfall"
-  },
-  "R1753-101|2026-12-11T18:09:49.000+0100": {
-   "incident": "I20261211-0044",
-   "title": "Fahrtbehinderung\nVerkehrsunfall"
-  },
-  "R1754-101|2026-12-11T18:09:49.000+0100": {
-   "incident": "I20261211-0044",
-   "title": "Fahrtbehinderung\nVerkehrsunfall"
-  },
-  "R1880-101|2026-12-11T18:01:48.000+0100": {
-   "incident": "I20261211-0044",
-   "title": "Fahrtbehinderung\nVerkehrsunfall"
-  },
-  "R1882-101|2026-12-11T18:01:48.000+0100": {
-   "incident": "I20261211-0044",
-   "title": "Fahrtbehinderung\nVerkehrsunfall"
-  },
-  "R1883-101|2026-12-11T18:01:48.000+0100": {
-   "incident": "I20261211-0044",
-   "title": "Fahrtbehinderung\nVerkehrsunfall"
-  },
-  "R1884-101|2026-12-11T18:01:48.000+0100": {
-   "incident": "I20261211-0044",
-   "title": "Fahrtbehinderung\nVerkehrsunfall"
-  },
-  "R192-140|2026-12-11T18:30:50.000+0100": {
-   "incident": "I20261211-0047",
-   "title": "Fahrtbehinderung\nFalschparker"
+  "R1316-141|2026-12-11T19:10:55.000+0100": {
+   "incident": "I20261211-0049",
+   "title": "Verkehrsunfall\nBetrieb ab Gersthof "
   },
   "R192-141|2026-12-11T18:31:20.000+0100": {
    "incident": "I20261211-0047",
    "title": "Fahrtbehinderung\nFalschparker"
   },
   "R193-141|2026-12-11T18:31:20.000+0100": {
-   "incident": "I20261211-0047",
-   "title": "Fahrtbehinderung\nFalschparker"
-  },
-  "R426-101|2026-12-11T18:01:45.000+0100": {
-   "incident": "I20261211-0044",
-   "title": "Fahrtbehinderung\nVerkehrsunfall"
-  },
-  "R4843-101|2026-12-11T18:09:51.000+0100": {
-   "incident": "I20261211-0044",
-   "title": "Fahrtbehinderung\nVerkehrsunfall"
-  },
-  "R521-140|2026-12-11T18:30:48.000+0100": {
-   "incident": "I20261211-0047",
-   "title": "Fahrtbehinderung\nFalschparker"
-  },
-  "R831-101|2026-12-11T18:01:46.000+0100": {
-   "incident": "I20261211-0044",
-   "title": "Fahrtbehinderung\nVerkehrsunfall"
+   "incident": "I20261211-0049",
+   "title": "Verkehrsunfall\nUmleitung Richtung Herbeckstraße ",
+   "begin": "2026-12-11T19:06:00+01:00"
   }
  }
 }
