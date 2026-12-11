@@ -13,7 +13,7 @@
     "name": "aufzugsservice",
     "refPoiCategoryGroupId": -1,
     "title": "Aufzugsservice",
-    "trafficInfoNameList": "ftazW_42, ftazW_82, ftazW_1031271"
+    "trafficInfoNameList": "ftazW_42, ftazW_82, ftazW_1031271, ftazW_352, ftazW_519, ftazW_1017117, ftazW_476, ftazW_281"
    }
   ],
   "poiCategoryGroups": [
@@ -2438,6 +2438,45 @@
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
     "attributes": {
+     "ausBis": "14.12.2026 00:45",
+     "ausVon": "13.12.2026 20:45",
+     "location": "U1 Mittelbahnsteig - Ausgang Aderklaaer Straße",
+     "rbls": [
+      4183,
+      4188
+     ],
+     "reason": "",
+     "relatedLines": [
+      "U1"
+     ],
+     "station": "Aderklaaer Straße",
+     "status": "geplante Wartung",
+     "towards": "U1 beide Richtungen"
+    },
+    "description": "U1 Mittelbahnsteig - Ausgang Aderklaaer Straße",
+    "elevatorId": "AK 01",
+    "name": "ftazW_1017117",
+    "parentName": "ftazW_1017117",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refPoiCategoryId": -1,
+    "relatedLines": [
+     "U1"
+    ],
+    "relatedStops": [
+     4183,
+     4188
+    ],
+    "time": {
+     "end": "2026-12-14T00:45:00.000+0100",
+     "start": "2026-12-13T20:45:00.000+0100"
+    },
+    "title": "Aderklaaer Straße"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "attributes": {
      "ausBis": "11.12.2026 05:15",
      "ausVon": "11.12.2026 01:15",
      "location": "U2 Bahnsteig Richtung Karlsplatz - Ausgang Kaisermühlendamm",
@@ -2475,6 +2514,75 @@
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
     "attributes": {
+     "ausBis": "14.12.2026 00:45",
+     "ausVon": "13.12.2026 20:45",
+     "location": "U6 Bahnsteig Richtung Floridsdorf - Ausgang Währingerstraße, Volksoper",
+     "rbls": [
+      4625
+     ],
+     "reason": "",
+     "relatedLines": [
+      "U6"
+     ],
+     "station": "Währinger Straße-Volksoper",
+     "status": "geplante Wartung",
+     "towards": "U6 Floridsdorf"
+    },
+    "description": "U6 Bahnsteig Richtung Floridsdorf - Ausgang Währingerstraße, Volksoper",
+    "elevatorId": "WA 01",
+    "name": "ftazW_281",
+    "parentName": "ftazW_281",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refPoiCategoryId": -1,
+    "relatedLines": [
+     "U6"
+    ],
+    "relatedStops": [
+     4625
+    ],
+    "time": {
+     "end": "2026-12-14T00:45:00.000+0100",
+     "start": "2026-12-13T20:45:00.000+0100"
+    },
+    "title": "Währinger Straße-Volksoper"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "attributes": {
+     "ausBis": "14.12.2026 00:45",
+     "ausVon": "13.12.2026 20:45",
+     "location": "Zwischengeschoss - Ausgang Neubaugasse",
+     "rbls": [],
+     "reason": "",
+     "relatedLines": [
+      "U3"
+     ],
+     "station": "Neubaugasse",
+     "status": "geplante Wartung",
+     "towards": ""
+    },
+    "description": "Zwischengeschoss - Ausgang Neubaugasse",
+    "elevatorId": "MA 01",
+    "name": "ftazW_352",
+    "parentName": "ftazW_352",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refPoiCategoryId": -1,
+    "relatedLines": [
+     "U3"
+    ],
+    "time": {
+     "end": "2026-12-14T00:45:00.000+0100",
+     "start": "2026-12-13T20:45:00.000+0100"
+    },
+    "title": "Neubaugasse"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "attributes": {
      "ausBis": "11.12.2026 05:15",
      "ausVon": "11.12.2026 01:15",
      "location": "U1 Bahnsteig Richtung Oberlaa - Ausgang Schüttaustraße",
@@ -2507,6 +2615,75 @@
      "start": "2026-12-11T01:15:00.000+0100"
     },
     "title": "Kaisermühlen-VIC"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "attributes": {
+     "ausBis": "14.12.2026 00:45",
+     "ausVon": "13.12.2026 20:45",
+     "location": "U6 Bahnsteig Richtung Floridsdorf - Ausgang Am Schöpfwerk",
+     "rbls": [
+      4639
+     ],
+     "reason": "",
+     "relatedLines": [
+      "U6"
+     ],
+     "station": "Am Schöpfwerk",
+     "status": "geplante Wartung",
+     "towards": "U6 Floridsdorf"
+    },
+    "description": "U6 Bahnsteig Richtung Floridsdorf - Ausgang Am Schöpfwerk",
+    "elevatorId": "PW 01",
+    "name": "ftazW_476",
+    "parentName": "ftazW_476",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refPoiCategoryId": -1,
+    "relatedLines": [
+     "U6"
+    ],
+    "relatedStops": [
+     4639
+    ],
+    "time": {
+     "end": "2026-12-14T00:45:00.000+0100",
+     "start": "2026-12-13T20:45:00.000+0100"
+    },
+    "title": "Am Schöpfwerk"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "attributes": {
+     "ausBis": "14.12.2026 00:45",
+     "ausVon": "13.12.2026 20:45",
+     "location": "ÖBB Bahnsteig Richtung Floridsdorf - Ausgang Engerthstraße",
+     "rbls": [],
+     "reason": "",
+     "relatedLines": [
+      "U6"
+     ],
+     "station": "Handelskai",
+     "status": "geplante Wartung",
+     "towards": ""
+    },
+    "description": "ÖBB Bahnsteig Richtung Floridsdorf - Ausgang Engerthstraße",
+    "elevatorId": "HK 06",
+    "name": "ftazW_519",
+    "parentName": "ftazW_519",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refPoiCategoryId": -1,
+    "relatedLines": [
+     "U6"
+    ],
+    "time": {
+     "end": "2026-12-14T00:45:00.000+0100",
+     "start": "2026-12-13T20:45:00.000+0100"
+    },
+    "title": "Handelskai"
    },
    {
     "alertCause": "undefined alert cause",
