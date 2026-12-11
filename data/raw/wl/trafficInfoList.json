@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261211-0022, I20261211-0023, I20260909-0007, I20261211-0019-F01, I20261211-0019-F03, I20261211-0019-F02, I20261211-0014, I20261211-0020-F01, I20261211-0020-F02, I20261211-0021-F01, I20261211-0024, I20261211-0025-F01, I20261211-0025, I20260925-0011"
+    "trafficInfoNameList": "I20261211-0022, I20261211-0026, I20261211-0027-F01, I20260909-0007, I20261211-0019-F01, I20261211-0019-F03, I20261211-0019-F02, I20261211-0014, I20261211-0020-F02, I20261211-0021-F01, I20261211-0024, I20261211-0025-F01, I20261211-0028, I20260925-0011"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R293-474, R2378-626, R2343-125, R2343-626, R2359-125, R2370-125, R2371-125, R2372-125, R2373-125, R2373-127, R2373-126, R2379-626, R2380-626, R2345-127, R2558-125, R3886-480, R1974-466, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R2379-626, R2380-626, R293-474, R2345-127, R2378-626, R2343-125, R2343-626, R2359-125, R2370-125, R2371-125, R2372-125, R2373-125, R2373-127, R2373-126, R2558-125, R3886-480, R1974-466, R366-105, R362-105, R361-105, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -327,52 +327,6 @@
     "alertCauseId": 255,
     "attributes": {
      "relatedLineTypes": {
-      "2": "ptTram"
-     }
-    },
-    "description": "Linie 2: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 2: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 2: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 2: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "2: Beschädigte Fahrbahn"
-      }
-     }
-    ],
-    "location": "Güpferlingstraße",
-    "name": "I20261211-0020-F01",
-    "owner": "WL",
-    "parentName": "I20261211-0020",
-    "priority": "1",
-    "reasonId": 292,
-    "reasonName": "Beschädigte Fahrbahn",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "2"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 102,
-      "lineName": "2",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-11T12:38:00.000+0100",
-     "lastUpdate": "2026-12-11T12:38:00.000+0100",
-     "resume": "2026-12-11T12:38:00.000+0100",
-     "start": "2026-12-11T12:14:00.000+0100"
-    },
-    "title": "2: Beschädigte Fahrbahn"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "attributes": {
-     "relatedLineTypes": {
       "10": "ptTram"
      }
     },
@@ -505,52 +459,6 @@
     "title": "13A: Rettungseinsatz"
    },
    {
-    "alertCause": "heavy traffic",
-    "alertCauseId": 60,
-    "attributes": {
-     "relatedLineTypes": {
-      "4A": "ptBusCity"
-     }
-    },
-    "description": "Linie 4A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsüberlastung.",
-    "descriptionHTML": "<p>Linie 4A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Verkehrsüberlastung.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 4A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Verkehrsüberlastung.</p>",
-       "descriptionPlain": "Linie 4A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsüberlastung.",
-       "title": "4A: Verkehrsüberlastung"
-      }
-     }
-    ],
-    "name": "I20261211-0023",
-    "owner": "WL",
-    "parentName": "I20261211-0023",
-    "priority": "1",
-    "reasonId": 46,
-    "reasonName": "Verkehrsüberlastung",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "4A"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 404,
-      "lineName": "4A",
-      "vehicleType": "ptBusCity"
-     }
-    ],
-    "status": "resolved",
-    "time": {
-     "created": "2026-12-11T13:14:00.000+0100",
-     "end": "2026-12-11T13:58:00.000+0100",
-     "lastUpdate": "2026-12-11T13:58:00.000+0100",
-     "resume": "2026-12-11T13:14:00.000+0100",
-     "start": "2026-12-11T13:14:00.000+0100"
-    },
-    "title": "4A: Verkehrsüberlastung"
-   },
-   {
     "alertCause": "flooding",
     "alertCauseId": 93,
     "attributes": {
@@ -603,55 +511,6 @@
       "U2": "ptMetro"
      }
     },
-    "description": "Linie U2: Fahrtbehinderung in Richtung Seestadt U. Voraussichtliche Dauer: 14:10 Uhr. Grund: Betriebsstörung im Haltestellenbereich Karlsplatz.",
-    "descriptionHTML": "<p><strong>Linie U2:</strong><br>Fahrtbehinderung in Richtung Seestadt U.<br></p><p>Voraussichtliche Dauer: 14:10 Uhr.</p><p>Grund: Betriebsstörung im Haltestellenbereich Karlsplatz.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p><strong>Linie U2:</strong><br>Fahrtbehinderung in Richtung Seestadt U.<br></p><p>Voraussichtliche Dauer: 14:10 Uhr.</p><p>Grund: Betriebsstörung im Haltestellenbereich Karlsplatz.</p>",
-       "descriptionPlain": "Linie U2: Fahrtbehinderung in Richtung Seestadt U. Voraussichtliche Dauer: 14:10 Uhr. Grund: Betriebsstörung im Haltestellenbereich Karlsplatz.",
-       "title": "U2: Betriebsstörung"
-      }
-     }
-    ],
-    "name": "I20261211-0025",
-    "owner": "WL",
-    "parentName": "I20261211-0025",
-    "priority": "1",
-    "reasonId": 14,
-    "reasonName": "Betriebsstörung",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "U2"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 302,
-      "lineName": "U2",
-      "vehicleType": "ptMetro"
-     }
-    ],
-    "relatedStops": [
-     4213
-    ],
-    "status": "resolved",
-    "time": {
-     "created": "2026-12-11T13:59:00.000+0100",
-     "end": "2026-12-11T13:59:00.000+0100",
-     "lastUpdate": "2026-12-11T13:59:00.000+0100",
-     "resume": "2026-12-11T13:59:00.000+0100",
-     "start": "2026-12-11T13:58:00.000+0100"
-    },
-    "title": "U2: Betriebsstörung"
-   },
-   {
-    "alertCause": "miscellaneous",
-    "alertCauseId": 137,
-    "attributes": {
-     "relatedLineTypes": {
-      "U2": "ptMetro"
-     }
-    },
     "description": "Linie U2: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
     "descriptionHTML": "<p>Linie U2: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
     "languages": [
@@ -691,6 +550,144 @@
      "start": "2026-12-11T13:58:00.000+0100"
     },
     "title": "U2: Betriebsstörung"
+   },
+   {
+    "alertCause": "heavy traffic",
+    "alertCauseId": 60,
+    "attributes": {
+     "relatedLineTypes": {
+      "6": "ptTram"
+     }
+    },
+    "description": "Linie 6: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsüberlastung.",
+    "descriptionHTML": "<p><strong>Linie 6:</strong><br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Verkehrsüberlastung.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p><strong>Linie 6:</strong><br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Verkehrsüberlastung.</p>",
+       "descriptionPlain": "Linie 6: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsüberlastung.",
+       "title": "6: Verkehrsüberlastung"
+      }
+     }
+    ],
+    "name": "I20261211-0026",
+    "owner": "WL",
+    "parentName": "I20261211-0026",
+    "priority": "1",
+    "reasonId": 46,
+    "reasonName": "Verkehrsüberlastung",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "6"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 106,
+      "lineName": "6",
+      "vehicleType": "ptTram"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-11T14:06:00.000+0100",
+     "lastUpdate": "2026-12-11T14:06:00.000+0100",
+     "resume": "2026-12-11T14:06:00.000+0100",
+     "start": "2026-12-11T14:06:00.000+0100"
+    },
+    "title": "6: Verkehrsüberlastung"
+   },
+   {
+    "alertCause": "miscellaneous",
+    "alertCauseId": 137,
+    "attributes": {
+     "relatedLineTypes": {
+      "U3": "ptMetro"
+     }
+    },
+    "description": "Linie U3: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie U3: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie U3: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie U3: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "U3: Betriebsstörung"
+      }
+     }
+    ],
+    "name": "I20261211-0027-F01",
+    "owner": "WL",
+    "parentName": "I20261211-0027",
+    "priority": "1",
+    "reasonId": 14,
+    "reasonName": "Betriebsstörung",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "U3"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 303,
+      "lineName": "U3",
+      "vehicleType": "ptMetro"
+     }
+    ],
+    "relatedStops": [
+     4910
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-11T14:19:00.000+0100",
+     "lastUpdate": "2026-12-11T14:19:00.000+0100",
+     "resume": "2026-12-11T14:19:00.000+0100",
+     "start": "2026-12-11T14:16:00.000+0100"
+    },
+    "title": "U3: Betriebsstörung"
+   },
+   {
+    "alertCause": "emergency medical services",
+    "alertCauseId": 14,
+    "attributes": {
+     "relatedLineTypes": {
+      "5": "ptTram"
+     }
+    },
+    "description": "Linie 5: Betrieb nur zwischen Praterstern S U und Blindengasse. Weiterfahrt bis Josefstädter Straße U. Ersatz: Linie U6. Voraussichtliche Dauer: 15:00 Uhr. Grund: Rettungseinsatz im Bereich Kaiserstraße.",
+    "descriptionHTML": "<p>Linie 5: <br>Betrieb nur zwischen Praterstern S U und Blindengasse.<br>Weiterfahrt bis Josefstädter Straße U.</p><p>Ersatz: Linie U6.</p><p>Voraussichtliche Dauer: 15:00 Uhr.</p><p>Grund: Rettungseinsatz im Bereich Kaiserstraße.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 5: <br>Betrieb nur zwischen Praterstern S U und Blindengasse.<br>Weiterfahrt bis Josefstädter Straße U.</p><p>Ersatz: Linie U6.</p><p>Voraussichtliche Dauer: 15:00 Uhr.</p><p>Grund: Rettungseinsatz im Bereich Kaiserstraße.</p>",
+       "descriptionPlain": "Linie 5: Betrieb nur zwischen Praterstern S U und Blindengasse. Weiterfahrt bis Josefstädter Straße U. Ersatz: Linie U6. Voraussichtliche Dauer: 15:00 Uhr. Grund: Rettungseinsatz im Bereich Kaiserstraße.",
+       "title": "5: Rettungseinsatz"
+      }
+     }
+    ],
+    "location": "Kaiserstraße",
+    "name": "I20261211-0028",
+    "owner": "WL",
+    "parentName": "I20261211-0028",
+    "priority": "1",
+    "reasonId": 9,
+    "reasonName": "Rettungseinsatz",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "5"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 105,
+      "lineName": "5",
+      "vehicleType": "ptTram"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-11T14:24:00.000+0100",
+     "lastUpdate": "2026-12-11T14:29:00.000+0100",
+     "start": "2026-12-11T14:23:00.000+0100"
+    },
+    "title": "5: Rettungseinsatz"
    },
    {
     "alertCause": "undefined alert cause",
@@ -1059,6 +1056,75 @@
      "start": "2026-12-11T00:00:11.000+0100"
     },
     "title": "Bauarbeiten\nEinstieg Leberstraße vor S-Bahn-Gebäude"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
+    "name": "R361-105",
+    "owner": "WL",
+    "parentName": "R361-105",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "5"
+    ],
+    "relatedStops": [
+     361
+    ],
+    "time": {
+     "end": "2026-12-11T15:25:00.000+0100",
+     "start": "2026-12-11T14:26:25.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
+    "name": "R362-105",
+    "owner": "WL",
+    "parentName": "R362-105",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "5"
+    ],
+    "relatedStops": [
+     362
+    ],
+    "time": {
+     "end": "2026-12-11T15:25:00.000+0100",
+     "start": "2026-12-11T14:26:25.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
+    "name": "R366-105",
+    "owner": "WL",
+    "parentName": "R366-105",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "5"
+    ],
+    "relatedStops": [
+     366
+    ],
+    "time": {
+     "end": "2026-12-11T15:25:00.000+0100",
+     "start": "2026-12-11T14:26:25.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
    },
    {
     "alertCause": "undefined alert cause",
