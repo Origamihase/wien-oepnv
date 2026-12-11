@@ -482,22 +482,6 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
-    "title": "18/62/O: Rettungseinsatz",
-    "description": "Die Linie 18 fährt derzeit nicht zwischen Matzleinsdorfer Platz und Südtiroler Platz.Die Linie 62 fährt derzeit nur zwischen Lainz und Matzleinsdorfer Platz und weiter bis Stefan-Fadinger-Platz.Die Linie O wird derzeit in Richtung Bruno-Marek-Allee zwischen Quellenplatz und Quartier Belvedere über Reumannplatz und Hauptbahnhof Ost umgeleitet.Dauer voraussichtlich bis 22:30 Uhr.Grund dafür ist ein Rettungseinsatz im Haltestellenbereich Quartier Belvedere S.",
-    "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "2c0c6d97357323915b648d5ad009fb779cca623b6a0f5a5572bfe1210afe8528",
-    "pubDate": "2026-12-11T21:51:00+01:00",
-    "starts_at": "2026-12-11T21:51:00+01:00",
-    "ends_at": null,
-    "_identity": "wl|störung|L=18,62,O|D=2026-12-11|TK=rettungseinsatz",
-    "_wl_ids": [
-      "I20261211-0054"
-    ],
-    "_incident_start": "2026-12-11T21:51:00+01:00"
-  },
-  {
-    "source": "Wiener Linien",
-    "category": "Störung",
     "title": "18: Haltestelle Stadionbrücke im Rahmen des Straßenbahn-Neubaus der Linie 18 aufgelassen. Bitte auf nahegelegene Haltestellen ausweichen.",
     "description": "Haltestelle Stadionbrücke im Rahmen des Straßenbahn-Neubaus der Linie 18 aufgelassen. Bitte auf nahegelegene Haltestellen ausweichen.",
     "link": "https://www.wienerlinien.at/betriebsinfo",
@@ -510,8 +494,24 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
+    "title": "18: Rettungseinsatz",
+    "description": "Linie 18: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "421ba2969cd14cb5112a5a584151b7d4a85739e61c9ae54c85cf5d23129ea723",
+    "pubDate": "2026-12-11T21:51:00+01:00",
+    "starts_at": "2026-12-11T21:51:00+01:00",
+    "ends_at": null,
+    "_identity": "wl|störung|L=18|D=2026-12-11|TK=rettungseinsatz",
+    "_wl_ids": [
+      "I20261211-0054"
+    ],
+    "_incident_start": "2026-12-11T21:51:00+01:00"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
     "title": "20A: Wasserrohrbruch",
-    "description": "Die Linie 20A wird in Richtung Kaisermühlen-VIC U zwischen Josef-Melichar-Gasse und Donaupark Nord über Friedstraße und Arbeiterstrandbadstraße umgeleitet. Voraussichtliche Dauer: 22:00 Uhr. Grund: Wasserrohrbruch im Bereich Kugelfanggasse.",
+    "description": "Die Linie 20A wird in Richtung Kaisermühlen-VIC U zwischen Josef-Melichar-Gasse und Donaupark Nord über Friedstraße und Arbeiterstrandbadstraße umgeleitet. Voraussichtliche Dauer: Bis Betriebsschluss. Grund: Wasserrohrbruch im Bereich Kugelfanggasse.",
     "link": "https://www.wienerlinien.at/betriebsinfo",
     "guid": "898b9bc566dfca4465bfc7098cbf5a34e82b67745cda6eecc2233b0f2a7f8b9a",
     "pubDate": "2026-12-11T13:26:00+01:00",
@@ -666,30 +666,30 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
-    "title": "4A: Verkehrsunfall",
-    "description": "Linie 4A: Betrieb nur zwischen Wittelsbachstraße und Akademietheater. Voraussichtliche Dauer: 22:00 Uhr. Grund: Verkehrsunfall im Haltestellenbereich Karlsplatz U.",
+    "title": "62: Rettungseinsatz Betrieb ab Matzleinsdorfer Platz",
+    "description": "Linie 62: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
     "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "ecbabcffef794611c039d78b430e9da20219157c755e23f92957b816f8c805bd",
-    "pubDate": "2026-12-11T20:52:00+01:00",
-    "starts_at": "2026-12-11T20:52:00+01:00",
+    "guid": "73e6763bf77433e60999e908b2301cf330fc6c42a4bd56f8c86bbd49ca14a12d",
+    "pubDate": "2026-12-11T21:51:00+01:00",
+    "starts_at": "2026-12-11T21:59:39+01:00",
     "ends_at": null,
-    "_identity": "wl|störung|L=4A|D=2026-12-11|TK=4a verkehrsunfall",
+    "_identity": "wl|störung|L=62|D=2026-12-11|TK=rettungseinsatz",
     "_wl_ids": [
-      "I20261211-0053"
+      "I20261211-0054"
     ],
-    "_incident_start": "2026-12-11T20:52:00+01:00"
+    "_incident_start": "2026-12-11T21:51:00+01:00"
   },
   {
     "source": "Wiener Linien",
     "category": "Störung",
-    "title": "4A: Verkehrsunfall Betrieb ab Akademietheater",
-    "description": "Verkehrsunfall\nBetrieb ab Akademietheater",
+    "title": "62: Rettungseinsatz Umleitung Stefan-Fadinger-Platz",
+    "description": "Rettungseinsatz Umleitung Stefan-Fadinger-Platz",
     "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "c00a71ff2cd4843f6c38421623f1f9b9353779fea7d041dfdfbc147a00fd37c2",
-    "pubDate": "2026-12-11T21:03:34+01:00",
-    "starts_at": "2026-12-11T21:03:34+01:00",
-    "ends_at": "2026-12-11T22:02:00+01:00",
-    "_identity": "wl|störung|L=4A|D=2026-12-11|TK=verkehrsunfall betrieb ab akademietheater"
+    "guid": "00cb9a93f3efbbb11ad27a53c37e79b8b2fabb4c928365cf894b43aacbbce778",
+    "pubDate": "2026-12-11T21:58:39+01:00",
+    "starts_at": "2026-12-11T21:58:39+01:00",
+    "ends_at": "2026-12-11T22:57:00+01:00",
+    "_identity": "wl|störung|L=62|D=2026-12-11|TK=rettungseinsatz umleitung"
   },
   {
     "source": "Wiener Linien",
@@ -730,6 +730,22 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
+    "title": "O: Rettungseinsatz",
+    "description": "Linie O: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "011d5e8498133bc00e1bdf3e9fc71ce953ee78ab3f1b6b1f28b0860bcee4fb84",
+    "pubDate": "2026-12-11T21:51:00+01:00",
+    "starts_at": "2026-12-11T21:51:00+01:00",
+    "ends_at": null,
+    "_identity": "wl|störung|L=O|D=2026-12-11|TK=rettungseinsatz",
+    "_wl_ids": [
+      "I20261211-0054"
+    ],
+    "_incident_start": "2026-12-11T21:51:00+01:00"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
     "title": "Haltestelle Parlament zur Beschleunigung der Straßenbahnlinien dauerhaft aufgelassen. Bitte auf nahegelegene Haltestellen ausweichen.",
     "description": "Haltestelle Parlament zur Beschleunigung der Straßenbahnlinien dauerhaft aufgelassen. Bitte auf nahegelegene Haltestellen ausweichen.",
     "link": "https://www.wienerlinien.at/betriebsinfo",
@@ -750,17 +766,5 @@
     "starts_at": "2026-09-14T04:00:00+02:00",
     "ends_at": "2026-12-31T23:59:00+01:00",
     "_identity": "wl|störung|L=|D=2026-09-14|TK=sperre"
-  },
-  {
-    "source": "Wiener Linien",
-    "category": "Störung",
-    "title": "Kein Halt bis 22:30 Uhr No Stop until 10:30 PM",
-    "description": "Kein Halt\nbis 22:30 Uhr\nNo Stop\nuntil 10:30 PM",
-    "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "8baaf25da1720026bf66f8e81e3c681b629e5a2ff3761d499d75fcf5a7150774",
-    "pubDate": "2026-12-11T14:49:56+01:00",
-    "starts_at": "2026-12-11T14:49:56+01:00",
-    "ends_at": "2026-12-11T22:30:00+01:00",
-    "_identity": "wl|störung|L=|D=2026-12-11|TK=kein halt bis 22 30 uhr no stop until 10 30 pm"
   }
 ]

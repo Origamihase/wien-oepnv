@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20260909-0007, I20261211-0053, I20261211-0054, I20261211-0024, I20260925-0011"
+    "trafficInfoNameList": "I20261211-0054-F01, I20261211-0054-F02, I20261211-0054-F03, I20261211-0024, I20260909-0007, I20261211-0053-F01, I20260925-0011"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R2373-127, R2372-125, R2373-125, R2373-126, R2380-626, R2345-127, R2370-125, R2371-125, R2379-626, R293-474, R2378-626, R2343-125, R2343-626, R2359-125, R2558-125, R3886-480, R1974-466, R17-0, R47-0, R1490-404, R833-162, R832-162, R831-162, R303-162, R400-162, R848-162, R847-162, R849-162, R339-162, R851-162, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R2343-626, R2370-125, R2371-125, R2378-626, R2343-125, R2359-125, R2372-125, R2373-125, R2373-126, R2380-626, R2345-127, R2379-626, R293-474, R2373-127, R2558-125, R3886-480, R1974-466, R831-162, R832-162, R833-162, R303-162, R400-162, R849-162, R848-162, R847-162, R339-162, R851-162, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -141,13 +141,13 @@
       "20A": "ptBusCity"
      }
     },
-    "description": "Die Linie 20A wird in Richtung Kaisermühlen-VIC U zwischen Josef-Melichar-Gasse und Donaupark Nord über Friedstraße und Arbeiterstrandbadstraße umgeleitet. Voraussichtliche Dauer: 22:00 Uhr. Grund: Wasserrohrbruch im Bereich Kugelfanggasse.",
-    "descriptionHTML": "<p>Die Linie 20A wird in Richtung Kaisermühlen-VIC U zwischen Josef-Melichar-Gasse und Donaupark Nord über Friedstraße und Arbeiterstrandbadstraße umgeleitet.</p><p>Voraussichtliche Dauer: 22:00 Uhr.</p><p>Grund: Wasserrohrbruch im Bereich Kugelfanggasse.</p>",
+    "description": "Die Linie 20A wird in Richtung Kaisermühlen-VIC U zwischen Josef-Melichar-Gasse und Donaupark Nord über Friedstraße und Arbeiterstrandbadstraße umgeleitet. Voraussichtliche Dauer: Bis Betriebsschluss. Grund: Wasserrohrbruch im Bereich Kugelfanggasse.",
+    "descriptionHTML": "<p>Die Linie 20A wird in Richtung Kaisermühlen-VIC U zwischen Josef-Melichar-Gasse und Donaupark Nord über Friedstraße und Arbeiterstrandbadstraße umgeleitet.</p><p>Voraussichtliche Dauer: Bis Betriebsschluss.</p><p>Grund: Wasserrohrbruch im Bereich Kugelfanggasse.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p>Die Linie 20A wird in Richtung Kaisermühlen-VIC U zwischen Josef-Melichar-Gasse und Donaupark Nord über Friedstraße und Arbeiterstrandbadstraße umgeleitet.</p><p>Voraussichtliche Dauer: 22:00 Uhr.</p><p>Grund: Wasserrohrbruch im Bereich Kugelfanggasse.</p>",
-       "descriptionPlain": "Die Linie 20A wird in Richtung Kaisermühlen-VIC U zwischen Josef-Melichar-Gasse und Donaupark Nord über Friedstraße und Arbeiterstrandbadstraße umgeleitet. Voraussichtliche Dauer: 22:00 Uhr. Grund: Wasserrohrbruch im Bereich Kugelfanggasse.",
+       "descriptionHtml": "<p>Die Linie 20A wird in Richtung Kaisermühlen-VIC U zwischen Josef-Melichar-Gasse und Donaupark Nord über Friedstraße und Arbeiterstrandbadstraße umgeleitet.</p><p>Voraussichtliche Dauer: Bis Betriebsschluss.</p><p>Grund: Wasserrohrbruch im Bereich Kugelfanggasse.</p>",
+       "descriptionPlain": "Die Linie 20A wird in Richtung Kaisermühlen-VIC U zwischen Josef-Melichar-Gasse und Donaupark Nord über Friedstraße und Arbeiterstrandbadstraße umgeleitet. Voraussichtliche Dauer: Bis Betriebsschluss. Grund: Wasserrohrbruch im Bereich Kugelfanggasse.",
        "title": "20A: Wasserrohrbruch"
       }
      }
@@ -173,7 +173,7 @@
     "status": "active",
     "time": {
      "created": "2026-12-11T13:32:00.000+0100",
-     "lastUpdate": "2026-12-11T16:18:00.000+0100",
+     "lastUpdate": "2026-12-11T22:29:00.000+0100",
      "start": "2026-12-11T13:26:00.000+0100"
     },
     "title": "20A: Wasserrohrbruch"
@@ -186,19 +186,19 @@
       "4A": "ptBusCity"
      }
     },
-    "description": "Linie 4A: Betrieb nur zwischen Wittelsbachstraße und Akademietheater. Voraussichtliche Dauer: 22:00 Uhr. Grund: Verkehrsunfall im Haltestellenbereich Karlsplatz U.",
-    "descriptionHTML": "<p>Linie 4A:<br>Betrieb nur zwischen Wittelsbachstraße und Akademietheater.</p><p>Voraussichtliche Dauer: 22:00 Uhr.</p><p>Grund: Verkehrsunfall im Haltestellenbereich Karlsplatz U.</p>",
+    "description": "Linie 4A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 4A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p>Linie 4A:<br>Betrieb nur zwischen Wittelsbachstraße und Akademietheater.</p><p>Voraussichtliche Dauer: 22:00 Uhr.</p><p>Grund: Verkehrsunfall im Haltestellenbereich Karlsplatz U.</p>",
-       "descriptionPlain": "Linie 4A: Betrieb nur zwischen Wittelsbachstraße und Akademietheater. Voraussichtliche Dauer: 22:00 Uhr. Grund: Verkehrsunfall im Haltestellenbereich Karlsplatz U.",
+       "descriptionHtml": "<p>Linie 4A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 4A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
        "title": "4A: Verkehrsunfall"
       }
      }
     ],
     "location": "Karlsplatz",
-    "name": "I20261211-0053",
+    "name": "I20261211-0053-F01",
     "owner": "WL",
     "parentName": "I20261211-0053",
     "priority": "1",
@@ -218,10 +218,12 @@
     "relatedStops": [
      1490
     ],
-    "status": "active",
+    "status": "resolved",
     "time": {
-     "created": "2026-12-11T20:53:00.000+0100",
-     "lastUpdate": "2026-12-11T21:37:00.000+0100",
+     "created": "2026-12-11T22:09:00.000+0100",
+     "end": "2026-12-11T22:28:00.000+0100",
+     "lastUpdate": "2026-12-11T22:28:00.000+0100",
+     "resume": "2026-12-11T22:28:00.000+0100",
      "start": "2026-12-11T20:52:00.000+0100"
     },
     "title": "4A: Verkehrsunfall"
@@ -231,23 +233,21 @@
     "alertCauseId": 14,
     "attributes": {
      "relatedLineTypes": {
-      "18": "ptTram",
-      "62": "ptTram",
       "O": "ptTram"
      }
     },
-    "description": "Die Linie 18 fährt derzeit nicht zwischen Matzleinsdorfer Platz und Südtiroler Platz.Die Linie 62 fährt derzeit nur zwischen Lainz und Matzleinsdorfer Platz und weiter bis Stefan-Fadinger-Platz.Die Linie O wird derzeit in Richtung Bruno-Marek-Allee zwischen Quellenplatz und Quartier Belvedere über Reumannplatz und Hauptbahnhof Ost umgeleitet.Dauer voraussichtlich bis 22:30 Uhr.Grund dafür ist ein Rettungseinsatz im Haltestellenbereich Quartier Belvedere S.",
-    "descriptionHTML": "<p><span style=\"color: rgba(0, 0, 0, 0.87);\">Die Linie 18 fährt derzeit nicht zwischen Matzleinsdorfer Platz und Südtiroler Platz.<br>Die Linie 62 fährt derzeit nur zwischen Lainz und Matzleinsdorfer Platz und weiter bis Stefan-Fadinger-Platz.<br>Die Linie O wird derzeit in Richtung Bruno-Marek-Allee zwischen Quellenplatz und Quartier Belvedere über Reumannplatz und Hauptbahnhof Ost umgeleitet.<br><br>Dauer voraussichtlich bis 22:30 Uhr.<br><br>Grund dafür ist ein Rettungseinsatz im Haltestellenbereich Quartier Belvedere S.</span></p>",
+    "description": "Linie O: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie O: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p><span style=\"color: rgba(0, 0, 0, 0.87);\">Die Linie 18 fährt derzeit nicht zwischen Matzleinsdorfer Platz und Südtiroler Platz.<br>Die Linie 62 fährt derzeit nur zwischen Lainz und Matzleinsdorfer Platz und weiter bis Stefan-Fadinger-Platz.<br>Die Linie O wird derzeit in Richtung Bruno-Marek-Allee zwischen Quellenplatz und Quartier Belvedere über Reumannplatz und Hauptbahnhof Ost umgeleitet.<br><br>Dauer voraussichtlich bis 22:30 Uhr.<br><br>Grund dafür ist ein Rettungseinsatz im Haltestellenbereich Quartier Belvedere S.</span></p>",
-       "descriptionPlain": "Die Linie 18 fährt derzeit nicht zwischen Matzleinsdorfer Platz und Südtiroler Platz.Die Linie 62 fährt derzeit nur zwischen Lainz und Matzleinsdorfer Platz und weiter bis Stefan-Fadinger-Platz.Die Linie O wird derzeit in Richtung Bruno-Marek-Allee zwischen Quellenplatz und Quartier Belvedere über Reumannplatz und Hauptbahnhof Ost umgeleitet.Dauer voraussichtlich bis 22:30 Uhr.Grund dafür ist ein Rettungseinsatz im Haltestellenbereich Quartier Belvedere S.",
-       "title": "O, 18, 62: Rettungseinsatz"
+       "descriptionHtml": "<p>Linie O: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie O: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "O: Rettungseinsatz"
       }
      }
     ],
-    "name": "I20261211-0054",
+    "name": "I20261211-0054-F01",
     "owner": "WL",
     "parentName": "I20261211-0054",
     "priority": "1",
@@ -255,21 +255,9 @@
     "reasonName": "Rettungseinsatz",
     "refTrafficInfoCategoryId": 2,
     "relatedLines": [
-     "18",
-     "62",
      "O"
     ],
     "relatedLinesDetails": [
-     {
-      "lineId": 118,
-      "lineName": "18",
-      "vehicleType": "ptTram"
-     },
-     {
-      "lineId": 162,
-      "lineName": "62",
-      "vehicleType": "ptTram"
-     },
      {
       "lineId": 170,
       "lineName": "O",
@@ -281,54 +269,108 @@
     ],
     "status": "active",
     "time": {
-     "created": "2026-12-11T21:55:00.000+0100",
-     "lastUpdate": "2026-12-11T21:55:00.000+0100",
+     "created": "2026-12-11T22:01:00.000+0100",
+     "lastUpdate": "2026-12-11T22:01:00.000+0100",
+     "resume": "2026-12-11T22:01:00.000+0100",
      "start": "2026-12-11T21:51:00.000+0100"
     },
-    "title": "O, 18, 62: Rettungseinsatz"
+    "title": "O: Rettungseinsatz"
    },
    {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Verkehrsunfall\nBetrieb ab Akademietheater ",
-    "name": "R1490-404",
+    "alertCause": "emergency medical services",
+    "alertCauseId": 14,
+    "attributes": {
+     "relatedLineTypes": {
+      "18": "ptTram"
+     }
+    },
+    "description": "Linie 18: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 18: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 18: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 18: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "18: Rettungseinsatz"
+      }
+     }
+    ],
+    "name": "I20261211-0054-F02",
     "owner": "WL",
-    "parentName": "R1490-404",
+    "parentName": "I20261211-0054",
     "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
+    "reasonId": 9,
+    "reasonName": "Rettungseinsatz",
+    "refTrafficInfoCategoryId": 2,
     "relatedLines": [
-     "4A"
+     "18"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 118,
+      "lineName": "18",
+      "vehicleType": "ptTram"
+     }
     ],
     "relatedStops": [
-     1490
+     303
     ],
+    "status": "active",
     "time": {
-     "end": "2026-12-11T22:02:00.000+0100",
-     "start": "2026-12-11T21:03:34.000+0100"
+     "created": "2026-12-11T22:01:00.000+0100",
+     "lastUpdate": "2026-12-11T22:01:00.000+0100",
+     "resume": "2026-12-11T22:01:00.000+0100",
+     "start": "2026-12-11T21:51:00.000+0100"
     },
-    "title": "Verkehrsunfall\nBetrieb ab Akademietheater "
+    "title": "18: Rettungseinsatz"
    },
    {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Kein Halt\nbis 22:30 Uhr\nNo Stop\nuntil 10:30 PM",
-    "name": "R17-0",
-    "owner": "WL",
-    "parentName": "R17-0",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedStops": [
-     17
-    ],
-    "time": {
-     "end": "2026-12-11T22:30:00.000+0100",
-     "start": "2026-12-11T14:49:56.000+0100"
+    "alertCause": "emergency medical services",
+    "alertCauseId": 14,
+    "attributes": {
+     "relatedLineTypes": {
+      "62": "ptTram"
+     }
     },
-    "title": "Kein Halt\nbis 22:30 Uhr\nNo Stop\nuntil 10:30 PM"
+    "description": "Linie 62: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 62: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 62: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 62: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "62: Rettungseinsatz"
+      }
+     }
+    ],
+    "name": "I20261211-0054-F03",
+    "owner": "WL",
+    "parentName": "I20261211-0054",
+    "priority": "1",
+    "reasonId": 9,
+    "reasonName": "Rettungseinsatz",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "62"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 162,
+      "lineName": "62",
+      "vehicleType": "ptTram"
+     }
+    ],
+    "relatedStops": [
+     303
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-11T22:01:00.000+0100",
+     "lastUpdate": "2026-12-11T22:01:00.000+0100",
+     "resume": "2026-12-11T22:01:00.000+0100",
+     "start": "2026-12-11T21:51:00.000+0100"
+    },
+    "title": "62: Rettungseinsatz"
    },
    {
     "alertCause": "undefined alert cause",
@@ -789,26 +831,6 @@
      "start": "2026-12-11T21:58:39.000+0100"
     },
     "title": "Rettungseinsatz \nUmleitung Stefan-Fadinger-Platz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Kein Halt\nbis 22:30 Uhr\nNo Stop\nuntil 10:30 PM",
-    "name": "R47-0",
-    "owner": "WL",
-    "parentName": "R47-0",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedStops": [
-     47
-    ],
-    "time": {
-     "end": "2026-12-11T22:30:00.000+0100",
-     "start": "2026-12-11T14:49:56.000+0100"
-    },
-    "title": "Kein Halt\nbis 22:30 Uhr\nNo Stop\nuntil 10:30 PM"
    },
    {
     "alertCause": "undefined alert cause",
