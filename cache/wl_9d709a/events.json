@@ -622,12 +622,28 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
+    "title": "34A: Verkehrsunfall",
+    "description": "Linie 34A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsunfall.",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "43c1f3d1297e12d2b02a962e730fd341a9b6a2b34bf4f228093b2fdb0ef25d00",
+    "pubDate": "2026-12-11T10:06:00+01:00",
+    "starts_at": "2026-12-11T10:06:00+01:00",
+    "ends_at": null,
+    "_identity": "wl|störung|L=34A|D=2026-12-11|TK=34a verkehrsunfall",
+    "_wl_ids": [
+      "I20261211-0014"
+    ],
+    "_incident_start": "2026-12-11T10:06:00+01:00"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
     "title": "42: Fahrtbehinderung Falschparker",
-    "description": "Linie 42: Fahrtbehinderung in Richtung Antonigasse. Voraussichtliche Dauer: 10:30 Uhr. Grund: Falschparker im Haltestellenbereich Eduardgasse.",
+    "description": "Linie 42: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
     "link": "https://www.wienerlinien.at/betriebsinfo",
     "guid": "7f4e7478bc96a696c709e2e41742f066fa8bf7bf22aa3d9f4035d606ad94551c",
     "pubDate": "2026-12-11T09:53:00+01:00",
-    "starts_at": "2026-12-11T10:00:28+01:00",
+    "starts_at": "2026-12-11T10:15:03+01:00",
     "ends_at": null,
     "_identity": "wl|störung|L=42|D=2026-12-11|TK=falschparker",
     "_wl_ids": [
@@ -702,50 +718,6 @@
       "I20261211-0006"
     ],
     "_incident_start": "2026-12-11T06:57:00+01:00"
-  },
-  {
-    "source": "Wiener Linien",
-    "category": "Störung",
-    "title": "U3: Verspätungen",
-    "description": "Linie U3: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
-    "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "4ebe4fd6bb521a383e433389a9ca22167c52d8ae91c269c548b85e8733e8bc6c",
-    "pubDate": "2026-12-11T09:07:00+01:00",
-    "starts_at": "2026-12-11T09:07:00+01:00",
-    "ends_at": null,
-    "_identity": "wl|störung|L=U3|D=2026-12-11|TK=u3 verspätungen",
-    "_wl_ids": [
-      "I20261211-0011"
-    ],
-    "_incident_start": "2026-12-11T09:07:00+01:00"
-  },
-  {
-    "source": "Wiener Linien",
-    "category": "Störung",
-    "title": "U4: Kein Betrieb zw Hietzing und Hütteldorf",
-    "description": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
-    "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "7e40adf77ae3f9f285b359961f9369b50234cb7d7ddd42f924c909119af541ae",
-    "pubDate": "2026-12-11T06:49:40+01:00",
-    "starts_at": "2026-12-11T06:49:44+01:00",
-    "ends_at": "2026-12-11T12:30:00+01:00",
-    "_identity": "wl|störung|L=U4|D=2026-12-11|TK=u4 kein betrieb zw hietzing und hütteldorf"
-  },
-  {
-    "source": "Wiener Linien",
-    "category": "Störung",
-    "title": "U4: Stromstörung",
-    "description": "Linie U4: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "0b5c534c787b3fe797f16844b7aa801b660ca4cc1e16dd6c37d9688543a9fe71",
-    "pubDate": "2026-12-11T06:37:00+01:00",
-    "starts_at": "2026-12-11T06:37:00+01:00",
-    "ends_at": null,
-    "_identity": "wl|störung|L=U4|D=2026-12-11|TK=u4 stromstörung",
-    "_wl_ids": [
-      "I20261211-0005"
-    ],
-    "_incident_start": "2026-12-11T06:37:00+01:00"
   },
   {
     "source": "Wiener Linien",

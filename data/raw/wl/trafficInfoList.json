@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261211-0013, I20261211-0006-F01, I20260925-0011, I20260909-0007, I20261211-0005-F01, I20261211-0011, I20261211-0012"
+    "trafficInfoNameList": "I20261211-0013-F01, I20261211-0006-F01, I20261211-0014, I20261211-0005-F01, I20261211-0011, I20260925-0011, I20260909-0007, I20261211-0012"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R2343-626, R2378-626, R2370-125, R2359-125, R2343-125, R293-474, R2345-127, R2380-626, R2379-626, R2373-126, R2373-127, R2373-125, R2372-125, R2371-125, R2558-125, R3886-480, R1974-466, R98-0, R1000-0, R826-0, R852-0, R121-0, R124-0, R13-0, R134-0, R20-0, R22-0, R42-0, R44-0, R51-0, R95-0, R385-0, R397-0, R429-0, R576-0, R573-0, R572-0, R1678-0, R1710-0, R161-0, R176-0, R751-0, R725-0, R699-0, R679-0, R669-0, R574-0, R1462-0, R352-0, R1596-0, R1610-0, R3135-0, R2160-0, R2923-0, R2940-0, R1850-0, R1246-0, R1207-0, R3207-0, R5607-0, R1338-142, R524-142, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R2343-626, R2378-626, R2370-125, R2359-125, R2343-125, R293-474, R2345-127, R2380-626, R2379-626, R2373-126, R2373-127, R2373-125, R2372-125, R2371-125, R2558-125, R3886-480, R1974-466, R95-0, R1000-0, R826-0, R852-0, R121-0, R124-0, R13-0, R134-0, R20-0, R22-0, R42-0, R44-0, R51-0, R98-0, R385-0, R397-0, R429-0, R725-0, R1710-0, R1462-0, R1678-0, R669-0, R679-0, R699-0, R576-0, R176-0, R574-0, R573-0, R352-0, R1596-0, R1610-0, R572-0, R161-0, R751-0, R1850-0, R3135-0, R2923-0, R2940-0, R2160-0, R1246-0, R1207-0, R3207-0, R5607-0, R1338-142, R524-142, R493-142, R1342-142, R149-142, R148-142, R150-142, R1336-142, R188-142, R1213-142, R1212-142, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -172,11 +172,12 @@
     "relatedStops": [
      4403
     ],
-    "status": "active",
+    "status": "resolved",
     "time": {
      "created": "2026-12-11T07:36:00.000+0100",
-     "lastUpdate": "2026-12-11T07:36:00.000+0100",
-     "resume": "2026-12-11T07:36:00.000+0100",
+     "end": "2026-12-11T10:29:00.000+0100",
+     "lastUpdate": "2026-12-11T10:29:00.000+0100",
+     "resume": "2026-12-11T10:29:00.000+0100",
      "start": "2026-12-11T06:37:00.000+0100"
     },
     "title": "U4: Stromstörung"
@@ -265,10 +266,11 @@
       "vehicleType": "ptMetro"
      }
     ],
-    "status": "active",
+    "status": "resolved",
     "time": {
      "created": "2026-12-11T09:07:00.000+0100",
-     "lastUpdate": "2026-12-11T09:07:00.000+0100",
+     "end": "2026-12-11T10:29:00.000+0100",
+     "lastUpdate": "2026-12-11T10:29:00.000+0100",
      "resume": "2026-12-11T09:07:00.000+0100",
      "start": "2026-12-11T09:07:00.000+0100"
     },
@@ -327,18 +329,18 @@
       "42": "ptTram"
      }
     },
-    "description": "Linie 42: Fahrtbehinderung in Richtung Antonigasse. Voraussichtliche Dauer: 10:30 Uhr. Grund: Falschparker im Haltestellenbereich Eduardgasse.",
-    "descriptionHTML": "<p><strong>Linie 42:</strong><br>Fahrtbehinderung in Richtung Antonigasse.<br></p><p>Voraussichtliche Dauer: 10:30 Uhr.</p><p>Grund: Falschparker im Haltestellenbereich Eduardgasse.</p>",
+    "description": "Linie 42: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 42: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p><strong>Linie 42:</strong><br>Fahrtbehinderung in Richtung Antonigasse.<br></p><p>Voraussichtliche Dauer: 10:30 Uhr.</p><p>Grund: Falschparker im Haltestellenbereich Eduardgasse.</p>",
-       "descriptionPlain": "Linie 42: Fahrtbehinderung in Richtung Antonigasse. Voraussichtliche Dauer: 10:30 Uhr. Grund: Falschparker im Haltestellenbereich Eduardgasse.",
+       "descriptionHtml": "<p>Linie 42: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 42: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
        "title": "42: Falschparker"
       }
      }
     ],
-    "name": "I20261211-0013",
+    "name": "I20261211-0013-F01",
     "owner": "WL",
     "parentName": "I20261211-0013",
     "priority": "1",
@@ -360,11 +362,57 @@
     ],
     "status": "active",
     "time": {
-     "created": "2026-12-11T09:54:00.000+0100",
-     "lastUpdate": "2026-12-11T09:54:00.000+0100",
+     "created": "2026-12-11T10:19:00.000+0100",
+     "lastUpdate": "2026-12-11T10:19:00.000+0100",
+     "resume": "2026-12-11T10:19:00.000+0100",
      "start": "2026-12-11T09:53:00.000+0100"
     },
     "title": "42: Falschparker"
+   },
+   {
+    "alertCause": "accident",
+    "alertCauseId": 77,
+    "attributes": {
+     "relatedLineTypes": {
+      "34A": "ptBusCity"
+     }
+    },
+    "description": "Linie 34A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsunfall.",
+    "descriptionHTML": "<p>Linie 34A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Verkehrsunfall.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 34A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Verkehrsunfall.</p>",
+       "descriptionPlain": "Linie 34A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsunfall.",
+       "title": "34A: Verkehrsunfall"
+      }
+     }
+    ],
+    "name": "I20261211-0014",
+    "owner": "WL",
+    "parentName": "I20261211-0014",
+    "priority": "1",
+    "reasonId": 12,
+    "reasonName": "Verkehrsunfall",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "34A"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 434,
+      "lineName": "34A",
+      "vehicleType": "ptBusCity"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-11T10:07:00.000+0100",
+     "lastUpdate": "2026-12-11T10:07:00.000+0100",
+     "resume": "2026-12-11T10:06:00.000+0100",
+     "start": "2026-12-11T10:06:00.000+0100"
+    },
+    "title": "34A: Verkehrsunfall"
    },
    {
     "alertCause": "undefined alert cause",
@@ -425,6 +473,52 @@
      "start": "2026-12-11T06:49:40.000+0100"
     },
     "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nFalschparker",
+    "name": "R1212-142",
+    "owner": "WL",
+    "parentName": "R1212-142",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "42"
+    ],
+    "relatedStops": [
+     1212
+    ],
+    "time": {
+     "end": "2026-12-11T11:14:00.000+0100",
+     "start": "2026-12-11T10:15:03.000+0100"
+    },
+    "title": "Fahrtbehinderung\nFalschparker"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nFalschparker",
+    "name": "R1213-142",
+    "owner": "WL",
+    "parentName": "R1213-142",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "42"
+    ],
+    "relatedStops": [
+     1213
+    ],
+    "time": {
+     "end": "2026-12-11T11:14:00.000+0100",
+     "start": "2026-12-11T10:15:03.000+0100"
+    },
+    "title": "Fahrtbehinderung\nFalschparker"
    },
    {
     "alertCause": "undefined alert cause",
@@ -490,6 +584,29 @@
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
     "description": "Fahrtbehinderung\nFalschparker",
+    "name": "R1336-142",
+    "owner": "WL",
+    "parentName": "R1336-142",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "42"
+    ],
+    "relatedStops": [
+     1336
+    ],
+    "time": {
+     "end": "2026-12-11T11:14:00.000+0100",
+     "start": "2026-12-11T10:15:01.000+0100"
+    },
+    "title": "Fahrtbehinderung\nFalschparker"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nFalschparker",
     "name": "R1338-142",
     "owner": "WL",
     "parentName": "R1338-142",
@@ -532,6 +649,29 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nFalschparker",
+    "name": "R1342-142",
+    "owner": "WL",
+    "parentName": "R1342-142",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "42"
+    ],
+    "relatedStops": [
+     1342
+    ],
+    "time": {
+     "end": "2026-12-11T11:12:00.000+0100",
+     "start": "2026-12-11T10:13:01.000+0100"
+    },
+    "title": "Fahrtbehinderung\nFalschparker"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
     "description": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
     "name": "R1462-0",
     "owner": "WL",
@@ -548,6 +688,75 @@
      "start": "2026-12-11T06:49:41.000+0100"
     },
     "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nFalschparker",
+    "name": "R148-142",
+    "owner": "WL",
+    "parentName": "R148-142",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "42"
+    ],
+    "relatedStops": [
+     148
+    ],
+    "time": {
+     "end": "2026-12-11T11:12:00.000+0100",
+     "start": "2026-12-11T10:13:02.000+0100"
+    },
+    "title": "Fahrtbehinderung\nFalschparker"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nFalschparker",
+    "name": "R149-142",
+    "owner": "WL",
+    "parentName": "R149-142",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "42"
+    ],
+    "relatedStops": [
+     149
+    ],
+    "time": {
+     "end": "2026-12-11T11:12:00.000+0100",
+     "start": "2026-12-11T10:13:02.000+0100"
+    },
+    "title": "Fahrtbehinderung\nFalschparker"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nFalschparker",
+    "name": "R150-142",
+    "owner": "WL",
+    "parentName": "R150-142",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "42"
+    ],
+    "relatedStops": [
+     150
+    ],
+    "time": {
+     "end": "2026-12-11T11:12:00.000+0100",
+     "start": "2026-12-11T10:13:02.000+0100"
+    },
+    "title": "Fahrtbehinderung\nFalschparker"
    },
    {
     "alertCause": "undefined alert cause",
@@ -688,6 +897,29 @@
      "start": "2026-12-11T06:49:42.000+0100"
     },
     "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nFalschparker",
+    "name": "R188-142",
+    "owner": "WL",
+    "parentName": "R188-142",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "42"
+    ],
+    "relatedStops": [
+     188
+    ],
+    "time": {
+     "end": "2026-12-11T11:14:00.000+0100",
+     "start": "2026-12-11T10:15:02.000+0100"
+    },
+    "title": "Fahrtbehinderung\nFalschparker"
    },
    {
     "alertCause": "undefined alert cause",
@@ -1339,6 +1571,29 @@
      "start": "2026-12-11T06:49:40.000+0100"
     },
     "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nFalschparker",
+    "name": "R493-142",
+    "owner": "WL",
+    "parentName": "R493-142",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "42"
+    ],
+    "relatedStops": [
+     493
+    ],
+    "time": {
+     "end": "2026-12-11T11:12:00.000+0100",
+     "start": "2026-12-11T10:12:59.000+0100"
+    },
+    "title": "Fahrtbehinderung\nFalschparker"
    },
    {
     "alertCause": "undefined alert cause",
