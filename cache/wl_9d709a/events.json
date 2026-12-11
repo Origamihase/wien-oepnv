@@ -470,6 +470,22 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
+    "title": "10: Störung an einem Bahnübergang",
+    "description": "Linie 10: Unregelmäßige Intervalle in beiden Richtungen. Grund: Störung an einem Bahnübergang.",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "70fda55609c717c6e33b864081414fe454926fa86793b92ea1e0a1951b6b736d",
+    "pubDate": "2026-12-11T08:19:00+01:00",
+    "starts_at": "2026-12-11T08:19:00+01:00",
+    "ends_at": null,
+    "_identity": "wl|störung|L=10|D=2026-12-11|TK=10 störung an einem bahnübergang",
+    "_wl_ids": [
+      "I20261211-0008"
+    ],
+    "_incident_start": "2026-12-11T08:19:00+01:00"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
     "title": "18: Haltestelle Stadionbrücke im Rahmen des Straßenbahn-Neubaus der Linie 18 aufgelassen. Bitte auf nahegelegene Haltestellen ausweichen.",
     "description": "Haltestelle Stadionbrücke im Rahmen des Straßenbahn-Neubaus der Linie 18 aufgelassen. Bitte auf nahegelegene Haltestellen ausweichen.",
     "link": "https://www.wienerlinien.at/betriebsinfo",
@@ -638,6 +654,22 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
+    "title": "59A: Rettungseinsatz",
+    "description": "Linie 59A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Rettungseinsatz.",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "8c03b8e895b2d4a0128c618aca988a64bddde574c9066f235d0fcf9f069b5e83",
+    "pubDate": "2026-12-11T08:26:00+01:00",
+    "starts_at": "2026-12-11T08:26:00+01:00",
+    "ends_at": null,
+    "_identity": "wl|störung|L=59A|D=2026-12-11|TK=rettungseinsatz",
+    "_wl_ids": [
+      "I20261211-0010"
+    ],
+    "_incident_start": "2026-12-11T08:26:00+01:00"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
     "title": "66A: Busse halten Salvatorianerplatz",
     "description": "Bauarbeiten\nBusse halten Salvatorianerplatz",
     "link": "https://www.wienerlinien.at/betriebsinfo",
@@ -646,6 +678,22 @@
     "starts_at": "2026-12-11T04:40:28+01:00",
     "ends_at": "2026-12-12T01:00:00+01:00",
     "_identity": "wl|störung|L=66A|D=2026-12-11|TK=busse halten salvatorianerplatz"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
+    "title": "73B: Verkehrsunfall",
+    "description": "Linie 73B: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsunfall.",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "9f503bb9e5b8e1133ffe1c72595b0ad67a5aa96491b301492c22aa37e861c1ee",
+    "pubDate": "2026-12-11T08:20:00+01:00",
+    "starts_at": "2026-12-11T08:20:00+01:00",
+    "ends_at": null,
+    "_identity": "wl|störung|L=73B|D=2026-12-11|TK=73b verkehrsunfall",
+    "_wl_ids": [
+      "I20261211-0009"
+    ],
+    "_incident_start": "2026-12-11T08:20:00+01:00"
   },
   {
     "source": "Wiener Linien",
@@ -686,38 +734,6 @@
       "I20261211-0006"
     ],
     "_incident_start": "2026-12-11T06:57:00+01:00"
-  },
-  {
-    "source": "Wiener Linien",
-    "category": "Störung",
-    "title": "U2: Verspätungen",
-    "description": "Linie U2: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
-    "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "1a8c5ac23197d9454e26b35fea58b6015cacd04ee11d468a3abaf8d3554000c1",
-    "pubDate": "2026-12-11T06:04:00+01:00",
-    "starts_at": "2026-12-11T06:04:00+01:00",
-    "ends_at": null,
-    "_identity": "wl|störung|L=U2|D=2026-12-11|TK=u2 verspätungen",
-    "_wl_ids": [
-      "I20261211-0002"
-    ],
-    "_incident_start": "2026-12-11T06:04:00+01:00"
-  },
-  {
-    "source": "Wiener Linien",
-    "category": "Störung",
-    "title": "U3: Verspätungen",
-    "description": "Linie U3: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
-    "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "4ebe4fd6bb521a383e433389a9ca22167c52d8ae91c269c548b85e8733e8bc6c",
-    "pubDate": "2026-12-11T06:29:00+01:00",
-    "starts_at": "2026-12-11T06:29:00+01:00",
-    "ends_at": null,
-    "_identity": "wl|störung|L=U3|D=2026-12-11|TK=u3 verspätungen",
-    "_wl_ids": [
-      "I20261211-0004"
-    ],
-    "_incident_start": "2026-12-11T06:29:00+01:00"
   },
   {
     "source": "Wiener Linien",
