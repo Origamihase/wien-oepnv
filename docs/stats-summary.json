@@ -2,14 +2,14 @@
   "archive_years": [],
   "ausfaelle": {
     "by_direction": {
-      "Meidling": 1139,
+      "Meidling": 1140,
       "Praterstern": 911
     },
     "by_hour": {
       "00": 45,
       "01": 10,
       "02": 3,
-      "03": 1,
+      "03": 2,
       "04": 39,
       "05": 80,
       "06": 93,
@@ -41,7 +41,7 @@
       "REX92": 3,
       "S1": 504,
       "S2": 303,
-      "S3": 250,
+      "S3": 251,
       "S4": 149
     },
     "by_weekday": {
@@ -50,12 +50,12 @@
       "Fr": 408,
       "Mi": 339,
       "Mo": 304,
-      "Sa": 163,
+      "Sa": 164,
       "So": 177
     },
-    "total": 2050
+    "total": 2051
   },
-  "generated_at": "2026-12-12T03:00:51+01:00",
+  "generated_at": "2026-12-12T03:30:45+01:00",
   "schema_version": 1,
   "stammstrecke": {
     "avg_delay_minutes": 0.86,
@@ -114,15 +114,15 @@
       },
       "peer_rows_required": 6,
       "poll": {
-        "last_success": "2026-12-12T03:00:47+01:00",
+        "last_success": "2026-12-12T03:30:41+01:00",
         "stale_hours": 3.0
       },
       "silence_hours": 1.0,
       "window_days": 30
     },
     "live": {
-      "avg_delay_minutes": 46.0,
-      "observations": 2,
+      "avg_delay_minutes": 92.0,
+      "observations": 1,
       "window_minutes": 60
     },
     "max_delay_minutes": 203.0,
