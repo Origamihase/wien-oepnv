@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261212-0034, I20261212-0035, I20261212-0022, I20261212-0030-F01, I20261212-0030-F02, I20261212-0020-F01, I20261212-0033"
+    "trafficInfoNameList": "I20261212-0036-F01, I20261212-0022, I20261212-0030-F01, I20261212-0030-F02, I20261212-0035-F01, I20261212-0034, I20261212-0020-F01, I20261212-0033"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R293-474, R3886-480, R1974-466, R386-112, R2641-171, R2047-171, R81-171, R2046-171, R105-171, R2012-171, R2640-171, R2013-171, R47-0, R17-0, R203-137, R201-137, R208-137, R207-137, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R293-474, R3886-480, R1974-466, R2641-171, R2047-171, R81-171, R2046-171, R105-171, R2012-171, R2640-171, R2013-171, R47-0, R17-0, R203-137, R201-137, R207-137, R208-137, R210-137, R209-137, R150-137, R211-137, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -286,10 +286,12 @@
       "vehicleType": "ptTram"
      }
     ],
-    "status": "active",
+    "status": "resolved",
     "time": {
      "created": "2026-12-12T18:54:00.000+0100",
-     "lastUpdate": "2026-12-12T18:54:00.000+0100",
+     "end": "2026-12-12T19:57:00.000+0100",
+     "lastUpdate": "2026-12-12T19:57:00.000+0100",
+     "resume": "2026-12-12T19:57:00.000+0100",
      "start": "2026-12-12T18:54:00.000+0100"
     },
     "title": "60: Verkehrsüberlastung"
@@ -302,19 +304,19 @@
       "37": "ptTram"
      }
     },
-    "description": "Linie 37: Fahrtbehinderung in Richtung Hohe Warte. Voraussichtliche Dauer: 19:40 Uhr. Grund: Schadhafter PKW im Bereich Hohe Warte 5.",
-    "descriptionHTML": "<p><strong>Linie 37:</strong><br>Fahrtbehinderung in Richtung Hohe Warte.<br></p><p>Voraussichtliche Dauer: 19:40 Uhr.</p><p>Grund: Schadhafter PKW im Bereich Hohe Warte 5.</p>",
+    "description": "Linie 37: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 37: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p><strong>Linie 37:</strong><br>Fahrtbehinderung in Richtung Hohe Warte.<br></p><p>Voraussichtliche Dauer: 19:40 Uhr.</p><p>Grund: Schadhafter PKW im Bereich Hohe Warte 5.</p>",
-       "descriptionPlain": "Linie 37: Fahrtbehinderung in Richtung Hohe Warte. Voraussichtliche Dauer: 19:40 Uhr. Grund: Schadhafter PKW im Bereich Hohe Warte 5.",
+       "descriptionHtml": "<p>Linie 37: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 37: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
        "title": "37: Schadhafter PKW"
       }
      }
     ],
     "location": "Hohe Warte 5",
-    "name": "I20261212-0035",
+    "name": "I20261212-0035-F01",
     "owner": "WL",
     "parentName": "I20261212-0035",
     "priority": "1",
@@ -333,11 +335,60 @@
     ],
     "status": "active",
     "time": {
-     "created": "2026-12-12T19:19:00.000+0100",
-     "lastUpdate": "2026-12-12T19:19:00.000+0100",
+     "created": "2026-12-12T19:40:00.000+0100",
+     "lastUpdate": "2026-12-12T19:40:00.000+0100",
+     "resume": "2026-12-12T19:40:00.000+0100",
      "start": "2026-12-12T19:18:00.000+0100"
     },
     "title": "37: Schadhafter PKW"
+   },
+   {
+    "alertCause": "miscellaneous",
+    "alertCauseId": 137,
+    "attributes": {
+     "relatedLineTypes": {
+      "U1": "ptMetro"
+     }
+    },
+    "description": "Linie U1: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie U1: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie U1: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie U1: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "U1: Betriebsstörung"
+      }
+     }
+    ],
+    "name": "I20261212-0036-F01",
+    "owner": "WL",
+    "parentName": "I20261212-0036",
+    "priority": "1",
+    "reasonId": 14,
+    "reasonName": "Betriebsstörung",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "U1"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 301,
+      "lineName": "U1",
+      "vehicleType": "ptMetro"
+     }
+    ],
+    "relatedStops": [
+     4182
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-12T19:56:00.000+0100",
+     "lastUpdate": "2026-12-12T19:56:00.000+0100",
+     "resume": "2026-12-12T19:56:00.000+0100",
+     "start": "2026-12-12T19:54:00.000+0100"
+    },
+    "title": "U1: Betriebsstörung"
    },
    {
     "alertCause": "undefined alert cause",
@@ -361,6 +412,29 @@
      "start": "2026-12-12T14:06:02.000+0100"
     },
     "title": "Demonstration\nZüge halten bei Linie 2"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nSchadhafter Pkw ",
+    "name": "R150-137",
+    "owner": "WL",
+    "parentName": "R150-137",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "37"
+    ],
+    "relatedStops": [
+     150
+    ],
+    "time": {
+     "end": "2026-12-12T20:36:00.000+0100",
+     "start": "2026-12-12T19:37:03.000+0100"
+    },
+    "title": "Fahrtbehinderung\nSchadhafter Pkw "
    },
    {
     "alertCause": "undefined alert cause",
@@ -592,6 +666,75 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nSchadhafter Pkw",
+    "name": "R209-137",
+    "owner": "WL",
+    "parentName": "R209-137",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "37"
+    ],
+    "relatedStops": [
+     209
+    ],
+    "time": {
+     "end": "2026-12-12T20:31:00.000+0100",
+     "start": "2026-12-12T19:31:33.000+0100"
+    },
+    "title": "Fahrtbehinderung\nSchadhafter Pkw"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nSchadhafter Pkw",
+    "name": "R210-137",
+    "owner": "WL",
+    "parentName": "R210-137",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "37"
+    ],
+    "relatedStops": [
+     210
+    ],
+    "time": {
+     "end": "2026-12-12T20:31:00.000+0100",
+     "start": "2026-12-12T19:31:33.000+0100"
+    },
+    "title": "Fahrtbehinderung\nSchadhafter Pkw"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nSchadhafter Pkw ",
+    "name": "R211-137",
+    "owner": "WL",
+    "parentName": "R211-137",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "37"
+    ],
+    "relatedStops": [
+     211
+    ],
+    "time": {
+     "end": "2026-12-12T20:36:00.000+0100",
+     "start": "2026-12-12T19:37:03.000+0100"
+    },
+    "title": "Fahrtbehinderung\nSchadhafter Pkw "
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
     "description": "Demonstration\nBetrieb ab Rennweg",
     "name": "R2640-171",
     "owner": "WL",
@@ -657,29 +800,6 @@
      "start": "2026-12-12T00:00:23.000+0100"
     },
     "title": "Bauarbeiten\nEinstieg Leberstraße vor S-Bahn-Gebäude"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Verkehrsunfall\nUmleitung über Linie 31",
-    "name": "R386-112",
-    "owner": "WL",
-    "parentName": "R386-112",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "12"
-    ],
-    "relatedStops": [
-     386
-    ],
-    "time": {
-     "end": "2026-12-12T20:00:00.000+0100",
-     "start": "2026-12-12T14:02:32.000+0100"
-    },
-    "title": "Verkehrsunfall\nUmleitung über Linie 31"
    },
    {
     "alertCause": "undefined alert cause",
