@@ -266,18 +266,6 @@
   {
     "source": "Wiener Linien",
     "category": "Hinweis",
-    "title": "71: Demonstration",
-    "description": "<h2>Demonstration</h2><p>Wegen einer Demonstration im Bereich Rennweg wird die Linie 71 umgeleitet.</p><p><strong><u>Zeitraum:</u></strong><br>Samstag, 12. Dezember 2026, von etwa 14:00 Uhr bis etwa 17:00 Uhr.</p><p><strong><u>Maßnahmen:</u></strong></p><p><u>Linie 71 in Richtung Schottenring</u></p><p>Umleitung zwischen Rennweg S und Schwarzenbergplatz<br>über die Linien O, 1 und 2.</p><p><u>Linie 71 in Richtung Kaiserebersdorf</u></p><p>Umleitung zwischen Schwarzenbergplatz und Rennweg S<br>über die Linien 2, 1 und O.</p>",
-    "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "a72a134c2a8482611bce2917d887d9b55fabf08b3c74656f48940e4c60daea79",
-    "pubDate": "2026-12-09T11:37:00+01:00",
-    "starts_at": "2026-12-12T00:00:00+01:00",
-    "ends_at": "2026-12-12T23:00:00+01:00",
-    "_identity": "wl|hinweis|L=71|D=2026-12-12|TK=demonstration"
-  },
-  {
-    "source": "Wiener Linien",
-    "category": "Hinweis",
     "title": "72A: Kraftwerk Simmering",
     "description": "<p class=\"MsoNormal\"><strong><u><span style=\"font-size: 12.0pt; line-height: 107%; font-family: 'Segoe UI',sans-serif;\">Haltestellenverlegung der Linie 72A in Richtung Hasenleiten</span></u></strong></p> <p class=\"MsoNormal\"><strong><u><span style=\"font-size: 12.0pt; line-height: 107%; font-family: 'Segoe UI',sans-serif;\">Haltestelle:</span></u></strong><span style=\"font-size: 12.0pt; line-height: 107%; font-family: 'Segoe UI',sans-serif;\"> Kraftwerk Simmering</span></p> <p class=\"MsoNormal\"><span style=\"font-size: 12.0pt; line-height: 107%; font-family: 'Segoe UI',sans-serif;\"><strong style=\"font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif; font-size: medium;\"><u><span style=\"font-size: 12.0pt; line-height: 107%; font-family: 'Segoe UI',sans-serif;\">Von:</span></u></strong><span style=\"font-size: 12.0pt; line-height: 107%; font-family: 'Segoe UI',sans-serif;\"> 1. Haidequerstra&szlig;e 2</span></span></p> <p class=\"MsoNormal\"><strong><u><span style=\"font-size: 12.0pt; line-height: 107%; font-family: 'Segoe UI',sans-serif;\">Nach:</span></u></strong><span style=\"font-size: 12.0pt; line-height: 107%; font-family: 'Segoe UI',sans-serif;\">&nbsp;</span><span style=\"font-family: 'Segoe UI', sans-serif; font-size: 16px;\">1. Haidequerstra&szlig;e 510</span></p> <p class=\"MsoNormal\"><strong><u><span style=\"font-size: 12.0pt; line-height: 107%; font-family: 'Segoe UI',sans-serif;\">Dauer:</span></u></strong><span style=\"font-size: 12.0pt; line-height: 107%; font-family: 'Segoe UI',sans-serif;\"> Ab 22. September 2026, etwa 08:00 Uhr auf Dauer von etwa drei Monaten</span></p> <p class=\"MsoNormal\"><strong><u><span style=\"font-size: 12.0pt; line-height: 107%; font-family: 'Segoe UI',sans-serif;\">Grund:</span></u></strong><span style=\"font-size: 12.0pt; line-height: 107%; font-family: 'Segoe UI',sans-serif;\"> Kabelarbeiten</span></p>",
     "link": "https://www.wienerlinien.at/betriebsinfo",
@@ -458,6 +446,22 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
+    "title": "1/2: Verkehrsunfall",
+    "description": "Linie 1: Fahrtbehinderung in Richtung Stefan-Fadinger-Platz. Linie 2: Fahrtbehinderung in Richtung Friedrich-Engels-Platz. Voraussichtliche Dauer: 17:15 Uhr. Grund: Verkehrsunfall im Bereich Schwedenplatz.",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "62f06119b4464fcd9c4d4ddb58f056adcb3b99d010028b4c6e115bd338c91913",
+    "pubDate": "2026-12-12T16:51:00+01:00",
+    "starts_at": "2026-12-12T16:51:00+01:00",
+    "ends_at": null,
+    "_identity": "wl|störung|L=1,2|D=2026-12-12|TK=1 2 verkehrsunfall",
+    "_wl_ids": [
+      "I20261212-0030"
+    ],
+    "_incident_start": "2026-12-12T16:51:00+01:00"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
     "title": "12: Verkehrsunfall Umleitung über Linie 31",
     "description": "Verkehrsunfall\nUmleitung über Linie 31",
     "link": "https://www.wienerlinien.at/betriebsinfo",
@@ -548,7 +552,7 @@
     "guid": "7fc5dec6c1828e780870a54d956a3e47494ba66068f3920d342fbe84b2c28065",
     "pubDate": "2026-12-12T16:09:17+01:00",
     "starts_at": "2026-12-12T16:19:18+01:00",
-    "ends_at": null,
+    "ends_at": "2026-12-12T17:18:00+01:00",
     "_identity": "wl|störung|L=31|D=2026-12-12|TK=falschparker",
     "_wl_ids": [
       "I20261212-0029"
@@ -566,22 +570,6 @@
     "starts_at": "2026-12-12T16:29:51+01:00",
     "ends_at": "2026-12-12T19:30:00+01:00",
     "_identity": "wl|störung|L=3A|D=2026-12-12|TK=einkaufssamstag kein betrieb"
-  },
-  {
-    "source": "Wiener Linien",
-    "category": "Störung",
-    "title": "57A: Rettungseinsatz",
-    "description": "Linie 57A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Rettungseinsatz.",
-    "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "a2ac5fae7e3f48a67607975b18dba585c5ef50bbf2cc22863a26b7cf93ff0890",
-    "pubDate": "2026-12-12T15:47:00+01:00",
-    "starts_at": "2026-12-12T15:47:00+01:00",
-    "ends_at": null,
-    "_identity": "wl|störung|L=57A|D=2026-12-12|TK=rettungseinsatz",
-    "_wl_ids": [
-      "I20261212-0026"
-    ],
-    "_incident_start": "2026-12-12T15:47:00+01:00"
   },
   {
     "source": "Wiener Linien",
@@ -626,6 +614,18 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
+    "title": "71: Demonstration Umleitung über O+1+2",
+    "description": "Demonstration\nUmleitung über O+1+2",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "da84575e403987cf05ebf512e9805cba174d01928b37ed81d4eeb626f203023a",
+    "pubDate": "2026-12-12T14:05:35+01:00",
+    "starts_at": "2026-12-12T14:05:35+01:00",
+    "ends_at": "2026-12-12T23:00:00+01:00",
+    "_identity": "wl|störung|L=71|D=2026-12-12|TK=demonstration umleitung"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
     "title": "74A: Einstieg Leberstraße vor S-Bahn-Gebäude",
     "description": "Bauarbeiten\nEinstieg Leberstraße vor S-Bahn-Gebäude",
     "link": "https://www.wienerlinien.at/betriebsinfo",
@@ -662,54 +662,6 @@
       "I20261212-0022"
     ],
     "_incident_start": "2026-12-12T14:34:00+01:00"
-  },
-  {
-    "source": "Wiener Linien",
-    "category": "Störung",
-    "title": "U2: Fahrzeugausfall wegen Verunreinigung",
-    "description": "Linie U2: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verunreinigung.",
-    "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "69720c76327cf8552dcddbf9844aaca66fbe8f474d7a292199a3ef91f3448831",
-    "pubDate": "2026-12-12T16:13:00+01:00",
-    "starts_at": "2026-12-12T16:13:00+01:00",
-    "ends_at": "2026-12-12T16:45:00+01:00",
-    "_identity": "wl|störung|L=U2|D=2026-12-12|TK=u2 fahrzeugausfall wegen verunreinigung",
-    "_wl_ids": [
-      "I20261212-0028"
-    ],
-    "_incident_start": "2026-12-12T16:13:00+01:00"
-  },
-  {
-    "source": "Wiener Linien",
-    "category": "Störung",
-    "title": "U3: Fahrzeugausfall wegen Verunreinigung",
-    "description": "Linie U3: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verunreinigung.",
-    "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "a29ee737d0354b77868b56af8e7c4198b51e0478a2bf7c21ea7695293828670c",
-    "pubDate": "2026-12-12T15:04:00+01:00",
-    "starts_at": "2026-12-12T15:04:00+01:00",
-    "ends_at": null,
-    "_identity": "wl|störung|L=U3|D=2026-12-12|TK=u3 fahrzeugausfall wegen verunreinigung",
-    "_wl_ids": [
-      "I20261212-0025"
-    ],
-    "_incident_start": "2026-12-12T15:04:00+01:00"
-  },
-  {
-    "source": "Wiener Linien",
-    "category": "Störung",
-    "title": "U6: Verspätungen",
-    "description": "Linie U6: Unregelmäßige Intervalle in beiden Richtungen. Grund: Betriebsstörung.",
-    "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "7372c47df614588c23190a3b67df161df4e4d2f811b00ee43371fce213e6463e",
-    "pubDate": "2026-12-12T14:56:00+01:00",
-    "starts_at": "2026-12-12T14:56:00+01:00",
-    "ends_at": null,
-    "_identity": "wl|störung|L=U6|D=2026-12-12|TK=u6 verspätungen",
-    "_wl_ids": [
-      "I20261212-0024"
-    ],
-    "_incident_start": "2026-12-12T14:56:00+01:00"
   },
   {
     "source": "Wiener Linien",
