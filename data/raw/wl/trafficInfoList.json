@@ -6,7 +6,7 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261212-0038, I20261212-0039-F01"
+    "trafficInfoNameList": "I20261212-0041-F01, I20261212-0042"
    },
    {
     "id": 3,
@@ -25,53 +25,8 @@
   ],
   "trafficInfos": [
    {
-    "alertCause": "emergency medical services",
-    "alertCauseId": 14,
-    "attributes": {
-     "relatedLineTypes": {
-      "37": "ptTram"
-     }
-    },
-    "description": "Linie 37: Unregelmäßige Intervalle in beiden Richtungen. Grund: Rettungseinsatz.",
-    "descriptionHTML": "<p><strong>Linie 37:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Rettungseinsatz.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p><strong>Linie 37:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Rettungseinsatz.</p>",
-       "descriptionPlain": "Linie 37: Unregelmäßige Intervalle in beiden Richtungen. Grund: Rettungseinsatz.",
-       "title": "37: Rettungseinsatz"
-      }
-     }
-    ],
-    "name": "I20261212-0038",
-    "owner": "WL",
-    "parentName": "I20261212-0038",
-    "priority": "1",
-    "reasonId": 9,
-    "reasonName": "Rettungseinsatz",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "37"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 137,
-      "lineName": "37",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-12T20:14:00.000+0100",
-     "lastUpdate": "2026-12-12T20:14:00.000+0100",
-     "resume": "2026-12-12T20:14:00.000+0100",
-     "start": "2026-12-12T20:14:00.000+0100"
-    },
-    "title": "37: Rettungseinsatz"
-   },
-   {
-    "alertCause": "police activity",
-    "alertCauseId": 3,
+    "alertCause": "defective vehicle",
+    "alertCauseId": 53,
     "attributes": {
      "relatedLineTypes": {
       "U2": "ptMetro"
@@ -84,16 +39,16 @@
       "de": {
        "descriptionHtml": "<p>Linie U2: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
        "descriptionPlain": "Linie U2: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "U2: Polizeieinsatz"
+       "title": "U2: Schadhaftes Fahrzeug"
       }
      }
     ],
-    "name": "I20261212-0039-F01",
+    "name": "I20261212-0041-F01",
     "owner": "WL",
-    "parentName": "I20261212-0039",
+    "parentName": "I20261212-0041",
     "priority": "1",
-    "reasonId": 47,
-    "reasonName": "Polizeieinsatz",
+    "reasonId": 20,
+    "reasonName": "Schadhaftes Fahrzeug",
     "refTrafficInfoCategoryId": 2,
     "relatedLines": [
      "U2"
@@ -105,17 +60,59 @@
       "vehicleType": "ptMetro"
      }
     ],
-    "relatedStops": [
-     4255
+    "status": "active",
+    "time": {
+     "created": "2026-12-12T21:21:00.000+0100",
+     "lastUpdate": "2026-12-12T21:21:00.000+0100",
+     "resume": "2026-12-12T21:21:00.000+0100",
+     "start": "2026-12-12T21:15:00.000+0100"
+    },
+    "title": "U2: Schadhaftes Fahrzeug"
+   },
+   {
+    "alertCause": "emergency medical services",
+    "alertCauseId": 14,
+    "attributes": {
+     "relatedLineTypes": {
+      "60": "ptTram"
+     }
+    },
+    "description": "Linie 60: Unregelmäßige Intervalle in beiden Richtungen. Grund: Rettungseinsatz.",
+    "descriptionHTML": "<p><strong>Linie 60:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Rettungseinsatz.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p><strong>Linie 60:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Rettungseinsatz.</p>",
+       "descriptionPlain": "Linie 60: Unregelmäßige Intervalle in beiden Richtungen. Grund: Rettungseinsatz.",
+       "title": "60: Rettungseinsatz"
+      }
+     }
+    ],
+    "name": "I20261212-0042",
+    "owner": "WL",
+    "parentName": "I20261212-0042",
+    "priority": "1",
+    "reasonId": 9,
+    "reasonName": "Rettungseinsatz",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "60"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 160,
+      "lineName": "60",
+      "vehicleType": "ptTram"
+     }
     ],
     "status": "active",
     "time": {
-     "created": "2026-12-12T20:51:00.000+0100",
-     "lastUpdate": "2026-12-12T20:51:00.000+0100",
-     "resume": "2026-12-12T20:51:00.000+0100",
-     "start": "2026-12-12T20:32:00.000+0100"
+     "created": "2026-12-12T21:21:00.000+0100",
+     "lastUpdate": "2026-12-12T21:21:00.000+0100",
+     "resume": "2026-12-12T21:20:00.000+0100",
+     "start": "2026-12-12T21:20:00.000+0100"
     },
-    "title": "U2: Polizeieinsatz"
+    "title": "60: Rettungseinsatz"
    },
    {
     "alertCause": "undefined alert cause",
