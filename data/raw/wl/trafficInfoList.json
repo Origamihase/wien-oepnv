@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261212-0023-F01, I20261212-0017, I20261212-0022, I20261212-0025, I20261212-0024, I20261212-0020-F01"
+    "trafficInfoNameList": "I20261212-0027, I20261212-0022, I20261212-0025, I20261212-0023-F01, I20261212-0024, I20261212-0020-F01, I20261212-0026"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R293-474, R3886-480, R1974-466, R3528-413, R3527-413, R664-413, R665-413, R3529-413, R2907-401, R2904-401, R2915-401, R2905-401, R2910-401, R2906-401, R2944-402, R2915-402, R2922-402, R2925-402, R2389-402, R2388-402, R2390-402, R3978-402, R3979-402, R3374-402, R2203-112, R2204-112, R387-112, R386-112, R2641-171, R2047-171, R81-171, R2046-171, R105-171, R2012-171, R2640-171, R2013-171, R521-142, R552-109, R550-109, R553-109, R551-109, R143-109, R47-0, R17-0, R526-109, R525-109, R524-109, R521-109, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R293-474, R3886-480, R1974-466, R3528-413, R3527-413, R665-413, R664-413, R3529-413, R2904-401, R2905-401, R2906-401, R2907-401, R2910-401, R2915-401, R2915-402, R2922-402, R2925-402, R2944-402, R2389-402, R2390-402, R2388-402, R3978-402, R3979-402, R3374-402, R2204-112, R386-112, R2641-171, R2047-171, R81-171, R2046-171, R105-171, R2012-171, R2640-171, R2013-171, R47-0, R17-0, R526-109, R525-109, R524-109, R521-109, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -24,58 +24,6 @@
    }
   ],
   "trafficInfos": [
-   {
-    "alertCause": "police activity",
-    "alertCauseId": 3,
-    "attributes": {
-     "relatedLineTypes": {
-      "29A": "ptBusCity",
-      "29B": "ptBusCity"
-     }
-    },
-    "description": "Linie 29B: Unregelmäßige Intervalle in beiden Richtungen. Linie 29A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Polizeieinsatz.",
-    "descriptionHTML": "<p>Linie 29B:<br>Unregelmäßige Intervalle in beiden Richtungen.<br>Linie 29A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Polizeieinsatz.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 29B:<br>Unregelmäßige Intervalle in beiden Richtungen.<br>Linie 29A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Polizeieinsatz.</p>",
-       "descriptionPlain": "Linie 29B: Unregelmäßige Intervalle in beiden Richtungen. Linie 29A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Polizeieinsatz.",
-       "title": "29B, 29A: Polizeieinsatz"
-      }
-     }
-    ],
-    "name": "I20261212-0017",
-    "owner": "WL",
-    "parentName": "I20261212-0017",
-    "priority": "1",
-    "reasonId": 47,
-    "reasonName": "Polizeieinsatz",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "29B",
-     "29A"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 229,
-      "lineName": "29B",
-      "vehicleType": "ptBusCity"
-     },
-     {
-      "lineId": 429,
-      "lineName": "29A",
-      "vehicleType": "ptBusCity"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-12T13:39:00.000+0100",
-     "lastUpdate": "2026-12-12T13:43:00.000+0100",
-     "resume": "2026-12-12T13:39:00.000+0100",
-     "start": "2026-12-12T13:39:00.000+0100"
-    },
-    "title": "29B, 29A: Polizeieinsatz"
-   },
    {
     "alertCause": "demonstration",
     "alertCauseId": 122,
@@ -206,8 +154,8 @@
     "status": "active",
     "time": {
      "created": "2026-12-12T15:17:00.000+0100",
-     "lastUpdate": "2026-12-12T15:17:00.000+0100",
-     "resume": "2026-12-12T15:17:00.000+0100",
+     "end": "2026-12-12T16:09:00.000+0100",
+     "lastUpdate": "2026-12-12T15:58:00.000+0100",
      "start": "2026-12-12T14:51:00.000+0100"
     },
     "title": "9: Feuerwehreinsatz"
@@ -303,6 +251,96 @@
     "title": "U3: Fahrzeugausfall wegen Verunreinigung"
    },
    {
+    "alertCause": "emergency medical services",
+    "alertCauseId": 14,
+    "attributes": {
+     "relatedLineTypes": {
+      "57A": "ptBusCity"
+     }
+    },
+    "description": "Linie 57A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Rettungseinsatz.",
+    "descriptionHTML": "<p>Linie 57A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Rettungseinsatz.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 57A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Rettungseinsatz.</p>",
+       "descriptionPlain": "Linie 57A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Rettungseinsatz.",
+       "title": "57A: Rettungseinsatz"
+      }
+     }
+    ],
+    "name": "I20261212-0026",
+    "owner": "WL",
+    "parentName": "I20261212-0026",
+    "priority": "1",
+    "reasonId": 9,
+    "reasonName": "Rettungseinsatz",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "57A"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 457,
+      "lineName": "57A",
+      "vehicleType": "ptBusCity"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-12T15:47:00.000+0100",
+     "lastUpdate": "2026-12-12T15:47:00.000+0100",
+     "resume": "2026-12-12T15:47:00.000+0100",
+     "start": "2026-12-12T15:47:00.000+0100"
+    },
+    "title": "57A: Rettungseinsatz"
+   },
+   {
+    "alertCause": "emergency medical services",
+    "alertCauseId": 14,
+    "attributes": {
+     "relatedLineTypes": {
+      "48A": "ptBusCity"
+     }
+    },
+    "description": "Linie 48A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Rettungseinsatz.",
+    "descriptionHTML": "<p>Linie 48A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Rettungseinsatz.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 48A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Rettungseinsatz.</p>",
+       "descriptionPlain": "Linie 48A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Rettungseinsatz.",
+       "title": "48A: Rettungseinsatz"
+      }
+     }
+    ],
+    "name": "I20261212-0027",
+    "owner": "WL",
+    "parentName": "I20261212-0027",
+    "priority": "1",
+    "reasonId": 9,
+    "reasonName": "Rettungseinsatz",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "48A"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 448,
+      "lineName": "48A",
+      "vehicleType": "ptBusCity"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-12T15:56:00.000+0100",
+     "lastUpdate": "2026-12-12T15:56:00.000+0100",
+     "resume": "2026-12-12T15:56:00.000+0100",
+     "start": "2026-12-12T15:56:00.000+0100"
+    },
+    "title": "48A: Rettungseinsatz"
+   },
+   {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
     "description": "Demonstration\nZüge halten bei Linie 2",
@@ -324,29 +362,6 @@
      "start": "2026-12-12T14:06:02.000+0100"
     },
     "title": "Demonstration\nZüge halten bei Linie 2"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Feuerwehreinsatz\nBetrieb ab Rosensteingasse",
-    "name": "R143-109",
-    "owner": "WL",
-    "parentName": "R143-109",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "9"
-    ],
-    "relatedStops": [
-     143
-    ],
-    "time": {
-     "end": "2026-12-12T15:56:00.000+0100",
-     "start": "2026-12-12T14:57:06.000+0100"
-    },
-    "title": "Feuerwehreinsatz\nBetrieb ab Rosensteingasse"
    },
    {
     "alertCause": "undefined alert cause",
@@ -482,29 +497,6 @@
      "start": "2026-12-12T14:03:35.000+0100"
     },
     "title": "Demonstration\nBetrieb ab Schwarzenbergplatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Verkehrsunfall\nBetrieb ab Jägerstraße",
-    "name": "R2203-112",
-    "owner": "WL",
-    "parentName": "R2203-112",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "12"
-    ],
-    "relatedStops": [
-     2203
-    ],
-    "time": {
-     "end": "2026-12-12T16:00:00.000+0100",
-     "start": "2026-12-12T13:57:34.000+0100"
-    },
-    "title": "Verkehrsunfall\nBetrieb ab Jägerstraße"
    },
    {
     "alertCause": "undefined alert cause",
@@ -1015,29 +1007,6 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Verkehrsunfall\nBetrieb ab Jägerstraße",
-    "name": "R387-112",
-    "owner": "WL",
-    "parentName": "R387-112",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "12"
-    ],
-    "relatedStops": [
-     387
-    ],
-    "time": {
-     "end": "2026-12-12T16:00:00.000+0100",
-     "start": "2026-12-12T14:01:02.000+0100"
-    },
-    "title": "Verkehrsunfall\nBetrieb ab Jägerstraße"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
     "description": "Bauarbeiten\nBetrieb ab Vivariumstraße 2",
     "name": "R3886-480",
     "owner": "WL",
@@ -1150,29 +1119,6 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nwegen Feuerwehreinsatz",
-    "name": "R521-142",
-    "owner": "WL",
-    "parentName": "R521-142",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "42"
-    ],
-    "relatedStops": [
-     521
-    ],
-    "time": {
-     "end": "2026-12-12T15:51:00.000+0100",
-     "start": "2026-12-12T14:52:07.000+0100"
-    },
-    "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
     "description": "Feuerwehreinsatz\nBetrieb ab Rosensteingasse",
     "name": "R524-109",
     "owner": "WL",
@@ -1238,98 +1184,6 @@
      "start": "2026-12-12T15:03:38.000+0100"
     },
     "title": "Feuerwehreinsatz\nBetrieb ab Rosensteingasse"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nwegen Feuerwehreinsatz",
-    "name": "R550-109",
-    "owner": "WL",
-    "parentName": "R550-109",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "9"
-    ],
-    "relatedStops": [
-     550
-    ],
-    "time": {
-     "end": "2026-12-12T15:55:00.000+0100",
-     "start": "2026-12-12T14:56:08.000+0100"
-    },
-    "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nwegen Feuerwehreinsatz",
-    "name": "R551-109",
-    "owner": "WL",
-    "parentName": "R551-109",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "9"
-    ],
-    "relatedStops": [
-     551
-    ],
-    "time": {
-     "end": "2026-12-12T15:55:00.000+0100",
-     "start": "2026-12-12T14:56:08.000+0100"
-    },
-    "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nwegen Feuerwehreinsatz",
-    "name": "R552-109",
-    "owner": "WL",
-    "parentName": "R552-109",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "9"
-    ],
-    "relatedStops": [
-     552
-    ],
-    "time": {
-     "end": "2026-12-12T15:55:00.000+0100",
-     "start": "2026-12-12T14:56:08.000+0100"
-    },
-    "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nwegen Feuerwehreinsatz",
-    "name": "R553-109",
-    "owner": "WL",
-    "parentName": "R553-109",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "9"
-    ],
-    "relatedStops": [
-     553
-    ],
-    "time": {
-     "end": "2026-12-12T15:55:00.000+0100",
-     "start": "2026-12-12T14:56:08.000+0100"
-    },
-    "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz"
    },
    {
     "alertCause": "undefined alert cause",

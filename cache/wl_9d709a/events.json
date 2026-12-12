@@ -470,18 +470,6 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
-    "title": "12: Verkehrsunfall Betrieb ab Jägerstraße",
-    "description": "Verkehrsunfall\nBetrieb ab Jägerstraße",
-    "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "441dc84f6141f818c828d94b28fc45e05a8436ca504876ea8201447c2067c209",
-    "pubDate": "2026-12-12T13:57:34+01:00",
-    "starts_at": "2026-12-12T14:01:02+01:00",
-    "ends_at": "2026-12-12T16:00:00+01:00",
-    "_identity": "wl|störung|L=12|D=2026-12-12|TK=verkehrsunfall betrieb ab jägerstrasse"
-  },
-  {
-    "source": "Wiener Linien",
-    "category": "Störung",
     "title": "12: Verkehrsunfall Züge halten bei Linie 31",
     "description": "Verkehrsunfall\nZüge halten bei Linie 31",
     "link": "https://www.wienerlinien.at/betriebsinfo",
@@ -554,22 +542,6 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
-    "title": "29A/29B: Polizeieinsatz",
-    "description": "Linie 29B: Unregelmäßige Intervalle in beiden Richtungen. Linie 29A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Polizeieinsatz.",
-    "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "7adf047f45b6452b1af517ee80d7fa5bdecbef4f95280b05406cf17829d54b8e",
-    "pubDate": "2026-12-12T13:39:00+01:00",
-    "starts_at": "2026-12-12T13:39:00+01:00",
-    "ends_at": null,
-    "_identity": "wl|störung|L=29A,29B|D=2026-12-12|TK=polizeieinsatz",
-    "_wl_ids": [
-      "I20261212-0017"
-    ],
-    "_incident_start": "2026-12-12T13:39:00+01:00"
-  },
-  {
-    "source": "Wiener Linien",
-    "category": "Störung",
     "title": "2A: Einkaufssamstag Kein Betrieb",
     "description": "Einkaufssamstag\nKein Betrieb",
     "link": "https://www.wienerlinien.at/betriebsinfo",
@@ -582,14 +554,34 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
-    "title": "42: Fahrtbehinderung wegen Feuerwehreinsatz",
-    "description": "Fahrtbehinderung\nwegen Feuerwehreinsatz",
+    "title": "48A: Rettungseinsatz",
+    "description": "Linie 48A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Rettungseinsatz.",
     "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "b34f0fda952402f692c12635a1908e2a423bbcc6bd0a2e557312f0f76484d5b3",
-    "pubDate": "2026-12-12T14:52:07+01:00",
-    "starts_at": "2026-12-12T14:52:07+01:00",
-    "ends_at": "2026-12-12T15:51:00+01:00",
-    "_identity": "wl|störung|L=42|D=2026-12-12|TK=feuerwehreinsatz"
+    "guid": "2d67d7e9c317d518f24f879879e1b8977cbc97545f7ebbc35fdd5aa8a7ec2e29",
+    "pubDate": "2026-12-12T15:56:00+01:00",
+    "starts_at": "2026-12-12T15:56:00+01:00",
+    "ends_at": null,
+    "_identity": "wl|störung|L=48A|D=2026-12-12|TK=rettungseinsatz",
+    "_wl_ids": [
+      "I20261212-0027"
+    ],
+    "_incident_start": "2026-12-12T15:56:00+01:00"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
+    "title": "57A: Rettungseinsatz",
+    "description": "Linie 57A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Rettungseinsatz.",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "a2ac5fae7e3f48a67607975b18dba585c5ef50bbf2cc22863a26b7cf93ff0890",
+    "pubDate": "2026-12-12T15:47:00+01:00",
+    "starts_at": "2026-12-12T15:47:00+01:00",
+    "ends_at": null,
+    "_identity": "wl|störung|L=57A|D=2026-12-12|TK=rettungseinsatz",
+    "_wl_ids": [
+      "I20261212-0026"
+    ],
+    "_incident_start": "2026-12-12T15:47:00+01:00"
   },
   {
     "source": "Wiener Linien",
@@ -652,7 +644,7 @@
     "guid": "f70728020da97caa07e51eff2736191c9f68e1ac73881b3b2ca28860486dd22d",
     "pubDate": "2026-12-12T14:51:00+01:00",
     "starts_at": "2026-12-12T15:04:08+01:00",
-    "ends_at": null,
+    "ends_at": "2026-12-12T16:09:00+01:00",
     "_identity": "wl|störung|L=9|D=2026-12-12|TK=feuerwehreinsatz",
     "_wl_ids": [
       "I20261212-0023"
