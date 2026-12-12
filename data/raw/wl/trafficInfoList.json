@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261212-0019, I20261212-0017, I20261212-0020, I20261212-0018, I20261212-0016"
+    "trafficInfoNameList": "I20261212-0018-F01, I20261212-0017, I20261212-0020, I20261212-0016"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R293-474, R3886-480, R1974-466, R3528-413, R3527-413, R665-413, R664-413, R3529-413, R2910-401, R2915-401, R2905-401, R2906-401, R2907-401, R2904-401, R2944-402, R2922-402, R2915-402, R2925-402, R2389-402, R2388-402, R2390-402, R3978-402, R3374-402, R3979-402, R326-112, R324-112, R323-112, R325-112, R2168-112, R2203-112, R2204-112, R3569-112, R3446-112, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R293-474, R3886-480, R1974-466, R3527-413, R3528-413, R664-413, R665-413, R3529-413, R2905-401, R2906-401, R2907-401, R2910-401, R2904-401, R2915-401, R2922-402, R2925-402, R2944-402, R2915-402, R2388-402, R2389-402, R2390-402, R3978-402, R3374-402, R3979-402, R323-112, R326-112, R324-112, R325-112, R2168-112, R2203-112, R2204-112, R3446-112, R3569-112, R387-112, R386-112, R2641-171, R2047-171, R81-171, R2046-171, R105-171, R2012-171, R2640-171, R2013-171, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -130,19 +130,19 @@
       "12": "ptTram"
      }
     },
-    "description": "Linie 12: Fahrtbehinderung in Richtung Hillerstraße. Voraussichtliche Dauer: 14:45 Uhr. Grund: Verkehrsunfall im Bereich Brigittaplatz.",
-    "descriptionHTML": "<p><strong>Linie 12:</strong><br>Fahrtbehinderung in Richtung Hillerstraße.</p><p>Voraussichtliche Dauer: 14:45 Uhr.</p><p>Grund: Verkehrsunfall im Bereich Brigittaplatz.</p>",
+    "description": "Linie 12: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 12: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p><strong>Linie 12:</strong><br>Fahrtbehinderung in Richtung Hillerstraße.</p><p>Voraussichtliche Dauer: 14:45 Uhr.</p><p>Grund: Verkehrsunfall im Bereich Brigittaplatz.</p>",
-       "descriptionPlain": "Linie 12: Fahrtbehinderung in Richtung Hillerstraße. Voraussichtliche Dauer: 14:45 Uhr. Grund: Verkehrsunfall im Bereich Brigittaplatz.",
+       "descriptionHtml": "<p>Linie 12: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 12: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
        "title": "12: Verkehrsunfall"
       }
      }
     ],
     "location": "Brigittaplatz",
-    "name": "I20261212-0018",
+    "name": "I20261212-0018-F01",
     "owner": "WL",
     "parentName": "I20261212-0018",
     "priority": "1",
@@ -161,59 +161,12 @@
     ],
     "status": "active",
     "time": {
-     "created": "2026-12-12T13:56:00.000+0100",
-     "lastUpdate": "2026-12-12T13:56:00.000+0100",
+     "created": "2026-12-12T14:17:00.000+0100",
+     "lastUpdate": "2026-12-12T14:17:00.000+0100",
+     "resume": "2026-12-12T14:17:00.000+0100",
      "start": "2026-12-12T13:55:00.000+0100"
     },
     "title": "12: Verkehrsunfall"
-   },
-   {
-    "alertCause": "miscellaneous",
-    "alertCauseId": 137,
-    "attributes": {
-     "relatedLineTypes": {
-      "U4": "ptMetro"
-     }
-    },
-    "description": "Linie U4: Unregelmäßige Intervalle in beiden Richtungen. Grund: Betriebsstörung.",
-    "descriptionHTML": "<p><strong>Linie U4:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Betriebsstörung.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p><strong>Linie U4:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Betriebsstörung.</p>",
-       "descriptionPlain": "Linie U4: Unregelmäßige Intervalle in beiden Richtungen. Grund: Betriebsstörung.",
-       "title": "U4: Betriebsstörung"
-      }
-     }
-    ],
-    "name": "I20261212-0019",
-    "owner": "WL",
-    "parentName": "I20261212-0019",
-    "priority": "1",
-    "reasonId": 14,
-    "reasonName": "Betriebsstörung",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "U4"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 304,
-      "lineName": "U4",
-      "vehicleType": "ptMetro"
-     }
-    ],
-    "relatedStops": [
-     4409
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-12T13:59:00.000+0100",
-     "lastUpdate": "2026-12-12T13:59:00.000+0100",
-     "resume": "2026-12-12T13:58:00.000+0100",
-     "start": "2026-12-12T13:58:00.000+0100"
-    },
-    "title": "U4: Betriebsstörung"
    },
    {
     "alertCause": "demonstration",
@@ -263,6 +216,29 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
+    "description": "Demonstration\nZüge halten bei Linie 2",
+    "name": "R105-171",
+    "owner": "WL",
+    "parentName": "R105-171",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "71"
+    ],
+    "relatedStops": [
+     105
+    ],
+    "time": {
+     "end": "2026-12-12T21:00:00.000+0100",
+     "start": "2026-12-12T14:06:02.000+0100"
+    },
+    "title": "Demonstration\nZüge halten bei Linie 2"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
     "description": "Bauarbeiten\nBusse halten Salvatorianerplatz",
     "name": "R1974-466",
     "owner": "WL",
@@ -282,6 +258,98 @@
      "start": "2026-12-12T04:40:08.000+0100"
     },
     "title": "Bauarbeiten\nBusse halten Salvatorianerplatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Demonstration\nBetrieb ab Rennweg",
+    "name": "R2012-171",
+    "owner": "WL",
+    "parentName": "R2012-171",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "71"
+    ],
+    "relatedStops": [
+     2012
+    ],
+    "time": {
+     "end": "2026-12-12T23:30:00.000+0100",
+     "start": "2026-12-12T14:07:33.000+0100"
+    },
+    "title": "Demonstration\nBetrieb ab Rennweg"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Demonstration\nZüge halten bei Linie O",
+    "name": "R2013-171",
+    "owner": "WL",
+    "parentName": "R2013-171",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "71"
+    ],
+    "relatedStops": [
+     2013
+    ],
+    "time": {
+     "end": "2026-12-12T23:15:00.000+0100",
+     "start": "2026-12-12T14:08:03.000+0100"
+    },
+    "title": "Demonstration\nZüge halten bei Linie O"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Demonstration\nUmleitung über O+1+2",
+    "name": "R2046-171",
+    "owner": "WL",
+    "parentName": "R2046-171",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "71"
+    ],
+    "relatedStops": [
+     2046
+    ],
+    "time": {
+     "end": "2026-12-12T23:00:00.000+0100",
+     "start": "2026-12-12T14:05:35.000+0100"
+    },
+    "title": "Demonstration\nUmleitung über O+1+2"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Demonstration\nBetrieb ab Schwarzenbergplatz",
+    "name": "R2047-171",
+    "owner": "WL",
+    "parentName": "R2047-171",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "71"
+    ],
+    "relatedStops": [
+     2047
+    ],
+    "time": {
+     "end": "2026-12-12T23:00:00.000+0100",
+     "start": "2026-12-12T14:03:35.000+0100"
+    },
+    "title": "Demonstration\nBetrieb ab Schwarzenbergplatz"
    },
    {
     "alertCause": "undefined alert cause",
@@ -309,7 +377,7 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nVerkehrsunfall",
+    "description": "Verkehrsunfall\nBetrieb ab Jägerstraße",
     "name": "R2203-112",
     "owner": "WL",
     "parentName": "R2203-112",
@@ -324,15 +392,15 @@
      2203
     ],
     "time": {
-     "end": "2026-12-12T14:57:00.000+0100",
+     "end": "2026-12-12T16:00:00.000+0100",
      "start": "2026-12-12T13:57:34.000+0100"
     },
-    "title": "Fahrtbehinderung\nVerkehrsunfall"
+    "title": "Verkehrsunfall\nBetrieb ab Jägerstraße"
    },
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nVerkehrsunfall",
+    "description": "Verkehrsunfall\nZüge halten bei Linie 31",
     "name": "R2204-112",
     "owner": "WL",
     "parentName": "R2204-112",
@@ -347,10 +415,10 @@
      2204
     ],
     "time": {
-     "end": "2026-12-12T14:57:00.000+0100",
+     "end": "2026-12-12T16:15:00.000+0100",
      "start": "2026-12-12T13:57:34.000+0100"
     },
-    "title": "Fahrtbehinderung\nVerkehrsunfall"
+    "title": "Verkehrsunfall\nZüge halten bei Linie 31"
    },
    {
     "alertCause": "undefined alert cause",
@@ -420,6 +488,52 @@
      "start": "2026-12-12T09:40:38.000+0100"
     },
     "title": "Einkaufssamstag\nKein Betrieb"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Demonstration\nBetrieb ab Rennweg",
+    "name": "R2640-171",
+    "owner": "WL",
+    "parentName": "R2640-171",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "71"
+    ],
+    "relatedStops": [
+     2640
+    ],
+    "time": {
+     "end": "2026-12-12T23:30:00.000+0100",
+     "start": "2026-12-12T14:07:34.000+0100"
+    },
+    "title": "Demonstration\nBetrieb ab Rennweg"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Demonstration\nBetrieb ab Schwarzenbergplatz",
+    "name": "R2641-171",
+    "owner": "WL",
+    "parentName": "R2641-171",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "71"
+    ],
+    "relatedStops": [
+     2641
+    ],
+    "time": {
+     "end": "2026-12-12T23:00:00.000+0100",
+     "start": "2026-12-12T14:03:33.000+0100"
+    },
+    "title": "Demonstration\nBetrieb ab Schwarzenbergplatz"
    },
    {
     "alertCause": "undefined alert cause",
@@ -907,6 +1021,52 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
+    "description": "Verkehrsunfall\nUmleitung über Linie 31",
+    "name": "R386-112",
+    "owner": "WL",
+    "parentName": "R386-112",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "12"
+    ],
+    "relatedStops": [
+     386
+    ],
+    "time": {
+     "end": "2026-12-12T20:00:00.000+0100",
+     "start": "2026-12-12T14:02:32.000+0100"
+    },
+    "title": "Verkehrsunfall\nUmleitung über Linie 31"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Verkehrsunfall\nBetrieb ab Jägerstraße",
+    "name": "R387-112",
+    "owner": "WL",
+    "parentName": "R387-112",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "12"
+    ],
+    "relatedStops": [
+     387
+    ],
+    "time": {
+     "end": "2026-12-12T16:00:00.000+0100",
+     "start": "2026-12-12T14:01:02.000+0100"
+    },
+    "title": "Verkehrsunfall\nBetrieb ab Jägerstraße"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
     "description": "Bauarbeiten\nBetrieb ab Vivariumstraße 2",
     "name": "R3886-480",
     "owner": "WL",
@@ -1018,6 +1178,29 @@
      "start": "2026-12-12T09:02:01.000+0100"
     },
     "title": "Einkaufssamstag\nBetrieb ab Neubaugasse "
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Demonstration\nZüge halten bei Linie 2",
+    "name": "R81-171",
+    "owner": "WL",
+    "parentName": "R81-171",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "71"
+    ],
+    "relatedStops": [
+     81
+    ],
+    "time": {
+     "end": "2026-12-12T23:30:00.000+0100",
+     "start": "2026-12-12T14:04:32.000+0100"
+    },
+    "title": "Demonstration\nZüge halten bei Linie 2"
    },
    {
     "alertCause": "undefined alert cause",
