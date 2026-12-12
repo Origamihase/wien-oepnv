@@ -642,6 +642,22 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
+    "title": "U3: Fahrzeugausfall wegen Verunreinigung",
+    "description": "Linie U3: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verunreinigung.",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "a29ee737d0354b77868b56af8e7c4198b51e0478a2bf7c21ea7695293828670c",
+    "pubDate": "2026-12-12T12:35:00+01:00",
+    "starts_at": "2026-12-12T12:35:00+01:00",
+    "ends_at": null,
+    "_identity": "wl|störung|L=U3|D=2026-12-12|TK=u3 fahrzeugausfall wegen verunreinigung",
+    "_wl_ids": [
+      "I20261212-0014"
+    ],
+    "_incident_start": "2026-12-12T12:35:00+01:00"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
     "title": "U4: Verspätungen",
     "description": "Linie U4: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
     "link": "https://www.wienerlinien.at/betriebsinfo",
@@ -654,6 +670,22 @@
       "I20261212-0013"
     ],
     "_incident_start": "2026-12-12T12:19:00+01:00"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
+    "title": "U6: Betriebsstörung",
+    "description": "Linie U6: Unregelmäßige Intervalle in beiden Richtungen. Grund: Betriebsstörung.",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "8436d7c372e35f229b7350ebb6a7860314ebdfa557555003150b65e6c0800f22",
+    "pubDate": "2026-12-12T12:58:00+01:00",
+    "starts_at": "2026-12-12T12:58:00+01:00",
+    "ends_at": null,
+    "_identity": "wl|störung|L=U6|D=2026-12-12|TK=u6 betriebsstörung",
+    "_wl_ids": [
+      "I20261212-0015"
+    ],
+    "_incident_start": "2026-12-12T12:58:00+01:00"
   },
   {
     "source": "Wiener Linien",
