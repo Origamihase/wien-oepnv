@@ -3,29 +3,37 @@
  "description": "Display-board tickers (stoerungkurz) of Wiener-Linien incidents WL marked resolved. src/providers/wl_resolved.py drops them while WL still sends them; key = name|start|title. owners: name|start of each ticker -> the incident its start dates, the ticker's title then and, for a ticker rewritten for a newer incident, that incident's begin (rewritten_starts).",
  "tickers": [],
  "owners": {
-  "R2204-112|2026-12-12T13:57:34.000+0100": {
-   "incident": "I20261212-0018",
-   "title": "Fahrtbehinderung\nVerkehrsunfall"
+  "R2160-131|2026-12-12T16:17:18.000+0100": {
+   "incident": "I20261212-0029",
+   "title": "Fahrtbehinderung\nFalschparker"
+  },
+  "R2161-131|2026-12-12T16:17:18.000+0100": {
+   "incident": "I20261212-0029",
+   "title": "Fahrtbehinderung\nFalschparker"
+  },
+  "R2162-131|2026-12-12T16:17:18.000+0100": {
+   "incident": "I20261212-0029",
+   "title": "Fahrtbehinderung\nFalschparker"
+  },
+  "R2193-131|2026-12-12T16:18:48.000+0100": {
+   "incident": "I20261212-0029",
+   "title": "Falschparker\nZüge halten bei Linie 12"
+  },
+  "R2195-131|2026-12-12T16:19:18.000+0100": {
+   "incident": "I20261212-0029",
+   "title": "Falschparker\nBetrieb ab Gaußplatz"
+  },
+  "R2196-131|2026-12-12T16:19:18.000+0100": {
+   "incident": "I20261212-0029",
+   "title": "Falschparker\nBetrieb ab Gaußplatz"
+  },
+  "R2198-131|2026-12-12T16:09:17.000+0100": {
+   "incident": "I20261212-0029",
+   "title": "Fahrtbehinderung\nFalschparker"
   },
   "R386-112|2026-12-12T14:02:32.000+0100": {
    "incident": "I20261212-0018",
    "title": "Verkehrsunfall\nUmleitung über Linie 31"
-  },
-  "R521-109|2026-12-12T15:04:08.000+0100": {
-   "incident": "I20261212-0023",
-   "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz"
-  },
-  "R524-109|2026-12-12T15:03:38.000+0100": {
-   "incident": "I20261212-0023",
-   "title": "Feuerwehreinsatz\nBetrieb ab Rosensteingasse"
-  },
-  "R525-109|2026-12-12T15:03:38.000+0100": {
-   "incident": "I20261212-0023",
-   "title": "Feuerwehreinsatz\nBetrieb ab Rosensteingasse"
-  },
-  "R526-109|2026-12-12T15:03:38.000+0100": {
-   "incident": "I20261212-0023",
-   "title": "Feuerwehreinsatz\nBetrieb ab Rosensteingasse"
   }
  }
 }
