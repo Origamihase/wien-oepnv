@@ -2,6 +2,13 @@
  "data": {
   "trafficInfoCategories": [
    {
+    "id": 2,
+    "name": "stoerunglang",
+    "refTrafficInfoCategoryGroupId": 1,
+    "title": "Störung Lang",
+    "trafficInfoNameList": "I20261212-0005, I20261212-0006"
+   },
+   {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
@@ -17,6 +24,98 @@
    }
   ],
   "trafficInfos": [
+   {
+    "alertCause": "defective vehicle",
+    "alertCauseId": 53,
+    "attributes": {
+     "relatedLineTypes": {
+      "U4": "ptMetro"
+     }
+    },
+    "description": "Linie U4: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
+    "descriptionHTML": "<p><strong>Linie U4:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Schadhaftes Fahrzeug.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p><strong>Linie U4:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Schadhaftes Fahrzeug.</p>",
+       "descriptionPlain": "Linie U4: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
+       "title": "U4: Verspätungen"
+      }
+     }
+    ],
+    "name": "I20261212-0005",
+    "owner": "WL",
+    "parentName": "I20261212-0005",
+    "priority": "1",
+    "reasonId": 20,
+    "reasonName": "Schadhaftes Fahrzeug",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "U4"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 304,
+      "lineName": "U4",
+      "vehicleType": "ptMetro"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-12T10:22:00.000+0100",
+     "lastUpdate": "2026-12-12T10:22:00.000+0100",
+     "resume": "2026-12-12T10:21:00.000+0100",
+     "start": "2026-12-12T10:21:00.000+0100"
+    },
+    "title": "U4: Verspätungen"
+   },
+   {
+    "alertCause": "defective vehicle",
+    "alertCauseId": 53,
+    "attributes": {
+     "relatedLineTypes": {
+      "U2": "ptMetro"
+     }
+    },
+    "description": "Linie U2: Fahrtbehinderung in Richtung Karlsplatz. Voraussichtliche Dauer: 10:50 Uhr. Grund: Schadhaftes Fahrzeug im Haltestellenbereich Donaumarina.",
+    "descriptionHTML": "<p><strong>Linie U2:</strong><br>Fahrtbehinderung in Richtung Karlsplatz.<br></p><p>Voraussichtliche Dauer: 10:50 Uhr.</p><p>Grund: Schadhaftes Fahrzeug im Haltestellenbereich Donaumarina.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p><strong>Linie U2:</strong><br>Fahrtbehinderung in Richtung Karlsplatz.<br></p><p>Voraussichtliche Dauer: 10:50 Uhr.</p><p>Grund: Schadhaftes Fahrzeug im Haltestellenbereich Donaumarina.</p>",
+       "descriptionPlain": "Linie U2: Fahrtbehinderung in Richtung Karlsplatz. Voraussichtliche Dauer: 10:50 Uhr. Grund: Schadhaftes Fahrzeug im Haltestellenbereich Donaumarina.",
+       "title": "U2: Schadhaftes Fahrzeug"
+      }
+     }
+    ],
+    "name": "I20261212-0006",
+    "owner": "WL",
+    "parentName": "I20261212-0006",
+    "priority": "1",
+    "reasonId": 20,
+    "reasonName": "Schadhaftes Fahrzeug",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "U2"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 302,
+      "lineName": "U2",
+      "vehicleType": "ptMetro"
+     }
+    ],
+    "relatedStops": [
+     4255
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-12T10:26:00.000+0100",
+     "lastUpdate": "2026-12-12T10:26:00.000+0100",
+     "start": "2026-12-12T10:25:00.000+0100"
+    },
+    "title": "U2: Schadhaftes Fahrzeug"
+   },
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
