@@ -1,8 +1,8 @@
 {
  "version": 1,
  "description": "Feed-Wächter (scripts/feed_watch.py): the rules the last Update run broke, with the state the next run needs. A finding is a note; the feed is never changed. See docs/reference/feed_watch.md.",
- "updated": "2026-12-12T22:30:44.220406+00:00",
- "built": "2026-12-12T23:30:36+01:00",
+ "updated": "2026-12-12T23:00:42.240904+00:00",
+ "built": "2026-12-13T00:00:37+01:00",
  "findings": [
   {
    "rule": "quelle-einbruch",
@@ -15,17 +15,21 @@
  "rules": {
   "quelle-einbruch": {
    "since": "2026-12-12T22:00:42.455322+00:00",
-   "last": "2026-12-12T22:30:44.220406+00:00",
+   "last": "2026-12-12T23:00:42.240904+00:00",
    "held_runs": 0,
    "issue": 2261
   }
  },
  "previous_feed": {
-  "built": "2026-12-12T23:30:36+01:00",
+  "built": "2026-12-13T00:00:37+01:00",
   "items": [
    {
     "title": "S80: Wien Hütteldorf ↔ Wien Meidling",
-    "time_line": "Ab So 13.12. bis 11.12.2027"
+    "time_line": "Bis 11.12.2027"
+   },
+   {
+    "title": "18: Laufveranstaltung",
+    "time_line": "Heute"
    },
    {
     "title": "47A: Klinik Penzing",
@@ -44,12 +48,8 @@
     "time_line": "Seit 05.12."
    },
    {
-    "title": "18: Laufveranstaltung",
-    "time_line": "Am So 13.12."
-   },
-   {
     "title": "1A/2A/3A/13A: Weihnachtseinkaufstage 2026",
-    "time_line": "Bis 19.12."
+    "time_line": "Bis Sa 19.12."
    },
    {
     "title": "11: Haltestellenverlegung",
@@ -67,26 +67,6 @@
  },
  "seit_zu_frueh": [],
  "samples": [
-  {
-   "t": "2026-12-05T22:30:51.129924+00:00",
-   "raw": {
-    "wl-stoerungen": 47,
-    "wl-hinweise": 64,
-    "oebb": 110,
-    "baustellen-linien": 42,
-    "baustellen-punkte": 10
-   },
-   "discarded": {
-    "wl": 15,
-    "oebb": 97,
-    "baustellen": 48
-   },
-   "cache": {
-    "baustellen": 2,
-    "oebb": 7,
-    "wl": 60
-   }
-  },
   {
    "t": "2026-12-05T23:00:53.376632+00:00",
    "raw": {
@@ -6826,17 +6806,37 @@
     "oebb": 9,
     "wl": 43
    }
+  },
+  {
+   "t": "2026-12-12T23:00:42.240904+00:00",
+   "raw": {
+    "wl-stoerungen": 8,
+    "wl-hinweise": 73,
+    "oebb": 104,
+    "baustellen-linien": 37,
+    "baustellen-punkte": 10
+   },
+   "discarded": {
+    "wl": 23,
+    "oebb": 86,
+    "baustellen": 43
+   },
+   "cache": {
+    "baustellen": 2,
+    "oebb": 9,
+    "wl": 43
+   }
   }
  ],
  "fetch": {
   "wl": {
-   "last_ok": "2026-12-12T22:30:44.220406+00:00"
+   "last_ok": "2026-12-12T23:00:42.240904+00:00"
   },
   "oebb": {
-   "last_ok": "2026-12-12T22:30:44.220406+00:00"
+   "last_ok": "2026-12-12T23:00:42.240904+00:00"
   },
   "baustellen": {
-   "last_ok": "2026-12-12T22:30:44.220406+00:00"
+   "last_ok": "2026-12-12T23:00:42.240904+00:00"
   }
  }
 }
