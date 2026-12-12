@@ -8,7 +8,7 @@
     <atom:link rel="self" type="application/rss+xml" href="https://origamihase.github.io/wien-oepnv/feed.xml" />
     <language>de</language>
     <copyright>Inoffizielles Projekt ohne Verbindung zu Wiener Linien, ÖBB, Stadt Wien und VOR/VAO; maßgeblich sind die verlinkten Originalmeldungen. Code: MIT-Lizenz. Die Meldungstexte bleiben bei ihren Quellen und sind für den Feed gekürzt und bearbeitet: Wiener Linien und Stadt Wien – data.wien.gv.at (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/), ÖBB (© ÖBB, keine offene Lizenz). GeoRSS-Koordinaten: Datenquelle: ÖBB-Infrastruktur AG (https://infrastruktur.oebb.at/de/; GeoNetz, CC BY 3.0 AT, https://creativecommons.org/licenses/by/3.0/at/deed.de), Wiener Linien (OGD-Haltestellen) und Stadt Wien – data.wien.gv.at (CC BY 4.0). Stammstrecken-Daten: Grundlage ist der VAO-„Start“-Zugang der Verkehrsauskunft Österreich VAO GmbH. Details: https://github.com/Origamihase/wien-oepnv/blob/main/NOTICE.md</copyright>
-    <lastBuildDate>Sat, 12 Dec 2026 11:30:39 +0100</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 12:00:53 +0100</lastBuildDate>
     <ttl>15</ttl>
     <item>
       <title><![CDATA[49: Verspätungen]]></title>
@@ -20,6 +20,7 @@
       <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
       <ext:first_seen>Sat, 12 Dec 2026 11:23:00 +0100</ext:first_seen>
       <ext:starts_at>Sat, 12 Dec 2026 11:23:00 +0100</ext:starts_at>
+      <ext:ends_at>Sat, 12 Dec 2026 12:16:00 +0100</ext:ends_at>
       <description>Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug. [Seit 11:23]</description>
       <content:encoded><![CDATA[Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.<br/>[Seit 11:23]]]></content:encoded>
     </item>
@@ -33,21 +34,8 @@
       <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
       <ext:first_seen>Sat, 12 Dec 2026 11:14:00 +0100</ext:first_seen>
       <ext:starts_at>Sat, 12 Dec 2026 11:14:00 +0100</ext:starts_at>
-      <description>Fahrtbehinderung in Richtung Stefan-Fadinger-Platz. Voraussichtlich bis 11:35 Uhr. Grund: Verkehrsunfall im Bereich Löwengasse 2. [Seit 11:14]</description>
-      <content:encoded><![CDATA[Fahrtbehinderung in Richtung Stefan-Fadinger-Platz. Voraussichtlich bis 11:35 Uhr. Grund: Verkehrsunfall im Bereich Löwengasse 2.<br/>[Seit 11:14]]]></content:encoded>
-    </item>
-    <item>
-      <title><![CDATA[74A: Ampelstörung]]></title>
-      <link>https://www.wienerlinien.at/betriebsinfo</link>
-      <guid isPermaLink="false">e65698250ca12d5e64df5ff9f4352b26376ae4e1c26923055e4ce2a7a534feeb</guid>
-      <pubDate>Sat, 12 Dec 2026 10:36:00 +0100</pubDate>
-      <source url="https://www.wienerlinien.at/betriebsinfo">Wiener Linien</source>
-      <enclosure url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" length="281823" type="image/jpeg" />
-      <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
-      <ext:first_seen>Sat, 12 Dec 2026 11:00:49 +0100</ext:first_seen>
-      <ext:starts_at>Sat, 12 Dec 2026 10:36:00 +0100</ext:starts_at>
-      <description>Betrieb ab Landstraße. [Seit 10:36]</description>
-      <content:encoded><![CDATA[Betrieb ab Landstraße.<br/>[Seit 10:36]]]></content:encoded>
+      <description>Fahrtbehinderung in Richtung Stefan-Fadinger-Platz. Grund: Verkehrsunfall im Bereich Löwengasse 2. [Seit 11:14]</description>
+      <content:encoded><![CDATA[Fahrtbehinderung in Richtung Stefan-Fadinger-Platz. Grund: Verkehrsunfall im Bereich Löwengasse 2.<br/>[Seit 11:14]]]></content:encoded>
     </item>
     <item>
       <title><![CDATA[66A: Rettungseinsatz]]></title>
@@ -58,9 +46,9 @@
       <enclosure url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" length="281823" type="image/jpeg" />
       <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
       <ext:first_seen>Sat, 12 Dec 2026 10:41:00 +0100</ext:first_seen>
-      <ext:starts_at>Sat, 12 Dec 2026 10:56:15 +0100</ext:starts_at>
-      <description>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen. [Seit 10:41]</description>
-      <content:encoded><![CDATA[Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.<br/>[Seit 10:41]]]></content:encoded>
+      <ext:starts_at>Sat, 12 Dec 2026 10:42:15 +0100</ext:starts_at>
+      <description>Betrieb ab Pfarrgasse. Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen. [Seit 10:41]</description>
+      <content:encoded><![CDATA[Betrieb ab Pfarrgasse. Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.<br/>[Seit 10:41]]]></content:encoded>
     </item>
     <item>
       <title><![CDATA[U2: Schadhaftes Fahrzeug]]></title>
@@ -144,6 +132,20 @@
       <georss:line>48.197671 16.261209 48.174500 16.333796</georss:line>
       <description>Wegen Bauarbeiten können von 13.12.2026 bis 11.12.2027 keine S80-Züge fahren. Ein Schienenersatzverkehr mit Autobussen wird für Sie eingerichtet. [Ab So 13.12. bis 11.12.2027]</description>
       <content:encoded><![CDATA[Wegen Bauarbeiten können von 13.12.2026 bis 11.12.2027 keine S80-Züge fahren. Ein Schienenersatzverkehr mit Autobussen wird für Sie eingerichtet.<br/>[Ab So 13.12. bis 11.12.2027]]]></content:encoded>
+    </item>
+    <item>
+      <title><![CDATA[47A: Klinik Penzing]]></title>
+      <link>https://www.wienerlinien.at/betriebsinfo</link>
+      <guid isPermaLink="false">a541a3963f209020528c17e0a2d51b16b884cc7df380cad68e562520ebef3091</guid>
+      <pubDate>Thu, 10 Dec 2026 16:08:00 +0100</pubDate>
+      <source url="https://www.wienerlinien.at/betriebsinfo">Wiener Linien</source>
+      <enclosure url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" length="281823" type="image/jpeg" />
+      <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
+      <ext:first_seen>Thu, 10 Dec 2026 16:08:00 +0100</ext:first_seen>
+      <ext:starts_at>Mon, 14 Dec 2026 00:00:00 +0100</ext:starts_at>
+      <georss:point>48.205224 16.272424</georss:point>
+      <description>Sanatoriumstraße ggü. 2 → etwa 50 Meter in Richtung Raimannstraße. Haltestellenverlegung der Linie 47A in Richtung Unter-St.-Veit. Grund: Straßenbau. [Ab Mo 14.12.]</description>
+      <content:encoded><![CDATA[Sanatoriumstraße ggü. 2 → etwa 50 Meter in Richtung Raimannstraße. Haltestellenverlegung der Linie 47A in Richtung Unter-St.-Veit. Grund: Straßenbau.<br/>[Ab Mo 14.12.]]]></content:encoded>
     </item>
   </channel>
 </rss>
