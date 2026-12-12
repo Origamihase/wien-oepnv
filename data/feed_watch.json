@@ -1,27 +1,27 @@
 {
  "version": 1,
  "description": "Feed-Wächter (scripts/feed_watch.py): the rules the last Update run broke, with the state the next run needs. A finding is a note; the feed is never changed. See docs/reference/feed_watch.md.",
- "updated": "2026-12-12T08:01:12.814718+00:00",
- "built": "2026-12-12T09:00:58+01:00",
+ "updated": "2026-12-12T08:30:51.891316+00:00",
+ "built": "2026-12-12T09:30:41+01:00",
  "findings": [
   {
    "rule": "quelle-einbruch",
    "title": "Quelle liefert deutlich weniger",
    "rank": "Quelle",
    "subject": "wl-stoerungen",
-   "text": "10 Meldungen, üblich 33"
+   "text": "13 Meldungen, üblich 33"
   }
  ],
  "rules": {
   "quelle-einbruch": {
    "since": "2026-12-12T01:00:37.618578+00:00",
-   "last": "2026-12-12T08:01:12.814718+00:00",
+   "last": "2026-12-12T08:30:51.891316+00:00",
    "held_runs": 0,
    "issue": 2261
   }
  },
  "previous_feed": {
-  "built": "2026-12-12T09:00:58+01:00",
+  "built": "2026-12-12T09:30:41+01:00",
   "items": [
    {
     "title": "13A: Einkaufssamstag",
@@ -6806,17 +6806,37 @@
     "oebb": 9,
     "wl": 45
    }
+  },
+  {
+   "t": "2026-12-12T08:30:51.891316+00:00",
+   "raw": {
+    "wl-stoerungen": 13,
+    "wl-hinweise": 75,
+    "oebb": 121,
+    "baustellen-linien": 37,
+    "baustellen-punkte": 10
+   },
+   "discarded": {
+    "wl": 24,
+    "oebb": 101,
+    "baustellen": 43
+   },
+   "cache": {
+    "baustellen": 2,
+    "oebb": 9,
+    "wl": 47
+   }
   }
  ],
  "fetch": {
   "wl": {
-   "last_ok": "2026-12-12T08:01:12.814718+00:00"
+   "last_ok": "2026-12-12T08:30:51.891316+00:00"
   },
   "oebb": {
-   "last_ok": "2026-12-12T08:01:12.814718+00:00"
+   "last_ok": "2026-12-12T08:30:51.891316+00:00"
   },
   "baustellen": {
-   "last_ok": "2026-12-12T08:01:12.814718+00:00"
+   "last_ok": "2026-12-12T08:30:51.891316+00:00"
   }
  }
 }

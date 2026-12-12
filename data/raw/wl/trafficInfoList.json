@@ -6,7 +6,7 @@
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R293-474, R3886-480, R1974-466, R3527-413, R3528-413, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R293-474, R3886-480, R1974-466, R3528-413, R3527-413, R664-413, R665-413, R3529-413, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -112,6 +112,29 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
+    "description": "Einkaufssamstag\nBusse halten Neubaugasse 69",
+    "name": "R3529-413",
+    "owner": "WL",
+    "parentName": "R3529-413",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "13A"
+    ],
+    "relatedStops": [
+     3529
+    ],
+    "time": {
+     "end": "2026-12-12T19:30:00.000+0100",
+     "start": "2026-12-12T09:09:36.000+0100"
+    },
+    "title": "Einkaufssamstag\nBusse halten Neubaugasse 69"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
     "description": "Bauarbeiten\nBetrieb ab Vivariumstraße 2",
     "name": "R3886-480",
     "owner": "WL",
@@ -131,6 +154,52 @@
      "start": "2026-12-12T00:00:24.000+0100"
     },
     "title": "Bauarbeiten\nBetrieb ab Vivariumstraße 2"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Einkaufssamstag\nBetrieb ab Neubaugasse ",
+    "name": "R664-413",
+    "owner": "WL",
+    "parentName": "R664-413",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "13A"
+    ],
+    "relatedStops": [
+     664
+    ],
+    "time": {
+     "end": "2026-12-12T19:30:00.000+0100",
+     "start": "2026-12-12T09:02:01.000+0100"
+    },
+    "title": "Einkaufssamstag\nBetrieb ab Neubaugasse "
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Einkaufssamstag\nBetrieb ab Neubaugasse ",
+    "name": "R665-413",
+    "owner": "WL",
+    "parentName": "R665-413",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "13A"
+    ],
+    "relatedStops": [
+     665
+    ],
+    "time": {
+     "end": "2026-12-12T19:30:00.000+0100",
+     "start": "2026-12-12T09:02:01.000+0100"
+    },
+    "title": "Einkaufssamstag\nBetrieb ab Neubaugasse "
    },
    {
     "alertCause": "undefined alert cause",
