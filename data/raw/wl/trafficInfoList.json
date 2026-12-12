@@ -6,7 +6,7 @@
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R293-474, R3886-480, R1974-466, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R293-474, R3886-480, R1974-466, R3527-413, R3528-413, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -62,6 +62,52 @@
      "start": "2026-12-12T00:00:23.000+0100"
     },
     "title": "Bauarbeiten\nEinstieg Leberstraße vor S-Bahn-Gebäude"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Einkaufssamstag\nBetrieb ab Neubaugasse, Burggasse",
+    "name": "R3527-413",
+    "owner": "WL",
+    "parentName": "R3527-413",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "13A"
+    ],
+    "relatedStops": [
+     3527
+    ],
+    "time": {
+     "end": "2026-12-12T19:30:00.000+0100",
+     "start": "2026-12-12T09:00:05.000+0100"
+    },
+    "title": "Einkaufssamstag\nBetrieb ab Neubaugasse, Burggasse"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Einkaufssamstag\nBetrieb ab Neubaugasse, Burggasse",
+    "name": "R3528-413",
+    "owner": "WL",
+    "parentName": "R3528-413",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "13A"
+    ],
+    "relatedStops": [
+     3528
+    ],
+    "time": {
+     "end": "2026-12-12T19:30:00.000+0100",
+     "start": "2026-12-12T09:00:05.000+0100"
+    },
+    "title": "Einkaufssamstag\nBetrieb ab Neubaugasse, Burggasse"
    },
    {
     "alertCause": "undefined alert cause",

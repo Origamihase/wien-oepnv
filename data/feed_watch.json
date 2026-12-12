@@ -1,28 +1,32 @@
 {
  "version": 1,
  "description": "Feed-Wächter (scripts/feed_watch.py): the rules the last Update run broke, with the state the next run needs. A finding is a note; the feed is never changed. See docs/reference/feed_watch.md.",
- "updated": "2026-12-12T07:30:38.237545+00:00",
- "built": "2026-12-12T08:30:32+01:00",
+ "updated": "2026-12-12T08:01:12.814718+00:00",
+ "built": "2026-12-12T09:00:58+01:00",
  "findings": [
   {
    "rule": "quelle-einbruch",
    "title": "Quelle liefert deutlich weniger",
    "rank": "Quelle",
    "subject": "wl-stoerungen",
-   "text": "8 Meldungen, üblich 34"
+   "text": "10 Meldungen, üblich 33"
   }
  ],
  "rules": {
   "quelle-einbruch": {
    "since": "2026-12-12T01:00:37.618578+00:00",
-   "last": "2026-12-12T07:30:38.237545+00:00",
+   "last": "2026-12-12T08:01:12.814718+00:00",
    "held_runs": 0,
    "issue": 2261
   }
  },
  "previous_feed": {
-  "built": "2026-12-12T08:30:32+01:00",
+  "built": "2026-12-12T09:00:58+01:00",
   "items": [
+   {
+    "title": "13A: Einkaufssamstag",
+    "time_line": "Seit 09:00"
+   },
    {
     "title": "71: Demonstration",
     "time_line": "Heute"
@@ -58,55 +62,11 @@
    {
     "title": "11: Haltestellenverlegung",
     "time_line": "Bis Fr 18.12."
-   },
-   {
-    "title": "52A/43B/52B: Ulmenstraße",
-    "time_line": "Seit 23.11."
    }
   ]
  },
  "seit_zu_frueh": [],
  "samples": [
-  {
-   "t": "2026-12-05T07:30:52.126841+00:00",
-   "raw": {
-    "wl-stoerungen": 44,
-    "wl-hinweise": 65,
-    "oebb": 110,
-    "baustellen-linien": 42,
-    "baustellen-punkte": 10
-   },
-   "discarded": {
-    "wl": 16,
-    "oebb": 97,
-    "baustellen": 48
-   },
-   "cache": {
-    "baustellen": 2,
-    "oebb": 7,
-    "wl": 65
-   }
-  },
-  {
-   "t": "2026-12-05T08:00:53.984427+00:00",
-   "raw": {
-    "wl-stoerungen": 43,
-    "wl-hinweise": 65,
-    "oebb": 110,
-    "baustellen-linien": 42,
-    "baustellen-punkte": 10
-   },
-   "discarded": {
-    "wl": 16,
-    "oebb": 97,
-    "baustellen": 48
-   },
-   "cache": {
-    "baustellen": 2,
-    "oebb": 7,
-    "wl": 64
-   }
-  },
   {
    "t": "2026-12-05T08:30:52.272861+00:00",
    "raw": {
@@ -6826,17 +6786,37 @@
     "oebb": 9,
     "wl": 44
    }
+  },
+  {
+   "t": "2026-12-12T08:01:12.814718+00:00",
+   "raw": {
+    "wl-stoerungen": 10,
+    "wl-hinweise": 75,
+    "oebb": 122,
+    "baustellen-linien": 37,
+    "baustellen-punkte": 10
+   },
+   "discarded": {
+    "wl": 24,
+    "oebb": 102,
+    "baustellen": 43
+   },
+   "cache": {
+    "baustellen": 2,
+    "oebb": 9,
+    "wl": 45
+   }
   }
  ],
  "fetch": {
   "wl": {
-   "last_ok": "2026-12-12T07:30:38.237545+00:00"
+   "last_ok": "2026-12-12T08:01:12.814718+00:00"
   },
   "oebb": {
-   "last_ok": "2026-12-12T07:30:38.237545+00:00"
+   "last_ok": "2026-12-12T08:01:12.814718+00:00"
   },
   "baustellen": {
-   "last_ok": "2026-12-12T07:30:38.237545+00:00"
+   "last_ok": "2026-12-12T08:01:12.814718+00:00"
   }
  }
 }
