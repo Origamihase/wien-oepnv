@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261212-0018-F01, I20261212-0017, I20261212-0020, I20261212-0016"
+    "trafficInfoNameList": "I20261212-0023, I20261212-0017, I20261212-0020, I20261212-0022, I20261212-0021, I20261212-0024"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R293-474, R3886-480, R1974-466, R3527-413, R3528-413, R664-413, R665-413, R3529-413, R2905-401, R2906-401, R2907-401, R2910-401, R2904-401, R2915-401, R2922-402, R2925-402, R2944-402, R2915-402, R2388-402, R2389-402, R2390-402, R3978-402, R3374-402, R3979-402, R323-112, R326-112, R324-112, R325-112, R2168-112, R2203-112, R2204-112, R3446-112, R3569-112, R387-112, R386-112, R2641-171, R2047-171, R81-171, R2046-171, R105-171, R2012-171, R2640-171, R2013-171, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R293-474, R3886-480, R1974-466, R3527-413, R3528-413, R664-413, R665-413, R3529-413, R2910-401, R2915-401, R2905-401, R2906-401, R2907-401, R2904-401, R2925-402, R2922-402, R2915-402, R2944-402, R2388-402, R2389-402, R2390-402, R3374-402, R3978-402, R3979-402, R2203-112, R2204-112, R387-112, R386-112, R2641-171, R2047-171, R81-171, R2046-171, R105-171, R2012-171, R2640-171, R2013-171, R521-142, R550-109, R551-109, R552-109, R553-109, R143-109, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -24,52 +24,6 @@
    }
   ],
   "trafficInfos": [
-   {
-    "alertCause": "vehicle on the line",
-    "alertCauseId": 71,
-    "attributes": {
-     "relatedLineTypes": {
-      "37": "ptTram"
-     }
-    },
-    "description": "Linie 37: Unregelmäßige Intervalle in beiden Richtungen. Grund: Falschparker.",
-    "descriptionHTML": "<p><strong>Linie 37:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Falschparker.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p><strong>Linie 37:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Falschparker.</p>",
-       "descriptionPlain": "Linie 37: Unregelmäßige Intervalle in beiden Richtungen. Grund: Falschparker.",
-       "title": "37: Falschparker"
-      }
-     }
-    ],
-    "location": "Geweygasse",
-    "name": "I20261212-0016",
-    "owner": "WL",
-    "parentName": "I20261212-0016",
-    "priority": "1",
-    "reasonId": 25,
-    "reasonName": "Falschparker",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "37"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 137,
-      "lineName": "37",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-12T13:25:00.000+0100",
-     "lastUpdate": "2026-12-12T13:31:00.000+0100",
-     "resume": "2026-12-12T13:18:00.000+0100",
-     "start": "2026-12-12T13:18:00.000+0100"
-    },
-    "title": "37: Falschparker"
-   },
    {
     "alertCause": "police activity",
     "alertCauseId": 3,
@@ -123,52 +77,6 @@
     "title": "29B, 29A: Polizeieinsatz"
    },
    {
-    "alertCause": "accident",
-    "alertCauseId": 77,
-    "attributes": {
-     "relatedLineTypes": {
-      "12": "ptTram"
-     }
-    },
-    "description": "Linie 12: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 12: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 12: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 12: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "12: Verkehrsunfall"
-      }
-     }
-    ],
-    "location": "Brigittaplatz",
-    "name": "I20261212-0018-F01",
-    "owner": "WL",
-    "parentName": "I20261212-0018",
-    "priority": "1",
-    "reasonId": 12,
-    "reasonName": "Verkehrsunfall",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "12"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 112,
-      "lineName": "12",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-12T14:17:00.000+0100",
-     "lastUpdate": "2026-12-12T14:17:00.000+0100",
-     "resume": "2026-12-12T14:17:00.000+0100",
-     "start": "2026-12-12T13:55:00.000+0100"
-    },
-    "title": "12: Verkehrsunfall"
-   },
-   {
     "alertCause": "demonstration",
     "alertCauseId": 122,
     "attributes": {
@@ -214,6 +122,185 @@
     "title": "71: Demonstration"
    },
    {
+    "alertCause": "demonstration",
+    "alertCauseId": 122,
+    "attributes": {
+     "relatedLineTypes": {
+      "D": "ptTram"
+     }
+    },
+    "description": "Linie D: Unregelmäßige Intervalle in beiden Richtungen. Grund: Demonstration.",
+    "descriptionHTML": "<p><strong>Linie D:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Demonstration.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p><strong>Linie D:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Demonstration.</p>",
+       "descriptionPlain": "Linie D: Unregelmäßige Intervalle in beiden Richtungen. Grund: Demonstration.",
+       "title": "D: Demonstration"
+      }
+     }
+    ],
+    "name": "I20261212-0021",
+    "owner": "WL",
+    "parentName": "I20261212-0021",
+    "priority": "1",
+    "reasonId": 22,
+    "reasonName": "Demonstration",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "D"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 136,
+      "lineName": "D",
+      "vehicleType": "ptTram"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-12T14:33:00.000+0100",
+     "lastUpdate": "2026-12-12T14:33:00.000+0100",
+     "resume": "2026-12-12T14:33:00.000+0100",
+     "start": "2026-12-12T14:33:00.000+0100"
+    },
+    "title": "D: Demonstration"
+   },
+   {
+    "alertCause": "heavy traffic",
+    "alertCauseId": 60,
+    "attributes": {
+     "relatedLineTypes": {
+      "O": "ptTram"
+     }
+    },
+    "description": "Linie O: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsüberlastung.",
+    "descriptionHTML": "<p><strong>Linie O:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br></p><p>Grund: Verkehrsüberlastung.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p><strong>Linie O:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br></p><p>Grund: Verkehrsüberlastung.</p>",
+       "descriptionPlain": "Linie O: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsüberlastung.",
+       "title": "O: Verkehrsüberlastung"
+      }
+     }
+    ],
+    "name": "I20261212-0022",
+    "owner": "WL",
+    "parentName": "I20261212-0022",
+    "priority": "1",
+    "reasonId": 46,
+    "reasonName": "Verkehrsüberlastung",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "O"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 170,
+      "lineName": "O",
+      "vehicleType": "ptTram"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-12T14:35:00.000+0100",
+     "lastUpdate": "2026-12-12T14:35:00.000+0100",
+     "start": "2026-12-12T14:34:00.000+0100"
+    },
+    "title": "O: Verkehrsüberlastung"
+   },
+   {
+    "alertCause": "fire",
+    "alertCauseId": 5,
+    "attributes": {
+     "relatedLineTypes": {
+      "9": "ptTram"
+     }
+    },
+    "description": "Linie 9: Betrieb nur zwischen Westbahnhof S U und Rosensteingasse. Weiterfahrt bis Hernals, Wattgasse. Ersatz: Linie 10A. Voraussichtliche Dauer: 15:45 Uhr. Grund: Feuerwehreinsatz im Bereich Kreuzgasse 91.",
+    "descriptionHTML": "<p><strong>Linie 9:</strong><br>Betrieb nur zwischen Westbahnhof S U und Rosensteingasse.<br>Weiterfahrt bis Hernals, Wattgasse.</p><p>Ersatz: Linie 10A.</p><p>Voraussichtliche Dauer: 15:45 Uhr.</p><p>Grund: Feuerwehreinsatz im Bereich Kreuzgasse 91.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p><strong>Linie 9:</strong><br>Betrieb nur zwischen Westbahnhof S U und Rosensteingasse.<br>Weiterfahrt bis Hernals, Wattgasse.</p><p>Ersatz: Linie 10A.</p><p>Voraussichtliche Dauer: 15:45 Uhr.</p><p>Grund: Feuerwehreinsatz im Bereich Kreuzgasse 91.</p>",
+       "descriptionPlain": "Linie 9: Betrieb nur zwischen Westbahnhof S U und Rosensteingasse. Weiterfahrt bis Hernals, Wattgasse. Ersatz: Linie 10A. Voraussichtliche Dauer: 15:45 Uhr. Grund: Feuerwehreinsatz im Bereich Kreuzgasse 91.",
+       "title": "9: Feuerwehreinsatz"
+      }
+     }
+    ],
+    "location": "Kreuzgasse 91",
+    "name": "I20261212-0023",
+    "owner": "WL",
+    "parentName": "I20261212-0023",
+    "priority": "1",
+    "reasonId": 11,
+    "reasonName": "Feuerwehreinsatz",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "9"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 109,
+      "lineName": "9",
+      "vehicleType": "ptTram"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-12T14:52:00.000+0100",
+     "lastUpdate": "2026-12-12T14:57:00.000+0100",
+     "start": "2026-12-12T14:51:00.000+0100"
+    },
+    "title": "9: Feuerwehreinsatz"
+   },
+   {
+    "alertCause": "miscellaneous",
+    "alertCauseId": 137,
+    "attributes": {
+     "relatedLineTypes": {
+      "U6": "ptMetro"
+     }
+    },
+    "description": "Linie U6: Unregelmäßige Intervalle in beiden Richtungen. Grund: Betriebsstörung.",
+    "descriptionHTML": "<p><strong>Linie U6:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Betriebsstörung.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p><strong>Linie U6:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Betriebsstörung.</p>",
+       "descriptionPlain": "Linie U6: Unregelmäßige Intervalle in beiden Richtungen. Grund: Betriebsstörung.",
+       "title": "U6: Verspätungen"
+      }
+     }
+    ],
+    "name": "I20261212-0024",
+    "owner": "WL",
+    "parentName": "I20261212-0024",
+    "priority": "1",
+    "reasonId": 14,
+    "reasonName": "Betriebsstörung",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "U6"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 306,
+      "lineName": "U6",
+      "vehicleType": "ptMetro"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-12T14:56:00.000+0100",
+     "lastUpdate": "2026-12-12T14:56:00.000+0100",
+     "resume": "2026-12-12T14:56:00.000+0100",
+     "start": "2026-12-12T14:56:00.000+0100"
+    },
+    "title": "U6: Verspätungen"
+   },
+   {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
     "description": "Demonstration\nZüge halten bei Linie 2",
@@ -235,6 +322,29 @@
      "start": "2026-12-12T14:06:02.000+0100"
     },
     "title": "Demonstration\nZüge halten bei Linie 2"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Feuerwehreinsatz\nBetrieb ab Rosensteingasse",
+    "name": "R143-109",
+    "owner": "WL",
+    "parentName": "R143-109",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "9"
+    ],
+    "relatedStops": [
+     143
+    ],
+    "time": {
+     "end": "2026-12-12T15:56:00.000+0100",
+     "start": "2026-12-12T14:57:06.000+0100"
+    },
+    "title": "Feuerwehreinsatz\nBetrieb ab Rosensteingasse"
    },
    {
     "alertCause": "undefined alert cause",
@@ -350,29 +460,6 @@
      "start": "2026-12-12T14:03:35.000+0100"
     },
     "title": "Demonstration\nBetrieb ab Schwarzenbergplatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nVerkehrsunfall",
-    "name": "R2168-112",
-    "owner": "WL",
-    "parentName": "R2168-112",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "12"
-    ],
-    "relatedStops": [
-     2168
-    ],
-    "time": {
-     "end": "2026-12-12T14:57:00.000+0100",
-     "start": "2026-12-12T13:57:34.000+0100"
-    },
-    "title": "Fahrtbehinderung\nVerkehrsunfall"
    },
    {
     "alertCause": "undefined alert cause",
@@ -791,98 +878,6 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nVerkehrsunfall",
-    "name": "R323-112",
-    "owner": "WL",
-    "parentName": "R323-112",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "12"
-    ],
-    "relatedStops": [
-     323
-    ],
-    "time": {
-     "end": "2026-12-12T14:57:00.000+0100",
-     "start": "2026-12-12T13:57:31.000+0100"
-    },
-    "title": "Fahrtbehinderung\nVerkehrsunfall"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nVerkehrsunfall",
-    "name": "R324-112",
-    "owner": "WL",
-    "parentName": "R324-112",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "12"
-    ],
-    "relatedStops": [
-     324
-    ],
-    "time": {
-     "end": "2026-12-12T14:57:00.000+0100",
-     "start": "2026-12-12T13:57:31.000+0100"
-    },
-    "title": "Fahrtbehinderung\nVerkehrsunfall"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nVerkehrsunfall",
-    "name": "R325-112",
-    "owner": "WL",
-    "parentName": "R325-112",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "12"
-    ],
-    "relatedStops": [
-     325
-    ],
-    "time": {
-     "end": "2026-12-12T14:57:00.000+0100",
-     "start": "2026-12-12T13:57:31.000+0100"
-    },
-    "title": "Fahrtbehinderung\nVerkehrsunfall"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nVerkehrsunfall",
-    "name": "R326-112",
-    "owner": "WL",
-    "parentName": "R326-112",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "12"
-    ],
-    "relatedStops": [
-     326
-    ],
-    "time": {
-     "end": "2026-12-12T14:57:00.000+0100",
-     "start": "2026-12-12T13:57:31.000+0100"
-    },
-    "title": "Fahrtbehinderung\nVerkehrsunfall"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
     "description": "Einkaufssamstag\nKein Betrieb",
     "name": "R3374-402",
     "owner": "WL",
@@ -902,29 +897,6 @@
      "start": "2026-12-12T09:40:39.000+0100"
     },
     "title": "Einkaufssamstag\nKein Betrieb"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nVerkehrsunfall",
-    "name": "R3446-112",
-    "owner": "WL",
-    "parentName": "R3446-112",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "12"
-    ],
-    "relatedStops": [
-     3446
-    ],
-    "time": {
-     "end": "2026-12-12T14:57:00.000+0100",
-     "start": "2026-12-12T13:57:35.000+0100"
-    },
-    "title": "Fahrtbehinderung\nVerkehrsunfall"
    },
    {
     "alertCause": "undefined alert cause",
@@ -994,29 +966,6 @@
      "start": "2026-12-12T09:09:36.000+0100"
     },
     "title": "Einkaufssamstag\nBusse halten Neubaugasse 69"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nVerkehrsunfall",
-    "name": "R3569-112",
-    "owner": "WL",
-    "parentName": "R3569-112",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "12"
-    ],
-    "relatedStops": [
-     3569
-    ],
-    "time": {
-     "end": "2026-12-12T14:57:00.000+0100",
-     "start": "2026-12-12T13:57:35.000+0100"
-    },
-    "title": "Fahrtbehinderung\nVerkehrsunfall"
    },
    {
     "alertCause": "undefined alert cause",
@@ -1132,6 +1081,121 @@
      "start": "2026-12-12T09:40:39.000+0100"
     },
     "title": "Einkaufssamstag\nKein Betrieb"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Feuerwehreinsatz",
+    "name": "R521-142",
+    "owner": "WL",
+    "parentName": "R521-142",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "42"
+    ],
+    "relatedStops": [
+     521
+    ],
+    "time": {
+     "end": "2026-12-12T15:51:00.000+0100",
+     "start": "2026-12-12T14:52:07.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Feuerwehreinsatz",
+    "name": "R550-109",
+    "owner": "WL",
+    "parentName": "R550-109",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "9"
+    ],
+    "relatedStops": [
+     550
+    ],
+    "time": {
+     "end": "2026-12-12T15:55:00.000+0100",
+     "start": "2026-12-12T14:56:08.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Feuerwehreinsatz",
+    "name": "R551-109",
+    "owner": "WL",
+    "parentName": "R551-109",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "9"
+    ],
+    "relatedStops": [
+     551
+    ],
+    "time": {
+     "end": "2026-12-12T15:55:00.000+0100",
+     "start": "2026-12-12T14:56:08.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Feuerwehreinsatz",
+    "name": "R552-109",
+    "owner": "WL",
+    "parentName": "R552-109",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "9"
+    ],
+    "relatedStops": [
+     552
+    ],
+    "time": {
+     "end": "2026-12-12T15:55:00.000+0100",
+     "start": "2026-12-12T14:56:08.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Feuerwehreinsatz",
+    "name": "R553-109",
+    "owner": "WL",
+    "parentName": "R553-109",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "9"
+    ],
+    "relatedStops": [
+     553
+    ],
+    "time": {
+     "end": "2026-12-12T15:55:00.000+0100",
+     "start": "2026-12-12T14:56:08.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz"
    },
    {
     "alertCause": "undefined alert cause",

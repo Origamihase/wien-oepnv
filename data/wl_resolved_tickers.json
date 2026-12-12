@@ -3,39 +3,15 @@
  "description": "Display-board tickers (stoerungkurz) of Wiener-Linien incidents WL marked resolved. src/providers/wl_resolved.py drops them while WL still sends them; key = name|start|title. owners: name|start of each ticker -> the incident its start dates, the ticker's title then and, for a ticker rewritten for a newer incident, that incident's begin (rewritten_starts).",
  "tickers": [],
  "owners": {
-  "R2168-112|2026-12-12T13:57:34.000+0100": {
-   "incident": "I20261212-0018",
-   "title": "Fahrtbehinderung\nVerkehrsunfall"
+  "R143-109|2026-12-12T14:57:06.000+0100": {
+   "incident": "I20261212-0023",
+   "title": "Feuerwehreinsatz\nBetrieb ab Rosensteingasse"
   },
   "R2203-112|2026-12-12T13:57:34.000+0100": {
    "incident": "I20261212-0018",
    "title": "Fahrtbehinderung\nVerkehrsunfall"
   },
   "R2204-112|2026-12-12T13:57:34.000+0100": {
-   "incident": "I20261212-0018",
-   "title": "Fahrtbehinderung\nVerkehrsunfall"
-  },
-  "R323-112|2026-12-12T13:57:31.000+0100": {
-   "incident": "I20261212-0018",
-   "title": "Fahrtbehinderung\nVerkehrsunfall"
-  },
-  "R324-112|2026-12-12T13:57:31.000+0100": {
-   "incident": "I20261212-0018",
-   "title": "Fahrtbehinderung\nVerkehrsunfall"
-  },
-  "R325-112|2026-12-12T13:57:31.000+0100": {
-   "incident": "I20261212-0018",
-   "title": "Fahrtbehinderung\nVerkehrsunfall"
-  },
-  "R326-112|2026-12-12T13:57:31.000+0100": {
-   "incident": "I20261212-0018",
-   "title": "Fahrtbehinderung\nVerkehrsunfall"
-  },
-  "R3446-112|2026-12-12T13:57:35.000+0100": {
-   "incident": "I20261212-0018",
-   "title": "Fahrtbehinderung\nVerkehrsunfall"
-  },
-  "R3569-112|2026-12-12T13:57:35.000+0100": {
    "incident": "I20261212-0018",
    "title": "Fahrtbehinderung\nVerkehrsunfall"
   },
@@ -46,6 +22,22 @@
   "R387-112|2026-12-12T14:01:02.000+0100": {
    "incident": "I20261212-0018",
    "title": "Verkehrsunfall\nBetrieb ab Jägerstraße"
+  },
+  "R550-109|2026-12-12T14:56:08.000+0100": {
+   "incident": "I20261212-0023",
+   "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz"
+  },
+  "R551-109|2026-12-12T14:56:08.000+0100": {
+   "incident": "I20261212-0023",
+   "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz"
+  },
+  "R552-109|2026-12-12T14:56:08.000+0100": {
+   "incident": "I20261212-0023",
+   "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz"
+  },
+  "R553-109|2026-12-12T14:56:08.000+0100": {
+   "incident": "I20261212-0023",
+   "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz"
   }
  }
 }
