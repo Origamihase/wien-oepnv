@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261212-0022, I20261212-0030-F01, I20261212-0030-F02, I20261212-0032-F01, I20261212-0020-F01, I20261212-0033"
+    "trafficInfoNameList": "I20261212-0034, I20261212-0022, I20261212-0030-F01, I20261212-0030-F02, I20261212-0020-F01, I20261212-0033"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R293-474, R3886-480, R1974-466, R3528-413, R3527-413, R665-413, R664-413, R3529-413, R2904-401, R2905-401, R2906-401, R2907-401, R2910-401, R2915-401, R2925-402, R2944-402, R2915-402, R2922-402, R2390-402, R2389-402, R2388-402, R3374-402, R3978-402, R3979-402, R386-112, R2641-171, R2047-171, R81-171, R2046-171, R105-171, R2012-171, R2640-171, R2013-171, R17-0, R47-0, R2941-403, R2944-403, R2947-403, R2904-403, R2903-403, R2916-403, R2915-403, R2902-403, R2906-403, R2905-403, R2920-403, R2922-403, R2925-403, R2940-403, R2942-403, R5084-403, R3988-403, R3987-403, R3986-403, R3985-403, R3983-403, R3984-403, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R293-474, R3886-480, R1974-466, R3528-413, R3527-413, R665-413, R664-413, R3529-413, R2904-401, R2905-401, R2906-401, R2907-401, R2910-401, R2915-401, R2925-402, R2922-402, R2944-402, R2915-402, R2390-402, R2389-402, R2388-402, R3979-402, R3978-402, R3374-402, R386-112, R2641-171, R2047-171, R81-171, R2046-171, R105-171, R2012-171, R2640-171, R2013-171, R17-0, R47-0, R2941-403, R2944-403, R2947-403, R2904-403, R2903-403, R2916-403, R2915-403, R2902-403, R2906-403, R2905-403, R2920-403, R2922-403, R2925-403, R2940-403, R2942-403, R5084-403, R3988-403, R3987-403, R3986-403, R3985-403, R3983-403, R3984-403, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -207,52 +207,6 @@
     "title": "2: Verkehrsunfall"
    },
    {
-    "alertCause": "vehicle on the line",
-    "alertCauseId": 71,
-    "attributes": {
-     "relatedLineTypes": {
-      "12A": "ptBusCity"
-     }
-    },
-    "description": "Linie 12A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 12A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 12A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 12A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "12A: Falschparker"
-      }
-     }
-    ],
-    "location": "Obere Amtshausgasse",
-    "name": "I20261212-0032-F01",
-    "owner": "WL",
-    "parentName": "I20261212-0032",
-    "priority": "1",
-    "reasonId": 25,
-    "reasonName": "Falschparker",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "12A"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 412,
-      "lineName": "12A",
-      "vehicleType": "ptBusCity"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-12T18:09:00.000+0100",
-     "lastUpdate": "2026-12-12T18:09:00.000+0100",
-     "resume": "2026-12-12T18:09:00.000+0100",
-     "start": "2026-12-12T17:52:00.000+0100"
-    },
-    "title": "12A: Falschparker"
-   },
-   {
     "alertCause": "heavy traffic",
     "alertCauseId": 60,
     "attributes": {
@@ -295,6 +249,50 @@
      "start": "2026-12-12T18:25:00.000+0100"
     },
     "title": "D: Verkehrsüberlastung"
+   },
+   {
+    "alertCause": "heavy traffic",
+    "alertCauseId": 60,
+    "attributes": {
+     "relatedLineTypes": {
+      "60": "ptTram"
+     }
+    },
+    "description": "Linie 60: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsüberlastung.",
+    "descriptionHTML": "<p><strong>Linie 60:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br></p><p>Grund: Verkehrsüberlastung.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p><strong>Linie 60:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br></p><p>Grund: Verkehrsüberlastung.</p>",
+       "descriptionPlain": "Linie 60: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsüberlastung.",
+       "title": "60: Verkehrsüberlastung"
+      }
+     }
+    ],
+    "name": "I20261212-0034",
+    "owner": "WL",
+    "parentName": "I20261212-0034",
+    "priority": "1",
+    "reasonId": 46,
+    "reasonName": "Verkehrsüberlastung",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "60"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 160,
+      "lineName": "60",
+      "vehicleType": "ptTram"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-12T18:54:00.000+0100",
+     "lastUpdate": "2026-12-12T18:54:00.000+0100",
+     "start": "2026-12-12T18:54:00.000+0100"
+    },
+    "title": "60: Verkehrsüberlastung"
    },
    {
     "alertCause": "undefined alert cause",
