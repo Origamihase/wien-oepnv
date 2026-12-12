@@ -2,18 +2,11 @@
  "data": {
   "trafficInfoCategories": [
    {
-    "id": 2,
-    "name": "stoerunglang",
-    "refTrafficInfoCategoryGroupId": 1,
-    "title": "Störung Lang",
-    "trafficInfoNameList": "I20261212-0041-F01"
-   },
-   {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R293-474, R3886-480, R1974-466, R81-171, R2012-171, R2640-171, R2013-171, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R293-474, R3886-480, R1974-466, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -24,51 +17,6 @@
    }
   ],
   "trafficInfos": [
-   {
-    "alertCause": "defective vehicle",
-    "alertCauseId": 53,
-    "attributes": {
-     "relatedLineTypes": {
-      "U2": "ptMetro"
-     }
-    },
-    "description": "Linie U2: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie U2: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie U2: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie U2: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "U2: Schadhaftes Fahrzeug"
-      }
-     }
-    ],
-    "name": "I20261212-0041-F01",
-    "owner": "WL",
-    "parentName": "I20261212-0041",
-    "priority": "1",
-    "reasonId": 20,
-    "reasonName": "Schadhaftes Fahrzeug",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "U2"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 302,
-      "lineName": "U2",
-      "vehicleType": "ptMetro"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-12T21:21:00.000+0100",
-     "lastUpdate": "2026-12-12T21:21:00.000+0100",
-     "resume": "2026-12-12T21:21:00.000+0100",
-     "start": "2026-12-12T21:15:00.000+0100"
-    },
-    "title": "U2: Schadhaftes Fahrzeug"
-   },
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
@@ -91,75 +39,6 @@
      "start": "2026-12-12T04:40:08.000+0100"
     },
     "title": "Bauarbeiten\nBusse halten Salvatorianerplatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Demonstration\nBetrieb ab Rennweg",
-    "name": "R2012-171",
-    "owner": "WL",
-    "parentName": "R2012-171",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "71"
-    ],
-    "relatedStops": [
-     2012
-    ],
-    "time": {
-     "end": "2026-12-12T23:30:00.000+0100",
-     "start": "2026-12-12T14:07:33.000+0100"
-    },
-    "title": "Demonstration\nBetrieb ab Rennweg"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Demonstration\nZüge halten bei Linie O",
-    "name": "R2013-171",
-    "owner": "WL",
-    "parentName": "R2013-171",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "71"
-    ],
-    "relatedStops": [
-     2013
-    ],
-    "time": {
-     "end": "2026-12-12T23:15:00.000+0100",
-     "start": "2026-12-12T14:08:03.000+0100"
-    },
-    "title": "Demonstration\nZüge halten bei Linie O"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Demonstration\nBetrieb ab Rennweg",
-    "name": "R2640-171",
-    "owner": "WL",
-    "parentName": "R2640-171",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "71"
-    ],
-    "relatedStops": [
-     2640
-    ],
-    "time": {
-     "end": "2026-12-12T23:30:00.000+0100",
-     "start": "2026-12-12T14:07:34.000+0100"
-    },
-    "title": "Demonstration\nBetrieb ab Rennweg"
    },
    {
     "alertCause": "undefined alert cause",
@@ -206,29 +85,6 @@
      "start": "2026-12-12T00:00:24.000+0100"
     },
     "title": "Bauarbeiten\nBetrieb ab Vivariumstraße 2"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Demonstration\nZüge halten bei Linie 2",
-    "name": "R81-171",
-    "owner": "WL",
-    "parentName": "R81-171",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "71"
-    ],
-    "relatedStops": [
-     81
-    ],
-    "time": {
-     "end": "2026-12-12T23:30:00.000+0100",
-     "start": "2026-12-12T14:04:32.000+0100"
-    },
-    "title": "Demonstration\nZüge halten bei Linie 2"
    },
    {
     "alertCause": "undefined alert cause",
