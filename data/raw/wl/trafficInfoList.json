@@ -6,7 +6,7 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261212-0041-F01, I20261212-0042"
+    "trafficInfoNameList": "I20261212-0041-F01, I20261212-0042, I20261212-0043"
    },
    {
     "id": 3,
@@ -108,11 +108,57 @@
     "status": "active",
     "time": {
      "created": "2026-12-12T21:21:00.000+0100",
-     "lastUpdate": "2026-12-12T21:21:00.000+0100",
+     "end": "2026-12-12T22:11:00.000+0100",
+     "lastUpdate": "2026-12-12T21:53:00.000+0100",
      "resume": "2026-12-12T21:20:00.000+0100",
      "start": "2026-12-12T21:20:00.000+0100"
     },
     "title": "60: Rettungseinsatz"
+   },
+   {
+    "alertCause": "defective vehicle",
+    "alertCauseId": 53,
+    "attributes": {
+     "relatedLineTypes": {
+      "95A": "ptBusCity"
+     }
+    },
+    "description": "Linie 95A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
+    "descriptionHTML": "<p>Linie 95A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Schadhaftes Fahrzeug.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 95A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Schadhaftes Fahrzeug.</p>",
+       "descriptionPlain": "Linie 95A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
+       "title": "95A: Verspätungen"
+      }
+     }
+    ],
+    "name": "I20261212-0043",
+    "owner": "WL",
+    "parentName": "I20261212-0043",
+    "priority": "1",
+    "reasonId": 20,
+    "reasonName": "Schadhaftes Fahrzeug",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "95A"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 495,
+      "lineName": "95A",
+      "vehicleType": "ptBusCity"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-12T21:54:00.000+0100",
+     "lastUpdate": "2026-12-12T21:54:00.000+0100",
+     "resume": "2026-12-12T21:54:00.000+0100",
+     "start": "2026-12-12T21:54:00.000+0100"
+    },
+    "title": "95A: Verspätungen"
    },
    {
     "alertCause": "undefined alert cause",
