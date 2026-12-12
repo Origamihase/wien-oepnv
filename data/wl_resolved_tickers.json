@@ -2,5 +2,62 @@
  "version": 1,
  "description": "Display-board tickers (stoerungkurz) of Wiener-Linien incidents WL marked resolved. src/providers/wl_resolved.py drops them while WL still sends them; key = name|start|title. owners: name|start of each ticker -> the incident its start dates, the ticker's title then and, for a ticker rewritten for a newer incident, that incident's begin (rewritten_starts).",
  "tickers": [],
- "owners": {}
+ "owners": {
+  "R1893-466|2026-12-12T10:42:15.000+0100": {
+   "incident": "I20261212-0008",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  },
+  "R1967-466|2026-12-12T10:56:14.000+0100": {
+   "incident": "I20261212-0008",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  },
+  "R1968-466|2026-12-12T10:56:14.000+0100": {
+   "incident": "I20261212-0008",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  },
+  "R1969-466|2026-12-12T10:56:14.000+0100": {
+   "incident": "I20261212-0008",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  },
+  "R1970-466|2026-12-12T10:56:14.000+0100": {
+   "incident": "I20261212-0008",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  },
+  "R1971-466|2026-12-12T10:56:14.000+0100": {
+   "incident": "I20261212-0008",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  },
+  "R1972-466|2026-12-12T10:56:14.000+0100": {
+   "incident": "I20261212-0008",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  },
+  "R2005-466|2026-12-12T10:56:14.000+0100": {
+   "incident": "I20261212-0008",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  },
+  "R2128-466|2026-12-12T10:56:15.000+0100": {
+   "incident": "I20261212-0008",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  },
+  "R2129-466|2026-12-12T10:56:15.000+0100": {
+   "incident": "I20261212-0008",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  },
+  "R253-474|2026-12-12T10:37:11.000+0100": {
+   "incident": "I20261212-0007",
+   "title": "Fahrtbehinderung\nAmpelstörung"
+  },
+  "R268-474|2026-12-12T10:37:11.000+0100": {
+   "incident": "I20261212-0007",
+   "title": "Ampelstörung\nBetrieb ab Landstraße"
+  },
+  "R296-474|2026-12-12T10:37:11.000+0100": {
+   "incident": "I20261212-0007",
+   "title": "Fahrtbehinderung\nAmpelstörung"
+  },
+  "R338-474|2026-12-12T10:37:11.000+0100": {
+   "incident": "I20261212-0007",
+   "title": "Fahrtbehinderung\nAmpelstörung"
+  }
+ }
 }
