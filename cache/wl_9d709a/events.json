@@ -607,7 +607,7 @@
     "source": "Wiener Linien",
     "category": "Störung",
     "title": "71: Demonstration Züge halten bei Linie 2",
-    "description": "Linie 71: Umleitung in beiden Richtungen zwischen Rennweg S und Schwarzenbergplatz über die Linien O, 1 und 2. Voraussichtliche Dauer: 17:00 Uhr. Grund: Demonstration im Bereich Schwarzenbergplatz.",
+    "description": "Linie 71: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
     "link": "https://www.wienerlinien.at/betriebsinfo",
     "guid": "c3bc1799723b116ebf4b83b471a9da3fca2e1fd490f9c8a631a88fa52b77863a",
     "pubDate": "2026-12-12T13:56:00+01:00",
@@ -647,33 +647,17 @@
     "source": "Wiener Linien",
     "category": "Störung",
     "title": "9: Feuerwehreinsatz Betrieb ab Rosensteingasse",
-    "description": "Linie 9: Betrieb nur zwischen Westbahnhof S U und Rosensteingasse. Weiterfahrt bis Hernals, Wattgasse. Ersatz: Linie 10A. Voraussichtliche Dauer: 15:45 Uhr. Grund: Feuerwehreinsatz im Bereich Kreuzgasse 91.",
+    "description": "Linie 9: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
     "link": "https://www.wienerlinien.at/betriebsinfo",
     "guid": "f70728020da97caa07e51eff2736191c9f68e1ac73881b3b2ca28860486dd22d",
     "pubDate": "2026-12-12T14:51:00+01:00",
-    "starts_at": "2026-12-12T14:57:06+01:00",
+    "starts_at": "2026-12-12T15:04:08+01:00",
     "ends_at": null,
     "_identity": "wl|störung|L=9|D=2026-12-12|TK=feuerwehreinsatz",
     "_wl_ids": [
       "I20261212-0023"
     ],
     "_incident_start": "2026-12-12T14:51:00+01:00"
-  },
-  {
-    "source": "Wiener Linien",
-    "category": "Störung",
-    "title": "D: Demonstration",
-    "description": "Linie D: Unregelmäßige Intervalle in beiden Richtungen. Grund: Demonstration.",
-    "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "23617704b0adedf9ec79e6ea20280c4a9295bcef03cad548c5faed81118dda8e",
-    "pubDate": "2026-12-12T14:33:00+01:00",
-    "starts_at": "2026-12-12T14:33:00+01:00",
-    "ends_at": null,
-    "_identity": "wl|störung|L=D|D=2026-12-12|TK=demonstration",
-    "_wl_ids": [
-      "I20261212-0021"
-    ],
-    "_incident_start": "2026-12-12T14:33:00+01:00"
   },
   {
     "source": "Wiener Linien",
@@ -690,6 +674,22 @@
       "I20261212-0022"
     ],
     "_incident_start": "2026-12-12T14:34:00+01:00"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
+    "title": "U3: Fahrzeugausfall wegen Verunreinigung",
+    "description": "Linie U3: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verunreinigung.",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "a29ee737d0354b77868b56af8e7c4198b51e0478a2bf7c21ea7695293828670c",
+    "pubDate": "2026-12-12T15:04:00+01:00",
+    "starts_at": "2026-12-12T15:04:00+01:00",
+    "ends_at": null,
+    "_identity": "wl|störung|L=U3|D=2026-12-12|TK=u3 fahrzeugausfall wegen verunreinigung",
+    "_wl_ids": [
+      "I20261212-0025"
+    ],
+    "_incident_start": "2026-12-12T15:04:00+01:00"
   },
   {
     "source": "Wiener Linien",
@@ -730,5 +730,17 @@
     "starts_at": "2026-09-14T04:00:00+02:00",
     "ends_at": "2026-12-31T23:59:00+01:00",
     "_identity": "wl|störung|L=|D=2026-09-14|TK=sperre"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
+    "title": "Kein Halt bis 22:30 Uhr No Stop until 10:30 PM",
+    "description": "Kein Halt\nbis 22:30 Uhr\nNo Stop\nuntil 10:30 PM",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "8baaf25da1720026bf66f8e81e3c681b629e5a2ff3761d499d75fcf5a7150774",
+    "pubDate": "2026-12-12T15:01:37+01:00",
+    "starts_at": "2026-12-12T15:01:37+01:00",
+    "ends_at": "2026-12-12T22:30:00+01:00",
+    "_identity": "wl|störung|L=|D=2026-12-12|TK=kein halt bis 22 30 uhr no stop until 10 30 pm"
   }
 ]

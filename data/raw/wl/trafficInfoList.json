@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261212-0023, I20261212-0017, I20261212-0020, I20261212-0022, I20261212-0021, I20261212-0024"
+    "trafficInfoNameList": "I20261212-0023-F01, I20261212-0017, I20261212-0022, I20261212-0025, I20261212-0024, I20261212-0020-F01"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R293-474, R3886-480, R1974-466, R3527-413, R3528-413, R664-413, R665-413, R3529-413, R2910-401, R2915-401, R2905-401, R2906-401, R2907-401, R2904-401, R2925-402, R2922-402, R2915-402, R2944-402, R2388-402, R2389-402, R2390-402, R3374-402, R3978-402, R3979-402, R2203-112, R2204-112, R387-112, R386-112, R2641-171, R2047-171, R81-171, R2046-171, R105-171, R2012-171, R2640-171, R2013-171, R521-142, R550-109, R551-109, R552-109, R553-109, R143-109, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R293-474, R3886-480, R1974-466, R3528-413, R3527-413, R664-413, R665-413, R3529-413, R2907-401, R2904-401, R2915-401, R2905-401, R2910-401, R2906-401, R2944-402, R2915-402, R2922-402, R2925-402, R2389-402, R2388-402, R2390-402, R3978-402, R3979-402, R3374-402, R2203-112, R2204-112, R387-112, R386-112, R2641-171, R2047-171, R81-171, R2046-171, R105-171, R2012-171, R2640-171, R2013-171, R521-142, R552-109, R550-109, R553-109, R551-109, R143-109, R47-0, R17-0, R526-109, R525-109, R524-109, R521-109, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -84,19 +84,19 @@
       "71": "ptTram"
      }
     },
-    "description": "Linie 71: Umleitung in beiden Richtungen zwischen Rennweg S und Schwarzenbergplatz über die Linien O, 1 und 2. Voraussichtliche Dauer: 17:00 Uhr. Grund: Demonstration im Bereich Schwarzenbergplatz.",
-    "descriptionHTML": "<p><strong>Linie 71:</strong><br>Umleitung in beiden Richtungen<br>zwischen Rennweg S und Schwarzenbergplatz<br>über die Linien O, 1 und 2.</p><p>Voraussichtliche Dauer: 17:00 Uhr.</p><p>Grund: Demonstration im Bereich Schwarzenbergplatz.</p>",
+    "description": "Linie 71: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 71: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p><strong>Linie 71:</strong><br>Umleitung in beiden Richtungen<br>zwischen Rennweg S und Schwarzenbergplatz<br>über die Linien O, 1 und 2.</p><p>Voraussichtliche Dauer: 17:00 Uhr.</p><p>Grund: Demonstration im Bereich Schwarzenbergplatz.</p>",
-       "descriptionPlain": "Linie 71: Umleitung in beiden Richtungen zwischen Rennweg S und Schwarzenbergplatz über die Linien O, 1 und 2. Voraussichtliche Dauer: 17:00 Uhr. Grund: Demonstration im Bereich Schwarzenbergplatz.",
+       "descriptionHtml": "<p>Linie 71: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 71: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
        "title": "71: Demonstration"
       }
      }
     ],
     "location": "Schwarzenbergplatz",
-    "name": "I20261212-0020",
+    "name": "I20261212-0020-F01",
     "owner": "WL",
     "parentName": "I20261212-0020",
     "priority": "1",
@@ -115,56 +115,12 @@
     ],
     "status": "active",
     "time": {
-     "created": "2026-12-12T14:00:00.000+0100",
-     "lastUpdate": "2026-12-12T14:00:00.000+0100",
+     "created": "2026-12-12T15:06:00.000+0100",
+     "lastUpdate": "2026-12-12T15:06:00.000+0100",
+     "resume": "2026-12-12T15:06:00.000+0100",
      "start": "2026-12-12T13:56:00.000+0100"
     },
     "title": "71: Demonstration"
-   },
-   {
-    "alertCause": "demonstration",
-    "alertCauseId": 122,
-    "attributes": {
-     "relatedLineTypes": {
-      "D": "ptTram"
-     }
-    },
-    "description": "Linie D: Unregelmäßige Intervalle in beiden Richtungen. Grund: Demonstration.",
-    "descriptionHTML": "<p><strong>Linie D:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Demonstration.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p><strong>Linie D:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Demonstration.</p>",
-       "descriptionPlain": "Linie D: Unregelmäßige Intervalle in beiden Richtungen. Grund: Demonstration.",
-       "title": "D: Demonstration"
-      }
-     }
-    ],
-    "name": "I20261212-0021",
-    "owner": "WL",
-    "parentName": "I20261212-0021",
-    "priority": "1",
-    "reasonId": 22,
-    "reasonName": "Demonstration",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "D"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 136,
-      "lineName": "D",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-12T14:33:00.000+0100",
-     "lastUpdate": "2026-12-12T14:33:00.000+0100",
-     "resume": "2026-12-12T14:33:00.000+0100",
-     "start": "2026-12-12T14:33:00.000+0100"
-    },
-    "title": "D: Demonstration"
    },
    {
     "alertCause": "heavy traffic",
@@ -218,19 +174,19 @@
       "9": "ptTram"
      }
     },
-    "description": "Linie 9: Betrieb nur zwischen Westbahnhof S U und Rosensteingasse. Weiterfahrt bis Hernals, Wattgasse. Ersatz: Linie 10A. Voraussichtliche Dauer: 15:45 Uhr. Grund: Feuerwehreinsatz im Bereich Kreuzgasse 91.",
-    "descriptionHTML": "<p><strong>Linie 9:</strong><br>Betrieb nur zwischen Westbahnhof S U und Rosensteingasse.<br>Weiterfahrt bis Hernals, Wattgasse.</p><p>Ersatz: Linie 10A.</p><p>Voraussichtliche Dauer: 15:45 Uhr.</p><p>Grund: Feuerwehreinsatz im Bereich Kreuzgasse 91.</p>",
+    "description": "Linie 9: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 9: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p><strong>Linie 9:</strong><br>Betrieb nur zwischen Westbahnhof S U und Rosensteingasse.<br>Weiterfahrt bis Hernals, Wattgasse.</p><p>Ersatz: Linie 10A.</p><p>Voraussichtliche Dauer: 15:45 Uhr.</p><p>Grund: Feuerwehreinsatz im Bereich Kreuzgasse 91.</p>",
-       "descriptionPlain": "Linie 9: Betrieb nur zwischen Westbahnhof S U und Rosensteingasse. Weiterfahrt bis Hernals, Wattgasse. Ersatz: Linie 10A. Voraussichtliche Dauer: 15:45 Uhr. Grund: Feuerwehreinsatz im Bereich Kreuzgasse 91.",
+       "descriptionHtml": "<p>Linie 9: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 9: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
        "title": "9: Feuerwehreinsatz"
       }
      }
     ],
     "location": "Kreuzgasse 91",
-    "name": "I20261212-0023",
+    "name": "I20261212-0023-F01",
     "owner": "WL",
     "parentName": "I20261212-0023",
     "priority": "1",
@@ -249,8 +205,9 @@
     ],
     "status": "active",
     "time": {
-     "created": "2026-12-12T14:52:00.000+0100",
-     "lastUpdate": "2026-12-12T14:57:00.000+0100",
+     "created": "2026-12-12T15:17:00.000+0100",
+     "lastUpdate": "2026-12-12T15:17:00.000+0100",
+     "resume": "2026-12-12T15:17:00.000+0100",
      "start": "2026-12-12T14:51:00.000+0100"
     },
     "title": "9: Feuerwehreinsatz"
@@ -301,6 +258,51 @@
     "title": "U6: Verspätungen"
    },
    {
+    "alertCause": "vandalism",
+    "alertCauseId": 16,
+    "attributes": {
+     "relatedLineTypes": {
+      "U3": "ptMetro"
+     }
+    },
+    "description": "Linie U3: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verunreinigung.",
+    "descriptionHTML": "<p><strong>Linie U3:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Verunreinigung.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p><strong>Linie U3:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Verunreinigung.</p>",
+       "descriptionPlain": "Linie U3: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verunreinigung.",
+       "title": "U3: Fahrzeugausfall wegen Verunreinigung"
+      }
+     }
+    ],
+    "name": "I20261212-0025",
+    "owner": "WL",
+    "parentName": "I20261212-0025",
+    "priority": "1",
+    "reasonId": 36,
+    "reasonName": "Verunreinigung",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "U3"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 303,
+      "lineName": "U3",
+      "vehicleType": "ptMetro"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-12T15:05:00.000+0100",
+     "lastUpdate": "2026-12-12T15:05:00.000+0100",
+     "resume": "2026-12-12T15:04:00.000+0100",
+     "start": "2026-12-12T15:04:00.000+0100"
+    },
+    "title": "U3: Fahrzeugausfall wegen Verunreinigung"
+   },
+   {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
     "description": "Demonstration\nZüge halten bei Linie 2",
@@ -345,6 +347,26 @@
      "start": "2026-12-12T14:57:06.000+0100"
     },
     "title": "Feuerwehreinsatz\nBetrieb ab Rosensteingasse"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Kein Halt\nbis 22:30 Uhr\nNo Stop\nuntil 10:30 PM",
+    "name": "R17-0",
+    "owner": "WL",
+    "parentName": "R17-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     17
+    ],
+    "time": {
+     "end": "2026-12-12T22:30:00.000+0100",
+     "start": "2026-12-12T15:01:37.000+0100"
+    },
+    "title": "Kein Halt\nbis 22:30 Uhr\nNo Stop\nuntil 10:30 PM"
    },
    {
     "alertCause": "undefined alert cause",
@@ -1085,6 +1107,49 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
+    "description": "Kein Halt\nbis 22:30 Uhr\nNo Stop\nuntil 10:30 PM",
+    "name": "R47-0",
+    "owner": "WL",
+    "parentName": "R47-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     47
+    ],
+    "time": {
+     "end": "2026-12-12T22:30:00.000+0100",
+     "start": "2026-12-12T15:01:37.000+0100"
+    },
+    "title": "Kein Halt\nbis 22:30 Uhr\nNo Stop\nuntil 10:30 PM"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Feuerwehreinsatz",
+    "name": "R521-109",
+    "owner": "WL",
+    "parentName": "R521-109",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "9"
+    ],
+    "relatedStops": [
+     521
+    ],
+    "time": {
+     "end": "2026-12-12T16:03:00.000+0100",
+     "start": "2026-12-12T15:04:08.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
     "description": "Fahrtbehinderung\nwegen Feuerwehreinsatz",
     "name": "R521-142",
     "owner": "WL",
@@ -1104,6 +1169,75 @@
      "start": "2026-12-12T14:52:07.000+0100"
     },
     "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Feuerwehreinsatz\nBetrieb ab Rosensteingasse",
+    "name": "R524-109",
+    "owner": "WL",
+    "parentName": "R524-109",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "9"
+    ],
+    "relatedStops": [
+     524
+    ],
+    "time": {
+     "end": "2026-12-12T16:02:00.000+0100",
+     "start": "2026-12-12T15:03:38.000+0100"
+    },
+    "title": "Feuerwehreinsatz\nBetrieb ab Rosensteingasse"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Feuerwehreinsatz\nBetrieb ab Rosensteingasse",
+    "name": "R525-109",
+    "owner": "WL",
+    "parentName": "R525-109",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "9"
+    ],
+    "relatedStops": [
+     525
+    ],
+    "time": {
+     "end": "2026-12-12T16:02:00.000+0100",
+     "start": "2026-12-12T15:03:38.000+0100"
+    },
+    "title": "Feuerwehreinsatz\nBetrieb ab Rosensteingasse"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Feuerwehreinsatz\nBetrieb ab Rosensteingasse",
+    "name": "R526-109",
+    "owner": "WL",
+    "parentName": "R526-109",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "9"
+    ],
+    "relatedStops": [
+     526
+    ],
+    "time": {
+     "end": "2026-12-12T16:02:00.000+0100",
+     "start": "2026-12-12T15:03:38.000+0100"
+    },
+    "title": "Feuerwehreinsatz\nBetrieb ab Rosensteingasse"
    },
    {
     "alertCause": "undefined alert cause",
