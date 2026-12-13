@@ -1,8 +1,8 @@
 {
  "version": 1,
  "description": "Feed-Wächter (scripts/feed_watch.py): the rules the last Update run broke, with the state the next run needs. A finding is a note; the feed is never changed. See docs/reference/feed_watch.md.",
- "updated": "2026-12-13T23:00:43.897651+00:00",
- "built": "2026-12-14T00:00:37+01:00",
+ "updated": "2026-12-13T23:30:49.643845+00:00",
+ "built": "2026-12-14T00:30:42+01:00",
  "findings": [
   {
    "rule": "quelle-einbruch",
@@ -15,12 +15,13 @@
  "rules": {
   "quelle-einbruch": {
    "since": "2026-12-13T23:00:43.897651+00:00",
-   "last": "2026-12-13T23:00:43.897651+00:00",
-   "held_runs": 0
+   "last": "2026-12-13T23:30:49.643845+00:00",
+   "held_runs": 0,
+   "issue": 2261
   }
  },
  "previous_feed": {
-  "built": "2026-12-14T00:00:37+01:00",
+  "built": "2026-12-14T00:30:42+01:00",
   "items": [
    {
     "title": "S80: Wien Hütteldorf ↔ Wien Meidling",
@@ -66,26 +67,6 @@
  },
  "seit_zu_frueh": [],
  "samples": [
-  {
-   "t": "2026-12-06T23:00:49.809910+00:00",
-   "raw": {
-    "wl-stoerungen": 25,
-    "wl-hinweise": 71,
-    "oebb": 108,
-    "baustellen-linien": 41,
-    "baustellen-punkte": 10
-   },
-   "discarded": {
-    "wl": 19,
-    "oebb": 95,
-    "baustellen": 47
-   },
-   "cache": {
-    "baustellen": 2,
-    "oebb": 7,
-    "wl": 58
-   }
-  },
   {
    "t": "2026-12-06T23:30:50.234062+00:00",
    "raw": {
@@ -6825,17 +6806,37 @@
     "oebb": 9,
     "wl": 41
    }
+  },
+  {
+   "t": "2026-12-13T23:30:49.643845+00:00",
+   "raw": {
+    "wl-stoerungen": 8,
+    "wl-hinweise": 77,
+    "oebb": 104,
+    "baustellen-linien": 37,
+    "baustellen-punkte": 10
+   },
+   "discarded": {
+    "wl": 28,
+    "oebb": 86,
+    "baustellen": 43
+   },
+   "cache": {
+    "baustellen": 2,
+    "oebb": 9,
+    "wl": 41
+   }
   }
  ],
  "fetch": {
   "wl": {
-   "last_ok": "2026-12-13T23:00:43.897651+00:00"
+   "last_ok": "2026-12-13T23:30:49.643845+00:00"
   },
   "oebb": {
-   "last_ok": "2026-12-13T23:00:43.897651+00:00"
+   "last_ok": "2026-12-13T23:30:49.643845+00:00"
   },
   "baustellen": {
-   "last_ok": "2026-12-13T23:00:43.897651+00:00"
+   "last_ok": "2026-12-13T23:30:49.643845+00:00"
   }
  }
 }
