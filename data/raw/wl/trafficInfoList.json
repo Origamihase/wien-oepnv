@@ -6,7 +6,7 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261213-0001"
+    "trafficInfoNameList": "I20261213-0001-F01"
    },
    {
     "id": 3,
@@ -32,18 +32,18 @@
       "U6": "ptMetro"
      }
     },
-    "description": "Die Linie U6 fährt derzeit zwischen den Stationen Thaliastraße und Burggasse - Stadthalle in beiden Richtungen über Gleis 1 und fährt daher unregelmäßig. Voraussichtliche Dauer: 03:00 Uhr. Grund: Rettungseinsatz.",
-    "descriptionHTML": "<p>Die Linie U6 fährt derzeit zwischen den Stationen Thaliastraße und Burggasse - Stadthalle in beiden Richtungen über Gleis 1 und fährt daher unregelmäßig.</p><p>Voraussichtliche Dauer: 03:00 Uhr.</p><p>Grund: Rettungseinsatz.</p>",
+    "description": "Linie U6: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie U6: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p>Die Linie U6 fährt derzeit zwischen den Stationen Thaliastraße und Burggasse - Stadthalle in beiden Richtungen über Gleis 1 und fährt daher unregelmäßig.</p><p>Voraussichtliche Dauer: 03:00 Uhr.</p><p>Grund: Rettungseinsatz.</p>",
-       "descriptionPlain": "Die Linie U6 fährt derzeit zwischen den Stationen Thaliastraße und Burggasse - Stadthalle in beiden Richtungen über Gleis 1 und fährt daher unregelmäßig. Voraussichtliche Dauer: 03:00 Uhr. Grund: Rettungseinsatz.",
+       "descriptionHtml": "<p>Linie U6: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie U6: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
        "title": "U6: Rettungseinsatz"
       }
      }
     ],
-    "name": "I20261213-0001",
+    "name": "I20261213-0001-F01",
     "owner": "WL",
     "parentName": "I20261213-0001",
     "priority": "1",
@@ -62,8 +62,9 @@
     ],
     "status": "active",
     "time": {
-     "created": "2026-12-13T02:28:00.000+0100",
-     "lastUpdate": "2026-12-13T02:28:00.000+0100",
+     "created": "2026-12-13T02:35:00.000+0100",
+     "lastUpdate": "2026-12-13T02:35:00.000+0100",
+     "resume": "2026-12-13T02:35:00.000+0100",
      "start": "2026-12-13T02:27:00.000+0100"
     },
     "title": "U6: Rettungseinsatz"
