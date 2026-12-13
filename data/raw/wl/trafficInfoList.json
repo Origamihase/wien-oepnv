@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261213-0019, I20261213-0018-F01, I20261213-0018-F02, I20261213-0020-F01, I20261213-0021-F01"
+    "trafficInfoNameList": "I20261213-0018-F01, I20261213-0018-F02, I20261213-0022, I20261213-0021-F01"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R293-474, R3886-480, R1974-466, R2179-127, R2175-126, R2176-126, R2177-126, R2178-126, R2179-126, R2175-127, R2176-127, R2177-127, R2178-127, R885-126, R2736-126, R2380-126, R2379-126, R2377-126, R2737-126, R2376-126, R2345-126, R2378-126, R3183-126, R3184-126, R3185-126, R3186-126, R3187-126, R2173-126, R3115-126, R3009-126, R3069-126, R2183-127, R2184-127, R2185-127, R2186-127, R2182-127, R3473-127, R2183-126, R2184-126, R2186-126, R2185-126, R2182-126, R2181-126, R493-142, R148-142, R47-0, R17-0, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R293-474, R3886-480, R1974-466, R2179-127, R2175-126, R2176-126, R2177-126, R2178-126, R2179-126, R2175-127, R2176-127, R2177-127, R2178-127, R2737-126, R2736-126, R885-126, R2380-126, R2379-126, R2378-126, R2377-126, R2345-126, R2376-126, R3183-126, R3184-126, R3185-126, R3186-126, R3187-126, R3069-126, R3009-126, R3115-126, R2173-126, R2186-127, R2182-127, R2183-127, R2184-127, R2185-127, R3473-127, R2186-126, R2184-126, R2183-126, R2182-126, R2185-126, R2181-126, R493-142, R148-142, R47-0, R17-0, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -121,97 +121,6 @@
     "title": "18: Beschädigte Oberleitung"
    },
    {
-    "alertCause": "defective vehicle",
-    "alertCauseId": 53,
-    "attributes": {
-     "relatedLineTypes": {
-      "30": "ptTram"
-     }
-    },
-    "description": "Linie 30: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
-    "descriptionHTML": "<p><strong>Linie 30:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Schadhaftes Fahrzeug.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p><strong>Linie 30:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Schadhaftes Fahrzeug.</p>",
-       "descriptionPlain": "Linie 30: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
-       "title": "30: Verspätungen"
-      }
-     }
-    ],
-    "name": "I20261213-0019",
-    "owner": "WL",
-    "parentName": "I20261213-0019",
-    "priority": "1",
-    "reasonId": 20,
-    "reasonName": "Schadhaftes Fahrzeug",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "30"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 130,
-      "lineName": "30",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-13T17:04:00.000+0100",
-     "lastUpdate": "2026-12-13T17:04:00.000+0100",
-     "resume": "2026-12-13T17:04:00.000+0100",
-     "start": "2026-12-13T17:04:00.000+0100"
-    },
-    "title": "30: Verspätungen"
-   },
-   {
-    "alertCause": "accident",
-    "alertCauseId": 77,
-    "attributes": {
-     "relatedLineTypes": {
-      "66A": "ptBusCity"
-     }
-    },
-    "description": "Linie 66A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 66A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 66A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 66A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "66A: Fremder Verkehrsunfall"
-      }
-     }
-    ],
-    "location": "Erlaaer Straße 44",
-    "name": "I20261213-0020-F01",
-    "owner": "WL",
-    "parentName": "I20261213-0020",
-    "priority": "1",
-    "reasonId": 13,
-    "reasonName": "Fremder Verkehrsunfall",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "66A"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 466,
-      "lineName": "66A",
-      "vehicleType": "ptBusCity"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-13T17:26:00.000+0100",
-     "lastUpdate": "2026-12-13T17:26:00.000+0100",
-     "resume": "2026-12-13T17:26:00.000+0100",
-     "start": "2026-12-13T17:17:00.000+0100"
-    },
-    "title": "66A: Fremder Verkehrsunfall"
-   },
-   {
     "alertCause": "emergency medical services",
     "alertCauseId": 14,
     "attributes": {
@@ -250,14 +159,60 @@
     "relatedStops": [
      4642
     ],
-    "status": "active",
+    "status": "resolved",
     "time": {
      "created": "2026-12-13T17:40:00.000+0100",
-     "lastUpdate": "2026-12-13T17:40:00.000+0100",
-     "resume": "2026-12-13T17:40:00.000+0100",
+     "end": "2026-12-13T18:57:00.000+0100",
+     "lastUpdate": "2026-12-13T18:57:00.000+0100",
+     "resume": "2026-12-13T18:57:00.000+0100",
      "start": "2026-12-13T17:22:00.000+0100"
     },
     "title": "U6: Rettungseinsatz"
+   },
+   {
+    "alertCause": "miscellaneous",
+    "alertCauseId": 137,
+    "attributes": {
+     "relatedLineTypes": {
+      "U2": "ptMetro"
+     }
+    },
+    "description": "Linie U2: Unregelmäßige Intervalle in beiden Richtungen. Grund: Betriebsstörung.",
+    "descriptionHTML": "<p><strong>Linie U2:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Betriebsstörung.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p><strong>Linie U2:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Betriebsstörung.</p>",
+       "descriptionPlain": "Linie U2: Unregelmäßige Intervalle in beiden Richtungen. Grund: Betriebsstörung.",
+       "title": "U2: Verspätungen"
+      }
+     }
+    ],
+    "name": "I20261213-0022",
+    "owner": "WL",
+    "parentName": "I20261213-0022",
+    "priority": "1",
+    "reasonId": 14,
+    "reasonName": "Betriebsstörung",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "U2"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 302,
+      "lineName": "U2",
+      "vehicleType": "ptMetro"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-13T18:44:00.000+0100",
+     "lastUpdate": "2026-12-13T18:44:00.000+0100",
+     "resume": "2026-12-13T18:44:00.000+0100",
+     "start": "2026-12-13T18:44:00.000+0100"
+    },
+    "title": "U2: Verspätungen"
    },
    {
     "alertCause": "undefined alert cause",
