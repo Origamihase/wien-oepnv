@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261213-0013, I20261213-0016, I20261213-0015-F02, I20261213-0014"
+    "trafficInfoNameList": "I20261213-0013, I20261213-0015-F02, I20261213-0014"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R293-474, R3886-480, R1974-466, R2178-127, R2179-127, R2175-126, R2176-126, R2177-126, R2178-126, R2179-126, R2175-127, R2176-127, R2177-127, R885-126, R2736-126, R2737-126, R2378-126, R2377-126, R2376-126, R2345-126, R2380-126, R2379-126, R3187-126, R3183-126, R3184-126, R3185-126, R3186-126, R3115-126, R3069-126, R3009-126, R2173-126, R2184-127, R2186-127, R2182-127, R2183-127, R2185-127, R3473-127, R2185-126, R2186-126, R2184-126, R2183-126, R2182-126, R2181-126, R493-142, R148-142, R47-0, R17-0, R406-111, R405-111, R1932-111, R1931-111, R1933-111, R404-111, R301-170, R300-170, R302-170, R1932-170, R1931-170, R1933-170, R408-111, R409-111, R304-170, R303-170, R845-118, R339-118, R849-118, R848-118, R847-118, R846-118, R851-118, R429-118, R428-118, R427-118, R483-118, R430-118, R481-118, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R293-474, R3886-480, R1974-466, R2178-127, R2177-127, R2176-127, R2175-127, R2179-126, R2179-127, R2177-126, R2178-126, R2176-126, R2175-126, R2737-126, R885-126, R2736-126, R2345-126, R2376-126, R2377-126, R2378-126, R2379-126, R2380-126, R3183-126, R3184-126, R3185-126, R3186-126, R3187-126, R3115-126, R3009-126, R3069-126, R2173-126, R2185-127, R2186-127, R2182-127, R2183-127, R2184-127, R3473-127, R2183-126, R2185-126, R2184-126, R2186-126, R2182-126, R2181-126, R493-142, R148-142, R17-0, R47-0, R1933-111, R1931-111, R406-111, R1932-111, R405-111, R404-111, R301-170, R300-170, R302-170, R1931-170, R1933-170, R1932-170, R408-111, R409-111, R303-170, R304-170, R847-118, R845-118, R846-118, R851-118, R849-118, R848-118, R339-118, R429-118, R428-118, R427-118, R481-118, R483-118, R430-118, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -163,51 +163,6 @@
      "start": "2026-12-13T15:40:00.000+0100"
     },
     "title": "11: Verkehrsunfall"
-   },
-   {
-    "alertCause": "accident",
-    "alertCauseId": 77,
-    "attributes": {
-     "relatedLineTypes": {
-      "18": "ptTram"
-     }
-    },
-    "description": "Linie 18: Fahrtbehinderung in Richtung Burggasse, Stadthalle U. Voraussichtliche Dauer: 16:20 Uhr. Grund: Verkehrsunfall im Bereich Landstraßer Gürtel.",
-    "descriptionHTML": "<p><strong>Linie 18:</strong><br>Fahrtbehinderung in Richtung Burggasse, Stadthalle U.<br></p><p>Voraussichtliche Dauer: 16:20 Uhr.</p><p>Grund: Verkehrsunfall im Bereich Landstraßer Gürtel.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p><strong>Linie 18:</strong><br>Fahrtbehinderung in Richtung Burggasse, Stadthalle U.<br></p><p>Voraussichtliche Dauer: 16:20 Uhr.</p><p>Grund: Verkehrsunfall im Bereich Landstraßer Gürtel.</p>",
-       "descriptionPlain": "Linie 18: Fahrtbehinderung in Richtung Burggasse, Stadthalle U. Voraussichtliche Dauer: 16:20 Uhr. Grund: Verkehrsunfall im Bereich Landstraßer Gürtel.",
-       "title": "18: Verkehrsunfall"
-      }
-     }
-    ],
-    "location": "Landstraßer Gürtel",
-    "name": "I20261213-0016",
-    "owner": "WL",
-    "parentName": "I20261213-0016",
-    "priority": "1",
-    "reasonId": 12,
-    "reasonName": "Verkehrsunfall",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "18"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 118,
-      "lineName": "18",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-13T15:57:00.000+0100",
-     "lastUpdate": "2026-12-13T15:57:00.000+0100",
-     "start": "2026-12-13T15:56:00.000+0100"
-    },
-    "title": "18: Verkehrsunfall"
    },
    {
     "alertCause": "undefined alert cause",
