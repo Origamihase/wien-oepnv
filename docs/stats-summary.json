@@ -55,12 +55,12 @@
     },
     "total": 2054
   },
-  "generated_at": "2026-12-13T18:01:00+01:00",
+  "generated_at": "2026-12-13T18:30:47+01:00",
   "schema_version": 1,
   "stammstrecke": {
     "avg_delay_minutes": 0.85,
     "by_direction": {
-      "Meidling": 8707,
+      "Meidling": 8708,
       "Praterstern": 3830
     },
     "by_hour_avg": {
@@ -96,25 +96,25 @@
       "Mi": 1.13,
       "Mo": 0.96,
       "Sa": 0.63,
-      "So": 0.63
+      "So": 0.62
     },
     "coverage": {
       "corridor_silence_hours": 8.0,
       "directions": {
         "Meidling": {
-          "last_seen": "2026-12-13T17:55:00+01:00",
+          "last_seen": "2026-12-13T18:17:00+01:00",
           "peer_rows_since": 0,
           "rows_in_window": 1231
         },
         "Praterstern": {
           "last_seen": "2026-08-14T13:57:00+02:00",
-          "peer_rows_since": 4857,
+          "peer_rows_since": 4858,
           "rows_in_window": 0
         }
       },
       "peer_rows_required": 6,
       "poll": {
-        "last_success": "2026-12-13T18:00:47+01:00",
+        "last_success": "2026-12-13T18:30:37+01:00",
         "stale_hours": 3.0
       },
       "silence_hours": 1.0,
@@ -128,7 +128,7 @@
     "max_delay_minutes": 203.0,
     "threshold_exceedances": 164,
     "threshold_minutes": 9.0,
-    "total_observations": 12537
+    "total_observations": 12538
   },
   "stoerungen": {
     "by_hour": {

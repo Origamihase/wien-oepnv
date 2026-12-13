@@ -13,7 +13,7 @@
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R293-474, R3886-480, R1974-466, R2176-127, R2177-127, R2178-127, R2179-127, R2175-126, R2176-126, R2178-126, R2177-126, R2179-126, R2175-127, R2376-126, R2378-126, R2379-126, R885-126, R2736-126, R2737-126, R2380-126, R2345-126, R2377-126, R3186-126, R3185-126, R3184-126, R3183-126, R3187-126, R3069-126, R2173-126, R3115-126, R3009-126, R2183-127, R2185-127, R2186-127, R2184-127, R2182-127, R3473-127, R2183-126, R2182-126, R2184-126, R2185-126, R2186-126, R2181-126, R493-142, R148-142, R47-0, R17-0, R3446-170, R3445-170, R1893-466, R1963-466, R1907-466, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R293-474, R3886-480, R1974-466, R2179-127, R2175-126, R2176-126, R2177-126, R2178-126, R2179-126, R2175-127, R2176-127, R2177-127, R2178-127, R885-126, R2736-126, R2380-126, R2379-126, R2377-126, R2737-126, R2376-126, R2345-126, R2378-126, R3183-126, R3184-126, R3185-126, R3186-126, R3187-126, R2173-126, R3115-126, R3009-126, R3069-126, R2183-127, R2184-127, R2185-127, R2186-127, R2182-127, R3473-127, R2183-126, R2184-126, R2186-126, R2185-126, R2182-126, R2181-126, R493-142, R148-142, R47-0, R17-0, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -301,75 +301,6 @@
      "start": "2026-12-13T15:00:19.000+0100"
     },
     "title": "Kein Halt\nbis 22:30 Uhr\nNo Stop\nuntil 10:30 PM"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nFremder Verkehrsunfall",
-    "name": "R1893-466",
-    "owner": "WL",
-    "parentName": "R1893-466",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "66A"
-    ],
-    "relatedStops": [
-     1893
-    ],
-    "time": {
-     "end": "2026-12-13T18:19:00.000+0100",
-     "start": "2026-12-13T17:20:02.000+0100"
-    },
-    "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nFremder Verkehrsunfall",
-    "name": "R1907-466",
-    "owner": "WL",
-    "parentName": "R1907-466",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "66A"
-    ],
-    "relatedStops": [
-     1907
-    ],
-    "time": {
-     "end": "2026-12-13T18:22:00.000+0100",
-     "start": "2026-12-13T17:23:34.000+0100"
-    },
-    "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nFremder Verkehrsunfall",
-    "name": "R1963-466",
-    "owner": "WL",
-    "parentName": "R1963-466",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "66A"
-    ],
-    "relatedStops": [
-     1963
-    ],
-    "time": {
-     "end": "2026-12-13T18:19:00.000+0100",
-     "start": "2026-12-13T17:20:03.000+0100"
-    },
-    "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
    },
    {
     "alertCause": "undefined alert cause",
@@ -1290,52 +1221,6 @@
      "start": "2026-12-13T11:30:58.000+0100"
     },
     "title": "Gleisschaden\nBetrieb nur bis Nordbrücke"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nwegen Fahrleitungsgebrechen",
-    "name": "R3445-170",
-    "owner": "WL",
-    "parentName": "R3445-170",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "O"
-    ],
-    "relatedStops": [
-     3445
-    ],
-    "time": {
-     "end": "2026-12-13T18:01:00.000+0100",
-     "start": "2026-12-13T17:01:33.000+0100"
-    },
-    "title": "Fahrtbehinderung\nwegen Fahrleitungsgebrechen"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nwegen Fahrleitungsgebrechen",
-    "name": "R3446-170",
-    "owner": "WL",
-    "parentName": "R3446-170",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "O"
-    ],
-    "relatedStops": [
-     3446
-    ],
-    "time": {
-     "end": "2026-12-13T18:01:00.000+0100",
-     "start": "2026-12-13T17:01:33.000+0100"
-    },
-    "title": "Fahrtbehinderung\nwegen Fahrleitungsgebrechen"
    },
    {
     "alertCause": "undefined alert cause",

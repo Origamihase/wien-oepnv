@@ -1,12 +1,12 @@
 {
  "version": 1,
  "description": "Feed-Wächter (scripts/feed_watch.py): the rules the last Update run broke, with the state the next run needs. A finding is a note; the feed is never changed. See docs/reference/feed_watch.md.",
- "updated": "2026-12-13T17:01:05.135021+00:00",
- "built": "2026-12-13T18:00:49+01:00",
+ "updated": "2026-12-13T17:30:51.140991+00:00",
+ "built": "2026-12-13T18:30:39+01:00",
  "findings": [],
  "rules": {},
  "previous_feed": {
-  "built": "2026-12-13T18:00:49+01:00",
+  "built": "2026-12-13T18:30:39+01:00",
   "items": [
    {
     "title": "U6: Rettungseinsatz",
@@ -21,11 +21,7 @@
     "time_line": "Seit 17:04"
    },
    {
-    "title": "O: Beschädigte Oberleitung",
-    "time_line": "Seit 16:54"
-   },
-   {
-    "title": "18: Beschädigte Oberleitung",
+    "title": "18/O: Beschädigte Oberleitung",
     "time_line": "Seit 16:54"
    },
    {
@@ -47,31 +43,15 @@
    {
     "title": "93A/96A/N91R: Haltestellenverlegung",
     "time_line": "Bis 04.12.2027"
+   },
+   {
+    "title": "N67: Geänderte Linienführung",
+    "time_line": "Seit 05.12."
    }
   ]
  },
  "seit_zu_frueh": [],
  "samples": [
-  {
-   "t": "2026-12-06T17:30:44.551221+00:00",
-   "raw": {
-    "wl-stoerungen": 27,
-    "wl-hinweise": 72,
-    "oebb": 109,
-    "baustellen-linien": 41,
-    "baustellen-punkte": 10
-   },
-   "discarded": {
-    "wl": 19,
-    "oebb": 96,
-    "baustellen": 47
-   },
-   "cache": {
-    "baustellen": 2,
-    "oebb": 7,
-    "wl": 59
-   }
-  },
   {
    "t": "2026-12-06T18:00:58.426071+00:00",
    "raw": {
@@ -6791,17 +6771,37 @@
     "oebb": 9,
     "wl": 51
    }
+  },
+  {
+   "t": "2026-12-13T17:30:51.140991+00:00",
+   "raw": {
+    "wl-stoerungen": 57,
+    "wl-hinweise": 83,
+    "oebb": 104,
+    "baustellen-linien": 37,
+    "baustellen-punkte": 10
+   },
+   "discarded": {
+    "wl": 32,
+    "oebb": 86,
+    "baustellen": 43
+   },
+   "cache": {
+    "baustellen": 2,
+    "oebb": 9,
+    "wl": 49
+   }
   }
  ],
  "fetch": {
   "wl": {
-   "last_ok": "2026-12-13T17:01:05.135021+00:00"
+   "last_ok": "2026-12-13T17:30:51.140991+00:00"
   },
   "oebb": {
-   "last_ok": "2026-12-13T17:01:05.135021+00:00"
+   "last_ok": "2026-12-13T17:30:51.140991+00:00"
   },
   "baustellen": {
-   "last_ok": "2026-12-13T17:01:05.135021+00:00"
+   "last_ok": "2026-12-13T17:30:51.140991+00:00"
   }
  }
 }
