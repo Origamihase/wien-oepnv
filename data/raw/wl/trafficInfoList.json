@@ -2,18 +2,11 @@
  "data": {
   "trafficInfoCategories": [
    {
-    "id": 2,
-    "name": "stoerunglang",
-    "refTrafficInfoCategoryGroupId": 1,
-    "title": "Störung Lang",
-    "trafficInfoNameList": "I20261213-0030"
-   },
-   {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R293-474, R3886-480, R1974-466, R2179-126, R2179-127, R2178-127, R2177-127, R2176-127, R2175-127, R2176-126, R2175-126, R2177-126, R2178-126, R2376-126, R885-126, R2736-126, R2737-126, R2380-126, R2379-126, R2378-126, R2377-126, R2345-126, R3187-126, R3185-126, R3184-126, R3183-126, R3186-126, R3115-126, R3009-126, R3069-126, R2173-126, R2183-127, R2182-127, R2184-127, R2185-127, R2186-127, R3473-127, R2182-126, R2185-126, R2183-126, R2184-126, R2186-126, R2181-126, R17-0, R47-0, R1618-160, R1617-160, R1606-160, R1620-160, R1619-160, R1625-160, R574-160, R1638-160, R1637-160, R1639-160, R1634-160, R1633-160, R1632-160, R1635-160, R1636-160, R1616-160, R1607-160, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R293-474, R3886-480, R1974-466, R2175-127, R2179-127, R2178-127, R2177-127, R2176-127, R2175-126, R2177-126, R2176-126, R2178-126, R2179-126, R2376-126, R2736-126, R2737-126, R885-126, R2380-126, R2379-126, R2378-126, R2377-126, R2345-126, R3185-126, R3184-126, R3186-126, R3183-126, R3187-126, R3115-126, R3009-126, R3069-126, R2173-126, R2183-127, R2182-127, R2184-127, R2185-127, R2186-127, R3473-127, R2183-126, R2184-126, R2182-126, R2186-126, R2185-126, R2181-126, R47-0, R17-0, R1618-160, R1617-160, R1606-160, R1620-160, R1619-160, R1625-160, R574-160, R1638-160, R1637-160, R1639-160, R1634-160, R1633-160, R1632-160, R1635-160, R1636-160, R1616-160, R1607-160, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -24,51 +17,6 @@
    }
   ],
   "trafficInfos": [
-   {
-    "alertCause": "accident",
-    "alertCauseId": 77,
-    "attributes": {
-     "relatedLineTypes": {
-      "60": "ptTram"
-     }
-    },
-    "description": "Linie 60: Unregelmäßige Intervalle in beiden Richtungen. Grund: Fremder Verkehrsunfall.",
-    "descriptionHTML": "<p><strong>Linie 60:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Fremder Verkehrsunfall.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p><strong>Linie 60:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Fremder Verkehrsunfall.</p>",
-       "descriptionPlain": "Linie 60: Unregelmäßige Intervalle in beiden Richtungen. Grund: Fremder Verkehrsunfall.",
-       "title": "60: Fremder Verkehrsunfall"
-      }
-     }
-    ],
-    "name": "I20261213-0030",
-    "owner": "WL",
-    "parentName": "I20261213-0030",
-    "priority": "1",
-    "reasonId": 13,
-    "reasonName": "Fremder Verkehrsunfall",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "60"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 160,
-      "lineName": "60",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-13T21:27:00.000+0100",
-     "lastUpdate": "2026-12-13T21:27:00.000+0100",
-     "resume": "2026-12-13T21:27:00.000+0100",
-     "start": "2026-12-13T21:27:00.000+0100"
-    },
-    "title": "60: Fremder Verkehrsunfall"
-   },
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
