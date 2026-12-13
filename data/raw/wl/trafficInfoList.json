@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261213-0013, I20261213-0010-F01, I20261213-0010-F02"
+    "trafficInfoNameList": "I20261213-0013"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R293-474, R3886-480, R1974-466, R2179-127, R2178-127, R2177-127, R2176-127, R2175-127, R2175-126, R2177-126, R2176-126, R2178-126, R2179-126, R885-126, R2736-126, R2737-126, R2345-126, R2376-126, R2377-126, R2378-126, R2379-126, R2380-126, R3185-126, R3187-126, R3186-126, R3183-126, R3184-126, R3009-126, R3069-126, R3115-126, R2173-126, R2186-127, R2185-127, R2182-127, R2183-127, R2184-127, R3473-127, R2183-126, R2182-126, R2186-126, R2185-126, R2184-126, R2181-126, R493-142, R148-142, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R293-474, R3886-480, R1974-466, R2175-127, R2176-127, R2177-127, R2178-127, R2179-127, R2175-126, R2177-126, R2176-126, R2178-126, R2179-126, R2376-126, R885-126, R2736-126, R2737-126, R2380-126, R2379-126, R2378-126, R2377-126, R2345-126, R3183-126, R3184-126, R3185-126, R3186-126, R3187-126, R3069-126, R2173-126, R3009-126, R3115-126, R2182-127, R2186-127, R2183-127, R2184-127, R2185-127, R3473-127, R2184-126, R2182-126, R2186-126, R2185-126, R2183-126, R2181-126, R493-142, R148-142, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -24,100 +24,6 @@
    }
   ],
   "trafficInfos": [
-   {
-    "alertCause": "roadway damage",
-    "alertCauseId": 67,
-    "attributes": {
-     "relatedLineTypes": {
-      "26": "ptTram"
-     }
-    },
-    "description": "Linie 26: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 26: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 26: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 26: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "26: Gleisschaden"
-      }
-     }
-    ],
-    "location": "Prager Straße",
-    "name": "I20261213-0010-F01",
-    "owner": "WL",
-    "parentName": "I20261213-0010",
-    "priority": "1",
-    "reasonId": 28,
-    "reasonName": "Gleisschaden",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "26"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 126,
-      "lineName": "26",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "status": "resolved",
-    "time": {
-     "created": "2026-12-13T13:10:00.000+0100",
-     "end": "2026-12-13T13:29:00.000+0100",
-     "lastUpdate": "2026-12-13T13:29:00.000+0100",
-     "resume": "2026-12-13T13:29:00.000+0100",
-     "start": "2026-12-13T11:17:00.000+0100"
-    },
-    "title": "26: Gleisschaden"
-   },
-   {
-    "alertCause": "roadway damage",
-    "alertCauseId": 67,
-    "attributes": {
-     "relatedLineTypes": {
-      "27": "ptTram"
-     }
-    },
-    "description": "Linie 27: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 27: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 27: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 27: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "27: Gleisschaden"
-      }
-     }
-    ],
-    "location": "Prager Straße",
-    "name": "I20261213-0010-F02",
-    "owner": "WL",
-    "parentName": "I20261213-0010",
-    "priority": "1",
-    "reasonId": 28,
-    "reasonName": "Gleisschaden",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "27"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 127,
-      "lineName": "27",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "status": "resolved",
-    "time": {
-     "created": "2026-12-13T13:10:00.000+0100",
-     "end": "2026-12-13T13:29:00.000+0100",
-     "lastUpdate": "2026-12-13T13:29:00.000+0100",
-     "resume": "2026-12-13T13:29:00.000+0100",
-     "start": "2026-12-13T11:17:00.000+0100"
-    },
-    "title": "27: Gleisschaden"
-   },
    {
     "alertCause": "roadway damage",
     "alertCauseId": 67,
