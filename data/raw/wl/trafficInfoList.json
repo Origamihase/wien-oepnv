@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261213-0013, I20261213-0004-F01, I20261213-0010"
+    "trafficInfoNameList": "I20261213-0013, I20261213-0010-F01, I20261213-0010-F02"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R293-474, R3886-480, R1974-466, R2420-118, R2632-118, R3604-118, R3603-118, R3602-118, R2750-118, R2422-118, R3608-118, R3609-118, R3607-118, R3606-118, R3605-118, R2175-127, R2176-127, R2175-126, R2178-127, R2179-127, R2177-127, R2176-126, R2177-126, R2178-126, R2179-126, R885-126, R2737-126, R2345-126, R2376-126, R2377-126, R2378-126, R2379-126, R2380-126, R2736-126, R3187-126, R3183-126, R3184-126, R3185-126, R3186-126, R3069-126, R3009-126, R2173-126, R3115-126, R2184-127, R2185-127, R2186-127, R2182-127, R2183-127, R3473-127, R2184-126, R2183-126, R2185-126, R2182-126, R2186-126, R2181-126, R493-142, R148-142, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R293-474, R3886-480, R1974-466, R2179-127, R2178-127, R2177-127, R2176-127, R2175-127, R2175-126, R2177-126, R2176-126, R2178-126, R2179-126, R885-126, R2736-126, R2737-126, R2345-126, R2376-126, R2377-126, R2378-126, R2379-126, R2380-126, R3185-126, R3187-126, R3186-126, R3183-126, R3184-126, R3009-126, R3069-126, R3115-126, R2173-126, R2186-127, R2185-127, R2182-127, R2183-127, R2184-127, R3473-127, R2183-126, R2182-126, R2186-126, R2185-126, R2184-126, R2181-126, R493-142, R148-142, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -25,73 +25,26 @@
   ],
   "trafficInfos": [
    {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "attributes": {
-     "relatedLineTypes": {
-      "18": "ptTram"
-     }
-    },
-    "description": "Linie 18: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 18: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 18: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 18: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "18: Laufveranstaltung"
-      }
-     }
-    ],
-    "location": "Meiereistraße / Hauptallee",
-    "name": "I20261213-0004-F01",
-    "owner": "WL",
-    "parentName": "I20261213-0004",
-    "priority": "1",
-    "reasonId": 190,
-    "reasonName": "Laufveranstaltung",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "18"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 118,
-      "lineName": "18",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-13T12:51:00.000+0100",
-     "lastUpdate": "2026-12-13T12:51:00.000+0100",
-     "resume": "2026-12-13T12:51:00.000+0100",
-     "start": "2026-12-13T09:03:00.000+0100"
-    },
-    "title": "18: Laufveranstaltung"
-   },
-   {
     "alertCause": "roadway damage",
     "alertCauseId": 67,
     "attributes": {
      "relatedLineTypes": {
-      "26": "ptTram",
-      "27": "ptTram"
+      "26": "ptTram"
      }
     },
-    "description": "Linie 26: Betrieb nur zwischen Hausfeldstraße U und Nordbrücke. Linie 27: Betrieb nur zwischen Aspern Nord S U und Nordbrücke. Ersatz: Linien 32A, 34A, 36B sowie die S-Bahn. Voraussichtliche Dauer: Bis Betriebsschluss. Grund: Gleisschaden im Bereich Prager Straße.",
-    "descriptionHTML": "<p>Linie 26:<br>Betrieb nur zwischen Hausfeldstraße U und Nordbrücke.<br>Linie 27:<br>Betrieb nur zwischen Aspern Nord S U und Nordbrücke.</p><p>Ersatz: Linien 32A, 34A, 36B sowie die S-Bahn.</p><p>Voraussichtliche Dauer: Bis Betriebsschluss.</p><p>Grund: Gleisschaden im Bereich Prager Straße.</p>",
+    "description": "Linie 26: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 26: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p>Linie 26:<br>Betrieb nur zwischen Hausfeldstraße U und Nordbrücke.<br>Linie 27:<br>Betrieb nur zwischen Aspern Nord S U und Nordbrücke.</p><p>Ersatz: Linien 32A, 34A, 36B sowie die S-Bahn.</p><p>Voraussichtliche Dauer: Bis Betriebsschluss.</p><p>Grund: Gleisschaden im Bereich Prager Straße.</p>",
-       "descriptionPlain": "Linie 26: Betrieb nur zwischen Hausfeldstraße U und Nordbrücke. Linie 27: Betrieb nur zwischen Aspern Nord S U und Nordbrücke. Ersatz: Linien 32A, 34A, 36B sowie die S-Bahn. Voraussichtliche Dauer: Bis Betriebsschluss. Grund: Gleisschaden im Bereich Prager Straße.",
-       "title": "26, 27: Gleisschaden"
+       "descriptionHtml": "<p>Linie 26: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 26: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "26: Gleisschaden"
       }
      }
     ],
     "location": "Prager Straße",
-    "name": "I20261213-0010",
+    "name": "I20261213-0010-F01",
     "owner": "WL",
     "parentName": "I20261213-0010",
     "priority": "1",
@@ -99,28 +52,71 @@
     "reasonName": "Gleisschaden",
     "refTrafficInfoCategoryId": 2,
     "relatedLines": [
-     "26",
-     "27"
+     "26"
     ],
     "relatedLinesDetails": [
      {
       "lineId": 126,
       "lineName": "26",
       "vehicleType": "ptTram"
-     },
+     }
+    ],
+    "status": "resolved",
+    "time": {
+     "created": "2026-12-13T13:10:00.000+0100",
+     "end": "2026-12-13T13:29:00.000+0100",
+     "lastUpdate": "2026-12-13T13:29:00.000+0100",
+     "resume": "2026-12-13T13:29:00.000+0100",
+     "start": "2026-12-13T11:17:00.000+0100"
+    },
+    "title": "26: Gleisschaden"
+   },
+   {
+    "alertCause": "roadway damage",
+    "alertCauseId": 67,
+    "attributes": {
+     "relatedLineTypes": {
+      "27": "ptTram"
+     }
+    },
+    "description": "Linie 27: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 27: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 27: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 27: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "27: Gleisschaden"
+      }
+     }
+    ],
+    "location": "Prager Straße",
+    "name": "I20261213-0010-F02",
+    "owner": "WL",
+    "parentName": "I20261213-0010",
+    "priority": "1",
+    "reasonId": 28,
+    "reasonName": "Gleisschaden",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "27"
+    ],
+    "relatedLinesDetails": [
      {
       "lineId": 127,
       "lineName": "27",
       "vehicleType": "ptTram"
      }
     ],
-    "status": "active",
+    "status": "resolved",
     "time": {
-     "created": "2026-12-13T11:23:00.000+0100",
-     "lastUpdate": "2026-12-13T11:30:00.000+0100",
+     "created": "2026-12-13T13:10:00.000+0100",
+     "end": "2026-12-13T13:29:00.000+0100",
+     "lastUpdate": "2026-12-13T13:29:00.000+0100",
+     "resume": "2026-12-13T13:29:00.000+0100",
      "start": "2026-12-13T11:17:00.000+0100"
     },
-    "title": "26, 27: Gleisschaden"
+    "title": "27: Gleisschaden"
    },
    {
     "alertCause": "roadway damage",
@@ -186,7 +182,7 @@
      148
     ],
     "time": {
-     "end": "2026-12-13T13:57:00.000+0100",
+     "end": "2026-12-13T20:00:00.000+0100",
      "start": "2026-12-13T12:59:06.000+0100"
     },
     "title": "Gleisschaden\nZüge halten bei Linie 5 Richtung Westbahnhof < >"
@@ -861,75 +857,6 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nVeranstaltung",
-    "name": "R2420-118",
-    "owner": "WL",
-    "parentName": "R2420-118",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "18"
-    ],
-    "relatedStops": [
-     2420
-    ],
-    "time": {
-     "end": "2026-12-13T13:30:00.000+0100",
-     "start": "2026-12-13T09:07:43.000+0100"
-    },
-    "title": "Fahrtbehinderung\nVeranstaltung"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Veranstaltung\nBetrieb ab Schlachthausgasse >",
-    "name": "R2422-118",
-    "owner": "WL",
-    "parentName": "R2422-118",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "18"
-    ],
-    "relatedStops": [
-     2422
-    ],
-    "time": {
-     "end": "2026-12-13T13:30:00.000+0100",
-     "start": "2026-12-13T09:21:45.000+0100"
-    },
-    "title": "Veranstaltung\nBetrieb ab Schlachthausgasse >"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nVeranstaltung",
-    "name": "R2632-118",
-    "owner": "WL",
-    "parentName": "R2632-118",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "18"
-    ],
-    "relatedStops": [
-     2632
-    ],
-    "time": {
-     "end": "2026-12-13T13:30:00.000+0100",
-     "start": "2026-12-13T09:07:44.000+0100"
-    },
-    "title": "Fahrtbehinderung\nVeranstaltung"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
     "description": "Gleisschaden\nBetrieb nur bis Nordbrücke",
     "name": "R2736-126",
     "owner": "WL",
@@ -972,29 +899,6 @@
      "start": "2026-12-13T11:30:57.000+0100"
     },
     "title": "Gleisschaden\nBetrieb nur bis Nordbrücke"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Veranstaltung\nBetrieb ab Schlachthausgasse >",
-    "name": "R2750-118",
-    "owner": "WL",
-    "parentName": "R2750-118",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "18"
-    ],
-    "relatedStops": [
-     2750
-    ],
-    "time": {
-     "end": "2026-12-13T13:30:00.000+0100",
-     "start": "2026-12-13T09:21:45.000+0100"
-    },
-    "title": "Veranstaltung\nBetrieb ab Schlachthausgasse >"
    },
    {
     "alertCause": "undefined alert cause",
@@ -1225,190 +1129,6 @@
      "start": "2026-12-13T11:39:00.000+0100"
     },
     "title": "Gleisschaden\nBetrieb ab Nordbrücke"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nVeranstaltung",
-    "name": "R3602-118",
-    "owner": "WL",
-    "parentName": "R3602-118",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "18"
-    ],
-    "relatedStops": [
-     3602
-    ],
-    "time": {
-     "end": "2026-12-13T13:30:00.000+0100",
-     "start": "2026-12-13T09:07:45.000+0100"
-    },
-    "title": "Fahrtbehinderung\nVeranstaltung"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nVeranstaltung",
-    "name": "R3603-118",
-    "owner": "WL",
-    "parentName": "R3603-118",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "18"
-    ],
-    "relatedStops": [
-     3603
-    ],
-    "time": {
-     "end": "2026-12-13T13:30:00.000+0100",
-     "start": "2026-12-13T09:07:45.000+0100"
-    },
-    "title": "Fahrtbehinderung\nVeranstaltung"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nVeranstaltung",
-    "name": "R3604-118",
-    "owner": "WL",
-    "parentName": "R3604-118",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "18"
-    ],
-    "relatedStops": [
-     3604
-    ],
-    "time": {
-     "end": "2026-12-13T13:30:00.000+0100",
-     "start": "2026-12-13T09:07:45.000+0100"
-    },
-    "title": "Fahrtbehinderung\nVeranstaltung"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Veranstaltung\nBetrieb ab Schlachthausgasse >",
-    "name": "R3605-118",
-    "owner": "WL",
-    "parentName": "R3605-118",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "18"
-    ],
-    "relatedStops": [
-     3605
-    ],
-    "time": {
-     "end": "2026-12-13T13:30:00.000+0100",
-     "start": "2026-12-13T09:21:46.000+0100"
-    },
-    "title": "Veranstaltung\nBetrieb ab Schlachthausgasse >"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Veranstaltung\nBetrieb ab Schlachthausgasse >",
-    "name": "R3606-118",
-    "owner": "WL",
-    "parentName": "R3606-118",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "18"
-    ],
-    "relatedStops": [
-     3606
-    ],
-    "time": {
-     "end": "2026-12-13T13:30:00.000+0100",
-     "start": "2026-12-13T09:21:46.000+0100"
-    },
-    "title": "Veranstaltung\nBetrieb ab Schlachthausgasse >"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Veranstaltung\nBetrieb ab Schlachthausgasse >",
-    "name": "R3607-118",
-    "owner": "WL",
-    "parentName": "R3607-118",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "18"
-    ],
-    "relatedStops": [
-     3607
-    ],
-    "time": {
-     "end": "2026-12-13T13:30:00.000+0100",
-     "start": "2026-12-13T09:21:46.000+0100"
-    },
-    "title": "Veranstaltung\nBetrieb ab Schlachthausgasse >"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Veranstaltung\nBetrieb ab Schlachthausgasse >",
-    "name": "R3608-118",
-    "owner": "WL",
-    "parentName": "R3608-118",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "18"
-    ],
-    "relatedStops": [
-     3608
-    ],
-    "time": {
-     "end": "2026-12-13T13:30:00.000+0100",
-     "start": "2026-12-13T09:21:46.000+0100"
-    },
-    "title": "Veranstaltung\nBetrieb ab Schlachthausgasse >"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Veranstaltung\nBetrieb ab Schlachthausgasse >",
-    "name": "R3609-118",
-    "owner": "WL",
-    "parentName": "R3609-118",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "18"
-    ],
-    "relatedStops": [
-     3609
-    ],
-    "time": {
-     "end": "2026-12-13T13:30:00.000+0100",
-     "start": "2026-12-13T09:21:46.000+0100"
-    },
-    "title": "Veranstaltung\nBetrieb ab Schlachthausgasse >"
    },
    {
     "alertCause": "undefined alert cause",
