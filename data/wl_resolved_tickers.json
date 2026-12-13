@@ -3,33 +3,45 @@
  "description": "Display-board tickers (stoerungkurz) of Wiener-Linien incidents WL marked resolved. src/providers/wl_resolved.py drops them while WL still sends them; key = name|start|title. owners: name|start of each ticker -> the incident its start dates, the ticker's title then and, for a ticker rewritten for a newer incident, that incident's begin (rewritten_starts).",
  "tickers": [],
  "owners": {
-  "R3527-413|2026-12-13T10:23:22.000+0100": {
-   "incident": "I20261213-0009",
-   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  "R2175-126|2026-12-13T11:22:58.000+0100": {
+   "incident": "I20261213-0010",
+   "title": "Fahrtbehinderung\nGleisschaden"
   },
-  "R3528-413|2026-12-13T10:23:22.000+0100": {
-   "incident": "I20261213-0009",
-   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  "R2175-127|2026-12-13T11:22:58.000+0100": {
+   "incident": "I20261213-0010",
+   "title": "Fahrtbehinderung\nGleisschaden"
   },
-  "R3529-413|2026-12-13T10:23:22.000+0100": {
-   "incident": "I20261213-0009",
-   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  "R2176-126|2026-12-13T11:22:58.000+0100": {
+   "incident": "I20261213-0010",
+   "title": "Fahrtbehinderung\nGleisschaden"
   },
-  "R697-413|2026-12-13T10:23:50.000+0100": {
-   "incident": "I20261213-0009",
-   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  "R2176-127|2026-12-13T11:22:58.000+0100": {
+   "incident": "I20261213-0010",
+   "title": "Fahrtbehinderung\nGleisschaden"
   },
-  "R698-413|2026-12-13T10:23:50.000+0100": {
-   "incident": "I20261213-0009",
-   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  "R2177-126|2026-12-13T11:22:58.000+0100": {
+   "incident": "I20261213-0010",
+   "title": "Fahrtbehinderung\nGleisschaden"
   },
-  "R699-413|2026-12-13T10:23:50.000+0100": {
-   "incident": "I20261213-0009",
-   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  "R2177-127|2026-12-13T11:22:58.000+0100": {
+   "incident": "I20261213-0010",
+   "title": "Fahrtbehinderung\nGleisschaden"
   },
-  "R773-413|2026-12-13T10:23:50.000+0100": {
-   "incident": "I20261213-0009",
-   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  "R2178-126|2026-12-13T11:22:58.000+0100": {
+   "incident": "I20261213-0010",
+   "title": "Fahrtbehinderung\nGleisschaden"
+  },
+  "R2178-127|2026-12-13T11:22:58.000+0100": {
+   "incident": "I20261213-0010",
+   "title": "Fahrtbehinderung\nGleisschaden"
+  },
+  "R2179-126|2026-12-13T11:22:58.000+0100": {
+   "incident": "I20261213-0010",
+   "title": "Fahrtbehinderung\nGleisschaden"
+  },
+  "R2179-127|2026-12-13T11:22:58.000+0100": {
+   "incident": "I20261213-0010",
+   "title": "Fahrtbehinderung\nGleisschaden"
   }
  }
 }

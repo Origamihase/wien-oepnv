@@ -1,13 +1,17 @@
 {
  "version": 1,
  "description": "Feed-Wächter (scripts/feed_watch.py): the rules the last Update run broke, with the state the next run needs. A finding is a note; the feed is never changed. See docs/reference/feed_watch.md.",
- "updated": "2026-12-13T10:00:59.385682+00:00",
- "built": "2026-12-13T11:00:47+01:00",
+ "updated": "2026-12-13T10:30:45.945555+00:00",
+ "built": "2026-12-13T11:30:35+01:00",
  "findings": [],
  "rules": {},
  "previous_feed": {
-  "built": "2026-12-13T11:00:47+01:00",
+  "built": "2026-12-13T11:30:35+01:00",
   "items": [
+   {
+    "title": "26/27: Gleisschaden",
+    "time_line": "Seit 11:17"
+   },
    {
     "title": "13A: Rettungseinsatz",
     "time_line": "Seit 10:23"
@@ -43,10 +47,6 @@
    {
     "title": "N67: Geänderte Linienführung",
     "time_line": "Seit 05.12."
-   },
-   {
-    "title": "1A/2A/3A/13A: Weihnachtseinkaufstage 2026",
-    "time_line": "Bis Sa 19.12."
    }
   ]
  },
@@ -6791,17 +6791,37 @@
     "oebb": 9,
     "wl": 47
    }
+  },
+  {
+   "t": "2026-12-13T10:30:45.945555+00:00",
+   "raw": {
+    "wl-stoerungen": 34,
+    "wl-hinweise": 84,
+    "oebb": 103,
+    "baustellen-linien": 37,
+    "baustellen-punkte": 10
+   },
+   "discarded": {
+    "wl": 29,
+    "oebb": 85,
+    "baustellen": 43
+   },
+   "cache": {
+    "baustellen": 2,
+    "oebb": 9,
+    "wl": 47
+   }
   }
  ],
  "fetch": {
   "wl": {
-   "last_ok": "2026-12-13T10:00:59.385682+00:00"
+   "last_ok": "2026-12-13T10:30:45.945555+00:00"
   },
   "oebb": {
-   "last_ok": "2026-12-13T10:00:59.385682+00:00"
+   "last_ok": "2026-12-13T10:30:45.945555+00:00"
   },
   "baustellen": {
-   "last_ok": "2026-12-13T10:00:59.385682+00:00"
+   "last_ok": "2026-12-13T10:30:45.945555+00:00"
   }
  }
 }
