@@ -1,27 +1,27 @@
 {
  "version": 1,
  "description": "Feed-Wächter (scripts/feed_watch.py): the rules the last Update run broke, with the state the next run needs. A finding is a note; the feed is never changed. See docs/reference/feed_watch.md.",
- "updated": "2026-12-12T23:30:41.846946+00:00",
- "built": "2026-12-13T00:30:37+01:00",
+ "updated": "2026-12-13T00:00:53.384111+00:00",
+ "built": "2026-12-13T01:00:45+01:00",
  "findings": [
   {
    "rule": "quelle-einbruch",
    "title": "Quelle liefert deutlich weniger",
    "rank": "Quelle",
    "subject": "wl-stoerungen",
-   "text": "8 Meldungen, üblich 32"
+   "text": "10 Meldungen, üblich 32"
   }
  ],
  "rules": {
   "quelle-einbruch": {
    "since": "2026-12-12T22:00:42.455322+00:00",
-   "last": "2026-12-12T23:30:41.846946+00:00",
+   "last": "2026-12-13T00:00:53.384111+00:00",
    "held_runs": 0,
    "issue": 2261
   }
  },
  "previous_feed": {
-  "built": "2026-12-13T00:30:37+01:00",
+  "built": "2026-12-13T01:00:45+01:00",
   "items": [
    {
     "title": "S80: Wien Hütteldorf ↔ Wien Meidling",
@@ -6806,17 +6806,37 @@
     "oebb": 9,
     "wl": 43
    }
+  },
+  {
+   "t": "2026-12-13T00:00:53.384111+00:00",
+   "raw": {
+    "wl-stoerungen": 10,
+    "wl-hinweise": 79,
+    "oebb": 104,
+    "baustellen-linien": 37,
+    "baustellen-punkte": 10
+   },
+   "discarded": {
+    "wl": 28,
+    "oebb": 86,
+    "baustellen": 43
+   },
+   "cache": {
+    "baustellen": 2,
+    "oebb": 9,
+    "wl": 45
+   }
   }
  ],
  "fetch": {
   "wl": {
-   "last_ok": "2026-12-12T23:30:41.846946+00:00"
+   "last_ok": "2026-12-13T00:00:53.384111+00:00"
   },
   "oebb": {
-   "last_ok": "2026-12-12T23:30:41.846946+00:00"
+   "last_ok": "2026-12-13T00:00:53.384111+00:00"
   },
   "baustellen": {
-   "last_ok": "2026-12-12T23:30:41.846946+00:00"
+   "last_ok": "2026-12-13T00:00:53.384111+00:00"
   }
  }
 }
