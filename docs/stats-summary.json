@@ -55,12 +55,12 @@
     },
     "total": 2053
   },
-  "generated_at": "2026-12-13T09:00:56+01:00",
+  "generated_at": "2026-12-13T09:30:42+01:00",
   "schema_version": 1,
   "stammstrecke": {
     "avg_delay_minutes": 0.85,
     "by_direction": {
-      "Meidling": 8689,
+      "Meidling": 8690,
       "Praterstern": 3830
     },
     "by_hour_avg": {
@@ -73,7 +73,7 @@
       "06": 0.77,
       "07": 0.75,
       "08": 1.05,
-      "09": 0.87,
+      "09": 0.88,
       "10": 0.84,
       "11": 0.71,
       "12": 0.63,
@@ -102,33 +102,33 @@
       "corridor_silence_hours": 8.0,
       "directions": {
         "Meidling": {
-          "last_seen": "2026-12-13T08:55:00+01:00",
+          "last_seen": "2026-12-13T09:17:00+01:00",
           "peer_rows_since": 0,
           "rows_in_window": 1231
         },
         "Praterstern": {
           "last_seen": "2026-08-14T13:57:00+02:00",
-          "peer_rows_since": 4839,
+          "peer_rows_since": 4840,
           "rows_in_window": 0
         }
       },
       "peer_rows_required": 6,
       "poll": {
-        "last_success": "2026-12-13T09:00:44+01:00",
+        "last_success": "2026-12-13T09:30:34+01:00",
         "stale_hours": 3.0
       },
       "silence_hours": 1.0,
       "window_days": 30
     },
     "live": {
-      "avg_delay_minutes": 0.0,
+      "avg_delay_minutes": 2.0,
       "observations": 2,
       "window_minutes": 60
     },
     "max_delay_minutes": 203.0,
     "threshold_exceedances": 164,
     "threshold_minutes": 9.0,
-    "total_observations": 12519
+    "total_observations": 12520
   },
   "stoerungen": {
     "by_hour": {
@@ -141,7 +141,7 @@
       "06": 211,
       "07": 250,
       "08": 357,
-      "09": 341,
+      "09": 343,
       "10": 349,
       "11": 381,
       "12": 401,
@@ -160,7 +160,7 @@
     "by_provider": {
       "Stadt Wien – Baustellen": 180,
       "VOR/VAO": 13,
-      "Wiener Linien": 6363,
+      "Wiener Linien": 6365,
       "ÖBB": 357
     },
     "by_weekday": {
@@ -170,9 +170,9 @@
       "Mi": 1025,
       "Mo": 912,
       "Sa": 902,
-      "So": 734
+      "So": 736
     },
-    "total": 6913
+    "total": 6915
   },
   "year": 2026
 }
