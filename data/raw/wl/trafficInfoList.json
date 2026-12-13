@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261213-0004, I20261213-0007-F01, I20261213-0008, I20261213-0009"
+    "trafficInfoNameList": "I20261213-0004, I20261213-0008, I20261213-0009-F01"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R293-474, R3886-480, R1974-466, R2420-118, R2632-118, R3602-118, R3604-118, R3603-118, R2750-118, R2422-118, R3606-118, R3605-118, R3607-118, R3608-118, R3609-118, R3529-413, R3528-413, R3527-413, R697-413, R773-413, R699-413, R698-413, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R293-474, R3886-480, R1974-466, R2420-118, R2632-118, R3604-118, R3602-118, R3603-118, R2750-118, R2422-118, R3608-118, R3609-118, R3605-118, R3606-118, R3607-118, R3527-413, R3529-413, R3528-413, R697-413, R699-413, R773-413, R698-413, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -68,52 +68,6 @@
      "start": "2026-12-13T09:03:00.000+0100"
     },
     "title": "18: Laufveranstaltung"
-   },
-   {
-    "alertCause": "accident",
-    "alertCauseId": 77,
-    "attributes": {
-     "relatedLineTypes": {
-      "71": "ptTram"
-     }
-    },
-    "description": "Linie 71: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 71: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 71: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 71: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "71: Verkehrsunfall"
-      }
-     }
-    ],
-    "location": "Rennweg",
-    "name": "I20261213-0007-F01",
-    "owner": "WL",
-    "parentName": "I20261213-0007",
-    "priority": "1",
-    "reasonId": 12,
-    "reasonName": "Verkehrsunfall",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "71"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 171,
-      "lineName": "71",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-13T09:21:00.000+0100",
-     "lastUpdate": "2026-12-13T09:21:00.000+0100",
-     "resume": "2026-12-13T09:21:00.000+0100",
-     "start": "2026-12-13T09:08:00.000+0100"
-    },
-    "title": "71: Verkehrsunfall"
    },
    {
     "alertCause": "police activity",
@@ -171,19 +125,19 @@
       "13A": "ptBusCity"
      }
     },
-    "description": "Linie 13A: Fahrtbehinderung in Richtung Alser Straße, Skodagasse. Voraussichtliche Dauer: 10:45 Uhr. Grund: Rettungseinsatz im Bereich Straußengasse 3A.",
-    "descriptionHTML": "<p>Linie 13A:<br>Fahrtbehinderung in Richtung Alser Straße, Skodagasse.</p><p>Voraussichtliche Dauer: 10:45 Uhr.</p><p>Grund: Rettungseinsatz im Bereich Straußengasse 3A.</p>",
+    "description": "Linie 13A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 13A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p>Linie 13A:<br>Fahrtbehinderung in Richtung Alser Straße, Skodagasse.</p><p>Voraussichtliche Dauer: 10:45 Uhr.</p><p>Grund: Rettungseinsatz im Bereich Straußengasse 3A.</p>",
-       "descriptionPlain": "Linie 13A: Fahrtbehinderung in Richtung Alser Straße, Skodagasse. Voraussichtliche Dauer: 10:45 Uhr. Grund: Rettungseinsatz im Bereich Straußengasse 3A.",
+       "descriptionHtml": "<p>Linie 13A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 13A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
        "title": "13A: Rettungseinsatz"
       }
      }
     ],
     "location": "Straußengasse 3A",
-    "name": "I20261213-0009",
+    "name": "I20261213-0009-F01",
     "owner": "WL",
     "parentName": "I20261213-0009",
     "priority": "1",
@@ -202,8 +156,9 @@
     ],
     "status": "active",
     "time": {
-     "created": "2026-12-13T10:24:00.000+0100",
-     "lastUpdate": "2026-12-13T10:24:00.000+0100",
+     "created": "2026-12-13T10:30:00.000+0100",
+     "lastUpdate": "2026-12-13T10:30:00.000+0100",
+     "resume": "2026-12-13T10:30:00.000+0100",
      "start": "2026-12-13T10:23:00.000+0100"
     },
     "title": "13A: Rettungseinsatz"
