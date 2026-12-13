@@ -3,6 +3,10 @@
  "description": "Display-board tickers (stoerungkurz) of Wiener-Linien incidents WL marked resolved. src/providers/wl_resolved.py drops them while WL still sends them; key = name|start|title. owners: name|start of each ticker -> the incident its start dates, the ticker's title then and, for a ticker rewritten for a newer incident, that incident's begin (rewritten_starts).",
  "tickers": [],
  "owners": {
+  "R148-142|2026-12-13T12:59:06.000+0100": {
+   "incident": "I20261213-0013",
+   "title": "Gleisschaden\nZüge halten bei Linie 5 Richtung Westbahnhof < >"
+  },
   "R2173-126|2026-12-13T11:30:59.000+0100": {
    "incident": "I20261213-0010",
    "title": "Gleisschaden\nBetrieb nur bis Nordbrücke"
@@ -158,6 +162,10 @@
   "R3473-127|2026-12-13T11:39:00.000+0100": {
    "incident": "I20261213-0010",
    "title": "Gleisschaden\nBetrieb ab Nordbrücke"
+  },
+  "R493-142|2026-12-13T12:58:07.000+0100": {
+   "incident": "I20261213-0013",
+   "title": "Gleisschaden\nUmleitung bis Spitalgasse über Nußdorfer Straße"
   },
   "R885-126|2026-12-13T11:30:57.000+0100": {
    "incident": "I20261213-0010",
