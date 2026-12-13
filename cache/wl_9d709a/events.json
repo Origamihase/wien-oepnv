@@ -434,22 +434,6 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
-    "title": "13A: Rettungseinsatz",
-    "description": "Linie 13A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "a1b528fec1967205d003f5fcaca847ac9c5054a2a190049bc6ff10dbfc5db5d0",
-    "pubDate": "2026-12-13T10:23:00+01:00",
-    "starts_at": "2026-12-13T10:23:00+01:00",
-    "ends_at": null,
-    "_identity": "wl|störung|L=13A|D=2026-12-13|TK=rettungseinsatz",
-    "_wl_ids": [
-      "I20261213-0009"
-    ],
-    "_incident_start": "2026-12-13T10:23:00+01:00"
-  },
-  {
-    "source": "Wiener Linien",
-    "category": "Störung",
     "title": "18: Haltestelle Stadionbrücke im Rahmen des Straßenbahn-Neubaus der Linie 18 aufgelassen. Bitte auf nahegelegene Haltestellen ausweichen.",
     "description": "Haltestelle Stadionbrücke im Rahmen des Straßenbahn-Neubaus der Linie 18 aufgelassen. Bitte auf nahegelegene Haltestellen ausweichen.",
     "link": "https://www.wienerlinien.at/betriebsinfo",
@@ -554,6 +538,22 @@
       "I20261213-0011"
     ],
     "_incident_start": "2026-12-13T11:52:00+01:00"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
+    "title": "U6: Fahrzeugausfall wegen Verunreinigung",
+    "description": "Linie U6: Unregelmäßige Intervalle in Richtung Floridsdorf. Grund: Verunreinigung.",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "fa3ce18c011fb008cde9343ec4f34f5624cfe2bac60015b9ae5e2c8de2fff481",
+    "pubDate": "2026-12-13T12:17:00+01:00",
+    "starts_at": "2026-12-13T12:17:00+01:00",
+    "ends_at": null,
+    "_identity": "wl|störung|L=U6|D=2026-12-13|TK=u6 fahrzeugausfall wegen verunreinigung",
+    "_wl_ids": [
+      "I20261213-0012"
+    ],
+    "_incident_start": "2026-12-13T12:17:00+01:00"
   },
   {
     "source": "Wiener Linien",
