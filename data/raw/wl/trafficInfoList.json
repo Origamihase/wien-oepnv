@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261213-0017-F01, I20261213-0018"
+    "trafficInfoNameList": "I20261213-0019, I20261213-0018-F01, I20261213-0018-F02, I20261213-0021, I20261213-0020-F01"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R293-474, R3886-480, R1974-466, R2176-126, R2177-126, R2178-126, R2179-127, R2177-127, R2176-127, R2175-127, R2179-126, R2178-127, R2175-126, R2379-126, R885-126, R2736-126, R2737-126, R2380-126, R2345-126, R2378-126, R2377-126, R2376-126, R3185-126, R3186-126, R3187-126, R3183-126, R3184-126, R2173-126, R3009-126, R3069-126, R3115-126, R2182-127, R2186-127, R2185-127, R2184-127, R2183-127, R3473-127, R2184-126, R2185-126, R2186-126, R2183-126, R2182-126, R2181-126, R493-142, R148-142, R47-0, R17-0, R836-118, R835-118, R837-118, R834-118, R304-118, R293-118, R3604-118, R2619-118, R2632-118, R3602-118, R3603-118, R306-170, R307-170, R308-170, R310-170, R311-170, R346-170, R164-170, R163-170, R161-170, R162-170, R304-170, R305-170, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R293-474, R3886-480, R1974-466, R2178-127, R2177-127, R2176-127, R2175-127, R2179-126, R2178-126, R2176-126, R2177-126, R2175-126, R2179-127, R2737-126, R2736-126, R2345-126, R2376-126, R2377-126, R2378-126, R2379-126, R2380-126, R885-126, R3186-126, R3187-126, R3183-126, R3184-126, R3185-126, R2173-126, R3115-126, R3009-126, R3069-126, R2183-127, R2185-127, R2186-127, R2182-127, R2184-127, R3473-127, R2183-126, R2182-126, R2184-126, R2186-126, R2185-126, R2181-126, R493-142, R148-142, R47-0, R17-0, R837-118, R836-118, R834-118, R835-118, R293-118, R304-118, R3603-118, R2632-118, R2619-118, R3602-118, R3604-118, R311-170, R163-170, R162-170, R161-170, R164-170, R346-170, R304-170, R305-170, R306-170, R307-170, R308-170, R310-170, R2420-118, R3445-170, R3446-170, R1893-466, R1963-466, R1907-466, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -25,30 +25,217 @@
   ],
   "trafficInfos": [
    {
+    "alertCause": "overhead wire failure",
+    "alertCauseId": 39,
+    "attributes": {
+     "relatedLineTypes": {
+      "O": "ptTram"
+     }
+    },
+    "description": "Linie O: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie O: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie O: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie O: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "O: Beschädigte Oberleitung"
+      }
+     }
+    ],
+    "name": "I20261213-0018-F01",
+    "owner": "WL",
+    "parentName": "I20261213-0018",
+    "priority": "1",
+    "reasonId": 23,
+    "reasonName": "Beschädigte Oberleitung",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "O"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 170,
+      "lineName": "O",
+      "vehicleType": "ptTram"
+     }
+    ],
+    "relatedStops": [
+     304
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-13T17:14:00.000+0100",
+     "lastUpdate": "2026-12-13T17:14:00.000+0100",
+     "resume": "2026-12-13T17:14:00.000+0100",
+     "start": "2026-12-13T16:54:00.000+0100"
+    },
+    "title": "O: Beschädigte Oberleitung"
+   },
+   {
+    "alertCause": "overhead wire failure",
+    "alertCauseId": 39,
+    "attributes": {
+     "relatedLineTypes": {
+      "18": "ptTram"
+     }
+    },
+    "description": "Linie 18: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 18: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 18: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 18: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "18: Beschädigte Oberleitung"
+      }
+     }
+    ],
+    "name": "I20261213-0018-F02",
+    "owner": "WL",
+    "parentName": "I20261213-0018",
+    "priority": "1",
+    "reasonId": 23,
+    "reasonName": "Beschädigte Oberleitung",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "18"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 118,
+      "lineName": "18",
+      "vehicleType": "ptTram"
+     }
+    ],
+    "relatedStops": [
+     304
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-13T17:14:00.000+0100",
+     "lastUpdate": "2026-12-13T17:14:00.000+0100",
+     "resume": "2026-12-13T17:14:00.000+0100",
+     "start": "2026-12-13T16:54:00.000+0100"
+    },
+    "title": "18: Beschädigte Oberleitung"
+   },
+   {
     "alertCause": "defective vehicle",
     "alertCauseId": 53,
+    "attributes": {
+     "relatedLineTypes": {
+      "30": "ptTram"
+     }
+    },
+    "description": "Linie 30: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
+    "descriptionHTML": "<p><strong>Linie 30:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Schadhaftes Fahrzeug.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p><strong>Linie 30:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Schadhaftes Fahrzeug.</p>",
+       "descriptionPlain": "Linie 30: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
+       "title": "30: Verspätungen"
+      }
+     }
+    ],
+    "name": "I20261213-0019",
+    "owner": "WL",
+    "parentName": "I20261213-0019",
+    "priority": "1",
+    "reasonId": 20,
+    "reasonName": "Schadhaftes Fahrzeug",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "30"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 130,
+      "lineName": "30",
+      "vehicleType": "ptTram"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-13T17:04:00.000+0100",
+     "lastUpdate": "2026-12-13T17:04:00.000+0100",
+     "resume": "2026-12-13T17:04:00.000+0100",
+     "start": "2026-12-13T17:04:00.000+0100"
+    },
+    "title": "30: Verspätungen"
+   },
+   {
+    "alertCause": "accident",
+    "alertCauseId": 77,
+    "attributes": {
+     "relatedLineTypes": {
+      "66A": "ptBusCity"
+     }
+    },
+    "description": "Linie 66A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 66A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 66A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 66A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "66A: Fremder Verkehrsunfall"
+      }
+     }
+    ],
+    "location": "Erlaaer Straße 44",
+    "name": "I20261213-0020-F01",
+    "owner": "WL",
+    "parentName": "I20261213-0020",
+    "priority": "1",
+    "reasonId": 13,
+    "reasonName": "Fremder Verkehrsunfall",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "66A"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 466,
+      "lineName": "66A",
+      "vehicleType": "ptBusCity"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-13T17:26:00.000+0100",
+     "lastUpdate": "2026-12-13T17:26:00.000+0100",
+     "resume": "2026-12-13T17:26:00.000+0100",
+     "start": "2026-12-13T17:17:00.000+0100"
+    },
+    "title": "66A: Fremder Verkehrsunfall"
+   },
+   {
+    "alertCause": "emergency medical services",
+    "alertCauseId": 14,
     "attributes": {
      "relatedLineTypes": {
       "U6": "ptMetro"
      }
     },
-    "description": "Linie U6: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie U6: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "description": "Die Linie U6 fährt derzeit zwischen den Stationen Dresdner Straße und Handelskai in beiden Richtungen über Gleis 2 und fährt daher unregelmäßig. Voraussichtliche Dauer: 18:00 Uhr. Grund: Rettungseinsatz im Haltestellenbereich Dresdner Straße.",
+    "descriptionHTML": "<p>Die Linie U6 fährt derzeit zwischen den Stationen Dresdner Straße und Handelskai in beiden Richtungen über Gleis 2 und fährt daher unregelmäßig.</p><p>Voraussichtliche Dauer: 18:00 Uhr.</p><p>Grund: Rettungseinsatz im Haltestellenbereich Dresdner Straße.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p>Linie U6: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie U6: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "U6: Schadhaftes Fahrzeug"
+       "descriptionHtml": "<p>Die Linie U6 fährt derzeit zwischen den Stationen Dresdner Straße und Handelskai in beiden Richtungen über Gleis 2 und fährt daher unregelmäßig.</p><p>Voraussichtliche Dauer: 18:00 Uhr.</p><p>Grund: Rettungseinsatz im Haltestellenbereich Dresdner Straße.</p>",
+       "descriptionPlain": "Die Linie U6 fährt derzeit zwischen den Stationen Dresdner Straße und Handelskai in beiden Richtungen über Gleis 2 und fährt daher unregelmäßig. Voraussichtliche Dauer: 18:00 Uhr. Grund: Rettungseinsatz im Haltestellenbereich Dresdner Straße.",
+       "title": "U6: Rettungseinsatz"
       }
      }
     ],
-    "name": "I20261213-0017-F01",
+    "name": "I20261213-0021",
     "owner": "WL",
-    "parentName": "I20261213-0017",
+    "parentName": "I20261213-0021",
     "priority": "1",
-    "reasonId": 20,
-    "reasonName": "Schadhaftes Fahrzeug",
+    "reasonId": 9,
+    "reasonName": "Rettungseinsatz",
     "refTrafficInfoCategoryId": 2,
     "relatedLines": [
      "U6"
@@ -61,70 +248,15 @@
      }
     ],
     "relatedStops": [
-     4617
+     4642
     ],
     "status": "active",
     "time": {
-     "created": "2026-12-13T16:54:00.000+0100",
-     "lastUpdate": "2026-12-13T16:54:00.000+0100",
-     "resume": "2026-12-13T16:54:00.000+0100",
-     "start": "2026-12-13T16:53:00.000+0100"
+     "created": "2026-12-13T17:24:00.000+0100",
+     "lastUpdate": "2026-12-13T17:24:00.000+0100",
+     "start": "2026-12-13T17:22:00.000+0100"
     },
-    "title": "U6: Schadhaftes Fahrzeug"
-   },
-   {
-    "alertCause": "overhead wire failure",
-    "alertCauseId": 39,
-    "attributes": {
-     "relatedLineTypes": {
-      "18": "ptTram",
-      "O": "ptTram"
-     }
-    },
-    "description": "Linie 18: Fahrtbehinderung in Richtung Stadion U. Linie O: Fahrtbehinderung in Richtung Bruno-Marek-Allee. Voraussichtliche Dauer: 17:15 Uhr. Grund: Beschädigte Oberleitung im Haltestellenbereich Fasangasse.",
-    "descriptionHTML": "<p><strong>Linie 18:</strong><br>Fahrtbehinderung in Richtung Stadion U.<br><strong>Linie O:</strong><br>Fahrtbehinderung in Richtung Bruno-Marek-Allee.<br></p><p>Voraussichtliche Dauer: 17:15 Uhr.</p><p>Grund: Beschädigte Oberleitung im Haltestellenbereich Fasangasse.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p><strong>Linie 18:</strong><br>Fahrtbehinderung in Richtung Stadion U.<br><strong>Linie O:</strong><br>Fahrtbehinderung in Richtung Bruno-Marek-Allee.<br></p><p>Voraussichtliche Dauer: 17:15 Uhr.</p><p>Grund: Beschädigte Oberleitung im Haltestellenbereich Fasangasse.</p>",
-       "descriptionPlain": "Linie 18: Fahrtbehinderung in Richtung Stadion U. Linie O: Fahrtbehinderung in Richtung Bruno-Marek-Allee. Voraussichtliche Dauer: 17:15 Uhr. Grund: Beschädigte Oberleitung im Haltestellenbereich Fasangasse.",
-       "title": "O, 18: Beschädigte Oberleitung"
-      }
-     }
-    ],
-    "name": "I20261213-0018",
-    "owner": "WL",
-    "parentName": "I20261213-0018",
-    "priority": "1",
-    "reasonId": 23,
-    "reasonName": "Beschädigte Oberleitung",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "18",
-     "O"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 118,
-      "lineName": "18",
-      "vehicleType": "ptTram"
-     },
-     {
-      "lineId": 170,
-      "lineName": "O",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "relatedStops": [
-     304
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-13T16:56:00.000+0100",
-     "lastUpdate": "2026-12-13T16:56:00.000+0100",
-     "start": "2026-12-13T16:54:00.000+0100"
-    },
-    "title": "O, 18: Beschädigte Oberleitung"
+    "title": "U6: Rettungseinsatz"
    },
    {
     "alertCause": "undefined alert cause",
@@ -260,6 +392,75 @@
      "start": "2026-12-13T15:00:19.000+0100"
     },
     "title": "Kein Halt\nbis 22:30 Uhr\nNo Stop\nuntil 10:30 PM"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nFremder Verkehrsunfall",
+    "name": "R1893-466",
+    "owner": "WL",
+    "parentName": "R1893-466",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "66A"
+    ],
+    "relatedStops": [
+     1893
+    ],
+    "time": {
+     "end": "2026-12-13T18:19:00.000+0100",
+     "start": "2026-12-13T17:20:02.000+0100"
+    },
+    "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nFremder Verkehrsunfall",
+    "name": "R1907-466",
+    "owner": "WL",
+    "parentName": "R1907-466",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "66A"
+    ],
+    "relatedStops": [
+     1907
+    ],
+    "time": {
+     "end": "2026-12-13T18:22:00.000+0100",
+     "start": "2026-12-13T17:23:34.000+0100"
+    },
+    "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nFremder Verkehrsunfall",
+    "name": "R1963-466",
+    "owner": "WL",
+    "parentName": "R1963-466",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "66A"
+    ],
+    "relatedStops": [
+     1963
+    ],
+    "time": {
+     "end": "2026-12-13T18:19:00.000+0100",
+     "start": "2026-12-13T17:20:03.000+0100"
+    },
+    "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
    },
    {
     "alertCause": "undefined alert cause",
@@ -932,6 +1133,29 @@
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
     "description": "Fahrtbehinderung\nwegen Fahrleitungsgebrechen",
+    "name": "R2420-118",
+    "owner": "WL",
+    "parentName": "R2420-118",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "18"
+    ],
+    "relatedStops": [
+     2420
+    ],
+    "time": {
+     "end": "2026-12-13T18:00:00.000+0100",
+     "start": "2026-12-13T17:01:30.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Fahrleitungsgebrechen"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Fahrleitungsgebrechen",
     "name": "R2619-118",
     "owner": "WL",
     "parentName": "R2619-118",
@@ -1433,6 +1657,52 @@
      "start": "2026-12-13T11:30:58.000+0100"
     },
     "title": "Gleisschaden\nBetrieb nur bis Nordbrücke"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Fahrleitungsgebrechen",
+    "name": "R3445-170",
+    "owner": "WL",
+    "parentName": "R3445-170",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "O"
+    ],
+    "relatedStops": [
+     3445
+    ],
+    "time": {
+     "end": "2026-12-13T18:01:00.000+0100",
+     "start": "2026-12-13T17:01:33.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Fahrleitungsgebrechen"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Fahrleitungsgebrechen",
+    "name": "R3446-170",
+    "owner": "WL",
+    "parentName": "R3446-170",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "O"
+    ],
+    "relatedStops": [
+     3446
+    ],
+    "time": {
+     "end": "2026-12-13T18:01:00.000+0100",
+     "start": "2026-12-13T17:01:33.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Fahrleitungsgebrechen"
    },
    {
     "alertCause": "undefined alert cause",
