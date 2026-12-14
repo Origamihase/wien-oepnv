@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261214-0004, I20261214-0005, I20261214-0006, I20261214-0002, I20261214-0003-F01"
+    "trafficInfoNameList": "I20261214-0004, I20261214-0005-F01, I20261214-0006, I20261214-0007, I20261214-0002, I20261214-0003-F01"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R293-474, R3886-480, R1974-466, R352-105, R351-105, R349-105, R350-105, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R293-474, R3886-480, R1974-466, R349-105, R352-105, R350-105, R351-105, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -173,18 +173,18 @@
       "5": "ptTram"
      }
     },
-    "description": "Linie 5: Fahrtbehinderung in Richtung Westbahnhof S U. Voraussichtliche Dauer: 08:15 Uhr. Grund: Rettungseinsatz im Haltestellenbereich Rauscherstraße.",
-    "descriptionHTML": "<p><strong>Linie 5:</strong><br>Fahrtbehinderung in Richtung Westbahnhof S U.<br></p><p>Voraussichtliche Dauer: 08:15 Uhr.</p><p>Grund: Rettungseinsatz im Haltestellenbereich Rauscherstraße.</p>",
+    "description": "Linie 5: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 5: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p><strong>Linie 5:</strong><br>Fahrtbehinderung in Richtung Westbahnhof S U.<br></p><p>Voraussichtliche Dauer: 08:15 Uhr.</p><p>Grund: Rettungseinsatz im Haltestellenbereich Rauscherstraße.</p>",
-       "descriptionPlain": "Linie 5: Fahrtbehinderung in Richtung Westbahnhof S U. Voraussichtliche Dauer: 08:15 Uhr. Grund: Rettungseinsatz im Haltestellenbereich Rauscherstraße.",
+       "descriptionHtml": "<p>Linie 5: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 5: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
        "title": "5: Rettungseinsatz"
       }
      }
     ],
-    "name": "I20261214-0005",
+    "name": "I20261214-0005-F01",
     "owner": "WL",
     "parentName": "I20261214-0005",
     "priority": "1",
@@ -206,8 +206,9 @@
     ],
     "status": "active",
     "time": {
-     "created": "2026-12-14T07:53:00.000+0100",
-     "lastUpdate": "2026-12-14T07:53:00.000+0100",
+     "created": "2026-12-14T08:03:00.000+0100",
+     "lastUpdate": "2026-12-14T08:03:00.000+0100",
+     "resume": "2026-12-14T08:03:00.000+0100",
      "start": "2026-12-14T07:52:00.000+0100"
     },
     "title": "5: Rettungseinsatz"
@@ -220,13 +221,13 @@
       "O": "ptTram"
      }
     },
-    "description": "Linie O: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verunreinigung im Haltestellenbereich Nordbahnstraße.",
-    "descriptionHTML": "<p><strong>Linie O:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br></p><p>Grund: Verunreinigung im Haltestellenbereich Nordbahnstraße.</p>",
+    "description": "Linie O: Unregelmäßige Intervalle in beiden Richtungen. Grund: Fahrzeugausfall wegen Verunreinigung im Haltestellenbereich Nordbahnstraße.",
+    "descriptionHTML": "<p><strong>Linie O:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br></p><p>Grund: Fahrzeugausfall wegen Verunreinigung im Haltestellenbereich Nordbahnstraße.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p><strong>Linie O:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br></p><p>Grund: Verunreinigung im Haltestellenbereich Nordbahnstraße.</p>",
-       "descriptionPlain": "Linie O: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verunreinigung im Haltestellenbereich Nordbahnstraße.",
+       "descriptionHtml": "<p><strong>Linie O:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br></p><p>Grund: Fahrzeugausfall wegen Verunreinigung im Haltestellenbereich Nordbahnstraße.</p>",
+       "descriptionPlain": "Linie O: Unregelmäßige Intervalle in beiden Richtungen. Grund: Fahrzeugausfall wegen Verunreinigung im Haltestellenbereich Nordbahnstraße.",
        "title": "O: Fahrzeugausfall wegen Verunreinigung"
       }
      }
@@ -254,10 +255,68 @@
     "status": "active",
     "time": {
      "created": "2026-12-14T08:00:00.000+0100",
-     "lastUpdate": "2026-12-14T08:00:00.000+0100",
+     "lastUpdate": "2026-12-14T08:07:00.000+0100",
      "start": "2026-12-14T07:59:00.000+0100"
     },
     "title": "O: Fahrzeugausfall wegen Verunreinigung"
+   },
+   {
+    "alertCause": "heavy traffic",
+    "alertCauseId": 60,
+    "attributes": {
+     "relatedLineTypes": {
+      "10A": "ptBusCity",
+      "12A": "ptBusCity",
+      "63A": "ptBusCity"
+     }
+    },
+    "description": "Linie 10A: Unregelmäßige Intervalle in beiden Richtungen. Linie 12A: Unregelmäßige Intervalle in beiden Richtungen. Linie 63A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsüberlastung.",
+    "descriptionHTML": "<p>Linie 10A:<br>Unregelmäßige Intervalle in beiden Richtungen.<br>Linie 12A:<br>Unregelmäßige Intervalle in beiden Richtungen.<br>Linie 63A:<br>Unregelmäßige Intervalle in beiden Richtungen.</p><p>Grund: Verkehrsüberlastung.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 10A:<br>Unregelmäßige Intervalle in beiden Richtungen.<br>Linie 12A:<br>Unregelmäßige Intervalle in beiden Richtungen.<br>Linie 63A:<br>Unregelmäßige Intervalle in beiden Richtungen.</p><p>Grund: Verkehrsüberlastung.</p>",
+       "descriptionPlain": "Linie 10A: Unregelmäßige Intervalle in beiden Richtungen. Linie 12A: Unregelmäßige Intervalle in beiden Richtungen. Linie 63A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsüberlastung.",
+       "title": "63A, 12A, 10A: Verkehrsüberlastung"
+      }
+     }
+    ],
+    "name": "I20261214-0007",
+    "owner": "WL",
+    "parentName": "I20261214-0007",
+    "priority": "1",
+    "reasonId": 46,
+    "reasonName": "Verkehrsüberlastung",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "10A",
+     "12A",
+     "63A"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 410,
+      "lineName": "10A",
+      "vehicleType": "ptBusCity"
+     },
+     {
+      "lineId": 412,
+      "lineName": "12A",
+      "vehicleType": "ptBusCity"
+     },
+     {
+      "lineId": 463,
+      "lineName": "63A",
+      "vehicleType": "ptBusCity"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-14T08:06:00.000+0100",
+     "lastUpdate": "2026-12-14T08:16:00.000+0100",
+     "start": "2026-12-14T08:05:00.000+0100"
+    },
+    "title": "63A, 12A, 10A: Verkehrsüberlastung"
    },
    {
     "alertCause": "undefined alert cause",
