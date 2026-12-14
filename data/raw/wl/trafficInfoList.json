@@ -2,6 +2,13 @@
  "data": {
   "trafficInfoCategories": [
    {
+    "id": 2,
+    "name": "stoerunglang",
+    "refTrafficInfoCategoryGroupId": 1,
+    "title": "Störung Lang",
+    "trafficInfoNameList": "I20261214-0001"
+   },
+   {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
@@ -17,6 +24,52 @@
    }
   ],
   "trafficInfos": [
+   {
+    "alertCause": "emergency medical services",
+    "alertCauseId": 14,
+    "attributes": {
+     "relatedLineTypes": {
+      "N20": "ptBusNight"
+     }
+    },
+    "description": "Linie N20: Unregelmäßige Intervalle in beiden Richtungen. Grund: Rettungseinsatz.",
+    "descriptionHTML": "<p>Linie N20:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Rettungseinsatz.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie N20:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Rettungseinsatz.</p>",
+       "descriptionPlain": "Linie N20: Unregelmäßige Intervalle in beiden Richtungen. Grund: Rettungseinsatz.",
+       "title": "N20: Rettungseinsatz"
+      }
+     }
+    ],
+    "name": "I20261214-0001",
+    "owner": "WL",
+    "parentName": "I20261214-0001",
+    "priority": "1",
+    "reasonId": 9,
+    "reasonName": "Rettungseinsatz",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "N20"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 520,
+      "lineName": "N20",
+      "vehicleType": "ptBusNight"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-14T02:22:00.000+0100",
+     "end": "2026-12-14T03:15:00.000+0100",
+     "lastUpdate": "2026-12-14T02:22:00.000+0100",
+     "resume": "2026-12-14T02:21:00.000+0100",
+     "start": "2026-12-14T02:21:00.000+0100"
+    },
+    "title": "N20: Rettungseinsatz"
+   },
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
