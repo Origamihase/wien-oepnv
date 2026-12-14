@@ -1,101 +1,8 @@
 {
  "version": 1,
  "description": "Display-board tickers (stoerungkurz) of Wiener-Linien incidents WL marked resolved. src/providers/wl_resolved.py drops them while WL still sends them; key = name|start|title. owners: name|start of each ticker -> the incident its start dates, the ticker's title then and, for a ticker rewritten for a newer incident, that incident's begin (rewritten_starts).",
- "tickers": [
-  {
-   "key": "R1360-144|2026-12-14T11:58:39.000+0100|Fahrtbehinderung\nwegen Rettungseinsatz",
-   "name": "R1360-144",
-   "title": "Fahrtbehinderung\nwegen Rettungseinsatz",
-   "end": "2026-12-14T12:58:00.000+0100",
-   "incident": "I20261214-0016-F02"
-  },
-  {
-   "key": "R1361-144|2026-12-14T11:58:39.000+0100|Fahrtbehinderung\nwegen Rettungseinsatz",
-   "name": "R1361-144",
-   "title": "Fahrtbehinderung\nwegen Rettungseinsatz",
-   "end": "2026-12-14T12:58:00.000+0100",
-   "incident": "I20261214-0016-F02"
-  },
-  {
-   "key": "R218-143|2026-12-14T11:59:09.000+0100|Fahrtbehinderung\nwegen Rettungseinsatz",
-   "name": "R218-143",
-   "title": "Fahrtbehinderung\nwegen Rettungseinsatz",
-   "end": "2026-12-14T12:58:00.000+0100",
-   "incident": "I20261214-0016-F01"
-  },
-  {
-   "key": "R218-144|2026-12-14T11:58:39.000+0100|Fahrtbehinderung\nwegen Rettungseinsatz",
-   "name": "R218-144",
-   "title": "Fahrtbehinderung\nwegen Rettungseinsatz",
-   "end": "2026-12-14T12:58:00.000+0100",
-   "incident": "I20261214-0016-F02"
-  },
-  {
-   "key": "R219-143|2026-12-14T11:59:09.000+0100|Fahrtbehinderung\nwegen Rettungseinsatz",
-   "name": "R219-143",
-   "title": "Fahrtbehinderung\nwegen Rettungseinsatz",
-   "end": "2026-12-14T12:58:00.000+0100",
-   "incident": "I20261214-0016-F01"
-  },
-  {
-   "key": "R219-144|2026-12-14T11:58:39.000+0100|Fahrtbehinderung\nwegen Rettungseinsatz",
-   "name": "R219-144",
-   "title": "Fahrtbehinderung\nwegen Rettungseinsatz",
-   "end": "2026-12-14T12:58:00.000+0100",
-   "incident": "I20261214-0016-F02"
-  },
-  {
-   "key": "R220-143|2026-12-14T11:59:09.000+0100|Fahrtbehinderung\nwegen Rettungseinsatz",
-   "name": "R220-143",
-   "title": "Fahrtbehinderung\nwegen Rettungseinsatz",
-   "end": "2026-12-14T12:58:00.000+0100",
-   "incident": "I20261214-0016-F01"
-  },
-  {
-   "key": "R221-143|2026-12-14T11:59:09.000+0100|Fahrtbehinderung\nwegen Rettungseinsatz",
-   "name": "R221-143",
-   "title": "Fahrtbehinderung\nwegen Rettungseinsatz",
-   "end": "2026-12-14T12:58:00.000+0100",
-   "incident": "I20261214-0016-F01"
-  },
-  {
-   "key": "R222-143|2026-12-14T11:59:09.000+0100|Fahrtbehinderung\nwegen Rettungseinsatz",
-   "name": "R222-143",
-   "title": "Fahrtbehinderung\nwegen Rettungseinsatz",
-   "end": "2026-12-14T12:58:00.000+0100",
-   "incident": "I20261214-0016-F01"
-  },
-  {
-   "key": "R276-144|2026-12-14T11:58:38.000+0100|Fahrtbehinderung\nwegen Rettungseinsatz",
-   "name": "R276-144",
-   "title": "Fahrtbehinderung\nwegen Rettungseinsatz",
-   "end": "2026-12-14T12:58:00.000+0100",
-   "incident": "I20261214-0016-F02"
-  },
-  {
-   "key": "R277-144|2026-12-14T11:58:38.000+0100|Fahrtbehinderung\nwegen Rettungseinsatz",
-   "name": "R277-144",
-   "title": "Fahrtbehinderung\nwegen Rettungseinsatz",
-   "end": "2026-12-14T12:58:00.000+0100",
-   "incident": "I20261214-0016-F02"
-  },
-  {
-   "key": "R555-144|2026-12-14T11:58:39.000+0100|Fahrtbehinderung\nwegen Rettungseinsatz",
-   "name": "R555-144",
-   "title": "Fahrtbehinderung\nwegen Rettungseinsatz",
-   "end": "2026-12-14T12:58:00.000+0100",
-   "incident": "I20261214-0016-F02"
-  }
- ],
+ "tickers": [],
  "owners": {
-  "R1360-144|2026-12-14T11:58:39.000+0100": {
-   "incident": "I20261214-0016",
-   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
-  },
-  "R1361-144|2026-12-14T11:58:39.000+0100": {
-   "incident": "I20261214-0016",
-   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
-  },
   "R141-140|2026-12-14T11:02:03.000+0100": {
    "incident": "I20261214-0013",
    "title": "Feuerwehreinsatz\nBetrieb ab Gersthof"
@@ -120,22 +27,6 @@
    "incident": "I20261214-0011",
    "title": "Fremdunfall\nZüge halten bei Linie 12"
   },
-  "R218-143|2026-12-14T11:59:09.000+0100": {
-   "incident": "I20261214-0016",
-   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
-  },
-  "R218-144|2026-12-14T11:58:39.000+0100": {
-   "incident": "I20261214-0016",
-   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
-  },
-  "R219-143|2026-12-14T11:59:09.000+0100": {
-   "incident": "I20261214-0016",
-   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
-  },
-  "R219-144|2026-12-14T11:58:39.000+0100": {
-   "incident": "I20261214-0016",
-   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
-  },
   "R2195-131|2026-12-14T12:06:09.000+0100": {
    "incident": "I20261214-0011",
    "title": "Fremdunfall\nBetrieb ab Gaußplatz"
@@ -144,32 +35,8 @@
    "incident": "I20261214-0011",
    "title": "Fremdunfall\nBetrieb ab Gaußplatz"
   },
-  "R220-143|2026-12-14T11:59:09.000+0100": {
-   "incident": "I20261214-0016",
-   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
-  },
-  "R221-143|2026-12-14T11:59:09.000+0100": {
-   "incident": "I20261214-0016",
-   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
-  },
-  "R222-143|2026-12-14T11:59:09.000+0100": {
-   "incident": "I20261214-0016",
-   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
-  },
-  "R276-144|2026-12-14T11:58:38.000+0100": {
-   "incident": "I20261214-0016",
-   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
-  },
-  "R277-144|2026-12-14T11:58:38.000+0100": {
-   "incident": "I20261214-0016",
-   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
-  },
   "R343-170|2026-12-14T12:27:11.000+0100": {
    "incident": "I20261214-0017",
-   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
-  },
-  "R555-144|2026-12-14T11:58:39.000+0100": {
-   "incident": "I20261214-0016",
    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
   }
  }
