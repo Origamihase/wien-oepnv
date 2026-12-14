@@ -13,7 +13,7 @@
     "name": "aufzugsservice",
     "refPoiCategoryGroupId": -1,
     "title": "Aufzugsservice",
-    "trafficInfoNameList": "ftazW_353, ftazW_282, ftazW_520, ftazW_477, ftazW_1018063, ftazW_1017118, ftazW_36, ftazW_393, ftazW_355, ftazW_1017627, ftazW_1018062, ftazW_521, ftazW_1032341, ftazW_1017119, ftazW_599, ftazW_1018061, ftazW_22, ftazW_354, ftazW_1032342, ftazW_1016611, ftazW_1017120, ftazW_371, ftazW_628, ftazW_17, ftazW_739, ftazW_37, ftazW_1016925, ftazW_18, ftazW_23, ftazW_370, ftazW_629, ftazW_1032355, ftazW_740"
+    "trafficInfoNameList": "ftazW_353, ftazW_282, ftazW_520, ftazW_477, ftazW_1018063, ftazW_1017118, ftazW_36, ftazW_393, ftazW_355, ftazW_1017627, ftazW_1018062, ftazW_521, ftazW_1032341, ftazW_1017119, ftazW_599, ftazW_1018061, ftazW_22, ftazW_354, ftazW_1032342, ftazW_1016611, ftazW_1017120, ftazW_371, ftazW_628, ftazW_17, ftazW_739, ftazW_37, ftazW_1016925, ftazW_18, ftazW_23, ftazW_370, ftazW_629, ftazW_1032355, ftazW_740, ftazW_369, ftazW_1017121, ftazW_1017125, ftazW_19, ftazW_1016923, ftazW_4"
    }
   ],
   "poiCategoryGroups": [
@@ -2163,6 +2163,51 @@
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
     "attributes": {
+     "ausBis": "17.12.2026 00:45",
+     "ausVon": "16.12.2026 20:45",
+     "location": "1 Bahnsteig Richtung Prater Hauptallee, 62 und Badner Bahn Bahnsteig Richtung Oper, Karlsplatz - Ausgang Laurenzgasse",
+     "rbls": [
+      1751,
+      1751,
+      1714
+     ],
+     "reason": "",
+     "relatedLines": [
+      "62",
+      "1",
+      "LB"
+     ],
+     "station": "Laurenzgasse",
+     "status": "geplante Wartung",
+     "towards": "1 Prater Hauptallee, 62 Kärntner Ring, Oper/Karlsplatz U, WLB Baden"
+    },
+    "description": "1 Bahnsteig Richtung Prater Hauptallee, 62 und Badner Bahn Bahnsteig Richtung Oper, Karlsplatz - Ausgang Laurenzgasse",
+    "elevatorId": "LG 01",
+    "name": "ftazW_1016923",
+    "parentName": "ftazW_1016923",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refPoiCategoryId": -1,
+    "relatedLines": [
+     "62",
+     "1",
+     "LB"
+    ],
+    "relatedStops": [
+     1751,
+     1751,
+     1714
+    ],
+    "time": {
+     "end": "2026-12-17T00:45:00.000+0100",
+     "start": "2026-12-16T20:45:00.000+0100"
+    },
+    "title": "Laurenzgasse"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "attributes": {
      "ausBis": "16.12.2026 00:45",
      "ausVon": "15.12.2026 20:45",
      "location": "6 Bahnsteig Richtung Geiereckstraße, 18 Bahnsteig Richtung Schlachthausgasse, 62 und Badner Bahn Bahnsteig Richtung Kärnter Ring / Oper - Ausgang Eichenstraße",
@@ -2324,6 +2369,81 @@
      "start": "2026-12-15T01:15:00.000+0100"
     },
     "title": "Großfeldsiedlung"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "attributes": {
+     "ausBis": "17.12.2026 00:45",
+     "ausVon": "16.12.2026 20:45",
+     "location": "U1 Mittelbahnsteig - Passage",
+     "rbls": [
+      4185,
+      4190
+     ],
+     "reason": "",
+     "relatedLines": [
+      "U1"
+     ],
+     "station": "Leopoldau",
+     "status": "geplante Wartung",
+     "towards": "U1 beide Richtungen"
+    },
+    "description": "U1 Mittelbahnsteig - Passage",
+    "elevatorId": "LU 01",
+    "name": "ftazW_1017121",
+    "parentName": "ftazW_1017121",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refPoiCategoryId": -1,
+    "relatedLines": [
+     "U1"
+    ],
+    "relatedStops": [
+     4185,
+     4190
+    ],
+    "time": {
+     "end": "2026-12-17T00:45:00.000+0100",
+     "start": "2026-12-16T20:45:00.000+0100"
+    },
+    "title": "Leopoldau"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "attributes": {
+     "ausBis": "17.12.2026 00:45",
+     "ausVon": "16.12.2026 20:45",
+     "location": "Passage - Ausgang Secession",
+     "rbls": [],
+     "reason": "",
+     "relatedLines": [
+      "U2",
+      "U1",
+      "U4"
+     ],
+     "station": "Karlsplatz",
+     "status": "geplante Wartung",
+     "towards": ""
+    },
+    "description": "Passage - Ausgang Secession",
+    "elevatorId": "KP 07",
+    "name": "ftazW_1017125",
+    "parentName": "ftazW_1017125",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refPoiCategoryId": -1,
+    "relatedLines": [
+     "U2",
+     "U1",
+     "U4"
+    ],
+    "time": {
+     "end": "2026-12-17T00:45:00.000+0100",
+     "start": "2026-12-16T20:45:00.000+0100"
+    },
+    "title": "Karlsplatz"
    },
    {
     "alertCause": "undefined alert cause",
@@ -2683,6 +2803,45 @@
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
     "attributes": {
+     "ausBis": "17.12.2026 00:45",
+     "ausVon": "16.12.2026 20:45",
+     "location": "U3 Mittelbahnsteig - Ausgang Nottendorfer Straße (Town Town)",
+     "rbls": [
+      4917,
+      4900
+     ],
+     "reason": "",
+     "relatedLines": [
+      "U3"
+     ],
+     "station": "Erdberg",
+     "status": "geplante Wartung",
+     "towards": "U3 beide Richtungen"
+    },
+    "description": "U3 Mittelbahnsteig - Ausgang Nottendorfer Straße (Town Town)",
+    "elevatorId": "ED 03",
+    "name": "ftazW_19",
+    "parentName": "ftazW_19",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refPoiCategoryId": -1,
+    "relatedLines": [
+     "U3"
+    ],
+    "relatedStops": [
+     4917,
+     4900
+    ],
+    "time": {
+     "end": "2026-12-17T00:45:00.000+0100",
+     "start": "2026-12-16T20:45:00.000+0100"
+    },
+    "title": "Erdberg"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "attributes": {
      "ausBis": "15.12.2026 05:15",
      "ausVon": "15.12.2026 01:15",
      "location": "U6 Bahnsteig Richtung Floridsdorf - Ausgang Gumpendorfer Straße",
@@ -2941,6 +3100,45 @@
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
     "attributes": {
+     "ausBis": "17.12.2026 00:45",
+     "ausVon": "16.12.2026 20:45",
+     "location": "U3 Bahnsteig Richtung Ottakring - U3 Bahnsteig Richtung Simmering - Zwischengeschoss",
+     "rbls": [
+      4919,
+      4922
+     ],
+     "reason": "",
+     "relatedLines": [
+      "U3"
+     ],
+     "station": "Zieglergasse",
+     "status": "geplante Wartung",
+     "towards": "U3 Ottakring, U3 Simmering"
+    },
+    "description": "U3 Bahnsteig Richtung Ottakring - U3 Bahnsteig Richtung Simmering - Zwischengeschoss",
+    "elevatorId": "GZ 02",
+    "name": "ftazW_369",
+    "parentName": "ftazW_369",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refPoiCategoryId": -1,
+    "relatedLines": [
+     "U3"
+    ],
+    "relatedStops": [
+     4919,
+     4922
+    ],
+    "time": {
+     "end": "2026-12-17T00:45:00.000+0100",
+     "start": "2026-12-16T20:45:00.000+0100"
+    },
+    "title": "Zieglergasse"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "attributes": {
      "ausBis": "16.12.2026 00:45",
      "ausVon": "15.12.2026 20:45",
      "location": "U6 Bahnsteig Richtung Siebenhirten - Ausgang Neulerchenfelder Straße",
@@ -3078,6 +3276,43 @@
      "start": "2026-12-14T20:45:00.000+0100"
     },
     "title": "Westbahnhof"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "attributes": {
+     "ausBis": "17.12.2026 00:45",
+     "ausVon": "16.12.2026 20:45",
+     "location": "U6 Bahnsteig Richtung Floridsdorf - Ausgang Lazarettgasse, Kinderspitalgasse",
+     "rbls": [
+      4623
+     ],
+     "reason": "",
+     "relatedLines": [
+      "U6"
+     ],
+     "station": "Alser Straße",
+     "status": "geplante Wartung",
+     "towards": "U6 Floridsdorf"
+    },
+    "description": "U6 Bahnsteig Richtung Floridsdorf - Ausgang Lazarettgasse, Kinderspitalgasse",
+    "elevatorId": "AS 01",
+    "name": "ftazW_4",
+    "parentName": "ftazW_4",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refPoiCategoryId": -1,
+    "relatedLines": [
+     "U6"
+    ],
+    "relatedStops": [
+     4623
+    ],
+    "time": {
+     "end": "2026-12-17T00:45:00.000+0100",
+     "start": "2026-12-16T20:45:00.000+0100"
+    },
+    "title": "Alser Straße"
    },
    {
     "alertCause": "undefined alert cause",
