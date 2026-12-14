@@ -8,8 +8,34 @@
     <atom:link rel="self" type="application/rss+xml" href="https://origamihase.github.io/wien-oepnv/feed.en.xml" />
     <language>en</language>
     <copyright>Unofficial project, not affiliated with Wiener Linien, ÖBB, the City of Vienna or VOR/VAO; the linked original notices are authoritative. Code: MIT licence. Notice texts remain with their sources and are shortened, edited and machine-translated for this feed: Wiener Linien and City of Vienna – data.wien.gv.at (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/), ÖBB (© ÖBB, not openly licensed). GeoRSS coordinates: Datenquelle: ÖBB-Infrastruktur AG (https://infrastruktur.oebb.at/de/; GeoNetz, CC BY 3.0 AT, https://creativecommons.org/licenses/by/3.0/at/deed.de), Wiener Linien (OGD stops) and City of Vienna – data.wien.gv.at (CC BY 4.0). S-Bahn trunk-line data: based on the VAO “Start” access of Verkehrsauskunft Österreich VAO GmbH. Details: https://github.com/Origamihase/wien-oepnv/blob/main/NOTICE.md</copyright>
-    <lastBuildDate>Mon, 14 Dec 2026 14:30:47 +0100</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 15:00:36 +0100</lastBuildDate>
     <ttl>15</ttl>
+    <item>
+      <title><![CDATA[46/10A: Rescue operation]]></title>
+      <link>https://www.wienerlinien.at/betriebsinfo</link>
+      <guid isPermaLink="false">e7b6b0029dc22e287d4c198505f33b17c9795bf59adc531965d1fc6d8fcf49b6</guid>
+      <pubDate>Mon, 14 Dec 2026 14:40:00 +0100</pubDate>
+      <source url="https://www.wienerlinien.at/betriebsinfo">Wiener Linien</source>
+      <enclosure url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" length="281823" type="image/jpeg" />
+      <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
+      <ext:first_seen>Mon, 14 Dec 2026 15:00:36 +0100</ext:first_seen>
+      <ext:starts_at>Mon, 14 Dec 2026 14:40:00 +0100</ext:starts_at>
+      <description>Service obstruction: 46, 10A. Expected until 15:10. [Since 14:40]</description>
+      <content:encoded><![CDATA[Service obstruction: 46, 10A. Expected until 15:10.<br/>[Since 14:40]]]></content:encoded>
+    </item>
+    <item>
+      <title><![CDATA[59A: Traffic congestion]]></title>
+      <link>https://www.wienerlinien.at/betriebsinfo</link>
+      <guid isPermaLink="false">305d31fe55b01aa5bd221769c51589222f0e1ba541273be2c21941ef6215f7d5</guid>
+      <pubDate>Mon, 14 Dec 2026 14:39:00 +0100</pubDate>
+      <source url="https://www.wienerlinien.at/betriebsinfo">Wiener Linien</source>
+      <enclosure url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" length="281823" type="image/jpeg" />
+      <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
+      <ext:first_seen>Mon, 14 Dec 2026 14:39:00 +0100</ext:first_seen>
+      <ext:starts_at>Mon, 14 Dec 2026 14:39:00 +0100</ext:starts_at>
+      <description>Irregular intervals in both directions. Reason: traffic congestion. [Since 14:39]</description>
+      <content:encoded><![CDATA[Irregular intervals in both directions. Reason: traffic congestion.<br/>[Since 14:39]]]></content:encoded>
+    </item>
     <item>
       <title><![CDATA[44: Police operation]]></title>
       <link>https://www.wienerlinien.at/betriebsinfo</link>
@@ -48,48 +74,6 @@
       <ext:starts_at>Mon, 14 Dec 2026 13:57:00 +0100</ext:starts_at>
       <description>After a service obstruction, there are irregular intervals. [Since 13:57]</description>
       <content:encoded><![CDATA[After a service obstruction, there are irregular intervals.<br/>[Since 13:57]]]></content:encoded>
-    </item>
-    <item>
-      <title><![CDATA[O: Rescue operation]]></title>
-      <link>https://www.wienerlinien.at/betriebsinfo</link>
-      <guid isPermaLink="false">011d5e8498133bc00e1bdf3e9fc71ce953ee78ab3f1b6b1f28b0860bcee4fb84</guid>
-      <pubDate>Mon, 14 Dec 2026 12:21:00 +0100</pubDate>
-      <source url="https://www.wienerlinien.at/betriebsinfo">Wiener Linien</source>
-      <enclosure url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" length="281823" type="image/jpeg" />
-      <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
-      <ext:first_seen>Mon, 14 Dec 2026 12:21:00 +0100</ext:first_seen>
-      <ext:starts_at>Mon, 14 Dec 2026 12:21:00 +0100</ext:starts_at>
-      <ext:ends_at>Mon, 14 Dec 2026 14:35:00 +0100</ext:ends_at>
-      <description>After a service obstruction, there are irregular intervals. [Since 12:21]</description>
-      <content:encoded><![CDATA[After a service obstruction, there are irregular intervals.<br/>[Since 12:21]]]></content:encoded>
-    </item>
-    <item>
-      <title><![CDATA[40: Fire-brigade operation]]></title>
-      <link>https://www.wienerlinien.at/betriebsinfo</link>
-      <guid isPermaLink="false">2b41c0446114b7a0c669ae71174b77015be45f1d64da34d7d439c75793be8c81</guid>
-      <pubDate>Mon, 14 Dec 2026 10:58:00 +0100</pubDate>
-      <source url="https://www.wienerlinien.at/betriebsinfo">Wiener Linien</source>
-      <enclosure url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" length="281823" type="image/jpeg" />
-      <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
-      <ext:first_seen>Mon, 14 Dec 2026 11:00:45 +0100</ext:first_seen>
-      <ext:starts_at>Mon, 14 Dec 2026 11:02:03 +0100</ext:starts_at>
-      <ext:ends_at>Mon, 14 Dec 2026 15:00:00 +0100</ext:ends_at>
-      <description>Service from Gersthof. [Since 10:58]</description>
-      <content:encoded><![CDATA[Service from Gersthof.<br/>[Since 10:58]]]></content:encoded>
-    </item>
-    <item>
-      <title><![CDATA[31: Third-party traffic accident]]></title>
-      <link>https://www.wienerlinien.at/betriebsinfo</link>
-      <guid isPermaLink="false">40f6f4cd05dd63a538173c07f6c2034f17bccfef1e67962b19f17e6e77e0ccfe</guid>
-      <pubDate>Mon, 14 Dec 2026 10:00:00 +0100</pubDate>
-      <source url="https://www.wienerlinien.at/betriebsinfo">Wiener Linien</source>
-      <enclosure url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" length="281823" type="image/jpeg" />
-      <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
-      <ext:first_seen>Mon, 14 Dec 2026 10:00:00 +0100</ext:first_seen>
-      <ext:starts_at>Mon, 14 Dec 2026 10:00:00 +0100</ext:starts_at>
-      <ext:ends_at>Mon, 14 Dec 2026 14:35:00 +0100</ext:ends_at>
-      <description>After a service obstruction, there are irregular intervals. [Since 10:00]</description>
-      <content:encoded><![CDATA[After a service obstruction, there are irregular intervals.<br/>[Since 10:00]]]></content:encoded>
     </item>
     <item>
       <title><![CDATA[S80: Wien Hütteldorf ↔ Wien Meidling]]></title>
@@ -146,6 +130,20 @@
       <ext:starts_at>Wed, 09 Dec 2026 00:00:00 +0100</ext:starts_at>
       <description>Endresstraße 32-34 → Endresstraße before Schemberggasse. Stop relocation of lines 60A, 66A and N66 towards Liesing, and 58B towards Hietzing. … [Since 09.12.]</description>
       <content:encoded><![CDATA[Endresstraße 32-34 → Endresstraße before Schemberggasse. Stop relocation of lines 60A, 66A and N66 towards Liesing, and 58B towards Hietzing. …<br/>[Since 09.12.]]]></content:encoded>
+    </item>
+    <item>
+      <title><![CDATA[93A/96A/N91R: Stop relocation]]></title>
+      <link>https://www.wienerlinien.at/betriebsinfo</link>
+      <guid isPermaLink="false">d91cedbac341ce49ec2f93d8eed790f41f92cea5a53eb9790a924b64b4a0004e</guid>
+      <pubDate>Mon, 07 Dec 2026 07:00:00 +0100</pubDate>
+      <source url="https://www.wienerlinien.at/betriebsinfo">Wiener Linien</source>
+      <enclosure url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" length="281823" type="image/jpeg" />
+      <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
+      <ext:first_seen>Mon, 07 Dec 2026 07:00:00 +0100</ext:first_seen>
+      <ext:starts_at>Mon, 07 Dec 2026 07:00:00 +0100</ext:starts_at>
+      <ext:ends_at>Sat, 04 Dec 2027 07:59:00 +0100</ext:ends_at>
+      <description>Kanalstraße 59-61 → Kanalstraße 55-57. Stop relocation of lines 93A towards Kagran, 96A towards Erzherzog-Karl-Straße and call bus N91 … [Until 04.12.2027]</description>
+      <content:encoded><![CDATA[Kanalstraße 59-61 → Kanalstraße 55-57. Stop relocation of lines 93A towards Kagran, 96A towards Erzherzog-Karl-Straße and call bus N91 …<br/>[Until 04.12.2027]]]></content:encoded>
     </item>
   </channel>
 </rss>
