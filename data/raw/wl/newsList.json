@@ -13,7 +13,7 @@
     "name": "aufzugsservice",
     "refPoiCategoryGroupId": -1,
     "title": "Aufzugsservice",
-    "trafficInfoNameList": "ftazW_36, ftazW_393, ftazW_355, ftazW_1017627, ftazW_1018062, ftazW_521, ftazW_1032341, ftazW_1017119, ftazW_599, ftazW_1018061, ftazW_22, ftazW_354, ftazW_1032342, ftazW_1016611, ftazW_1017120, ftazW_371, ftazW_628, ftazW_17, ftazW_739, ftazW_37, ftazW_1016925, ftazW_18, ftazW_23, ftazW_370, ftazW_629, ftazW_1032355, ftazW_740, ftazW_369, ftazW_1017121, ftazW_1017125, ftazW_19, ftazW_1016923, ftazW_4"
+    "trafficInfoNameList": "ftazW_36, ftazW_393, ftazW_355, ftazW_1017627, ftazW_1018062, ftazW_521, ftazW_1032341, ftazW_1017119, ftazW_599, ftazW_1018061, ftazW_22, ftazW_354, ftazW_1032342, ftazW_1016611, ftazW_1017120, ftazW_371, ftazW_628, ftazW_17, ftazW_739, ftazW_37, ftazW_1016925, ftazW_18, ftazW_23, ftazW_370, ftazW_629, ftazW_1032355, ftazW_740, ftazW_369, ftazW_1017121, ftazW_1017125, ftazW_19, ftazW_1016923, ftazW_4, ftazW_368, ftazW_606, ftazW_1018092, ftazW_15, ftazW_1018049, ftazW_1017123, ftazW_735, ftazW_1016924"
    }
   ],
   "poiCategoryGroups": [
@@ -2208,6 +2208,51 @@
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
     "attributes": {
+     "ausBis": "17.12.2026 05:15",
+     "ausVon": "17.12.2026 01:15",
+     "location": "1 Bahnsteig Richtung Stefan Fadinger Platz, 62 Bahnsteig Richtung Lainz, Badner Bahn Bahnsteig Richtung Baden - Ausgang Wiedner Hauptstraße",
+     "rbls": [
+      1714,
+      1714,
+      1751
+     ],
+     "reason": "",
+     "relatedLines": [
+      "62",
+      "1",
+      "LB"
+     ],
+     "station": "Laurenzgasse",
+     "status": "geplante Wartung",
+     "towards": "62 Lainz, Wolkersbergenstraße, 1 Stefan-Fadinger-Platz, WLB Oper, Karlsplatz U"
+    },
+    "description": "1 Bahnsteig Richtung Stefan Fadinger Platz, 62 Bahnsteig Richtung Lainz, Badner Bahn Bahnsteig Richtung Baden - Ausgang Wiedner Hauptstraße",
+    "elevatorId": "LG 02",
+    "name": "ftazW_1016924",
+    "parentName": "ftazW_1016924",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refPoiCategoryId": -1,
+    "relatedLines": [
+     "62",
+     "1",
+     "LB"
+    ],
+    "relatedStops": [
+     1714,
+     1714,
+     1751
+    ],
+    "time": {
+     "end": "2026-12-17T05:15:00.000+0100",
+     "start": "2026-12-17T01:15:00.000+0100"
+    },
+    "title": "Laurenzgasse"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "attributes": {
      "ausBis": "16.12.2026 00:45",
      "ausVon": "15.12.2026 20:45",
      "location": "6 Bahnsteig Richtung Geiereckstraße, 18 Bahnsteig Richtung Schlachthausgasse, 62 und Badner Bahn Bahnsteig Richtung Kärnter Ring / Oper - Ausgang Eichenstraße",
@@ -2374,14 +2419,46 @@
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
     "attributes": {
+     "ausBis": "17.12.2026 05:15",
+     "ausVon": "17.12.2026 01:15",
+     "location": "Passage - Ausgang Schererstraße",
+     "rbls": [],
+     "reason": "",
+     "relatedLines": [
+      "U1"
+     ],
+     "station": "Leopoldau",
+     "status": "geplante Wartung",
+     "towards": ""
+    },
+    "description": "Passage - Ausgang Schererstraße",
+    "elevatorId": "LU 03",
+    "name": "ftazW_1017123",
+    "parentName": "ftazW_1017123",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refPoiCategoryId": -1,
+    "relatedLines": [
+     "U1"
+    ],
+    "time": {
+     "end": "2026-12-17T05:15:00.000+0100",
+     "start": "2026-12-17T01:15:00.000+0100"
+    },
+    "title": "Leopoldau"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "attributes": {
      "ausBis": "17.12.2026 00:45",
      "ausVon": "16.12.2026 20:45",
      "location": "Passage - Ausgang Secession",
      "rbls": [],
      "reason": "",
      "relatedLines": [
-      "U1",
       "U2",
+      "U1",
       "U4"
      ],
      "station": "Karlsplatz",
@@ -2396,8 +2473,8 @@
     "reasonName": "undefined",
     "refPoiCategoryId": -1,
     "relatedLines": [
-     "U1",
      "U2",
+     "U1",
      "U4"
     ],
     "time": {
@@ -2454,6 +2531,38 @@
      "start": "2026-12-14T20:45:00.000+0100"
     },
     "title": "Kliebergasse"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "attributes": {
+     "ausBis": "17.12.2026 05:15",
+     "ausVon": "17.12.2026 01:15",
+     "location": "Zwischengeschoß - Ausgang Nottendorfergasse",
+     "rbls": [],
+     "reason": "",
+     "relatedLines": [
+      "U3"
+     ],
+     "station": "Erdberg",
+     "status": "geplante Wartung",
+     "towards": ""
+    },
+    "description": "Zwischengeschoß - Ausgang Nottendorfergasse",
+    "elevatorId": "ED 04",
+    "name": "ftazW_1018049",
+    "parentName": "ftazW_1018049",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refPoiCategoryId": -1,
+    "relatedLines": [
+     "U3"
+    ],
+    "time": {
+     "end": "2026-12-17T05:15:00.000+0100",
+     "start": "2026-12-17T01:15:00.000+0100"
+    },
+    "title": "Erdberg"
    },
    {
     "alertCause": "undefined alert cause",
@@ -2532,6 +2641,47 @@
      "start": "2026-12-14T20:45:00.000+0100"
     },
     "title": "Messe-Prater"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "attributes": {
+     "ausBis": "17.12.2026 05:15",
+     "ausVon": "17.12.2026 01:15",
+     "location": "U2 Mittelbahnsteig - Ausgang Venediger Au/Ausstellungsstraße",
+     "rbls": [
+      4260,
+      4263
+     ],
+     "reason": "",
+     "relatedLines": [
+      "U2",
+      "U1"
+     ],
+     "station": "Praterstern",
+     "status": "geplante Wartung",
+     "towards": "U2 beide Richtungen"
+    },
+    "description": "U2 Mittelbahnsteig - Ausgang Venediger Au/Ausstellungsstraße",
+    "elevatorId": "PR 06",
+    "name": "ftazW_1018092",
+    "parentName": "ftazW_1018092",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refPoiCategoryId": -1,
+    "relatedLines": [
+     "U2",
+     "U1"
+    ],
+    "relatedStops": [
+     4260,
+     4263
+    ],
+    "time": {
+     "end": "2026-12-17T05:15:00.000+0100",
+     "start": "2026-12-17T01:15:00.000+0100"
+    },
+    "title": "Praterstern"
    },
    {
     "alertCause": "undefined alert cause",
@@ -2649,6 +2799,43 @@
      "start": "2026-12-16T01:15:00.000+0100"
     },
     "title": "Seestadt"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "attributes": {
+     "ausBis": "17.12.2026 05:15",
+     "ausVon": "17.12.2026 01:15",
+     "location": "U6 Bahnsteig Richtung Floridsdorf - Ausgang Urban Loritz Platz",
+     "rbls": [
+      4620
+     ],
+     "reason": "",
+     "relatedLines": [
+      "U6"
+     ],
+     "station": "Burggasse-Stadthalle",
+     "status": "geplante Wartung",
+     "towards": "U6 Floridsdorf"
+    },
+    "description": "U6 Bahnsteig Richtung Floridsdorf - Ausgang Urban Loritz Platz",
+    "elevatorId": "BU 01",
+    "name": "ftazW_15",
+    "parentName": "ftazW_15",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refPoiCategoryId": -1,
+    "relatedLines": [
+     "U6"
+    ],
+    "relatedStops": [
+     4620
+    ],
+    "time": {
+     "end": "2026-12-17T05:15:00.000+0100",
+     "start": "2026-12-17T01:15:00.000+0100"
+    },
+    "title": "Burggasse-Stadthalle"
    },
    {
     "alertCause": "undefined alert cause",
@@ -2941,6 +3128,38 @@
      "start": "2026-12-14T20:45:00.000+0100"
     },
     "title": "Josefstädter Straße"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "attributes": {
+     "ausBis": "17.12.2026 05:15",
+     "ausVon": "17.12.2026 01:15",
+     "location": "Zwischengeschoss - Ausgang Schottenfeldgasse",
+     "rbls": [],
+     "reason": "",
+     "relatedLines": [
+      "U3"
+     ],
+     "station": "Zieglergasse",
+     "status": "geplante Wartung",
+     "towards": ""
+    },
+    "description": "Zwischengeschoss - Ausgang Schottenfeldgasse",
+    "elevatorId": "GZ 01",
+    "name": "ftazW_368",
+    "parentName": "ftazW_368",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refPoiCategoryId": -1,
+    "relatedLines": [
+     "U3"
+    ],
+    "time": {
+     "end": "2026-12-17T05:15:00.000+0100",
+     "start": "2026-12-17T01:15:00.000+0100"
+    },
+    "title": "Zieglergasse"
    },
    {
     "alertCause": "undefined alert cause",
@@ -3240,6 +3459,43 @@
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
     "attributes": {
+     "ausBis": "17.12.2026 05:15",
+     "ausVon": "17.12.2026 01:15",
+     "location": "U3 Bahnsteig Richtung Simmering - Ausgang Koppstraße",
+     "rbls": [
+      4931
+     ],
+     "reason": "",
+     "relatedLines": [
+      "U3"
+     ],
+     "station": "Ottakring",
+     "status": "geplante Wartung",
+     "towards": "U3 Simmering"
+    },
+    "description": "U3 Bahnsteig Richtung Simmering - Ausgang Koppstraße",
+    "elevatorId": "OK 04",
+    "name": "ftazW_606",
+    "parentName": "ftazW_606",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refPoiCategoryId": -1,
+    "relatedLines": [
+     "U3"
+    ],
+    "relatedStops": [
+     4931
+    ],
+    "time": {
+     "end": "2026-12-17T05:15:00.000+0100",
+     "start": "2026-12-17T01:15:00.000+0100"
+    },
+    "title": "Ottakring"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "attributes": {
      "ausBis": "16.12.2026 00:45",
      "ausVon": "15.12.2026 20:45",
      "location": "U4 Bahnsteig Richtung Heiligenstadt - Ausgang Wehrgasse",
@@ -3309,6 +3565,45 @@
      "start": "2026-12-16T01:15:00.000+0100"
     },
     "title": "Kettenbrückengasse"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "attributes": {
+     "ausBis": "17.12.2026 05:15",
+     "ausVon": "17.12.2026 01:15",
+     "location": "U1 Mittelbahnsteig - Ausgang Praterstraße",
+     "rbls": [
+      4115,
+      4114
+     ],
+     "reason": "",
+     "relatedLines": [
+      "U1"
+     ],
+     "station": "Nestroyplatz",
+     "status": "geplante Wartung",
+     "towards": "U1 beide Richtungen"
+    },
+    "description": "U1 Mittelbahnsteig - Ausgang Praterstraße",
+    "elevatorId": "NP 01",
+    "name": "ftazW_735",
+    "parentName": "ftazW_735",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refPoiCategoryId": -1,
+    "relatedLines": [
+     "U1"
+    ],
+    "relatedStops": [
+     4115,
+     4114
+    ],
+    "time": {
+     "end": "2026-12-17T05:15:00.000+0100",
+     "start": "2026-12-17T01:15:00.000+0100"
+    },
+    "title": "Nestroyplatz"
    },
    {
     "alertCause": "undefined alert cause",
