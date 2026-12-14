@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261214-0025-F01, I20261214-0029, I20261214-0030, I20261214-0034, I20261214-0035, I20261214-0036, I20261214-0025-F02, I20261214-0024, I20261214-0028-F02, I20261214-0031, I20261214-0032-F01, I20261214-0033"
+    "trafficInfoNameList": "I20261214-0025-F01, I20261214-0030, I20261214-0034, I20261214-0035, I20261214-0033-F01, I20261214-0037, I20261214-0025-F02, I20261214-0024, I20261214-0031, I20261214-0032-F01, I20261214-0036, I20261214-0028-F02"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R293-474, R3886-480, R1974-466, R530-109, R531-109, R556-109, R526-109, R223-109, R556-102, R247-102, R248-102, R274-102, R275-102, R532-109, R116-136, R117-136, R18-136, R17-136, R19-136, R13-136, R14-136, R15-136, R19-101, R17-101, R15-101, R14-101, R20-101, R18-101, R13-171, R14-171, R15-171, R17-171, R18-171, R19-171, R13-101, R1756-101, R81-136, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R293-474, R3886-480, R1974-466, R116-136, R117-136, R18-136, R17-136, R19-136, R13-136, R15-136, R14-136, R19-101, R20-101, R14-101, R15-101, R17-101, R18-101, R17-171, R18-171, R19-171, R13-171, R14-171, R15-171, R13-101, R1756-101, R81-136, R49-171, R50-171, R51-171, R45-171, R44-171, R46-171, R47-171, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -173,11 +173,12 @@
       "vehicleType": "ptTram"
      }
     ],
-    "status": "active",
+    "status": "resolved",
     "time": {
      "created": "2026-12-14T15:18:00.000+0100",
-     "lastUpdate": "2026-12-14T15:18:00.000+0100",
-     "resume": "2026-12-14T15:18:00.000+0100",
+     "end": "2026-12-14T18:29:00.000+0100",
+     "lastUpdate": "2026-12-14T18:29:00.000+0100",
+     "resume": "2026-12-14T18:29:00.000+0100",
      "start": "2026-12-14T14:40:00.000+0100"
     },
     "title": "46: Rettungseinsatz"
@@ -224,59 +225,11 @@
     "status": "active",
     "time": {
      "created": "2026-12-14T16:58:00.000+0100",
-     "lastUpdate": "2026-12-14T16:58:00.000+0100",
-     "resume": "2026-12-14T16:58:00.000+0100",
+     "end": "2026-12-14T18:54:00.000+0100",
+     "lastUpdate": "2026-12-14T18:30:00.000+0100",
      "start": "2026-12-14T16:20:00.000+0100"
     },
     "title": "49: Rettungseinsatz"
-   },
-   {
-    "alertCause": "emergency medical services",
-    "alertCauseId": 14,
-    "attributes": {
-     "relatedLineTypes": {
-      "U6": "ptMetro"
-     }
-    },
-    "description": "Linie U6: Unregelmäßige Intervalle in Richtung Siebenhirten. Grund: Rettungseinsatz.",
-    "descriptionHTML": "<p><strong>Linie U6:</strong><br>Unregelmäßige Intervalle in Richtung Siebenhirten.<br> <br><br>Grund: Rettungseinsatz.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p><strong>Linie U6:</strong><br>Unregelmäßige Intervalle in Richtung Siebenhirten.<br> <br><br>Grund: Rettungseinsatz.</p>",
-       "descriptionPlain": "Linie U6: Unregelmäßige Intervalle in Richtung Siebenhirten. Grund: Rettungseinsatz.",
-       "title": "U6: Rettungseinsatz"
-      }
-     }
-    ],
-    "name": "I20261214-0029",
-    "owner": "WL",
-    "parentName": "I20261214-0029",
-    "priority": "1",
-    "reasonId": 9,
-    "reasonName": "Rettungseinsatz",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "U6"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 306,
-      "lineName": "U6",
-      "vehicleType": "ptMetro"
-     }
-    ],
-    "relatedStops": [
-     4645
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-14T16:28:00.000+0100",
-     "lastUpdate": "2026-12-14T16:28:00.000+0100",
-     "resume": "2026-12-14T16:27:00.000+0100",
-     "start": "2026-12-14T16:27:00.000+0100"
-    },
-    "title": "U6: Rettungseinsatz"
    },
    {
     "alertCause": "defective vehicle",
@@ -425,19 +378,19 @@
       "2": "ptTram"
      }
     },
-    "description": "Linie 2: Kein Betrieb zwischen Johann-Nepomuk-Berger-Platz und Josefstädter Straße U. Ersatz: Linien U6, 9, 43, 46. Voraussichtliche Dauer: 18:30 Uhr. Grund: Schadhafter PKW im Bereich Neulerchenfelder Straße.",
-    "descriptionHTML": "<p><strong>Linie 2:</strong><br>Kein Betrieb zwischen Johann-Nepomuk-Berger-Platz und Josefstädter Straße U.</p><p>Ersatz: Linien U6, 9, 43, 46.</p><p>Voraussichtliche Dauer: 18:30 Uhr.</p><p>Grund: Schadhafter PKW im Bereich Neulerchenfelder Straße.</p>",
+    "description": "Linie 2: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 2: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p><strong>Linie 2:</strong><br>Kein Betrieb zwischen Johann-Nepomuk-Berger-Platz und Josefstädter Straße U.</p><p>Ersatz: Linien U6, 9, 43, 46.</p><p>Voraussichtliche Dauer: 18:30 Uhr.</p><p>Grund: Schadhafter PKW im Bereich Neulerchenfelder Straße.</p>",
-       "descriptionPlain": "Linie 2: Kein Betrieb zwischen Johann-Nepomuk-Berger-Platz und Josefstädter Straße U. Ersatz: Linien U6, 9, 43, 46. Voraussichtliche Dauer: 18:30 Uhr. Grund: Schadhafter PKW im Bereich Neulerchenfelder Straße.",
+       "descriptionHtml": "<p>Linie 2: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 2: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
        "title": "2: Schadhafter PKW"
       }
      }
     ],
     "location": "Neulerchenfelder Straße",
-    "name": "I20261214-0033",
+    "name": "I20261214-0033-F01",
     "owner": "WL",
     "parentName": "I20261214-0033",
     "priority": "1",
@@ -456,8 +409,9 @@
     ],
     "status": "active",
     "time": {
-     "created": "2026-12-14T17:26:00.000+0100",
-     "lastUpdate": "2026-12-14T17:54:00.000+0100",
+     "created": "2026-12-14T18:04:00.000+0100",
+     "lastUpdate": "2026-12-14T18:04:00.000+0100",
+     "resume": "2026-12-14T18:04:00.000+0100",
      "start": "2026-12-14T17:23:00.000+0100"
     },
     "title": "2: Schadhafter PKW"
@@ -597,13 +551,13 @@
       "D": "ptTram"
      }
     },
-    "description": "Linie 1:Umleitung in Richtung Prater Hauptalleezwischen Karlsplatz U und Julius-Raab-Platz über Schwarzenbergplatz und Stubentor U.Linie D:Umleitung in Richtung Nußdorfzwischen Schwarzenbergplatz und Börseüber Stubentor U und Schwedenplatz U.Linie 71:Betrieb nur zwischen Kaiserebersdorf und Schwarzenbergplatz.Ersatz: U-Bahnlinien.Voraussichtliche Dauer: 18:30 Uhr.Grund: Rettungseinsatz im Haltestellenbereich Rathausplatz, Burgtheater.",
-    "descriptionHTML": "<p><strong>Linie 1:</strong><br>Umleitung in Richtung Prater Hauptallee<br>zwischen Karlsplatz U und Julius-Raab-Platz <br>über Schwarzenbergplatz und Stubentor U.<br>Linie D:<br>Umleitung in Richtung Nußdorf<br>zwischen Schwarzenbergplatz und Börse<br>über Stubentor U und Schwedenplatz U.<br><strong>Linie 71:</strong><br>Betrieb nur zwischen Kaiserebersdorf und Schwarzenbergplatz.</p><p>Ersatz:  U-Bahnlinien.</p><p>Voraussichtliche Dauer: 18:30 Uhr.</p><p>Grund: Rettungseinsatz im Haltestellenbereich Rathausplatz, Burgtheater.</p>",
+    "description": "Linie 1:Umleitung in Richtung Prater Hauptalleezwischen Karlsplatz U und Julius-Raab-Platz über Schwarzenbergplatz und Stubentor U.Linie D:Umleitung in Richtung Nußdorfzwischen Schwarzenbergplatz und Börseüber Stubentor U und Schwedenplatz U.Linie 71:Betrieb nur zwischen Kaiserebersdorf und Schwarzenbergplatz.Ersatz: U-Bahnlinien.Voraussichtliche Dauer: 18:50 Uhr.Grund: Rettungseinsatz im Haltestellenbereich Rathausplatz, Burgtheater.",
+    "descriptionHTML": "<p><strong>Linie 1:</strong><br>Umleitung in Richtung Prater Hauptallee<br>zwischen Karlsplatz U und Julius-Raab-Platz <br>über Schwarzenbergplatz und Stubentor U.<br>Linie D:<br>Umleitung in Richtung Nußdorf<br>zwischen Schwarzenbergplatz und Börse<br>über Stubentor U und Schwedenplatz U.<br><strong>Linie 71:</strong><br>Betrieb nur zwischen Kaiserebersdorf und Schwarzenbergplatz.</p><p>Ersatz:  U-Bahnlinien.</p><p>Voraussichtliche Dauer: 18:50 Uhr.</p><p>Grund: Rettungseinsatz im Haltestellenbereich Rathausplatz, Burgtheater.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p><strong>Linie 1:</strong><br>Umleitung in Richtung Prater Hauptallee<br>zwischen Karlsplatz U und Julius-Raab-Platz <br>über Schwarzenbergplatz und Stubentor U.<br>Linie D:<br>Umleitung in Richtung Nußdorf<br>zwischen Schwarzenbergplatz und Börse<br>über Stubentor U und Schwedenplatz U.<br><strong>Linie 71:</strong><br>Betrieb nur zwischen Kaiserebersdorf und Schwarzenbergplatz.</p><p>Ersatz:  U-Bahnlinien.</p><p>Voraussichtliche Dauer: 18:30 Uhr.</p><p>Grund: Rettungseinsatz im Haltestellenbereich Rathausplatz, Burgtheater.</p>",
-       "descriptionPlain": "Linie 1:Umleitung in Richtung Prater Hauptalleezwischen Karlsplatz U und Julius-Raab-Platz über Schwarzenbergplatz und Stubentor U.Linie D:Umleitung in Richtung Nußdorfzwischen Schwarzenbergplatz und Börseüber Stubentor U und Schwedenplatz U.Linie 71:Betrieb nur zwischen Kaiserebersdorf und Schwarzenbergplatz.Ersatz: U-Bahnlinien.Voraussichtliche Dauer: 18:30 Uhr.Grund: Rettungseinsatz im Haltestellenbereich Rathausplatz, Burgtheater.",
+       "descriptionHtml": "<p><strong>Linie 1:</strong><br>Umleitung in Richtung Prater Hauptallee<br>zwischen Karlsplatz U und Julius-Raab-Platz <br>über Schwarzenbergplatz und Stubentor U.<br>Linie D:<br>Umleitung in Richtung Nußdorf<br>zwischen Schwarzenbergplatz und Börse<br>über Stubentor U und Schwedenplatz U.<br><strong>Linie 71:</strong><br>Betrieb nur zwischen Kaiserebersdorf und Schwarzenbergplatz.</p><p>Ersatz:  U-Bahnlinien.</p><p>Voraussichtliche Dauer: 18:50 Uhr.</p><p>Grund: Rettungseinsatz im Haltestellenbereich Rathausplatz, Burgtheater.</p>",
+       "descriptionPlain": "Linie 1:Umleitung in Richtung Prater Hauptalleezwischen Karlsplatz U und Julius-Raab-Platz über Schwarzenbergplatz und Stubentor U.Linie D:Umleitung in Richtung Nußdorfzwischen Schwarzenbergplatz und Börseüber Stubentor U und Schwedenplatz U.Linie 71:Betrieb nur zwischen Kaiserebersdorf und Schwarzenbergplatz.Ersatz: U-Bahnlinien.Voraussichtliche Dauer: 18:50 Uhr.Grund: Rettungseinsatz im Haltestellenbereich Rathausplatz, Burgtheater.",
        "title": "1, D, 71: Rettungseinsatz"
       }
      }
@@ -643,10 +597,55 @@
     "status": "active",
     "time": {
      "created": "2026-12-14T17:46:00.000+0100",
-     "lastUpdate": "2026-12-14T17:52:00.000+0100",
+     "lastUpdate": "2026-12-14T18:26:00.000+0100",
      "start": "2026-12-14T17:45:00.000+0100"
     },
     "title": "1, D, 71: Rettungseinsatz"
+   },
+   {
+    "alertCause": "traffic management system failure",
+    "alertCauseId": 41,
+    "attributes": {
+     "relatedLineTypes": {
+      "U1": "ptMetro"
+     }
+    },
+    "description": "Linie U1: Unregelmäßige Intervalle in beiden Richtungen. Grund: Stellwerksstörung.",
+    "descriptionHTML": "<p><strong>Linie U1:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Stellwerksstörung.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p><strong>Linie U1:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Stellwerksstörung.</p>",
+       "descriptionPlain": "Linie U1: Unregelmäßige Intervalle in beiden Richtungen. Grund: Stellwerksstörung.",
+       "title": "U1: Stellwerksstörung"
+      }
+     }
+    ],
+    "name": "I20261214-0037",
+    "owner": "WL",
+    "parentName": "I20261214-0037",
+    "priority": "1",
+    "reasonId": 32,
+    "reasonName": "Stellwerksstörung",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "U1"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 301,
+      "lineName": "U1",
+      "vehicleType": "ptMetro"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-14T18:22:00.000+0100",
+     "lastUpdate": "2026-12-14T18:22:00.000+0100",
+     "resume": "2026-12-14T18:22:00.000+0100",
+     "start": "2026-12-14T18:22:00.000+0100"
+    },
+    "title": "U1: Stellwerksstörung"
    },
    {
     "alertCause": "undefined alert cause",
@@ -1180,121 +1179,6 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nFalschparker",
-    "name": "R223-109",
-    "owner": "WL",
-    "parentName": "R223-109",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "9"
-    ],
-    "relatedStops": [
-     223
-    ],
-    "time": {
-     "end": "2026-12-14T18:18:00.000+0100",
-     "start": "2026-12-14T17:19:11.000+0100"
-    },
-    "title": "Fahrtbehinderung\nFalschparker"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Schadhafter Pkw\nBetrieb ab Josefstädter Straße",
-    "name": "R247-102",
-    "owner": "WL",
-    "parentName": "R247-102",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "2"
-    ],
-    "relatedStops": [
-     247
-    ],
-    "time": {
-     "end": "2026-12-14T18:27:00.000+0100",
-     "start": "2026-12-14T17:28:12.000+0100"
-    },
-    "title": "Schadhafter Pkw\nBetrieb ab Josefstädter Straße"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Schadhafter Pkw\nBetrieb ab Josefstädter Straße",
-    "name": "R248-102",
-    "owner": "WL",
-    "parentName": "R248-102",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "2"
-    ],
-    "relatedStops": [
-     248
-    ],
-    "time": {
-     "end": "2026-12-14T18:27:00.000+0100",
-     "start": "2026-12-14T17:28:12.000+0100"
-    },
-    "title": "Schadhafter Pkw\nBetrieb ab Josefstädter Straße"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Schadhafter Pkw\nBetrieb ab Johann-Nepomuk-Berger-Platz",
-    "name": "R274-102",
-    "owner": "WL",
-    "parentName": "R274-102",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "2"
-    ],
-    "relatedStops": [
-     274
-    ],
-    "time": {
-     "end": "2026-12-14T18:28:00.000+0100",
-     "start": "2026-12-14T17:28:41.000+0100"
-    },
-    "title": "Schadhafter Pkw\nBetrieb ab Johann-Nepomuk-Berger-Platz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Schadhafter Pkw\nBetrieb ab Johann-Nepomuk-Berger-Platz",
-    "name": "R275-102",
-    "owner": "WL",
-    "parentName": "R275-102",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "2"
-    ],
-    "relatedStops": [
-     275
-    ],
-    "time": {
-     "end": "2026-12-14T18:28:00.000+0100",
-     "start": "2026-12-14T17:28:41.000+0100"
-    },
-    "title": "Schadhafter Pkw\nBetrieb ab Johann-Nepomuk-Berger-Platz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
     "description": "Bauarbeiten\nEinstieg Leberstraße vor S-Bahn-Gebäude",
     "name": "R293-474",
     "owner": "WL",
@@ -1341,140 +1225,163 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nFalschparker",
-    "name": "R526-109",
+    "description": "Rettungseinsatz\nBetrieb ab Schwarzenbergplatz",
+    "name": "R44-171",
     "owner": "WL",
-    "parentName": "R526-109",
+    "parentName": "R44-171",
     "priority": "1",
     "reasonId": 0,
     "reasonName": "undefined",
     "refTrafficInfoCategoryId": 3,
     "relatedLines": [
-     "9"
+     "71"
     ],
     "relatedStops": [
-     526
+     44
     ],
     "time": {
-     "end": "2026-12-14T18:18:00.000+0100",
-     "start": "2026-12-14T17:19:10.000+0100"
+     "end": "2026-12-14T19:21:00.000+0100",
+     "start": "2026-12-14T18:22:15.000+0100"
     },
-    "title": "Fahrtbehinderung\nFalschparker"
+    "title": "Rettungseinsatz\nBetrieb ab Schwarzenbergplatz"
    },
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nFalschparker",
-    "name": "R530-109",
+    "description": "Rettungseinsatz\nBetrieb ab Schwarzenbergplatz",
+    "name": "R45-171",
     "owner": "WL",
-    "parentName": "R530-109",
+    "parentName": "R45-171",
     "priority": "1",
     "reasonId": 0,
     "reasonName": "undefined",
     "refTrafficInfoCategoryId": 3,
     "relatedLines": [
-     "9"
+     "71"
     ],
     "relatedStops": [
-     530
+     45
     ],
     "time": {
-     "end": "2026-12-14T18:18:00.000+0100",
-     "start": "2026-12-14T16:29:04.000+0100"
+     "end": "2026-12-14T19:21:00.000+0100",
+     "start": "2026-12-14T18:22:15.000+0100"
     },
-    "title": "Fahrtbehinderung\nFalschparker"
+    "title": "Rettungseinsatz\nBetrieb ab Schwarzenbergplatz"
    },
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nFalschparker",
-    "name": "R531-109",
+    "description": "Rettungseinsatz\nBetrieb ab Schwarzenbergplatz",
+    "name": "R46-171",
     "owner": "WL",
-    "parentName": "R531-109",
+    "parentName": "R46-171",
     "priority": "1",
     "reasonId": 0,
     "reasonName": "undefined",
     "refTrafficInfoCategoryId": 3,
     "relatedLines": [
-     "9"
+     "71"
     ],
     "relatedStops": [
-     531
+     46
     ],
     "time": {
-     "end": "2026-12-14T18:18:00.000+0100",
-     "start": "2026-12-14T16:29:04.000+0100"
+     "end": "2026-12-14T19:21:00.000+0100",
+     "start": "2026-12-14T18:22:15.000+0100"
     },
-    "title": "Fahrtbehinderung\nFalschparker"
+    "title": "Rettungseinsatz\nBetrieb ab Schwarzenbergplatz"
    },
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nFalschparker",
-    "name": "R532-109",
+    "description": "Rettungseinsatz\nBetrieb ab Schwarzenbergplatz",
+    "name": "R47-171",
     "owner": "WL",
-    "parentName": "R532-109",
+    "parentName": "R47-171",
     "priority": "1",
     "reasonId": 0,
     "reasonName": "undefined",
     "refTrafficInfoCategoryId": 3,
     "relatedLines": [
-     "9"
+     "71"
     ],
     "relatedStops": [
-     532
+     47
     ],
     "time": {
-     "end": "2026-12-14T18:29:00.000+0100",
-     "start": "2026-12-14T17:30:11.000+0100"
+     "end": "2026-12-14T19:21:00.000+0100",
+     "start": "2026-12-14T18:22:15.000+0100"
     },
-    "title": "Fahrtbehinderung\nFalschparker"
+    "title": "Rettungseinsatz\nBetrieb ab Schwarzenbergplatz"
    },
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Schadhafter Pkw\nBetrieb ab Josefstädter Straße",
-    "name": "R556-102",
+    "description": "Rettungseinsatz\nBetrieb ab Schwarzenbergplatz",
+    "name": "R49-171",
     "owner": "WL",
-    "parentName": "R556-102",
+    "parentName": "R49-171",
     "priority": "1",
     "reasonId": 0,
     "reasonName": "undefined",
     "refTrafficInfoCategoryId": 3,
     "relatedLines": [
-     "2"
+     "71"
     ],
     "relatedStops": [
-     556
+     49
     ],
     "time": {
-     "end": "2026-12-14T18:27:00.000+0100",
-     "start": "2026-12-14T17:28:11.000+0100"
+     "end": "2026-12-14T19:21:00.000+0100",
+     "start": "2026-12-14T18:22:15.000+0100"
     },
-    "title": "Schadhafter Pkw\nBetrieb ab Josefstädter Straße"
+    "title": "Rettungseinsatz\nBetrieb ab Schwarzenbergplatz"
    },
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nFalschparker",
-    "name": "R556-109",
+    "description": "Rettungseinsatz\nBetrieb ab Schwarzenbergplatz",
+    "name": "R50-171",
     "owner": "WL",
-    "parentName": "R556-109",
+    "parentName": "R50-171",
     "priority": "1",
     "reasonId": 0,
     "reasonName": "undefined",
     "refTrafficInfoCategoryId": 3,
     "relatedLines": [
-     "9"
+     "71"
     ],
     "relatedStops": [
-     556
+     50
     ],
     "time": {
-     "end": "2026-12-14T18:18:00.000+0100",
-     "start": "2026-12-14T17:19:10.000+0100"
+     "end": "2026-12-14T19:21:00.000+0100",
+     "start": "2026-12-14T18:22:15.000+0100"
     },
-    "title": "Fahrtbehinderung\nFalschparker"
+    "title": "Rettungseinsatz\nBetrieb ab Schwarzenbergplatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Rettungseinsatz\nBetrieb ab Schwarzenbergplatz",
+    "name": "R51-171",
+    "owner": "WL",
+    "parentName": "R51-171",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "71"
+    ],
+    "relatedStops": [
+     51
+    ],
+    "time": {
+     "end": "2026-12-14T19:21:00.000+0100",
+     "start": "2026-12-14T18:22:15.000+0100"
+    },
+    "title": "Rettungseinsatz\nBetrieb ab Schwarzenbergplatz"
    },
    {
     "alertCause": "undefined alert cause",
