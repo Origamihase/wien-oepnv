@@ -55,12 +55,12 @@
     },
     "total": 2054
   },
-  "generated_at": "2026-12-14T10:30:51+01:00",
+  "generated_at": "2026-12-14T11:00:54+01:00",
   "schema_version": 1,
   "stammstrecke": {
     "avg_delay_minutes": 0.85,
     "by_direction": {
-      "Meidling": 8729,
+      "Meidling": 8730,
       "Praterstern": 3830
     },
     "by_hour_avg": {
@@ -74,7 +74,7 @@
       "07": 0.75,
       "08": 1.05,
       "09": 0.88,
-      "10": 0.84,
+      "10": 0.83,
       "11": 0.71,
       "12": 0.62,
       "13": 0.53,
@@ -102,19 +102,19 @@
       "corridor_silence_hours": 8.0,
       "directions": {
         "Meidling": {
-          "last_seen": "2026-12-14T10:17:00+01:00",
+          "last_seen": "2026-12-14T10:55:00+01:00",
           "peer_rows_since": 0,
           "rows_in_window": 1223
         },
         "Praterstern": {
           "last_seen": "2026-08-14T13:57:00+02:00",
-          "peer_rows_since": 4879,
+          "peer_rows_since": 4880,
           "rows_in_window": 0
         }
       },
       "peer_rows_required": 6,
       "poll": {
-        "last_success": "2026-12-14T10:30:31+01:00",
+        "last_success": "2026-12-14T11:00:43+01:00",
         "stale_hours": 3.0
       },
       "silence_hours": 1.0,
@@ -128,7 +128,7 @@
     "max_delay_minutes": 203.0,
     "threshold_exceedances": 164,
     "threshold_minutes": 9.0,
-    "total_observations": 12559
+    "total_observations": 12560
   },
   "stoerungen": {
     "by_hour": {
@@ -143,7 +143,7 @@
       "08": 361,
       "09": 345,
       "10": 354,
-      "11": 382,
+      "11": 383,
       "12": 403,
       "13": 442,
       "14": 438,
@@ -160,7 +160,7 @@
     "by_provider": {
       "Stadt Wien – Baustellen": 180,
       "VOR/VAO": 13,
-      "Wiener Linien": 6402,
+      "Wiener Linien": 6403,
       "ÖBB": 357
     },
     "by_weekday": {
@@ -168,11 +168,11 @@
       "Do": 1161,
       "Fr": 1176,
       "Mi": 1025,
-      "Mo": 924,
+      "Mo": 925,
       "Sa": 902,
       "So": 761
     },
-    "total": 6952
+    "total": 6953
   },
   "year": 2026
 }

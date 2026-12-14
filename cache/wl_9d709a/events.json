@@ -435,7 +435,7 @@
     "source": "Wiener Linien",
     "category": "Störung",
     "title": "2: Fahrtbehinderung Falschparker",
-    "description": "Linie 2: Fahrtbehinderung in Richtung Dornbach. Voraussichtliche Dauer: 10:40 Uhr. Grund: Falschparker im Bereich Neulerchenfelder Straße.",
+    "description": "Linie 2: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
     "link": "https://www.wienerlinien.at/betriebsinfo",
     "guid": "9ddf5d1b468f97566b0d71492d70a5743faa129c9553b8165867b8249c7b99da",
     "pubDate": "2026-12-14T10:18:00+01:00",
@@ -451,7 +451,7 @@
     "source": "Wiener Linien",
     "category": "Störung",
     "title": "31: Fremder Verkehrsunfall",
-    "description": "Linie 31: Umleitung in beiden Richtungen zwischen Gaußplatz und Jägerstraße U über Jägerstraße. Voraussichtliche Dauer: 11:00 Uhr. Grund: Fremder Verkehrsunfall im Bereich Klosterneuburger Straße # Gerhardusgasse.",
+    "description": "Linie 31: Umleitung in beiden Richtungen zwischen Gaußplatz und Jägerstraße U über Jägerstraße. Voraussichtliche Dauer: 11:30 Uhr. Grund: Fremder Verkehrsunfall im Bereich Klosterneuburger Straße # Gerhardusgasse.",
     "link": "https://www.wienerlinien.at/betriebsinfo",
     "guid": "40f6f4cd05dd63a538173c07f6c2034f17bccfef1e67962b19f17e6e77e0ccfe",
     "pubDate": "2026-12-14T10:00:00+01:00",
@@ -472,7 +472,7 @@
     "guid": "e706a710259f360c99f6876f7229e03a4cd99e9ff6858b2142eff155287c68a2",
     "pubDate": "2026-12-14T10:02:27+01:00",
     "starts_at": "2026-12-14T10:02:27+01:00",
-    "ends_at": "2026-12-14T11:01:00+01:00",
+    "ends_at": "2026-12-14T12:00:00+01:00",
     "_identity": "wl|störung|L=31|D=2026-12-14|TK=fremdunfall betrieb ab gaussplatz"
   },
   {
@@ -484,7 +484,7 @@
     "guid": "da39436e15748065d34d0f2f7ebc9057d50f6d30fb0d5433b7f6e6a0581f07e5",
     "pubDate": "2026-12-14T10:00:59+01:00",
     "starts_at": "2026-12-14T10:03:00+01:00",
-    "ends_at": "2026-12-14T11:02:00+01:00",
+    "ends_at": "2026-12-14T12:00:00+01:00",
     "_identity": "wl|störung|L=31|D=2026-12-14|TK=fremdunfall betrieb ab jägerstrasse"
   },
   {
@@ -496,20 +496,24 @@
     "guid": "665f19c11e482477e10eee5879a8f682546765cd1a1b4add62dce66b3b471604",
     "pubDate": "2026-12-14T10:00:59+01:00",
     "starts_at": "2026-12-14T10:00:59+01:00",
-    "ends_at": "2026-12-14T11:02:00+01:00",
+    "ends_at": "2026-12-14T12:00:00+01:00",
     "_identity": "wl|störung|L=31|D=2026-12-14|TK=fremdunfall züge halten bei linie 12"
   },
   {
     "source": "Wiener Linien",
     "category": "Störung",
-    "title": "31: Fahrtbehinderung wegen Rettungseinsatz",
-    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
+    "title": "40: Feuerwehreinsatz",
+    "description": "Linie 40: Fahrtbehinderung in Richtung Schottentor U. Voraussichtliche Dauer: 11:20 Uhr. Grund: Feuerwehreinsatz im Bereich Herbeckstraße.",
     "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "93779f2373f8195241c5ab62df54f31689b7c4f93a9f65654658fd3b67c3a983",
-    "pubDate": "2026-12-14T10:00:59+01:00",
-    "starts_at": "2026-12-14T10:00:59+01:00",
-    "ends_at": "2026-12-14T11:00:00+01:00",
-    "_identity": "wl|störung|L=31|D=2026-12-14|TK=rettungseinsatz"
+    "guid": "2b41c0446114b7a0c669ae71174b77015be45f1d64da34d7d439c75793be8c81",
+    "pubDate": "2026-12-14T10:58:00+01:00",
+    "starts_at": "2026-12-14T10:58:00+01:00",
+    "ends_at": null,
+    "_identity": "wl|störung|L=40|D=2026-12-14|TK=feuerwehreinsatz",
+    "_wl_ids": [
+      "I20261214-0013"
+    ],
+    "_incident_start": "2026-12-14T10:58:00+01:00"
   },
   {
     "source": "Wiener Linien",
@@ -567,7 +571,7 @@
     "source": "Wiener Linien",
     "category": "Störung",
     "title": "U3: Stellwerksstörung",
-    "description": "Linie U3: Unregelmäßige Intervalle in beiden Richtungen. Ersatz: Linien U1, U2, 49 und die Linie 71. Grund: Stellwerksstörung im Haltestellenbereich Landstraße.",
+    "description": "Linie U3: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
     "link": "https://www.wienerlinien.at/betriebsinfo",
     "guid": "bd1e1d376d76c97d21d201d9c4430ea2b7a048438100494212e76b102a146378",
     "pubDate": "2026-12-14T09:36:00+01:00",
@@ -578,22 +582,6 @@
       "I20261214-0010"
     ],
     "_incident_start": "2026-12-14T09:36:00+01:00"
-  },
-  {
-    "source": "Wiener Linien",
-    "category": "Störung",
-    "title": "U6: Rettungseinsatz",
-    "description": "Linie U6: Unregelmäßige Intervalle in Richtung Floridsdorf. Grund: Rettungseinsatz.",
-    "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "ba296464d8cb0a7de2d8309c1a5dc8baec7b8773af9e356f95f0836432e33306",
-    "pubDate": "2026-12-14T07:40:00+01:00",
-    "starts_at": "2026-12-14T07:40:00+01:00",
-    "ends_at": null,
-    "_identity": "wl|störung|L=U6|D=2026-12-14|TK=rettungseinsatz",
-    "_wl_ids": [
-      "I20261214-0004"
-    ],
-    "_incident_start": "2026-12-14T07:40:00+01:00"
   },
   {
     "source": "Wiener Linien",

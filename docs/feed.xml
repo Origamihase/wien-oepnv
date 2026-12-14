@@ -8,8 +8,21 @@
     <atom:link rel="self" type="application/rss+xml" href="https://origamihase.github.io/wien-oepnv/feed.xml" />
     <language>de</language>
     <copyright>Inoffizielles Projekt ohne Verbindung zu Wiener Linien, ÖBB, Stadt Wien und VOR/VAO; maßgeblich sind die verlinkten Originalmeldungen. Code: MIT-Lizenz. Die Meldungstexte bleiben bei ihren Quellen und sind für den Feed gekürzt und bearbeitet: Wiener Linien und Stadt Wien – data.wien.gv.at (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/), ÖBB (© ÖBB, keine offene Lizenz). GeoRSS-Koordinaten: Datenquelle: ÖBB-Infrastruktur AG (https://infrastruktur.oebb.at/de/; GeoNetz, CC BY 3.0 AT, https://creativecommons.org/licenses/by/3.0/at/deed.de), Wiener Linien (OGD-Haltestellen) und Stadt Wien – data.wien.gv.at (CC BY 4.0). Stammstrecken-Daten: Grundlage ist der VAO-„Start“-Zugang der Verkehrsauskunft Österreich VAO GmbH. Details: https://github.com/Origamihase/wien-oepnv/blob/main/NOTICE.md</copyright>
-    <lastBuildDate>Mon, 14 Dec 2026 10:30:37 +0100</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 11:00:45 +0100</lastBuildDate>
     <ttl>15</ttl>
+    <item>
+      <title><![CDATA[40: Feuerwehreinsatz]]></title>
+      <link>https://www.wienerlinien.at/betriebsinfo</link>
+      <guid isPermaLink="false">2b41c0446114b7a0c669ae71174b77015be45f1d64da34d7d439c75793be8c81</guid>
+      <pubDate>Mon, 14 Dec 2026 10:58:00 +0100</pubDate>
+      <source url="https://www.wienerlinien.at/betriebsinfo">Wiener Linien</source>
+      <enclosure url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" length="281823" type="image/jpeg" />
+      <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
+      <ext:first_seen>Mon, 14 Dec 2026 11:00:45 +0100</ext:first_seen>
+      <ext:starts_at>Mon, 14 Dec 2026 10:58:00 +0100</ext:starts_at>
+      <description>Fahrtbehinderung in Richtung Schottentor. Voraussichtlich bis 11:20 Uhr. Grund: Feuerwehreinsatz im Bereich Herbeckstraße. [Seit 10:58]</description>
+      <content:encoded><![CDATA[Fahrtbehinderung in Richtung Schottentor. Voraussichtlich bis 11:20 Uhr. Grund: Feuerwehreinsatz im Bereich Herbeckstraße.<br/>[Seit 10:58]]]></content:encoded>
+    </item>
     <item>
       <title><![CDATA[2: Falschparker]]></title>
       <link>https://www.wienerlinien.at/betriebsinfo</link>
@@ -20,8 +33,8 @@
       <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
       <ext:first_seen>Mon, 14 Dec 2026 10:18:00 +0100</ext:first_seen>
       <ext:starts_at>Mon, 14 Dec 2026 10:24:30 +0100</ext:starts_at>
-      <description>Fahrtbehinderung in Richtung Dornbach. Voraussichtlich bis 10:40 Uhr. Grund: Falschparker im Bereich Neulerchenfelder Straße. [Seit 10:18]</description>
-      <content:encoded><![CDATA[Fahrtbehinderung in Richtung Dornbach. Voraussichtlich bis 10:40 Uhr. Grund: Falschparker im Bereich Neulerchenfelder Straße.<br/>[Seit 10:18]]]></content:encoded>
+      <description>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen. [Seit 10:18]</description>
+      <content:encoded><![CDATA[Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.<br/>[Seit 10:18]]]></content:encoded>
     </item>
     <item>
       <title><![CDATA[31: Fremder Verkehrsunfall]]></title>
@@ -46,21 +59,8 @@
       <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
       <ext:first_seen>Mon, 14 Dec 2026 09:36:00 +0100</ext:first_seen>
       <ext:starts_at>Mon, 14 Dec 2026 09:36:00 +0100</ext:starts_at>
-      <description>Unregelmäßige Intervalle in beiden Richtungen. Ersatz: Linien U1, U2, 49 und die Linie 71. Grund: Stellwerksstörung im Haltestellenbereich Landstraße. [Seit 09:36]</description>
-      <content:encoded><![CDATA[Unregelmäßige Intervalle in beiden Richtungen. Ersatz: Linien U1, U2, 49 und die Linie 71. Grund: Stellwerksstörung im Haltestellenbereich Landstraße.<br/>[Seit 09:36]]]></content:encoded>
-    </item>
-    <item>
-      <title><![CDATA[U6: Rettungseinsatz]]></title>
-      <link>https://www.wienerlinien.at/betriebsinfo</link>
-      <guid isPermaLink="false">ba296464d8cb0a7de2d8309c1a5dc8baec7b8773af9e356f95f0836432e33306</guid>
-      <pubDate>Mon, 14 Dec 2026 07:40:00 +0100</pubDate>
-      <source url="https://www.wienerlinien.at/betriebsinfo">Wiener Linien</source>
-      <enclosure url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" length="281823" type="image/jpeg" />
-      <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
-      <ext:first_seen>Mon, 14 Dec 2026 07:40:00 +0100</ext:first_seen>
-      <ext:starts_at>Mon, 14 Dec 2026 07:40:00 +0100</ext:starts_at>
-      <description>Unregelmäßige Intervalle in Richtung Floridsdorf. Grund: Rettungseinsatz. [Seit 07:40]</description>
-      <content:encoded><![CDATA[Unregelmäßige Intervalle in Richtung Floridsdorf. Grund: Rettungseinsatz.<br/>[Seit 07:40]]]></content:encoded>
+      <description>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen. [Seit 09:36]</description>
+      <content:encoded><![CDATA[Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.<br/>[Seit 09:36]]]></content:encoded>
     </item>
     <item>
       <title><![CDATA[U2: Betriebsstörung]]></title>
