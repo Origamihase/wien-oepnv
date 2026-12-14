@@ -13,7 +13,7 @@
     "name": "aufzugsservice",
     "refPoiCategoryGroupId": -1,
     "title": "Aufzugsservice",
-    "trafficInfoNameList": "ftazW_36, ftazW_393, ftazW_355, ftazW_1017627, ftazW_1018062, ftazW_521, ftazW_1032341, ftazW_1017119, ftazW_599, ftazW_1018061, ftazW_22, ftazW_354, ftazW_1032342, ftazW_1016611, ftazW_1017120, ftazW_371, ftazW_628, ftazW_17, ftazW_739, ftazW_37, ftazW_1016925, ftazW_18, ftazW_23, ftazW_370, ftazW_629, ftazW_1032355, ftazW_740, ftazW_369, ftazW_1017121, ftazW_1017125, ftazW_19, ftazW_1016923, ftazW_4, ftazW_368, ftazW_606, ftazW_1018092, ftazW_15, ftazW_1018049, ftazW_1017123, ftazW_735, ftazW_1016924"
+    "trafficInfoNameList": "ftazW_36, ftazW_393, ftazW_355, ftazW_1017627, ftazW_1018062, ftazW_521, ftazW_1032341, ftazW_1017119, ftazW_599, ftazW_1018061, ftazW_22, ftazW_354, ftazW_1032342, ftazW_1016611, ftazW_1017120, ftazW_371, ftazW_628, ftazW_17, ftazW_739, ftazW_37, ftazW_1016925, ftazW_18, ftazW_23, ftazW_370, ftazW_629, ftazW_1032355, ftazW_740, ftazW_369, ftazW_603, ftazW_1017121, ftazW_1017125, ftazW_19, ftazW_1016923, ftazW_4, ftazW_368, ftazW_606, ftazW_1018092, ftazW_15, ftazW_1018049, ftazW_1017123, ftazW_735, ftazW_1016924"
    }
   ],
   "poiCategoryGroups": [
@@ -2457,8 +2457,8 @@
      "rbls": [],
      "reason": "",
      "relatedLines": [
-      "U1",
       "U2",
+      "U1",
       "U4"
      ],
      "station": "Karlsplatz",
@@ -2473,8 +2473,8 @@
     "reasonName": "undefined",
     "refPoiCategoryId": -1,
     "relatedLines": [
-     "U1",
      "U2",
+     "U1",
      "U4"
     ],
     "time": {
@@ -3454,6 +3454,43 @@
      "start": "2026-12-15T01:15:00.000+0100"
     },
     "title": "Kendlerstraße"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "attributes": {
+     "ausBis": "17.12.2026 00:45",
+     "ausVon": "16.12.2026 20:45",
+     "location": "U3 Bahnsteig Richtung Simmering - Ausgang Thaliastraße",
+     "rbls": [
+      4931
+     ],
+     "reason": "",
+     "relatedLines": [
+      "U3"
+     ],
+     "station": "Ottakring",
+     "status": "geplante Wartung",
+     "towards": "U3 Simmering"
+    },
+    "description": "U3 Bahnsteig Richtung Simmering - Ausgang Thaliastraße",
+    "elevatorId": "OK 01",
+    "name": "ftazW_603",
+    "parentName": "ftazW_603",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refPoiCategoryId": -1,
+    "relatedLines": [
+     "U3"
+    ],
+    "relatedStops": [
+     4931
+    ],
+    "time": {
+     "end": "2026-12-17T00:45:00.000+0100",
+     "start": "2026-12-16T20:45:00.000+0100"
+    },
+    "title": "Ottakring"
    },
    {
     "alertCause": "undefined alert cause",

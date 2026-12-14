@@ -1,32 +1,35 @@
 {
  "version": 1,
  "description": "Feed-Wächter (scripts/feed_watch.py): the rules the last Update run broke, with the state the next run needs. A finding is a note; the feed is never changed. See docs/reference/feed_watch.md.",
- "updated": "2026-12-14T08:30:40.850523+00:00",
- "built": "2026-12-14T09:30:34+01:00",
- "findings": [],
- "rules": {},
+ "updated": "2026-12-14T09:01:09.306800+00:00",
+ "built": "2026-12-14T10:00:57+01:00",
+ "findings": [
+  {
+   "rule": "quelle-einbruch",
+   "title": "Quelle liefert deutlich weniger",
+   "rank": "Quelle",
+   "subject": "wl-stoerungen",
+   "text": "12 Meldungen, üblich 34"
+  }
+ ],
+ "rules": {
+  "quelle-einbruch": {
+   "since": "2026-12-14T09:01:09.306800+00:00",
+   "last": "2026-12-14T09:01:09.306800+00:00",
+   "held_runs": 0,
+   "issue": 2261
+  }
+ },
  "previous_feed": {
-  "built": "2026-12-14T09:30:34+01:00",
+  "built": "2026-12-14T10:00:57+01:00",
   "items": [
    {
-    "title": "60: Verkehrsunfall",
-    "time_line": "Seit 08:49"
-   },
-   {
-    "title": "10A/12A/63A: Verkehrsüberlastung",
-    "time_line": "Seit 08:05"
-   },
-   {
-    "title": "O: Fahrzeugausfall wegen Verunreinigung",
-    "time_line": "Seit 07:59"
+    "title": "U3: Stellwerksstörung",
+    "time_line": "Seit 09:36"
    },
    {
     "title": "U6: Rettungseinsatz",
     "time_line": "Seit 07:40"
-   },
-   {
-    "title": "U3: Schadhaftes Fahrzeug",
-    "time_line": "Seit 06:49"
    },
    {
     "title": "U2: Betriebsstörung",
@@ -47,51 +50,23 @@
    {
     "title": "93A/96A/N91R: Haltestellenverlegung",
     "time_line": "Bis 04.12.2027"
+   },
+   {
+    "title": "N67: Geänderte Linienführung",
+    "time_line": "Seit 05.12."
+   },
+   {
+    "title": "1A/2A/3A/13A: Weihnachtseinkaufstage 2026",
+    "time_line": "Bis Sa 19.12."
+   },
+   {
+    "title": "11: Haltestellenverlegung",
+    "time_line": "Bis Fr 18.12."
    }
   ]
  },
  "seit_zu_frueh": [],
  "samples": [
-  {
-   "t": "2026-12-07T08:31:01.532441+00:00",
-   "raw": {
-    "wl-stoerungen": 27,
-    "wl-hinweise": 78,
-    "oebb": 110,
-    "baustellen-linien": 41,
-    "baustellen-punkte": 10
-   },
-   "discarded": {
-    "wl": 23,
-    "oebb": 97,
-    "baustellen": 47
-   },
-   "cache": {
-    "baustellen": 2,
-    "oebb": 7,
-    "wl": 59
-   }
-  },
-  {
-   "t": "2026-12-07T09:00:53.759318+00:00",
-   "raw": {
-    "wl-stoerungen": 32,
-    "wl-hinweise": 79,
-    "oebb": 118,
-    "baustellen-linien": 41,
-    "baustellen-punkte": 10
-   },
-   "discarded": {
-    "wl": 22,
-    "oebb": 104,
-    "baustellen": 47
-   },
-   "cache": {
-    "baustellen": 2,
-    "oebb": 7,
-    "wl": 60
-   }
-  },
   {
    "t": "2026-12-07T09:31:01.216231+00:00",
    "raw": {
@@ -6811,17 +6786,37 @@
     "oebb": 10,
     "wl": 47
    }
+  },
+  {
+   "t": "2026-12-14T09:01:09.306800+00:00",
+   "raw": {
+    "wl-stoerungen": 12,
+    "wl-hinweise": 86,
+    "oebb": 124,
+    "baustellen-linien": 37,
+    "baustellen-punkte": 10
+   },
+   "discarded": {
+    "wl": 33,
+    "oebb": 105,
+    "baustellen": 43
+   },
+   "cache": {
+    "baustellen": 2,
+    "oebb": 10,
+    "wl": 44
+   }
   }
  ],
  "fetch": {
   "wl": {
-   "last_ok": "2026-12-14T08:30:40.850523+00:00"
+   "last_ok": "2026-12-14T09:01:09.306800+00:00"
   },
   "oebb": {
-   "last_ok": "2026-12-14T08:30:40.850523+00:00"
+   "last_ok": "2026-12-14T09:01:09.306800+00:00"
   },
   "baustellen": {
-   "last_ok": "2026-12-14T08:30:40.850523+00:00"
+   "last_ok": "2026-12-14T09:01:09.306800+00:00"
   }
  }
 }

@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261214-0003-F01, I20261214-0006, I20261214-0007, I20261214-0002, I20261214-0004, I20261214-0009-F01"
+    "trafficInfoNameList": "I20261214-0002, I20261214-0004, I20261214-0010, I20261214-0006"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R293-474, R3886-480, R1974-466, R1618-160, R1619-160, R1620-160, R1617-160, R1606-160, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R293-474, R3886-480, R1974-466, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -68,54 +68,6 @@
      "start": "2026-12-14T06:32:00.000+0100"
     },
     "title": "U2: Betriebsstörung"
-   },
-   {
-    "alertCause": "defective vehicle",
-    "alertCauseId": 53,
-    "attributes": {
-     "relatedLineTypes": {
-      "U3": "ptMetro"
-     }
-    },
-    "description": "Linie U3: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie U3: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie U3: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie U3: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "U3: Schadhaftes Fahrzeug"
-      }
-     }
-    ],
-    "name": "I20261214-0003-F01",
-    "owner": "WL",
-    "parentName": "I20261214-0003",
-    "priority": "1",
-    "reasonId": 20,
-    "reasonName": "Schadhaftes Fahrzeug",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "U3"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 303,
-      "lineName": "U3",
-      "vehicleType": "ptMetro"
-     }
-    ],
-    "relatedStops": [
-     4931
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-14T06:58:00.000+0100",
-     "lastUpdate": "2026-12-14T06:58:00.000+0100",
-     "resume": "2026-12-14T06:58:00.000+0100",
-     "start": "2026-12-14T06:49:00.000+0100"
-    },
-    "title": "U3: Schadhaftes Fahrzeug"
    },
    {
     "alertCause": "emergency medical services",
@@ -204,234 +156,62 @@
     "relatedStops": [
      346
     ],
-    "status": "active",
+    "status": "resolved",
     "time": {
      "created": "2026-12-14T08:00:00.000+0100",
      "end": "2026-12-14T09:59:00.000+0100",
-     "lastUpdate": "2026-12-14T09:25:00.000+0100",
+     "lastUpdate": "2026-12-14T09:59:00.000+0100",
+     "resume": "2026-12-14T09:59:00.000+0100",
      "start": "2026-12-14T07:59:00.000+0100"
     },
     "title": "O: Fahrzeugausfall wegen Verunreinigung"
    },
    {
-    "alertCause": "heavy traffic",
-    "alertCauseId": 60,
+    "alertCause": "traffic management system failure",
+    "alertCauseId": 41,
     "attributes": {
      "relatedLineTypes": {
-      "10A": "ptBusCity",
-      "12A": "ptBusCity",
-      "63A": "ptBusCity"
+      "U3": "ptMetro"
      }
     },
-    "description": "Linie 10A: Unregelmäßige Intervalle in beiden Richtungen. Linie 12A: Unregelmäßige Intervalle in beiden Richtungen. Linie 63A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsüberlastung.",
-    "descriptionHTML": "<p>Linie 10A:<br>Unregelmäßige Intervalle in beiden Richtungen.<br>Linie 12A:<br>Unregelmäßige Intervalle in beiden Richtungen.<br>Linie 63A:<br>Unregelmäßige Intervalle in beiden Richtungen.</p><p>Grund: Verkehrsüberlastung.</p>",
+    "description": "Linie U3: Unregelmäßige Intervalle in beiden Richtungen. Ersatz: Linien U1, U2, 49 und die Linie 71. Grund: Stellwerksstörung im Haltestellenbereich Landstraße.",
+    "descriptionHTML": "<p><strong>Linie U3:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br></p><p>Ersatz: Linien U1, U2, 49 und die Linie 71.</p><p>Grund: Stellwerksstörung im Haltestellenbereich Landstraße.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p>Linie 10A:<br>Unregelmäßige Intervalle in beiden Richtungen.<br>Linie 12A:<br>Unregelmäßige Intervalle in beiden Richtungen.<br>Linie 63A:<br>Unregelmäßige Intervalle in beiden Richtungen.</p><p>Grund: Verkehrsüberlastung.</p>",
-       "descriptionPlain": "Linie 10A: Unregelmäßige Intervalle in beiden Richtungen. Linie 12A: Unregelmäßige Intervalle in beiden Richtungen. Linie 63A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsüberlastung.",
-       "title": "63A, 12A, 10A: Verkehrsüberlastung"
+       "descriptionHtml": "<p><strong>Linie U3:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br></p><p>Ersatz: Linien U1, U2, 49 und die Linie 71.</p><p>Grund: Stellwerksstörung im Haltestellenbereich Landstraße.</p>",
+       "descriptionPlain": "Linie U3: Unregelmäßige Intervalle in beiden Richtungen. Ersatz: Linien U1, U2, 49 und die Linie 71. Grund: Stellwerksstörung im Haltestellenbereich Landstraße.",
+       "title": "U3: Stellwerksstörung"
       }
      }
     ],
-    "name": "I20261214-0007",
+    "name": "I20261214-0010",
     "owner": "WL",
-    "parentName": "I20261214-0007",
+    "parentName": "I20261214-0010",
     "priority": "1",
-    "reasonId": 46,
-    "reasonName": "Verkehrsüberlastung",
+    "reasonId": 32,
+    "reasonName": "Stellwerksstörung",
     "refTrafficInfoCategoryId": 2,
     "relatedLines": [
-     "10A",
-     "12A",
-     "63A"
+     "U3"
     ],
     "relatedLinesDetails": [
      {
-      "lineId": 410,
-      "lineName": "10A",
-      "vehicleType": "ptBusCity"
-     },
-     {
-      "lineId": 412,
-      "lineName": "12A",
-      "vehicleType": "ptBusCity"
-     },
-     {
-      "lineId": 463,
-      "lineName": "63A",
-      "vehicleType": "ptBusCity"
+      "lineId": 303,
+      "lineName": "U3",
+      "vehicleType": "ptMetro"
      }
+    ],
+    "relatedStops": [
+     4913
     ],
     "status": "active",
     "time": {
-     "created": "2026-12-14T08:06:00.000+0100",
-     "end": "2026-12-14T09:55:00.000+0100",
-     "lastUpdate": "2026-12-14T09:27:00.000+0100",
-     "start": "2026-12-14T08:05:00.000+0100"
+     "created": "2026-12-14T09:39:00.000+0100",
+     "lastUpdate": "2026-12-14T09:50:00.000+0100",
+     "start": "2026-12-14T09:36:00.000+0100"
     },
-    "title": "63A, 12A, 10A: Verkehrsüberlastung"
-   },
-   {
-    "alertCause": "accident",
-    "alertCauseId": 77,
-    "attributes": {
-     "relatedLineTypes": {
-      "60": "ptTram"
-     }
-    },
-    "description": "Linie 60: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 60: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 60: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 60: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "60: Verkehrsunfall"
-      }
-     }
-    ],
-    "location": "Speisinger Straße 73",
-    "name": "I20261214-0009-F01",
-    "owner": "WL",
-    "parentName": "I20261214-0009",
-    "priority": "1",
-    "reasonId": 12,
-    "reasonName": "Verkehrsunfall",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "60"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 160,
-      "lineName": "60",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-14T08:59:00.000+0100",
-     "end": "2026-12-14T09:55:00.000+0100",
-     "lastUpdate": "2026-12-14T09:25:00.000+0100",
-     "start": "2026-12-14T08:49:00.000+0100"
-    },
-    "title": "60: Verkehrsunfall"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nVerkehrsunfall",
-    "name": "R1606-160",
-    "owner": "WL",
-    "parentName": "R1606-160",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "60"
-    ],
-    "relatedStops": [
-     1606
-    ],
-    "time": {
-     "end": "2026-12-14T09:50:00.000+0100",
-     "start": "2026-12-14T08:51:22.000+0100"
-    },
-    "title": "Fahrtbehinderung\nVerkehrsunfall"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nVerkehrsunfall",
-    "name": "R1617-160",
-    "owner": "WL",
-    "parentName": "R1617-160",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "60"
-    ],
-    "relatedStops": [
-     1617
-    ],
-    "time": {
-     "end": "2026-12-14T09:50:00.000+0100",
-     "start": "2026-12-14T08:51:22.000+0100"
-    },
-    "title": "Fahrtbehinderung\nVerkehrsunfall"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nVerkehrsunfall",
-    "name": "R1618-160",
-    "owner": "WL",
-    "parentName": "R1618-160",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "60"
-    ],
-    "relatedStops": [
-     1618
-    ],
-    "time": {
-     "end": "2026-12-14T09:50:00.000+0100",
-     "start": "2026-12-14T08:51:22.000+0100"
-    },
-    "title": "Fahrtbehinderung\nVerkehrsunfall"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nVerkehrsunfall",
-    "name": "R1619-160",
-    "owner": "WL",
-    "parentName": "R1619-160",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "60"
-    ],
-    "relatedStops": [
-     1619
-    ],
-    "time": {
-     "end": "2026-12-14T09:50:00.000+0100",
-     "start": "2026-12-14T08:51:22.000+0100"
-    },
-    "title": "Fahrtbehinderung\nVerkehrsunfall"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nVerkehrsunfall",
-    "name": "R1620-160",
-    "owner": "WL",
-    "parentName": "R1620-160",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "60"
-    ],
-    "relatedStops": [
-     1620
-    ],
-    "time": {
-     "end": "2026-12-14T09:50:00.000+0100",
-     "start": "2026-12-14T08:51:22.000+0100"
-    },
-    "title": "Fahrtbehinderung\nVerkehrsunfall"
+    "title": "U3: Stellwerksstörung"
    },
    {
     "alertCause": "undefined alert cause",
