@@ -1,13 +1,17 @@
 {
  "version": 1,
  "description": "Feed-Wächter (scripts/feed_watch.py): the rules the last Update run broke, with the state the next run needs. A finding is a note; the feed is never changed. See docs/reference/feed_watch.md.",
- "updated": "2026-12-14T10:30:52.339200+00:00",
- "built": "2026-12-14T11:30:41+01:00",
+ "updated": "2026-12-14T11:01:01.932774+00:00",
+ "built": "2026-12-14T12:00:46+01:00",
  "findings": [],
  "rules": {},
  "previous_feed": {
-  "built": "2026-12-14T11:30:41+01:00",
+  "built": "2026-12-14T12:00:46+01:00",
   "items": [
+   {
+    "title": "43/44: Rettungseinsatz",
+    "time_line": "Seit 11:58"
+   },
    {
     "title": "26: Verkehrsunfall",
     "time_line": "Seit 11:13"
@@ -19,10 +23,6 @@
    {
     "title": "40: Feuerwehreinsatz",
     "time_line": "Seit 10:58"
-   },
-   {
-    "title": "2: Falschparker",
-    "time_line": "Seit 10:18"
    },
    {
     "title": "31: Fremder Verkehrsunfall",
@@ -52,26 +52,6 @@
  },
  "seit_zu_frueh": [],
  "samples": [
-  {
-   "t": "2026-12-07T10:30:52.596267+00:00",
-   "raw": {
-    "wl-stoerungen": 48,
-    "wl-hinweise": 79,
-    "oebb": 118,
-    "baustellen-linien": 41,
-    "baustellen-punkte": 10
-   },
-   "discarded": {
-    "wl": 22,
-    "oebb": 104,
-    "baustellen": 47
-   },
-   "cache": {
-    "baustellen": 2,
-    "oebb": 7,
-    "wl": 63
-   }
-  },
   {
    "t": "2026-12-07T11:01:05.789328+00:00",
    "raw": {
@@ -6811,17 +6791,37 @@
     "oebb": 9,
     "wl": 52
    }
+  },
+  {
+   "t": "2026-12-14T11:01:01.932774+00:00",
+   "raw": {
+    "wl-stoerungen": 45,
+    "wl-hinweise": 85,
+    "oebb": 124,
+    "baustellen-linien": 37,
+    "baustellen-punkte": 10
+   },
+   "discarded": {
+    "wl": 32,
+    "oebb": 106,
+    "baustellen": 43
+   },
+   "cache": {
+    "baustellen": 2,
+    "oebb": 9,
+    "wl": 49
+   }
   }
  ],
  "fetch": {
   "wl": {
-   "last_ok": "2026-12-14T10:30:52.339200+00:00"
+   "last_ok": "2026-12-14T11:01:01.932774+00:00"
   },
   "oebb": {
-   "last_ok": "2026-12-14T10:30:52.339200+00:00"
+   "last_ok": "2026-12-14T11:01:01.932774+00:00"
   },
   "baustellen": {
-   "last_ok": "2026-12-14T10:30:52.339200+00:00"
+   "last_ok": "2026-12-14T11:01:01.932774+00:00"
   }
  }
 }
