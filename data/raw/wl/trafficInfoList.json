@@ -6,7 +6,7 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261214-0003-F01, I20261214-0003, I20261214-0002"
+    "trafficInfoNameList": "I20261214-0002, I20261214-0003-F01"
    },
    {
     "id": 3,
@@ -68,55 +68,6 @@
      "start": "2026-12-14T06:32:00.000+0100"
     },
     "title": "U2: Betriebsstörung"
-   },
-   {
-    "alertCause": "defective vehicle",
-    "alertCauseId": 53,
-    "attributes": {
-     "relatedLineTypes": {
-      "U3": "ptMetro"
-     }
-    },
-    "description": "Linie U3: Fahrtbehinderung in Richtung Simmering. Voraussichtliche Dauer: 07:10 Uhr. Grund: Schadhaftes Fahrzeug im Haltestellenbereich Ottakring.",
-    "descriptionHTML": "<p><strong>Linie U3:</strong><br>Fahrtbehinderung in Richtung Simmering.<br></p><p>Voraussichtliche Dauer: 07:10 Uhr.</p><p>Grund: Schadhaftes Fahrzeug im Haltestellenbereich Ottakring.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p><strong>Linie U3:</strong><br>Fahrtbehinderung in Richtung Simmering.<br></p><p>Voraussichtliche Dauer: 07:10 Uhr.</p><p>Grund: Schadhaftes Fahrzeug im Haltestellenbereich Ottakring.</p>",
-       "descriptionPlain": "Linie U3: Fahrtbehinderung in Richtung Simmering. Voraussichtliche Dauer: 07:10 Uhr. Grund: Schadhaftes Fahrzeug im Haltestellenbereich Ottakring.",
-       "title": "U3: Schadhaftes Fahrzeug"
-      }
-     }
-    ],
-    "name": "I20261214-0003",
-    "owner": "WL",
-    "parentName": "I20261214-0003",
-    "priority": "1",
-    "reasonId": 20,
-    "reasonName": "Schadhaftes Fahrzeug",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "U3"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 303,
-      "lineName": "U3",
-      "vehicleType": "ptMetro"
-     }
-    ],
-    "relatedStops": [
-     4931
-    ],
-    "status": "resolved",
-    "time": {
-     "created": "2026-12-14T06:49:00.000+0100",
-     "end": "2026-12-14T06:58:00.000+0100",
-     "lastUpdate": "2026-12-14T06:58:00.000+0100",
-     "resume": "2026-12-14T06:58:00.000+0100",
-     "start": "2026-12-14T06:49:00.000+0100"
-    },
-    "title": "U3: Schadhaftes Fahrzeug"
    },
    {
     "alertCause": "defective vehicle",
