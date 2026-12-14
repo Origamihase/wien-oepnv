@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261214-0011, I20261214-0017-F01"
+    "trafficInfoNameList": "I20261214-0017-F01, I20261214-0011-F01"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R293-474, R3886-480, R1974-466, R141-140, R2167-131, R2165-131, R2164-131, R2196-131, R2195-131, R524-142, R1338-142, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R293-474, R3886-480, R1974-466, R141-140, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -32,19 +32,19 @@
       "31": "ptTram"
      }
     },
-    "description": "Linie 31: Umleitung in beiden Richtungen zwischen Gaußplatz und Jägerstraße U über Jägerstraße. Voraussichtliche Dauer: 14:00 Uhr. Grund: Fremder Verkehrsunfall im Bereich Klosterneuburger Straße # Gerhardusgasse.",
-    "descriptionHTML": "<p>Linie 31:<br>Umleitung in beiden Richtungen<br>zwischen Gaußplatz und Jägerstraße U<br>über Jägerstraße.</p><p>Voraussichtliche Dauer: 14:00 Uhr.</p><p>Grund: Fremder Verkehrsunfall im Bereich Klosterneuburger Straße # Gerhardusgasse.</p>",
+    "description": "Linie 31: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 31: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p>Linie 31:<br>Umleitung in beiden Richtungen<br>zwischen Gaußplatz und Jägerstraße U<br>über Jägerstraße.</p><p>Voraussichtliche Dauer: 14:00 Uhr.</p><p>Grund: Fremder Verkehrsunfall im Bereich Klosterneuburger Straße # Gerhardusgasse.</p>",
-       "descriptionPlain": "Linie 31: Umleitung in beiden Richtungen zwischen Gaußplatz und Jägerstraße U über Jägerstraße. Voraussichtliche Dauer: 14:00 Uhr. Grund: Fremder Verkehrsunfall im Bereich Klosterneuburger Straße # Gerhardusgasse.",
+       "descriptionHtml": "<p>Linie 31: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 31: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
        "title": "31: Fremder Verkehrsunfall"
       }
      }
     ],
     "location": "Klosterneuburger Straße / Gerhardusgasse",
-    "name": "I20261214-0011",
+    "name": "I20261214-0011-F01",
     "owner": "WL",
     "parentName": "I20261214-0011",
     "priority": "1",
@@ -63,8 +63,9 @@
     ],
     "status": "active",
     "time": {
-     "created": "2026-12-14T10:01:00.000+0100",
-     "lastUpdate": "2026-12-14T12:57:00.000+0100",
+     "created": "2026-12-14T13:39:00.000+0100",
+     "lastUpdate": "2026-12-14T13:39:00.000+0100",
+     "resume": "2026-12-14T13:39:00.000+0100",
      "start": "2026-12-14T10:00:00.000+0100"
     },
     "title": "31: Fremder Verkehrsunfall"
@@ -118,29 +119,6 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nFalschparker",
-    "name": "R1338-142",
-    "owner": "WL",
-    "parentName": "R1338-142",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "42"
-    ],
-    "relatedStops": [
-     1338
-    ],
-    "time": {
-     "end": "2026-12-14T13:41:00.000+0100",
-     "start": "2026-12-14T12:42:13.000+0100"
-    },
-    "title": "Fahrtbehinderung\nFalschparker"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
     "description": "Feuerwehreinsatz\nBetrieb ab Gersthof",
     "name": "R141-140",
     "owner": "WL",
@@ -187,121 +165,6 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Fremdunfall\nBetrieb ab Jägerstraße",
-    "name": "R2164-131",
-    "owner": "WL",
-    "parentName": "R2164-131",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "31"
-    ],
-    "relatedStops": [
-     2164
-    ],
-    "time": {
-     "end": "2026-12-14T14:00:00.000+0100",
-     "start": "2026-12-14T12:05:42.000+0100"
-    },
-    "title": "Fremdunfall\nBetrieb ab Jägerstraße"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fremdunfall\nBetrieb ab Jägerstraße",
-    "name": "R2165-131",
-    "owner": "WL",
-    "parentName": "R2165-131",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "31"
-    ],
-    "relatedStops": [
-     2165
-    ],
-    "time": {
-     "end": "2026-12-14T14:00:00.000+0100",
-     "start": "2026-12-14T12:05:42.000+0100"
-    },
-    "title": "Fremdunfall\nBetrieb ab Jägerstraße"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fremdunfall\nZüge halten bei Linie 12",
-    "name": "R2167-131",
-    "owner": "WL",
-    "parentName": "R2167-131",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "31"
-    ],
-    "relatedStops": [
-     2167
-    ],
-    "time": {
-     "end": "2026-12-14T14:00:00.000+0100",
-     "start": "2026-12-14T12:05:42.000+0100"
-    },
-    "title": "Fremdunfall\nZüge halten bei Linie 12"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fremdunfall\nBetrieb ab Gaußplatz",
-    "name": "R2195-131",
-    "owner": "WL",
-    "parentName": "R2195-131",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "31"
-    ],
-    "relatedStops": [
-     2195
-    ],
-    "time": {
-     "end": "2026-12-14T14:00:00.000+0100",
-     "start": "2026-12-14T12:06:09.000+0100"
-    },
-    "title": "Fremdunfall\nBetrieb ab Gaußplatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fremdunfall\nBetrieb ab Gaußplatz",
-    "name": "R2196-131",
-    "owner": "WL",
-    "parentName": "R2196-131",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "31"
-    ],
-    "relatedStops": [
-     2196
-    ],
-    "time": {
-     "end": "2026-12-14T14:00:00.000+0100",
-     "start": "2026-12-14T12:06:09.000+0100"
-    },
-    "title": "Fremdunfall\nBetrieb ab Gaußplatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
     "description": "Bauarbeiten\nEinstieg Leberstraße vor S-Bahn-Gebäude",
     "name": "R293-474",
     "owner": "WL",
@@ -344,29 +207,6 @@
      "start": "2026-12-12T00:00:24.000+0100"
     },
     "title": "Bauarbeiten\nBetrieb ab Vivariumstraße 2"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nFalschparker",
-    "name": "R524-142",
-    "owner": "WL",
-    "parentName": "R524-142",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "42"
-    ],
-    "relatedStops": [
-     524
-    ],
-    "time": {
-     "end": "2026-12-14T13:41:00.000+0100",
-     "start": "2026-12-14T12:42:12.000+0100"
-    },
-    "title": "Fahrtbehinderung\nFalschparker"
    },
    {
     "alertCause": "undefined alert cause",
