@@ -1,7 +1,176 @@
 {
  "version": 1,
  "description": "Display-board tickers (stoerungkurz) of Wiener-Linien incidents WL marked resolved. src/providers/wl_resolved.py drops them while WL still sends them; key = name|start|title. owners: name|start of each ticker -> the incident its start dates, the ticker's title then and, for a ticker rewritten for a newer incident, that incident's begin (rewritten_starts).",
- "tickers": [],
+ "tickers": [
+  {
+   "key": "R1445-149|2026-12-14T16:23:36.000+0100|Rettungseinsatz\nBetrieb ab Hütteldorfer Straße U",
+   "name": "R1445-149",
+   "title": "Rettungseinsatz\nBetrieb ab Hütteldorfer Straße U",
+   "end": "2026-12-14T17:22:00.000+0100",
+   "incident": "I20261214-0028"
+  },
+  {
+   "key": "R1446-109|2026-12-14T16:28:06.000+0100|Rettungseinsatz\nBetrieb ab Johann Nepomuk Berger Platz",
+   "name": "R1446-109",
+   "title": "Rettungseinsatz\nBetrieb ab Johann Nepomuk Berger Platz",
+   "end": "2026-12-14T17:26:00.000+0100",
+   "incident": "I20261214-0028"
+  },
+  {
+   "key": "R1446-149|2026-12-14T16:23:36.000+0100|Rettungseinsatz\nBetrieb ab Hütteldorfer Straße U",
+   "name": "R1446-149",
+   "title": "Rettungseinsatz\nBetrieb ab Hütteldorfer Straße U",
+   "end": "2026-12-14T17:22:00.000+0100",
+   "incident": "I20261214-0028"
+  },
+  {
+   "key": "R1447-109|2026-12-14T16:28:06.000+0100|Rettungseinsatz\nBetrieb ab Johann Nepomuk Berger Platz",
+   "name": "R1447-109",
+   "title": "Rettungseinsatz\nBetrieb ab Johann Nepomuk Berger Platz",
+   "end": "2026-12-14T17:26:00.000+0100",
+   "incident": "I20261214-0028"
+  },
+  {
+   "key": "R1447-149|2026-12-14T16:23:36.000+0100|Rettungseinsatz\nBetrieb ab Hütteldorfer Straße U",
+   "name": "R1447-149",
+   "title": "Rettungseinsatz\nBetrieb ab Hütteldorfer Straße U",
+   "end": "2026-12-14T17:22:00.000+0100",
+   "incident": "I20261214-0028"
+  },
+  {
+   "key": "R1448-149|2026-12-14T16:23:36.000+0100|Rettungseinsatz\nBetrieb ab Hütteldorfer Straße U",
+   "name": "R1448-149",
+   "title": "Rettungseinsatz\nBetrieb ab Hütteldorfer Straße U",
+   "end": "2026-12-14T17:22:00.000+0100",
+   "incident": "I20261214-0028"
+  },
+  {
+   "key": "R1449-149|2026-12-14T16:23:36.000+0100|Rettungseinsatz\nBetrieb ab Hütteldorfer Straße U",
+   "name": "R1449-149",
+   "title": "Rettungseinsatz\nBetrieb ab Hütteldorfer Straße U",
+   "end": "2026-12-14T17:22:00.000+0100",
+   "incident": "I20261214-0028"
+  },
+  {
+   "key": "R1473-149|2026-12-14T16:24:06.000+0100|Rettungseinsatz\nBetrieb ab Urban Loritz Platz",
+   "name": "R1473-149",
+   "title": "Rettungseinsatz\nBetrieb ab Urban Loritz Platz",
+   "end": "2026-12-14T17:23:00.000+0100",
+   "incident": "I20261214-0028"
+  },
+  {
+   "key": "R1474-149|2026-12-14T16:24:06.000+0100|Rettungseinsatz\nBetrieb ab Urban Loritz Platz",
+   "name": "R1474-149",
+   "title": "Rettungseinsatz\nBetrieb ab Urban Loritz Platz",
+   "end": "2026-12-14T17:23:00.000+0100",
+   "incident": "I20261214-0028"
+  },
+  {
+   "key": "R1475-109|2026-12-14T16:29:06.000+0100|Fahrtbehinderung\nwegen Rettungseinsatz",
+   "name": "R1475-109",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz",
+   "end": "2026-12-14T17:28:00.000+0100",
+   "incident": "I20261214-0028"
+  },
+  {
+   "key": "R1475-149|2026-12-14T16:24:06.000+0100|Rettungseinsatz\nBetrieb ab Urban Loritz Platz",
+   "name": "R1475-149",
+   "title": "Rettungseinsatz\nBetrieb ab Urban Loritz Platz",
+   "end": "2026-12-14T17:23:00.000+0100",
+   "incident": "I20261214-0028"
+  },
+  {
+   "key": "R1476-109|2026-12-14T16:29:06.000+0100|Fahrtbehinderung\nwegen Rettungseinsatz",
+   "name": "R1476-109",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz",
+   "end": "2026-12-14T17:28:00.000+0100",
+   "incident": "I20261214-0028"
+  },
+  {
+   "key": "R1476-149|2026-12-14T16:24:06.000+0100|Rettungseinsatz\nBetrieb ab Urban Loritz Platz",
+   "name": "R1476-149",
+   "title": "Rettungseinsatz\nBetrieb ab Urban Loritz Platz",
+   "end": "2026-12-14T17:23:00.000+0100",
+   "incident": "I20261214-0028"
+  },
+  {
+   "key": "R484-109|2026-12-14T16:28:04.000+0100|Rettungseinsatz\nBetrieb ab Johann Nepomuk Berger Platz",
+   "name": "R484-109",
+   "title": "Rettungseinsatz\nBetrieb ab Johann Nepomuk Berger Platz",
+   "end": "2026-12-14T17:26:00.000+0100",
+   "incident": "I20261214-0028"
+  },
+  {
+   "key": "R530-109|2026-12-14T16:29:04.000+0100|Fahrtbehinderung\nwegen Rettungseinsatz",
+   "name": "R530-109",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz",
+   "end": "2026-12-14T17:28:00.000+0100",
+   "incident": "I20261214-0028"
+  },
+  {
+   "key": "R531-109|2026-12-14T16:29:04.000+0100|Fahrtbehinderung\nwegen Rettungseinsatz",
+   "name": "R531-109",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz",
+   "end": "2026-12-14T17:28:00.000+0100",
+   "incident": "I20261214-0028"
+  },
+  {
+   "key": "R532-109|2026-12-14T16:29:04.000+0100|Fahrtbehinderung\nwegen Rettungseinsatz",
+   "name": "R532-109",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz",
+   "end": "2026-12-14T17:28:00.000+0100",
+   "incident": "I20261214-0028"
+  },
+  {
+   "key": "R533-109|2026-12-14T16:29:04.000+0100|Fahrtbehinderung\nwegen Rettungseinsatz",
+   "name": "R533-109",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz",
+   "end": "2026-12-14T17:28:00.000+0100",
+   "incident": "I20261214-0028"
+  },
+  {
+   "key": "R541-109|2026-12-14T16:28:06.000+0100|Rettungseinsatz\nBetrieb ab Johann Nepomuk Berger Platz",
+   "name": "R541-109",
+   "title": "Rettungseinsatz\nBetrieb ab Johann Nepomuk Berger Platz",
+   "end": "2026-12-14T17:26:00.000+0100",
+   "incident": "I20261214-0028"
+  },
+  {
+   "key": "R543-109|2026-12-14T16:28:06.000+0100|Rettungseinsatz\nBetrieb ab Johann Nepomuk Berger Platz",
+   "name": "R543-109",
+   "title": "Rettungseinsatz\nBetrieb ab Johann Nepomuk Berger Platz",
+   "end": "2026-12-14T17:26:00.000+0100",
+   "incident": "I20261214-0028"
+  },
+  {
+   "key": "R544-109|2026-12-14T16:28:06.000+0100|Rettungseinsatz\nBetrieb ab Johann Nepomuk Berger Platz",
+   "name": "R544-109",
+   "title": "Rettungseinsatz\nBetrieb ab Johann Nepomuk Berger Platz",
+   "end": "2026-12-14T17:26:00.000+0100",
+   "incident": "I20261214-0028"
+  },
+  {
+   "key": "R545-109|2026-12-14T16:28:06.000+0100|Rettungseinsatz\nBetrieb ab Johann Nepomuk Berger Platz",
+   "name": "R545-109",
+   "title": "Rettungseinsatz\nBetrieb ab Johann Nepomuk Berger Platz",
+   "end": "2026-12-14T17:26:00.000+0100",
+   "incident": "I20261214-0028"
+  },
+  {
+   "key": "R546-109|2026-12-14T16:28:06.000+0100|Rettungseinsatz\nBetrieb ab Johann Nepomuk Berger Platz",
+   "name": "R546-109",
+   "title": "Rettungseinsatz\nBetrieb ab Johann Nepomuk Berger Platz",
+   "end": "2026-12-14T17:26:00.000+0100",
+   "incident": "I20261214-0028"
+  },
+  {
+   "key": "R547-109|2026-12-14T16:28:36.000+0100|Rettungseinsatz\nZüge halten in der Teichgasse",
+   "name": "R547-109",
+   "title": "Rettungseinsatz\nZüge halten in der Teichgasse",
+   "end": "2026-12-14T17:27:00.000+0100",
+   "incident": "I20261214-0028"
+  }
+ ],
  "owners": {
   "R1445-149|2026-12-14T16:23:36.000+0100": {
    "incident": "I20261214-0028",
