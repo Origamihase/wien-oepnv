@@ -2,13 +2,6 @@
  "data": {
   "trafficInfoCategories": [
    {
-    "id": 2,
-    "name": "stoerunglang",
-    "refTrafficInfoCategoryGroupId": 1,
-    "title": "Störung Lang",
-    "trafficInfoNameList": "I20261214-0001"
-   },
-   {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
@@ -25,50 +18,27 @@
   ],
   "trafficInfos": [
    {
-    "alertCause": "emergency medical services",
-    "alertCauseId": 14,
-    "attributes": {
-     "relatedLineTypes": {
-      "N20": "ptBusNight"
-     }
-    },
-    "description": "Linie N20: Unregelmäßige Intervalle in beiden Richtungen. Grund: Rettungseinsatz.",
-    "descriptionHTML": "<p>Linie N20:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Rettungseinsatz.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie N20:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Rettungseinsatz.</p>",
-       "descriptionPlain": "Linie N20: Unregelmäßige Intervalle in beiden Richtungen. Grund: Rettungseinsatz.",
-       "title": "N20: Rettungseinsatz"
-      }
-     }
-    ],
-    "name": "I20261214-0001",
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Bauarbeiten\nBusse halten Salvatorianerplatz",
+    "name": "R1974-566",
     "owner": "WL",
-    "parentName": "I20261214-0001",
+    "parentName": "R1974-566",
     "priority": "1",
-    "reasonId": 9,
-    "reasonName": "Rettungseinsatz",
-    "refTrafficInfoCategoryId": 2,
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
     "relatedLines": [
-     "N20"
+     "N66"
     ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 520,
-      "lineName": "N20",
-      "vehicleType": "ptBusNight"
-     }
+    "relatedStops": [
+     1974
     ],
-    "status": "active",
     "time": {
-     "created": "2026-12-14T02:22:00.000+0100",
-     "end": "2026-12-14T03:15:00.000+0100",
-     "lastUpdate": "2026-12-14T02:22:00.000+0100",
-     "resume": "2026-12-14T02:21:00.000+0100",
-     "start": "2026-12-14T02:21:00.000+0100"
+     "end": "2026-12-14T04:20:00.000+0100",
+     "start": "2026-12-14T01:00:19.000+0100"
     },
-    "title": "N20: Rettungseinsatz"
+    "title": "Bauarbeiten\nBusse halten Salvatorianerplatz"
    },
    {
     "alertCause": "undefined alert cause",
@@ -119,6 +89,52 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
+    "description": "Bauarbeiten\nEinstieg Leberstraße vor S-Bahn-Gebäude",
+    "name": "R293-474",
+    "owner": "WL",
+    "parentName": "R293-474",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "74A"
+    ],
+    "relatedStops": [
+     293
+    ],
+    "time": {
+     "end": "2026-12-14T23:59:59.000+0100",
+     "start": "2026-12-12T00:00:23.000+0100"
+    },
+    "title": "Bauarbeiten\nEinstieg Leberstraße vor S-Bahn-Gebäude"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Bauarbeiten\nBetrieb ab Vivariumstraße 2",
+    "name": "R3886-480",
+    "owner": "WL",
+    "parentName": "R3886-480",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "80A"
+    ],
+    "relatedStops": [
+     3886
+    ],
+    "time": {
+     "end": "2026-12-14T23:59:59.000+0100",
+     "start": "2026-12-12T00:00:24.000+0100"
+    },
+    "title": "Bauarbeiten\nBetrieb ab Vivariumstraße 2"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
     "description": "Bauarbeiten\nBetrieb ab Vivariumstraße 2",
     "name": "R3886-480",
     "owner": "WL",
@@ -161,6 +177,52 @@
      "start": "2026-12-14T00:55:19.000+0100"
     },
     "title": "Bauarbeiten \nBusse halten Neilreichgasse 20-22 "
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Bauarbeiten \nBusse halten Neilreichgasse 20-22 ",
+    "name": "R402-506",
+    "owner": "WL",
+    "parentName": "R402-506",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "N6"
+    ],
+    "relatedStops": [
+     402
+    ],
+    "time": {
+     "end": "2026-12-14T05:05:00.000+0100",
+     "start": "2026-12-14T00:55:19.000+0100"
+    },
+    "title": "Bauarbeiten \nBusse halten Neilreichgasse 20-22 "
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Bauarbeiten\nBusse halten Quellenstraße 189",
+    "name": "R407-506",
+    "owner": "WL",
+    "parentName": "R407-506",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "N6"
+    ],
+    "relatedStops": [
+     407
+    ],
+    "time": {
+     "end": "2026-12-14T05:04:00.000+0100",
+     "start": "2026-12-14T00:54:19.000+0100"
+    },
+    "title": "Bauarbeiten\nBusse halten Quellenstraße 189"
    },
    {
     "alertCause": "undefined alert cause",
