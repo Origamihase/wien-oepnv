@@ -434,6 +434,22 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
+    "title": "1/71/D: Rettungseinsatz",
+    "description": "Linie 1:Umleitung in Richtung Prater Hauptalleezwischen Karlsplatz U und Julius-Raab-Platz über Schwarzenbergplatz und Stubentor U.Linie D:Umleitung in Richtung Nußdorfzwischen Schwarzenbergplatz und Börseüber Stubentor U und Schwedenplatz U.Linie 71:Betrieb nur zwischen Kaiserebersdorf und Schwarzenbergplatz.Ersatz: U-Bahnlinien.Voraussichtliche Dauer: 18:30 Uhr.Grund: Rettungseinsatz im Haltestellenbereich Rathausplatz, Burgtheater.",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "91ebc3b5050bbbb9657e50e948c7b2ee4417a57aaeb4f80d5c81fba9d5a4ee48",
+    "pubDate": "2026-12-14T17:45:00+01:00",
+    "starts_at": "2026-12-14T17:45:00+01:00",
+    "ends_at": null,
+    "_identity": "wl|störung|L=1,71,D|D=2026-12-14|TK=rettungseinsatz",
+    "_wl_ids": [
+      "I20261214-0036"
+    ],
+    "_incident_start": "2026-12-14T17:45:00+01:00"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
     "title": "7A/10A/59A/63A: Verkehrsüberlastung",
     "description": "Linie 7A: Unregelmäßige Intervalle in beiden Richtungen. Linie 10A: Unregelmäßige Intervalle in beiden Richtungen. Linie 59A: Unregelmäßige Intervalle in beiden Richtungen. Linie 63A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsüberlastung.",
     "link": "https://www.wienerlinien.at/betriebsinfo",
@@ -466,22 +482,6 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
-    "title": "15A: Rettungseinsatz",
-    "description": "Linie 15A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Rettungseinsatz.",
-    "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "bc65efc0eaddbdf7e05327a802d1b0275625e76f2f1601244d8cb88fec910412",
-    "pubDate": "2026-12-14T15:34:00+01:00",
-    "starts_at": "2026-12-14T15:34:00+01:00",
-    "ends_at": null,
-    "_identity": "wl|störung|L=15A|D=2026-12-14|TK=rettungseinsatz",
-    "_wl_ids": [
-      "I20261214-0026"
-    ],
-    "_incident_start": "2026-12-14T15:34:00+01:00"
-  },
-  {
-    "source": "Wiener Linien",
-    "category": "Störung",
     "title": "6/18: Verspätungen",
     "description": "Linie 6: Unregelmäßige Intervalle in beiden Richtungen. Linie 18: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
     "link": "https://www.wienerlinien.at/betriebsinfo",
@@ -510,8 +510,24 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
+    "title": "60/O/4A/22A/66A: Verkehrsüberlastung",
+    "description": "Linie 60: Unregelmäßige Intervalle in beiden Richtungen. Linie O: Unregelmäßige Intervalle in beiden Richtungen. Linie 4A: Unregelmäßige Intervalle in beiden Richtungen. Linie 22A: Unregelmäßige Intervalle in beiden Richtungen. Linie 66A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsüberlastung.",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "8bc422022d40629c1fcc1fae4036b75e139a907ae9a09108815ead3ae05b0e2e",
+    "pubDate": "2026-12-14T17:34:00+01:00",
+    "starts_at": "2026-12-14T17:34:00+01:00",
+    "ends_at": null,
+    "_identity": "wl|störung|L=22A,4A,60,66A,O|D=2026-12-14|TK=22a 66a 4a o 60 verkehrsüberlastung",
+    "_wl_ids": [
+      "I20261214-0035"
+    ],
+    "_incident_start": "2026-12-14T17:34:00+01:00"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
     "title": "2: Schadhafter PKW",
-    "description": "Linie 2: Kein Betrieb zwischen Johann-Nepomuk-Berger-Platz und Josefstädter Straße U. Ersatz: Linien U6, 9, 43, 46. Voraussichtliche Dauer: 18:00 Uhr. Grund: Schadhafter PKW im Bereich Neulerchenfelder Straße.",
+    "description": "Linie 2: Kein Betrieb zwischen Johann-Nepomuk-Berger-Platz und Josefstädter Straße U. Ersatz: Linien U6, 9, 43, 46. Voraussichtliche Dauer: 18:30 Uhr. Grund: Schadhafter PKW im Bereich Neulerchenfelder Straße.",
     "link": "https://www.wienerlinien.at/betriebsinfo",
     "guid": "90140fe0dfe5f1357b962625855ef13c74d3f5ef1009ef24916d28b3d235f8fd",
     "pubDate": "2026-12-14T17:23:00+01:00",
@@ -619,7 +635,7 @@
     "source": "Wiener Linien",
     "category": "Störung",
     "title": "9: Fahrtbehinderung Falschparker",
-    "description": "Linie 9: Fahrtbehinderung in Richtung Westbahnhof S U. Voraussichtliche Dauer: 17:40 Uhr. Grund: Falschparker im Bereich Hormayrgasse.",
+    "description": "Linie 9: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
     "link": "https://www.wienerlinien.at/betriebsinfo",
     "guid": "abc04ceb8ce4222ae87d913017de666c1c7b4270cf4d71087618d14cd9b72386",
     "pubDate": "2026-12-14T17:19:00+01:00",
