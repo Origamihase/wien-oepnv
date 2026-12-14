@@ -6,7 +6,7 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261214-0003-F01, I20261214-0006, I20261214-0005-F01, I20261214-0002, I20261214-0004, I20261214-0007, I20261214-0008-F01, I20261214-0009-F01, I20261214-0009"
+    "trafficInfoNameList": "I20261214-0003-F01, I20261214-0006, I20261214-0007, I20261214-0002, I20261214-0004, I20261214-0009-F01"
    },
    {
     "id": 3,
@@ -166,54 +166,6 @@
     "title": "U6: Rettungseinsatz"
    },
    {
-    "alertCause": "emergency medical services",
-    "alertCauseId": 14,
-    "attributes": {
-     "relatedLineTypes": {
-      "5": "ptTram"
-     }
-    },
-    "description": "Linie 5: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 5: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 5: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 5: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "5: Rettungseinsatz"
-      }
-     }
-    ],
-    "name": "I20261214-0005-F01",
-    "owner": "WL",
-    "parentName": "I20261214-0005",
-    "priority": "1",
-    "reasonId": 9,
-    "reasonName": "Rettungseinsatz",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "5"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 105,
-      "lineName": "5",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "relatedStops": [
-     349
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-14T08:03:00.000+0100",
-     "end": "2026-12-14T09:18:00.000+0100",
-     "lastUpdate": "2026-12-14T08:44:00.000+0100",
-     "start": "2026-12-14T07:52:00.000+0100"
-    },
-    "title": "5: Rettungseinsatz"
-   },
-   {
     "alertCause": "vandalism",
     "alertCauseId": 16,
     "attributes": {
@@ -255,7 +207,8 @@
     "status": "active",
     "time": {
      "created": "2026-12-14T08:00:00.000+0100",
-     "lastUpdate": "2026-12-14T08:07:00.000+0100",
+     "end": "2026-12-14T09:59:00.000+0100",
+     "lastUpdate": "2026-12-14T09:25:00.000+0100",
      "start": "2026-12-14T07:59:00.000+0100"
     },
     "title": "O: Fahrzeugausfall wegen Verunreinigung"
@@ -313,103 +266,11 @@
     "status": "active",
     "time": {
      "created": "2026-12-14T08:06:00.000+0100",
-     "lastUpdate": "2026-12-14T08:16:00.000+0100",
+     "end": "2026-12-14T09:55:00.000+0100",
+     "lastUpdate": "2026-12-14T09:27:00.000+0100",
      "start": "2026-12-14T08:05:00.000+0100"
     },
     "title": "63A, 12A, 10A: Verkehrsüberlastung"
-   },
-   {
-    "alertCause": "construction work",
-    "alertCauseId": 45,
-    "attributes": {
-     "relatedLineTypes": {
-      "9A": "ptBusCity"
-     }
-    },
-    "description": "Linie 9A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 9A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 9A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 9A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "9A: Bauarbeiten"
-      }
-     }
-    ],
-    "location": "Ratschkygasse 42",
-    "name": "I20261214-0008-F01",
-    "owner": "WL",
-    "parentName": "I20261214-0008",
-    "priority": "1",
-    "reasonId": 21,
-    "reasonName": "Bauarbeiten",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "9A"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 409,
-      "lineName": "9A",
-      "vehicleType": "ptBusCity"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-14T08:44:00.000+0100",
-     "lastUpdate": "2026-12-14T08:44:00.000+0100",
-     "resume": "2026-12-14T08:44:00.000+0100",
-     "start": "2026-12-14T08:43:00.000+0100"
-    },
-    "title": "9A: Bauarbeiten"
-   },
-   {
-    "alertCause": "accident",
-    "alertCauseId": 77,
-    "attributes": {
-     "relatedLineTypes": {
-      "60": "ptTram"
-     }
-    },
-    "description": "Linie 60: Fahrtbehinderung in Richtung Rodaun. Voraussichtliche Dauer: 09:10 Uhr. Grund: Verkehrsunfall im Bereich Speisinger Straße 73.",
-    "descriptionHTML": "<p><strong>Linie 60:</strong><br>Fahrtbehinderung in Richtung Rodaun.<br></p><p>Voraussichtliche Dauer: 09:10 Uhr.</p><p>Grund: Verkehrsunfall im Bereich Speisinger Straße 73.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p><strong>Linie 60:</strong><br>Fahrtbehinderung in Richtung Rodaun.<br></p><p>Voraussichtliche Dauer: 09:10 Uhr.</p><p>Grund: Verkehrsunfall im Bereich Speisinger Straße 73.</p>",
-       "descriptionPlain": "Linie 60: Fahrtbehinderung in Richtung Rodaun. Voraussichtliche Dauer: 09:10 Uhr. Grund: Verkehrsunfall im Bereich Speisinger Straße 73.",
-       "title": "60: Verkehrsunfall"
-      }
-     }
-    ],
-    "location": "Speisinger Straße 73",
-    "name": "I20261214-0009",
-    "owner": "WL",
-    "parentName": "I20261214-0009",
-    "priority": "1",
-    "reasonId": 12,
-    "reasonName": "Verkehrsunfall",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "60"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 160,
-      "lineName": "60",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "status": "resolved",
-    "time": {
-     "created": "2026-12-14T08:51:00.000+0100",
-     "end": "2026-12-14T08:59:00.000+0100",
-     "lastUpdate": "2026-12-14T08:59:00.000+0100",
-     "resume": "2026-12-14T08:59:00.000+0100",
-     "start": "2026-12-14T08:49:00.000+0100"
-    },
-    "title": "60: Verkehrsunfall"
    },
    {
     "alertCause": "accident",
@@ -451,8 +312,8 @@
     "status": "active",
     "time": {
      "created": "2026-12-14T08:59:00.000+0100",
-     "lastUpdate": "2026-12-14T08:59:00.000+0100",
-     "resume": "2026-12-14T08:59:00.000+0100",
+     "end": "2026-12-14T09:55:00.000+0100",
+     "lastUpdate": "2026-12-14T09:25:00.000+0100",
      "start": "2026-12-14T08:49:00.000+0100"
     },
     "title": "60: Verkehrsunfall"
