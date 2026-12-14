@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261214-0002, I20261214-0004, I20261214-0010, I20261214-0006"
+    "trafficInfoNameList": "I20261214-0012, I20261214-0002, I20261214-0004, I20261214-0010, I20261214-0011"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R293-474, R3886-480, R1974-466, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R293-474, R3886-480, R1974-466, R2169-131, R2168-131, R2171-131, R2165-131, R2167-131, R2195-131, R2196-131, R2164-131, R1362-102, R1363-102, R1364-102, R1365-102, R274-102, R275-102, R548-102, R588-102, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -118,55 +118,6 @@
     "title": "U6: Rettungseinsatz"
    },
    {
-    "alertCause": "vandalism",
-    "alertCauseId": 16,
-    "attributes": {
-     "relatedLineTypes": {
-      "O": "ptTram"
-     }
-    },
-    "description": "Linie O: Unregelmäßige Intervalle in beiden Richtungen. Grund: Fahrzeugausfall wegen Verunreinigung im Haltestellenbereich Nordbahnstraße.",
-    "descriptionHTML": "<p><strong>Linie O:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br></p><p>Grund: Fahrzeugausfall wegen Verunreinigung im Haltestellenbereich Nordbahnstraße.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p><strong>Linie O:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br></p><p>Grund: Fahrzeugausfall wegen Verunreinigung im Haltestellenbereich Nordbahnstraße.</p>",
-       "descriptionPlain": "Linie O: Unregelmäßige Intervalle in beiden Richtungen. Grund: Fahrzeugausfall wegen Verunreinigung im Haltestellenbereich Nordbahnstraße.",
-       "title": "O: Fahrzeugausfall wegen Verunreinigung"
-      }
-     }
-    ],
-    "name": "I20261214-0006",
-    "owner": "WL",
-    "parentName": "I20261214-0006",
-    "priority": "1",
-    "reasonId": 36,
-    "reasonName": "Verunreinigung",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "O"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 170,
-      "lineName": "O",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "relatedStops": [
-     346
-    ],
-    "status": "resolved",
-    "time": {
-     "created": "2026-12-14T08:00:00.000+0100",
-     "end": "2026-12-14T09:59:00.000+0100",
-     "lastUpdate": "2026-12-14T09:59:00.000+0100",
-     "resume": "2026-12-14T09:59:00.000+0100",
-     "start": "2026-12-14T07:59:00.000+0100"
-    },
-    "title": "O: Fahrzeugausfall wegen Verunreinigung"
-   },
-   {
     "alertCause": "traffic management system failure",
     "alertCauseId": 41,
     "attributes": {
@@ -214,6 +165,188 @@
     "title": "U3: Stellwerksstörung"
    },
    {
+    "alertCause": "accident",
+    "alertCauseId": 77,
+    "attributes": {
+     "relatedLineTypes": {
+      "31": "ptTram"
+     }
+    },
+    "description": "Linie 31: Umleitung in beiden Richtungen zwischen Gaußplatz und Jägerstraße U über Jägerstraße. Voraussichtliche Dauer: 11:00 Uhr. Grund: Fremder Verkehrsunfall im Bereich Klosterneuburger Straße # Gerhardusgasse.",
+    "descriptionHTML": "<p>Linie 31:<br>Umleitung in beiden Richtungen<br>zwischen Gaußplatz und Jägerstraße U<br>über Jägerstraße.</p><p>Voraussichtliche Dauer: 11:00 Uhr.</p><p>Grund: Fremder Verkehrsunfall im Bereich Klosterneuburger Straße # Gerhardusgasse.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 31:<br>Umleitung in beiden Richtungen<br>zwischen Gaußplatz und Jägerstraße U<br>über Jägerstraße.</p><p>Voraussichtliche Dauer: 11:00 Uhr.</p><p>Grund: Fremder Verkehrsunfall im Bereich Klosterneuburger Straße # Gerhardusgasse.</p>",
+       "descriptionPlain": "Linie 31: Umleitung in beiden Richtungen zwischen Gaußplatz und Jägerstraße U über Jägerstraße. Voraussichtliche Dauer: 11:00 Uhr. Grund: Fremder Verkehrsunfall im Bereich Klosterneuburger Straße # Gerhardusgasse.",
+       "title": "31: Fremder Verkehrsunfall"
+      }
+     }
+    ],
+    "location": "Klosterneuburger Straße / Gerhardusgasse",
+    "name": "I20261214-0011",
+    "owner": "WL",
+    "parentName": "I20261214-0011",
+    "priority": "1",
+    "reasonId": 13,
+    "reasonName": "Fremder Verkehrsunfall",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "31"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 131,
+      "lineName": "31",
+      "vehicleType": "ptTram"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-14T10:01:00.000+0100",
+     "lastUpdate": "2026-12-14T10:09:00.000+0100",
+     "start": "2026-12-14T10:00:00.000+0100"
+    },
+    "title": "31: Fremder Verkehrsunfall"
+   },
+   {
+    "alertCause": "vehicle on the line",
+    "alertCauseId": 71,
+    "attributes": {
+     "relatedLineTypes": {
+      "2": "ptTram"
+     }
+    },
+    "description": "Linie 2: Fahrtbehinderung in Richtung Dornbach. Voraussichtliche Dauer: 10:40 Uhr. Grund: Falschparker im Bereich Neulerchenfelder Straße.",
+    "descriptionHTML": "<p><strong>Linie 2:</strong><br>Fahrtbehinderung in Richtung Dornbach.<br></p><p>Voraussichtliche Dauer: 10:40 Uhr.</p><p>Grund: Falschparker im Bereich Neulerchenfelder Straße.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p><strong>Linie 2:</strong><br>Fahrtbehinderung in Richtung Dornbach.<br></p><p>Voraussichtliche Dauer: 10:40 Uhr.</p><p>Grund: Falschparker im Bereich Neulerchenfelder Straße.</p>",
+       "descriptionPlain": "Linie 2: Fahrtbehinderung in Richtung Dornbach. Voraussichtliche Dauer: 10:40 Uhr. Grund: Falschparker im Bereich Neulerchenfelder Straße.",
+       "title": "2: Falschparker"
+      }
+     }
+    ],
+    "location": "Neulerchenfelder Straße",
+    "name": "I20261214-0012",
+    "owner": "WL",
+    "parentName": "I20261214-0012",
+    "priority": "1",
+    "reasonId": 25,
+    "reasonName": "Falschparker",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "2"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 102,
+      "lineName": "2",
+      "vehicleType": "ptTram"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-14T10:19:00.000+0100",
+     "lastUpdate": "2026-12-14T10:19:00.000+0100",
+     "start": "2026-12-14T10:18:00.000+0100"
+    },
+    "title": "2: Falschparker"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nFalschparker",
+    "name": "R1362-102",
+    "owner": "WL",
+    "parentName": "R1362-102",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "2"
+    ],
+    "relatedStops": [
+     1362
+    ],
+    "time": {
+     "end": "2026-12-14T11:23:00.000+0100",
+     "start": "2026-12-14T10:24:29.000+0100"
+    },
+    "title": "Fahrtbehinderung\nFalschparker"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nFalschparker",
+    "name": "R1363-102",
+    "owner": "WL",
+    "parentName": "R1363-102",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "2"
+    ],
+    "relatedStops": [
+     1363
+    ],
+    "time": {
+     "end": "2026-12-14T11:23:00.000+0100",
+     "start": "2026-12-14T10:24:29.000+0100"
+    },
+    "title": "Fahrtbehinderung\nFalschparker"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nFalschparker",
+    "name": "R1364-102",
+    "owner": "WL",
+    "parentName": "R1364-102",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "2"
+    ],
+    "relatedStops": [
+     1364
+    ],
+    "time": {
+     "end": "2026-12-14T11:23:00.000+0100",
+     "start": "2026-12-14T10:24:29.000+0100"
+    },
+    "title": "Fahrtbehinderung\nFalschparker"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nFalschparker",
+    "name": "R1365-102",
+    "owner": "WL",
+    "parentName": "R1365-102",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "2"
+    ],
+    "relatedStops": [
+     1365
+    ],
+    "time": {
+     "end": "2026-12-14T11:23:00.000+0100",
+     "start": "2026-12-14T10:24:29.000+0100"
+    },
+    "title": "Fahrtbehinderung\nFalschparker"
+   },
+   {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
     "description": "Bauarbeiten\nBusse halten Salvatorianerplatz",
@@ -235,6 +368,236 @@
      "start": "2026-12-14T04:40:27.000+0100"
     },
     "title": "Bauarbeiten\nBusse halten Salvatorianerplatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fremdunfall\nBetrieb ab Jägerstraße",
+    "name": "R2164-131",
+    "owner": "WL",
+    "parentName": "R2164-131",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "31"
+    ],
+    "relatedStops": [
+     2164
+    ],
+    "time": {
+     "end": "2026-12-14T11:02:00.000+0100",
+     "start": "2026-12-14T10:03:00.000+0100"
+    },
+    "title": "Fremdunfall\nBetrieb ab Jägerstraße"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fremdunfall\nBetrieb ab Jägerstraße",
+    "name": "R2165-131",
+    "owner": "WL",
+    "parentName": "R2165-131",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "31"
+    ],
+    "relatedStops": [
+     2165
+    ],
+    "time": {
+     "end": "2026-12-14T11:02:00.000+0100",
+     "start": "2026-12-14T10:00:59.000+0100"
+    },
+    "title": "Fremdunfall\nBetrieb ab Jägerstraße"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fremdunfall\nZüge halten bei Linie 12",
+    "name": "R2167-131",
+    "owner": "WL",
+    "parentName": "R2167-131",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "31"
+    ],
+    "relatedStops": [
+     2167
+    ],
+    "time": {
+     "end": "2026-12-14T11:02:00.000+0100",
+     "start": "2026-12-14T10:00:59.000+0100"
+    },
+    "title": "Fremdunfall\nZüge halten bei Linie 12"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
+    "name": "R2168-131",
+    "owner": "WL",
+    "parentName": "R2168-131",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "31"
+    ],
+    "relatedStops": [
+     2168
+    ],
+    "time": {
+     "end": "2026-12-14T11:00:00.000+0100",
+     "start": "2026-12-14T10:00:59.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
+    "name": "R2169-131",
+    "owner": "WL",
+    "parentName": "R2169-131",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "31"
+    ],
+    "relatedStops": [
+     2169
+    ],
+    "time": {
+     "end": "2026-12-14T11:00:00.000+0100",
+     "start": "2026-12-14T10:00:59.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
+    "name": "R2171-131",
+    "owner": "WL",
+    "parentName": "R2171-131",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "31"
+    ],
+    "relatedStops": [
+     2171
+    ],
+    "time": {
+     "end": "2026-12-14T11:00:00.000+0100",
+     "start": "2026-12-14T10:00:59.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fremdunfall\nBetrieb ab Gaußplatz",
+    "name": "R2195-131",
+    "owner": "WL",
+    "parentName": "R2195-131",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "31"
+    ],
+    "relatedStops": [
+     2195
+    ],
+    "time": {
+     "end": "2026-12-14T11:01:00.000+0100",
+     "start": "2026-12-14T10:02:27.000+0100"
+    },
+    "title": "Fremdunfall\nBetrieb ab Gaußplatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fremdunfall\nBetrieb ab Gaußplatz",
+    "name": "R2196-131",
+    "owner": "WL",
+    "parentName": "R2196-131",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "31"
+    ],
+    "relatedStops": [
+     2196
+    ],
+    "time": {
+     "end": "2026-12-14T11:01:00.000+0100",
+     "start": "2026-12-14T10:02:27.000+0100"
+    },
+    "title": "Fremdunfall\nBetrieb ab Gaußplatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nFalschparker",
+    "name": "R274-102",
+    "owner": "WL",
+    "parentName": "R274-102",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "2"
+    ],
+    "relatedStops": [
+     274
+    ],
+    "time": {
+     "end": "2026-12-14T11:23:00.000+0100",
+     "start": "2026-12-14T10:24:29.000+0100"
+    },
+    "title": "Fahrtbehinderung\nFalschparker"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nFalschparker",
+    "name": "R275-102",
+    "owner": "WL",
+    "parentName": "R275-102",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "2"
+    ],
+    "relatedStops": [
+     275
+    ],
+    "time": {
+     "end": "2026-12-14T11:23:00.000+0100",
+     "start": "2026-12-14T10:24:29.000+0100"
+    },
+    "title": "Fahrtbehinderung\nFalschparker"
    },
    {
     "alertCause": "undefined alert cause",
@@ -281,6 +644,52 @@
      "start": "2026-12-12T00:00:24.000+0100"
     },
     "title": "Bauarbeiten\nBetrieb ab Vivariumstraße 2"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nFalschparker",
+    "name": "R548-102",
+    "owner": "WL",
+    "parentName": "R548-102",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "2"
+    ],
+    "relatedStops": [
+     548
+    ],
+    "time": {
+     "end": "2026-12-14T11:23:00.000+0100",
+     "start": "2026-12-14T10:24:30.000+0100"
+    },
+    "title": "Fahrtbehinderung\nFalschparker"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nFalschparker",
+    "name": "R588-102",
+    "owner": "WL",
+    "parentName": "R588-102",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "2"
+    ],
+    "relatedStops": [
+     588
+    ],
+    "time": {
+     "end": "2026-12-14T11:23:00.000+0100",
+     "start": "2026-12-14T10:24:30.000+0100"
+    },
+    "title": "Fahrtbehinderung\nFalschparker"
    },
    {
     "alertCause": "undefined alert cause",

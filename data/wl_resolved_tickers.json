@@ -2,5 +2,70 @@
  "version": 1,
  "description": "Display-board tickers (stoerungkurz) of Wiener-Linien incidents WL marked resolved. src/providers/wl_resolved.py drops them while WL still sends them; key = name|start|title. owners: name|start of each ticker -> the incident its start dates, the ticker's title then and, for a ticker rewritten for a newer incident, that incident's begin (rewritten_starts).",
  "tickers": [],
- "owners": {}
+ "owners": {
+  "R1362-102|2026-12-14T10:24:29.000+0100": {
+   "incident": "I20261214-0012",
+   "title": "Fahrtbehinderung\nFalschparker"
+  },
+  "R1363-102|2026-12-14T10:24:29.000+0100": {
+   "incident": "I20261214-0012",
+   "title": "Fahrtbehinderung\nFalschparker"
+  },
+  "R1364-102|2026-12-14T10:24:29.000+0100": {
+   "incident": "I20261214-0012",
+   "title": "Fahrtbehinderung\nFalschparker"
+  },
+  "R1365-102|2026-12-14T10:24:29.000+0100": {
+   "incident": "I20261214-0012",
+   "title": "Fahrtbehinderung\nFalschparker"
+  },
+  "R2164-131|2026-12-14T10:03:00.000+0100": {
+   "incident": "I20261214-0011",
+   "title": "Fremdunfall\nBetrieb ab Jägerstraße"
+  },
+  "R2165-131|2026-12-14T10:00:59.000+0100": {
+   "incident": "I20261214-0011",
+   "title": "Fremdunfall\nBetrieb ab Jägerstraße"
+  },
+  "R2167-131|2026-12-14T10:00:59.000+0100": {
+   "incident": "I20261214-0011",
+   "title": "Fremdunfall\nZüge halten bei Linie 12"
+  },
+  "R2168-131|2026-12-14T10:00:59.000+0100": {
+   "incident": "I20261214-0011",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  },
+  "R2169-131|2026-12-14T10:00:59.000+0100": {
+   "incident": "I20261214-0011",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  },
+  "R2171-131|2026-12-14T10:00:59.000+0100": {
+   "incident": "I20261214-0011",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  },
+  "R2195-131|2026-12-14T10:02:27.000+0100": {
+   "incident": "I20261214-0011",
+   "title": "Fremdunfall\nBetrieb ab Gaußplatz"
+  },
+  "R2196-131|2026-12-14T10:02:27.000+0100": {
+   "incident": "I20261214-0011",
+   "title": "Fremdunfall\nBetrieb ab Gaußplatz"
+  },
+  "R274-102|2026-12-14T10:24:29.000+0100": {
+   "incident": "I20261214-0012",
+   "title": "Fahrtbehinderung\nFalschparker"
+  },
+  "R275-102|2026-12-14T10:24:29.000+0100": {
+   "incident": "I20261214-0012",
+   "title": "Fahrtbehinderung\nFalschparker"
+  },
+  "R548-102|2026-12-14T10:24:30.000+0100": {
+   "incident": "I20261214-0012",
+   "title": "Fahrtbehinderung\nFalschparker"
+  },
+  "R588-102|2026-12-14T10:24:30.000+0100": {
+   "incident": "I20261214-0012",
+   "title": "Fahrtbehinderung\nFalschparker"
+  }
+ }
 }
