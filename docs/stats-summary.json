@@ -55,12 +55,12 @@
     },
     "total": 2054
   },
-  "generated_at": "2026-12-14T08:30:50+01:00",
+  "generated_at": "2026-12-14T09:00:48+01:00",
   "schema_version": 1,
   "stammstrecke": {
     "avg_delay_minutes": 0.85,
     "by_direction": {
-      "Meidling": 8725,
+      "Meidling": 8726,
       "Praterstern": 3830
     },
     "by_hour_avg": {
@@ -102,33 +102,33 @@
       "corridor_silence_hours": 8.0,
       "directions": {
         "Meidling": {
-          "last_seen": "2026-12-14T08:25:00+01:00",
+          "last_seen": "2026-12-14T08:55:00+01:00",
           "peer_rows_since": 0,
           "rows_in_window": 1223
         },
         "Praterstern": {
           "last_seen": "2026-08-14T13:57:00+02:00",
-          "peer_rows_since": 4875,
+          "peer_rows_since": 4876,
           "rows_in_window": 0
         }
       },
       "peer_rows_required": 6,
       "poll": {
-        "last_success": "2026-12-14T08:30:38+01:00",
+        "last_success": "2026-12-14T09:00:38+01:00",
         "stale_hours": 3.0
       },
       "silence_hours": 1.0,
       "window_days": 30
     },
     "live": {
-      "avg_delay_minutes": 2.5,
+      "avg_delay_minutes": 0.0,
       "observations": 2,
       "window_minutes": 60
     },
     "max_delay_minutes": 203.0,
     "threshold_exceedances": 164,
     "threshold_minutes": 9.0,
-    "total_observations": 12555
+    "total_observations": 12556
   },
   "stoerungen": {
     "by_hour": {
@@ -141,7 +141,7 @@
       "06": 211,
       "07": 252,
       "08": 361,
-      "09": 343,
+      "09": 345,
       "10": 351,
       "11": 382,
       "12": 403,
@@ -160,7 +160,7 @@
     "by_provider": {
       "Stadt Wien – Baustellen": 180,
       "VOR/VAO": 13,
-      "Wiener Linien": 6397,
+      "Wiener Linien": 6399,
       "ÖBB": 357
     },
     "by_weekday": {
@@ -168,11 +168,11 @@
       "Do": 1161,
       "Fr": 1176,
       "Mi": 1025,
-      "Mo": 919,
+      "Mo": 921,
       "Sa": 902,
       "So": 761
     },
-    "total": 6947
+    "total": 6949
   },
   "year": 2026
 }
