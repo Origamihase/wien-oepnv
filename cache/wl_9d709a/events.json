@@ -422,18 +422,34 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
-    "title": "10A: Fahrtbehinderung wegen Rettungseinsatz",
+    "title": "10A: Rettungseinsatz",
     "description": "Linie 10A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
     "link": "https://www.wienerlinien.at/betriebsinfo",
     "guid": "219e547df2be869f9c5e196043c5ef1b5d356073d50ea5347540dd618f54101f",
     "pubDate": "2026-12-14T14:40:00+01:00",
-    "starts_at": "2026-12-14T14:55:28+01:00",
+    "starts_at": "2026-12-14T14:40:00+01:00",
     "ends_at": null,
     "_identity": "wl|störung|L=10A|D=2026-12-14|TK=rettungseinsatz",
     "_wl_ids": [
       "I20261214-0025"
     ],
     "_incident_start": "2026-12-14T14:40:00+01:00"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
+    "title": "15A: Rettungseinsatz",
+    "description": "Linie 15A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Rettungseinsatz.",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "bc65efc0eaddbdf7e05327a802d1b0275625e76f2f1601244d8cb88fec910412",
+    "pubDate": "2026-12-14T15:34:00+01:00",
+    "starts_at": "2026-12-14T15:34:00+01:00",
+    "ends_at": null,
+    "_identity": "wl|störung|L=15A|D=2026-12-14|TK=rettungseinsatz",
+    "_wl_ids": [
+      "I20261214-0026"
+    ],
+    "_incident_start": "2026-12-14T15:34:00+01:00"
   },
   {
     "source": "Wiener Linien",
