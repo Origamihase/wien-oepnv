@@ -1,23 +1,89 @@
 {
  "version": 1,
  "description": "Display-board tickers (stoerungkurz) of Wiener-Linien incidents WL marked resolved. src/providers/wl_resolved.py drops them while WL still sends them; key = name|start|title. owners: name|start of each ticker -> the incident its start dates, the ticker's title then and, for a ticker rewritten for a newer incident, that incident's begin (rewritten_starts).",
- "tickers": [],
+ "tickers": [
+  {
+   "key": "R2373-125|2026-12-14T11:18:08.000+0100|Fahrtbehinderung\nVerkehrsunfall",
+   "name": "R2373-125",
+   "title": "Fahrtbehinderung\nVerkehrsunfall",
+   "end": "2026-12-14T12:17:00.000+0100",
+   "incident": "I20261214-0015-F01"
+  },
+  {
+   "key": "R2373-127|2026-12-14T11:20:38.000+0100|Fahrtbehinderung\nVerkehrsunfall",
+   "name": "R2373-127",
+   "title": "Fahrtbehinderung\nVerkehrsunfall",
+   "end": "2026-12-14T12:20:00.000+0100",
+   "incident": "I20261214-0015-F03"
+  },
+  {
+   "key": "R2374-127|2026-12-14T11:20:38.000+0100|Fahrtbehinderung\nVerkehrsunfall",
+   "name": "R2374-127",
+   "title": "Fahrtbehinderung\nVerkehrsunfall",
+   "end": "2026-12-14T12:20:00.000+0100",
+   "incident": "I20261214-0015-F03"
+  },
+  {
+   "key": "R2375-127|2026-12-14T11:20:38.000+0100|Fahrtbehinderung\nVerkehrsunfall",
+   "name": "R2375-127",
+   "title": "Fahrtbehinderung\nVerkehrsunfall",
+   "end": "2026-12-14T12:20:00.000+0100",
+   "incident": "I20261214-0015-F03"
+  },
+  {
+   "key": "R2566-125|2026-12-14T11:18:08.000+0100|Fahrtbehinderung\nVerkehrsunfall",
+   "name": "R2566-125",
+   "title": "Fahrtbehinderung\nVerkehrsunfall",
+   "end": "2026-12-14T12:17:00.000+0100",
+   "incident": "I20261214-0015-F01"
+  },
+  {
+   "key": "R3068-127|2026-12-14T11:20:39.000+0100|Fahrtbehinderung\nVerkehrsunfall",
+   "name": "R3068-127",
+   "title": "Fahrtbehinderung\nVerkehrsunfall",
+   "end": "2026-12-14T12:20:00.000+0100",
+   "incident": "I20261214-0015-F03"
+  },
+  {
+   "key": "R3191-127|2026-12-14T11:20:37.000+0100|Fahrtbehinderung\nVerkehrsunfall",
+   "name": "R3191-127",
+   "title": "Fahrtbehinderung\nVerkehrsunfall",
+   "end": "2026-12-14T12:20:00.000+0100",
+   "incident": "I20261214-0015-F03"
+  },
+  {
+   "key": "R3192-127|2026-12-14T11:20:37.000+0100|Fahrtbehinderung\nVerkehrsunfall",
+   "name": "R3192-127",
+   "title": "Fahrtbehinderung\nVerkehrsunfall",
+   "end": "2026-12-14T12:20:00.000+0100",
+   "incident": "I20261214-0015-F03"
+  },
+  {
+   "key": "R3193-127|2026-12-14T11:20:37.000+0100|Fahrtbehinderung\nVerkehrsunfall",
+   "name": "R3193-127",
+   "title": "Fahrtbehinderung\nVerkehrsunfall",
+   "end": "2026-12-14T12:20:00.000+0100",
+   "incident": "I20261214-0015-F03"
+  },
+  {
+   "key": "R3196-127|2026-12-14T11:20:37.000+0100|Fahrtbehinderung\nVerkehrsunfall",
+   "name": "R3196-127",
+   "title": "Fahrtbehinderung\nVerkehrsunfall",
+   "end": "2026-12-14T12:20:00.000+0100",
+   "incident": "I20261214-0015-F03"
+  },
+  {
+   "key": "R880-125|2026-12-14T11:18:36.000+0100|Fahrtbehinderung\nVerkehrsunfall",
+   "name": "R880-125",
+   "title": "Fahrtbehinderung\nVerkehrsunfall",
+   "end": "2026-12-14T12:17:00.000+0100",
+   "incident": "I20261214-0015-F01"
+  }
+ ],
  "owners": {
-  "R1362-102|2026-12-14T10:24:29.000+0100": {
-   "incident": "I20261214-0012",
-   "title": "Fahrtbehinderung\nFalschparker"
-  },
-  "R1363-102|2026-12-14T10:24:29.000+0100": {
-   "incident": "I20261214-0012",
-   "title": "Fahrtbehinderung\nFalschparker"
-  },
-  "R1364-102|2026-12-14T10:24:29.000+0100": {
-   "incident": "I20261214-0012",
-   "title": "Fahrtbehinderung\nFalschparker"
-  },
-  "R1365-102|2026-12-14T10:24:29.000+0100": {
-   "incident": "I20261214-0012",
-   "title": "Fahrtbehinderung\nFalschparker"
+  "R141-140|2026-12-14T11:02:03.000+0100": {
+   "incident": "I20261214-0013",
+   "title": "Feuerwehreinsatz\nBetrieb ab Gersthof"
   },
   "R2164-131|2026-12-14T10:03:00.000+0100": {
    "incident": "I20261214-0011",
@@ -39,21 +105,85 @@
    "incident": "I20261214-0011",
    "title": "Fremdunfall\nBetrieb ab Gaußplatz"
   },
-  "R274-102|2026-12-14T10:24:29.000+0100": {
-   "incident": "I20261214-0012",
-   "title": "Fahrtbehinderung\nFalschparker"
+  "R2373-125|2026-12-14T11:18:08.000+0100": {
+   "incident": "I20261214-0015",
+   "title": "Fahrtbehinderung\nVerkehrsunfall"
   },
-  "R275-102|2026-12-14T10:24:29.000+0100": {
-   "incident": "I20261214-0012",
-   "title": "Fahrtbehinderung\nFalschparker"
+  "R2373-127|2026-12-14T11:20:38.000+0100": {
+   "incident": "I20261214-0015",
+   "title": "Fahrtbehinderung\nVerkehrsunfall"
   },
-  "R548-102|2026-12-14T10:24:30.000+0100": {
-   "incident": "I20261214-0012",
-   "title": "Fahrtbehinderung\nFalschparker"
+  "R2374-126|2026-12-14T11:16:07.000+0100": {
+   "incident": "I20261214-0015",
+   "title": "Fahrtbehinderung\nVerkehrsunfall"
   },
-  "R588-102|2026-12-14T10:24:30.000+0100": {
-   "incident": "I20261214-0012",
-   "title": "Fahrtbehinderung\nFalschparker"
+  "R2374-127|2026-12-14T11:20:38.000+0100": {
+   "incident": "I20261214-0015",
+   "title": "Fahrtbehinderung\nVerkehrsunfall"
+  },
+  "R2375-126|2026-12-14T11:16:07.000+0100": {
+   "incident": "I20261214-0015",
+   "title": "Fahrtbehinderung\nVerkehrsunfall"
+  },
+  "R2375-127|2026-12-14T11:20:38.000+0100": {
+   "incident": "I20261214-0015",
+   "title": "Fahrtbehinderung\nVerkehrsunfall"
+  },
+  "R2566-125|2026-12-14T11:18:08.000+0100": {
+   "incident": "I20261214-0015",
+   "title": "Fahrtbehinderung\nVerkehrsunfall"
+  },
+  "R3005-126|2026-12-14T11:16:08.000+0100": {
+   "incident": "I20261214-0015",
+   "title": "Fahrtbehinderung\nVerkehrsunfall"
+  },
+  "R3068-126|2026-12-14T11:16:08.000+0100": {
+   "incident": "I20261214-0015",
+   "title": "Fahrtbehinderung\nVerkehrsunfall"
+  },
+  "R3068-127|2026-12-14T11:20:39.000+0100": {
+   "incident": "I20261214-0015",
+   "title": "Fahrtbehinderung\nVerkehrsunfall"
+  },
+  "R3191-126|2026-12-14T11:16:06.000+0100": {
+   "incident": "I20261214-0015",
+   "title": "Fahrtbehinderung\nVerkehrsunfall"
+  },
+  "R3191-127|2026-12-14T11:20:37.000+0100": {
+   "incident": "I20261214-0015",
+   "title": "Fahrtbehinderung\nVerkehrsunfall"
+  },
+  "R3192-126|2026-12-14T11:16:06.000+0100": {
+   "incident": "I20261214-0015",
+   "title": "Fahrtbehinderung\nVerkehrsunfall"
+  },
+  "R3192-127|2026-12-14T11:20:37.000+0100": {
+   "incident": "I20261214-0015",
+   "title": "Fahrtbehinderung\nVerkehrsunfall"
+  },
+  "R3193-126|2026-12-14T11:16:06.000+0100": {
+   "incident": "I20261214-0015",
+   "title": "Fahrtbehinderung\nVerkehrsunfall"
+  },
+  "R3193-127|2026-12-14T11:20:37.000+0100": {
+   "incident": "I20261214-0015",
+   "title": "Fahrtbehinderung\nVerkehrsunfall"
+  },
+  "R3196-126|2026-12-14T11:16:06.000+0100": {
+   "incident": "I20261214-0015",
+   "title": "Fahrtbehinderung\nVerkehrsunfall"
+  },
+  "R3196-127|2026-12-14T11:20:37.000+0100": {
+   "incident": "I20261214-0015",
+   "title": "Fahrtbehinderung\nVerkehrsunfall"
+  },
+  "R3197-126|2026-12-14T11:16:06.000+0100": {
+   "incident": "I20261214-0015",
+   "title": "Fahrtbehinderung\nVerkehrsunfall"
+  },
+  "R880-125|2026-12-14T11:18:36.000+0100": {
+   "incident": "I20261214-0015",
+   "title": "Fahrtbehinderung\nVerkehrsunfall"
   }
  }
 }
