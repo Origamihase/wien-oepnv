@@ -462,6 +462,22 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
+    "title": "31: Fahrzeugausfall wegen Verunreinigung",
+    "description": "Linie 31: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verunreinigung.",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "4effac24b0551fdb2b62e5bb4ebf514da27c06fb9efd30e511ae976b3c0b15de",
+    "pubDate": "2026-12-14T22:39:00+01:00",
+    "starts_at": "2026-12-14T22:39:00+01:00",
+    "ends_at": null,
+    "_identity": "wl|störung|L=31|D=2026-12-14|TK=31 fahrzeugausfall wegen verunreinigung",
+    "_wl_ids": [
+      "I20261214-0049"
+    ],
+    "_incident_start": "2026-12-14T22:39:00+01:00"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
     "title": "66A: Busse halten Salvatorianerplatz",
     "description": "Bauarbeiten\nBusse halten Salvatorianerplatz",
     "link": "https://www.wienerlinien.at/betriebsinfo",
@@ -498,12 +514,12 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
-    "title": "9: Fahrtbehinderung wegen Polizeieinsatz",
+    "title": "9: Polizeieinsatz",
     "description": "Linie 9: Unregelmäßige Intervalle in beiden Richtungen. Grund: Polizeieinsatz.",
     "link": "https://www.wienerlinien.at/betriebsinfo",
     "guid": "d0e4afae8a76682f9151e0252680d546a58090bd24478041f5804ac6fa3ff1de",
     "pubDate": "2026-12-14T21:53:00+01:00",
-    "starts_at": "2026-12-14T21:53:38+01:00",
+    "starts_at": "2026-12-14T21:53:00+01:00",
     "ends_at": null,
     "_identity": "wl|störung|L=9|D=2026-12-14|TK=polizeieinsatz",
     "_wl_ids": [
