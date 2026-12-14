@@ -13,7 +13,7 @@
     "name": "aufzugsservice",
     "refPoiCategoryGroupId": -1,
     "title": "Aufzugsservice",
-    "trafficInfoNameList": "ftazW_36, ftazW_393, ftazW_355, ftazW_1018062, ftazW_521, ftazW_1032341, ftazW_1017119, ftazW_599, ftazW_1018061, ftazW_22, ftazW_354, ftazW_1032342, ftazW_1016611, ftazW_1017120, ftazW_371, ftazW_628, ftazW_17, ftazW_739, ftazW_37, ftazW_1016925, ftazW_18, ftazW_23, ftazW_370, ftazW_629, ftazW_1032355, ftazW_740, ftazW_369, ftazW_603, ftazW_1017121, ftazW_1017125, ftazW_19, ftazW_1016923, ftazW_4, ftazW_368, ftazW_606, ftazW_1018092, ftazW_15, ftazW_1018049, ftazW_1017123, ftazW_735, ftazW_1016924"
+    "trafficInfoNameList": "ftazW_36, ftazW_393, ftazW_355, ftazW_1017627, ftazW_1018062, ftazW_521, ftazW_1032341, ftazW_1017119, ftazW_599, ftazW_1018061, ftazW_22, ftazW_354, ftazW_1032342, ftazW_1016611, ftazW_1017120, ftazW_371, ftazW_628, ftazW_17, ftazW_739, ftazW_37, ftazW_1016925, ftazW_18, ftazW_23, ftazW_370, ftazW_629, ftazW_1032355, ftazW_740, ftazW_369, ftazW_603, ftazW_1017121, ftazW_1017125, ftazW_19, ftazW_1016923, ftazW_4, ftazW_368, ftazW_606, ftazW_1018092, ftazW_15, ftazW_1018049, ftazW_1017123, ftazW_735, ftazW_1016924"
    }
   ],
   "poiCategoryGroups": [
@@ -2436,6 +2436,55 @@
      "start": "2026-12-16T20:45:00.000+0100"
     },
     "title": "Karlsplatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "attributes": {
+     "ausBis": "15.12.2026 00:45",
+     "ausVon": "14.12.2026 20:45",
+     "location": "1 Bahnsteig Richtung Prater Hauptallee, 18 Bahnsteig Richtung Schlachthausgasse, 62 und Badner Bahn Bahnsteig Richtung Oper, Karlsplatz - Ausgang Landgutgasse",
+     "rbls": [
+      1715,
+      849,
+      831,
+      831
+     ],
+     "reason": "",
+     "relatedLines": [
+      "18",
+      "62",
+      "1",
+      "LB"
+     ],
+     "station": "Kliebergasse",
+     "status": "geplante Wartung",
+     "towards": "WLB Baden, 18 Burggasse-Stadthalle, 62 Kärntner Ring, Oper/Karlsplatz U, 1 Prater Hauptallee"
+    },
+    "description": "1 Bahnsteig Richtung Prater Hauptallee, 18 Bahnsteig Richtung Schlachthausgasse, 62 und Badner Bahn Bahnsteig Richtung Oper, Karlsplatz - Ausgang Landgutgasse",
+    "elevatorId": "KL 03",
+    "name": "ftazW_1017627",
+    "parentName": "ftazW_1017627",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refPoiCategoryId": -1,
+    "relatedLines": [
+     "18",
+     "62",
+     "1",
+     "LB"
+    ],
+    "relatedStops": [
+     1715,
+     849,
+     831,
+     831
+    ],
+    "time": {
+     "end": "2026-12-15T00:45:00.000+0100",
+     "start": "2026-12-14T20:45:00.000+0100"
+    },
+    "title": "Kliebergasse"
    },
    {
     "alertCause": "undefined alert cause",
