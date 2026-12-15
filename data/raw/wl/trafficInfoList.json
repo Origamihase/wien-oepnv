@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261215-0046, I20261215-0050, I20261215-0052-F01, I20261215-0047-F01, I20261215-0047-F02, I20261215-0047-F03, I20261215-0047-F04, I20261215-0055-F01"
+    "trafficInfoNameList": "I20261215-0056-F01, I20261215-0052-F01, I20261215-0047-F01, I20261215-0047-F02, I20261215-0047-F03, I20261215-0047-F04"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R293-474, R3886-480, R15-171, R17-171, R18-171, R19-171, R81-171, R13-171, R14-171, R46-171, R47-171, R49-171, R50-171, R51-171, R45-171, R44-171, R45-136, R51-101, R50-101, R49-101, R45-101, R46-101, R47-101, R1590-457, R1570-457, R379-105, R377-105, R367-105, R374-105, R375-105, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R293-474, R3886-480, R46-171, R47-171, R49-171, R50-171, R44-171, R45-171, R51-171, R367-105, R377-105, R379-105, R374-105, R375-105, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -24,54 +24,6 @@
    }
   ],
   "trafficInfos": [
-   {
-    "alertCause": "defective vehicle",
-    "alertCauseId": 53,
-    "attributes": {
-     "relatedLineTypes": {
-      "U2": "ptMetro"
-     }
-    },
-    "description": "Linie U2: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
-    "descriptionHTML": "<p><strong>Linie U2:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Schadhaftes Fahrzeug.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p><strong>Linie U2:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Schadhaftes Fahrzeug.</p>",
-       "descriptionPlain": "Linie U2: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
-       "title": "U2: Verspätungen"
-      }
-     }
-    ],
-    "name": "I20261215-0046",
-    "owner": "WL",
-    "parentName": "I20261215-0046",
-    "priority": "1",
-    "reasonId": 20,
-    "reasonName": "Schadhaftes Fahrzeug",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "U2"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 302,
-      "lineName": "U2",
-      "vehicleType": "ptMetro"
-     }
-    ],
-    "relatedStops": [
-     4277
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-15T17:18:00.000+0100",
-     "lastUpdate": "2026-12-15T17:18:00.000+0100",
-     "resume": "2026-12-15T17:17:00.000+0100",
-     "start": "2026-12-15T17:17:00.000+0100"
-    },
-    "title": "U2: Verspätungen"
-   },
    {
     "alertCause": "demonstration",
     "alertCauseId": 122,
@@ -257,51 +209,6 @@
     "title": "2: Demonstration"
    },
    {
-    "alertCause": "demonstration",
-    "alertCauseId": 122,
-    "attributes": {
-     "relatedLineTypes": {
-      "3A": "ptBusCity"
-     }
-    },
-    "description": "Linie 3A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Demonstration.",
-    "descriptionHTML": "<p>Linie 3A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Demonstration.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 3A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Demonstration.</p>",
-       "descriptionPlain": "Linie 3A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Demonstration.",
-       "title": "3A: Demonstration"
-      }
-     }
-    ],
-    "name": "I20261215-0050",
-    "owner": "WL",
-    "parentName": "I20261215-0050",
-    "priority": "1",
-    "reasonId": 22,
-    "reasonName": "Demonstration",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "3A"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 403,
-      "lineName": "3A",
-      "vehicleType": "ptBusCity"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-15T18:04:00.000+0100",
-     "lastUpdate": "2026-12-15T18:04:00.000+0100",
-     "resume": "2026-12-15T18:04:00.000+0100",
-     "start": "2026-12-15T18:04:00.000+0100"
-    },
-    "title": "3A: Demonstration"
-   },
-   {
     "alertCause": "defective vehicle",
     "alertCauseId": 53,
     "attributes": {
@@ -348,234 +255,50 @@
     "title": "U3: Schadhaftes Fahrzeug"
    },
    {
-    "alertCause": "vehicle on the line",
-    "alertCauseId": 71,
+    "alertCause": "emergency medical services",
+    "alertCauseId": 14,
     "attributes": {
      "relatedLineTypes": {
-      "5": "ptTram"
+      "U2": "ptMetro"
      }
     },
-    "description": "Linie 5: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 5: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "description": "Linie U2: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie U2: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p>Linie 5: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 5: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "5: Falschparker"
+       "descriptionHtml": "<p>Linie U2: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie U2: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "U2: Rettungseinsatz"
       }
      }
     ],
-    "location": "Kaiserstraße 32",
-    "name": "I20261215-0055-F01",
+    "location": "Schottentor",
+    "name": "I20261215-0056-F01",
     "owner": "WL",
-    "parentName": "I20261215-0055",
+    "parentName": "I20261215-0056",
     "priority": "1",
-    "reasonId": 25,
-    "reasonName": "Falschparker",
+    "reasonId": 9,
+    "reasonName": "Rettungseinsatz",
     "refTrafficInfoCategoryId": 2,
     "relatedLines": [
-     "5"
+     "U2"
     ],
     "relatedLinesDetails": [
      {
-      "lineId": 105,
-      "lineName": "5",
-      "vehicleType": "ptTram"
+      "lineId": 302,
+      "lineName": "U2",
+      "vehicleType": "ptMetro"
      }
     ],
     "status": "active",
     "time": {
-     "created": "2026-12-15T19:38:00.000+0100",
-     "lastUpdate": "2026-12-15T19:38:00.000+0100",
-     "resume": "2026-12-15T19:38:00.000+0100",
-     "start": "2026-12-15T19:29:00.000+0100"
+     "created": "2026-12-15T20:26:00.000+0100",
+     "lastUpdate": "2026-12-15T20:26:00.000+0100",
+     "resume": "2026-12-15T20:26:00.000+0100",
+     "start": "2026-12-15T20:22:00.000+0100"
     },
-    "title": "5: Falschparker"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nwegen Demonstration",
-    "name": "R13-171",
-    "owner": "WL",
-    "parentName": "R13-171",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "71"
-    ],
-    "relatedStops": [
-     13
-    ],
-    "time": {
-     "end": "2026-12-15T20:15:00.000+0100",
-     "start": "2026-12-15T17:36:22.000+0100"
-    },
-    "title": "Fahrtbehinderung\nwegen Demonstration"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nwegen Demonstration",
-    "name": "R14-171",
-    "owner": "WL",
-    "parentName": "R14-171",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "71"
-    ],
-    "relatedStops": [
-     14
-    ],
-    "time": {
-     "end": "2026-12-15T20:15:00.000+0100",
-     "start": "2026-12-15T17:36:22.000+0100"
-    },
-    "title": "Fahrtbehinderung\nwegen Demonstration"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nwegen Demonstration",
-    "name": "R15-171",
-    "owner": "WL",
-    "parentName": "R15-171",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "71"
-    ],
-    "relatedStops": [
-     15
-    ],
-    "time": {
-     "end": "2026-12-15T20:15:00.000+0100",
-     "start": "2026-12-15T17:36:22.000+0100"
-    },
-    "title": "Fahrtbehinderung\nwegen Demonstration"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Demonstration\nBetrieb ab Haus des Meeres",
-    "name": "R1570-457",
-    "owner": "WL",
-    "parentName": "R1570-457",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "57A"
-    ],
-    "relatedStops": [
-     1570
-    ],
-    "time": {
-     "end": "2026-12-15T20:30:00.000+0100",
-     "start": "2026-12-15T17:55:57.000+0100"
-    },
-    "title": "Demonstration\nBetrieb ab Haus des Meeres"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nwegen Demonstration",
-    "name": "R1590-457",
-    "owner": "WL",
-    "parentName": "R1590-457",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "57A"
-    ],
-    "relatedStops": [
-     1590
-    ],
-    "time": {
-     "end": "2026-12-15T20:15:00.000+0100",
-     "start": "2026-12-15T17:55:27.000+0100"
-    },
-    "title": "Fahrtbehinderung\nwegen Demonstration"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nwegen Demonstration",
-    "name": "R17-171",
-    "owner": "WL",
-    "parentName": "R17-171",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "71"
-    ],
-    "relatedStops": [
-     17
-    ],
-    "time": {
-     "end": "2026-12-15T20:15:00.000+0100",
-     "start": "2026-12-15T17:36:22.000+0100"
-    },
-    "title": "Fahrtbehinderung\nwegen Demonstration"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nwegen Demonstration",
-    "name": "R18-171",
-    "owner": "WL",
-    "parentName": "R18-171",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "71"
-    ],
-    "relatedStops": [
-     18
-    ],
-    "time": {
-     "end": "2026-12-15T20:15:00.000+0100",
-     "start": "2026-12-15T17:36:22.000+0100"
-    },
-    "title": "Fahrtbehinderung\nwegen Demonstration"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nwegen Demonstration",
-    "name": "R19-171",
-    "owner": "WL",
-    "parentName": "R19-171",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "71"
-    ],
-    "relatedStops": [
-     19
-    ],
-    "time": {
-     "end": "2026-12-15T20:15:00.000+0100",
-     "start": "2026-12-15T17:36:22.000+0100"
-    },
-    "title": "Fahrtbehinderung\nwegen Demonstration"
+    "title": "U2: Rettungseinsatz"
    },
    {
     "alertCause": "undefined alert cause",
@@ -764,52 +487,6 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Demonstration\nBetrieb ab Resselgasse bzw. Karlsplatz >",
-    "name": "R45-101",
-    "owner": "WL",
-    "parentName": "R45-101",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "1"
-    ],
-    "relatedStops": [
-     45
-    ],
-    "time": {
-     "end": "2026-12-15T20:15:00.000+0100",
-     "start": "2026-12-15T17:42:23.000+0100"
-    },
-    "title": "Demonstration\nBetrieb ab Resselgasse bzw. Karlsplatz >"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Demonstration\nUmleitung! Züge halten gegenüber (Richtung Schottenring >)",
-    "name": "R45-136",
-    "owner": "WL",
-    "parentName": "R45-136",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "D"
-    ],
-    "relatedStops": [
-     45
-    ],
-    "time": {
-     "end": "2026-12-15T20:15:00.000+0100",
-     "start": "2026-12-15T17:38:53.000+0100"
-    },
-    "title": "Demonstration\nUmleitung! Züge halten gegenüber (Richtung Schottenring >)"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
     "description": "Demonstration\nBetrieb ab Schwarzenbergplatz",
     "name": "R45-171",
     "owner": "WL",
@@ -829,29 +506,6 @@
      "start": "2026-12-15T17:36:52.000+0100"
     },
     "title": "Demonstration\nBetrieb ab Schwarzenbergplatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Demonstration\nBetrieb ab Resselgasse bzw. Karlsplatz >",
-    "name": "R46-101",
-    "owner": "WL",
-    "parentName": "R46-101",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "1"
-    ],
-    "relatedStops": [
-     46
-    ],
-    "time": {
-     "end": "2026-12-15T20:15:00.000+0100",
-     "start": "2026-12-15T17:42:23.000+0100"
-    },
-    "title": "Demonstration\nBetrieb ab Resselgasse bzw. Karlsplatz >"
    },
    {
     "alertCause": "undefined alert cause",
@@ -879,29 +533,6 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Demonstration\nBetrieb ab Resselgasse bzw. Karlsplatz >",
-    "name": "R47-101",
-    "owner": "WL",
-    "parentName": "R47-101",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "1"
-    ],
-    "relatedStops": [
-     47
-    ],
-    "time": {
-     "end": "2026-12-15T20:15:00.000+0100",
-     "start": "2026-12-15T17:42:23.000+0100"
-    },
-    "title": "Demonstration\nBetrieb ab Resselgasse bzw. Karlsplatz >"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
     "description": "Demonstration\nBetrieb ab Schwarzenbergplatz",
     "name": "R47-171",
     "owner": "WL",
@@ -921,29 +552,6 @@
      "start": "2026-12-15T17:36:52.000+0100"
     },
     "title": "Demonstration\nBetrieb ab Schwarzenbergplatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Demonstration\nBetrieb ab Resselgasse bzw. Karlsplatz >",
-    "name": "R49-101",
-    "owner": "WL",
-    "parentName": "R49-101",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "1"
-    ],
-    "relatedStops": [
-     49
-    ],
-    "time": {
-     "end": "2026-12-15T20:15:00.000+0100",
-     "start": "2026-12-15T17:42:23.000+0100"
-    },
-    "title": "Demonstration\nBetrieb ab Resselgasse bzw. Karlsplatz >"
    },
    {
     "alertCause": "undefined alert cause",
@@ -971,29 +579,6 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Demonstration\nBetrieb ab Resselgasse bzw. Karlsplatz >",
-    "name": "R50-101",
-    "owner": "WL",
-    "parentName": "R50-101",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "1"
-    ],
-    "relatedStops": [
-     50
-    ],
-    "time": {
-     "end": "2026-12-15T20:15:00.000+0100",
-     "start": "2026-12-15T17:42:23.000+0100"
-    },
-    "title": "Demonstration\nBetrieb ab Resselgasse bzw. Karlsplatz >"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
     "description": "Demonstration\nBetrieb ab Schwarzenbergplatz",
     "name": "R50-171",
     "owner": "WL",
@@ -1017,29 +602,6 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Demonstration\nBetrieb ab Resselgasse bzw. Karlsplatz >",
-    "name": "R51-101",
-    "owner": "WL",
-    "parentName": "R51-101",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "1"
-    ],
-    "relatedStops": [
-     51
-    ],
-    "time": {
-     "end": "2026-12-15T20:15:00.000+0100",
-     "start": "2026-12-15T17:42:23.000+0100"
-    },
-    "title": "Demonstration\nBetrieb ab Resselgasse bzw. Karlsplatz >"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
     "description": "Demonstration\nBetrieb ab Schwarzenbergplatz",
     "name": "R51-171",
     "owner": "WL",
@@ -1059,29 +621,6 @@
      "start": "2026-12-15T17:36:52.000+0100"
     },
     "title": "Demonstration\nBetrieb ab Schwarzenbergplatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nwegen Demonstration",
-    "name": "R81-171",
-    "owner": "WL",
-    "parentName": "R81-171",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "71"
-    ],
-    "relatedStops": [
-     81
-    ],
-    "time": {
-     "end": "2026-12-15T20:15:00.000+0100",
-     "start": "2026-12-15T17:36:22.000+0100"
-    },
-    "title": "Fahrtbehinderung\nwegen Demonstration"
    },
    {
     "alertCause": "undefined alert cause",
