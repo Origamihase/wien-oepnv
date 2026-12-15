@@ -6,7 +6,7 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261215-0005, I20261215-0006, I20261215-0007, I20261215-0008, I20261215-0009-F01, I20261215-0010"
+    "trafficInfoNameList": "I20261215-0005, I20261215-0006, I20261215-0007, I20261215-0008, I20261215-0009-F01, I20261215-0010, I20261215-0011"
    },
    {
     "id": 3,
@@ -303,6 +303,51 @@
      "start": "2026-12-15T07:46:00.000+0100"
     },
     "title": "49, 52: Verspätungen"
+   },
+   {
+    "alertCause": "defective vehicle",
+    "alertCauseId": 53,
+    "attributes": {
+     "relatedLineTypes": {
+      "3A": "ptBusCity"
+     }
+    },
+    "description": "Linie 3A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
+    "descriptionHTML": "<p>Linie 3A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Schadhaftes Fahrzeug.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 3A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Schadhaftes Fahrzeug.</p>",
+       "descriptionPlain": "Linie 3A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
+       "title": "3A: Verspätungen"
+      }
+     }
+    ],
+    "name": "I20261215-0011",
+    "owner": "WL",
+    "parentName": "I20261215-0011",
+    "priority": "1",
+    "reasonId": 20,
+    "reasonName": "Schadhaftes Fahrzeug",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "3A"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 403,
+      "lineName": "3A",
+      "vehicleType": "ptBusCity"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-15T08:03:00.000+0100",
+     "lastUpdate": "2026-12-15T08:03:00.000+0100",
+     "resume": "2026-12-15T08:03:00.000+0100",
+     "start": "2026-12-15T08:03:00.000+0100"
+    },
+    "title": "3A: Verspätungen"
    },
    {
     "alertCause": "undefined alert cause",
