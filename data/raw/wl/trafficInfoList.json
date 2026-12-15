@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261215-0036, I20261215-0035"
+    "trafficInfoNameList": "I20261215-0037, I20261215-0038, I20261215-0036-F01, I20261215-0036, I20261215-0035"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R293-474, R3886-480, R2016-171, R2020-171, R2021-171, R2023-171, R2024-171, R2009-171, R4732-171, R2026-171, R2027-171, R2025-171, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R293-474, R3886-480, R2023-171, R2009-171, R2016-171, R2020-171, R2021-171, R2024-171, R4732-171, R2027-171, R2025-171, R2026-171, R2045-171, R2046-171, R2044-171, R2641-171, R2047-171, R2013-171, R2012-171, R2014-171, R2015-171, R2640-171, R2043-171, R105-171, R51-102, R50-102, R52-102, R54-102, R55-102, R53-102, R134-102, R49-102, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -77,13 +77,13 @@
       "71": "ptTram"
      }
     },
-    "description": "Linie 71: Fahrtbehinderung in Richtung Kaiserebersdorf, Zinnergasse. Voraussichtliche Dauer: 15:50 Uhr. Grund: Verkehrsunfall im Bereich Rennweg 90.",
-    "descriptionHTML": "<p><strong>Linie 71:</strong><br>Fahrtbehinderung in Richtung Kaiserebersdorf, Zinnergasse.<br></p><p>Voraussichtliche Dauer: 15:50 Uhr.</p><p>Grund: Verkehrsunfall im Bereich Rennweg 90.</p>",
+    "description": "Linie 71: Umleitung in Richtung Kaiserebersdorf zwischen Schwarzenbergplatz und St. Marx S über Quartier Belvedere S. Voraussichtliche Dauer: 16:15 Uhr. Grund: Verkehrsunfall im Bereich Rennweg 90.",
+    "descriptionHTML": "<p><strong>Linie 71:</strong><br>Umleitung in Richtung Kaiserebersdorf<br>zwischen Schwarzenbergplatz und St. Marx S<br>über Quartier Belvedere S.</p><p>Voraussichtliche Dauer: 16:15 Uhr.</p><p>Grund: Verkehrsunfall im Bereich Rennweg 90.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p><strong>Linie 71:</strong><br>Fahrtbehinderung in Richtung Kaiserebersdorf, Zinnergasse.<br></p><p>Voraussichtliche Dauer: 15:50 Uhr.</p><p>Grund: Verkehrsunfall im Bereich Rennweg 90.</p>",
-       "descriptionPlain": "Linie 71: Fahrtbehinderung in Richtung Kaiserebersdorf, Zinnergasse. Voraussichtliche Dauer: 15:50 Uhr. Grund: Verkehrsunfall im Bereich Rennweg 90.",
+       "descriptionHtml": "<p><strong>Linie 71:</strong><br>Umleitung in Richtung Kaiserebersdorf<br>zwischen Schwarzenbergplatz und St. Marx S<br>über Quartier Belvedere S.</p><p>Voraussichtliche Dauer: 16:15 Uhr.</p><p>Grund: Verkehrsunfall im Bereich Rennweg 90.</p>",
+       "descriptionPlain": "Linie 71: Umleitung in Richtung Kaiserebersdorf zwischen Schwarzenbergplatz und St. Marx S über Quartier Belvedere S. Voraussichtliche Dauer: 16:15 Uhr. Grund: Verkehrsunfall im Bereich Rennweg 90.",
        "title": "71: Verkehrsunfall"
       }
      }
@@ -106,13 +106,197 @@
       "vehicleType": "ptTram"
      }
     ],
-    "status": "active",
+    "status": "resolved",
     "time": {
      "created": "2026-12-15T15:21:00.000+0100",
-     "lastUpdate": "2026-12-15T15:21:00.000+0100",
+     "end": "2026-12-15T15:59:00.000+0100",
+     "lastUpdate": "2026-12-15T15:59:00.000+0100",
+     "resume": "2026-12-15T15:59:00.000+0100",
      "start": "2026-12-15T15:20:00.000+0100"
     },
     "title": "71: Verkehrsunfall"
+   },
+   {
+    "alertCause": "accident",
+    "alertCauseId": 77,
+    "attributes": {
+     "relatedLineTypes": {
+      "71": "ptTram"
+     }
+    },
+    "description": "Linie 71: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 71: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 71: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 71: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "71: Verkehrsunfall"
+      }
+     }
+    ],
+    "location": "Rennweg 90",
+    "name": "I20261215-0036-F01",
+    "owner": "WL",
+    "parentName": "I20261215-0036",
+    "priority": "1",
+    "reasonId": 12,
+    "reasonName": "Verkehrsunfall",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "71"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 171,
+      "lineName": "71",
+      "vehicleType": "ptTram"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-15T15:59:00.000+0100",
+     "lastUpdate": "2026-12-15T15:59:00.000+0100",
+     "resume": "2026-12-15T15:59:00.000+0100",
+     "start": "2026-12-15T15:20:00.000+0100"
+    },
+    "title": "71: Verkehrsunfall"
+   },
+   {
+    "alertCause": "accident",
+    "alertCauseId": 77,
+    "attributes": {
+     "relatedLineTypes": {
+      "2": "ptTram"
+     }
+    },
+    "description": "Linie 2: Umleitung in Richtung Friedrich-Engels-Platz zwischen Parlament, U Volkstheater und Schwedenplatz U über Schottenring. Haltestellen: Schwedenplatz: Einstieg am gegenüberliegenden Gleis. Parlament, U Volkstheater: Einstieg am Innenring (Haltestelle Richtung Dornbach) Gredlerstraße: Kein Halt möglich. Voraussichtliche Dauer: 16:25 Uhr. Grund: Fremder Verkehrsunfall im Bereich Stubenring # Johannesgasse.",
+    "descriptionHTML": "<p><strong>Linie 2: </strong><br>Umleitung in Richtung Friedrich-Engels-Platz <br>zwischen Parlament, U Volkstheater und Schwedenplatz U <br>über Schottenring.<br>Haltestellen:<br>Schwedenplatz: Einstieg am gegenüberliegenden Gleis.<br>Parlament, U Volkstheater: Einstieg am Innenring (Haltestelle Richtung Dornbach)<br>Gredlerstraße: Kein Halt möglich.</p><p>Voraussichtliche Dauer: 16:25 Uhr.</p><p>Grund: Fremder Verkehrsunfall im Bereich Stubenring # Johannesgasse.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p><strong>Linie 2: </strong><br>Umleitung in Richtung Friedrich-Engels-Platz <br>zwischen Parlament, U Volkstheater und Schwedenplatz U <br>über Schottenring.<br>Haltestellen:<br>Schwedenplatz: Einstieg am gegenüberliegenden Gleis.<br>Parlament, U Volkstheater: Einstieg am Innenring (Haltestelle Richtung Dornbach)<br>Gredlerstraße: Kein Halt möglich.</p><p>Voraussichtliche Dauer: 16:25 Uhr.</p><p>Grund: Fremder Verkehrsunfall im Bereich Stubenring # Johannesgasse.</p>",
+       "descriptionPlain": "Linie 2: Umleitung in Richtung Friedrich-Engels-Platz zwischen Parlament, U Volkstheater und Schwedenplatz U über Schottenring. Haltestellen: Schwedenplatz: Einstieg am gegenüberliegenden Gleis. Parlament, U Volkstheater: Einstieg am Innenring (Haltestelle Richtung Dornbach) Gredlerstraße: Kein Halt möglich. Voraussichtliche Dauer: 16:25 Uhr. Grund: Fremder Verkehrsunfall im Bereich Stubenring # Johannesgasse.",
+       "title": "2: Fremder Verkehrsunfall"
+      }
+     }
+    ],
+    "location": "Stubenring / Johannesgasse",
+    "name": "I20261215-0037",
+    "owner": "WL",
+    "parentName": "I20261215-0037",
+    "priority": "1",
+    "reasonId": 13,
+    "reasonName": "Fremder Verkehrsunfall",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "2"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 102,
+      "lineName": "2",
+      "vehicleType": "ptTram"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-15T15:51:00.000+0100",
+     "lastUpdate": "2026-12-15T15:51:00.000+0100",
+     "start": "2026-12-15T15:50:00.000+0100"
+    },
+    "title": "2: Fremder Verkehrsunfall"
+   },
+   {
+    "alertCause": "accident",
+    "alertCauseId": 77,
+    "attributes": {
+     "relatedLineTypes": {
+      "30A": "ptBusCity"
+     }
+    },
+    "description": "Linie 30A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsunfall.",
+    "descriptionHTML": "<p>Linie 30A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Verkehrsunfall.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 30A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Verkehrsunfall.</p>",
+       "descriptionPlain": "Linie 30A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsunfall.",
+       "title": "30A: Verkehrsunfall"
+      }
+     }
+    ],
+    "name": "I20261215-0038",
+    "owner": "WL",
+    "parentName": "I20261215-0038",
+    "priority": "1",
+    "reasonId": 12,
+    "reasonName": "Verkehrsunfall",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "30A"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 430,
+      "lineName": "30A",
+      "vehicleType": "ptBusCity"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-15T15:57:00.000+0100",
+     "lastUpdate": "2026-12-15T15:57:00.000+0100",
+     "resume": "2026-12-15T15:57:00.000+0100",
+     "start": "2026-12-15T15:57:00.000+0100"
+    },
+    "title": "30A: Verkehrsunfall"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Verkehrsunfall\nUmleituung über Linien D und 18",
+    "name": "R105-171",
+    "owner": "WL",
+    "parentName": "R105-171",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "71"
+    ],
+    "relatedStops": [
+     105
+    ],
+    "time": {
+     "end": "2026-12-15T16:43:00.000+0100",
+     "start": "2026-12-15T15:44:11.000+0100"
+    },
+    "title": "Verkehrsunfall\nUmleituung über Linien D und 18"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fremdunfall\nZüge halten am Steig C",
+    "name": "R134-102",
+    "owner": "WL",
+    "parentName": "R134-102",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "2"
+    ],
+    "relatedStops": [
+     134
+    ],
+    "time": {
+     "end": "2026-12-15T16:51:00.000+0100",
+     "start": "2026-12-15T15:52:12.000+0100"
+    },
+    "title": "Fremdunfall\nZüge halten am Steig C"
    },
    {
     "alertCause": "undefined alert cause",
@@ -136,6 +320,98 @@
      "start": "2026-12-15T15:22:49.000+0100"
     },
     "title": "Fahrtbehinderung\nVerkehrsunfall"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Verkehrsunfall\nBetrieb ab St. Marx",
+    "name": "R2012-171",
+    "owner": "WL",
+    "parentName": "R2012-171",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "71"
+    ],
+    "relatedStops": [
+     2012
+    ],
+    "time": {
+     "end": "2026-12-15T16:41:00.000+0100",
+     "start": "2026-12-15T15:41:21.000+0100"
+    },
+    "title": "Verkehrsunfall\nBetrieb ab St. Marx"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Verkehrsunfall\nBetrieb ab St. Marx",
+    "name": "R2013-171",
+    "owner": "WL",
+    "parentName": "R2013-171",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "71"
+    ],
+    "relatedStops": [
+     2013
+    ],
+    "time": {
+     "end": "2026-12-15T16:41:00.000+0100",
+     "start": "2026-12-15T15:41:21.000+0100"
+    },
+    "title": "Verkehrsunfall\nBetrieb ab St. Marx"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Verkehrsunfall\nBetrieb ab St. Marx",
+    "name": "R2014-171",
+    "owner": "WL",
+    "parentName": "R2014-171",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "71"
+    ],
+    "relatedStops": [
+     2014
+    ],
+    "time": {
+     "end": "2026-12-15T16:41:00.000+0100",
+     "start": "2026-12-15T15:41:21.000+0100"
+    },
+    "title": "Verkehrsunfall\nBetrieb ab St. Marx"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Verkehrsunfall\nBetrieb ab St. Marx",
+    "name": "R2015-171",
+    "owner": "WL",
+    "parentName": "R2015-171",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "71"
+    ],
+    "relatedStops": [
+     2015
+    ],
+    "time": {
+     "end": "2026-12-15T16:41:00.000+0100",
+     "start": "2026-12-15T15:41:21.000+0100"
+    },
+    "title": "Verkehrsunfall\nBetrieb ab St. Marx"
    },
    {
     "alertCause": "undefined alert cause",
@@ -324,6 +600,167 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
+    "description": "Verkehrsunfall\nUmleitung über Linien 18 und D",
+    "name": "R2043-171",
+    "owner": "WL",
+    "parentName": "R2043-171",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "71"
+    ],
+    "relatedStops": [
+     2043
+    ],
+    "time": {
+     "end": "2026-12-15T16:42:00.000+0100",
+     "start": "2026-12-15T15:43:15.000+0100"
+    },
+    "title": "Verkehrsunfall\nUmleitung über Linien 18 und D"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Verkehrsunfall\nBetrieb ab Schwarzenbergplatz",
+    "name": "R2044-171",
+    "owner": "WL",
+    "parentName": "R2044-171",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "71"
+    ],
+    "relatedStops": [
+     2044
+    ],
+    "time": {
+     "end": "2026-12-15T16:40:00.000+0100",
+     "start": "2026-12-15T15:30:44.000+0100"
+    },
+    "title": "Verkehrsunfall\nBetrieb ab Schwarzenbergplatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Verkehrsunfall\nBetrieb ab Schwarzenbergplatz",
+    "name": "R2045-171",
+    "owner": "WL",
+    "parentName": "R2045-171",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "71"
+    ],
+    "relatedStops": [
+     2045
+    ],
+    "time": {
+     "end": "2026-12-15T16:40:00.000+0100",
+     "start": "2026-12-15T15:30:44.000+0100"
+    },
+    "title": "Verkehrsunfall\nBetrieb ab Schwarzenbergplatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Verkehrsunfall\nBetrieb ab Schwarzenbergplatz",
+    "name": "R2046-171",
+    "owner": "WL",
+    "parentName": "R2046-171",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "71"
+    ],
+    "relatedStops": [
+     2046
+    ],
+    "time": {
+     "end": "2026-12-15T16:40:00.000+0100",
+     "start": "2026-12-15T15:30:44.000+0100"
+    },
+    "title": "Verkehrsunfall\nBetrieb ab Schwarzenbergplatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Verkehrsunfall\nBetrieb ab Schwarzenbergplatz",
+    "name": "R2047-171",
+    "owner": "WL",
+    "parentName": "R2047-171",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "71"
+    ],
+    "relatedStops": [
+     2047
+    ],
+    "time": {
+     "end": "2026-12-15T16:40:00.000+0100",
+     "start": "2026-12-15T15:41:14.000+0100"
+    },
+    "title": "Verkehrsunfall\nBetrieb ab Schwarzenbergplatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Verkehrsunfall\nBetrieb ab St. Marx",
+    "name": "R2640-171",
+    "owner": "WL",
+    "parentName": "R2640-171",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "71"
+    ],
+    "relatedStops": [
+     2640
+    ],
+    "time": {
+     "end": "2026-12-15T16:41:00.000+0100",
+     "start": "2026-12-15T15:41:44.000+0100"
+    },
+    "title": "Verkehrsunfall\nBetrieb ab St. Marx"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Verkehrsunfall\nBetrieb ab Schwarzenbergplatz",
+    "name": "R2641-171",
+    "owner": "WL",
+    "parentName": "R2641-171",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "71"
+    ],
+    "relatedStops": [
+     2641
+    ],
+    "time": {
+     "end": "2026-12-15T16:40:00.000+0100",
+     "start": "2026-12-15T15:41:14.000+0100"
+    },
+    "title": "Verkehrsunfall\nBetrieb ab Schwarzenbergplatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
     "description": "Bauarbeiten\nEinstieg Leberstraße vor S-Bahn-Gebäude",
     "name": "R293-474",
     "owner": "WL",
@@ -389,6 +826,167 @@
      "start": "2026-12-15T15:30:13.000+0100"
     },
     "title": "Fahrtbehinderung\nVerkehrsunfall"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fremdunfall\nUmleitung über Schottenring; Züge halten gegenüber",
+    "name": "R49-102",
+    "owner": "WL",
+    "parentName": "R49-102",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "2"
+    ],
+    "relatedStops": [
+     49
+    ],
+    "time": {
+     "end": "2026-12-15T16:52:00.000+0100",
+     "start": "2026-12-15T15:53:12.000+0100"
+    },
+    "title": "Fremdunfall\nUmleitung über Schottenring; Züge halten gegenüber"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fremdunfall\nBetrieb ab Schwedenplatz",
+    "name": "R50-102",
+    "owner": "WL",
+    "parentName": "R50-102",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "2"
+    ],
+    "relatedStops": [
+     50
+    ],
+    "time": {
+     "end": "2026-12-15T16:50:00.000+0100",
+     "start": "2026-12-15T15:51:12.000+0100"
+    },
+    "title": "Fremdunfall\nBetrieb ab Schwedenplatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fremdunfall\nBetrieb ab Schwedenplatz",
+    "name": "R51-102",
+    "owner": "WL",
+    "parentName": "R51-102",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "2"
+    ],
+    "relatedStops": [
+     51
+    ],
+    "time": {
+     "end": "2026-12-15T16:50:00.000+0100",
+     "start": "2026-12-15T15:51:12.000+0100"
+    },
+    "title": "Fremdunfall\nBetrieb ab Schwedenplatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fremdunfall\nBetrieb ab Schwedenplatz",
+    "name": "R52-102",
+    "owner": "WL",
+    "parentName": "R52-102",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "2"
+    ],
+    "relatedStops": [
+     52
+    ],
+    "time": {
+     "end": "2026-12-15T16:50:00.000+0100",
+     "start": "2026-12-15T15:51:12.000+0100"
+    },
+    "title": "Fremdunfall\nBetrieb ab Schwedenplatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fremdunfall\nBetrieb ab Schwedenplatz",
+    "name": "R53-102",
+    "owner": "WL",
+    "parentName": "R53-102",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "2"
+    ],
+    "relatedStops": [
+     53
+    ],
+    "time": {
+     "end": "2026-12-15T16:50:00.000+0100",
+     "start": "2026-12-15T15:51:12.000+0100"
+    },
+    "title": "Fremdunfall\nBetrieb ab Schwedenplatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fremdunfall\nBetrieb ab Schwedenplatz",
+    "name": "R54-102",
+    "owner": "WL",
+    "parentName": "R54-102",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "2"
+    ],
+    "relatedStops": [
+     54
+    ],
+    "time": {
+     "end": "2026-12-15T16:50:00.000+0100",
+     "start": "2026-12-15T15:51:12.000+0100"
+    },
+    "title": "Fremdunfall\nBetrieb ab Schwedenplatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fremdunfall\nBetrieb ab Schwedenplatz",
+    "name": "R55-102",
+    "owner": "WL",
+    "parentName": "R55-102",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "2"
+    ],
+    "relatedStops": [
+     55
+    ],
+    "time": {
+     "end": "2026-12-15T16:50:00.000+0100",
+     "start": "2026-12-15T15:51:12.000+0100"
+    },
+    "title": "Fremdunfall\nBetrieb ab Schwedenplatz"
    },
    {
     "alertCause": "undefined alert cause",
