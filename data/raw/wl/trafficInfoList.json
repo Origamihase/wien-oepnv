@@ -6,7 +6,7 @@
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R293-474, R3886-480, R407-506, R402-506, R2013-571, R2046-571, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R293-474, R3886-480, R407-506, R402-506, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -17,52 +17,6 @@
    }
   ],
   "trafficInfos": [
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Gleisschaden\nBusse halten auf der Hauptfahrbahn",
-    "name": "R2013-571",
-    "owner": "WL",
-    "parentName": "R2013-571",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "N71"
-    ],
-    "relatedStops": [
-     2013
-    ],
-    "time": {
-     "end": "2026-12-15T04:30:00.000+0100",
-     "start": "2026-12-15T01:11:29.000+0100"
-    },
-    "title": "Gleisschaden\nBusse halten auf der Hauptfahrbahn"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Gleisschaden\nBusse halten auf der Hauptfahrbahn",
-    "name": "R2046-571",
-    "owner": "WL",
-    "parentName": "R2046-571",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "N71"
-    ],
-    "relatedStops": [
-     2046
-    ],
-    "time": {
-     "end": "2026-12-15T04:30:00.000+0100",
-     "start": "2026-12-15T01:11:59.000+0100"
-    },
-    "title": "Gleisschaden\nBusse halten auf der Hauptfahrbahn"
-   },
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,

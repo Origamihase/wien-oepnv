@@ -13,7 +13,7 @@
     "name": "aufzugsservice",
     "refPoiCategoryGroupId": -1,
     "title": "Aufzugsservice",
-    "trafficInfoNameList": "ftazW_371, ftazW_628, ftazW_17, ftazW_37, ftazW_1016925, ftazW_18, ftazW_23, ftazW_370, ftazW_629, ftazW_1032355, ftazW_740, ftazW_369, ftazW_603, ftazW_1017121, ftazW_1017125, ftazW_19, ftazW_1016923, ftazW_4, ftazW_368, ftazW_606, ftazW_1018092, ftazW_15, ftazW_1017123, ftazW_735, ftazW_1016924, ftazW_5, ftazW_1017122, ftazW_1018058, ftazW_209, ftazW_572, ftazW_1354337"
+    "trafficInfoNameList": "ftazW_371, ftazW_628, ftazW_17, ftazW_37, ftazW_1016925, ftazW_18, ftazW_23, ftazW_370, ftazW_629, ftazW_1032355, ftazW_740, ftazW_369, ftazW_603, ftazW_1017121, ftazW_1017125, ftazW_19, ftazW_1016923, ftazW_4, ftazW_368, ftazW_606, ftazW_1018092, ftazW_15, ftazW_1018049, ftazW_1017123, ftazW_735, ftazW_1016924, ftazW_5, ftazW_1017122, ftazW_1018058, ftazW_209, ftazW_572, ftazW_1354337"
    }
   ],
   "poiCategoryGroups": [
@@ -2441,6 +2441,38 @@
      "start": "2026-12-16T20:45:00.000+0100"
     },
     "title": "Karlsplatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "attributes": {
+     "ausBis": "17.12.2026 05:15",
+     "ausVon": "17.12.2026 01:15",
+     "location": "Zwischengeschoß - Ausgang Nottendorfergasse",
+     "rbls": [],
+     "reason": "",
+     "relatedLines": [
+      "U3"
+     ],
+     "station": "Erdberg",
+     "status": "geplante Wartung",
+     "towards": ""
+    },
+    "description": "Zwischengeschoß - Ausgang Nottendorfergasse",
+    "elevatorId": "ED 04",
+    "name": "ftazW_1018049",
+    "parentName": "ftazW_1018049",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refPoiCategoryId": -1,
+    "relatedLines": [
+     "U3"
+    ],
+    "time": {
+     "end": "2026-12-17T05:15:00.000+0100",
+     "start": "2026-12-17T01:15:00.000+0100"
+    },
+    "title": "Erdberg"
    },
    {
     "alertCause": "undefined alert cause",
