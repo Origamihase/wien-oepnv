@@ -8,8 +8,34 @@
     <atom:link rel="self" type="application/rss+xml" href="https://origamihase.github.io/wien-oepnv/feed.en.xml" />
     <language>en</language>
     <copyright>Unofficial project, not affiliated with Wiener Linien, ÖBB, the City of Vienna or VOR/VAO; the linked original notices are authoritative. Code: MIT licence. Notice texts remain with their sources and are shortened, edited and machine-translated for this feed: Wiener Linien and City of Vienna – data.wien.gv.at (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/), ÖBB (© ÖBB, not openly licensed). GeoRSS coordinates: Datenquelle: ÖBB-Infrastruktur AG (https://infrastruktur.oebb.at/de/; GeoNetz, CC BY 3.0 AT, https://creativecommons.org/licenses/by/3.0/at/deed.de), Wiener Linien (OGD stops) and City of Vienna – data.wien.gv.at (CC BY 4.0). S-Bahn trunk-line data: based on the VAO “Start” access of Verkehrsauskunft Österreich VAO GmbH. Details: https://github.com/Origamihase/wien-oepnv/blob/main/NOTICE.md</copyright>
-    <lastBuildDate>Tue, 15 Dec 2026 07:30:33 +0100</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 08:00:42 +0100</lastBuildDate>
     <ttl>15</ttl>
+    <item>
+      <title><![CDATA[49/52: Delays]]></title>
+      <link>https://www.wienerlinien.at/betriebsinfo</link>
+      <guid isPermaLink="false">d3ff2cf14c14af409da63628956b8029db068161d15ff80eafab865ef850a4b0</guid>
+      <pubDate>Tue, 15 Dec 2026 07:46:00 +0100</pubDate>
+      <source url="https://www.wienerlinien.at/betriebsinfo">Wiener Linien</source>
+      <enclosure url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" length="281823" type="image/jpeg" />
+      <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
+      <ext:first_seen>Tue, 15 Dec 2026 08:00:42 +0100</ext:first_seen>
+      <ext:starts_at>Tue, 15 Dec 2026 07:46:00 +0100</ext:starts_at>
+      <description>Irregular intervals in both directions. Reason: defective vehicle. [Since 07:46]</description>
+      <content:encoded><![CDATA[Irregular intervals in both directions. Reason: defective vehicle.<br/>[Since 07:46]]]></content:encoded>
+    </item>
+    <item>
+      <title><![CDATA[U3: Rescue operation]]></title>
+      <link>https://www.wienerlinien.at/betriebsinfo</link>
+      <guid isPermaLink="false">789819d7ff7eabc6e3d9f853e2ceb777750bd2b2b6514c2643f63d14d5776fc6</guid>
+      <pubDate>Tue, 15 Dec 2026 07:36:00 +0100</pubDate>
+      <source url="https://www.wienerlinien.at/betriebsinfo">Wiener Linien</source>
+      <enclosure url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" length="281823" type="image/jpeg" />
+      <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
+      <ext:first_seen>Tue, 15 Dec 2026 07:36:00 +0100</ext:first_seen>
+      <ext:starts_at>Tue, 15 Dec 2026 07:36:00 +0100</ext:starts_at>
+      <description>After a service obstruction, there are irregular intervals. [Since 07:36]</description>
+      <content:encoded><![CDATA[After a service obstruction, there are irregular intervals.<br/>[Since 07:36]]]></content:encoded>
+    </item>
     <item>
       <title><![CDATA[63A: Traffic congestion]]></title>
       <link>https://www.wienerlinien.at/betriebsinfo</link>
@@ -118,34 +144,6 @@
       <ext:ends_at>Sat, 04 Dec 2027 07:59:00 +0100</ext:ends_at>
       <description>Kanalstraße 59-61 → Kanalstraße 55-57. Stop relocation of lines 93A towards Kagran, 96A towards Erzherzog-Karl-Straße and call bus N91 … [Until 04.12.2027]</description>
       <content:encoded><![CDATA[Kanalstraße 59-61 → Kanalstraße 55-57. Stop relocation of lines 93A towards Kagran, 96A towards Erzherzog-Karl-Straße and call bus N91 …<br/>[Until 04.12.2027]]]></content:encoded>
-    </item>
-    <item>
-      <title><![CDATA[N67: Changed route]]></title>
-      <link>https://www.wienerlinien.at/betriebsinfo</link>
-      <guid isPermaLink="false">fa6c829a6f2c553546d167e72a5fae670230d5caa1fb22d84e1f715e5b4d0bfe</guid>
-      <pubDate>Wed, 04 Nov 2026 12:39:00 +0100</pubDate>
-      <source url="https://www.wienerlinien.at/betriebsinfo">Wiener Linien</source>
-      <enclosure url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" length="281823" type="image/jpeg" />
-      <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
-      <ext:first_seen>Fri, 04 Dec 2026 00:00:37 +0100</ext:first_seen>
-      <ext:starts_at>Sat, 05 Dec 2026 00:00:00 +0100</ext:starts_at>
-      <description>The route of line N67 is adjusted in the area of Jochen-Rindt-Straße. [Since 05.12.]</description>
-      <content:encoded><![CDATA[The route of line N67 is adjusted in the area of Jochen-Rindt-Straße.<br/>[Since 05.12.]]]></content:encoded>
-    </item>
-    <item>
-      <title><![CDATA[60A/66A/58B/N66: Rudolf-Zeller-Gasse]]></title>
-      <link>https://www.wienerlinien.at/betriebsinfo</link>
-      <guid isPermaLink="false">44ca13935b6bee29bcd82998cdf25520225b7f7173aa660c5dfd88468fba7647</guid>
-      <pubDate>Thu, 03 Dec 2026 12:00:00 +0100</pubDate>
-      <source url="https://www.wienerlinien.at/betriebsinfo">Wiener Linien</source>
-      <enclosure url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" length="281823" type="image/jpeg" />
-      <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
-      <ext:first_seen>Thu, 03 Dec 2026 12:00:00 +0100</ext:first_seen>
-      <ext:starts_at>Wed, 09 Dec 2026 00:00:00 +0100</ext:starts_at>
-      <ext:ends_at>Wed, 16 Dec 2026 12:00:00 +0100</ext:ends_at>
-      <georss:point>48.147514 16.283429</georss:point>
-      <description>Endresstraße 32-34 → Endresstraße before Schemberggasse. Stop relocation of lines 60A, 66A and N66 towards Liesing, and 58B towards Hietzing. … [Until Wed 16.12.]</description>
-      <content:encoded><![CDATA[Endresstraße 32-34 → Endresstraße before Schemberggasse. Stop relocation of lines 60A, 66A and N66 towards Liesing, and 58B towards Hietzing. …<br/>[Until Wed 16.12.]]]></content:encoded>
     </item>
   </channel>
 </rss>
