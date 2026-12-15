@@ -3,37 +3,49 @@
  "description": "Display-board tickers (stoerungkurz) of Wiener-Linien incidents WL marked resolved. src/providers/wl_resolved.py drops them while WL still sends them; key = name|start|title. owners: name|start of each ticker -> the incident its start dates, the ticker's title then and, for a ticker rewritten for a newer incident, that incident's begin (rewritten_starts).",
  "tickers": [],
  "owners": {
-  "R144-140|2026-12-15T12:47:26.000+0100": {
-   "incident": "I20261215-0029",
-   "title": "Verkehrsunfall\nBetrieb ab Währinger Straße, Volksoper U"
+  "R1375-149|2026-12-15T13:39:01.000+0100": {
+   "incident": "I20261215-0033",
+   "title": "Verkehrsunfall\nBetrieb ab Urban-Loritz-Platz"
   },
-  "R144-141|2026-12-15T12:47:56.000+0100": {
-   "incident": "I20261215-0029",
-   "title": "Verkehrsunfall\nBetrieb ab Währinger Straße, Volksoper U "
+  "R1441-149|2026-12-15T13:39:09.000+0100": {
+   "incident": "I20261215-0033",
+   "title": "Verkehrsunfall\nBetrieb ab Urban-Loritz-Platz"
   },
-  "R146-140|2026-12-15T12:47:26.000+0100": {
-   "incident": "I20261215-0029",
-   "title": "Verkehrsunfall\nBetrieb ab Währinger Straße, Volksoper U"
+  "R1442-149|2026-12-15T13:45:09.000+0100": {
+   "incident": "I20261215-0033",
+   "title": "Verkehrsunfall\nBetrieb ab Urban-Loritz-Platz"
   },
-  "R146-141|2026-12-15T12:47:56.000+0100": {
-   "incident": "I20261215-0029",
-   "title": "Verkehrsunfall\nBetrieb ab Währinger Straße, Volksoper U "
+  "R1443-149|2026-12-15T13:45:09.000+0100": {
+   "incident": "I20261215-0033",
+   "title": "Verkehrsunfall\nBetrieb ab Urban-Loritz-Platz"
   },
-  "R147-140|2026-12-15T12:47:56.000+0100": {
-   "incident": "I20261215-0029",
-   "title": "Verkehrsunfall\nZüge halten bei der Linie 42"
+  "R1444-149|2026-12-15T13:45:09.000+0100": {
+   "incident": "I20261215-0033",
+   "title": "Verkehrsunfall\nBetrieb ab Urban-Loritz-Platz"
   },
-  "R147-141|2026-12-15T12:48:26.000+0100": {
-   "incident": "I20261215-0029",
-   "title": "Verkehrsunfall\nZüge halten bei der Linie 42"
+  "R1477-149|2026-12-15T13:44:09.000+0100": {
+   "incident": "I20261215-0033",
+   "title": "Fahrtbehinderung\nVerkehrsunfall"
   },
-  "R187-140|2026-12-15T12:47:26.000+0100": {
-   "incident": "I20261215-0029",
-   "title": "Verkehrsunfall\nBetrieb ab Währinger Straße, Volksoper U"
+  "R1478-149|2026-12-15T13:44:09.000+0100": {
+   "incident": "I20261215-0033",
+   "title": "Fahrtbehinderung\nVerkehrsunfall"
   },
-  "R187-141|2026-12-15T12:47:56.000+0100": {
-   "incident": "I20261215-0029",
-   "title": "Verkehrsunfall\nBetrieb ab Währinger Straße, Volksoper U "
+  "R1479-149|2026-12-15T13:44:09.000+0100": {
+   "incident": "I20261215-0033",
+   "title": "Fahrtbehinderung\nVerkehrsunfall"
+  },
+  "R1480-149|2026-12-15T13:44:09.000+0100": {
+   "incident": "I20261215-0033",
+   "title": "Fahrtbehinderung\nVerkehrsunfall"
+  },
+  "R1486-149|2026-12-15T13:45:09.000+0100": {
+   "incident": "I20261215-0033",
+   "title": "Verkehrsunfall\nBetrieb ab Urban-Loritz-Platz"
+  },
+  "R1487-149|2026-12-15T13:44:09.000+0100": {
+   "incident": "I20261215-0033",
+   "title": "Fahrtbehinderung\nVerkehrsunfall"
   }
  }
 }

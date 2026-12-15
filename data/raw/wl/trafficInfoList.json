@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261215-0022, I20261215-0023, I20261215-0025-F01, I20261215-0029-F01, I20261215-0029-F02, I20261215-0031, I20261215-0032"
+    "trafficInfoNameList": "I20261215-0029-F01, I20261215-0029-F02, I20261215-0031, I20261215-0032, I20261215-0033-F01"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R293-474, R3886-480, R187-140, R144-140, R146-140, R147-140, R187-141, R146-141, R144-141, R147-141, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R293-474, R3886-480, R1375-149, R1441-149, R1480-149, R1487-149, R1479-149, R1478-149, R1477-149, R1486-149, R1442-149, R1443-149, R1444-149, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -24,144 +24,6 @@
    }
   ],
   "trafficInfos": [
-   {
-    "alertCause": "vandalism",
-    "alertCauseId": 16,
-    "attributes": {
-     "relatedLineTypes": {
-      "U1": "ptMetro"
-     }
-    },
-    "description": "Linie U1: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verunreinigung.",
-    "descriptionHTML": "<p><strong>Linie U1:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Verunreinigung.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p><strong>Linie U1:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Verunreinigung.</p>",
-       "descriptionPlain": "Linie U1: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verunreinigung.",
-       "title": "U1: Fahrzeugausfall wegen Verunreinigung"
-      }
-     }
-    ],
-    "name": "I20261215-0022",
-    "owner": "WL",
-    "parentName": "I20261215-0022",
-    "priority": "1",
-    "reasonId": 36,
-    "reasonName": "Verunreinigung",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "U1"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 301,
-      "lineName": "U1",
-      "vehicleType": "ptMetro"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-15T11:26:00.000+0100",
-     "lastUpdate": "2026-12-15T11:26:00.000+0100",
-     "resume": "2026-12-15T11:26:00.000+0100",
-     "start": "2026-12-15T11:26:00.000+0100"
-    },
-    "title": "U1: Fahrzeugausfall wegen Verunreinigung"
-   },
-   {
-    "alertCause": "miscellaneous",
-    "alertCauseId": 137,
-    "attributes": {
-     "relatedLineTypes": {
-      "U4": "ptMetro"
-     }
-    },
-    "description": "Linie U4: Unregelmäßige Intervalle in beiden Richtungen. Grund: Betriebsstörung.",
-    "descriptionHTML": "<p><strong>Linie U4:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Betriebsstörung.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p><strong>Linie U4:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Betriebsstörung.</p>",
-       "descriptionPlain": "Linie U4: Unregelmäßige Intervalle in beiden Richtungen. Grund: Betriebsstörung.",
-       "title": "U4: Verspätungen"
-      }
-     }
-    ],
-    "name": "I20261215-0023",
-    "owner": "WL",
-    "parentName": "I20261215-0023",
-    "priority": "1",
-    "reasonId": 14,
-    "reasonName": "Betriebsstörung",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "U4"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 304,
-      "lineName": "U4",
-      "vehicleType": "ptMetro"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-15T11:32:00.000+0100",
-     "lastUpdate": "2026-12-15T11:32:00.000+0100",
-     "resume": "2026-12-15T11:31:00.000+0100",
-     "start": "2026-12-15T11:31:00.000+0100"
-    },
-    "title": "U4: Verspätungen"
-   },
-   {
-    "alertCause": "police activity",
-    "alertCauseId": 3,
-    "attributes": {
-     "relatedLineTypes": {
-      "U6": "ptMetro"
-     }
-    },
-    "description": "Linie U6: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie U6: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie U6: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie U6: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "U6: Polizeieinsatz"
-      }
-     }
-    ],
-    "name": "I20261215-0025-F01",
-    "owner": "WL",
-    "parentName": "I20261215-0025",
-    "priority": "1",
-    "reasonId": 47,
-    "reasonName": "Polizeieinsatz",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "U6"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 306,
-      "lineName": "U6",
-      "vehicleType": "ptMetro"
-     }
-    ],
-    "relatedStops": [
-     4623
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-15T12:04:00.000+0100",
-     "lastUpdate": "2026-12-15T12:04:00.000+0100",
-     "resume": "2026-12-15T12:04:00.000+0100",
-     "start": "2026-12-15T12:01:00.000+0100"
-    },
-    "title": "U6: Polizeieinsatz"
-   },
    {
     "alertCause": "accident",
     "alertCauseId": 77,
@@ -345,188 +207,303 @@
     "title": "5: Fahrzeugausfall wegen Verunreinigung"
    },
    {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Verkehrsunfall\nBetrieb ab Währinger Straße, Volksoper U",
-    "name": "R144-140",
-    "owner": "WL",
-    "parentName": "R144-140",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "40"
-    ],
-    "relatedStops": [
-     144
-    ],
-    "time": {
-     "end": "2026-12-15T13:46:00.000+0100",
-     "start": "2026-12-15T12:47:26.000+0100"
+    "alertCause": "accident",
+    "alertCauseId": 77,
+    "attributes": {
+     "relatedLineTypes": {
+      "49": "ptTram"
+     }
     },
-    "title": "Verkehrsunfall\nBetrieb ab Währinger Straße, Volksoper U"
+    "description": "Linie 49: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 49: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 49: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 49: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "49: Verkehrsunfall"
+      }
+     }
+    ],
+    "location": "Bellariastraße",
+    "name": "I20261215-0033-F01",
+    "owner": "WL",
+    "parentName": "I20261215-0033",
+    "priority": "1",
+    "reasonId": 12,
+    "reasonName": "Verkehrsunfall",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "49"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 149,
+      "lineName": "49",
+      "vehicleType": "ptTram"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-15T13:55:00.000+0100",
+     "lastUpdate": "2026-12-15T13:55:00.000+0100",
+     "resume": "2026-12-15T13:55:00.000+0100",
+     "start": "2026-12-15T13:38:00.000+0100"
+    },
+    "title": "49: Verkehrsunfall"
    },
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Verkehrsunfall\nBetrieb ab Währinger Straße, Volksoper U ",
-    "name": "R144-141",
+    "description": "Verkehrsunfall\nBetrieb ab Urban-Loritz-Platz",
+    "name": "R1375-149",
     "owner": "WL",
-    "parentName": "R144-141",
+    "parentName": "R1375-149",
     "priority": "1",
     "reasonId": 0,
     "reasonName": "undefined",
     "refTrafficInfoCategoryId": 3,
     "relatedLines": [
-     "41"
+     "49"
     ],
     "relatedStops": [
-     144
+     1375
     ],
     "time": {
-     "end": "2026-12-15T13:47:00.000+0100",
-     "start": "2026-12-15T12:47:56.000+0100"
+     "end": "2026-12-15T14:44:00.000+0100",
+     "start": "2026-12-15T13:39:01.000+0100"
     },
-    "title": "Verkehrsunfall\nBetrieb ab Währinger Straße, Volksoper U "
+    "title": "Verkehrsunfall\nBetrieb ab Urban-Loritz-Platz"
    },
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Verkehrsunfall\nBetrieb ab Währinger Straße, Volksoper U",
-    "name": "R146-140",
+    "description": "Verkehrsunfall\nBetrieb ab Urban-Loritz-Platz",
+    "name": "R1441-149",
     "owner": "WL",
-    "parentName": "R146-140",
+    "parentName": "R1441-149",
     "priority": "1",
     "reasonId": 0,
     "reasonName": "undefined",
     "refTrafficInfoCategoryId": 3,
     "relatedLines": [
-     "40"
+     "49"
     ],
     "relatedStops": [
-     146
+     1441
     ],
     "time": {
-     "end": "2026-12-15T13:46:00.000+0100",
-     "start": "2026-12-15T12:47:26.000+0100"
+     "end": "2026-12-15T14:44:00.000+0100",
+     "start": "2026-12-15T13:39:09.000+0100"
     },
-    "title": "Verkehrsunfall\nBetrieb ab Währinger Straße, Volksoper U"
+    "title": "Verkehrsunfall\nBetrieb ab Urban-Loritz-Platz"
    },
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Verkehrsunfall\nBetrieb ab Währinger Straße, Volksoper U ",
-    "name": "R146-141",
+    "description": "Verkehrsunfall\nBetrieb ab Urban-Loritz-Platz",
+    "name": "R1442-149",
     "owner": "WL",
-    "parentName": "R146-141",
+    "parentName": "R1442-149",
     "priority": "1",
     "reasonId": 0,
     "reasonName": "undefined",
     "refTrafficInfoCategoryId": 3,
     "relatedLines": [
-     "41"
+     "49"
     ],
     "relatedStops": [
-     146
+     1442
     ],
     "time": {
-     "end": "2026-12-15T13:47:00.000+0100",
-     "start": "2026-12-15T12:47:56.000+0100"
+     "end": "2026-12-15T14:44:00.000+0100",
+     "start": "2026-12-15T13:45:09.000+0100"
     },
-    "title": "Verkehrsunfall\nBetrieb ab Währinger Straße, Volksoper U "
+    "title": "Verkehrsunfall\nBetrieb ab Urban-Loritz-Platz"
    },
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Verkehrsunfall\nZüge halten bei der Linie 42",
-    "name": "R147-140",
+    "description": "Verkehrsunfall\nBetrieb ab Urban-Loritz-Platz",
+    "name": "R1443-149",
     "owner": "WL",
-    "parentName": "R147-140",
+    "parentName": "R1443-149",
     "priority": "1",
     "reasonId": 0,
     "reasonName": "undefined",
     "refTrafficInfoCategoryId": 3,
     "relatedLines": [
-     "40"
+     "49"
     ],
     "relatedStops": [
-     147
+     1443
     ],
     "time": {
-     "end": "2026-12-15T13:47:00.000+0100",
-     "start": "2026-12-15T12:47:56.000+0100"
+     "end": "2026-12-15T14:44:00.000+0100",
+     "start": "2026-12-15T13:45:09.000+0100"
     },
-    "title": "Verkehrsunfall\nZüge halten bei der Linie 42"
+    "title": "Verkehrsunfall\nBetrieb ab Urban-Loritz-Platz"
    },
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Verkehrsunfall\nZüge halten bei der Linie 42",
-    "name": "R147-141",
+    "description": "Verkehrsunfall\nBetrieb ab Urban-Loritz-Platz",
+    "name": "R1444-149",
     "owner": "WL",
-    "parentName": "R147-141",
+    "parentName": "R1444-149",
     "priority": "1",
     "reasonId": 0,
     "reasonName": "undefined",
     "refTrafficInfoCategoryId": 3,
     "relatedLines": [
-     "41"
+     "49"
     ],
     "relatedStops": [
-     147
+     1444
     ],
     "time": {
-     "end": "2026-12-15T13:47:00.000+0100",
-     "start": "2026-12-15T12:48:26.000+0100"
+     "end": "2026-12-15T14:44:00.000+0100",
+     "start": "2026-12-15T13:45:09.000+0100"
     },
-    "title": "Verkehrsunfall\nZüge halten bei der Linie 42"
+    "title": "Verkehrsunfall\nBetrieb ab Urban-Loritz-Platz"
    },
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Verkehrsunfall\nBetrieb ab Währinger Straße, Volksoper U",
-    "name": "R187-140",
+    "description": "Fahrtbehinderung\nVerkehrsunfall",
+    "name": "R1477-149",
     "owner": "WL",
-    "parentName": "R187-140",
+    "parentName": "R1477-149",
     "priority": "1",
     "reasonId": 0,
     "reasonName": "undefined",
     "refTrafficInfoCategoryId": 3,
     "relatedLines": [
-     "40"
+     "49"
     ],
     "relatedStops": [
-     187
+     1477
     ],
     "time": {
-     "end": "2026-12-15T13:46:00.000+0100",
-     "start": "2026-12-15T12:47:26.000+0100"
+     "end": "2026-12-15T14:43:00.000+0100",
+     "start": "2026-12-15T13:44:09.000+0100"
     },
-    "title": "Verkehrsunfall\nBetrieb ab Währinger Straße, Volksoper U"
+    "title": "Fahrtbehinderung\nVerkehrsunfall"
    },
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Verkehrsunfall\nBetrieb ab Währinger Straße, Volksoper U ",
-    "name": "R187-141",
+    "description": "Fahrtbehinderung\nVerkehrsunfall",
+    "name": "R1478-149",
     "owner": "WL",
-    "parentName": "R187-141",
+    "parentName": "R1478-149",
     "priority": "1",
     "reasonId": 0,
     "reasonName": "undefined",
     "refTrafficInfoCategoryId": 3,
     "relatedLines": [
-     "41"
+     "49"
     ],
     "relatedStops": [
-     187
+     1478
     ],
     "time": {
-     "end": "2026-12-15T13:47:00.000+0100",
-     "start": "2026-12-15T12:47:56.000+0100"
+     "end": "2026-12-15T14:43:00.000+0100",
+     "start": "2026-12-15T13:44:09.000+0100"
     },
-    "title": "Verkehrsunfall\nBetrieb ab Währinger Straße, Volksoper U "
+    "title": "Fahrtbehinderung\nVerkehrsunfall"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nVerkehrsunfall",
+    "name": "R1479-149",
+    "owner": "WL",
+    "parentName": "R1479-149",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "49"
+    ],
+    "relatedStops": [
+     1479
+    ],
+    "time": {
+     "end": "2026-12-15T14:43:00.000+0100",
+     "start": "2026-12-15T13:44:09.000+0100"
+    },
+    "title": "Fahrtbehinderung\nVerkehrsunfall"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nVerkehrsunfall",
+    "name": "R1480-149",
+    "owner": "WL",
+    "parentName": "R1480-149",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "49"
+    ],
+    "relatedStops": [
+     1480
+    ],
+    "time": {
+     "end": "2026-12-15T14:43:00.000+0100",
+     "start": "2026-12-15T13:44:09.000+0100"
+    },
+    "title": "Fahrtbehinderung\nVerkehrsunfall"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Verkehrsunfall\nBetrieb ab Urban-Loritz-Platz",
+    "name": "R1486-149",
+    "owner": "WL",
+    "parentName": "R1486-149",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "49"
+    ],
+    "relatedStops": [
+     1486
+    ],
+    "time": {
+     "end": "2026-12-15T14:44:00.000+0100",
+     "start": "2026-12-15T13:45:09.000+0100"
+    },
+    "title": "Verkehrsunfall\nBetrieb ab Urban-Loritz-Platz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nVerkehrsunfall",
+    "name": "R1487-149",
+    "owner": "WL",
+    "parentName": "R1487-149",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "49"
+    ],
+    "relatedStops": [
+     1487
+    ],
+    "time": {
+     "end": "2026-12-15T14:43:00.000+0100",
+     "start": "2026-12-15T13:44:09.000+0100"
+    },
+    "title": "Fahrtbehinderung\nVerkehrsunfall"
    },
    {
     "alertCause": "undefined alert cause",
