@@ -486,44 +486,8 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
-    "title": "2: Fremdunfall Betrieb ab Schwedenplatz",
-    "description": "Fremdunfall\nBetrieb ab Schwedenplatz",
-    "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "6dc2d955476a1571dbff51cb7156afa2016428f13f034bdca77a4810fd2c80e0",
-    "pubDate": "2026-12-15T15:51:12+01:00",
-    "starts_at": "2026-12-15T15:51:12+01:00",
-    "ends_at": "2026-12-15T16:50:00+01:00",
-    "_identity": "wl|störung|L=2|D=2026-12-15|TK=fremdunfall betrieb ab schwedenplatz"
-  },
-  {
-    "source": "Wiener Linien",
-    "category": "Störung",
-    "title": "2: Fremdunfall Züge halten am Steig C",
-    "description": "Fremdunfall\nZüge halten am Steig C",
-    "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "0bc6d8e47b5ea52dc01a0a7badb6b27e042201d88214859595b15bf8600c2ac2",
-    "pubDate": "2026-12-15T15:52:12+01:00",
-    "starts_at": "2026-12-15T15:52:12+01:00",
-    "ends_at": "2026-12-15T16:51:00+01:00",
-    "_identity": "wl|störung|L=2|D=2026-12-15|TK=fremdunfall züge halten am steig c"
-  },
-  {
-    "source": "Wiener Linien",
-    "category": "Störung",
-    "title": "2: Fremdunfall Umleitung über Schottenring; Züge halten gegenüber",
-    "description": "Fremdunfall\nUmleitung über Schottenring; Züge halten gegenüber",
-    "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "33fdabf789891aa6f1a137e1d006228c6016d6d5cf7dfa77be2f13e5cd8a19d9",
-    "pubDate": "2026-12-15T15:53:12+01:00",
-    "starts_at": "2026-12-15T15:53:12+01:00",
-    "ends_at": "2026-12-15T16:52:00+01:00",
-    "_identity": "wl|störung|L=2|D=2026-12-15|TK=umleitung"
-  },
-  {
-    "source": "Wiener Linien",
-    "category": "Störung",
     "title": "43: Verkehrsunfall",
-    "description": "Linie 43: Betrieb nur zwischen Schottentor U und Hernals, Wattgasse. Ersatz: Linien 2, 9, 44A. Voraussichtliche Dauer: 17:00 Uhr. Grund: Verkehrsunfall im Bereich Hernalser Hauptstraße 168.",
+    "description": "Linie 43: Betrieb nur zwischen Schottentor U und Hernals, Wattgasse. Ersatz: Linien 2, 9, 44A. Voraussichtliche Dauer: 17:30 Uhr. Grund: Verkehrsunfall im Bereich Hernalser Hauptstraße 168.",
     "link": "https://www.wienerlinien.at/betriebsinfo",
     "guid": "de57d7fc844121db03d0e532febfd7d62faf7f8cc5ced1951f3e1470fcd4d6c8",
     "pubDate": "2026-12-15T16:17:00+01:00",
@@ -544,7 +508,7 @@
     "guid": "cc281c6508ba062820ee6ec97a11514a795c1ba829397c43d3f8f6719026c771",
     "pubDate": "2026-12-15T16:18:16+01:00",
     "starts_at": "2026-12-15T16:18:45+01:00",
-    "ends_at": "2026-12-15T17:17:00+01:00",
+    "ends_at": "2026-12-15T19:00:00+01:00",
     "_identity": "wl|störung|L=43|D=2026-12-15|TK=fahrtbehinderung verkehrsunfall"
   },
   {
@@ -556,8 +520,24 @@
     "guid": "dc400d8f0d8308ab0b18ee732e18f30c7067a22729926c8ac21ee82719135d09",
     "pubDate": "2026-12-15T16:18:46+01:00",
     "starts_at": "2026-12-15T16:18:46+01:00",
-    "ends_at": "2026-12-15T17:18:00+01:00",
+    "ends_at": "2026-12-15T19:00:00+01:00",
     "_identity": "wl|störung|L=43|D=2026-12-15|TK=verkehrsunfall betrieb ab hernals wattgasse"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
+    "title": "48A: Verkehrsüberlastung",
+    "description": "Linie 48A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsüberlastung.",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "68437700f8aeaee18ffffa29c3114cdeb4dd158a27bedb1178d146036ce0af2b",
+    "pubDate": "2026-12-15T16:38:00+01:00",
+    "starts_at": "2026-12-15T16:38:00+01:00",
+    "ends_at": null,
+    "_identity": "wl|störung|L=48A|D=2026-12-15|TK=48a verkehrsüberlastung",
+    "_wl_ids": [
+      "I20261215-0042"
+    ],
+    "_incident_start": "2026-12-15T16:38:00+01:00"
   },
   {
     "source": "Wiener Linien",
