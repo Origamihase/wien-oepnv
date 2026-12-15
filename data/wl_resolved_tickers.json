@@ -3,9 +3,45 @@
  "description": "Display-board tickers (stoerungkurz) of Wiener-Linien incidents WL marked resolved. src/providers/wl_resolved.py drops them while WL still sends them; key = name|start|title. owners: name|start of each ticker -> the incident its start dates, the ticker's title then and, for a ticker rewritten for a newer incident, that incident's begin (rewritten_starts).",
  "tickers": [],
  "owners": {
-  "R1582-457|2026-12-15T14:28:36.000+0100": {
-   "incident": "I20261215-0034",
-   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  "R2009-171|2026-12-15T15:22:49.000+0100": {
+   "incident": "I20261215-0036",
+   "title": "Fahrtbehinderung\nVerkehrsunfall"
+  },
+  "R2016-171|2026-12-15T15:22:49.000+0100": {
+   "incident": "I20261215-0036",
+   "title": "Fahrtbehinderung\nVerkehrsunfall"
+  },
+  "R2020-171|2026-12-15T15:22:49.000+0100": {
+   "incident": "I20261215-0036",
+   "title": "Fahrtbehinderung\nVerkehrsunfall"
+  },
+  "R2021-171|2026-12-15T15:22:49.000+0100": {
+   "incident": "I20261215-0036",
+   "title": "Fahrtbehinderung\nVerkehrsunfall"
+  },
+  "R2023-171|2026-12-15T15:22:49.000+0100": {
+   "incident": "I20261215-0036",
+   "title": "Fahrtbehinderung\nVerkehrsunfall"
+  },
+  "R2024-171|2026-12-15T15:22:49.000+0100": {
+   "incident": "I20261215-0036",
+   "title": "Fahrtbehinderung\nVerkehrsunfall"
+  },
+  "R2025-171|2026-12-15T15:30:20.000+0100": {
+   "incident": "I20261215-0036",
+   "title": "Fahrtbehinderung\nVerkehrsunfall"
+  },
+  "R2026-171|2026-12-15T15:30:20.000+0100": {
+   "incident": "I20261215-0036",
+   "title": "Fahrtbehinderung\nVerkehrsunfall"
+  },
+  "R2027-171|2026-12-15T15:30:20.000+0100": {
+   "incident": "I20261215-0036",
+   "title": "Fahrtbehinderung\nVerkehrsunfall"
+  },
+  "R4732-171|2026-12-15T15:30:13.000+0100": {
+   "incident": "I20261215-0036",
+   "title": "Fahrtbehinderung\nVerkehrsunfall"
   }
  }
 }
