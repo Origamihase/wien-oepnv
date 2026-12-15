@@ -13,7 +13,7 @@
     "name": "aufzugsservice",
     "refPoiCategoryGroupId": -1,
     "title": "Aufzugsservice",
-    "trafficInfoNameList": "ftazW_371, ftazW_628, ftazW_17, ftazW_37, ftazW_1016925, ftazW_18, ftazW_23, ftazW_370, ftazW_629, ftazW_1032355, ftazW_740, ftazW_369, ftazW_603, ftazW_1017121, ftazW_1017125, ftazW_19, ftazW_1016923, ftazW_4, ftazW_368, ftazW_606, ftazW_1018092, ftazW_15, ftazW_1018049, ftazW_1017123, ftazW_735, ftazW_1016924, ftazW_5, ftazW_1017122, ftazW_1018058, ftazW_209, ftazW_572, ftazW_1354337"
+    "trafficInfoNameList": "ftazW_371, ftazW_628, ftazW_17, ftazW_739, ftazW_37, ftazW_1016925, ftazW_18, ftazW_23, ftazW_370, ftazW_629, ftazW_1032355, ftazW_740, ftazW_369, ftazW_603, ftazW_1017121, ftazW_1017125, ftazW_19, ftazW_1016923, ftazW_4, ftazW_368, ftazW_606, ftazW_1018092, ftazW_15, ftazW_1018049, ftazW_1017123, ftazW_735, ftazW_1016924, ftazW_5, ftazW_1017122, ftazW_1018058, ftazW_209, ftazW_572, ftazW_1354337, ftazW_16, ftazW_196, ftazW_1017124, ftazW_573, ftazW_210, ftazW_1354391"
    }
   ],
   "poiCategoryGroups": [
@@ -2410,6 +2410,38 @@
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
     "attributes": {
+     "ausBis": "18.12.2026 05:15",
+     "ausVon": "18.12.2026 01:15",
+     "location": "Zwischengeschoss - Ausgang Schererstraße",
+     "rbls": [],
+     "reason": "",
+     "relatedLines": [
+      "U1"
+     ],
+     "station": "Leopoldau",
+     "status": "geplante Wartung",
+     "towards": ""
+    },
+    "description": "Zwischengeschoss - Ausgang Schererstraße",
+    "elevatorId": "LU 04",
+    "name": "ftazW_1017124",
+    "parentName": "ftazW_1017124",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refPoiCategoryId": -1,
+    "relatedLines": [
+     "U1"
+    ],
+    "time": {
+     "end": "2026-12-18T05:15:00.000+0100",
+     "start": "2026-12-18T01:15:00.000+0100"
+    },
+    "title": "Leopoldau"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "attributes": {
      "ausBis": "17.12.2026 00:45",
      "ausVon": "16.12.2026 20:45",
      "location": "Passage - Ausgang Secession",
@@ -2634,6 +2666,38 @@
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
     "attributes": {
+     "ausBis": "18.12.2026 05:15",
+     "ausVon": "18.12.2026 01:15",
+     "location": "U4 Mittelbahnsteig - Ausgang Ruckergasse",
+     "rbls": [],
+     "reason": "",
+     "relatedLines": [
+      "U4"
+     ],
+     "station": "Meidling Hauptstraße",
+     "status": "geplante Wartung",
+     "towards": ""
+    },
+    "description": "U4 Mittelbahnsteig - Ausgang Ruckergasse",
+    "elevatorId": "MH 02",
+    "name": "ftazW_1354391",
+    "parentName": "ftazW_1354391",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refPoiCategoryId": -1,
+    "relatedLines": [
+     "U4"
+    ],
+    "time": {
+     "end": "2026-12-18T05:15:00.000+0100",
+     "start": "2026-12-18T01:15:00.000+0100"
+    },
+    "title": "Meidling Hauptstraße"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "attributes": {
      "ausBis": "17.12.2026 05:15",
      "ausVon": "17.12.2026 01:15",
      "location": "U6 Bahnsteig Richtung Floridsdorf - Ausgang Urban Loritz Platz",
@@ -2664,6 +2728,43 @@
     "time": {
      "end": "2026-12-17T05:15:00.000+0100",
      "start": "2026-12-17T01:15:00.000+0100"
+    },
+    "title": "Burggasse-Stadthalle"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "attributes": {
+     "ausBis": "18.12.2026 05:15",
+     "ausVon": "18.12.2026 01:15",
+     "location": "U6 Bahnsteig Richtung Siebenhirten - Ausgang Urban Loritz Platz",
+     "rbls": [
+      4609
+     ],
+     "reason": "",
+     "relatedLines": [
+      "U6"
+     ],
+     "station": "Burggasse-Stadthalle",
+     "status": "geplante Wartung",
+     "towards": "U6 Siebenhirten"
+    },
+    "description": "U6 Bahnsteig Richtung Siebenhirten - Ausgang Urban Loritz Platz",
+    "elevatorId": "BU 02",
+    "name": "ftazW_16",
+    "parentName": "ftazW_16",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refPoiCategoryId": -1,
+    "relatedLines": [
+     "U6"
+    ],
+    "relatedStops": [
+     4609
+    ],
+    "time": {
+     "end": "2026-12-18T05:15:00.000+0100",
+     "start": "2026-12-18T01:15:00.000+0100"
     },
     "title": "Burggasse-Stadthalle"
    },
@@ -2781,6 +2882,45 @@
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
     "attributes": {
+     "ausBis": "18.12.2026 05:15",
+     "ausVon": "18.12.2026 01:15",
+     "location": "U4 Mittelbahnsteig - Ausgang Meidling Hauptstraße/Lobkowitzbrücke",
+     "rbls": [
+      4413,
+      4424
+     ],
+     "reason": "",
+     "relatedLines": [
+      "U4"
+     ],
+     "station": "Meidling Hauptstraße",
+     "status": "geplante Wartung",
+     "towards": "U4 beide Richtungen"
+    },
+    "description": "U4 Mittelbahnsteig - Ausgang Meidling Hauptstraße/Lobkowitzbrücke",
+    "elevatorId": "MH 01",
+    "name": "ftazW_196",
+    "parentName": "ftazW_196",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refPoiCategoryId": -1,
+    "relatedLines": [
+     "U4"
+    ],
+    "relatedStops": [
+     4413,
+     4424
+    ],
+    "time": {
+     "end": "2026-12-18T05:15:00.000+0100",
+     "start": "2026-12-18T01:15:00.000+0100"
+    },
+    "title": "Meidling Hauptstraße"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "attributes": {
      "ausBis": "18.12.2026 00:45",
      "ausVon": "17.12.2026 20:45",
      "location": "U6 Bahnsteig Richtung Floridsdorf - Ausgang Nußdorfer Straße",
@@ -2811,6 +2951,43 @@
     "time": {
      "end": "2026-12-18T00:45:00.000+0100",
      "start": "2026-12-17T20:45:00.000+0100"
+    },
+    "title": "Nußdorfer Straße"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "attributes": {
+     "ausBis": "18.12.2026 05:15",
+     "ausVon": "18.12.2026 01:15",
+     "location": "U6 Bahnsteig Richtung Siebenhirten - Ausgang Döblinger Hauptstraße",
+     "rbls": [
+      4603
+     ],
+     "reason": "",
+     "relatedLines": [
+      "U6"
+     ],
+     "station": "Nußdorfer Straße",
+     "status": "geplante Wartung",
+     "towards": "U6 Siebenhirten"
+    },
+    "description": "U6 Bahnsteig Richtung Siebenhirten - Ausgang Döblinger Hauptstraße",
+    "elevatorId": "NS 02",
+    "name": "ftazW_210",
+    "parentName": "ftazW_210",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refPoiCategoryId": -1,
+    "relatedLines": [
+     "U6"
+    ],
+    "relatedStops": [
+     4603
+    ],
+    "time": {
+     "end": "2026-12-18T05:15:00.000+0100",
+     "start": "2026-12-18T01:15:00.000+0100"
     },
     "title": "Nußdorfer Straße"
    },
@@ -3145,6 +3322,43 @@
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
     "attributes": {
+     "ausBis": "18.12.2026 05:15",
+     "ausVon": "18.12.2026 01:15",
+     "location": "U4 Bahnsteig Richtung Hütteldorf - Ausgang Morizgasse",
+     "rbls": [
+      4422
+     ],
+     "reason": "",
+     "relatedLines": [
+      "U4"
+     ],
+     "station": "Margaretengürtel",
+     "status": "geplante Wartung",
+     "towards": "U4 Hütteldorf"
+    },
+    "description": "U4 Bahnsteig Richtung Hütteldorf - Ausgang Morizgasse",
+    "elevatorId": "MG 02",
+    "name": "ftazW_573",
+    "parentName": "ftazW_573",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refPoiCategoryId": -1,
+    "relatedLines": [
+     "U4"
+    ],
+    "relatedStops": [
+     4422
+    ],
+    "time": {
+     "end": "2026-12-18T05:15:00.000+0100",
+     "start": "2026-12-18T01:15:00.000+0100"
+    },
+    "title": "Margaretengürtel"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "attributes": {
      "ausBis": "17.12.2026 00:45",
      "ausVon": "16.12.2026 20:45",
      "location": "U3 Bahnsteig Richtung Simmering - Ausgang Thaliastraße",
@@ -3327,6 +3541,45 @@
      "start": "2026-12-17T01:15:00.000+0100"
     },
     "title": "Nestroyplatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "attributes": {
+     "ausBis": "16.12.2026 00:45",
+     "ausVon": "15.12.2026 20:45",
+     "location": "U3 Mittelbahnsteig - Ausgang Zippererstraße/Simmeringer Hauptstraße",
+     "rbls": [
+      4935,
+      4940
+     ],
+     "reason": "",
+     "relatedLines": [
+      "U3"
+     ],
+     "station": "Zippererstraße",
+     "status": "geplante Wartung",
+     "towards": "U3 beide Richtungen"
+    },
+    "description": "U3 Mittelbahnsteig - Ausgang Zippererstraße/Simmeringer Hauptstraße",
+    "elevatorId": "PP 01",
+    "name": "ftazW_739",
+    "parentName": "ftazW_739",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refPoiCategoryId": -1,
+    "relatedLines": [
+     "U3"
+    ],
+    "relatedStops": [
+     4935,
+     4940
+    ],
+    "time": {
+     "end": "2026-12-16T00:45:00.000+0100",
+     "start": "2026-12-15T20:45:00.000+0100"
+    },
+    "title": "Zippererstraße"
    },
    {
     "alertCause": "undefined alert cause",
