@@ -8,8 +8,22 @@
     <atom:link rel="self" type="application/rss+xml" href="https://origamihase.github.io/wien-oepnv/feed.xml" />
     <language>de</language>
     <copyright>Inoffizielles Projekt ohne Verbindung zu Wiener Linien, ÖBB, Stadt Wien und VOR/VAO; maßgeblich sind die verlinkten Originalmeldungen. Code: MIT-Lizenz. Die Meldungstexte bleiben bei ihren Quellen und sind für den Feed gekürzt und bearbeitet: Wiener Linien und Stadt Wien – data.wien.gv.at (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/), ÖBB (© ÖBB, keine offene Lizenz). GeoRSS-Koordinaten: Datenquelle: ÖBB-Infrastruktur AG (https://infrastruktur.oebb.at/de/; GeoNetz, CC BY 3.0 AT, https://creativecommons.org/licenses/by/3.0/at/deed.de), Wiener Linien (OGD-Haltestellen) und Stadt Wien – data.wien.gv.at (CC BY 4.0). Stammstrecken-Daten: Grundlage ist der VAO-„Start“-Zugang der Verkehrsauskunft Österreich VAO GmbH. Details: https://github.com/Origamihase/wien-oepnv/blob/main/NOTICE.md</copyright>
-    <lastBuildDate>Tue, 15 Dec 2026 10:30:39 +0100</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 11:00:57 +0100</lastBuildDate>
     <ttl>15</ttl>
+    <item>
+      <title><![CDATA[5/12: Falschparker]]></title>
+      <link>https://www.wienerlinien.at/betriebsinfo</link>
+      <guid isPermaLink="false">640e4ca4efdbfef0a155fa52b7f4ecf6eb12034e52fd20e8e21388ce8954f7a5</guid>
+      <pubDate>Tue, 15 Dec 2026 10:54:45 +0100</pubDate>
+      <source url="https://www.wienerlinien.at/betriebsinfo">Wiener Linien</source>
+      <enclosure url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" length="281823" type="image/jpeg" />
+      <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
+      <ext:first_seen>Tue, 15 Dec 2026 10:54:45 +0100</ext:first_seen>
+      <ext:starts_at>Tue, 15 Dec 2026 10:54:45 +0100</ext:starts_at>
+      <ext:ends_at>Tue, 15 Dec 2026 11:54:00 +0100</ext:ends_at>
+      <description>Fahrtbehinderung. [Seit 10:54]</description>
+      <content:encoded><![CDATA[Fahrtbehinderung.<br/>[Seit 10:54]]]></content:encoded>
+    </item>
     <item>
       <title><![CDATA[U3: Verspätungen]]></title>
       <link>https://www.wienerlinien.at/betriebsinfo</link>
@@ -22,19 +36,6 @@
       <ext:starts_at>Tue, 15 Dec 2026 10:24:00 +0100</ext:starts_at>
       <description>Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug. [Seit 10:24]</description>
       <content:encoded><![CDATA[Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.<br/>[Seit 10:24]]]></content:encoded>
-    </item>
-    <item>
-      <title><![CDATA[62/LB: Betriebsstörung]]></title>
-      <link>https://www.wienerlinien.at/betriebsinfo</link>
-      <guid isPermaLink="false">5d3edcd92cf3eede2e5cfe59e3c0a949d31f7c974a744c9bbac9fb69eca861c1</guid>
-      <pubDate>Tue, 15 Dec 2026 09:14:00 +0100</pubDate>
-      <source url="https://www.wienerlinien.at/betriebsinfo">Wiener Linien</source>
-      <enclosure url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" length="281823" type="image/jpeg" />
-      <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
-      <ext:first_seen>Tue, 15 Dec 2026 10:00:42 +0100</ext:first_seen>
-      <ext:starts_at>Tue, 15 Dec 2026 09:14:00 +0100</ext:starts_at>
-      <description>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen. [Seit 09:14]</description>
-      <content:encoded><![CDATA[Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.<br/>[Seit 09:14]]]></content:encoded>
     </item>
     <item>
       <title><![CDATA[60: Polizeieinsatz]]></title>
