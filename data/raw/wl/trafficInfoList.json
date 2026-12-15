@@ -6,7 +6,7 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261215-0035, I20261215-0036-F01, I20261215-0037-F01, I20261215-0039, I20261215-0040, I20261215-0041, I20261215-0042"
+    "trafficInfoNameList": "I20261215-0036-F01, I20261215-0039, I20261215-0041, I20261215-0042, I20261215-0043, I20261215-0040-F01, I20261215-0045, I20261215-0046"
    },
    {
     "id": 3,
@@ -24,51 +24,6 @@
    }
   ],
   "trafficInfos": [
-   {
-    "alertCause": "defective vehicle",
-    "alertCauseId": 53,
-    "attributes": {
-     "relatedLineTypes": {
-      "U6": "ptMetro"
-     }
-    },
-    "description": "Linie U6: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
-    "descriptionHTML": "<p><strong>Linie U6:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Schadhaftes Fahrzeug.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p><strong>Linie U6:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Schadhaftes Fahrzeug.</p>",
-       "descriptionPlain": "Linie U6: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
-       "title": "U6: Verspätungen"
-      }
-     }
-    ],
-    "name": "I20261215-0035",
-    "owner": "WL",
-    "parentName": "I20261215-0035",
-    "priority": "1",
-    "reasonId": 20,
-    "reasonName": "Schadhaftes Fahrzeug",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "U6"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 306,
-      "lineName": "U6",
-      "vehicleType": "ptMetro"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-15T14:36:00.000+0100",
-     "lastUpdate": "2026-12-15T14:36:00.000+0100",
-     "resume": "2026-12-15T14:36:00.000+0100",
-     "start": "2026-12-15T14:36:00.000+0100"
-    },
-    "title": "U6: Verspätungen"
-   },
    {
     "alertCause": "accident",
     "alertCauseId": 77,
@@ -114,52 +69,6 @@
      "start": "2026-12-15T15:20:00.000+0100"
     },
     "title": "71: Verkehrsunfall"
-   },
-   {
-    "alertCause": "accident",
-    "alertCauseId": 77,
-    "attributes": {
-     "relatedLineTypes": {
-      "2": "ptTram"
-     }
-    },
-    "description": "Linie 2: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 2: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 2: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 2: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "2: Fremder Verkehrsunfall"
-      }
-     }
-    ],
-    "location": "Stubenring / Johannesgasse",
-    "name": "I20261215-0037-F01",
-    "owner": "WL",
-    "parentName": "I20261215-0037",
-    "priority": "1",
-    "reasonId": 13,
-    "reasonName": "Fremder Verkehrsunfall",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "2"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 102,
-      "lineName": "2",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-15T16:26:00.000+0100",
-     "lastUpdate": "2026-12-15T16:26:00.000+0100",
-     "resume": "2026-12-15T16:26:00.000+0100",
-     "start": "2026-12-15T15:50:00.000+0100"
-    },
-    "title": "2: Fremder Verkehrsunfall"
    },
    {
     "alertCause": "miscellaneous",
@@ -214,19 +123,19 @@
       "43": "ptTram"
      }
     },
-    "description": "Linie 43: Betrieb nur zwischen Schottentor U und Hernals, Wattgasse. Ersatz: Linien 2, 9, 44A. Voraussichtliche Dauer: 17:30 Uhr. Grund: Verkehrsunfall im Bereich Hernalser Hauptstraße 168.",
-    "descriptionHTML": "<p>Linie 43:<br>Betrieb nur zwischen Schottentor U und Hernals, Wattgasse.</p><p>Ersatz: Linien 2, 9, 44A.</p><p>Voraussichtliche Dauer: 17:30 Uhr.</p><p>Grund: Verkehrsunfall im Bereich Hernalser Hauptstraße 168.</p>",
+    "description": "Linie 43: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 43: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p>Linie 43:<br>Betrieb nur zwischen Schottentor U und Hernals, Wattgasse.</p><p>Ersatz: Linien 2, 9, 44A.</p><p>Voraussichtliche Dauer: 17:30 Uhr.</p><p>Grund: Verkehrsunfall im Bereich Hernalser Hauptstraße 168.</p>",
-       "descriptionPlain": "Linie 43: Betrieb nur zwischen Schottentor U und Hernals, Wattgasse. Ersatz: Linien 2, 9, 44A. Voraussichtliche Dauer: 17:30 Uhr. Grund: Verkehrsunfall im Bereich Hernalser Hauptstraße 168.",
+       "descriptionHtml": "<p>Linie 43: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 43: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
        "title": "43: Verkehrsunfall"
       }
      }
     ],
     "location": "Hernalser Hauptstraße 168",
-    "name": "I20261215-0040",
+    "name": "I20261215-0040-F01",
     "owner": "WL",
     "parentName": "I20261215-0040",
     "priority": "1",
@@ -245,8 +154,9 @@
     ],
     "status": "active",
     "time": {
-     "created": "2026-12-15T16:18:00.000+0100",
-     "lastUpdate": "2026-12-15T16:52:00.000+0100",
+     "created": "2026-12-15T17:10:00.000+0100",
+     "lastUpdate": "2026-12-15T17:10:00.000+0100",
+     "resume": "2026-12-15T17:10:00.000+0100",
      "start": "2026-12-15T16:17:00.000+0100"
     },
     "title": "43: Verkehrsunfall"
@@ -340,6 +250,143 @@
      "start": "2026-12-15T16:38:00.000+0100"
     },
     "title": "48A: Verkehrsüberlastung"
+   },
+   {
+    "alertCause": "vandalism",
+    "alertCauseId": 16,
+    "attributes": {
+     "relatedLineTypes": {
+      "32A": "ptBusCity"
+     }
+    },
+    "description": "Linie 32A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Fahrzeugausfall wegen Vandalismus.",
+    "descriptionHTML": "<p>Linie 32A:<br>Unregelmäßige Intervalle in beiden Richtungen.</p><p>Grund: Fahrzeugausfall wegen Vandalismus.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 32A:<br>Unregelmäßige Intervalle in beiden Richtungen.</p><p>Grund: Fahrzeugausfall wegen Vandalismus.</p>",
+       "descriptionPlain": "Linie 32A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Fahrzeugausfall wegen Vandalismus.",
+       "title": "32A: Fahrzeugausfall wegen Vandalismus"
+      }
+     }
+    ],
+    "name": "I20261215-0043",
+    "owner": "WL",
+    "parentName": "I20261215-0043",
+    "priority": "1",
+    "reasonId": 52,
+    "reasonName": "Vandalismus",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "32A"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 432,
+      "lineName": "32A",
+      "vehicleType": "ptBusCity"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-15T17:06:00.000+0100",
+     "lastUpdate": "2026-12-15T17:06:00.000+0100",
+     "start": "2026-12-15T17:05:00.000+0100"
+    },
+    "title": "32A: Fahrzeugausfall wegen Vandalismus"
+   },
+   {
+    "alertCause": "police activity",
+    "alertCauseId": 3,
+    "attributes": {
+     "relatedLineTypes": {
+      "62A": "ptBusCity"
+     }
+    },
+    "description": "Linie 62A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Polizeieinsatz.",
+    "descriptionHTML": "<p>Linie 62A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Polizeieinsatz.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 62A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Polizeieinsatz.</p>",
+       "descriptionPlain": "Linie 62A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Polizeieinsatz.",
+       "title": "62A: Polizeieinsatz"
+      }
+     }
+    ],
+    "name": "I20261215-0045",
+    "owner": "WL",
+    "parentName": "I20261215-0045",
+    "priority": "1",
+    "reasonId": 47,
+    "reasonName": "Polizeieinsatz",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "62A"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 462,
+      "lineName": "62A",
+      "vehicleType": "ptBusCity"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-15T17:17:00.000+0100",
+     "lastUpdate": "2026-12-15T17:17:00.000+0100",
+     "resume": "2026-12-15T17:17:00.000+0100",
+     "start": "2026-12-15T17:17:00.000+0100"
+    },
+    "title": "62A: Polizeieinsatz"
+   },
+   {
+    "alertCause": "defective vehicle",
+    "alertCauseId": 53,
+    "attributes": {
+     "relatedLineTypes": {
+      "U2": "ptMetro"
+     }
+    },
+    "description": "Linie U2: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
+    "descriptionHTML": "<p><strong>Linie U2:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Schadhaftes Fahrzeug.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p><strong>Linie U2:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Schadhaftes Fahrzeug.</p>",
+       "descriptionPlain": "Linie U2: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
+       "title": "U2: Verspätungen"
+      }
+     }
+    ],
+    "name": "I20261215-0046",
+    "owner": "WL",
+    "parentName": "I20261215-0046",
+    "priority": "1",
+    "reasonId": 20,
+    "reasonName": "Schadhaftes Fahrzeug",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "U2"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 302,
+      "lineName": "U2",
+      "vehicleType": "ptMetro"
+     }
+    ],
+    "relatedStops": [
+     4277
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-15T17:18:00.000+0100",
+     "lastUpdate": "2026-12-15T17:18:00.000+0100",
+     "resume": "2026-12-15T17:17:00.000+0100",
+     "start": "2026-12-15T17:17:00.000+0100"
+    },
+    "title": "U2: Verspätungen"
    },
    {
     "alertCause": "undefined alert cause",

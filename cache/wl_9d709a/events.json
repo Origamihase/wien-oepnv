@@ -470,24 +470,24 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
-    "title": "2: Fremder Verkehrsunfall",
-    "description": "Linie 2: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "title": "32A: Fahrzeugausfall wegen Vandalismus",
+    "description": "Linie 32A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Fahrzeugausfall wegen Vandalismus.",
     "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "0749610181f65ab0658c177429fbd2fa37ffe19a156e13edf490d50626a4aa1b",
-    "pubDate": "2026-12-15T15:50:00+01:00",
-    "starts_at": "2026-12-15T15:50:00+01:00",
+    "guid": "aea126300dc576fa87b44015616c723bd3b1b524998213bf4ecdde70a1d157f0",
+    "pubDate": "2026-12-15T17:05:00+01:00",
+    "starts_at": "2026-12-15T17:05:00+01:00",
     "ends_at": null,
-    "_identity": "wl|störung|L=2|D=2026-12-15|TK=2 fremder verkehrsunfall",
+    "_identity": "wl|störung|L=32A|D=2026-12-15|TK=32a fahrzeugausfall wegen vandalismus",
     "_wl_ids": [
-      "I20261215-0037"
+      "I20261215-0043"
     ],
-    "_incident_start": "2026-12-15T15:50:00+01:00"
+    "_incident_start": "2026-12-15T17:05:00+01:00"
   },
   {
     "source": "Wiener Linien",
     "category": "Störung",
     "title": "43: Verkehrsunfall",
-    "description": "Linie 43: Betrieb nur zwischen Schottentor U und Hernals, Wattgasse. Ersatz: Linien 2, 9, 44A. Voraussichtliche Dauer: 17:30 Uhr. Grund: Verkehrsunfall im Bereich Hernalser Hauptstraße 168.",
+    "description": "Linie 43: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
     "link": "https://www.wienerlinien.at/betriebsinfo",
     "guid": "de57d7fc844121db03d0e532febfd7d62faf7f8cc5ced1951f3e1470fcd4d6c8",
     "pubDate": "2026-12-15T16:17:00+01:00",
@@ -538,6 +538,22 @@
       "I20261215-0042"
     ],
     "_incident_start": "2026-12-15T16:38:00+01:00"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
+    "title": "62A: Polizeieinsatz",
+    "description": "Linie 62A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Polizeieinsatz.",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "8d32bf253eb361fad3cf7ab04e3d566120cac23962eabe72fe27664af6ff30e4",
+    "pubDate": "2026-12-15T17:17:00+01:00",
+    "starts_at": "2026-12-15T17:17:00+01:00",
+    "ends_at": null,
+    "_identity": "wl|störung|L=62A|D=2026-12-15|TK=polizeieinsatz",
+    "_wl_ids": [
+      "I20261215-0045"
+    ],
+    "_incident_start": "2026-12-15T17:17:00+01:00"
   },
   {
     "source": "Wiener Linien",
@@ -598,6 +614,22 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
+    "title": "U2: Verspätungen",
+    "description": "Linie U2: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "1a8c5ac23197d9454e26b35fea58b6015cacd04ee11d468a3abaf8d3554000c1",
+    "pubDate": "2026-12-15T17:17:00+01:00",
+    "starts_at": "2026-12-15T17:17:00+01:00",
+    "ends_at": null,
+    "_identity": "wl|störung|L=U2|D=2026-12-15|TK=u2 verspätungen",
+    "_wl_ids": [
+      "I20261215-0046"
+    ],
+    "_incident_start": "2026-12-15T17:17:00+01:00"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
     "title": "U3: Verspätungen",
     "description": "Linie U3: Unregelmäßige Intervalle in beiden Richtungen. Grund: Betriebsstörung.",
     "link": "https://www.wienerlinien.at/betriebsinfo",
@@ -610,22 +642,6 @@
       "I20261215-0039"
     ],
     "_incident_start": "2026-12-15T16:12:00+01:00"
-  },
-  {
-    "source": "Wiener Linien",
-    "category": "Störung",
-    "title": "U6: Verspätungen",
-    "description": "Linie U6: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
-    "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "7372c47df614588c23190a3b67df161df4e4d2f811b00ee43371fce213e6463e",
-    "pubDate": "2026-12-15T14:36:00+01:00",
-    "starts_at": "2026-12-15T14:36:00+01:00",
-    "ends_at": null,
-    "_identity": "wl|störung|L=U6|D=2026-12-15|TK=u6 verspätungen",
-    "_wl_ids": [
-      "I20261215-0035"
-    ],
-    "_incident_start": "2026-12-15T14:36:00+01:00"
   },
   {
     "source": "Wiener Linien",
