@@ -3,25 +3,29 @@
  "description": "Display-board tickers (stoerungkurz) of Wiener-Linien incidents WL marked resolved. src/providers/wl_resolved.py drops them while WL still sends them; key = name|start|title. owners: name|start of each ticker -> the incident its start dates, the ticker's title then and, for a ticker rewritten for a newer incident, that incident's begin (rewritten_starts).",
  "tickers": [],
  "owners": {
-  "R367-105|2026-12-15T19:31:36.000+0100": {
-   "incident": "I20261215-0055",
-   "title": "Fahrtbehinderung\nFalschparker"
+  "R230-143|2026-12-15T20:40:41.000+0100": {
+   "incident": "I20261215-0057",
+   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
   },
-  "R374-105|2026-12-15T19:31:36.000+0100": {
-   "incident": "I20261215-0055",
-   "title": "Fahrtbehinderung\nFalschparker"
+  "R231-143|2026-12-15T20:40:41.000+0100": {
+   "incident": "I20261215-0057",
+   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
   },
-  "R375-105|2026-12-15T19:31:36.000+0100": {
-   "incident": "I20261215-0055",
-   "title": "Fahrtbehinderung\nFalschparker"
+  "R232-143|2026-12-15T20:40:41.000+0100": {
+   "incident": "I20261215-0057",
+   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
   },
-  "R377-105|2026-12-15T19:31:36.000+0100": {
-   "incident": "I20261215-0055",
-   "title": "Fahrtbehinderung\nFalschparker"
+  "R233-143|2026-12-15T20:40:41.000+0100": {
+   "incident": "I20261215-0057",
+   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
   },
-  "R379-105|2026-12-15T19:31:36.000+0100": {
-   "incident": "I20261215-0055",
-   "title": "Fahrtbehinderung\nFalschparker"
+  "R234-143|2026-12-15T20:40:41.000+0100": {
+   "incident": "I20261215-0057",
+   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+  },
+  "R235-143|2026-12-15T20:40:41.000+0100": {
+   "incident": "I20261215-0057",
+   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
   }
  }
 }
