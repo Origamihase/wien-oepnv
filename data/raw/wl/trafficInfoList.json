@@ -6,7 +6,7 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261215-0005, I20261215-0006, I20261215-0007, I20261215-0008, I20261215-0009-F01, I20261215-0010, I20261215-0011"
+    "trafficInfoNameList": "I20261215-0005, I20261215-0008, I20261215-0011, I20261215-0010, I20261215-0006, I20261215-0007, I20261215-0009-F01, I20261215-0013-F01"
    },
    {
     "id": 3,
@@ -108,7 +108,8 @@
     "status": "active",
     "time": {
      "created": "2026-12-15T07:16:00.000+0100",
-     "lastUpdate": "2026-12-15T07:16:00.000+0100",
+     "end": "2026-12-15T09:25:00.000+0100",
+     "lastUpdate": "2026-12-15T08:48:00.000+0100",
      "resume": "2026-12-15T07:15:00.000+0100",
      "start": "2026-12-15T07:15:00.000+0100"
     },
@@ -153,7 +154,8 @@
     "status": "active",
     "time": {
      "created": "2026-12-15T07:17:00.000+0100",
-     "lastUpdate": "2026-12-15T07:17:00.000+0100",
+     "end": "2026-12-15T09:25:00.000+0100",
+     "lastUpdate": "2026-12-15T08:50:00.000+0100",
      "resume": "2026-12-15T07:17:00.000+0100",
      "start": "2026-12-15T07:17:00.000+0100"
     },
@@ -246,8 +248,8 @@
     "status": "active",
     "time": {
      "created": "2026-12-15T07:37:00.000+0100",
-     "lastUpdate": "2026-12-15T07:37:00.000+0100",
-     "resume": "2026-12-15T07:37:00.000+0100",
+     "end": "2026-12-15T09:35:00.000+0100",
+     "lastUpdate": "2026-12-15T08:54:00.000+0100",
      "start": "2026-12-15T07:36:00.000+0100"
     },
     "title": "U3: Rettungseinsatz"
@@ -257,18 +259,17 @@
     "alertCauseId": 53,
     "attributes": {
      "relatedLineTypes": {
-      "49": "ptTram",
-      "52": "ptTram"
+      "49": "ptTram"
      }
     },
-    "description": "Linie 49: Unregelmäßige Intervalle in beiden Richtungen. Linie 52: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
-    "descriptionHTML": "<p><strong>Linie 49:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br><br><strong>Linie 52:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Schadhaftes Fahrzeug.</p>",
+    "description": "Linie 49: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
+    "descriptionHTML": "<p><strong>Linie 49:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Schadhaftes Fahrzeug.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p><strong>Linie 49:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br><br><strong>Linie 52:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Schadhaftes Fahrzeug.</p>",
-       "descriptionPlain": "Linie 49: Unregelmäßige Intervalle in beiden Richtungen. Linie 52: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
-       "title": "49, 52: Verspätungen"
+       "descriptionHtml": "<p><strong>Linie 49:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Schadhaftes Fahrzeug.</p>",
+       "descriptionPlain": "Linie 49: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
+       "title": "49: Verspätungen"
       }
      }
     ],
@@ -280,29 +281,23 @@
     "reasonName": "Schadhaftes Fahrzeug",
     "refTrafficInfoCategoryId": 2,
     "relatedLines": [
-     "49",
-     "52"
+     "49"
     ],
     "relatedLinesDetails": [
      {
       "lineId": 149,
       "lineName": "49",
       "vehicleType": "ptTram"
-     },
-     {
-      "lineId": 152,
-      "lineName": "52",
-      "vehicleType": "ptTram"
      }
     ],
     "status": "active",
     "time": {
      "created": "2026-12-15T07:47:00.000+0100",
-     "lastUpdate": "2026-12-15T07:47:00.000+0100",
+     "lastUpdate": "2026-12-15T08:35:00.000+0100",
      "resume": "2026-12-15T07:46:00.000+0100",
      "start": "2026-12-15T07:46:00.000+0100"
     },
-    "title": "49, 52: Verspätungen"
+    "title": "49: Verspätungen"
    },
    {
     "alertCause": "defective vehicle",
@@ -348,6 +343,54 @@
      "start": "2026-12-15T08:03:00.000+0100"
     },
     "title": "3A: Verspätungen"
+   },
+   {
+    "alertCause": "miscellaneous",
+    "alertCauseId": 137,
+    "attributes": {
+     "relatedLineTypes": {
+      "U1": "ptMetro"
+     }
+    },
+    "description": "Linie U1: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie U1: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie U1: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie U1: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "U1: Betriebsstörung"
+      }
+     }
+    ],
+    "name": "I20261215-0013-F01",
+    "owner": "WL",
+    "parentName": "I20261215-0013",
+    "priority": "1",
+    "reasonId": 14,
+    "reasonName": "Betriebsstörung",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "U1"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 301,
+      "lineName": "U1",
+      "vehicleType": "ptMetro"
+     }
+    ],
+    "relatedStops": [
+     4117
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-15T08:42:00.000+0100",
+     "end": "2026-12-15T09:40:00.000+0100",
+     "lastUpdate": "2026-12-15T08:54:00.000+0100",
+     "start": "2026-12-15T08:41:00.000+0100"
+    },
+    "title": "U1: Betriebsstörung"
    },
    {
     "alertCause": "undefined alert cause",
