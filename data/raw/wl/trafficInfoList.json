@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261215-0058"
+    "trafficInfoNameList": "I20261215-0058-F01"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R293-474, R3886-480, R1542-152, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R293-474, R3886-480, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -32,18 +32,18 @@
       "52": "ptTram"
      }
     },
-    "description": "Linie 52: Fahrtbehinderung in Richtung Baumgarten. Voraussichtliche Dauer: 23:50 Uhr. Grund: Rettungseinsatz im Haltestellenbereich Lützowgasse.",
-    "descriptionHTML": "<p><strong>Linie 52:</strong><br>Fahrtbehinderung in Richtung Baumgarten.<br></p><p>Voraussichtliche Dauer: 23:50 Uhr.</p><p>Grund: Rettungseinsatz im Haltestellenbereich Lützowgasse.</p>",
+    "description": "Linie 52: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 52: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p><strong>Linie 52:</strong><br>Fahrtbehinderung in Richtung Baumgarten.<br></p><p>Voraussichtliche Dauer: 23:50 Uhr.</p><p>Grund: Rettungseinsatz im Haltestellenbereich Lützowgasse.</p>",
-       "descriptionPlain": "Linie 52: Fahrtbehinderung in Richtung Baumgarten. Voraussichtliche Dauer: 23:50 Uhr. Grund: Rettungseinsatz im Haltestellenbereich Lützowgasse.",
+       "descriptionHtml": "<p>Linie 52: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 52: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
        "title": "52: Rettungseinsatz"
       }
      }
     ],
-    "name": "I20261215-0058",
+    "name": "I20261215-0058-F01",
     "owner": "WL",
     "parentName": "I20261215-0058",
     "priority": "1",
@@ -65,34 +65,12 @@
     ],
     "status": "active",
     "time": {
-     "created": "2026-12-15T23:25:00.000+0100",
-     "lastUpdate": "2026-12-15T23:25:00.000+0100",
+     "created": "2026-12-15T23:39:00.000+0100",
+     "end": "2026-12-16T00:06:00.000+0100",
+     "lastUpdate": "2026-12-15T23:40:00.000+0100",
      "start": "2026-12-15T23:24:00.000+0100"
     },
     "title": "52: Rettungseinsatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
-    "name": "R1542-152",
-    "owner": "WL",
-    "parentName": "R1542-152",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "52"
-    ],
-    "relatedStops": [
-     1542
-    ],
-    "time": {
-     "end": "2026-12-15T23:59:59.000+0100",
-     "start": "2026-12-15T23:25:01.000+0100"
-    },
-    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
    },
    {
     "alertCause": "undefined alert cause",
@@ -112,7 +90,7 @@
      293
     ],
     "time": {
-     "end": "2026-12-15T23:59:59.000+0100",
+     "end": "2026-12-16T23:59:59.000+0100",
      "start": "2026-12-12T00:00:23.000+0100"
     },
     "title": "Bauarbeiten\nEinstieg Leberstraße vor S-Bahn-Gebäude"
@@ -135,7 +113,7 @@
      3886
     ],
     "time": {
-     "end": "2026-12-15T23:59:59.000+0100",
+     "end": "2026-12-16T23:59:59.000+0100",
      "start": "2026-12-12T00:00:24.000+0100"
     },
     "title": "Bauarbeiten\nBetrieb ab Vivariumstraße 2"
