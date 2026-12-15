@@ -6,7 +6,7 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261215-0003"
+    "trafficInfoNameList": "I20261215-0003, I20261215-0004"
    },
    {
     "id": 3,
@@ -68,6 +68,58 @@
      "start": "2026-12-15T05:40:00.000+0100"
     },
     "title": "35A: Rettungseinsatz"
+   },
+   {
+    "alertCause": "defective vehicle",
+    "alertCauseId": 53,
+    "attributes": {
+     "relatedLineTypes": {
+      "11": "ptTram",
+      "71": "ptTram"
+     }
+    },
+    "description": "Linie 11: Unregelmäßige Intervalle in beiden Richtungen. Linie 71: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
+    "descriptionHTML": "<p><strong>Linie 11:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br><br><strong>Linie 71:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Schadhaftes Fahrzeug.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p><strong>Linie 11:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br><br><strong>Linie 71:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Schadhaftes Fahrzeug.</p>",
+       "descriptionPlain": "Linie 11: Unregelmäßige Intervalle in beiden Richtungen. Linie 71: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
+       "title": "11, 71: Verspätungen"
+      }
+     }
+    ],
+    "name": "I20261215-0004",
+    "owner": "WL",
+    "parentName": "I20261215-0004",
+    "priority": "1",
+    "reasonId": 20,
+    "reasonName": "Schadhaftes Fahrzeug",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "11",
+     "71"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 111,
+      "lineName": "11",
+      "vehicleType": "ptTram"
+     },
+     {
+      "lineId": 171,
+      "lineName": "71",
+      "vehicleType": "ptTram"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-15T06:21:00.000+0100",
+     "lastUpdate": "2026-12-15T06:21:00.000+0100",
+     "resume": "2026-12-15T06:20:00.000+0100",
+     "start": "2026-12-15T06:20:00.000+0100"
+    },
+    "title": "11, 71: Verspätungen"
    },
    {
     "alertCause": "undefined alert cause",
