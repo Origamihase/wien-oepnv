@@ -2,5 +2,62 @@
  "version": 1,
  "description": "Display-board tickers (stoerungkurz) of Wiener-Linien incidents WL marked resolved. src/providers/wl_resolved.py drops them while WL still sends them; key = name|start|title. owners: name|start of each ticker -> the incident its start dates, the ticker's title then and, for a ticker rewritten for a newer incident, that incident's begin (rewritten_starts).",
  "tickers": [],
- "owners": {}
+ "owners": {
+  "R2203-112|2026-12-15T12:16:53.000+0100": {
+   "incident": "I20261215-0026",
+   "title": "Polizeieinsatz\nBetrieb ab Jägerstraße"
+  },
+  "R2204-112|2026-12-15T12:17:23.000+0100": {
+   "incident": "I20261215-0026",
+   "title": "Polizeieinsatz\nZüge halten bei Linie 31"
+  },
+  "R345-105|2026-12-15T12:14:24.000+0100": {
+   "incident": "I20261215-0026",
+   "title": "Polizeieinsatz\nBetrieb ab Klosterneuburger Str., Wallensteinstr."
+  },
+  "R346-105|2026-12-15T12:14:24.000+0100": {
+   "incident": "I20261215-0026",
+   "title": "Polizeieinsatz\nBetrieb ab Klosterneuburger Str., Wallensteinstr."
+  },
+  "R347-105|2026-12-15T12:14:24.000+0100": {
+   "incident": "I20261215-0026",
+   "title": "Polizeieinsatz\nBetrieb ab Klosterneuburger Str., Wallensteinstr."
+  },
+  "R349-105|2026-12-15T12:14:24.000+0100": {
+   "incident": "I20261215-0026",
+   "title": "Polizeieinsatz\nBetrieb ab Klosterneuburger Str., Wallensteinstr."
+  },
+  "R350-105|2026-12-15T12:14:24.000+0100": {
+   "incident": "I20261215-0026",
+   "title": "Polizeieinsatz\nBetrieb ab Klosterneuburger Str., Wallensteinstr."
+  },
+  "R351-105|2026-12-15T12:16:24.000+0100": {
+   "incident": "I20261215-0026",
+   "title": "Polizeieinsatz\nEinstieg bei Klosterneuburger Str."
+  },
+  "R386-105|2026-12-15T12:13:23.000+0100": {
+   "incident": "I20261215-0026",
+   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+  },
+  "R387-105|2026-12-15T12:13:23.000+0100": {
+   "incident": "I20261215-0026",
+   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+  },
+  "R387-112|2026-12-15T12:17:53.000+0100": {
+   "incident": "I20261215-0026",
+   "title": "Polizeieinsatz\nUmleitung über Klosterneuburger Straße"
+  },
+  "R388-105|2026-12-15T12:13:23.000+0100": {
+   "incident": "I20261215-0026",
+   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+  },
+  "R390-105|2026-12-15T12:13:23.000+0100": {
+   "incident": "I20261215-0026",
+   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+  },
+  "R392-105|2026-12-15T12:13:23.000+0100": {
+   "incident": "I20261215-0026",
+   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+  }
+ }
 }
