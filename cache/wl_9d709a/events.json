@@ -458,22 +458,6 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
-    "title": "1/2/71/D: Demonstration",
-    "description": "Linie 1:Umleitung in Richtung Stefan-Fadinger-PlatzWende über Börse und Umleitung bis Resselgasseüber Schwedenplatz U und Schwarzenbergplatz.Einstieg am Karlsplatz U (bei Linie 4A) möglich.Umleitung in Richtung Prater Hauptalleezwischen Karlsplatz U und Julius-Raab-Platz über Schwarzenbergplatz und Stubentor U.Fahrgäste zwischen Börse und Schwedenplatz mit dem Ziel Prater Hauptallee müssen am Julius-Raab-Platz in einen anderen Zug der Linie 1 umsteigen.Linie 2:Kein Betrieb zwischen Josefstädter Straße U und Schwedenplatz U.Linie D:Umleitung in beiden Richtungenzwischen Schwarzenbergplatz und Börseüber Stubentor U und Schwedenplatz U.Linie 71:Betrieb nur zwischen Kaiserebersdorf und Schwarzenbergplatz.Ersatz: Linien bitte die U-Bahnlinien.Voraussichtliche Dauer: Nicht absehbar.Grund: Demonstration im Bereich Kärntner Ring.",
-    "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "bd71556f0b3999c4b9221f396e4a62b33873bc5ae8eb0b8775cbaad78170136b",
-    "pubDate": "2026-12-15T17:32:00+01:00",
-    "starts_at": "2026-12-15T17:32:00+01:00",
-    "ends_at": null,
-    "_identity": "wl|störung|L=1,2,71,D|D=2026-12-15|TK=demonstration",
-    "_wl_ids": [
-      "I20261215-0047"
-    ],
-    "_incident_start": "2026-12-15T17:32:00+01:00"
-  },
-  {
-    "source": "Wiener Linien",
-    "category": "Störung",
     "title": "18: Haltestelle Stadionbrücke im Rahmen des Straßenbahn-Neubaus der Linie 18 aufgelassen. Bitte auf nahegelegene Haltestellen ausweichen.",
     "description": "Haltestelle Stadionbrücke im Rahmen des Straßenbahn-Neubaus der Linie 18 aufgelassen. Bitte auf nahegelegene Haltestellen ausweichen.",
     "link": "https://www.wienerlinien.at/betriebsinfo",
@@ -486,6 +470,22 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
+    "title": "1: Demonstration Betrieb ab Resselgasse bzw. Karlsplatz",
+    "description": "Linie 1: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "8cc22bbfd84d131d38143c70f680c24d1c39fbf1fe455e06a3f50824d8ce8e3c",
+    "pubDate": "2026-12-15T17:32:00+01:00",
+    "starts_at": "2026-12-15T17:42:23+01:00",
+    "ends_at": null,
+    "_identity": "wl|störung|L=1|D=2026-12-15|TK=demonstration",
+    "_wl_ids": [
+      "I20261215-0047"
+    ],
+    "_incident_start": "2026-12-15T17:32:00+01:00"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
     "title": "2: Demonstratin Einstieg mittleres Gleis",
     "description": "Demonstratin\nEinstieg mittleres Gleis",
     "link": "https://www.wienerlinien.at/betriebsinfo",
@@ -494,6 +494,22 @@
     "starts_at": "2026-12-15T17:37:53+01:00",
     "ends_at": "2026-12-15T20:00:00+01:00",
     "_identity": "wl|störung|L=2|D=2026-12-15|TK=demonstratin einstieg mittleres gleis"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
+    "title": "2: Demonstration Betrieb ab Josefstädter Straße",
+    "description": "Linie 2: Kein Betrieb zwischen Josefstädter Straße U und Schwedenplatz U. Ersatz: Linien die U-Bahnlinien. Voraussichtliche Dauer: Nicht absehbar. Grund: Demonstration im Bereich Kärntner Ring.",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "3629ca20a95831a63570d0cdaf8f90603b749ac7933bdfaee0e7e19c548af3ca",
+    "pubDate": "2026-12-15T17:32:00+01:00",
+    "starts_at": "2026-12-15T17:37:23+01:00",
+    "ends_at": null,
+    "_identity": "wl|störung|L=2|D=2026-12-15|TK=demonstration",
+    "_wl_ids": [
+      "I20261215-0047"
+    ],
+    "_incident_start": "2026-12-15T17:32:00+01:00"
   },
   {
     "source": "Wiener Linien",
@@ -542,30 +558,6 @@
       "I20261215-0040"
     ],
     "_incident_start": "2026-12-15T16:17:00+01:00"
-  },
-  {
-    "source": "Wiener Linien",
-    "category": "Störung",
-    "title": "43: Fahrtbehinderung Verkehrsunfall",
-    "description": "Fahrtbehinderung\nVerkehrsunfall",
-    "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "cc281c6508ba062820ee6ec97a11514a795c1ba829397c43d3f8f6719026c771",
-    "pubDate": "2026-12-15T16:18:16+01:00",
-    "starts_at": "2026-12-15T16:18:45+01:00",
-    "ends_at": "2026-12-15T19:00:00+01:00",
-    "_identity": "wl|störung|L=43|D=2026-12-15|TK=fahrtbehinderung verkehrsunfall"
-  },
-  {
-    "source": "Wiener Linien",
-    "category": "Störung",
-    "title": "43: Verkehrsunfall Betrieb ab Hernals, Wattgasse",
-    "description": "Verkehrsunfall\nBetrieb ab Hernals, Wattgasse",
-    "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "dc400d8f0d8308ab0b18ee732e18f30c7067a22729926c8ac21ee82719135d09",
-    "pubDate": "2026-12-15T16:18:46+01:00",
-    "starts_at": "2026-12-15T16:18:46+01:00",
-    "ends_at": "2026-12-15T19:00:00+01:00",
-    "_identity": "wl|störung|L=43|D=2026-12-15|TK=verkehrsunfall betrieb ab hernals wattgasse"
   },
   {
     "source": "Wiener Linien",
@@ -634,6 +626,22 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
+    "title": "71: Demonstration Betrieb ab Schwarzenbergplatz",
+    "description": "Linie 71: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "c3bc1799723b116ebf4b83b471a9da3fca2e1fd490f9c8a631a88fa52b77863a",
+    "pubDate": "2026-12-15T17:32:00+01:00",
+    "starts_at": "2026-12-15T17:36:52+01:00",
+    "ends_at": null,
+    "_identity": "wl|störung|L=71|D=2026-12-15|TK=demonstration",
+    "_wl_ids": [
+      "I20261215-0047"
+    ],
+    "_incident_start": "2026-12-15T17:32:00+01:00"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
     "title": "74A: Einstieg Leberstraße vor S-Bahn-Gebäude",
     "description": "Bauarbeiten\nEinstieg Leberstraße vor S-Bahn-Gebäude",
     "link": "https://www.wienerlinien.at/betriebsinfo",
@@ -658,18 +666,46 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
-    "title": "9: Fahrtbehinderung Falschparker",
+    "title": "9: Falschparker",
     "description": "Linie 9: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
     "link": "https://www.wienerlinien.at/betriebsinfo",
     "guid": "abc04ceb8ce4222ae87d913017de666c1c7b4270cf4d71087618d14cd9b72386",
     "pubDate": "2026-12-15T17:52:00+01:00",
-    "starts_at": "2026-12-15T17:53:57+01:00",
+    "starts_at": "2026-12-15T17:52:00+01:00",
     "ends_at": null,
     "_identity": "wl|störung|L=9|D=2026-12-15|TK=falschparker",
     "_wl_ids": [
       "I20261215-0048"
     ],
     "_incident_start": "2026-12-15T17:52:00+01:00"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
+    "title": "D: Demonstration Betrieb ab Schwarzenbergplatz",
+    "description": "Linie D: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "23617704b0adedf9ec79e6ea20280c4a9295bcef03cad548c5faed81118dda8e",
+    "pubDate": "2026-12-15T17:32:00+01:00",
+    "starts_at": "2026-12-15T17:40:23+01:00",
+    "ends_at": null,
+    "_identity": "wl|störung|L=D|D=2026-12-15|TK=demonstration",
+    "_wl_ids": [
+      "I20261215-0047"
+    ],
+    "_incident_start": "2026-12-15T17:32:00+01:00"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
+    "title": "D: Demonstration Umleitung! Züge halten gegenüber (Richtung Schottenring )",
+    "description": "Demonstration\nUmleitung! Züge halten gegenüber (Richtung Schottenring >)",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "a945ae1c98c627e464cfe1be0435b068f6048bc818f57fce202c9dfe2427afa1",
+    "pubDate": "2026-12-15T17:38:53+01:00",
+    "starts_at": "2026-12-15T17:38:53+01:00",
+    "ends_at": "2026-12-15T20:15:00+01:00",
+    "_identity": "wl|störung|L=D|D=2026-12-15|TK=demonstration umleitung"
   },
   {
     "source": "Wiener Linien",
