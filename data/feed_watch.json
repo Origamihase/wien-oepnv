@@ -1,32 +1,28 @@
 {
  "version": 1,
  "description": "Feed-Wächter (scripts/feed_watch.py): the rules the last Update run broke, with the state the next run needs. A finding is a note; the feed is never changed. See docs/reference/feed_watch.md.",
- "updated": "2026-12-15T23:01:05.401735+00:00",
- "built": "2026-12-16T00:00:51+01:00",
+ "updated": "2026-12-15T23:30:39.462496+00:00",
+ "built": "2026-12-16T00:30:33+01:00",
  "findings": [
   {
    "rule": "quelle-einbruch",
    "title": "Quelle liefert deutlich weniger",
    "rank": "Quelle",
    "subject": "wl-stoerungen",
-   "text": "8 Meldungen, üblich 31"
+   "text": "7 Meldungen, üblich 31"
   }
  ],
  "rules": {
   "quelle-einbruch": {
    "since": "2026-12-15T21:00:44.939271+00:00",
-   "last": "2026-12-15T23:01:05.401735+00:00",
+   "last": "2026-12-15T23:30:39.462496+00:00",
    "held_runs": 0,
    "issue": 2261
   }
  },
  "previous_feed": {
-  "built": "2026-12-16T00:00:51+01:00",
+  "built": "2026-12-16T00:30:33+01:00",
   "items": [
-   {
-    "title": "52: Rettungseinsatz",
-    "time_line": "Heute"
-   },
    {
     "title": "S80: Wien Hütteldorf ↔ Wien Meidling",
     "time_line": "Bis 11.12.2027"
@@ -61,6 +57,10 @@
    },
    {
     "title": "74A: Rabengasse",
+    "time_line": "Seit 16.11."
+   },
+   {
+    "title": "74A: Viehmarktgasse",
     "time_line": "Seit 16.11."
    }
   ]
@@ -6786,17 +6786,37 @@
     "oebb": 9,
     "wl": 43
    }
+  },
+  {
+   "t": "2026-12-15T23:30:39.462496+00:00",
+   "raw": {
+    "wl-stoerungen": 7,
+    "wl-hinweise": 81,
+    "oebb": 122,
+    "baustellen-linien": 36,
+    "baustellen-punkte": 9
+   },
+   "discarded": {
+    "wl": 29,
+    "oebb": 103,
+    "baustellen": 41
+   },
+   "cache": {
+    "baustellen": 2,
+    "oebb": 9,
+    "wl": 42
+   }
   }
  ],
  "fetch": {
   "wl": {
-   "last_ok": "2026-12-15T23:01:05.401735+00:00"
+   "last_ok": "2026-12-15T23:30:39.462496+00:00"
   },
   "oebb": {
-   "last_ok": "2026-12-15T23:01:05.401735+00:00"
+   "last_ok": "2026-12-15T23:30:39.462496+00:00"
   },
   "baustellen": {
-   "last_ok": "2026-12-15T23:01:05.401735+00:00"
+   "last_ok": "2026-12-15T23:30:39.462496+00:00"
   }
  }
 }
