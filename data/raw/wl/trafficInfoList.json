@@ -6,7 +6,7 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261215-0020, I20261215-0015-F01, I20261215-0014"
+    "trafficInfoNameList": "I20261215-0022, I20261215-0020, I20261215-0014"
    },
    {
     "id": 3,
@@ -63,59 +63,12 @@
     "status": "active",
     "time": {
      "created": "2026-12-15T09:00:00.000+0100",
-     "lastUpdate": "2026-12-15T09:00:00.000+0100",
+     "end": "2026-12-15T11:55:00.000+0100",
+     "lastUpdate": "2026-12-15T11:29:00.000+0100",
      "resume": "2026-12-15T09:00:00.000+0100",
      "start": "2026-12-15T09:00:00.000+0100"
     },
     "title": "U6: Betriebsstörung"
-   },
-   {
-    "alertCause": "police activity",
-    "alertCauseId": 3,
-    "attributes": {
-     "relatedLineTypes": {
-      "60": "ptTram"
-     }
-    },
-    "description": "Linie 60: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 60: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 60: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 60: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "60: Polizeieinsatz"
-      }
-     }
-    ],
-    "name": "I20261215-0015-F01",
-    "owner": "WL",
-    "parentName": "I20261215-0015",
-    "priority": "1",
-    "reasonId": 47,
-    "reasonName": "Polizeieinsatz",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "60"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 160,
-      "lineName": "60",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "relatedStops": [
-     1616
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-15T09:31:00.000+0100",
-     "end": "2026-12-15T11:09:00.000+0100",
-     "lastUpdate": "2026-12-15T10:27:00.000+0100",
-     "start": "2026-12-15T09:04:00.000+0100"
-    },
-    "title": "60: Polizeieinsatz"
    },
    {
     "alertCause": "defective vehicle",
@@ -159,11 +112,57 @@
     "status": "active",
     "time": {
      "created": "2026-12-15T10:24:00.000+0100",
-     "lastUpdate": "2026-12-15T10:24:00.000+0100",
+     "end": "2026-12-15T11:59:00.000+0100",
+     "lastUpdate": "2026-12-15T11:28:00.000+0100",
      "resume": "2026-12-15T10:24:00.000+0100",
      "start": "2026-12-15T10:24:00.000+0100"
     },
     "title": "U3: Verspätungen"
+   },
+   {
+    "alertCause": "vandalism",
+    "alertCauseId": 16,
+    "attributes": {
+     "relatedLineTypes": {
+      "U1": "ptMetro"
+     }
+    },
+    "description": "Linie U1: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verunreinigung.",
+    "descriptionHTML": "<p><strong>Linie U1:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Verunreinigung.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p><strong>Linie U1:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Verunreinigung.</p>",
+       "descriptionPlain": "Linie U1: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verunreinigung.",
+       "title": "U1: Fahrzeugausfall wegen Verunreinigung"
+      }
+     }
+    ],
+    "name": "I20261215-0022",
+    "owner": "WL",
+    "parentName": "I20261215-0022",
+    "priority": "1",
+    "reasonId": 36,
+    "reasonName": "Verunreinigung",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "U1"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 301,
+      "lineName": "U1",
+      "vehicleType": "ptMetro"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-15T11:26:00.000+0100",
+     "lastUpdate": "2026-12-15T11:26:00.000+0100",
+     "resume": "2026-12-15T11:26:00.000+0100",
+     "start": "2026-12-15T11:26:00.000+0100"
+    },
+    "title": "U1: Fahrzeugausfall wegen Verunreinigung"
    },
    {
     "alertCause": "undefined alert cause",
