@@ -3,6 +3,38 @@
  "description": "Display-board tickers (stoerungkurz) of Wiener-Linien incidents WL marked resolved. src/providers/wl_resolved.py drops them while WL still sends them; key = name|start|title. owners: name|start of each ticker -> the incident its start dates, the ticker's title then and, for a ticker rewritten for a newer incident, that incident's begin (rewritten_starts).",
  "tickers": [],
  "owners": {
+  "R144-140|2026-12-15T12:47:26.000+0100": {
+   "incident": "I20261215-0029",
+   "title": "Verkehrsunfall\nBetrieb ab Währinger Straße, Volksoper U"
+  },
+  "R144-141|2026-12-15T12:47:56.000+0100": {
+   "incident": "I20261215-0029",
+   "title": "Verkehrsunfall\nBetrieb ab Währinger Straße, Volksoper U "
+  },
+  "R146-140|2026-12-15T12:47:26.000+0100": {
+   "incident": "I20261215-0029",
+   "title": "Verkehrsunfall\nBetrieb ab Währinger Straße, Volksoper U"
+  },
+  "R146-141|2026-12-15T12:47:56.000+0100": {
+   "incident": "I20261215-0029",
+   "title": "Verkehrsunfall\nBetrieb ab Währinger Straße, Volksoper U "
+  },
+  "R147-140|2026-12-15T12:47:56.000+0100": {
+   "incident": "I20261215-0029",
+   "title": "Verkehrsunfall\nZüge halten bei der Linie 42"
+  },
+  "R147-141|2026-12-15T12:48:26.000+0100": {
+   "incident": "I20261215-0029",
+   "title": "Verkehrsunfall\nZüge halten bei der Linie 42"
+  },
+  "R187-140|2026-12-15T12:47:26.000+0100": {
+   "incident": "I20261215-0029",
+   "title": "Verkehrsunfall\nBetrieb ab Währinger Straße, Volksoper U"
+  },
+  "R187-141|2026-12-15T12:47:56.000+0100": {
+   "incident": "I20261215-0029",
+   "title": "Verkehrsunfall\nBetrieb ab Währinger Straße, Volksoper U "
+  },
   "R2203-112|2026-12-15T12:16:53.000+0100": {
    "incident": "I20261215-0026",
    "title": "Polizeieinsatz\nBetrieb ab Jägerstraße"
