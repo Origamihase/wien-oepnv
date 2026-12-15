@@ -8,8 +8,21 @@
     <atom:link rel="self" type="application/rss+xml" href="https://origamihase.github.io/wien-oepnv/feed.xml" />
     <language>de</language>
     <copyright>Inoffizielles Projekt ohne Verbindung zu Wiener Linien, ÖBB, Stadt Wien und VOR/VAO; maßgeblich sind die verlinkten Originalmeldungen. Code: MIT-Lizenz. Die Meldungstexte bleiben bei ihren Quellen und sind für den Feed gekürzt und bearbeitet: Wiener Linien und Stadt Wien – data.wien.gv.at (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/), ÖBB (© ÖBB, keine offene Lizenz). GeoRSS-Koordinaten: Datenquelle: ÖBB-Infrastruktur AG (https://infrastruktur.oebb.at/de/; GeoNetz, CC BY 3.0 AT, https://creativecommons.org/licenses/by/3.0/at/deed.de), Wiener Linien (OGD-Haltestellen) und Stadt Wien – data.wien.gv.at (CC BY 4.0). Stammstrecken-Daten: Grundlage ist der VAO-„Start“-Zugang der Verkehrsauskunft Österreich VAO GmbH. Details: https://github.com/Origamihase/wien-oepnv/blob/main/NOTICE.md</copyright>
-    <lastBuildDate>Tue, 15 Dec 2026 14:01:09 +0100</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 14:30:33 +0100</lastBuildDate>
     <ttl>15</ttl>
+    <item>
+      <title><![CDATA[57A: Rettungseinsatz]]></title>
+      <link>https://www.wienerlinien.at/betriebsinfo</link>
+      <guid isPermaLink="false">a2ac5fae7e3f48a67607975b18dba585c5ef50bbf2cc22863a26b7cf93ff0890</guid>
+      <pubDate>Tue, 15 Dec 2026 14:27:00 +0100</pubDate>
+      <source url="https://www.wienerlinien.at/betriebsinfo">Wiener Linien</source>
+      <enclosure url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" length="281823" type="image/jpeg" />
+      <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
+      <ext:first_seen>Tue, 15 Dec 2026 14:27:00 +0100</ext:first_seen>
+      <ext:starts_at>Tue, 15 Dec 2026 14:28:36 +0100</ext:starts_at>
+      <description>Fahrtbehinderung in Richtung Rudolfsheim, Anschützgasse. Voraussichtlich bis 15:00 Uhr. Grund: Rettungseinsatz im Bereich Anschützgasse / Weiglgasse. [Seit 14:27]</description>
+      <content:encoded><![CDATA[Fahrtbehinderung in Richtung Rudolfsheim, Anschützgasse. Voraussichtlich bis 15:00 Uhr. Grund: Rettungseinsatz im Bereich Anschützgasse / Weiglgasse.<br/>[Seit 14:27]]]></content:encoded>
+    </item>
     <item>
       <title><![CDATA[49: Verkehrsunfall]]></title>
       <link>https://www.wienerlinien.at/betriebsinfo</link>
@@ -131,21 +144,6 @@
       <ext:starts_at>Sat, 05 Dec 2026 00:00:00 +0100</ext:starts_at>
       <description>Die Linienführung der Linie N67 wird im Bereich Jochen-Rindt-Straße angepasst. [Seit 05.12.]</description>
       <content:encoded><![CDATA[Die Linienführung der Linie N67 wird im Bereich Jochen-Rindt-Straße angepasst.<br/>[Seit 05.12.]]]></content:encoded>
-    </item>
-    <item>
-      <title><![CDATA[60A/66A/58B/N66: Rudolf-Zeller-Gasse]]></title>
-      <link>https://www.wienerlinien.at/betriebsinfo</link>
-      <guid isPermaLink="false">44ca13935b6bee29bcd82998cdf25520225b7f7173aa660c5dfd88468fba7647</guid>
-      <pubDate>Thu, 03 Dec 2026 12:00:00 +0100</pubDate>
-      <source url="https://www.wienerlinien.at/betriebsinfo">Wiener Linien</source>
-      <enclosure url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" length="281823" type="image/jpeg" />
-      <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
-      <ext:first_seen>Thu, 03 Dec 2026 12:00:00 +0100</ext:first_seen>
-      <ext:starts_at>Wed, 09 Dec 2026 00:00:00 +0100</ext:starts_at>
-      <ext:ends_at>Wed, 16 Dec 2026 12:00:00 +0100</ext:ends_at>
-      <georss:point>48.147514 16.283429</georss:point>
-      <description>Endresstraße 32-34 → Endresstraße vor Schemberggasse. Haltestellenverlegung der Linien 60A, 66A und N66 in Richtung Liesing, sowie 58B in Richtung Hietzing. … [Bis Mi 16.12.]</description>
-      <content:encoded><![CDATA[Endresstraße 32-34 → Endresstraße vor Schemberggasse. Haltestellenverlegung der Linien 60A, 66A und N66 in Richtung Liesing, sowie 58B in Richtung Hietzing. …<br/>[Bis Mi 16.12.]]]></content:encoded>
     </item>
   </channel>
 </rss>

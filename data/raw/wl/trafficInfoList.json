@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261215-0029-F01, I20261215-0029-F02, I20261215-0031, I20261215-0032, I20261215-0033-F01"
+    "trafficInfoNameList": "I20261215-0029-F01, I20261215-0029-F02, I20261215-0031, I20261215-0032, I20261215-0033-F01, I20261215-0034"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R293-474, R3886-480, R1375-149, R1441-149, R1480-149, R1487-149, R1479-149, R1478-149, R1477-149, R1486-149, R1442-149, R1443-149, R1444-149, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R293-474, R3886-480, R1375-149, R1441-149, R1487-149, R1479-149, R1478-149, R1477-149, R1480-149, R1442-149, R1443-149, R1444-149, R1486-149, R1582-457, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -251,6 +251,51 @@
      "start": "2026-12-15T13:38:00.000+0100"
     },
     "title": "49: Verkehrsunfall"
+   },
+   {
+    "alertCause": "emergency medical services",
+    "alertCauseId": 14,
+    "attributes": {
+     "relatedLineTypes": {
+      "57A": "ptBusCity"
+     }
+    },
+    "description": "Linie 57A: Fahrtbehinderung in Richtung Rudolfsheim, Anschützgasse. Voraussichtliche Dauer: 15:00 Uhr. Grund: Rettungseinsatz im Bereich Anschützgasse # Weiglgasse.",
+    "descriptionHTML": "<p>Linie 57A:<br>Fahrtbehinderung in Richtung Rudolfsheim, Anschützgasse.</p><p>Voraussichtliche Dauer: 15:00 Uhr.</p><p>Grund: Rettungseinsatz im Bereich Anschützgasse # Weiglgasse.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 57A:<br>Fahrtbehinderung in Richtung Rudolfsheim, Anschützgasse.</p><p>Voraussichtliche Dauer: 15:00 Uhr.</p><p>Grund: Rettungseinsatz im Bereich Anschützgasse # Weiglgasse.</p>",
+       "descriptionPlain": "Linie 57A: Fahrtbehinderung in Richtung Rudolfsheim, Anschützgasse. Voraussichtliche Dauer: 15:00 Uhr. Grund: Rettungseinsatz im Bereich Anschützgasse # Weiglgasse.",
+       "title": "57A: Rettungseinsatz"
+      }
+     }
+    ],
+    "location": "Anschützgasse / Weiglgasse",
+    "name": "I20261215-0034",
+    "owner": "WL",
+    "parentName": "I20261215-0034",
+    "priority": "1",
+    "reasonId": 9,
+    "reasonName": "Rettungseinsatz",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "57A"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 457,
+      "lineName": "57A",
+      "vehicleType": "ptBusCity"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-15T14:28:00.000+0100",
+     "lastUpdate": "2026-12-15T14:28:00.000+0100",
+     "start": "2026-12-15T14:27:00.000+0100"
+    },
+    "title": "57A: Rettungseinsatz"
    },
    {
     "alertCause": "undefined alert cause",
@@ -504,6 +549,29 @@
      "start": "2026-12-15T13:44:09.000+0100"
     },
     "title": "Fahrtbehinderung\nVerkehrsunfall"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
+    "name": "R1582-457",
+    "owner": "WL",
+    "parentName": "R1582-457",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "57A"
+    ],
+    "relatedStops": [
+     1582
+    ],
+    "time": {
+     "end": "2026-12-15T15:27:00.000+0100",
+     "start": "2026-12-15T14:28:36.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
    },
    {
     "alertCause": "undefined alert cause",
