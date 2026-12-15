@@ -254,14 +254,14 @@
   {
     "source": "Wiener Linien",
     "category": "Hinweis",
-    "title": "60A/66A/58B/N66: Haltestellenverlegung",
+    "title": "60A/66A/58B/N66: Rudolf-Zeller-Gasse",
     "description": "<p><strong><u>Haltestellenverlegung der Linien 60A, 66A und N66 in Richtung Liesing S, sowie 58B in Richtung Hietzing U</u></strong></p><p><strong><u>Haltestelle:</u></strong> Rudolf-Zeller-Gasse</p><p><strong><u>Von:</u></strong> Endresstraße 32-34</p><p><strong><u>Nach:</u></strong> Endresstraße vor Schemberggasse</p><p><strong><u>Dauer:</u></strong> 09. Dezember 2026, etwa 07:00 Uhr bis 16. Dezember 2026, etwa 12:00 Uhr</p><p><strong><u>Grund:</u></strong> Straßenbauarbeiten</p>",
     "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "3e85d7bd343b247e1f5128d149e9fbfa2b19f97cbec5afc4f413f66ca28245be",
+    "guid": "44ca13935b6bee29bcd82998cdf25520225b7f7173aa660c5dfd88468fba7647",
     "pubDate": "2026-12-03T12:00:00+01:00",
     "starts_at": "2026-12-09T00:00:00+01:00",
-    "ends_at": null,
-    "_identity": "wl|hinweis|L=58B,60A,66A,N66|D=2026-12-09|TK=60a 66a 58b n66 haltestellenverlegung"
+    "ends_at": "2026-12-16T12:00:00+01:00",
+    "_identity": "wl|hinweis|L=58B,60A,66A,N66|D=2026-12-09|TK=58b 60a 66a n66 rudolf zeller gasse"
   },
   {
     "source": "Wiener Linien",
@@ -466,22 +466,6 @@
     "starts_at": "2026-11-30T12:02:00+01:00",
     "ends_at": "2027-03-15T01:00:00+01:00",
     "_identity": "wl|hinweis|L=U6|D=2026-11-30|TK=u6 neue donau bahnsteigsanierung"
-  },
-  {
-    "source": "Wiener Linien",
-    "category": "Störung",
-    "title": "11/71: Verspätungen",
-    "description": "Linie 11: Unregelmäßige Intervalle in beiden Richtungen. Linie 71: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
-    "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "d4e3fe6c349b665b97cbde4b8d73172b90fcdb011c9cb9d8c80c70350fe1766e",
-    "pubDate": "2026-12-15T06:20:00+01:00",
-    "starts_at": "2026-12-15T06:20:00+01:00",
-    "ends_at": null,
-    "_identity": "wl|störung|L=11,71|D=2026-12-15|TK=11 71 verspätungen",
-    "_wl_ids": [
-      "I20261215-0004"
-    ],
-    "_incident_start": "2026-12-15T06:20:00+01:00"
   },
   {
     "source": "Wiener Linien",
