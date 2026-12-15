@@ -1,19 +1,27 @@
 {
  "version": 1,
  "description": "Feed-Wächter (scripts/feed_watch.py): the rules the last Update run broke, with the state the next run needs. A finding is a note; the feed is never changed. See docs/reference/feed_watch.md.",
- "updated": "2026-12-15T02:30:46.791962+00:00",
- "built": "2026-12-15T03:30:39+01:00",
- "findings": [],
+ "updated": "2026-12-15T03:00:36.457078+00:00",
+ "built": "2026-12-15T04:00:32+01:00",
+ "findings": [
+  {
+   "rule": "quelle-einbruch",
+   "title": "Quelle liefert deutlich weniger",
+   "rank": "Quelle",
+   "subject": "wl-stoerungen",
+   "text": "11 Meldungen, üblich 32"
+  }
+ ],
  "rules": {
   "quelle-einbruch": {
    "since": "2026-12-14T21:00:51.742906+00:00",
-   "last": "2026-12-15T02:00:57.723648+00:00",
-   "held_runs": 1,
+   "last": "2026-12-15T03:00:36.457078+00:00",
+   "held_runs": 0,
    "issue": 2261
   }
  },
  "previous_feed": {
-  "built": "2026-12-15T03:30:39+01:00",
+  "built": "2026-12-15T04:00:32+01:00",
   "items": [
    {
     "title": "N71: Gleisschaden",
@@ -6778,17 +6786,37 @@
     "oebb": 9,
     "wl": 44
    }
+  },
+  {
+   "t": "2026-12-15T03:00:36.457078+00:00",
+   "raw": {
+    "wl-stoerungen": 11,
+    "wl-hinweise": 74,
+    "oebb": 121,
+    "baustellen-linien": 37,
+    "baustellen-punkte": 9
+   },
+   "discarded": {
+    "wl": 26,
+    "oebb": 102,
+    "baustellen": 42
+   },
+   "cache": {
+    "baustellen": 2,
+    "oebb": 9,
+    "wl": 44
+   }
   }
  ],
  "fetch": {
   "wl": {
-   "last_ok": "2026-12-15T02:30:46.791962+00:00"
+   "last_ok": "2026-12-15T03:00:36.457078+00:00"
   },
   "oebb": {
-   "last_ok": "2026-12-15T02:30:46.791962+00:00"
+   "last_ok": "2026-12-15T03:00:36.457078+00:00"
   },
   "baustellen": {
-   "last_ok": "2026-12-15T02:30:46.791962+00:00"
+   "last_ok": "2026-12-15T03:00:36.457078+00:00"
   }
  }
 }
