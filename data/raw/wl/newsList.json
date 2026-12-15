@@ -13,7 +13,7 @@
     "name": "aufzugsservice",
     "refPoiCategoryGroupId": -1,
     "title": "Aufzugsservice",
-    "trafficInfoNameList": "ftazW_599, ftazW_1018061, ftazW_22, ftazW_354, ftazW_1032342, ftazW_1016611, ftazW_1017120, ftazW_371, ftazW_628, ftazW_17, ftazW_739, ftazW_37, ftazW_1016925, ftazW_18, ftazW_23, ftazW_370, ftazW_629, ftazW_1032355, ftazW_740, ftazW_369, ftazW_603, ftazW_1017121, ftazW_1017125, ftazW_19, ftazW_1016923, ftazW_4, ftazW_368, ftazW_606, ftazW_1018092, ftazW_15, ftazW_1018049, ftazW_1017123, ftazW_735, ftazW_1016924, ftazW_5, ftazW_1017122, ftazW_1018058, ftazW_209, ftazW_572, ftazW_1354337"
+    "trafficInfoNameList": "ftazW_371, ftazW_628, ftazW_17, ftazW_37, ftazW_1016925, ftazW_18, ftazW_23, ftazW_370, ftazW_629, ftazW_1032355, ftazW_740, ftazW_369, ftazW_603, ftazW_1017121, ftazW_1017125, ftazW_19, ftazW_1016923, ftazW_4, ftazW_368, ftazW_606, ftazW_1018092, ftazW_15, ftazW_1017123, ftazW_735, ftazW_1016924, ftazW_5, ftazW_1017122, ftazW_1018058, ftazW_209, ftazW_572, ftazW_1354337"
    }
   ],
   "poiCategoryGroups": [
@@ -2161,45 +2161,6 @@
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
     "attributes": {
-     "ausBis": "15.12.2026 05:15",
-     "ausVon": "15.12.2026 01:15",
-     "location": "U1 Mittelbahnsteig - Ausgang Favoritenstraße",
-     "rbls": [
-      4101,
-      4128
-     ],
-     "reason": "",
-     "relatedLines": [
-      "U1"
-     ],
-     "station": "Reumannplatz",
-     "status": "geplante Wartung",
-     "towards": "U1 beide Richtungen"
-    },
-    "description": "U1 Mittelbahnsteig - Ausgang Favoritenstraße",
-    "elevatorId": "RP 01",
-    "name": "ftazW_1016611",
-    "parentName": "ftazW_1016611",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refPoiCategoryId": -1,
-    "relatedLines": [
-     "U1"
-    ],
-    "relatedStops": [
-     4101,
-     4128
-    ],
-    "time": {
-     "end": "2026-12-15T05:15:00.000+0100",
-     "start": "2026-12-15T01:15:00.000+0100"
-    },
-    "title": "Reumannplatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "attributes": {
      "ausBis": "17.12.2026 00:45",
      "ausVon": "16.12.2026 20:45",
      "location": "1 Bahnsteig Richtung Prater Hauptallee, 62 und Badner Bahn Bahnsteig Richtung Oper, Karlsplatz - Ausgang Laurenzgasse",
@@ -2334,45 +2295,6 @@
      "start": "2026-12-15T20:45:00.000+0100"
     },
     "title": "Eichenstraße"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "attributes": {
-     "ausBis": "15.12.2026 05:15",
-     "ausVon": "15.12.2026 01:15",
-     "location": "U1 Mittelbahnsteig - Ausgang Gitlbauergasse / Kürschnergasse",
-     "rbls": [
-      4184,
-      4189
-     ],
-     "reason": "",
-     "relatedLines": [
-      "U1"
-     ],
-     "station": "Großfeldsiedlung",
-     "status": "geplante Wartung",
-     "towards": "U1 beide Richtungen"
-    },
-    "description": "U1 Mittelbahnsteig - Ausgang Gitlbauergasse / Kürschnergasse",
-    "elevatorId": "GF 02",
-    "name": "ftazW_1017120",
-    "parentName": "ftazW_1017120",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refPoiCategoryId": -1,
-    "relatedLines": [
-     "U1"
-    ],
-    "relatedStops": [
-     4184,
-     4189
-    ],
-    "time": {
-     "end": "2026-12-15T05:15:00.000+0100",
-     "start": "2026-12-15T01:15:00.000+0100"
-    },
-    "title": "Großfeldsiedlung"
    },
    {
     "alertCause": "undefined alert cause",
@@ -2524,38 +2446,6 @@
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
     "attributes": {
-     "ausBis": "17.12.2026 05:15",
-     "ausVon": "17.12.2026 01:15",
-     "location": "Zwischengeschoß - Ausgang Nottendorfergasse",
-     "rbls": [],
-     "reason": "",
-     "relatedLines": [
-      "U3"
-     ],
-     "station": "Erdberg",
-     "status": "geplante Wartung",
-     "towards": ""
-    },
-    "description": "Zwischengeschoß - Ausgang Nottendorfergasse",
-    "elevatorId": "ED 04",
-    "name": "ftazW_1018049",
-    "parentName": "ftazW_1018049",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refPoiCategoryId": -1,
-    "relatedLines": [
-     "U3"
-    ],
-    "time": {
-     "end": "2026-12-17T05:15:00.000+0100",
-     "start": "2026-12-17T01:15:00.000+0100"
-    },
-    "title": "Erdberg"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "attributes": {
      "ausBis": "18.12.2026 00:45",
      "ausVon": "17.12.2026 20:45",
      "location": "U2 Mittelbahnsteig - Zwischengeschoss - Ausgang Taborstraße/Obere Augartenstraße",
@@ -2590,45 +2480,6 @@
      "start": "2026-12-17T20:45:00.000+0100"
     },
     "title": "Taborstraße"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "attributes": {
-     "ausBis": "15.12.2026 05:15",
-     "ausVon": "15.12.2026 01:15",
-     "location": "U2 Mittelbahnsteig - Ausgang Prater",
-     "rbls": [
-      4259,
-      4264
-     ],
-     "reason": "",
-     "relatedLines": [
-      "U2"
-     ],
-     "station": "Messe-Prater",
-     "status": "geplante Wartung",
-     "towards": "U2 beide Richtungen"
-    },
-    "description": "U2 Mittelbahnsteig - Ausgang Prater",
-    "elevatorId": "MS 01",
-    "name": "ftazW_1018061",
-    "parentName": "ftazW_1018061",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refPoiCategoryId": -1,
-    "relatedLines": [
-     "U2"
-    ],
-    "relatedStops": [
-     4259,
-     4264
-    ],
-    "time": {
-     "end": "2026-12-15T05:15:00.000+0100",
-     "start": "2026-12-15T01:15:00.000+0100"
-    },
-    "title": "Messe-Prater"
    },
    {
     "alertCause": "undefined alert cause",
@@ -2670,45 +2521,6 @@
      "start": "2026-12-17T01:15:00.000+0100"
     },
     "title": "Praterstern"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "attributes": {
-     "ausBis": "15.12.2026 05:15",
-     "ausVon": "15.12.2026 01:15",
-     "location": "U2 Mittelbahnsteig - Ausgang Hausfeldstraße, zur Straßenbahnlinie 26 und zu allen Buslinien",
-     "rbls": [
-      4279,
-      4274
-     ],
-     "reason": "",
-     "relatedLines": [
-      "U2"
-     ],
-     "station": "Hausfeldstraße",
-     "status": "geplante Wartung",
-     "towards": "U2 beide Richtungen"
-    },
-    "description": "U2 Mittelbahnsteig - Ausgang Hausfeldstraße, zur Straßenbahnlinie 26 und zu allen Buslinien",
-    "elevatorId": "HU 02",
-    "name": "ftazW_1032342",
-    "parentName": "ftazW_1032342",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refPoiCategoryId": -1,
-    "relatedLines": [
-     "U2"
-    ],
-    "relatedStops": [
-     4279,
-     4274
-    ],
-    "time": {
-     "end": "2026-12-15T05:15:00.000+0100",
-     "start": "2026-12-15T01:15:00.000+0100"
-    },
-    "title": "Hausfeldstraße"
    },
    {
     "alertCause": "undefined alert cause",
@@ -2974,43 +2786,6 @@
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
     "attributes": {
-     "ausBis": "15.12.2026 05:15",
-     "ausVon": "15.12.2026 01:15",
-     "location": "U6 Bahnsteig Richtung Floridsdorf - Ausgang Gumpendorfer Straße",
-     "rbls": [
-      4618
-     ],
-     "reason": "",
-     "relatedLines": [
-      "U6"
-     ],
-     "station": "Gumpendorfer Straße",
-     "status": "geplante Wartung",
-     "towards": "U6 Floridsdorf"
-    },
-    "description": "U6 Bahnsteig Richtung Floridsdorf - Ausgang Gumpendorfer Straße",
-    "elevatorId": "GU 01",
-    "name": "ftazW_22",
-    "parentName": "ftazW_22",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refPoiCategoryId": -1,
-    "relatedLines": [
-     "U6"
-    ],
-    "relatedStops": [
-     4618
-    ],
-    "time": {
-     "end": "2026-12-15T05:15:00.000+0100",
-     "start": "2026-12-15T01:15:00.000+0100"
-    },
-    "title": "Gumpendorfer Straße"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "attributes": {
      "ausBis": "16.12.2026 05:15",
      "ausVon": "16.12.2026 01:15",
      "location": "U6 Bahnsteig Richtung Siebenhirten - Ausgang Sechshauserstraße",
@@ -3043,38 +2818,6 @@
      "start": "2026-12-16T01:15:00.000+0100"
     },
     "title": "Gumpendorfer Straße"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "attributes": {
-     "ausBis": "15.12.2026 05:15",
-     "ausVon": "15.12.2026 01:15",
-     "location": "Zwischengeschoss - Ausgang Kirchengasse",
-     "rbls": [],
-     "reason": "",
-     "relatedLines": [
-      "U3"
-     ],
-     "station": "Neubaugasse",
-     "status": "geplante Wartung",
-     "towards": ""
-    },
-    "description": "Zwischengeschoss - Ausgang Kirchengasse",
-    "elevatorId": "MA 03",
-    "name": "ftazW_354",
-    "parentName": "ftazW_354",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refPoiCategoryId": -1,
-    "relatedLines": [
-     "U3"
-    ],
-    "time": {
-     "end": "2026-12-15T05:15:00.000+0100",
-     "start": "2026-12-15T01:15:00.000+0100"
-    },
-    "title": "Neubaugasse"
    },
    {
     "alertCause": "undefined alert cause",
@@ -3370,45 +3113,6 @@
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
     "attributes": {
-     "ausBis": "15.12.2026 05:15",
-     "ausVon": "15.12.2026 01:15",
-     "location": "U3 Mittelbahnsteig - Ausgang Kendlerstraße",
-     "rbls": [
-      4932,
-      4929
-     ],
-     "reason": "",
-     "relatedLines": [
-      "U3"
-     ],
-     "station": "Kendlerstraße",
-     "status": "geplante Wartung",
-     "towards": "U3 beide Richtungen"
-    },
-    "description": "U3 Mittelbahnsteig - Ausgang Kendlerstraße",
-    "elevatorId": "KR 01",
-    "name": "ftazW_599",
-    "parentName": "ftazW_599",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refPoiCategoryId": -1,
-    "relatedLines": [
-     "U3"
-    ],
-    "relatedStops": [
-     4932,
-     4929
-    ],
-    "time": {
-     "end": "2026-12-15T05:15:00.000+0100",
-     "start": "2026-12-15T01:15:00.000+0100"
-    },
-    "title": "Kendlerstraße"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "attributes": {
      "ausBis": "17.12.2026 00:45",
      "ausVon": "16.12.2026 20:45",
      "location": "U3 Bahnsteig Richtung Simmering - Ausgang Thaliastraße",
@@ -3591,45 +3295,6 @@
      "start": "2026-12-17T01:15:00.000+0100"
     },
     "title": "Nestroyplatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "attributes": {
-     "ausBis": "16.12.2026 00:45",
-     "ausVon": "15.12.2026 20:45",
-     "location": "U3 Mittelbahnsteig - Ausgang Zippererstraße/Simmeringer Hauptstraße",
-     "rbls": [
-      4935,
-      4940
-     ],
-     "reason": "",
-     "relatedLines": [
-      "U3"
-     ],
-     "station": "Zippererstraße",
-     "status": "geplante Wartung",
-     "towards": "U3 beide Richtungen"
-    },
-    "description": "U3 Mittelbahnsteig - Ausgang Zippererstraße/Simmeringer Hauptstraße",
-    "elevatorId": "PP 01",
-    "name": "ftazW_739",
-    "parentName": "ftazW_739",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refPoiCategoryId": -1,
-    "relatedLines": [
-     "U3"
-    ],
-    "relatedStops": [
-     4935,
-     4940
-    ],
-    "time": {
-     "end": "2026-12-16T00:45:00.000+0100",
-     "start": "2026-12-15T20:45:00.000+0100"
-    },
-    "title": "Zippererstraße"
    },
    {
     "alertCause": "undefined alert cause",
