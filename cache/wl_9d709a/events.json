@@ -514,6 +514,22 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
+    "title": "3A: Demonstration",
+    "description": "Linie 3A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Demonstration.",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "969183453a1471d23feb3836e17ffc4d679e0facf90c89fc62f25e3d883968e0",
+    "pubDate": "2026-12-15T18:04:00+01:00",
+    "starts_at": "2026-12-15T18:04:00+01:00",
+    "ends_at": null,
+    "_identity": "wl|störung|L=3A|D=2026-12-15|TK=demonstration",
+    "_wl_ids": [
+      "I20261215-0050"
+    ],
+    "_incident_start": "2026-12-15T18:04:00+01:00"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
     "title": "43: Verkehrsunfall",
     "description": "Linie 43: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
     "link": "https://www.wienerlinien.at/betriebsinfo",
@@ -554,24 +570,24 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
-    "title": "48A: Verkehrsüberlastung",
-    "description": "Linie 48A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsüberlastung.",
+    "title": "48A: Verkehrsunfall",
+    "description": "Linie 48A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsunfall.",
     "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "68437700f8aeaee18ffffa29c3114cdeb4dd158a27bedb1178d146036ce0af2b",
-    "pubDate": "2026-12-15T16:38:00+01:00",
-    "starts_at": "2026-12-15T16:38:00+01:00",
+    "guid": "00b15b6969938db3d2a3979ffcf1966869591a5c68663ff5373d31c8041e5033",
+    "pubDate": "2026-12-15T18:22:00+01:00",
+    "starts_at": "2026-12-15T18:22:00+01:00",
     "ends_at": null,
-    "_identity": "wl|störung|L=48A|D=2026-12-15|TK=48a verkehrsüberlastung",
+    "_identity": "wl|störung|L=48A|D=2026-12-15|TK=48a verkehrsunfall",
     "_wl_ids": [
-      "I20261215-0042"
+      "I20261215-0053"
     ],
-    "_incident_start": "2026-12-15T16:38:00+01:00"
+    "_incident_start": "2026-12-15T18:22:00+01:00"
   },
   {
     "source": "Wiener Linien",
     "category": "Störung",
     "title": "57A: Demonstration Betrieb ab Haus des Meeres",
-    "description": "Linie 57A: Betrieb nur zwischen Rudolfsheim, Anschützg. und Esterházygasse. Voraussichtliche Dauer: Nicht absehbar. Grund: Demonstration im Bereich Burgring.",
+    "description": "Linie 57A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
     "link": "https://www.wienerlinien.at/betriebsinfo",
     "guid": "96286a7f0df4710fd02917d4828da01c6be2f4262ae3bab0fc285406a2243348",
     "pubDate": "2026-12-15T17:55:00+01:00",
@@ -582,6 +598,22 @@
       "I20261215-0049"
     ],
     "_incident_start": "2026-12-15T17:55:00+01:00"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
+    "title": "59A: Verkehrsüberlastung",
+    "description": "Linie 59A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsüberlastung.",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "305d31fe55b01aa5bd221769c51589222f0e1ba541273be2c21941ef6215f7d5",
+    "pubDate": "2026-12-15T18:06:00+01:00",
+    "starts_at": "2026-12-15T18:06:00+01:00",
+    "ends_at": null,
+    "_identity": "wl|störung|L=59A|D=2026-12-15|TK=59a verkehrsüberlastung",
+    "_wl_ids": [
+      "I20261215-0051"
+    ],
+    "_incident_start": "2026-12-15T18:06:00+01:00"
   },
   {
     "source": "Wiener Linien",
@@ -598,22 +630,6 @@
       "I20261215-0045"
     ],
     "_incident_start": "2026-12-15T17:17:00+01:00"
-  },
-  {
-    "source": "Wiener Linien",
-    "category": "Störung",
-    "title": "71: Verkehrsunfall",
-    "description": "Linie 71: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "2caeb4baf3b29e0e30d9eeefd3e4438d2d58294d03eb90f5e10bc6f2d98754f7",
-    "pubDate": "2026-12-15T15:20:00+01:00",
-    "starts_at": "2026-12-15T15:20:00+01:00",
-    "ends_at": null,
-    "_identity": "wl|störung|L=71|D=2026-12-15|TK=71 verkehrsunfall",
-    "_wl_ids": [
-      "I20261215-0036"
-    ],
-    "_incident_start": "2026-12-15T15:20:00+01:00"
   },
   {
     "source": "Wiener Linien",
@@ -643,7 +659,7 @@
     "source": "Wiener Linien",
     "category": "Störung",
     "title": "9: Fahrtbehinderung Falschparker",
-    "description": "Linie 9: Fahrtbehinderung in Richtung Westbahnhof S U. Voraussichtliche Dauer: 18:25 Uhr. Grund: Falschparker im Bereich Habichergasse 9.",
+    "description": "Linie 9: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
     "link": "https://www.wienerlinien.at/betriebsinfo",
     "guid": "abc04ceb8ce4222ae87d913017de666c1c7b4270cf4d71087618d14cd9b72386",
     "pubDate": "2026-12-15T17:52:00+01:00",
@@ -690,18 +706,18 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
-    "title": "U3: Verspätungen",
-    "description": "Linie U3: Unregelmäßige Intervalle in beiden Richtungen. Grund: Betriebsstörung.",
+    "title": "U3: Schadhaftes Fahrzeug",
+    "description": "Linie U3: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
     "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "4ebe4fd6bb521a383e433389a9ca22167c52d8ae91c269c548b85e8733e8bc6c",
-    "pubDate": "2026-12-15T16:12:00+01:00",
-    "starts_at": "2026-12-15T16:12:00+01:00",
+    "guid": "8e76790224576dfdae9b3e9aecc059199c8985a83a797cc102d6a192509bdbc3",
+    "pubDate": "2026-12-15T18:08:00+01:00",
+    "starts_at": "2026-12-15T18:08:00+01:00",
     "ends_at": null,
-    "_identity": "wl|störung|L=U3|D=2026-12-15|TK=u3 verspätungen",
+    "_identity": "wl|störung|L=U3|D=2026-12-15|TK=u3 schadhaftes fahrzeug",
     "_wl_ids": [
-      "I20261215-0039"
+      "I20261215-0052"
     ],
-    "_incident_start": "2026-12-15T16:12:00+01:00"
+    "_incident_start": "2026-12-15T18:08:00+01:00"
   },
   {
     "source": "Wiener Linien",
