@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261216-0033-F01, I20261216-0034, I20261216-0035-F01, I20261216-0037, I20261216-0036, I20261216-0038, I20261216-0039, I20261216-0027-F01"
+    "trafficInfoNameList": "I20261216-0033-F01, I20261216-0034, I20261216-0037, I20261216-0036, I20261216-0038, I20261216-0039, I20261216-0040, I20261216-0041-F01, I20261216-0042-F01, I20261216-0027-F01"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R293-474, R3886-480, R46-171, R47-171, R49-171, R50-171, R51-171, R44-171, R45-171, R15-136, R17-136, R18-136, R14-136, R13-136, R1375-149, R1442-149, R1443-149, R1444-149, R1486-149, R1441-149, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R293-474, R3886-480, R45-171, R46-171, R47-171, R49-171, R50-171, R51-171, R44-171, R1375-149, R1442-149, R1443-149, R1444-149, R1486-149, R1441-149, R141-140, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -66,8 +66,8 @@
     "status": "active",
     "time": {
      "created": "2026-12-16T13:41:00.000+0100",
-     "lastUpdate": "2026-12-16T13:41:00.000+0100",
-     "resume": "2026-12-16T13:41:00.000+0100",
+     "end": "2026-12-16T17:20:00.000+0100",
+     "lastUpdate": "2026-12-16T16:59:00.000+0100",
      "start": "2026-12-16T13:28:00.000+0100"
     },
     "title": "U1: Rettungseinsatz"
@@ -162,54 +162,6 @@
      "start": "2026-12-16T15:05:00.000+0100"
     },
     "title": "O: Betriebsstörung"
-   },
-   {
-    "alertCause": "defective vehicle",
-    "alertCauseId": 53,
-    "attributes": {
-     "relatedLineTypes": {
-      "U3": "ptMetro"
-     }
-    },
-    "description": "Linie U3: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie U3: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie U3: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie U3: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "U3: Schadhaftes Fahrzeug"
-      }
-     }
-    ],
-    "name": "I20261216-0035-F01",
-    "owner": "WL",
-    "parentName": "I20261216-0035",
-    "priority": "1",
-    "reasonId": 20,
-    "reasonName": "Schadhaftes Fahrzeug",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "U3"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 303,
-      "lineName": "U3",
-      "vehicleType": "ptMetro"
-     }
-    ],
-    "relatedStops": [
-     4937
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-16T15:31:00.000+0100",
-     "lastUpdate": "2026-12-16T15:31:00.000+0100",
-     "resume": "2026-12-16T15:31:00.000+0100",
-     "start": "2026-12-16T15:30:00.000+0100"
-    },
-    "title": "U3: Schadhaftes Fahrzeug"
    },
    {
     "alertCause": "emergency medical services",
@@ -393,27 +345,143 @@
     "title": "60A: Verkehrsüberlastung"
    },
    {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fremdunfall\nBetrieb ab Börse",
-    "name": "R13-136",
+    "alertCause": "heavy traffic",
+    "alertCauseId": 60,
+    "attributes": {
+     "relatedLineTypes": {
+      "7A": "ptBusCity"
+     }
+    },
+    "description": "Linie 7A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsüberlastung.",
+    "descriptionHTML": "<p>Linie 7A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Verkehrsüberlastung.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 7A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Verkehrsüberlastung.</p>",
+       "descriptionPlain": "Linie 7A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsüberlastung.",
+       "title": "7A: Verkehrsüberlastung"
+      }
+     }
+    ],
+    "name": "I20261216-0040",
     "owner": "WL",
-    "parentName": "R13-136",
+    "parentName": "I20261216-0040",
     "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
+    "reasonId": 46,
+    "reasonName": "Verkehrsüberlastung",
+    "refTrafficInfoCategoryId": 2,
     "relatedLines": [
-     "D"
+     "7A"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 407,
+      "lineName": "7A",
+      "vehicleType": "ptBusCity"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-16T16:34:00.000+0100",
+     "lastUpdate": "2026-12-16T16:34:00.000+0100",
+     "resume": "2026-12-16T16:34:00.000+0100",
+     "start": "2026-12-16T16:34:00.000+0100"
+    },
+    "title": "7A: Verkehrsüberlastung"
+   },
+   {
+    "alertCause": "police activity",
+    "alertCauseId": 3,
+    "attributes": {
+     "relatedLineTypes": {
+      "U3": "ptMetro"
+     }
+    },
+    "description": "Linie U3: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie U3: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie U3: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie U3: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "U3: Polizeieinsatz"
+      }
+     }
+    ],
+    "name": "I20261216-0041-F01",
+    "owner": "WL",
+    "parentName": "I20261216-0041",
+    "priority": "1",
+    "reasonId": 47,
+    "reasonName": "Polizeieinsatz",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "U3"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 303,
+      "lineName": "U3",
+      "vehicleType": "ptMetro"
+     }
     ],
     "relatedStops": [
-     13
+     4909
     ],
+    "status": "active",
     "time": {
-     "end": "2026-12-16T16:45:00.000+0100",
-     "start": "2026-12-16T12:40:01.000+0100"
+     "created": "2026-12-16T16:44:00.000+0100",
+     "lastUpdate": "2026-12-16T16:44:00.000+0100",
+     "resume": "2026-12-16T16:44:00.000+0100",
+     "start": "2026-12-16T16:43:00.000+0100"
     },
-    "title": "Fremdunfall\nBetrieb ab Börse"
+    "title": "U3: Polizeieinsatz"
+   },
+   {
+    "alertCause": "vehicle on the line",
+    "alertCauseId": 71,
+    "attributes": {
+     "relatedLineTypes": {
+      "40": "ptTram"
+     }
+    },
+    "description": "Linie 40: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 40: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 40: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 40: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "40: Falschparker"
+      }
+     }
+    ],
+    "location": "Herbeckstraße",
+    "name": "I20261216-0042-F01",
+    "owner": "WL",
+    "parentName": "I20261216-0042",
+    "priority": "1",
+    "reasonId": 25,
+    "reasonName": "Falschparker",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "40"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 140,
+      "lineName": "40",
+      "vehicleType": "ptTram"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-16T16:50:00.000+0100",
+     "lastUpdate": "2026-12-16T16:50:00.000+0100",
+     "resume": "2026-12-16T16:50:00.000+0100",
+     "start": "2026-12-16T16:47:00.000+0100"
+    },
+    "title": "40: Falschparker"
    },
    {
     "alertCause": "undefined alert cause",
@@ -441,25 +509,25 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Fremdunfall\nBetrieb ab Börse",
-    "name": "R14-136",
+    "description": "Fahrtbehinderung\nFalschparker",
+    "name": "R141-140",
     "owner": "WL",
-    "parentName": "R14-136",
+    "parentName": "R141-140",
     "priority": "1",
     "reasonId": 0,
     "reasonName": "undefined",
     "refTrafficInfoCategoryId": 3,
     "relatedLines": [
-     "D"
+     "40"
     ],
     "relatedStops": [
-     14
+     141
     ],
     "time": {
-     "end": "2026-12-16T16:45:00.000+0100",
-     "start": "2026-12-16T12:40:01.000+0100"
+     "end": "2026-12-16T17:48:00.000+0100",
+     "start": "2026-12-16T16:48:56.000+0100"
     },
-    "title": "Fremdunfall\nBetrieb ab Börse"
+    "title": "Fahrtbehinderung\nFalschparker"
    },
    {
     "alertCause": "undefined alert cause",
@@ -575,75 +643,6 @@
      "start": "2026-12-16T14:25:41.000+0100"
     },
     "title": "Rettungseinsatz\nBetrieb ab Urban-Loritz-Platz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fremdunfall\nBetrieb ab Börse",
-    "name": "R15-136",
-    "owner": "WL",
-    "parentName": "R15-136",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "D"
-    ],
-    "relatedStops": [
-     15
-    ],
-    "time": {
-     "end": "2026-12-16T16:45:00.000+0100",
-     "start": "2026-12-16T12:40:01.000+0100"
-    },
-    "title": "Fremdunfall\nBetrieb ab Börse"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fremdunfall\nBetrieb ab Börse",
-    "name": "R17-136",
-    "owner": "WL",
-    "parentName": "R17-136",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "D"
-    ],
-    "relatedStops": [
-     17
-    ],
-    "time": {
-     "end": "2026-12-16T16:45:00.000+0100",
-     "start": "2026-12-16T12:40:01.000+0100"
-    },
-    "title": "Fremdunfall\nBetrieb ab Börse"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fremdunfall\nBetrieb ab Börse",
-    "name": "R18-136",
-    "owner": "WL",
-    "parentName": "R18-136",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "D"
-    ],
-    "relatedStops": [
-     18
-    ],
-    "time": {
-     "end": "2026-12-16T16:45:00.000+0100",
-     "start": "2026-12-16T12:40:01.000+0100"
-    },
-    "title": "Fremdunfall\nBetrieb ab Börse"
    },
    {
     "alertCause": "undefined alert cause",
