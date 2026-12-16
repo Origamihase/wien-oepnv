@@ -2,5 +2,66 @@
  "version": 1,
  "description": "Display-board tickers (stoerungkurz) of Wiener-Linien incidents WL marked resolved. src/providers/wl_resolved.py drops them while WL still sends them; key = name|start|title. owners: name|start of each ticker -> the incident its start dates, the ticker's title then and, for a ticker rewritten for a newer incident, that incident's begin (rewritten_starts).",
  "tickers": [],
- "owners": {}
+ "owners": {
+  "R2376-126|2026-12-16T05:18:50.000+0100": {
+   "incident": "I20261216-0001",
+   "title": "Fahrtbehinderung\nSchadhafter Zug"
+  },
+  "R2376-127|2026-12-16T05:18:50.000+0100": {
+   "incident": "I20261216-0001",
+   "title": "Fahrtbehinderung\nSchadhafter Zug"
+  },
+  "R2377-126|2026-12-16T05:18:50.000+0100": {
+   "incident": "I20261216-0001",
+   "title": "Fahrtbehinderung\nSchadhafter Zug"
+  },
+  "R3069-126|2026-12-16T05:18:50.000+0100": {
+   "incident": "I20261216-0001",
+   "title": "Fahrtbehinderung\nSchadhafter Zug"
+  },
+  "R3069-127|2026-12-16T05:18:50.000+0100": {
+   "incident": "I20261216-0001",
+   "title": "Fahrtbehinderung\nSchadhafter Zug"
+  },
+  "R3184-126|2026-12-16T05:18:51.000+0100": {
+   "incident": "I20261216-0001",
+   "title": "Fahrtbehinderung\nSchadhafter Zug"
+  },
+  "R3184-127|2026-12-16T05:18:51.000+0100": {
+   "incident": "I20261216-0001",
+   "title": "Fahrtbehinderung\nSchadhafter Zug"
+  },
+  "R3185-126|2026-12-16T05:18:51.000+0100": {
+   "incident": "I20261216-0001",
+   "title": "Fahrtbehinderung\nSchadhafter Zug"
+  },
+  "R3185-127|2026-12-16T05:18:51.000+0100": {
+   "incident": "I20261216-0001",
+   "title": "Fahrtbehinderung\nSchadhafter Zug"
+  },
+  "R3186-126|2026-12-16T05:18:51.000+0100": {
+   "incident": "I20261216-0001",
+   "title": "Fahrtbehinderung\nSchadhafter Zug"
+  },
+  "R3186-127|2026-12-16T05:18:51.000+0100": {
+   "incident": "I20261216-0001",
+   "title": "Fahrtbehinderung\nSchadhafter Zug"
+  },
+  "R3187-126|2026-12-16T05:18:51.000+0100": {
+   "incident": "I20261216-0001",
+   "title": "Fahrtbehinderung\nSchadhafter Zug"
+  },
+  "R3187-127|2026-12-16T05:18:51.000+0100": {
+   "incident": "I20261216-0001",
+   "title": "Fahrtbehinderung\nSchadhafter Zug"
+  },
+  "R885-126|2026-12-16T05:18:49.000+0100": {
+   "incident": "I20261216-0001",
+   "title": "Fahrtbehinderung\nSchadhafter Zug"
+  },
+  "R885-127|2026-12-16T05:18:49.000+0100": {
+   "incident": "I20261216-0001",
+   "title": "Fahrtbehinderung\nSchadhafter Zug"
+  }
+ }
 }
