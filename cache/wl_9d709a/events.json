@@ -458,6 +458,22 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
+    "title": "1: Fahrtbehinderung wegen Rettungseinsatz",
+    "description": "Linie 1: Fahrtbehinderung in Richtung Stefan-Fadinger-Platz. Voraussichtliche Dauer: 20:15 Uhr. Grund: Rettungseinsatz im Haltestellenbereich Davidgasse.",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "6e5c65020def5689151ed7679b555347c370e5da8cedf54fa1832014cdac643b",
+    "pubDate": "2026-12-16T19:47:00+01:00",
+    "starts_at": "2026-12-16T19:59:49+01:00",
+    "ends_at": null,
+    "_identity": "wl|störung|L=1|D=2026-12-16|TK=rettungseinsatz",
+    "_wl_ids": [
+      "I20261216-0051"
+    ],
+    "_incident_start": "2026-12-16T19:47:00+01:00"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
     "title": "2: Rettungseinsatz",
     "description": "Linie 2: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
     "link": "https://www.wienerlinien.at/betriebsinfo",
@@ -470,22 +486,6 @@
       "I20261216-0046"
     ],
     "_incident_start": "2026-12-16T17:31:00+01:00"
-  },
-  {
-    "source": "Wiener Linien",
-    "category": "Störung",
-    "title": "5: Schadhaftes Fahrzeug",
-    "description": "Linie 5: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
-    "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "e51951a503565e36ead67df34b39b4610182b9b9dcc9afc61af74e08f8698c87",
-    "pubDate": "2026-12-16T17:27:00+01:00",
-    "starts_at": "2026-12-16T17:27:00+01:00",
-    "ends_at": null,
-    "_identity": "wl|störung|L=5|D=2026-12-16|TK=5 schadhaftes fahrzeug",
-    "_wl_ids": [
-      "I20261216-0044"
-    ],
-    "_incident_start": "2026-12-16T17:27:00+01:00"
   },
   {
     "source": "Wiener Linien",
@@ -514,22 +514,6 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
-    "title": "U1: Schadhaftes Fahrzeug",
-    "description": "Linie U1: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "0c795d72d38d86de68cac97683c0dde7ede32198c79705a36abe49edf678d2c7",
-    "pubDate": "2026-12-16T17:27:00+01:00",
-    "starts_at": "2026-12-16T17:27:00+01:00",
-    "ends_at": null,
-    "_identity": "wl|störung|L=U1|D=2026-12-16|TK=u1 schadhaftes fahrzeug",
-    "_wl_ids": [
-      "I20261216-0045"
-    ],
-    "_incident_start": "2026-12-16T17:27:00+01:00"
-  },
-  {
-    "source": "Wiener Linien",
-    "category": "Störung",
     "title": "U3: Schadhaftes Fahrzeug",
     "description": "Linie U3: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
     "link": "https://www.wienerlinien.at/betriebsinfo",
@@ -542,22 +526,6 @@
       "I20261216-0048"
     ],
     "_incident_start": "2026-12-16T18:19:00+01:00"
-  },
-  {
-    "source": "Wiener Linien",
-    "category": "Störung",
-    "title": "U4: Schadhaftes Fahrzeug",
-    "description": "Linie U4: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
-    "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "5cd408f9640b7dfe2cf96f4adf196c7bf0b0ab497bc00d676505750e30ef6bf4",
-    "pubDate": "2026-12-16T18:31:00+01:00",
-    "starts_at": "2026-12-16T18:31:00+01:00",
-    "ends_at": null,
-    "_identity": "wl|störung|L=U4|D=2026-12-16|TK=u4 schadhaftes fahrzeug",
-    "_wl_ids": [
-      "I20261216-0050"
-    ],
-    "_incident_start": "2026-12-16T18:31:00+01:00"
   },
   {
     "source": "Wiener Linien",

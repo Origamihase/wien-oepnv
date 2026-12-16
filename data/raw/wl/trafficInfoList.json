@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261216-0044, I20261216-0045-F01, I20261216-0046-F01, I20261216-0048-F01, I20261216-0050"
+    "trafficInfoNameList": "I20261216-0051, I20261216-0046-F01, I20261216-0048-F01"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R293-474, R3886-480, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R293-474, R3886-480, R1875-101, R1876-101, R1883-101, R1884-101, R1882-101, R1880-101, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -24,99 +24,6 @@
    }
   ],
   "trafficInfos": [
-   {
-    "alertCause": "defective vehicle",
-    "alertCauseId": 53,
-    "attributes": {
-     "relatedLineTypes": {
-      "5": "ptTram"
-     }
-    },
-    "description": "Linie 5: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
-    "descriptionHTML": "<p><strong>Linie 5:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Schadhaftes Fahrzeug.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p><strong>Linie 5:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Schadhaftes Fahrzeug.</p>",
-       "descriptionPlain": "Linie 5: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
-       "title": "5: Schadhaftes Fahrzeug"
-      }
-     }
-    ],
-    "name": "I20261216-0044",
-    "owner": "WL",
-    "parentName": "I20261216-0044",
-    "priority": "1",
-    "reasonId": 20,
-    "reasonName": "Schadhaftes Fahrzeug",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "5"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 105,
-      "lineName": "5",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-16T17:27:00.000+0100",
-     "lastUpdate": "2026-12-16T17:27:00.000+0100",
-     "resume": "2026-12-16T17:27:00.000+0100",
-     "start": "2026-12-16T17:27:00.000+0100"
-    },
-    "title": "5: Schadhaftes Fahrzeug"
-   },
-   {
-    "alertCause": "defective vehicle",
-    "alertCauseId": 53,
-    "attributes": {
-     "relatedLineTypes": {
-      "U1": "ptMetro"
-     }
-    },
-    "description": "Linie U1: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie U1: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie U1: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie U1: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "U1: Schadhaftes Fahrzeug"
-      }
-     }
-    ],
-    "name": "I20261216-0045-F01",
-    "owner": "WL",
-    "parentName": "I20261216-0045",
-    "priority": "1",
-    "reasonId": 20,
-    "reasonName": "Schadhaftes Fahrzeug",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "U1"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 301,
-      "lineName": "U1",
-      "vehicleType": "ptMetro"
-     }
-    ],
-    "relatedStops": [
-     4107
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-16T17:27:00.000+0100",
-     "lastUpdate": "2026-12-16T17:27:00.000+0100",
-     "resume": "2026-12-16T17:27:00.000+0100",
-     "start": "2026-12-16T17:27:00.000+0100"
-    },
-    "title": "U1: Schadhaftes Fahrzeug"
-   },
    {
     "alertCause": "emergency medical services",
     "alertCauseId": 14,
@@ -210,49 +117,189 @@
     "title": "U3: Schadhaftes Fahrzeug"
    },
    {
-    "alertCause": "defective vehicle",
-    "alertCauseId": 53,
+    "alertCause": "emergency medical services",
+    "alertCauseId": 14,
     "attributes": {
      "relatedLineTypes": {
-      "U4": "ptMetro"
+      "1": "ptTram"
      }
     },
-    "description": "Linie U4: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
-    "descriptionHTML": "<p><strong>Linie U4:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Schadhaftes Fahrzeug.</p>",
+    "description": "Linie 1: Fahrtbehinderung in Richtung Stefan-Fadinger-Platz. Voraussichtliche Dauer: 20:15 Uhr. Grund: Rettungseinsatz im Haltestellenbereich Davidgasse.",
+    "descriptionHTML": "<p><strong>Linie 1:</strong><br>Fahrtbehinderung in Richtung Stefan-Fadinger-Platz.</p><p>Voraussichtliche Dauer: 20:15 Uhr.</p><p>Grund: Rettungseinsatz im Haltestellenbereich Davidgasse.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p><strong>Linie U4:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Schadhaftes Fahrzeug.</p>",
-       "descriptionPlain": "Linie U4: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
-       "title": "U4: Schadhaftes Fahrzeug"
+       "descriptionHtml": "<p><strong>Linie 1:</strong><br>Fahrtbehinderung in Richtung Stefan-Fadinger-Platz.</p><p>Voraussichtliche Dauer: 20:15 Uhr.</p><p>Grund: Rettungseinsatz im Haltestellenbereich Davidgasse.</p>",
+       "descriptionPlain": "Linie 1: Fahrtbehinderung in Richtung Stefan-Fadinger-Platz. Voraussichtliche Dauer: 20:15 Uhr. Grund: Rettungseinsatz im Haltestellenbereich Davidgasse.",
+       "title": "1: Rettungseinsatz"
       }
      }
     ],
-    "name": "I20261216-0050",
+    "name": "I20261216-0051",
     "owner": "WL",
-    "parentName": "I20261216-0050",
+    "parentName": "I20261216-0051",
     "priority": "1",
-    "reasonId": 20,
-    "reasonName": "Schadhaftes Fahrzeug",
+    "reasonId": 9,
+    "reasonName": "Rettungseinsatz",
     "refTrafficInfoCategoryId": 2,
     "relatedLines": [
-     "U4"
+     "1"
     ],
     "relatedLinesDetails": [
      {
-      "lineId": 304,
-      "lineName": "U4",
-      "vehicleType": "ptMetro"
+      "lineId": 101,
+      "lineName": "1",
+      "vehicleType": "ptTram"
      }
+    ],
+    "relatedStops": [
+     1875
     ],
     "status": "active",
     "time": {
-     "created": "2026-12-16T18:31:00.000+0100",
-     "lastUpdate": "2026-12-16T18:31:00.000+0100",
-     "resume": "2026-12-16T18:31:00.000+0100",
-     "start": "2026-12-16T18:31:00.000+0100"
+     "created": "2026-12-16T19:48:00.000+0100",
+     "lastUpdate": "2026-12-16T19:48:00.000+0100",
+     "start": "2026-12-16T19:47:00.000+0100"
     },
-    "title": "U4: Schadhaftes Fahrzeug"
+    "title": "1: Rettungseinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
+    "name": "R1875-101",
+    "owner": "WL",
+    "parentName": "R1875-101",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "1"
+    ],
+    "relatedStops": [
+     1875
+    ],
+    "time": {
+     "end": "2026-12-16T20:48:00.000+0100",
+     "start": "2026-12-16T19:48:48.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
+    "name": "R1876-101",
+    "owner": "WL",
+    "parentName": "R1876-101",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "1"
+    ],
+    "relatedStops": [
+     1876
+    ],
+    "time": {
+     "end": "2026-12-16T20:48:00.000+0100",
+     "start": "2026-12-16T19:48:48.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
+    "name": "R1880-101",
+    "owner": "WL",
+    "parentName": "R1880-101",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "1"
+    ],
+    "relatedStops": [
+     1880
+    ],
+    "time": {
+     "end": "2026-12-16T20:59:00.000+0100",
+     "start": "2026-12-16T19:59:49.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
+    "name": "R1882-101",
+    "owner": "WL",
+    "parentName": "R1882-101",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "1"
+    ],
+    "relatedStops": [
+     1882
+    ],
+    "time": {
+     "end": "2026-12-16T20:59:00.000+0100",
+     "start": "2026-12-16T19:59:49.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
+    "name": "R1883-101",
+    "owner": "WL",
+    "parentName": "R1883-101",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "1"
+    ],
+    "relatedStops": [
+     1883
+    ],
+    "time": {
+     "end": "2026-12-16T20:59:00.000+0100",
+     "start": "2026-12-16T19:59:49.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
+    "name": "R1884-101",
+    "owner": "WL",
+    "parentName": "R1884-101",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "1"
+    ],
+    "relatedStops": [
+     1884
+    ],
+    "time": {
+     "end": "2026-12-16T20:59:00.000+0100",
+     "start": "2026-12-16T19:59:49.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
    },
    {
     "alertCause": "undefined alert cause",
