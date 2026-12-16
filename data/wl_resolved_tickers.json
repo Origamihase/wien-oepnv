@@ -10,20 +10,6 @@
    "incident": "I20261216-0030-F01"
   },
   {
-   "key": "R2915-403|2026-12-16T13:51:41.000+0100|Fahrtbehinderung\nwegen Rettungseinsatz",
-   "name": "R2915-403",
-   "title": "Fahrtbehinderung\nwegen Rettungseinsatz",
-   "end": "2026-12-16T14:51:00.000+0100",
-   "incident": "I20261216-0030-F01"
-  },
-  {
-   "key": "R2920-403|2026-12-16T13:51:41.000+0100|Fahrtbehinderung\nwegen Rettungseinsatz",
-   "name": "R2920-403",
-   "title": "Fahrtbehinderung\nwegen Rettungseinsatz",
-   "end": "2026-12-16T14:51:00.000+0100",
-   "incident": "I20261216-0030-F01"
-  },
-  {
    "key": "R2940-403|2026-12-16T14:28:44.000+0100|Fahrtbehinderung\nwegen Feuerwehreinsatz",
    "name": "R2940-403",
    "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz",
@@ -47,10 +33,6 @@
    "incident": "I20261216-0025",
    "title": "Fremdunfall\nBetrieb ab Börse"
   },
-  "R13-171|2026-12-16T12:39:01.000+0100": {
-   "incident": "I20261216-0025",
-   "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
-  },
   "R1375-149|2026-12-16T14:23:14.000+0100": {
    "incident": "I20261216-0031",
    "title": "Rettungseinsatz\nBetrieb ab Urban-Loritz-Platz"
@@ -66,10 +48,6 @@
   "R14-136|2026-12-16T12:40:01.000+0100": {
    "incident": "I20261216-0025",
    "title": "Fremdunfall\nBetrieb ab Börse"
-  },
-  "R14-171|2026-12-16T12:39:01.000+0100": {
-   "incident": "I20261216-0025",
-   "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
   },
   "R1441-149|2026-12-16T14:25:41.000+0100": {
    "incident": "I20261216-0031",
@@ -111,6 +89,14 @@
    "incident": "I20261216-0031",
    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
   },
+  "R1489-404|2026-12-16T14:40:43.000+0100": {
+   "incident": "I20261216-0033",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  },
+  "R1498-404|2026-12-16T14:40:43.000+0100": {
+   "incident": "I20261216-0033",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  },
   "R15-101|2026-12-16T12:41:01.000+0100": {
    "incident": "I20261216-0025",
    "title": "Fremdunfall\nBetrieb ab Julius-Raab-Platz"
@@ -118,10 +104,6 @@
   "R15-136|2026-12-16T12:40:01.000+0100": {
    "incident": "I20261216-0025",
    "title": "Fremdunfall\nBetrieb ab Börse"
-  },
-  "R15-171|2026-12-16T12:39:01.000+0100": {
-   "incident": "I20261216-0025",
-   "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
   },
   "R17-101|2026-12-16T12:41:01.000+0100": {
    "incident": "I20261216-0025",
@@ -131,10 +113,6 @@
    "incident": "I20261216-0025",
    "title": "Fremdunfall\nBetrieb ab Börse"
   },
-  "R17-171|2026-12-16T12:39:01.000+0100": {
-   "incident": "I20261216-0025",
-   "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
-  },
   "R18-101|2026-12-16T12:41:01.000+0100": {
    "incident": "I20261216-0025",
    "title": "Fremdunfall\nBetrieb ab Julius-Raab-Platz"
@@ -143,10 +121,6 @@
    "incident": "I20261216-0025",
    "title": "Fremdunfall\nBetrieb ab Börse"
   },
-  "R18-171|2026-12-16T12:39:01.000+0100": {
-   "incident": "I20261216-0025",
-   "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
-  },
   "R1837-407|2026-12-16T11:53:30.000+0100": {
    "incident": "I20261216-0024",
    "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
@@ -154,10 +128,6 @@
   "R19-101|2026-12-16T12:41:01.000+0100": {
    "incident": "I20261216-0025",
    "title": "Fremdunfall\nBetrieb ab Julius-Raab-Platz"
-  },
-  "R19-171|2026-12-16T12:39:01.000+0100": {
-   "incident": "I20261216-0025",
-   "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
   },
   "R20-101|2026-12-16T12:41:01.000+0100": {
    "incident": "I20261216-0025",
@@ -172,16 +142,6 @@
    "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz",
    "begin": "2026-12-16T14:28:00+01:00"
   },
-  "R2915-403|2026-12-16T13:51:41.000+0100": {
-   "incident": "I20261216-0032",
-   "title": "Fahrtbehinderung\nwegen Rettungseinsatz",
-   "begin": "2026-12-16T14:28:00+01:00"
-  },
-  "R2920-403|2026-12-16T13:51:41.000+0100": {
-   "incident": "I20261216-0032",
-   "title": "Fahrtbehinderung\nwegen Rettungseinsatz",
-   "begin": "2026-12-16T14:28:00+01:00"
-  },
   "R2940-403|2026-12-16T14:28:44.000+0100": {
    "incident": "I20261216-0032",
    "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz"
@@ -189,10 +149,6 @@
   "R2947-403|2026-12-16T14:28:44.000+0100": {
    "incident": "I20261216-0032",
    "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz"
-  },
-  "R3213-407|2026-12-16T11:54:00.000+0100": {
-   "incident": "I20261216-0024",
-   "title": "Fremdunfall\nBetrieb ab Hohenbergstraße"
   },
   "R364-105|2026-12-16T13:33:38.000+0100": {
    "incident": "I20261216-0028",
@@ -241,10 +197,6 @@
   "R51-171|2026-12-16T12:39:31.000+0100": {
    "incident": "I20261216-0025",
    "title": "Fremdunfall\nBetrieb ab Schwarzenbergplatz"
-  },
-  "R81-171|2026-12-16T12:39:01.000+0100": {
-   "incident": "I20261216-0025",
-   "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
   }
  }
 }
