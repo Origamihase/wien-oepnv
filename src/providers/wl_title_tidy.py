@@ -72,12 +72,30 @@ _ANGLE_MARKS_RE = re.compile(r"[<>«»‹›]+")
 
 
 def drop_arrow_before_mark(text: str) -> str:
-    """Remove a WL board arrow, with the whitespace before it, in front of a closing mark."""
+    """Remove a WL board arrow, with the whitespace before it, in front of a closing mark.
+
+    Args:
+        text: A WL title or text, plain or with HTML.
+
+    Returns:
+        *text* without `` >`` / `` <`` runs that stand right before ``)``,
+        ``]``, ``,``, ``.``, ``;``, ``:``, ``!`` or ``?``; everything else is
+        unchanged.
+    """
     return _ARROW_BEFORE_MARK_RE.sub("", text)
 
 
 def drop_angle_marks(text: str) -> str:
-    """Remove WL's board arrows and angle quotes; an arrow before a closing mark takes its space along."""
+    """Remove WL's board arrows and angle quotes; an arrow before a closing mark takes its space along.
+
+    Args:
+        text: A WL title or heading.
+
+    Returns:
+        *text* without ``<``, ``>``, ``«``, ``»``, ``‹`` and ``›``; the
+        whitespace before an arrow in front of a closing mark goes too
+        (:func:`drop_arrow_before_mark`). Other whitespace is left as it is.
+    """
     return _ANGLE_MARKS_RE.sub("", drop_arrow_before_mark(text))
 
 

@@ -89,7 +89,17 @@ def _with_breaks(plain: str, lines: list[str]) -> str | None:
 
 
 def plain_description(info: dict[str, Any]) -> str:
-    """The plain ``description`` of a WL traffic info, with the word boundaries of its HTML lines."""
+    """The plain ``description`` of a WL traffic info, with the word boundaries of its HTML lines.
+
+    Args:
+        info: One entry of WL's ``trafficInfos`` (``description`` and, for a
+            long message, ``descriptionHTML``).
+
+    Returns:
+        ``description`` stripped, with a space where one of the HTML's lines
+        starts right behind the previous one; ``description`` unchanged when
+        there is no HTML or the two do not match character for character.
+    """
     plain = str(info.get("description") or "").strip()
     description_html = info.get("descriptionHTML")
     if not plain or not isinstance(description_html, str) or "<" not in description_html:
