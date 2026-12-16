@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261216-0033-F01, I20261216-0034, I20261216-0037, I20261216-0039, I20261216-0040, I20261216-0041-F01, I20261216-0044, I20261216-0045-F01, I20261216-0046, I20261216-0047"
+    "trafficInfoNameList": "I20261216-0033-F01, I20261216-0034, I20261216-0037, I20261216-0039, I20261216-0040, I20261216-0044, I20261216-0045-F01, I20261216-0046-F01, I20261216-0048-F01, I20261216-0048"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R293-474, R3886-480, R1375-149, R1441-149, R1442-149, R1443-149, R1444-149, R1486-149, R55-102, R134-102, R314-102, R316-102, R317-102, R318-102, R315-102, R1003-102, R1001-102, R1002-102, R52-102, R51-102, R50-102, R53-102, R54-102, R49-102, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R293-474, R3886-480, R1375-149, R1441-149, R1442-149, R1443-149, R1444-149, R1486-149, R55-102, R134-102, R314-102, R316-102, R317-102, R318-102, R315-102, R1003-102, R1001-102, R1002-102, R50-102, R51-102, R53-102, R52-102, R54-102, R49-102, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -251,54 +251,6 @@
     "title": "7A: Verkehrsüberlastung"
    },
    {
-    "alertCause": "police activity",
-    "alertCauseId": 3,
-    "attributes": {
-     "relatedLineTypes": {
-      "U3": "ptMetro"
-     }
-    },
-    "description": "Linie U3: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie U3: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie U3: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie U3: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "U3: Polizeieinsatz"
-      }
-     }
-    ],
-    "name": "I20261216-0041-F01",
-    "owner": "WL",
-    "parentName": "I20261216-0041",
-    "priority": "1",
-    "reasonId": 47,
-    "reasonName": "Polizeieinsatz",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "U3"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 303,
-      "lineName": "U3",
-      "vehicleType": "ptMetro"
-     }
-    ],
-    "relatedStops": [
-     4909
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-16T16:44:00.000+0100",
-     "lastUpdate": "2026-12-16T16:44:00.000+0100",
-     "resume": "2026-12-16T16:44:00.000+0100",
-     "start": "2026-12-16T16:43:00.000+0100"
-    },
-    "title": "U3: Polizeieinsatz"
-   },
-   {
     "alertCause": "defective vehicle",
     "alertCauseId": 53,
     "attributes": {
@@ -399,19 +351,19 @@
       "2": "ptTram"
      }
     },
-    "description": "Linie 2: Umleitung in Richtung Friedrich-Engels-Platz zwischen Parlament, U Volkstheater und Schwedenplatz U über Schottenring. Haltestellen: Schwedenplatz: Einstieg am gegenüberliegenden Gleis. Parlament, U Volkstheater: Einstieg am Innenring (Haltestelle Richtung Dornbach) Gredlerstraße: Kein Halt möglich. Voraussichtliche Dauer: 18:15 Uhr. Grund: Rettungseinsatz im Bereich Julius-Raab-Platz.",
-    "descriptionHTML": "<p><strong>Linie 2: </strong><br>Umleitung in Richtung Friedrich-Engels-Platz <br>zwischen Parlament, U Volkstheater und Schwedenplatz U <br>über Schottenring.<br>Haltestellen:<br>Schwedenplatz: Einstieg am gegenüberliegenden Gleis.<br>Parlament, U Volkstheater: Einstieg am Innenring (Haltestelle Richtung Dornbach)<br>Gredlerstraße: Kein Halt möglich.</p><p>Voraussichtliche Dauer: 18:15 Uhr.</p><p>Grund: Rettungseinsatz im Bereich Julius-Raab-Platz.</p>",
+    "description": "Linie 2: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 2: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p><strong>Linie 2: </strong><br>Umleitung in Richtung Friedrich-Engels-Platz <br>zwischen Parlament, U Volkstheater und Schwedenplatz U <br>über Schottenring.<br>Haltestellen:<br>Schwedenplatz: Einstieg am gegenüberliegenden Gleis.<br>Parlament, U Volkstheater: Einstieg am Innenring (Haltestelle Richtung Dornbach)<br>Gredlerstraße: Kein Halt möglich.</p><p>Voraussichtliche Dauer: 18:15 Uhr.</p><p>Grund: Rettungseinsatz im Bereich Julius-Raab-Platz.</p>",
-       "descriptionPlain": "Linie 2: Umleitung in Richtung Friedrich-Engels-Platz zwischen Parlament, U Volkstheater und Schwedenplatz U über Schottenring. Haltestellen: Schwedenplatz: Einstieg am gegenüberliegenden Gleis. Parlament, U Volkstheater: Einstieg am Innenring (Haltestelle Richtung Dornbach) Gredlerstraße: Kein Halt möglich. Voraussichtliche Dauer: 18:15 Uhr. Grund: Rettungseinsatz im Bereich Julius-Raab-Platz.",
+       "descriptionHtml": "<p>Linie 2: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 2: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
        "title": "2: Rettungseinsatz"
       }
      }
     ],
     "location": "Julius-Raab-Platz",
-    "name": "I20261216-0046",
+    "name": "I20261216-0046-F01",
     "owner": "WL",
     "parentName": "I20261216-0046",
     "priority": "1",
@@ -430,56 +382,105 @@
     ],
     "status": "active",
     "time": {
-     "created": "2026-12-16T17:32:00.000+0100",
-     "lastUpdate": "2026-12-16T17:36:00.000+0100",
+     "created": "2026-12-16T18:14:00.000+0100",
+     "lastUpdate": "2026-12-16T18:14:00.000+0100",
+     "resume": "2026-12-16T18:14:00.000+0100",
      "start": "2026-12-16T17:31:00.000+0100"
     },
     "title": "2: Rettungseinsatz"
    },
    {
-    "alertCause": "vandalism",
-    "alertCauseId": 16,
+    "alertCause": "defective vehicle",
+    "alertCauseId": 53,
     "attributes": {
      "relatedLineTypes": {
-      "42": "ptTram"
+      "U3": "ptMetro"
      }
     },
-    "description": "Linie 42: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verunreinigung.",
-    "descriptionHTML": "<p><strong>Linie 42:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Verunreinigung.</p>",
+    "description": "Linie U3: Fahrtbehinderung in Richtung Ottakring. Voraussichtliche Dauer: 18:45 Uhr. Grund: Schadhaftes Fahrzeug im Bereich Zippererstraße.",
+    "descriptionHTML": "<p><strong>Linie U3:</strong><br>Fahrtbehinderung in Richtung Ottakring.<br></p><p>Voraussichtliche Dauer: 18:45 Uhr.</p><p>Grund: Schadhaftes Fahrzeug im Bereich Zippererstraße.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p><strong>Linie 42:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Verunreinigung.</p>",
-       "descriptionPlain": "Linie 42: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verunreinigung.",
-       "title": "42: Fahrzeugausfall wegen Verunreinigung"
+       "descriptionHtml": "<p><strong>Linie U3:</strong><br>Fahrtbehinderung in Richtung Ottakring.<br></p><p>Voraussichtliche Dauer: 18:45 Uhr.</p><p>Grund: Schadhaftes Fahrzeug im Bereich Zippererstraße.</p>",
+       "descriptionPlain": "Linie U3: Fahrtbehinderung in Richtung Ottakring. Voraussichtliche Dauer: 18:45 Uhr. Grund: Schadhaftes Fahrzeug im Bereich Zippererstraße.",
+       "title": "U3: Schadhaftes Fahrzeug"
       }
      }
     ],
-    "name": "I20261216-0047",
+    "location": "Zippererstraße",
+    "name": "I20261216-0048",
     "owner": "WL",
-    "parentName": "I20261216-0047",
+    "parentName": "I20261216-0048",
     "priority": "1",
-    "reasonId": 36,
-    "reasonName": "Verunreinigung",
+    "reasonId": 20,
+    "reasonName": "Schadhaftes Fahrzeug",
     "refTrafficInfoCategoryId": 2,
     "relatedLines": [
-     "42"
+     "U3"
     ],
     "relatedLinesDetails": [
      {
-      "lineId": 142,
-      "lineName": "42",
-      "vehicleType": "ptTram"
+      "lineId": 303,
+      "lineName": "U3",
+      "vehicleType": "ptMetro"
+     }
+    ],
+    "status": "resolved",
+    "time": {
+     "created": "2026-12-16T18:20:00.000+0100",
+     "end": "2026-12-16T18:29:00.000+0100",
+     "lastUpdate": "2026-12-16T18:29:00.000+0100",
+     "resume": "2026-12-16T18:29:00.000+0100",
+     "start": "2026-12-16T18:19:00.000+0100"
+    },
+    "title": "U3: Schadhaftes Fahrzeug"
+   },
+   {
+    "alertCause": "defective vehicle",
+    "alertCauseId": 53,
+    "attributes": {
+     "relatedLineTypes": {
+      "U3": "ptMetro"
+     }
+    },
+    "description": "Linie U3: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie U3: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie U3: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie U3: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "U3: Schadhaftes Fahrzeug"
+      }
+     }
+    ],
+    "location": "Zippererstraße",
+    "name": "I20261216-0048-F01",
+    "owner": "WL",
+    "parentName": "I20261216-0048",
+    "priority": "1",
+    "reasonId": 20,
+    "reasonName": "Schadhaftes Fahrzeug",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "U3"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 303,
+      "lineName": "U3",
+      "vehicleType": "ptMetro"
      }
     ],
     "status": "active",
     "time": {
-     "created": "2026-12-16T17:38:00.000+0100",
-     "lastUpdate": "2026-12-16T17:38:00.000+0100",
-     "resume": "2026-12-16T17:38:00.000+0100",
-     "start": "2026-12-16T17:38:00.000+0100"
+     "created": "2026-12-16T18:29:00.000+0100",
+     "lastUpdate": "2026-12-16T18:29:00.000+0100",
+     "resume": "2026-12-16T18:29:00.000+0100",
+     "start": "2026-12-16T18:19:00.000+0100"
     },
-    "title": "42: Fahrzeugausfall wegen Verunreinigung"
+    "title": "U3: Schadhaftes Fahrzeug"
    },
    {
     "alertCause": "undefined alert cause",
