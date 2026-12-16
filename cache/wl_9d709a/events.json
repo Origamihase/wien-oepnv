@@ -502,6 +502,22 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
+    "title": "57A: Verspätungen",
+    "description": "Linie 57A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "77025b4bff4fcf1771f5d3e265e4985d543b6128a5e12e1959409664b6188ae2",
+    "pubDate": "2026-12-16T07:39:00+01:00",
+    "starts_at": "2026-12-16T07:39:00+01:00",
+    "ends_at": null,
+    "_identity": "wl|störung|L=57A|D=2026-12-16|TK=57a verspätungen",
+    "_wl_ids": [
+      "I20261216-0007"
+    ],
+    "_incident_start": "2026-12-16T07:39:00+01:00"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
     "title": "60: Verkehrsunfall",
     "description": "Linie 60: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
     "link": "https://www.wienerlinien.at/betriebsinfo",
@@ -582,6 +598,22 @@
       "I20261216-0005"
     ],
     "_incident_start": "2026-12-16T07:24:00+01:00"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
+    "title": "U6: Betriebsstörung",
+    "description": "Linie U6: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "8436d7c372e35f229b7350ebb6a7860314ebdfa557555003150b65e6c0800f22",
+    "pubDate": "2026-12-16T07:32:00+01:00",
+    "starts_at": "2026-12-16T07:32:00+01:00",
+    "ends_at": null,
+    "_identity": "wl|störung|L=U6|D=2026-12-16|TK=u6 betriebsstörung",
+    "_wl_ids": [
+      "I20261216-0006"
+    ],
+    "_incident_start": "2026-12-16T07:32:00+01:00"
   },
   {
     "source": "Wiener Linien",
