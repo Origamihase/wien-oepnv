@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261216-0001-F01, I20261216-0001-F02"
+    "trafficInfoNameList": "I20261216-0001-F01, I20261216-0001-F02, I20261216-0002-F01"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R293-474, R3886-480, R885-126, R885-127, R3069-127, R3069-126, R2376-126, R2376-127, R2377-126, R3186-127, R3186-126, R3187-127, R3187-126, R3184-127, R3184-126, R3185-127, R3185-126, R885-0, R2376-0, R2736-0, R2737-0, R3185-0, R3186-0, R3009-0, R3115-0, R3069-0, R3187-0, R3183-0, R3184-0, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R293-474, R3886-480, R885-126, R885-127, R3069-127, R3069-126, R2376-126, R2376-127, R2377-126, R3186-127, R3186-126, R3187-127, R3187-126, R3184-127, R3184-126, R3185-127, R3185-126, R885-0, R2376-0, R2736-0, R2737-0, R3186-0, R3187-0, R3009-0, R3115-0, R3069-0, R3183-0, R3184-0, R3185-0, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -119,6 +119,54 @@
      "start": "2026-12-16T05:18:00.000+0100"
     },
     "title": "27: Schadhaftes Fahrzeug"
+   },
+   {
+    "alertCause": "defective vehicle",
+    "alertCauseId": 53,
+    "attributes": {
+     "relatedLineTypes": {
+      "U3": "ptMetro"
+     }
+    },
+    "description": "Linie U3: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie U3: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie U3: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie U3: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "U3: Schadhaftes Fahrzeug"
+      }
+     }
+    ],
+    "name": "I20261216-0002-F01",
+    "owner": "WL",
+    "parentName": "I20261216-0002",
+    "priority": "1",
+    "reasonId": 20,
+    "reasonName": "Schadhaftes Fahrzeug",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "U3"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 303,
+      "lineName": "U3",
+      "vehicleType": "ptMetro"
+     }
+    ],
+    "relatedStops": [
+     4926
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-16T05:52:00.000+0100",
+     "lastUpdate": "2026-12-16T05:52:00.000+0100",
+     "resume": "2026-12-16T05:52:00.000+0100",
+     "start": "2026-12-16T05:42:00.000+0100"
+    },
+    "title": "U3: Schadhaftes Fahrzeug"
    },
    {
     "alertCause": "undefined alert cause",
