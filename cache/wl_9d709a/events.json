@@ -458,22 +458,6 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
-    "title": "1: Fremder Verkehrsunfall",
-    "description": "Linie 1: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "85ef2a0baf69650a1a8085cc90d290ed25d87e7295927f37db4a458c23e43499",
-    "pubDate": "2026-12-16T12:37:00+01:00",
-    "starts_at": "2026-12-16T12:37:00+01:00",
-    "ends_at": null,
-    "_identity": "wl|störung|L=1|D=2026-12-16|TK=1 fremder verkehrsunfall",
-    "_wl_ids": [
-      "I20261216-0025"
-    ],
-    "_incident_start": "2026-12-16T12:37:00+01:00"
-  },
-  {
-    "source": "Wiener Linien",
-    "category": "Störung",
     "title": "1: Fremdunfall Betrieb ab Julius-Raab-Platz",
     "description": "Fremdunfall\nBetrieb ab Julius-Raab-Platz",
     "link": "https://www.wienerlinien.at/betriebsinfo",
@@ -486,14 +470,14 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
-    "title": "26/27: Beschädigte Oberleitung",
-    "description": "Linie 26: Fahrtbehinderung in Richtung Strebersdorf, Meriangasse. Linie 27: Fahrtbehinderung in Richtung Strebersdorf, Meriangasse. Voraussichtliche Dauer: 13:35 Uhr. Grund: Beschädigte Oberleitung im Bereich Donaufelder Straße 255.",
+    "title": "26: Beschädigte Oberleitung",
+    "description": "Linie 26: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
     "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "48b32ac4c3dbbaf1f8789774a817477d53b2ab8358552d627dc9ebc299725968",
+    "guid": "4805bcb29068d3a8e99370289487b756c64f05bd94371afae6d567be7ff74bb0",
     "pubDate": "2026-12-16T13:20:00+01:00",
     "starts_at": "2026-12-16T13:20:00+01:00",
     "ends_at": null,
-    "_identity": "wl|störung|L=26,27|D=2026-12-16|TK=27 26 beschädigte oberleitung",
+    "_identity": "wl|störung|L=26|D=2026-12-16|TK=26 beschädigte oberleitung",
     "_wl_ids": [
       "I20261216-0026"
     ],
@@ -502,18 +486,74 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
-    "title": "3A: Verspätungen",
-    "description": "Linie 3A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
+    "title": "26: Fahrtbehinderung beschädigte Oberleitung",
+    "description": "Fahrtbehinderung\nbeschädigte Oberleitung",
     "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "9d358731bdd90c07601bb9665d1fe894e602b065f0c6bead2062210847affb87",
-    "pubDate": "2026-12-16T09:42:00+01:00",
-    "starts_at": "2026-12-16T09:42:00+01:00",
+    "guid": "1c3d2877dd9d38b3d5f060cbe6e29fdd91560bdbe9d5a1783c31419fb3bf6e9b",
+    "pubDate": "2026-12-16T13:23:06+01:00",
+    "starts_at": "2026-12-16T13:27:08+01:00",
+    "ends_at": "2026-12-16T14:26:00+01:00",
+    "_identity": "wl|störung|L=26|D=2026-12-16|TK=fahrtbehinderung beschädigte oberleitung"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
+    "title": "27: Beschädigte Oberleitung",
+    "description": "Linie 27: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "52ace091a5994cb44641c0aca64a1176f42dacdf6fad0801af9ea0fd9ad5910c",
+    "pubDate": "2026-12-16T13:20:00+01:00",
+    "starts_at": "2026-12-16T13:20:00+01:00",
     "ends_at": null,
-    "_identity": "wl|störung|L=3A|D=2026-12-16|TK=3a verspätungen",
+    "_identity": "wl|störung|L=27|D=2026-12-16|TK=27 beschädigte oberleitung",
     "_wl_ids": [
-      "I20261216-0016"
+      "I20261216-0026"
     ],
-    "_incident_start": "2026-12-16T09:42:00+01:00"
+    "_incident_start": "2026-12-16T13:20:00+01:00"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
+    "title": "27: Fahrtbehinderung beschädigte Oberleitung",
+    "description": "Fahrtbehinderung\nbeschädigte Oberleitung",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "af9ad1ecd869ba9b11cfdfdbb3bdfa5a740d6ad5dd7b61697af17cbe210391c2",
+    "pubDate": "2026-12-16T13:24:06+01:00",
+    "starts_at": "2026-12-16T13:26:38+01:00",
+    "ends_at": "2026-12-16T14:25:00+01:00",
+    "_identity": "wl|störung|L=27|D=2026-12-16|TK=fahrtbehinderung beschädigte oberleitung"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
+    "title": "3A: Fahrtbehinderung wegen Rettungseinsatz",
+    "description": "Linie 3A: Fahrtbehinderung in Richtung Oper, Karlsplatz U. Voraussichtliche Dauer: 14:05 Uhr. Grund: Rettungseinsatz im Bereich Wollzeile 1.",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "085624d10489afd7415374da590effc22fe14b50fc3aaad249b63da830e41f99",
+    "pubDate": "2026-12-16T13:51:00+01:00",
+    "starts_at": "2026-12-16T13:51:41+01:00",
+    "ends_at": null,
+    "_identity": "wl|störung|L=3A|D=2026-12-16|TK=rettungseinsatz",
+    "_wl_ids": [
+      "I20261216-0030"
+    ],
+    "_incident_start": "2026-12-16T13:51:00+01:00"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
+    "title": "5: Fahrtbehinderung Falschparker",
+    "description": "Linie 5: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "640e4ca4efdbfef0a155fa52b7f4ecf6eb12034e52fd20e8e21388ce8954f7a5",
+    "pubDate": "2026-12-16T13:33:37+01:00",
+    "starts_at": "2026-12-16T13:34:00+01:00",
+    "ends_at": null,
+    "_identity": "wl|störung|L=5|D=2026-12-16|TK=falschparker",
+    "_wl_ids": [
+      "I20261216-0028"
+    ],
+    "_incident_start": "2026-12-16T13:34:00+01:00"
   },
   {
     "source": "Wiener Linien",
@@ -622,22 +662,6 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
-    "title": "D: Fremder Verkehrsunfall",
-    "description": "Linie D: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "f0dde5821d03cb68c45830addd54ee8545c302f1154e3c7d1144448feb5546bd",
-    "pubDate": "2026-12-16T12:37:00+01:00",
-    "starts_at": "2026-12-16T12:37:00+01:00",
-    "ends_at": null,
-    "_identity": "wl|störung|L=D|D=2026-12-16|TK=d fremder verkehrsunfall",
-    "_wl_ids": [
-      "I20261216-0025"
-    ],
-    "_incident_start": "2026-12-16T12:37:00+01:00"
-  },
-  {
-    "source": "Wiener Linien",
-    "category": "Störung",
     "title": "D: Fremdunfall Betrieb ab Börse",
     "description": "Fremdunfall\nBetrieb ab Börse",
     "link": "https://www.wienerlinien.at/betriebsinfo",
@@ -650,24 +674,8 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
-    "title": "O: Polizeieinsatz",
-    "description": "Linie O: Unregelmäßige Intervalle in beiden Richtungen. Grund: Polizeieinsatz.",
-    "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "b3799ddddf61cd5c6404f1e8b07bf577d21dbd25d292c9833575d0f1f823d0c6",
-    "pubDate": "2026-12-16T10:51:00+01:00",
-    "starts_at": "2026-12-16T10:51:00+01:00",
-    "ends_at": null,
-    "_identity": "wl|störung|L=O|D=2026-12-16|TK=polizeieinsatz",
-    "_wl_ids": [
-      "I20261216-0020"
-    ],
-    "_incident_start": "2026-12-16T10:51:00+01:00"
-  },
-  {
-    "source": "Wiener Linien",
-    "category": "Störung",
     "title": "U1: Rettungseinsatz",
-    "description": "Linie U1: Fahrtbehinderung in Richtung Leopoldau S U. Voraussichtliche Dauer: 13:55 Uhr. Grund: Rettungseinsatz im Haltestellenbereich Vorgartenstraße.",
+    "description": "Linie U1: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
     "link": "https://www.wienerlinien.at/betriebsinfo",
     "guid": "06d928b6259b630b5aa902619b8ef0f371b59418c370690f3d2cb86245f9f945",
     "pubDate": "2026-12-16T13:28:00+01:00",
@@ -682,18 +690,18 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
-    "title": "U2: Rettungseinsatz",
-    "description": "Linie U2: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "title": "U3: Betriebsstörung",
+    "description": "Linie U3: Unregelmäßige Intervalle in beiden Richtungen. Grund: Betriebsstörung.",
     "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "710505622c191dd881fdb7b5bda306d0a7b1363735d0a4e3cc6fa215a3b74ec8",
-    "pubDate": "2026-12-16T11:32:00+01:00",
-    "starts_at": "2026-12-16T11:32:00+01:00",
+    "guid": "36cffa94f96b6e3d8a334c43e470046466e537318ef5020924c0a8c5f4e97c1f",
+    "pubDate": "2026-12-16T13:39:00+01:00",
+    "starts_at": "2026-12-16T13:39:00+01:00",
     "ends_at": null,
-    "_identity": "wl|störung|L=U2|D=2026-12-16|TK=rettungseinsatz",
+    "_identity": "wl|störung|L=U3|D=2026-12-16|TK=u3 betriebsstörung",
     "_wl_ids": [
-      "I20261216-0023"
+      "I20261216-0029"
     ],
-    "_incident_start": "2026-12-16T11:32:00+01:00"
+    "_incident_start": "2026-12-16T13:39:00+01:00"
   },
   {
     "source": "Wiener Linien",
