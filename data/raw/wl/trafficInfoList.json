@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261216-0033-F01, I20261216-0031-F02, I20261216-0034, I20261216-0035-F01, I20261216-0037, I20261216-0036, I20261216-0027-F01"
+    "trafficInfoNameList": "I20261216-0033-F01, I20261216-0034, I20261216-0035-F01, I20261216-0037, I20261216-0036, I20261216-0038, I20261216-0039, I20261216-0027-F01"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R293-474, R3886-480, R1837-407, R47-171, R49-171, R50-171, R51-171, R44-171, R45-171, R46-171, R15-136, R17-136, R18-136, R14-136, R13-136, R1375-149, R1479-149, R1480-149, R1487-149, R1478-149, R1477-149, R1443-149, R1444-149, R1486-149, R1441-149, R1442-149, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R293-474, R3886-480, R46-171, R47-171, R49-171, R50-171, R51-171, R44-171, R45-171, R15-136, R17-136, R18-136, R14-136, R13-136, R1375-149, R1442-149, R1443-149, R1444-149, R1486-149, R1441-149, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -71,54 +71,6 @@
      "start": "2026-12-16T13:28:00.000+0100"
     },
     "title": "U1: Rettungseinsatz"
-   },
-   {
-    "alertCause": "emergency medical services",
-    "alertCauseId": 14,
-    "attributes": {
-     "relatedLineTypes": {
-      "49": "ptTram"
-     }
-    },
-    "description": "Linie 49: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 49: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 49: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 49: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "49: Rettungseinsatz"
-      }
-     }
-    ],
-    "name": "I20261216-0031-F02",
-    "owner": "WL",
-    "parentName": "I20261216-0031",
-    "priority": "1",
-    "reasonId": 9,
-    "reasonName": "Rettungseinsatz",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "49"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 149,
-      "lineName": "49",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "relatedStops": [
-     1401
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-16T14:49:00.000+0100",
-     "end": "2026-12-16T16:08:00.000+0100",
-     "lastUpdate": "2026-12-16T15:00:00.000+0100",
-     "start": "2026-12-16T14:20:00.000+0100"
-    },
-    "title": "49: Rettungseinsatz"
    },
    {
     "alertCause": "emergency medical services",
@@ -351,6 +303,96 @@
     "title": "59A: Verkehrsüberlastung"
    },
    {
+    "alertCause": "accident",
+    "alertCauseId": 77,
+    "attributes": {
+     "relatedLineTypes": {
+      "34A": "ptBusCity"
+     }
+    },
+    "description": "Linie 34A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsunfall.",
+    "descriptionHTML": "<p>Linie 34A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Verkehrsunfall.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 34A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Verkehrsunfall.</p>",
+       "descriptionPlain": "Linie 34A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsunfall.",
+       "title": "34A: Verkehrsunfall"
+      }
+     }
+    ],
+    "name": "I20261216-0038",
+    "owner": "WL",
+    "parentName": "I20261216-0038",
+    "priority": "1",
+    "reasonId": 12,
+    "reasonName": "Verkehrsunfall",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "34A"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 434,
+      "lineName": "34A",
+      "vehicleType": "ptBusCity"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-16T16:05:00.000+0100",
+     "lastUpdate": "2026-12-16T16:05:00.000+0100",
+     "resume": "2026-12-16T16:05:00.000+0100",
+     "start": "2026-12-16T16:05:00.000+0100"
+    },
+    "title": "34A: Verkehrsunfall"
+   },
+   {
+    "alertCause": "heavy traffic",
+    "alertCauseId": 60,
+    "attributes": {
+     "relatedLineTypes": {
+      "60A": "ptBusCity"
+     }
+    },
+    "description": "Linie 60A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsüberlastung.",
+    "descriptionHTML": "<p>Linie 60A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Verkehrsüberlastung.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 60A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Verkehrsüberlastung.</p>",
+       "descriptionPlain": "Linie 60A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsüberlastung.",
+       "title": "60A: Verkehrsüberlastung"
+      }
+     }
+    ],
+    "name": "I20261216-0039",
+    "owner": "WL",
+    "parentName": "I20261216-0039",
+    "priority": "1",
+    "reasonId": 46,
+    "reasonName": "Verkehrsüberlastung",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "60A"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 460,
+      "lineName": "60A",
+      "vehicleType": "ptBusCity"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-16T16:16:00.000+0100",
+     "lastUpdate": "2026-12-16T16:16:00.000+0100",
+     "resume": "2026-12-16T16:16:00.000+0100",
+     "start": "2026-12-16T16:16:00.000+0100"
+    },
+    "title": "60A: Verkehrsüberlastung"
+   },
+   {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
     "description": "Fremdunfall\nBetrieb ab Börse",
@@ -514,98 +556,6 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
-    "name": "R1477-149",
-    "owner": "WL",
-    "parentName": "R1477-149",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "49"
-    ],
-    "relatedStops": [
-     1477
-    ],
-    "time": {
-     "end": "2026-12-16T16:30:00.000+0100",
-     "start": "2026-12-16T14:24:41.000+0100"
-    },
-    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
-    "name": "R1478-149",
-    "owner": "WL",
-    "parentName": "R1478-149",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "49"
-    ],
-    "relatedStops": [
-     1478
-    ],
-    "time": {
-     "end": "2026-12-16T16:30:00.000+0100",
-     "start": "2026-12-16T14:24:41.000+0100"
-    },
-    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
-    "name": "R1479-149",
-    "owner": "WL",
-    "parentName": "R1479-149",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "49"
-    ],
-    "relatedStops": [
-     1479
-    ],
-    "time": {
-     "end": "2026-12-16T16:30:00.000+0100",
-     "start": "2026-12-16T14:24:41.000+0100"
-    },
-    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
-    "name": "R1480-149",
-    "owner": "WL",
-    "parentName": "R1480-149",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "49"
-    ],
-    "relatedStops": [
-     1480
-    ],
-    "time": {
-     "end": "2026-12-16T16:30:00.000+0100",
-     "start": "2026-12-16T14:24:41.000+0100"
-    },
-    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
     "description": "Rettungseinsatz\nBetrieb ab Urban-Loritz-Platz",
     "name": "R1486-149",
     "owner": "WL",
@@ -625,29 +575,6 @@
      "start": "2026-12-16T14:25:41.000+0100"
     },
     "title": "Rettungseinsatz\nBetrieb ab Urban-Loritz-Platz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
-    "name": "R1487-149",
-    "owner": "WL",
-    "parentName": "R1487-149",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "49"
-    ],
-    "relatedStops": [
-     1487
-    ],
-    "time": {
-     "end": "2026-12-16T16:30:00.000+0100",
-     "start": "2026-12-16T14:24:41.000+0100"
-    },
-    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
    },
    {
     "alertCause": "undefined alert cause",
@@ -717,29 +644,6 @@
      "start": "2026-12-16T12:40:01.000+0100"
     },
     "title": "Fremdunfall\nBetrieb ab Börse"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nFremder Verkehrsunfall",
-    "name": "R1837-407",
-    "owner": "WL",
-    "parentName": "R1837-407",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "7A"
-    ],
-    "relatedStops": [
-     1837
-    ],
-    "time": {
-     "end": "2026-12-16T16:30:00.000+0100",
-     "start": "2026-12-16T11:53:30.000+0100"
-    },
-    "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
    },
    {
     "alertCause": "undefined alert cause",
