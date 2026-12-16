@@ -6,7 +6,7 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261216-0020, I20261216-0023-F01, I20261216-0024, I20261216-0016, I20261216-0018-F01"
+    "trafficInfoNameList": "I20261216-0020, I20261216-0023-F01, I20261216-0024-F01, I20261216-0016"
    },
    {
     "id": 3,
@@ -68,54 +68,6 @@
      "start": "2026-12-16T09:42:00.000+0100"
     },
     "title": "3A: Verspätungen"
-   },
-   {
-    "alertCause": "defective vehicle",
-    "alertCauseId": 53,
-    "attributes": {
-     "relatedLineTypes": {
-      "U3": "ptMetro"
-     }
-    },
-    "description": "Linie U3: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie U3: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie U3: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie U3: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "U3: Schadhaftes Fahrzeug"
-      }
-     }
-    ],
-    "name": "I20261216-0018-F01",
-    "owner": "WL",
-    "parentName": "I20261216-0018",
-    "priority": "1",
-    "reasonId": 20,
-    "reasonName": "Schadhaftes Fahrzeug",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "U3"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 303,
-      "lineName": "U3",
-      "vehicleType": "ptMetro"
-     }
-    ],
-    "relatedStops": [
-     4911
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-16T10:26:00.000+0100",
-     "lastUpdate": "2026-12-16T10:26:00.000+0100",
-     "resume": "2026-12-16T10:26:00.000+0100",
-     "start": "2026-12-16T10:25:00.000+0100"
-    },
-    "title": "U3: Schadhaftes Fahrzeug"
    },
    {
     "alertCause": "police activity",
@@ -218,19 +170,19 @@
       "7A": "ptBusCity"
      }
     },
-    "description": "Die Linie 7A wird in beiden Richtungen zwischen Hohenbergstraße und Meidling Hauptstraße U über Hohenbergstraße - Aichholzgasse umgeleitet. Voraussichtliche Dauer: 13:00 Uhr. Grund: Fremder Verkehrsunfall im Bereich Tivoligasse # Ruckergasse.",
-    "descriptionHTML": "<p>Die Linie 7A wird in beiden Richtungen zwischen Hohenbergstraße und Meidling Hauptstraße U über Hohenbergstraße - Aichholzgasse umgeleitet.</p><p>Voraussichtliche Dauer: 13:00 Uhr.</p><p>Grund: Fremder Verkehrsunfall im Bereich Tivoligasse # Ruckergasse.</p>",
+    "description": "Linie 7A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 7A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p>Die Linie 7A wird in beiden Richtungen zwischen Hohenbergstraße und Meidling Hauptstraße U über Hohenbergstraße - Aichholzgasse umgeleitet.</p><p>Voraussichtliche Dauer: 13:00 Uhr.</p><p>Grund: Fremder Verkehrsunfall im Bereich Tivoligasse # Ruckergasse.</p>",
-       "descriptionPlain": "Die Linie 7A wird in beiden Richtungen zwischen Hohenbergstraße und Meidling Hauptstraße U über Hohenbergstraße - Aichholzgasse umgeleitet. Voraussichtliche Dauer: 13:00 Uhr. Grund: Fremder Verkehrsunfall im Bereich Tivoligasse # Ruckergasse.",
+       "descriptionHtml": "<p>Linie 7A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 7A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
        "title": "7A: Fremder Verkehrsunfall"
       }
      }
     ],
     "location": "Tivoligasse / Ruckergasse",
-    "name": "I20261216-0024",
+    "name": "I20261216-0024-F01",
     "owner": "WL",
     "parentName": "I20261216-0024",
     "priority": "1",
@@ -249,8 +201,9 @@
     ],
     "status": "active",
     "time": {
-     "created": "2026-12-16T11:56:00.000+0100",
-     "lastUpdate": "2026-12-16T11:56:00.000+0100",
+     "created": "2026-12-16T12:05:00.000+0100",
+     "lastUpdate": "2026-12-16T12:05:00.000+0100",
+     "resume": "2026-12-16T12:05:00.000+0100",
      "start": "2026-12-16T11:50:00.000+0100"
     },
     "title": "7A: Fremder Verkehrsunfall"
