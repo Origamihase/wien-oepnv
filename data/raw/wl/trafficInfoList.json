@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261216-0033-F01, I20261216-0034, I20261216-0037, I20261216-0039, I20261216-0040, I20261216-0044, I20261216-0045-F01, I20261216-0046-F01, I20261216-0048-F01, I20261216-0048"
+    "trafficInfoNameList": "I20261216-0033-F01, I20261216-0049, I20261216-0040, I20261216-0034, I20261216-0039, I20261216-0044, I20261216-0045-F01, I20261216-0046-F01, I20261216-0048-F01, I20261216-0050"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R293-474, R3886-480, R1375-149, R1441-149, R1442-149, R1443-149, R1444-149, R1486-149, R55-102, R134-102, R314-102, R316-102, R317-102, R318-102, R315-102, R1003-102, R1001-102, R1002-102, R50-102, R51-102, R53-102, R52-102, R54-102, R49-102, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R293-474, R3886-480, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -106,59 +106,15 @@
       "vehicleType": "ptTram"
      }
     ],
-    "status": "active",
+    "status": "resolved",
     "time": {
      "created": "2026-12-16T15:06:00.000+0100",
-     "lastUpdate": "2026-12-16T15:06:00.000+0100",
+     "end": "2026-12-16T18:59:00.000+0100",
+     "lastUpdate": "2026-12-16T18:59:00.000+0100",
      "resume": "2026-12-16T15:05:00.000+0100",
      "start": "2026-12-16T15:05:00.000+0100"
     },
     "title": "O: Betriebsstörung"
-   },
-   {
-    "alertCause": "heavy traffic",
-    "alertCauseId": 60,
-    "attributes": {
-     "relatedLineTypes": {
-      "59A": "ptBusCity"
-     }
-    },
-    "description": "Linie 59A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsüberlastung.",
-    "descriptionHTML": "<p>Linie 59A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Verkehrsüberlastung.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 59A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Verkehrsüberlastung.</p>",
-       "descriptionPlain": "Linie 59A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsüberlastung.",
-       "title": "59A: Verkehrsüberlastung"
-      }
-     }
-    ],
-    "name": "I20261216-0037",
-    "owner": "WL",
-    "parentName": "I20261216-0037",
-    "priority": "1",
-    "reasonId": 46,
-    "reasonName": "Verkehrsüberlastung",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "59A"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 459,
-      "lineName": "59A",
-      "vehicleType": "ptBusCity"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-16T15:42:00.000+0100",
-     "lastUpdate": "2026-12-16T15:42:00.000+0100",
-     "resume": "2026-12-16T15:42:00.000+0100",
-     "start": "2026-12-16T15:42:00.000+0100"
-    },
-    "title": "59A: Verkehrsüberlastung"
    },
    {
     "alertCause": "heavy traffic",
@@ -241,10 +197,11 @@
       "vehicleType": "ptBusCity"
      }
     ],
-    "status": "active",
+    "status": "resolved",
     "time": {
      "created": "2026-12-16T16:34:00.000+0100",
-     "lastUpdate": "2026-12-16T16:34:00.000+0100",
+     "end": "2026-12-16T18:59:00.000+0100",
+     "lastUpdate": "2026-12-16T18:59:00.000+0100",
      "resume": "2026-12-16T16:34:00.000+0100",
      "start": "2026-12-16T16:34:00.000+0100"
     },
@@ -397,53 +354,6 @@
       "U3": "ptMetro"
      }
     },
-    "description": "Linie U3: Fahrtbehinderung in Richtung Ottakring. Voraussichtliche Dauer: 18:45 Uhr. Grund: Schadhaftes Fahrzeug im Bereich Zippererstraße.",
-    "descriptionHTML": "<p><strong>Linie U3:</strong><br>Fahrtbehinderung in Richtung Ottakring.<br></p><p>Voraussichtliche Dauer: 18:45 Uhr.</p><p>Grund: Schadhaftes Fahrzeug im Bereich Zippererstraße.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p><strong>Linie U3:</strong><br>Fahrtbehinderung in Richtung Ottakring.<br></p><p>Voraussichtliche Dauer: 18:45 Uhr.</p><p>Grund: Schadhaftes Fahrzeug im Bereich Zippererstraße.</p>",
-       "descriptionPlain": "Linie U3: Fahrtbehinderung in Richtung Ottakring. Voraussichtliche Dauer: 18:45 Uhr. Grund: Schadhaftes Fahrzeug im Bereich Zippererstraße.",
-       "title": "U3: Schadhaftes Fahrzeug"
-      }
-     }
-    ],
-    "location": "Zippererstraße",
-    "name": "I20261216-0048",
-    "owner": "WL",
-    "parentName": "I20261216-0048",
-    "priority": "1",
-    "reasonId": 20,
-    "reasonName": "Schadhaftes Fahrzeug",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "U3"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 303,
-      "lineName": "U3",
-      "vehicleType": "ptMetro"
-     }
-    ],
-    "status": "resolved",
-    "time": {
-     "created": "2026-12-16T18:20:00.000+0100",
-     "end": "2026-12-16T18:29:00.000+0100",
-     "lastUpdate": "2026-12-16T18:29:00.000+0100",
-     "resume": "2026-12-16T18:29:00.000+0100",
-     "start": "2026-12-16T18:19:00.000+0100"
-    },
-    "title": "U3: Schadhaftes Fahrzeug"
-   },
-   {
-    "alertCause": "defective vehicle",
-    "alertCauseId": 53,
-    "attributes": {
-     "relatedLineTypes": {
-      "U3": "ptMetro"
-     }
-    },
     "description": "Linie U3: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
     "descriptionHTML": "<p>Linie U3: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
     "languages": [
@@ -483,234 +393,95 @@
     "title": "U3: Schadhaftes Fahrzeug"
    },
    {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
-    "name": "R1001-102",
-    "owner": "WL",
-    "parentName": "R1001-102",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "2"
-    ],
-    "relatedStops": [
-     1001
-    ],
-    "time": {
-     "end": "2026-12-16T18:32:00.000+0100",
-     "start": "2026-12-16T17:33:02.000+0100"
+    "alertCause": "defective vehicle",
+    "alertCauseId": 53,
+    "attributes": {
+     "relatedLineTypes": {
+      "30": "ptTram"
+     }
     },
-    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+    "description": "Linie 30: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
+    "descriptionHTML": "<p><strong>Linie 30:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Schadhaftes Fahrzeug.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p><strong>Linie 30:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Schadhaftes Fahrzeug.</p>",
+       "descriptionPlain": "Linie 30: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
+       "title": "30: Schadhaftes Fahrzeug"
+      }
+     }
+    ],
+    "name": "I20261216-0049",
+    "owner": "WL",
+    "parentName": "I20261216-0049",
+    "priority": "1",
+    "reasonId": 20,
+    "reasonName": "Schadhaftes Fahrzeug",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "30"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 130,
+      "lineName": "30",
+      "vehicleType": "ptTram"
+     }
+    ],
+    "status": "resolved",
+    "time": {
+     "created": "2026-12-16T18:30:00.000+0100",
+     "end": "2026-12-16T18:58:00.000+0100",
+     "lastUpdate": "2026-12-16T18:58:00.000+0100",
+     "resume": "2026-12-16T18:30:00.000+0100",
+     "start": "2026-12-16T18:30:00.000+0100"
+    },
+    "title": "30: Schadhaftes Fahrzeug"
    },
    {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
-    "name": "R1002-102",
-    "owner": "WL",
-    "parentName": "R1002-102",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "2"
-    ],
-    "relatedStops": [
-     1002
-    ],
-    "time": {
-     "end": "2026-12-16T18:32:00.000+0100",
-     "start": "2026-12-16T17:33:02.000+0100"
+    "alertCause": "defective vehicle",
+    "alertCauseId": 53,
+    "attributes": {
+     "relatedLineTypes": {
+      "U4": "ptMetro"
+     }
     },
-    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
-    "name": "R1003-102",
+    "description": "Linie U4: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
+    "descriptionHTML": "<p><strong>Linie U4:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Schadhaftes Fahrzeug.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p><strong>Linie U4:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Schadhaftes Fahrzeug.</p>",
+       "descriptionPlain": "Linie U4: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
+       "title": "U4: Schadhaftes Fahrzeug"
+      }
+     }
+    ],
+    "name": "I20261216-0050",
     "owner": "WL",
-    "parentName": "R1003-102",
+    "parentName": "I20261216-0050",
     "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
+    "reasonId": 20,
+    "reasonName": "Schadhaftes Fahrzeug",
+    "refTrafficInfoCategoryId": 2,
     "relatedLines": [
-     "2"
+     "U4"
     ],
-    "relatedStops": [
-     1003
+    "relatedLinesDetails": [
+     {
+      "lineId": 304,
+      "lineName": "U4",
+      "vehicleType": "ptMetro"
+     }
     ],
+    "status": "active",
     "time": {
-     "end": "2026-12-16T18:32:00.000+0100",
-     "start": "2026-12-16T17:33:02.000+0100"
+     "created": "2026-12-16T18:31:00.000+0100",
+     "lastUpdate": "2026-12-16T18:31:00.000+0100",
+     "resume": "2026-12-16T18:31:00.000+0100",
+     "start": "2026-12-16T18:31:00.000+0100"
     },
-    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Rettungseinsatz\nZüge halten Steig C",
-    "name": "R134-102",
-    "owner": "WL",
-    "parentName": "R134-102",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "2"
-    ],
-    "relatedStops": [
-     134
-    ],
-    "time": {
-     "end": "2026-12-16T18:36:00.000+0100",
-     "start": "2026-12-16T17:32:43.000+0100"
-    },
-    "title": "Rettungseinsatz\nZüge halten Steig C"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Rettungseinsatz\nBetrieb ab Urban-Loritz-Platz",
-    "name": "R1375-149",
-    "owner": "WL",
-    "parentName": "R1375-149",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "49"
-    ],
-    "relatedStops": [
-     1375
-    ],
-    "time": {
-     "end": "2026-12-16T19:00:00.000+0100",
-     "start": "2026-12-16T14:23:14.000+0100"
-    },
-    "title": "Rettungseinsatz\nBetrieb ab Urban-Loritz-Platz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Rettungseinsatz\nBetrieb ab Urban-Loritz-Platz",
-    "name": "R1441-149",
-    "owner": "WL",
-    "parentName": "R1441-149",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "49"
-    ],
-    "relatedStops": [
-     1441
-    ],
-    "time": {
-     "end": "2026-12-16T19:00:00.000+0100",
-     "start": "2026-12-16T14:25:41.000+0100"
-    },
-    "title": "Rettungseinsatz\nBetrieb ab Urban-Loritz-Platz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Rettungseinsatz\nBetrieb ab Urban-Loritz-Platz",
-    "name": "R1442-149",
-    "owner": "WL",
-    "parentName": "R1442-149",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "49"
-    ],
-    "relatedStops": [
-     1442
-    ],
-    "time": {
-     "end": "2026-12-16T19:00:00.000+0100",
-     "start": "2026-12-16T14:25:41.000+0100"
-    },
-    "title": "Rettungseinsatz\nBetrieb ab Urban-Loritz-Platz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Rettungseinsatz\nBetrieb ab Urban-Loritz-Platz",
-    "name": "R1443-149",
-    "owner": "WL",
-    "parentName": "R1443-149",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "49"
-    ],
-    "relatedStops": [
-     1443
-    ],
-    "time": {
-     "end": "2026-12-16T19:00:00.000+0100",
-     "start": "2026-12-16T14:25:41.000+0100"
-    },
-    "title": "Rettungseinsatz\nBetrieb ab Urban-Loritz-Platz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Rettungseinsatz\nBetrieb ab Urban-Loritz-Platz",
-    "name": "R1444-149",
-    "owner": "WL",
-    "parentName": "R1444-149",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "49"
-    ],
-    "relatedStops": [
-     1444
-    ],
-    "time": {
-     "end": "2026-12-16T19:00:00.000+0100",
-     "start": "2026-12-16T14:25:41.000+0100"
-    },
-    "title": "Rettungseinsatz\nBetrieb ab Urban-Loritz-Platz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Rettungseinsatz\nBetrieb ab Urban-Loritz-Platz",
-    "name": "R1486-149",
-    "owner": "WL",
-    "parentName": "R1486-149",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "49"
-    ],
-    "relatedStops": [
-     1486
-    ],
-    "time": {
-     "end": "2026-12-16T19:00:00.000+0100",
-     "start": "2026-12-16T14:25:41.000+0100"
-    },
-    "title": "Rettungseinsatz\nBetrieb ab Urban-Loritz-Platz"
+    "title": "U4: Schadhaftes Fahrzeug"
    },
    {
     "alertCause": "undefined alert cause",
@@ -738,121 +509,6 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
-    "name": "R314-102",
-    "owner": "WL",
-    "parentName": "R314-102",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "2"
-    ],
-    "relatedStops": [
-     314
-    ],
-    "time": {
-     "end": "2026-12-16T18:32:00.000+0100",
-     "start": "2026-12-16T17:33:00.000+0100"
-    },
-    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
-    "name": "R315-102",
-    "owner": "WL",
-    "parentName": "R315-102",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "2"
-    ],
-    "relatedStops": [
-     315
-    ],
-    "time": {
-     "end": "2026-12-16T18:32:00.000+0100",
-     "start": "2026-12-16T17:33:00.000+0100"
-    },
-    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
-    "name": "R316-102",
-    "owner": "WL",
-    "parentName": "R316-102",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "2"
-    ],
-    "relatedStops": [
-     316
-    ],
-    "time": {
-     "end": "2026-12-16T18:32:00.000+0100",
-     "start": "2026-12-16T17:33:00.000+0100"
-    },
-    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
-    "name": "R317-102",
-    "owner": "WL",
-    "parentName": "R317-102",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "2"
-    ],
-    "relatedStops": [
-     317
-    ],
-    "time": {
-     "end": "2026-12-16T18:32:00.000+0100",
-     "start": "2026-12-16T17:33:00.000+0100"
-    },
-    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
-    "name": "R318-102",
-    "owner": "WL",
-    "parentName": "R318-102",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "2"
-    ],
-    "relatedStops": [
-     318
-    ],
-    "time": {
-     "end": "2026-12-16T18:32:00.000+0100",
-     "start": "2026-12-16T17:33:00.000+0100"
-    },
-    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
     "description": "Bauarbeiten\nBetrieb ab Vivariumstraße 2",
     "name": "R3886-480",
     "owner": "WL",
@@ -872,167 +528,6 @@
      "start": "2026-12-12T00:00:24.000+0100"
     },
     "title": "Bauarbeiten\nBetrieb ab Vivariumstraße 2"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Rettungseinsatz\nUmleitung über Linie 1 - Züge halten gegenüber",
-    "name": "R49-102",
-    "owner": "WL",
-    "parentName": "R49-102",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "2"
-    ],
-    "relatedStops": [
-     49
-    ],
-    "time": {
-     "end": "2026-12-16T18:38:00.000+0100",
-     "start": "2026-12-16T17:39:44.000+0100"
-    },
-    "title": "Rettungseinsatz\nUmleitung über Linie 1 - Züge halten gegenüber"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Rettungseinsatz\nBetrieb ab Schwedenplatz",
-    "name": "R50-102",
-    "owner": "WL",
-    "parentName": "R50-102",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "2"
-    ],
-    "relatedStops": [
-     50
-    ],
-    "time": {
-     "end": "2026-12-16T18:36:00.000+0100",
-     "start": "2026-12-16T17:36:43.000+0100"
-    },
-    "title": "Rettungseinsatz\nBetrieb ab Schwedenplatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Rettungseinsatz\nBetrieb ab Schwedenplatz",
-    "name": "R51-102",
-    "owner": "WL",
-    "parentName": "R51-102",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "2"
-    ],
-    "relatedStops": [
-     51
-    ],
-    "time": {
-     "end": "2026-12-16T18:36:00.000+0100",
-     "start": "2026-12-16T17:36:43.000+0100"
-    },
-    "title": "Rettungseinsatz\nBetrieb ab Schwedenplatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Rettungseinsatz\nBetrieb ab Schwedenplatz",
-    "name": "R52-102",
-    "owner": "WL",
-    "parentName": "R52-102",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "2"
-    ],
-    "relatedStops": [
-     52
-    ],
-    "time": {
-     "end": "2026-12-16T18:36:00.000+0100",
-     "start": "2026-12-16T17:36:43.000+0100"
-    },
-    "title": "Rettungseinsatz\nBetrieb ab Schwedenplatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Rettungseinsatz\nBetrieb ab Schwedenplatz",
-    "name": "R53-102",
-    "owner": "WL",
-    "parentName": "R53-102",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "2"
-    ],
-    "relatedStops": [
-     53
-    ],
-    "time": {
-     "end": "2026-12-16T18:36:00.000+0100",
-     "start": "2026-12-16T17:36:43.000+0100"
-    },
-    "title": "Rettungseinsatz\nBetrieb ab Schwedenplatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Rettungseinsatz\nBetrieb ab Schwedenplatz",
-    "name": "R54-102",
-    "owner": "WL",
-    "parentName": "R54-102",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "2"
-    ],
-    "relatedStops": [
-     54
-    ],
-    "time": {
-     "end": "2026-12-16T18:36:00.000+0100",
-     "start": "2026-12-16T17:36:43.000+0100"
-    },
-    "title": "Rettungseinsatz\nBetrieb ab Schwedenplatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Rettungseinsatz\nBetrieb ab Schwedenplatz",
-    "name": "R55-102",
-    "owner": "WL",
-    "parentName": "R55-102",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "2"
-    ],
-    "relatedStops": [
-     55
-    ],
-    "time": {
-     "end": "2026-12-16T18:36:00.000+0100",
-     "start": "2026-12-16T17:32:43.000+0100"
-    },
-    "title": "Rettungseinsatz\nBetrieb ab Schwedenplatz"
    },
    {
     "alertCause": "undefined alert cause",
