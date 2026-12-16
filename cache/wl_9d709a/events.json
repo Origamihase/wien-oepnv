@@ -490,18 +490,6 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
-    "title": "57A: Fahrtbehinderung wegen Feuerwehreinsatz",
-    "description": "Fahrtbehinderung\nwegen Feuerwehreinsatz",
-    "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "d3e1204b8a0e8a0a2eab696d4cc295ce482cfa6ab85673c430edd77f63025b35",
-    "pubDate": "2026-12-16T21:09:22+01:00",
-    "starts_at": "2026-12-16T21:09:22+01:00",
-    "ends_at": "2026-12-16T22:09:00+01:00",
-    "_identity": "wl|störung|L=57A|D=2026-12-16|TK=feuerwehreinsatz"
-  },
-  {
-    "source": "Wiener Linien",
-    "category": "Störung",
     "title": "74A: Einstieg Leberstraße vor S-Bahn-Gebäude",
     "description": "Bauarbeiten\nEinstieg Leberstraße vor S-Bahn-Gebäude",
     "link": "https://www.wienerlinien.at/betriebsinfo",
@@ -542,6 +530,22 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
+    "title": "U4: Rettungseinsatz",
+    "description": "Linie U4: Unregelmäßige Intervalle in beiden Richtungen. Grund: Rettungseinsatz.",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "599f64959dce7dbef24d9b4960c2d930e1bcf2ef2e876d51d05fc1750b72319a",
+    "pubDate": "2026-12-16T22:17:00+01:00",
+    "starts_at": "2026-12-16T22:17:00+01:00",
+    "ends_at": null,
+    "_identity": "wl|störung|L=U4|D=2026-12-16|TK=rettungseinsatz",
+    "_wl_ids": [
+      "I20261216-0056"
+    ],
+    "_incident_start": "2026-12-16T22:17:00+01:00"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
     "title": "Haltestelle Parlament zur Beschleunigung der Straßenbahnlinien dauerhaft aufgelassen. Bitte auf nahegelegene Haltestellen ausweichen.",
     "description": "Haltestelle Parlament zur Beschleunigung der Straßenbahnlinien dauerhaft aufgelassen. Bitte auf nahegelegene Haltestellen ausweichen.",
     "link": "https://www.wienerlinien.at/betriebsinfo",
@@ -570,7 +574,7 @@
     "description": "Fahrtbehinderung\nwegen Falschparker",
     "link": "https://www.wienerlinien.at/betriebsinfo",
     "guid": "123bfd62dc7da0ffcd0f3060d27cb4dab7826707d05ffaed1e40fdb867f626eb",
-    "pubDate": "2026-12-16T21:30:53+01:00",
+    "pubDate": "2026-12-16T21:48:55+01:00",
     "starts_at": "2026-12-16T21:48:55+01:00",
     "ends_at": "2026-12-16T22:48:00+01:00",
     "_identity": "wl|störung|L=|D=2026-12-16|TK=falschparker"

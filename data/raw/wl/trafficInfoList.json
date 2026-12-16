@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261216-0055-F01, I20261216-0055-F02, I20261216-0048-F01"
+    "trafficInfoNameList": "I20261216-0055-F01, I20261216-0055-F02, I20261216-0056, I20261216-0048-F01"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R293-474, R3886-480, R1582-457, R192-0, R141-140, R1315-141, R1316-141, R143-0, R144-0, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R293-474, R3886-480, R141-140, R1315-141, R1316-141, R144-0, R143-0, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -163,6 +163,54 @@
     "title": "41: Falschparker"
    },
    {
+    "alertCause": "emergency medical services",
+    "alertCauseId": 14,
+    "attributes": {
+     "relatedLineTypes": {
+      "U4": "ptMetro"
+     }
+    },
+    "description": "Linie U4: Unregelmäßige Intervalle in beiden Richtungen. Grund: Rettungseinsatz.",
+    "descriptionHTML": "<p><strong>Linie U4:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Rettungseinsatz.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p><strong>Linie U4:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Rettungseinsatz.</p>",
+       "descriptionPlain": "Linie U4: Unregelmäßige Intervalle in beiden Richtungen. Grund: Rettungseinsatz.",
+       "title": "U4: Rettungseinsatz"
+      }
+     }
+    ],
+    "name": "I20261216-0056",
+    "owner": "WL",
+    "parentName": "I20261216-0056",
+    "priority": "1",
+    "reasonId": 9,
+    "reasonName": "Rettungseinsatz",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "U4"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 304,
+      "lineName": "U4",
+      "vehicleType": "ptMetro"
+     }
+    ],
+    "relatedStops": [
+     4435
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-16T22:17:00.000+0100",
+     "lastUpdate": "2026-12-16T22:17:00.000+0100",
+     "resume": "2026-12-16T22:17:00.000+0100",
+     "start": "2026-12-16T22:17:00.000+0100"
+    },
+    "title": "U4: Rettungseinsatz"
+   },
+   {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
     "description": "Fahrtbehinderung\nFalschparker",
@@ -268,49 +316,6 @@
     "time": {
      "end": "2026-12-16T22:48:00.000+0100",
      "start": "2026-12-16T21:48:55.000+0100"
-    },
-    "title": "Fahrtbehinderung\nwegen Falschparker\n\n"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nwegen Feuerwehreinsatz",
-    "name": "R1582-457",
-    "owner": "WL",
-    "parentName": "R1582-457",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "57A"
-    ],
-    "relatedStops": [
-     1582
-    ],
-    "time": {
-     "end": "2026-12-16T22:09:00.000+0100",
-     "start": "2026-12-16T21:09:22.000+0100"
-    },
-    "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nwegen Falschparker\n\n",
-    "name": "R192-0",
-    "owner": "WL",
-    "parentName": "R192-0",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedStops": [
-     192
-    ],
-    "time": {
-     "end": "2026-12-16T22:30:00.000+0100",
-     "start": "2026-12-16T21:30:53.000+0100"
     },
     "title": "Fahrtbehinderung\nwegen Falschparker\n\n"
    },
