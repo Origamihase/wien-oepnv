@@ -38,3 +38,16 @@ def test_the_display_ticker_reads_grillgasse() -> None:
 def test_real_words_and_correct_names_stay() -> None:
     for text in ("Abgase und Gase", "Betrieb ab Grillgasse", "Grillgasser"):
         assert repair_dropped_double_letters(text) == text
+
+
+def test_a_stray_accent_inside_a_word_goes() -> None:
+    # WL's ticker of 11.12.2026 (KI-Wächter, issue #2260).
+    assert wl_name_typos.repair_wl_typos("O: Rettungseinsatz Züge ha´lten bei Linie 11") == (
+        "O: Rettungseinsatz Züge halten bei Linie 11"
+    )
+    assert wl_name_typos.repair_stray_accents("ha`lten") == "halten"
+
+
+def test_accents_outside_words_and_apostrophes_stay() -> None:
+    for text in ("Josef's Garten", "Zeichen ´ allein", "Linie 5´", "´Anfang"):
+        assert wl_name_typos.repair_stray_accents(text) == text

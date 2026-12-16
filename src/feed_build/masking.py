@@ -16,7 +16,7 @@ from .entities import (
     _BRAND_ENTITIES, _DATE_ENTITY_RE, _DIRECTION_NAME_RE, _GATE_SUFFIX_RE, _LINE_ENTITY_RE, _MAIN_STATION_RE,
     _PLACE_NAME_ENTITY_RE, _PREPOSITION_NAME_RE, _SPACED_STREET_NAME_RE, _STREET_SUFFIX_RE, _TRAM_LETTER_LINE_RE,
 )
-from .station_name_forms import _station_comma_forms, _station_written_out_forms, _wl_stop_names
+from .station_name_forms import _station_comma_forms, _station_written_out_forms, _wl_stop_names, station_name_pattern
 from .placeholders import (
     _ENTITY_PLACEHOLDER_FORMAT, _ENTITY_PLACEHOLDER_RE, _HYPHEN_PREFIX_RE, _SLASH_NAME_CAME_BEFORE_RE,
     _SLASH_NAME_GOES_ON_RE, _SLASH_PARTNER_AFTER_RE, _SLASH_PARTNER_BEFORE_RE, _UNMASK_PLACEHOLDER_RE,
@@ -93,8 +93,12 @@ _ALIAS_CLEAN_RE: re.Pattern[str] = re.compile(latin_names(
 def _station_entity_pattern() -> re.Pattern[str] | None:
     """A regex that matches every name of :func:`_station_entity_names`.
 
-    A hyphen may stand between two spaces ("Burggasse - Stadthalle": the
-    model made "City Hall" of the unprotected rest, 16.10.2026). Every name
+    Any space, hyphen or comma may stand between two words of a name, and a
+    name's initials may carry periods (:func:`station_name_pattern`:
+    "Burggasse - Stadthalle", where the model made "City Hall" of the
+    unprotected rest, 16.10.2026; "Kaisermühlen V.I.C.", 11.12.2026). A
+    name with a hyphen and a letter behind it is the first part of a longer
+    name ("Laaer-Berg-Straße"), which the street pass shields whole. Every name
     opens with a capital or a digit, and a match may not open with the
     lowercase form of one ("a", "ö", "š" of "Šatov"); the rest may differ in
     case ("STADION U"). Else a stop named like a phrase ("Am Bahnhof")
@@ -107,8 +111,8 @@ def _station_entity_pattern() -> re.Pattern[str] | None:
     lower = "".join(sorted({name[0].lower() for name in sorted_names} - {name[0] for name in sorted_names}))
     pattern = (
         (rf"(?<!\w)(?!(?-i:[{re.escape(lower)}]))(?:" if lower else r"(?<!\w)(?:")
-        + "|".join(re.escape(name).replace(r"\-", r"(?: - |-)") for name in sorted_names)
-        + r")(?!\w)"
+        + "|".join(dict.fromkeys(station_name_pattern(name) for name in sorted_names))
+        + r")(?!\w|-[^\W\d_])"
     )
     return re.compile(pattern, re.IGNORECASE)
 

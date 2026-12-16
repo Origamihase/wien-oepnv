@@ -459,3 +459,44 @@ Züge halten …“ → „Lines 5 and 12: trains stop at the stops of lines 43 
 3478 deutschen Feed-Texten seit August ändern sich vor der Übersetzung nur
 die zehn mit diesen Formen.
 Tests: `tests/test_en_use_line_referral.py`.
+
+## 19. Englisch: Kürzel ohne Punkt, Namen in anderer Schreibweise, Akzent im Wort (seit 2026-12-16)
+
+Der KI-Wächter fand am 11.12.2026 drei englische Fehler (Issue #2260), jeder
+die Spitze einer Klasse:
+
+- **Kürzel ohne Punkt.** WL schrieb „Kein Betrieb zw Hietzing und
+  Hütteldorf“, der englische Feed „No service zw Hietzing“. „zw.“ mit Punkt
+  übersetzte das Modell richtig, ohne Punkt nicht. WLs Kürzel in
+  `_WL_SHORTHAND_RULES` (`pretranslate.py`: „Li“, „Ri“, „zw“, „Hlst“,
+  „Haltest“) zählen jetzt mit und ohne Punkt und auch mit angeklebtem
+  nächstem Wort („zw.Heiligenstadt“); „zw“ wird vor der Übersetzung
+  „zwischen“. „bzw.“ ist ein anderes Wort und bleibt.
+- **Haltestellenname in anderer Schreibweise.** Das Verzeichnis kennt
+  „Kaisermühlen, VIC“, WL schrieb zwischen Juni und Dezember 2026
+  „Kaisermühlen-VIC“, „Kaisermühlen,-VIC“, „Kaisermühlen V.I.C.“ und
+  „Kaisermühlen, V.I.C.“. Was der Namensschutz nicht kannte, übersetzte das
+  Modell: „between the stations Kaisermühle V.I.C.“, „from Franz Josefs
+  station“, „Otto Wagner area“, „from Julius Raab place“. Die Regel ist die
+  Form des Namens, keine Liste seiner Schreibweisen
+  (`station_name_pattern` in `station_name_forms.py`): Zwischen zwei Wörtern
+  eines Verzeichnisnamens darf jedes Leerzeichen, jeder Bindestrich und jedes
+  Komma stehen, nach einem Punkt im Wort ein Leerzeichen („3.Tor“, „3. Tor“),
+  und ein Wort aus zwei bis fünf Großbuchstaben darf Punkte tragen („VIC“,
+  „V.I.C.“). Ein Name mit Bindestrich und Buchstaben dahinter ist der Anfang
+  eines längeren Namens („Laaer-Berg-Straße“), den der Straßendurchgang ganz
+  schützt. Laufender Text braucht weiter jedes Wort eines Namens in seiner
+  Reihenfolge.
+- **Akzent im Wort.** WLs Tafel „Züge ha´lten bei Linie 11“ traf die
+  Haltregel nicht, Englisch stand „Trains were on line 11“, Deutsch der
+  Tippfehler. Ein „´“ oder „`“ zwischen zwei Buchstaben ist im Deutschen
+  immer ein Tippfehler und fällt vor allen anderen Schritten weg, in Titel
+  und Text, deutsch und englisch (`repair_wl_typos` in `wl_name_typos.py`);
+  ein Apostroph ist ein anderes Zeichen und bleibt.
+
+Nachgespielt: Unter 6869 deutschen Feed-Texten seit Juni ändert sich der
+Text vor dem Modell bei 67; mit dem echten Modell ändert sich das Englisch bei
+7, jedes Mal zum Richtigen. Durch die echte Kette über 974 Feed-Stände seit
+26.11.2026 ändert sich Deutsch nur bei „ha´lten“. Die Übersetzungs-Epoche
+steigt auf 37, damit zwischengespeicherte englische Texte neu entstehen.
+Tests: `tests/test_en_name_spellings_2260.py`, `tests/test_wl_name_typos.py`.
