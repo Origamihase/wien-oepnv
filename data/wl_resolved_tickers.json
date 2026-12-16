@@ -3,13 +3,121 @@
  "description": "Display-board tickers (stoerungkurz) of Wiener-Linien incidents WL marked resolved. src/providers/wl_resolved.py drops them while WL still sends them; key = name|start|title. owners: name|start of each ticker -> the incident its start dates, the ticker's title then and, for a ticker rewritten for a newer incident, that incident's begin (rewritten_starts).",
  "tickers": [],
  "owners": {
+  "R13-101|2026-12-16T12:41:01.000+0100": {
+   "incident": "I20261216-0025",
+   "title": "Fremdunfall\nBetrieb ab Julius-Raab-Platz"
+  },
+  "R13-136|2026-12-16T12:40:01.000+0100": {
+   "incident": "I20261216-0025",
+   "title": "Fremdunfall\nBetrieb ab Börse"
+  },
+  "R13-171|2026-12-16T12:39:01.000+0100": {
+   "incident": "I20261216-0025",
+   "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
+  },
+  "R14-101|2026-12-16T12:41:01.000+0100": {
+   "incident": "I20261216-0025",
+   "title": "Fremdunfall\nBetrieb ab Julius-Raab-Platz"
+  },
+  "R14-136|2026-12-16T12:40:01.000+0100": {
+   "incident": "I20261216-0025",
+   "title": "Fremdunfall\nBetrieb ab Börse"
+  },
+  "R14-171|2026-12-16T12:39:01.000+0100": {
+   "incident": "I20261216-0025",
+   "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
+  },
+  "R15-101|2026-12-16T12:41:01.000+0100": {
+   "incident": "I20261216-0025",
+   "title": "Fremdunfall\nBetrieb ab Julius-Raab-Platz"
+  },
+  "R15-136|2026-12-16T12:40:01.000+0100": {
+   "incident": "I20261216-0025",
+   "title": "Fremdunfall\nBetrieb ab Börse"
+  },
+  "R15-171|2026-12-16T12:39:01.000+0100": {
+   "incident": "I20261216-0025",
+   "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
+  },
+  "R17-101|2026-12-16T12:41:01.000+0100": {
+   "incident": "I20261216-0025",
+   "title": "Fremdunfall\nBetrieb ab Julius-Raab-Platz"
+  },
+  "R17-136|2026-12-16T12:40:01.000+0100": {
+   "incident": "I20261216-0025",
+   "title": "Fremdunfall\nBetrieb ab Börse"
+  },
+  "R17-171|2026-12-16T12:39:01.000+0100": {
+   "incident": "I20261216-0025",
+   "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
+  },
+  "R18-101|2026-12-16T12:41:01.000+0100": {
+   "incident": "I20261216-0025",
+   "title": "Fremdunfall\nBetrieb ab Julius-Raab-Platz"
+  },
+  "R18-136|2026-12-16T12:40:01.000+0100": {
+   "incident": "I20261216-0025",
+   "title": "Fremdunfall\nBetrieb ab Börse"
+  },
+  "R18-171|2026-12-16T12:39:01.000+0100": {
+   "incident": "I20261216-0025",
+   "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
+  },
   "R1837-407|2026-12-16T11:53:30.000+0100": {
    "incident": "I20261216-0024",
    "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
   },
+  "R19-101|2026-12-16T12:41:01.000+0100": {
+   "incident": "I20261216-0025",
+   "title": "Fremdunfall\nBetrieb ab Julius-Raab-Platz"
+  },
+  "R19-171|2026-12-16T12:39:01.000+0100": {
+   "incident": "I20261216-0025",
+   "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
+  },
+  "R20-101|2026-12-16T12:41:01.000+0100": {
+   "incident": "I20261216-0025",
+   "title": "Fremdunfall\nBetrieb ab Julius-Raab-Platz"
+  },
+  "R22-101|2026-12-16T12:41:01.000+0100": {
+   "incident": "I20261216-0025",
+   "title": "Fremdunfall\nBetrieb ab Julius-Raab-Platz"
+  },
   "R3213-407|2026-12-16T11:54:00.000+0100": {
    "incident": "I20261216-0024",
    "title": "Fremdunfall\nBetrieb ab Hohenbergstraße"
+  },
+  "R44-171|2026-12-16T12:39:31.000+0100": {
+   "incident": "I20261216-0025",
+   "title": "Fremdunfall\nBetrieb ab Schwarzenbergplatz"
+  },
+  "R45-171|2026-12-16T12:39:31.000+0100": {
+   "incident": "I20261216-0025",
+   "title": "Fremdunfall\nBetrieb ab Schwarzenbergplatz"
+  },
+  "R46-171|2026-12-16T12:39:31.000+0100": {
+   "incident": "I20261216-0025",
+   "title": "Fremdunfall\nBetrieb ab Schwarzenbergplatz"
+  },
+  "R47-171|2026-12-16T12:39:31.000+0100": {
+   "incident": "I20261216-0025",
+   "title": "Fremdunfall\nBetrieb ab Schwarzenbergplatz"
+  },
+  "R49-171|2026-12-16T12:39:31.000+0100": {
+   "incident": "I20261216-0025",
+   "title": "Fremdunfall\nBetrieb ab Schwarzenbergplatz"
+  },
+  "R50-171|2026-12-16T12:39:31.000+0100": {
+   "incident": "I20261216-0025",
+   "title": "Fremdunfall\nBetrieb ab Schwarzenbergplatz"
+  },
+  "R51-171|2026-12-16T12:39:31.000+0100": {
+   "incident": "I20261216-0025",
+   "title": "Fremdunfall\nBetrieb ab Schwarzenbergplatz"
+  },
+  "R81-171|2026-12-16T12:39:01.000+0100": {
+   "incident": "I20261216-0025",
+   "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
   }
  }
 }

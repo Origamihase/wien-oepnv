@@ -13,7 +13,7 @@
     "name": "aufzugsservice",
     "refPoiCategoryGroupId": -1,
     "title": "Aufzugsservice",
-    "trafficInfoNameList": "ftazW_369, ftazW_603, ftazW_1017121, ftazW_1017125, ftazW_19, ftazW_1016923, ftazW_4, ftazW_368, ftazW_606, ftazW_1018092, ftazW_15, ftazW_1018049, ftazW_1017123, ftazW_735, ftazW_1016924, ftazW_5, ftazW_1017122, ftazW_1018058, ftazW_209, ftazW_572, ftazW_1354337, ftazW_16, ftazW_196, ftazW_1017124, ftazW_573, ftazW_210, ftazW_1354391"
+    "trafficInfoNameList": "ftazW_369, ftazW_603, ftazW_1017125, ftazW_19, ftazW_1016923, ftazW_4, ftazW_368, ftazW_606, ftazW_1018092, ftazW_15, ftazW_1018049, ftazW_1017123, ftazW_735, ftazW_1016924, ftazW_5, ftazW_1017122, ftazW_1018058, ftazW_209, ftazW_572, ftazW_1354337, ftazW_16, ftazW_196, ftazW_1017124, ftazW_573, ftazW_210, ftazW_1354391"
    }
   ],
   "poiCategoryGroups": [
@@ -2587,45 +2587,6 @@
      "start": "2026-12-17T01:15:00.000+0100"
     },
     "title": "Laurenzgasse"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "attributes": {
-     "ausBis": "17.12.2026 00:45",
-     "ausVon": "16.12.2026 20:45",
-     "location": "U1 Mittelbahnsteig - Passage",
-     "rbls": [
-      4185,
-      4190
-     ],
-     "reason": "",
-     "relatedLines": [
-      "U1"
-     ],
-     "station": "Leopoldau",
-     "status": "geplante Wartung",
-     "towards": "U1 beide Richtungen"
-    },
-    "description": "U1 Mittelbahnsteig - Passage",
-    "elevatorId": "LU 01",
-    "name": "ftazW_1017121",
-    "parentName": "ftazW_1017121",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refPoiCategoryId": -1,
-    "relatedLines": [
-     "U1"
-    ],
-    "relatedStops": [
-     4185,
-     4190
-    ],
-    "time": {
-     "end": "2026-12-17T00:45:00.000+0100",
-     "start": "2026-12-16T20:45:00.000+0100"
-    },
-    "title": "Leopoldau"
    },
    {
     "alertCause": "undefined alert cause",
