@@ -2,38 +2,5 @@
  "version": 1,
  "description": "Display-board tickers (stoerungkurz) of Wiener-Linien incidents WL marked resolved. src/providers/wl_resolved.py drops them while WL still sends them; key = name|start|title. owners: name|start of each ticker -> the incident its start dates, the ticker's title then and, for a ticker rewritten for a newer incident, that incident's begin (rewritten_starts).",
  "tickers": [],
- "owners": {
-  "R1559-160|2026-12-16T07:10:30.000+0100": {
-   "incident": "I20261216-0004",
-   "title": "Fahrtbehinderung\nVerkehrsunfall"
-  },
-  "R574-110|2026-12-16T07:11:29.000+0100": {
-   "incident": "I20261216-0004",
-   "title": "Fahrtbehinderung\nVerkehrsunfall"
-  },
-  "R574-160|2026-12-16T07:10:29.000+0100": {
-   "incident": "I20261216-0004",
-   "title": "Fahrtbehinderung\nVerkehrsunfall"
-  },
-  "R577-110|2026-12-16T07:11:29.000+0100": {
-   "incident": "I20261216-0004",
-   "title": "Fahrtbehinderung\nVerkehrsunfall"
-  },
-  "R577-160|2026-12-16T07:10:29.000+0100": {
-   "incident": "I20261216-0004",
-   "title": "Fahrtbehinderung\nVerkehrsunfall"
-  },
-  "R578-110|2026-12-16T07:11:29.000+0100": {
-   "incident": "I20261216-0004",
-   "title": "Fahrtbehinderung\nVerkehrsunfall"
-  },
-  "R579-110|2026-12-16T07:11:29.000+0100": {
-   "incident": "I20261216-0004",
-   "title": "Fahrtbehinderung\nVerkehrsunfall"
-  },
-  "R581-110|2026-12-16T07:11:29.000+0100": {
-   "incident": "I20261216-0004",
-   "title": "Fahrtbehinderung\nVerkehrsunfall"
-  }
- }
+ "owners": {}
 }
