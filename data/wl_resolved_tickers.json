@@ -1,34 +1,8 @@
 {
  "version": 1,
  "description": "Display-board tickers (stoerungkurz) of Wiener-Linien incidents WL marked resolved. src/providers/wl_resolved.py drops them while WL still sends them; key = name|start|title. owners: name|start of each ticker -> the incident its start dates, the ticker's title then and, for a ticker rewritten for a newer incident, that incident's begin (rewritten_starts).",
- "tickers": [
-  {
-   "key": "R2904-403|2026-12-16T14:04:42.000+0100|Fahrtbehinderung\nwegen Feuerwehreinsatz",
-   "name": "R2904-403",
-   "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz",
-   "end": "2026-12-16T15:28:00.000+0100",
-   "incident": "I20261216-0030-F01"
-  },
-  {
-   "key": "R2940-403|2026-12-16T14:28:44.000+0100|Fahrtbehinderung\nwegen Feuerwehreinsatz",
-   "name": "R2940-403",
-   "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz",
-   "end": "2026-12-16T15:28:00.000+0100",
-   "incident": "I20261216-0032"
-  },
-  {
-   "key": "R2947-403|2026-12-16T14:28:44.000+0100|Fahrtbehinderung\nwegen Feuerwehreinsatz",
-   "name": "R2947-403",
-   "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz",
-   "end": "2026-12-16T15:28:00.000+0100",
-   "incident": "I20261216-0032"
-  }
- ],
+ "tickers": [],
  "owners": {
-  "R13-101|2026-12-16T12:41:01.000+0100": {
-   "incident": "I20261216-0025",
-   "title": "Fremdunfall\nBetrieb ab Julius-Raab-Platz"
-  },
   "R13-136|2026-12-16T12:40:01.000+0100": {
    "incident": "I20261216-0025",
    "title": "Fremdunfall\nBetrieb ab Börse"
@@ -36,14 +10,6 @@
   "R1375-149|2026-12-16T14:23:14.000+0100": {
    "incident": "I20261216-0031",
    "title": "Rettungseinsatz\nBetrieb ab Urban-Loritz-Platz"
-  },
-  "R1375-448|2026-12-16T14:24:14.000+0100": {
-   "incident": "I20261216-0031",
-   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
-  },
-  "R14-101|2026-12-16T12:41:01.000+0100": {
-   "incident": "I20261216-0025",
-   "title": "Fremdunfall\nBetrieb ab Julius-Raab-Platz"
   },
   "R14-136|2026-12-16T12:40:01.000+0100": {
    "incident": "I20261216-0025",
@@ -97,25 +63,13 @@
    "incident": "I20261216-0033",
    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
   },
-  "R15-101|2026-12-16T12:41:01.000+0100": {
-   "incident": "I20261216-0025",
-   "title": "Fremdunfall\nBetrieb ab Julius-Raab-Platz"
-  },
   "R15-136|2026-12-16T12:40:01.000+0100": {
    "incident": "I20261216-0025",
    "title": "Fremdunfall\nBetrieb ab Börse"
   },
-  "R17-101|2026-12-16T12:41:01.000+0100": {
-   "incident": "I20261216-0025",
-   "title": "Fremdunfall\nBetrieb ab Julius-Raab-Platz"
-  },
   "R17-136|2026-12-16T12:40:01.000+0100": {
    "incident": "I20261216-0025",
    "title": "Fremdunfall\nBetrieb ab Börse"
-  },
-  "R18-101|2026-12-16T12:41:01.000+0100": {
-   "incident": "I20261216-0025",
-   "title": "Fremdunfall\nBetrieb ab Julius-Raab-Platz"
   },
   "R18-136|2026-12-16T12:40:01.000+0100": {
    "incident": "I20261216-0025",
@@ -124,51 +78,6 @@
   "R1837-407|2026-12-16T11:53:30.000+0100": {
    "incident": "I20261216-0024",
    "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
-  },
-  "R19-101|2026-12-16T12:41:01.000+0100": {
-   "incident": "I20261216-0025",
-   "title": "Fremdunfall\nBetrieb ab Julius-Raab-Platz"
-  },
-  "R20-101|2026-12-16T12:41:01.000+0100": {
-   "incident": "I20261216-0025",
-   "title": "Fremdunfall\nBetrieb ab Julius-Raab-Platz"
-  },
-  "R22-101|2026-12-16T12:41:01.000+0100": {
-   "incident": "I20261216-0025",
-   "title": "Fremdunfall\nBetrieb ab Julius-Raab-Platz"
-  },
-  "R2904-403|2026-12-16T14:04:42.000+0100": {
-   "incident": "I20261216-0032",
-   "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz",
-   "begin": "2026-12-16T14:28:00+01:00"
-  },
-  "R2940-403|2026-12-16T14:28:44.000+0100": {
-   "incident": "I20261216-0032",
-   "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz"
-  },
-  "R2947-403|2026-12-16T14:28:44.000+0100": {
-   "incident": "I20261216-0032",
-   "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz"
-  },
-  "R364-105|2026-12-16T13:33:38.000+0100": {
-   "incident": "I20261216-0028",
-   "title": "Fahrtbehinderung\nFalschparker"
-  },
-  "R367-105|2026-12-16T13:33:38.000+0100": {
-   "incident": "I20261216-0028",
-   "title": "Fahrtbehinderung\nFalschparker"
-  },
-  "R374-105|2026-12-16T13:33:38.000+0100": {
-   "incident": "I20261216-0028",
-   "title": "Fahrtbehinderung\nFalschparker"
-  },
-  "R375-105|2026-12-16T13:33:38.000+0100": {
-   "incident": "I20261216-0028",
-   "title": "Fahrtbehinderung\nFalschparker"
-  },
-  "R377-105|2026-12-16T13:33:37.000+0100": {
-   "incident": "I20261216-0028",
-   "title": "Fahrtbehinderung\nFalschparker"
   },
   "R44-171|2026-12-16T12:39:31.000+0100": {
    "incident": "I20261216-0025",
