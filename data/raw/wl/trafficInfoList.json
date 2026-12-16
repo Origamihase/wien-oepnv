@@ -6,7 +6,7 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261216-0001-F01, I20261216-0001-F02, I20261216-0002-F01"
+    "trafficInfoNameList": "I20261216-0002-F01, I20261216-0003, I20261216-0001-F01"
    },
    {
     "id": 3,
@@ -63,62 +63,15 @@
     "relatedStops": [
      3184
     ],
-    "status": "active",
+    "status": "resolved",
     "time": {
      "created": "2026-12-16T05:23:00.000+0100",
-     "lastUpdate": "2026-12-16T05:23:00.000+0100",
-     "resume": "2026-12-16T05:23:00.000+0100",
+     "end": "2026-12-16T06:59:00.000+0100",
+     "lastUpdate": "2026-12-16T06:59:00.000+0100",
+     "resume": "2026-12-16T06:59:00.000+0100",
      "start": "2026-12-16T05:18:00.000+0100"
     },
     "title": "26: Schadhaftes Fahrzeug"
-   },
-   {
-    "alertCause": "defective vehicle",
-    "alertCauseId": 53,
-    "attributes": {
-     "relatedLineTypes": {
-      "27": "ptTram"
-     }
-    },
-    "description": "Linie 27: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 27: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 27: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 27: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "27: Schadhaftes Fahrzeug"
-      }
-     }
-    ],
-    "name": "I20261216-0001-F02",
-    "owner": "WL",
-    "parentName": "I20261216-0001",
-    "priority": "1",
-    "reasonId": 20,
-    "reasonName": "Schadhaftes Fahrzeug",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "27"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 127,
-      "lineName": "27",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "relatedStops": [
-     3184
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-16T05:23:00.000+0100",
-     "lastUpdate": "2026-12-16T05:23:00.000+0100",
-     "resume": "2026-12-16T05:23:00.000+0100",
-     "start": "2026-12-16T05:18:00.000+0100"
-    },
-    "title": "27: Schadhaftes Fahrzeug"
    },
    {
     "alertCause": "defective vehicle",
@@ -167,6 +120,51 @@
      "start": "2026-12-16T05:42:00.000+0100"
     },
     "title": "U3: Schadhaftes Fahrzeug"
+   },
+   {
+    "alertCause": "defective vehicle",
+    "alertCauseId": 53,
+    "attributes": {
+     "relatedLineTypes": {
+      "47B": "ptBusCity"
+     }
+    },
+    "description": "Linie 47B: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
+    "descriptionHTML": "<p>Linie 47B:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Schadhaftes Fahrzeug.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 47B:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Schadhaftes Fahrzeug.</p>",
+       "descriptionPlain": "Linie 47B: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
+       "title": "47B: Verspätungen"
+      }
+     }
+    ],
+    "name": "I20261216-0003",
+    "owner": "WL",
+    "parentName": "I20261216-0003",
+    "priority": "1",
+    "reasonId": 20,
+    "reasonName": "Schadhaftes Fahrzeug",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "47B"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 247,
+      "lineName": "47B",
+      "vehicleType": "ptBusCity"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-16T06:53:00.000+0100",
+     "lastUpdate": "2026-12-16T06:53:00.000+0100",
+     "resume": "2026-12-16T06:53:00.000+0100",
+     "start": "2026-12-16T06:53:00.000+0100"
+    },
+    "title": "47B: Verspätungen"
    },
    {
     "alertCause": "undefined alert cause",
