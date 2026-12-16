@@ -1,87 +1,52 @@
 {
  "version": 1,
  "description": "Display-board tickers (stoerungkurz) of Wiener-Linien incidents WL marked resolved. src/providers/wl_resolved.py drops them while WL still sends them; key = name|start|title. owners: name|start of each ticker -> the incident its start dates, the ticker's title then and, for a ticker rewritten for a newer incident, that incident's begin (rewritten_starts).",
- "tickers": [],
+ "tickers": [
+  {
+   "key": "R219-143|2026-12-16T09:38:14.000+0100|Verkehrsunfall\nUmleitung über 44+9",
+   "name": "R219-143",
+   "title": "Verkehrsunfall\nUmleitung über 44+9",
+   "end": "2026-12-16T10:37:00.000+0100",
+   "incident": "I20261216-0015"
+  },
+  {
+   "key": "R220-143|2026-12-16T09:36:44.000+0100|Verkehrsunfall\nBetrieb ab Rosensteingasse",
+   "name": "R220-143",
+   "title": "Verkehrsunfall\nBetrieb ab Rosensteingasse",
+   "end": "2026-12-16T10:35:00.000+0100",
+   "incident": "I20261216-0015"
+  },
+  {
+   "key": "R221-143|2026-12-16T09:36:44.000+0100|Verkehrsunfall\nBetrieb ab Rosensteingasse",
+   "name": "R221-143",
+   "title": "Verkehrsunfall\nBetrieb ab Rosensteingasse",
+   "end": "2026-12-16T10:35:00.000+0100",
+   "incident": "I20261216-0015"
+  },
+  {
+   "key": "R222-143|2026-12-16T09:36:44.000+0100|Verkehrsunfall\nBetrieb ab Rosensteingasse",
+   "name": "R222-143",
+   "title": "Verkehrsunfall\nBetrieb ab Rosensteingasse",
+   "end": "2026-12-16T10:35:00.000+0100",
+   "incident": "I20261216-0015"
+  }
+ ],
  "owners": {
-  "R100-136|2026-12-16T08:35:07.000+0100": {
-   "incident": "I20261216-0011",
-   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  "R219-143|2026-12-16T09:38:14.000+0100": {
+   "incident": "I20261216-0015",
+   "title": "Verkehrsunfall\nUmleitung über 44+9"
   },
-  "R120-136|2026-12-16T08:41:38.000+0100": {
-   "incident": "I20261216-0011",
-   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  "R220-143|2026-12-16T09:36:44.000+0100": {
+   "incident": "I20261216-0015",
+   "title": "Verkehrsunfall\nBetrieb ab Rosensteingasse"
   },
-  "R121-136|2026-12-16T08:41:38.000+0100": {
-   "incident": "I20261216-0011",
-   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  "R221-143|2026-12-16T09:36:44.000+0100": {
+   "incident": "I20261216-0015",
+   "title": "Verkehrsunfall\nBetrieb ab Rosensteingasse"
   },
-  "R123-136|2026-12-16T08:41:38.000+0100": {
-   "incident": "I20261216-0011",
-   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
-  },
-  "R124-136|2026-12-16T08:41:38.000+0100": {
-   "incident": "I20261216-0011",
-   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
-  },
-  "R125-136|2026-12-16T08:41:38.000+0100": {
-   "incident": "I20261216-0011",
-   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
-  },
-  "R126-136|2026-12-16T08:41:38.000+0100": {
-   "incident": "I20261216-0011",
-   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
-  },
-  "R367-105|2026-12-16T08:38:38.000+0100": {
-   "incident": "I20261216-0012",
-   "title": "Fahrtbehinderung\nFalschparker"
-  },
-  "R374-105|2026-12-16T08:38:38.000+0100": {
-   "incident": "I20261216-0012",
-   "title": "Fahrtbehinderung\nFalschparker"
-  },
-  "R375-105|2026-12-16T08:38:38.000+0100": {
-   "incident": "I20261216-0012",
-   "title": "Fahrtbehinderung\nFalschparker"
-  },
-  "R377-105|2026-12-16T08:38:38.000+0100": {
-   "incident": "I20261216-0012",
-   "title": "Fahrtbehinderung\nFalschparker"
-  },
-  "R90-136|2026-12-16T08:42:08.000+0100": {
-   "incident": "I20261216-0011",
-   "title": "Rettungseinsatz\nBetrieb ab Liechtenwerder Platz"
-  },
-  "R91-136|2026-12-16T08:42:08.000+0100": {
-   "incident": "I20261216-0011",
-   "title": "Rettungseinsatz\nBetrieb ab Liechtenwerder Platz"
-  },
-  "R93-136|2026-12-16T08:42:08.000+0100": {
-   "incident": "I20261216-0011",
-   "title": "Rettungseinsatz\nBetrieb ab Liechtenwerder Platz"
-  },
-  "R94-136|2026-12-16T08:42:08.000+0100": {
-   "incident": "I20261216-0011",
-   "title": "Rettungseinsatz\nBetrieb ab Liechtenwerder Platz"
-  },
-  "R95-136|2026-12-16T08:35:07.000+0100": {
-   "incident": "I20261216-0011",
-   "title": "Rettungseinsatz\nBetrieb ab Liechtenwerder Platz"
-  },
-  "R96-136|2026-12-16T08:35:07.000+0100": {
-   "incident": "I20261216-0011",
-   "title": "Rettungseinsatz\nBetrieb ab Liechtenwerder Platz"
-  },
-  "R97-136|2026-12-16T08:35:07.000+0100": {
-   "incident": "I20261216-0011",
-   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
-  },
-  "R98-136|2026-12-16T08:35:07.000+0100": {
-   "incident": "I20261216-0011",
-   "title": "Rettungseinsatz\nBetrieb ab Liechtenwerder Platz"
-  },
-  "R99-136|2026-12-16T08:35:07.000+0100": {
-   "incident": "I20261216-0011",
-   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  "R222-143|2026-12-16T09:36:44.000+0100": {
+   "incident": "I20261216-0015",
+   "title": "Verkehrsunfall\nBetrieb ab Rosensteingasse"
   }
  }
 }

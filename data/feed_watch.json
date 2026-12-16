@@ -1,13 +1,21 @@
 {
  "version": 1,
  "description": "Feed-Wächter (scripts/feed_watch.py): the rules the last Update run broke, with the state the next run needs. A finding is a note; the feed is never changed. See docs/reference/feed_watch.md.",
- "updated": "2026-12-16T08:30:44.554875+00:00",
- "built": "2026-12-16T09:30:30+01:00",
+ "updated": "2026-12-16T09:00:57.220305+00:00",
+ "built": "2026-12-16T10:00:47+01:00",
  "findings": [],
  "rules": {},
  "previous_feed": {
-  "built": "2026-12-16T09:30:30+01:00",
+  "built": "2026-12-16T10:00:47+01:00",
   "items": [
+   {
+    "title": "3A: Verspätungen",
+    "time_line": "Seit 09:42"
+   },
+   {
+    "title": "43: Verkehrsunfall",
+    "time_line": "Seit 09:34"
+   },
    {
     "title": "U3: Betriebsstörung",
     "time_line": "Seit 09:07"
@@ -19,18 +27,6 @@
    {
     "title": "D: Rettungseinsatz",
     "time_line": "Seit 08:33"
-   },
-   {
-    "title": "28A: Schadhafter PKW",
-    "time_line": "Seit 08:20"
-   },
-   {
-    "title": "10A: Verkehrsunfall",
-    "time_line": "Seit 08:16"
-   },
-   {
-    "title": "57A: Verspätungen",
-    "time_line": "Seit 07:39"
    },
    {
     "title": "U6: Betriebsstörung",
@@ -47,31 +43,15 @@
    {
     "title": "U6: Neue Donau Bahnsteigsanierung",
     "time_line": "Bis 15.03.2027"
+   },
+   {
+    "title": "47A: Klinik Penzing",
+    "time_line": "Seit 14.12."
    }
   ]
  },
  "seit_zu_frueh": [],
  "samples": [
-  {
-   "t": "2026-12-09T08:30:55.923512+00:00",
-   "raw": {
-    "wl-stoerungen": 37,
-    "wl-hinweise": 65,
-    "oebb": 115,
-    "baustellen-linien": 40,
-    "baustellen-punkte": 10
-   },
-   "discarded": {
-    "wl": 18,
-    "oebb": 103,
-    "baustellen": 46
-   },
-   "cache": {
-    "baustellen": 2,
-    "oebb": 6,
-    "wl": 66
-   }
-  },
   {
    "t": "2026-12-09T09:00:57.658680+00:00",
    "raw": {
@@ -6791,17 +6771,37 @@
     "oebb": 9,
     "wl": 50
    }
+  },
+  {
+   "t": "2026-12-16T09:00:57.220305+00:00",
+   "raw": {
+    "wl-stoerungen": 19,
+    "wl-hinweise": 76,
+    "oebb": 126,
+    "baustellen-linien": 36,
+    "baustellen-punkte": 9
+   },
+   "discarded": {
+    "wl": 29,
+    "oebb": 108,
+    "baustellen": 41
+   },
+   "cache": {
+    "baustellen": 2,
+    "oebb": 9,
+    "wl": 49
+   }
   }
  ],
  "fetch": {
   "wl": {
-   "last_ok": "2026-12-16T08:30:44.554875+00:00"
+   "last_ok": "2026-12-16T09:00:57.220305+00:00"
   },
   "oebb": {
-   "last_ok": "2026-12-16T08:30:44.554875+00:00"
+   "last_ok": "2026-12-16T09:00:57.220305+00:00"
   },
   "baustellen": {
-   "last_ok": "2026-12-16T08:30:44.554875+00:00"
+   "last_ok": "2026-12-16T09:00:57.220305+00:00"
   }
  }
 }
