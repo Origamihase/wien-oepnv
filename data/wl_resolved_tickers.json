@@ -3,13 +3,25 @@
  "description": "Display-board tickers (stoerungkurz) of Wiener-Linien incidents WL marked resolved. src/providers/wl_resolved.py drops them while WL still sends them; key = name|start|title. owners: name|start of each ticker -> the incident its start dates, the ticker's title then and, for a ticker rewritten for a newer incident, that incident's begin (rewritten_starts).",
  "tickers": [],
  "owners": {
+  "R1001-102|2026-12-16T17:33:02.000+0100": {
+   "incident": "I20261216-0046",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  },
+  "R1002-102|2026-12-16T17:33:02.000+0100": {
+   "incident": "I20261216-0046",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  },
+  "R1003-102|2026-12-16T17:33:02.000+0100": {
+   "incident": "I20261216-0046",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  },
+  "R134-102|2026-12-16T17:32:43.000+0100": {
+   "incident": "I20261216-0046",
+   "title": "Rettungseinsatz\nZüge halten Steig C"
+  },
   "R1375-149|2026-12-16T14:23:14.000+0100": {
    "incident": "I20261216-0031",
    "title": "Rettungseinsatz\nBetrieb ab Urban-Loritz-Platz"
-  },
-  "R141-140|2026-12-16T16:48:56.000+0100": {
-   "incident": "I20261216-0042",
-   "title": "Fahrtbehinderung\nFalschparker"
   },
   "R1441-149|2026-12-16T14:25:41.000+0100": {
    "incident": "I20261216-0031",
@@ -31,33 +43,53 @@
    "incident": "I20261216-0031",
    "title": "Rettungseinsatz\nBetrieb ab Urban-Loritz-Platz"
   },
-  "R44-171|2026-12-16T12:39:31.000+0100": {
-   "incident": "I20261216-0025",
-   "title": "Fremdunfall\nBetrieb ab Schwarzenbergplatz"
+  "R314-102|2026-12-16T17:33:00.000+0100": {
+   "incident": "I20261216-0046",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
   },
-  "R45-171|2026-12-16T12:39:31.000+0100": {
-   "incident": "I20261216-0025",
-   "title": "Fremdunfall\nBetrieb ab Schwarzenbergplatz"
+  "R315-102|2026-12-16T17:33:00.000+0100": {
+   "incident": "I20261216-0046",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
   },
-  "R46-171|2026-12-16T12:39:31.000+0100": {
-   "incident": "I20261216-0025",
-   "title": "Fremdunfall\nBetrieb ab Schwarzenbergplatz"
+  "R316-102|2026-12-16T17:33:00.000+0100": {
+   "incident": "I20261216-0046",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
   },
-  "R47-171|2026-12-16T12:39:31.000+0100": {
-   "incident": "I20261216-0025",
-   "title": "Fremdunfall\nBetrieb ab Schwarzenbergplatz"
+  "R317-102|2026-12-16T17:33:00.000+0100": {
+   "incident": "I20261216-0046",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
   },
-  "R49-171|2026-12-16T12:39:31.000+0100": {
-   "incident": "I20261216-0025",
-   "title": "Fremdunfall\nBetrieb ab Schwarzenbergplatz"
+  "R318-102|2026-12-16T17:33:00.000+0100": {
+   "incident": "I20261216-0046",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
   },
-  "R50-171|2026-12-16T12:39:31.000+0100": {
-   "incident": "I20261216-0025",
-   "title": "Fremdunfall\nBetrieb ab Schwarzenbergplatz"
+  "R49-102|2026-12-16T17:39:44.000+0100": {
+   "incident": "I20261216-0046",
+   "title": "Rettungseinsatz\nUmleitung über Linie 1 - Züge halten gegenüber"
   },
-  "R51-171|2026-12-16T12:39:31.000+0100": {
-   "incident": "I20261216-0025",
-   "title": "Fremdunfall\nBetrieb ab Schwarzenbergplatz"
+  "R50-102|2026-12-16T17:36:43.000+0100": {
+   "incident": "I20261216-0046",
+   "title": "Rettungseinsatz\nBetrieb ab Schwedenplatz"
+  },
+  "R51-102|2026-12-16T17:36:43.000+0100": {
+   "incident": "I20261216-0046",
+   "title": "Rettungseinsatz\nBetrieb ab Schwedenplatz"
+  },
+  "R52-102|2026-12-16T17:36:43.000+0100": {
+   "incident": "I20261216-0046",
+   "title": "Rettungseinsatz\nBetrieb ab Schwedenplatz"
+  },
+  "R53-102|2026-12-16T17:36:43.000+0100": {
+   "incident": "I20261216-0046",
+   "title": "Rettungseinsatz\nBetrieb ab Schwedenplatz"
+  },
+  "R54-102|2026-12-16T17:36:43.000+0100": {
+   "incident": "I20261216-0046",
+   "title": "Rettungseinsatz\nBetrieb ab Schwedenplatz"
+  },
+  "R55-102|2026-12-16T17:32:43.000+0100": {
+   "incident": "I20261216-0046",
+   "title": "Rettungseinsatz\nBetrieb ab Schwedenplatz"
   }
  }
 }

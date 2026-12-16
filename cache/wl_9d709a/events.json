@@ -458,30 +458,46 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
-    "title": "2: Fahrzeugausfall wegen Verunreinigung",
-    "description": "Linie 2: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verunreinigung.",
+    "title": "2: Rettungseinsatz Züge halten Steig C",
+    "description": "Linie 2: Umleitung in Richtung Friedrich-Engels-Platz zwischen Parlament, U Volkstheater und Schwedenplatz U über Schottenring. Haltestellen: Schwedenplatz: Einstieg am gegenüberliegenden Gleis. Parlament, U Volkstheater: Einstieg am Innenring (Haltestelle Richtung Dornbach) Gredlerstraße: Kein Halt möglich. Voraussichtliche Dauer: 18:15 Uhr. Grund: Rettungseinsatz im Bereich Julius-Raab-Platz.",
     "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "dd7e113db3cfb0a7f2acec91d0b001214e84d2821caadf391534fe1dd121cc95",
-    "pubDate": "2026-12-16T17:19:00+01:00",
-    "starts_at": "2026-12-16T17:19:00+01:00",
+    "guid": "590c53f807dc81b7e9c344602ccbe79d9b035c64bd245b7332f71b42bf0aa14b",
+    "pubDate": "2026-12-16T17:31:00+01:00",
+    "starts_at": "2026-12-16T17:36:43+01:00",
     "ends_at": null,
-    "_identity": "wl|störung|L=2|D=2026-12-16|TK=2 fahrzeugausfall wegen verunreinigung",
+    "_identity": "wl|störung|L=2|D=2026-12-16|TK=rettungseinsatz",
     "_wl_ids": [
-      "I20261216-0043"
+      "I20261216-0046"
     ],
-    "_incident_start": "2026-12-16T17:19:00+01:00"
+    "_incident_start": "2026-12-16T17:31:00+01:00"
   },
   {
     "source": "Wiener Linien",
     "category": "Störung",
-    "title": "40: Fahrtbehinderung Falschparker",
-    "description": "Fahrtbehinderung\nFalschparker",
+    "title": "2: Rettungseinsatz Umleitung über Linie 1 - Züge halten gegenüber",
+    "description": "Rettungseinsatz\nUmleitung über Linie 1 - Züge halten gegenüber",
     "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "0b0aa3f3299c601e02b8ec8ee4e302f584612836c1e6bb3a6dcd683a3abc5919",
-    "pubDate": "2026-12-16T16:48:56+01:00",
-    "starts_at": "2026-12-16T16:48:56+01:00",
-    "ends_at": "2026-12-16T17:48:00+01:00",
-    "_identity": "wl|störung|L=40|D=2026-12-16|TK=falschparker"
+    "guid": "33d3bbee00dd7688592665c62f3ddf6eb71a57b3c43790b3c70b9462ae3b3111",
+    "pubDate": "2026-12-16T17:39:44+01:00",
+    "starts_at": "2026-12-16T17:39:44+01:00",
+    "ends_at": "2026-12-16T18:38:00+01:00",
+    "_identity": "wl|störung|L=2|D=2026-12-16|TK=rettungseinsatz umleitung"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
+    "title": "42: Fahrzeugausfall wegen Verunreinigung",
+    "description": "Linie 42: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verunreinigung.",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "9e0443640551b0c12fec7add02a6c3f4534710f45a8e4af44baedde3e0a660a0",
+    "pubDate": "2026-12-16T17:38:00+01:00",
+    "starts_at": "2026-12-16T17:38:00+01:00",
+    "ends_at": null,
+    "_identity": "wl|störung|L=42|D=2026-12-16|TK=42 fahrzeugausfall wegen verunreinigung",
+    "_wl_ids": [
+      "I20261216-0047"
+    ],
+    "_incident_start": "2026-12-16T17:38:00+01:00"
   },
   {
     "source": "Wiener Linien",
@@ -558,18 +574,6 @@
       "I20261216-0039"
     ],
     "_incident_start": "2026-12-16T16:16:00+01:00"
-  },
-  {
-    "source": "Wiener Linien",
-    "category": "Störung",
-    "title": "71: Fremdunfall Betrieb ab Schwarzenbergplatz",
-    "description": "Fremdunfall\nBetrieb ab Schwarzenbergplatz",
-    "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "4414bbdca0d0ddd98f061a6e67d3edd1a9042ebd9562cb2b16c4a6f05b8dd0bd",
-    "pubDate": "2026-12-16T12:39:31+01:00",
-    "starts_at": "2026-12-16T12:39:31+01:00",
-    "ends_at": "2026-12-16T18:00:00+01:00",
-    "_identity": "wl|störung|L=71|D=2026-12-16|TK=fremdunfall betrieb ab schwarzenbergplatz"
   },
   {
     "source": "Wiener Linien",
