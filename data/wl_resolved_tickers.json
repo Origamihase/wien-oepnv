@@ -1,53 +1,8 @@
 {
  "version": 1,
  "description": "Display-board tickers (stoerungkurz) of Wiener-Linien incidents WL marked resolved. src/providers/wl_resolved.py drops them while WL still sends them; key = name|start|title. owners: name|start of each ticker -> the incident its start dates, the ticker's title then and, for a ticker rewritten for a newer incident, that incident's begin (rewritten_starts).",
- "tickers": [
-  {
-   "key": "R219-143|2026-12-16T09:38:14.000+0100|Verkehrsunfall\nUmleitung über 44+9",
-   "name": "R219-143",
-   "title": "Verkehrsunfall\nUmleitung über 44+9",
-   "end": "2026-12-16T10:37:00.000+0100",
-   "incident": "I20261216-0015"
-  },
-  {
-   "key": "R220-143|2026-12-16T09:36:44.000+0100|Verkehrsunfall\nBetrieb ab Rosensteingasse",
-   "name": "R220-143",
-   "title": "Verkehrsunfall\nBetrieb ab Rosensteingasse",
-   "end": "2026-12-16T10:35:00.000+0100",
-   "incident": "I20261216-0015"
-  },
-  {
-   "key": "R221-143|2026-12-16T09:36:44.000+0100|Verkehrsunfall\nBetrieb ab Rosensteingasse",
-   "name": "R221-143",
-   "title": "Verkehrsunfall\nBetrieb ab Rosensteingasse",
-   "end": "2026-12-16T10:35:00.000+0100",
-   "incident": "I20261216-0015"
-  },
-  {
-   "key": "R222-143|2026-12-16T09:36:44.000+0100|Verkehrsunfall\nBetrieb ab Rosensteingasse",
-   "name": "R222-143",
-   "title": "Verkehrsunfall\nBetrieb ab Rosensteingasse",
-   "end": "2026-12-16T10:35:00.000+0100",
-   "incident": "I20261216-0015"
-  }
- ],
+ "tickers": [],
  "owners": {
-  "R219-143|2026-12-16T09:38:14.000+0100": {
-   "incident": "I20261216-0015",
-   "title": "Verkehrsunfall\nUmleitung über 44+9"
-  },
-  "R220-143|2026-12-16T09:36:44.000+0100": {
-   "incident": "I20261216-0015",
-   "title": "Verkehrsunfall\nBetrieb ab Rosensteingasse"
-  },
-  "R221-143|2026-12-16T09:36:44.000+0100": {
-   "incident": "I20261216-0015",
-   "title": "Verkehrsunfall\nBetrieb ab Rosensteingasse"
-  },
-  "R222-143|2026-12-16T09:36:44.000+0100": {
-   "incident": "I20261216-0015",
-   "title": "Verkehrsunfall\nBetrieb ab Rosensteingasse"
-  },
   "R699-412|2026-12-16T10:18:48.000+0100": {
    "incident": "I20261216-0017",
    "title": "Fahrtbehinderung\nFalschparker"

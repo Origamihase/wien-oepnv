@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261216-0016, I20261216-0015-F01, I20261216-0017, I20261216-0018-F01"
+    "trafficInfoNameList": "I20261216-0015-F01, I20261216-0018-F01, I20261216-0017-F01, I20261216-0019, I20261216-0020, I20261216-0016"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R293-474, R3886-480, R222-143, R220-143, R221-143, R219-143, R751-412, R699-412, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R293-474, R3886-480, R699-412, R751-412, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -123,19 +123,19 @@
       "12A": "ptBusCity"
      }
     },
-    "description": "Linie 12A: Betrieb nur zwischen Schmelz, Gablenzgasse und Fendigasse. Voraussichtliche Dauer: 10:55 Uhr. Grund: Falschparker im Bereich Siebenbrunnenfeldgasse.",
-    "descriptionHTML": "<p>Linie 12A:<br>Betrieb nur zwischen Schmelz, Gablenzgasse und Fendigasse.</p><p>Voraussichtliche Dauer: 10:55 Uhr.</p><p>Grund: Falschparker im Bereich Siebenbrunnenfeldgasse.</p>",
+    "description": "Linie 12A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 12A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p>Linie 12A:<br>Betrieb nur zwischen Schmelz, Gablenzgasse und Fendigasse.</p><p>Voraussichtliche Dauer: 10:55 Uhr.</p><p>Grund: Falschparker im Bereich Siebenbrunnenfeldgasse.</p>",
-       "descriptionPlain": "Linie 12A: Betrieb nur zwischen Schmelz, Gablenzgasse und Fendigasse. Voraussichtliche Dauer: 10:55 Uhr. Grund: Falschparker im Bereich Siebenbrunnenfeldgasse.",
+       "descriptionHtml": "<p>Linie 12A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 12A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
        "title": "12A: Falschparker"
       }
      }
     ],
     "location": "Siebenbrunnenfeldgasse",
-    "name": "I20261216-0017",
+    "name": "I20261216-0017-F01",
     "owner": "WL",
     "parentName": "I20261216-0017",
     "priority": "1",
@@ -154,8 +154,9 @@
     ],
     "status": "active",
     "time": {
-     "created": "2026-12-16T10:18:00.000+0100",
-     "lastUpdate": "2026-12-16T10:25:00.000+0100",
+     "created": "2026-12-16T10:47:00.000+0100",
+     "lastUpdate": "2026-12-16T10:47:00.000+0100",
+     "resume": "2026-12-16T10:47:00.000+0100",
      "start": "2026-12-16T10:18:00.000+0100"
     },
     "title": "12A: Falschparker"
@@ -209,96 +210,94 @@
     "title": "U3: Schadhaftes Fahrzeug"
    },
    {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Verkehrsunfall\nUmleitung über 44+9",
-    "name": "R219-143",
-    "owner": "WL",
-    "parentName": "R219-143",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "43"
-    ],
-    "relatedStops": [
-     219
-    ],
-    "time": {
-     "end": "2026-12-16T10:37:00.000+0100",
-     "start": "2026-12-16T09:38:14.000+0100"
+    "alertCause": "vandalism",
+    "alertCauseId": 16,
+    "attributes": {
+     "relatedLineTypes": {
+      "10": "ptTram"
+     }
     },
-    "title": "Verkehrsunfall\nUmleitung über 44+9"
+    "description": "Linie 10: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verunreinigung.",
+    "descriptionHTML": "<p><strong>Linie 10:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Verunreinigung.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p><strong>Linie 10:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Verunreinigung.</p>",
+       "descriptionPlain": "Linie 10: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verunreinigung.",
+       "title": "10: Fahrzeugausfall wegen Verunreinigung"
+      }
+     }
+    ],
+    "name": "I20261216-0019",
+    "owner": "WL",
+    "parentName": "I20261216-0019",
+    "priority": "1",
+    "reasonId": 36,
+    "reasonName": "Verunreinigung",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "10"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 110,
+      "lineName": "10",
+      "vehicleType": "ptTram"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-16T10:48:00.000+0100",
+     "lastUpdate": "2026-12-16T10:48:00.000+0100",
+     "resume": "2026-12-16T10:48:00.000+0100",
+     "start": "2026-12-16T10:48:00.000+0100"
+    },
+    "title": "10: Fahrzeugausfall wegen Verunreinigung"
    },
    {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Verkehrsunfall\nBetrieb ab Rosensteingasse",
-    "name": "R220-143",
-    "owner": "WL",
-    "parentName": "R220-143",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "43"
-    ],
-    "relatedStops": [
-     220
-    ],
-    "time": {
-     "end": "2026-12-16T10:35:00.000+0100",
-     "start": "2026-12-16T09:36:44.000+0100"
+    "alertCause": "police activity",
+    "alertCauseId": 3,
+    "attributes": {
+     "relatedLineTypes": {
+      "O": "ptTram"
+     }
     },
-    "title": "Verkehrsunfall\nBetrieb ab Rosensteingasse"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Verkehrsunfall\nBetrieb ab Rosensteingasse",
-    "name": "R221-143",
+    "description": "Linie O: Unregelmäßige Intervalle in beiden Richtungen. Grund: Polizeieinsatz.",
+    "descriptionHTML": "<p><strong>Linie O:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Polizeieinsatz.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p><strong>Linie O:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Polizeieinsatz.</p>",
+       "descriptionPlain": "Linie O: Unregelmäßige Intervalle in beiden Richtungen. Grund: Polizeieinsatz.",
+       "title": "O: Polizeieinsatz"
+      }
+     }
+    ],
+    "name": "I20261216-0020",
     "owner": "WL",
-    "parentName": "R221-143",
+    "parentName": "I20261216-0020",
     "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
+    "reasonId": 47,
+    "reasonName": "Polizeieinsatz",
+    "refTrafficInfoCategoryId": 2,
     "relatedLines": [
-     "43"
+     "O"
     ],
-    "relatedStops": [
-     221
+    "relatedLinesDetails": [
+     {
+      "lineId": 170,
+      "lineName": "O",
+      "vehicleType": "ptTram"
+     }
     ],
+    "status": "active",
     "time": {
-     "end": "2026-12-16T10:35:00.000+0100",
-     "start": "2026-12-16T09:36:44.000+0100"
+     "created": "2026-12-16T10:51:00.000+0100",
+     "lastUpdate": "2026-12-16T10:51:00.000+0100",
+     "resume": "2026-12-16T10:51:00.000+0100",
+     "start": "2026-12-16T10:51:00.000+0100"
     },
-    "title": "Verkehrsunfall\nBetrieb ab Rosensteingasse"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Verkehrsunfall\nBetrieb ab Rosensteingasse",
-    "name": "R222-143",
-    "owner": "WL",
-    "parentName": "R222-143",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "43"
-    ],
-    "relatedStops": [
-     222
-    ],
-    "time": {
-     "end": "2026-12-16T10:35:00.000+0100",
-     "start": "2026-12-16T09:36:44.000+0100"
-    },
-    "title": "Verkehrsunfall\nBetrieb ab Rosensteingasse"
+    "title": "O: Polizeieinsatz"
    },
    {
     "alertCause": "undefined alert cause",
