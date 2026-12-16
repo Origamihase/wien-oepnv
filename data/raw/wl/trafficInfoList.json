@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261216-0051-F01, I20261216-0052-F01, I20261216-0048-F01"
+    "trafficInfoNameList": "I20261216-0055, I20261216-0048-F01"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R293-474, R3886-480, R1875-101, R1876-101, R401-101, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R293-474, R3886-480, R1582-457, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -71,147 +71,79 @@
     "title": "U3: Schadhaftes Fahrzeug"
    },
    {
-    "alertCause": "emergency medical services",
-    "alertCauseId": 14,
+    "alertCause": "vehicle on the line",
+    "alertCauseId": 71,
     "attributes": {
      "relatedLineTypes": {
-      "1": "ptTram"
+      "40": "ptTram",
+      "41": "ptTram"
      }
     },
-    "description": "Linie 1: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 1: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "description": "Linie 40: Fahrtbehinderung in Richtung Gersthof, Herbeckstraße. Linie 41: Fahrtbehinderung in Richtung Pötzleinsdorf. Voraussichtliche Dauer: 22:00 Uhr. Grund: Falschparker im Bereich Währinger Straße 135.",
+    "descriptionHTML": "<p><strong>Linie 40:</strong><br>Fahrtbehinderung in Richtung Gersthof, Herbeckstraße.<br><br><strong>Linie 41:</strong><br>Fahrtbehinderung in Richtung Pötzleinsdorf.<br></p><p>Voraussichtliche Dauer: 22:00 Uhr.</p><p>Grund: Falschparker im Bereich Währinger Straße 135.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p>Linie 1: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 1: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "1: Rettungseinsatz"
+       "descriptionHtml": "<p><strong>Linie 40:</strong><br>Fahrtbehinderung in Richtung Gersthof, Herbeckstraße.<br><br><strong>Linie 41:</strong><br>Fahrtbehinderung in Richtung Pötzleinsdorf.<br></p><p>Voraussichtliche Dauer: 22:00 Uhr.</p><p>Grund: Falschparker im Bereich Währinger Straße 135.</p>",
+       "descriptionPlain": "Linie 40: Fahrtbehinderung in Richtung Gersthof, Herbeckstraße. Linie 41: Fahrtbehinderung in Richtung Pötzleinsdorf. Voraussichtliche Dauer: 22:00 Uhr. Grund: Falschparker im Bereich Währinger Straße 135.",
+       "title": "40, 41: Falschparker"
       }
      }
     ],
-    "name": "I20261216-0051-F01",
+    "location": "Währinger Straße 135",
+    "name": "I20261216-0055",
     "owner": "WL",
-    "parentName": "I20261216-0051",
+    "parentName": "I20261216-0055",
     "priority": "1",
-    "reasonId": 9,
-    "reasonName": "Rettungseinsatz",
+    "reasonId": 25,
+    "reasonName": "Falschparker",
     "refTrafficInfoCategoryId": 2,
     "relatedLines": [
-     "1"
+     "40",
+     "41"
     ],
     "relatedLinesDetails": [
      {
-      "lineId": 101,
-      "lineName": "1",
+      "lineId": 140,
+      "lineName": "40",
+      "vehicleType": "ptTram"
+     },
+     {
+      "lineId": 141,
+      "lineName": "41",
       "vehicleType": "ptTram"
      }
-    ],
-    "relatedStops": [
-     1875
     ],
     "status": "active",
     "time": {
-     "created": "2026-12-16T20:16:00.000+0100",
-     "lastUpdate": "2026-12-16T20:16:00.000+0100",
-     "resume": "2026-12-16T20:16:00.000+0100",
-     "start": "2026-12-16T19:47:00.000+0100"
+     "created": "2026-12-16T21:29:00.000+0100",
+     "lastUpdate": "2026-12-16T21:29:00.000+0100",
+     "start": "2026-12-16T21:28:00.000+0100"
     },
-    "title": "1: Rettungseinsatz"
-   },
-   {
-    "alertCause": "police activity",
-    "alertCauseId": 3,
-    "attributes": {
-     "relatedLineTypes": {
-      "60": "ptTram"
-     }
-    },
-    "description": "Linie 60: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 60: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 60: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 60: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "60: Polizeieinsatz"
-      }
-     }
-    ],
-    "name": "I20261216-0052-F01",
-    "owner": "WL",
-    "parentName": "I20261216-0052",
-    "priority": "1",
-    "reasonId": 47,
-    "reasonName": "Polizeieinsatz",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "60"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 160,
-      "lineName": "60",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "relatedStops": [
-     1531
-    ],
-    "status": "resolved",
-    "time": {
-     "created": "2026-12-16T20:16:00.000+0100",
-     "end": "2026-12-16T20:59:00.000+0100",
-     "lastUpdate": "2026-12-16T20:59:00.000+0100",
-     "resume": "2026-12-16T20:59:00.000+0100",
-     "start": "2026-12-16T20:14:00.000+0100"
-    },
-    "title": "60: Polizeieinsatz"
+    "title": "40, 41: Falschparker"
    },
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
-    "name": "R1875-101",
+    "description": "Fahrtbehinderung\nwegen Feuerwehreinsatz",
+    "name": "R1582-457",
     "owner": "WL",
-    "parentName": "R1875-101",
+    "parentName": "R1582-457",
     "priority": "1",
     "reasonId": 0,
     "reasonName": "undefined",
     "refTrafficInfoCategoryId": 3,
     "relatedLines": [
-     "1"
+     "57A"
     ],
     "relatedStops": [
-     1875
+     1582
     ],
     "time": {
-     "end": "2026-12-16T21:15:00.000+0100",
-     "start": "2026-12-16T19:48:48.000+0100"
+     "end": "2026-12-16T22:09:00.000+0100",
+     "start": "2026-12-16T21:09:22.000+0100"
     },
-    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
-    "name": "R1876-101",
-    "owner": "WL",
-    "parentName": "R1876-101",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "1"
-    ],
-    "relatedStops": [
-     1876
-    ],
-    "time": {
-     "end": "2026-12-16T21:15:00.000+0100",
-     "start": "2026-12-16T19:48:48.000+0100"
-    },
-    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+    "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz"
    },
    {
     "alertCause": "undefined alert cause",
@@ -258,29 +190,6 @@
      "start": "2026-12-12T00:00:24.000+0100"
     },
     "title": "Bauarbeiten\nBetrieb ab Vivariumstraße 2"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
-    "name": "R401-101",
-    "owner": "WL",
-    "parentName": "R401-101",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "1"
-    ],
-    "relatedStops": [
-     401
-    ],
-    "time": {
-     "end": "2026-12-16T21:15:00.000+0100",
-     "start": "2026-12-16T20:16:11.000+0100"
-    },
-    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
    },
    {
     "alertCause": "undefined alert cause",

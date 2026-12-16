@@ -458,18 +458,30 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
-    "title": "1: Fahrtbehinderung wegen Rettungseinsatz",
-    "description": "Linie 1: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "title": "40/41: Falschparker",
+    "description": "Linie 40: Fahrtbehinderung in Richtung Gersthof, Herbeckstraße. Linie 41: Fahrtbehinderung in Richtung Pötzleinsdorf. Voraussichtliche Dauer: 22:00 Uhr. Grund: Falschparker im Bereich Währinger Straße 135.",
     "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "6e5c65020def5689151ed7679b555347c370e5da8cedf54fa1832014cdac643b",
-    "pubDate": "2026-12-16T19:47:00+01:00",
-    "starts_at": "2026-12-16T20:16:11+01:00",
+    "guid": "46770cbdcca7b3b0724e5953b64353d0a982642ac049261e3dfdc906c581b130",
+    "pubDate": "2026-12-16T21:28:00+01:00",
+    "starts_at": "2026-12-16T21:28:00+01:00",
     "ends_at": null,
-    "_identity": "wl|störung|L=1|D=2026-12-16|TK=rettungseinsatz",
+    "_identity": "wl|störung|L=40,41|D=2026-12-16|TK=falschparker",
     "_wl_ids": [
-      "I20261216-0051"
+      "I20261216-0055"
     ],
-    "_incident_start": "2026-12-16T19:47:00+01:00"
+    "_incident_start": "2026-12-16T21:28:00+01:00"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
+    "title": "57A: Fahrtbehinderung wegen Feuerwehreinsatz",
+    "description": "Fahrtbehinderung\nwegen Feuerwehreinsatz",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "d3e1204b8a0e8a0a2eab696d4cc295ce482cfa6ab85673c430edd77f63025b35",
+    "pubDate": "2026-12-16T21:09:22+01:00",
+    "starts_at": "2026-12-16T21:09:22+01:00",
+    "ends_at": "2026-12-16T22:09:00+01:00",
+    "_identity": "wl|störung|L=57A|D=2026-12-16|TK=feuerwehreinsatz"
   },
   {
     "source": "Wiener Linien",
