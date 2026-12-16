@@ -8,8 +8,34 @@
     <atom:link rel="self" type="application/rss+xml" href="https://origamihase.github.io/wien-oepnv/feed.xml" />
     <language>de</language>
     <copyright>Inoffizielles Projekt ohne Verbindung zu Wiener Linien, ÖBB, Stadt Wien und VOR/VAO; maßgeblich sind die verlinkten Originalmeldungen. Code: MIT-Lizenz. Die Meldungstexte bleiben bei ihren Quellen und sind für den Feed gekürzt und bearbeitet: Wiener Linien und Stadt Wien – data.wien.gv.at (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/), ÖBB (© ÖBB, keine offene Lizenz). GeoRSS-Koordinaten: Datenquelle: ÖBB-Infrastruktur AG (https://infrastruktur.oebb.at/de/; GeoNetz, CC BY 3.0 AT, https://creativecommons.org/licenses/by/3.0/at/deed.de), Wiener Linien (OGD-Haltestellen) und Stadt Wien – data.wien.gv.at (CC BY 4.0). Stammstrecken-Daten: Grundlage ist der VAO-„Start“-Zugang der Verkehrsauskunft Österreich VAO GmbH. Details: https://github.com/Origamihase/wien-oepnv/blob/main/NOTICE.md</copyright>
-    <lastBuildDate>Wed, 16 Dec 2026 13:00:48 +0100</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 13:30:47 +0100</lastBuildDate>
     <ttl>15</ttl>
+    <item>
+      <title><![CDATA[26/27: Beschädigte Oberleitung]]></title>
+      <link>https://www.wienerlinien.at/betriebsinfo</link>
+      <guid isPermaLink="false">48b32ac4c3dbbaf1f8789774a817477d53b2ab8358552d627dc9ebc299725968</guid>
+      <pubDate>Wed, 16 Dec 2026 13:20:00 +0100</pubDate>
+      <source url="https://www.wienerlinien.at/betriebsinfo">Wiener Linien</source>
+      <enclosure url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" length="281823" type="image/jpeg" />
+      <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
+      <ext:first_seen>Wed, 16 Dec 2026 13:30:47 +0100</ext:first_seen>
+      <ext:starts_at>Wed, 16 Dec 2026 13:20:00 +0100</ext:starts_at>
+      <description>Fahrtbehinderung in Richtung Strebersdorf, Meriangasse. Voraussichtlich bis 13:35 Uhr. Grund: Beschädigte Oberleitung im Bereich Donaufelder Straße 255. [Seit 13:20]</description>
+      <content:encoded><![CDATA[Fahrtbehinderung in Richtung Strebersdorf, Meriangasse. Voraussichtlich bis 13:35 Uhr. Grund: Beschädigte Oberleitung im Bereich Donaufelder Straße 255.<br/>[Seit 13:20]]]></content:encoded>
+    </item>
+    <item>
+      <title><![CDATA[U1: Rettungseinsatz]]></title>
+      <link>https://www.wienerlinien.at/betriebsinfo</link>
+      <guid isPermaLink="false">06d928b6259b630b5aa902619b8ef0f371b59418c370690f3d2cb86245f9f945</guid>
+      <pubDate>Wed, 16 Dec 2026 13:28:00 +0100</pubDate>
+      <source url="https://www.wienerlinien.at/betriebsinfo">Wiener Linien</source>
+      <enclosure url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" length="281823" type="image/jpeg" />
+      <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
+      <ext:first_seen>Wed, 16 Dec 2026 13:28:00 +0100</ext:first_seen>
+      <ext:starts_at>Wed, 16 Dec 2026 13:28:00 +0100</ext:starts_at>
+      <description>Fahrtbehinderung in Richtung Leopoldau. Voraussichtlich bis 13:55 Uhr. Grund: Rettungseinsatz im Haltestellenbereich Vorgartenstraße. [Seit 13:28]</description>
+      <content:encoded><![CDATA[Fahrtbehinderung in Richtung Leopoldau. Voraussichtlich bis 13:55 Uhr. Grund: Rettungseinsatz im Haltestellenbereich Vorgartenstraße.<br/>[Seit 13:28]]]></content:encoded>
+    </item>
     <item>
       <title><![CDATA[71: Fremder Verkehrsunfall]]></title>
       <link>https://www.wienerlinien.at/betriebsinfo</link>
@@ -115,34 +141,6 @@
       <georss:line>48.197671 16.261209 48.174500 16.333796</georss:line>
       <description>Wegen Bauarbeiten können von 13.12.2026 bis 11.12.2027 keine S80-Züge fahren. Ein Schienenersatzverkehr mit Autobussen wird für Sie eingerichtet. [Bis 11.12.2027]</description>
       <content:encoded><![CDATA[Wegen Bauarbeiten können von 13.12.2026 bis 11.12.2027 keine S80-Züge fahren. Ein Schienenersatzverkehr mit Autobussen wird für Sie eingerichtet.<br/>[Bis 11.12.2027]]]></content:encoded>
-    </item>
-    <item>
-      <title><![CDATA[15A: Haltestellenverlegung]]></title>
-      <link>https://www.wienerlinien.at/betriebsinfo</link>
-      <guid isPermaLink="false">d780a7c97f476617e8f22350ce2dbbe176f400c370ed043504405da6d625b47a</guid>
-      <pubDate>Wed, 16 Dec 2026 09:55:00 +0100</pubDate>
-      <source url="https://www.wienerlinien.at/betriebsinfo">Wiener Linien</source>
-      <enclosure url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" length="281823" type="image/jpeg" />
-      <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
-      <ext:first_seen>Wed, 16 Dec 2026 09:55:00 +0100</ext:first_seen>
-      <ext:starts_at>Thu, 17 Dec 2026 00:00:00 +0100</ext:starts_at>
-      <ext:ends_at>Fri, 18 Dec 2026 07:00:00 +0100</ext:ends_at>
-      <description>Wurmbstraße 46-50 → Wurmbstraße 40-42. Haltestellenverlegung der Linie 15A in Richtung Enkplatz, Grillgasse. Haltestelle: Meidling, Schedifkaplatz. … [Ab Do 17.12. bis Fr 18.12.]</description>
-      <content:encoded><![CDATA[Wurmbstraße 46-50 → Wurmbstraße 40-42. Haltestellenverlegung der Linie 15A in Richtung Enkplatz, Grillgasse. Haltestelle: Meidling, Schedifkaplatz. …<br/>[Ab Do 17.12. bis Fr 18.12.]]]></content:encoded>
-    </item>
-    <item>
-      <title><![CDATA[U6: Neue Donau Bahnsteigsanierung]]></title>
-      <link>https://www.wienerlinien.at/betriebsinfo</link>
-      <guid isPermaLink="false">79321af5d18292e374a9cf754b8ffc6adbc9e3bf221d93858b17e113d5da2071</guid>
-      <pubDate>Mon, 30 Nov 2026 12:02:00 +0100</pubDate>
-      <source url="https://www.wienerlinien.at/betriebsinfo">Wiener Linien</source>
-      <enclosure url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" length="281823" type="image/jpeg" />
-      <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
-      <ext:first_seen>Mon, 14 Dec 2026 14:00:53 +0100</ext:first_seen>
-      <ext:starts_at>Mon, 30 Nov 2026 12:02:00 +0100</ext:starts_at>
-      <ext:ends_at>Mon, 15 Mar 2027 01:00:00 +0100</ext:ends_at>
-      <description>Wegen Sanierung des Bahnsteigs hält die Linie U6 die Station Neue Donau nur in Richtung Siebenhirten ein. Sie erreichen die Station Neue Donau mit der U6 von Floridsdorf. [Bis 15.03.2027]</description>
-      <content:encoded><![CDATA[Wegen Sanierung des Bahnsteigs hält die Linie U6 die Station Neue Donau nur in Richtung Siebenhirten ein. Sie erreichen die Station Neue Donau mit der U6 von Floridsdorf.<br/>[Bis 15.03.2027]]]></content:encoded>
     </item>
   </channel>
 </rss>
