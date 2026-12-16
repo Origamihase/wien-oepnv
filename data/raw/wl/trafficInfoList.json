@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261216-0051, I20261216-0046-F01, I20261216-0048-F01"
+    "trafficInfoNameList": "I20261216-0052-F01, I20261216-0051-F01, I20261216-0048-F01"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R293-474, R3886-480, R1875-101, R1876-101, R1883-101, R1884-101, R1882-101, R1880-101, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R293-474, R3886-480, R1875-101, R1876-101, R1880-101, R1882-101, R1883-101, R1884-101, R401-101, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -24,52 +24,6 @@
    }
   ],
   "trafficInfos": [
-   {
-    "alertCause": "emergency medical services",
-    "alertCauseId": 14,
-    "attributes": {
-     "relatedLineTypes": {
-      "2": "ptTram"
-     }
-    },
-    "description": "Linie 2: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 2: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 2: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 2: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "2: Rettungseinsatz"
-      }
-     }
-    ],
-    "location": "Julius-Raab-Platz",
-    "name": "I20261216-0046-F01",
-    "owner": "WL",
-    "parentName": "I20261216-0046",
-    "priority": "1",
-    "reasonId": 9,
-    "reasonName": "Rettungseinsatz",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "2"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 102,
-      "lineName": "2",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-16T18:14:00.000+0100",
-     "lastUpdate": "2026-12-16T18:14:00.000+0100",
-     "resume": "2026-12-16T18:14:00.000+0100",
-     "start": "2026-12-16T17:31:00.000+0100"
-    },
-    "title": "2: Rettungseinsatz"
-   },
    {
     "alertCause": "defective vehicle",
     "alertCauseId": 53,
@@ -124,18 +78,18 @@
       "1": "ptTram"
      }
     },
-    "description": "Linie 1: Fahrtbehinderung in Richtung Stefan-Fadinger-Platz. Voraussichtliche Dauer: 20:15 Uhr. Grund: Rettungseinsatz im Haltestellenbereich Davidgasse.",
-    "descriptionHTML": "<p><strong>Linie 1:</strong><br>Fahrtbehinderung in Richtung Stefan-Fadinger-Platz.</p><p>Voraussichtliche Dauer: 20:15 Uhr.</p><p>Grund: Rettungseinsatz im Haltestellenbereich Davidgasse.</p>",
+    "description": "Linie 1: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 1: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p><strong>Linie 1:</strong><br>Fahrtbehinderung in Richtung Stefan-Fadinger-Platz.</p><p>Voraussichtliche Dauer: 20:15 Uhr.</p><p>Grund: Rettungseinsatz im Haltestellenbereich Davidgasse.</p>",
-       "descriptionPlain": "Linie 1: Fahrtbehinderung in Richtung Stefan-Fadinger-Platz. Voraussichtliche Dauer: 20:15 Uhr. Grund: Rettungseinsatz im Haltestellenbereich Davidgasse.",
+       "descriptionHtml": "<p>Linie 1: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 1: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
        "title": "1: Rettungseinsatz"
       }
      }
     ],
-    "name": "I20261216-0051",
+    "name": "I20261216-0051-F01",
     "owner": "WL",
     "parentName": "I20261216-0051",
     "priority": "1",
@@ -157,11 +111,60 @@
     ],
     "status": "active",
     "time": {
-     "created": "2026-12-16T19:48:00.000+0100",
-     "lastUpdate": "2026-12-16T19:48:00.000+0100",
+     "created": "2026-12-16T20:16:00.000+0100",
+     "lastUpdate": "2026-12-16T20:16:00.000+0100",
+     "resume": "2026-12-16T20:16:00.000+0100",
      "start": "2026-12-16T19:47:00.000+0100"
     },
     "title": "1: Rettungseinsatz"
+   },
+   {
+    "alertCause": "police activity",
+    "alertCauseId": 3,
+    "attributes": {
+     "relatedLineTypes": {
+      "60": "ptTram"
+     }
+    },
+    "description": "Linie 60: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 60: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 60: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 60: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "60: Polizeieinsatz"
+      }
+     }
+    ],
+    "name": "I20261216-0052-F01",
+    "owner": "WL",
+    "parentName": "I20261216-0052",
+    "priority": "1",
+    "reasonId": 47,
+    "reasonName": "Polizeieinsatz",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "60"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 160,
+      "lineName": "60",
+      "vehicleType": "ptTram"
+     }
+    ],
+    "relatedStops": [
+     1531
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-16T20:16:00.000+0100",
+     "lastUpdate": "2026-12-16T20:16:00.000+0100",
+     "resume": "2026-12-16T20:16:00.000+0100",
+     "start": "2026-12-16T20:14:00.000+0100"
+    },
+    "title": "60: Polizeieinsatz"
    },
    {
     "alertCause": "undefined alert cause",
@@ -181,7 +184,7 @@
      1875
     ],
     "time": {
-     "end": "2026-12-16T20:48:00.000+0100",
+     "end": "2026-12-16T21:15:00.000+0100",
      "start": "2026-12-16T19:48:48.000+0100"
     },
     "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
@@ -204,7 +207,7 @@
      1876
     ],
     "time": {
-     "end": "2026-12-16T20:48:00.000+0100",
+     "end": "2026-12-16T21:15:00.000+0100",
      "start": "2026-12-16T19:48:48.000+0100"
     },
     "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
@@ -346,6 +349,29 @@
      "start": "2026-12-12T00:00:24.000+0100"
     },
     "title": "Bauarbeiten\nBetrieb ab Vivariumstraße 2"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
+    "name": "R401-101",
+    "owner": "WL",
+    "parentName": "R401-101",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "1"
+    ],
+    "relatedStops": [
+     401
+    ],
+    "time": {
+     "end": "2026-12-16T21:15:00.000+0100",
+     "start": "2026-12-16T20:16:11.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
    },
    {
     "alertCause": "undefined alert cause",
