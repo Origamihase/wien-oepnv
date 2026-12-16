@@ -14,7 +14,7 @@ from ..utils.name_letters import latin_names
 
 __all__ = [
     "_station_comma_forms", "_STATION_ABBREVIATION_RE", "_station_written_out_forms",
-    "_WL_STOP_NOISE_RE", "_HYPHEN_IN_NAME_RE", "_wl_stop_names",
+    "_WL_STOP_NOISE_RE", "_HYPHEN_IN_NAME_RE", "_wl_stop_names", "station_name_pattern",
 ]
 
 
@@ -115,3 +115,36 @@ def _wl_stop_names(entry: dict[str, Any]) -> set[str]:
             if len(tail) >= 6 and tail[0].isupper():
                 forms.add(f"{place}, {tail}")
     return forms
+
+
+# WL writes one stop with whatever stands between the words of its name: the
+# directory's "Kaisermühlen, VIC" read "Kaisermühlen-VIC", "Kaisermühlen,-VIC",
+# "Kaisermühlen V.I.C." and "Kaisermühlen, V.I.C." in the WL texts of June to
+# December 2026, "Julius-Raab-Platz" read "Julius Raab Platz" and
+# "Franz-Josefs-Bahnhof" "Franz Josefs Bahnhof". A form the masker did not
+# know reached the model as words, and the English feed read "between the
+# stations Kaisermühle V.I.C." (11.12.2026, KI-Wächter issue #2260), "from
+# Julius Raab place" and "from Franz Josefs station". The rule is the shape
+# of the name, not a list of its spellings: between two words of a name any
+# space, hyphen or comma stands for the same name, a period inside a word may
+# be followed by a space ("3.Tor", "3. Tor"), and a word in capitals of two to
+# five letters may be written with a period behind each letter ("VIC",
+# "V.I.C."). Only the forms of the directory's own words count, so a phrase
+# of running text still needs every word of a name, in order.
+_NAME_PART_SEPARATOR = r"[\s,-]+"
+_NAME_PART_SEPARATOR_RE: re.Pattern[str] = re.compile(_NAME_PART_SEPARATOR)
+_INITIALS_RE: re.Pattern[str] = re.compile(latin_names(r"[A-ZÄÖÜ]{2,5}"))
+
+
+def _name_part_pattern(part: str) -> str:
+    """The regex of one word of a stop name (see above)."""
+    if _INITIALS_RE.fullmatch(part):
+        dotted = r"\.".join(re.escape(letter) for letter in part)
+        return rf"(?:{re.escape(part)}|{dotted}\.?)"
+    return r"\.\s?".join(re.escape(piece) for piece in part.split(".")) if "." in part.rstrip(".") else re.escape(part)
+
+
+def station_name_pattern(name: str) -> str:
+    """A regex for *name* that every spelling of the separators between its words matches (see above)."""
+    parts = [part for part in _NAME_PART_SEPARATOR_RE.split(name.strip(" ,-")) if part]
+    return _NAME_PART_SEPARATOR.join(_name_part_pattern(part) for part in parts)

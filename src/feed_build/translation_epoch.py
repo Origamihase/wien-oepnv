@@ -250,7 +250,14 @@ __all__ = [
 #       stop at the stops of lines 43 and 44" (``use_line_en``). Cached under
 #       35: "Use 25 line in Tokiostraße"; the source digest is unchanged, so
 #       only a bump evicts it.
-_TRANSLATION_CACHE_EPOCH = 36
+#  37 — KI-Wächter issue #2260 (11.12.2026): WL's shorthand counts without
+#       its period ("zw Hietzing" → "between Hietzing"), and a stop name is
+#       shielded whatever space, hyphen or comma stands between its words
+#       and with periods in its initials ("Kaisermühlen V.I.C.",
+#       ``station_name_pattern``). Cached under 36: "between the stations
+#       Kaisermühle V.I.C.", "service from Franz Josefs station"; the source
+#       digests are unchanged, so only a bump evicts them.
+_TRANSLATION_CACHE_EPOCH = 37
 
 
 # Fields whose correct English translation IS the German source, verified by

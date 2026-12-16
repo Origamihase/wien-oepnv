@@ -145,11 +145,15 @@ def _normalise_stop_verbs(text: str) -> str:
 # Schottenring", 11 texts since July), read "Hlst." as "Mostly" ("38A: Mostly
 # moved to Grinzinger Allee 47") and the cut "Fahrleitungsgebr" as "Boarding
 # contact line". Each abbreviation only where WL's tickers use it: before a
-# line, a place, or as the stub of a fault.
+# line, a place, or as the stub of a fault. WL drops the period now and then
+# ("Kein Betrieb zw Hietzing und Hütteldorf", 11.12.2026: "No service zw
+# Hietzing", KI-Wächter issue #2260), and glues the next word on
+# ("zw.Heiligenstadt"): a shorthand counts with and without its period.
 _WL_SHORTHAND_RULES: tuple[tuple[re.Pattern[str], str], ...] = (
-    (re.compile(r"\bLi\.\s*(?=[A-Z0-9])"), "Linie "),
-    (re.compile(r"\bRi\.\s*(?=[A-ZÄÖÜ])"), "Richtung "),
-    (re.compile(r"\b(?:Hlst|Haltest)\.(?=\s)"), "Haltestelle"),
+    (re.compile(r"\bLi\b\.?\s*(?=[A-Z0-9])"), "Linie "),
+    (re.compile(r"\bRi\b\.?\s*(?=[A-ZÄÖÜ])"), "Richtung "),
+    (re.compile(r"\bzw\b\.?\s*(?=[A-ZÄÖÜ0-9])"), "zwischen "),
+    (re.compile(r"\b(?:Hlst|Haltest)\b\.?(?=\s)"), "Haltestelle"),
     (re.compile(r"\b(Fahrleitungs|Oberleitungs)(?:gebr\b\.?|-\s+gebrechen\b)"), r"\1gebrechen"),
     # The Stadt-Wien roadworks write a house number "ONr.67" or "in Höhe
     # ONr.42"; the model left the abbreviation German or made "ONo" of it.
