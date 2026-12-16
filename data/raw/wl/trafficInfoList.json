@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261216-0019, I20261216-0020, I20261216-0022, I20261216-0021, I20261216-0016, I20261216-0018-F01, I20261216-0017-F01"
+    "trafficInfoNameList": "I20261216-0020, I20261216-0023-F01, I20261216-0024, I20261216-0016, I20261216-0018-F01"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R293-474, R3886-480, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R293-474, R3886-480, R1837-407, R3213-407, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -70,52 +70,6 @@
     "title": "3A: Verspätungen"
    },
    {
-    "alertCause": "vehicle on the line",
-    "alertCauseId": 71,
-    "attributes": {
-     "relatedLineTypes": {
-      "12A": "ptBusCity"
-     }
-    },
-    "description": "Linie 12A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 12A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 12A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 12A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "12A: Falschparker"
-      }
-     }
-    ],
-    "location": "Siebenbrunnenfeldgasse",
-    "name": "I20261216-0017-F01",
-    "owner": "WL",
-    "parentName": "I20261216-0017",
-    "priority": "1",
-    "reasonId": 25,
-    "reasonName": "Falschparker",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "12A"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 412,
-      "lineName": "12A",
-      "vehicleType": "ptBusCity"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-16T10:47:00.000+0100",
-     "lastUpdate": "2026-12-16T10:47:00.000+0100",
-     "resume": "2026-12-16T10:47:00.000+0100",
-     "start": "2026-12-16T10:18:00.000+0100"
-    },
-    "title": "12A: Falschparker"
-   },
-   {
     "alertCause": "defective vehicle",
     "alertCauseId": 53,
     "attributes": {
@@ -162,51 +116,6 @@
      "start": "2026-12-16T10:25:00.000+0100"
     },
     "title": "U3: Schadhaftes Fahrzeug"
-   },
-   {
-    "alertCause": "vandalism",
-    "alertCauseId": 16,
-    "attributes": {
-     "relatedLineTypes": {
-      "10": "ptTram"
-     }
-    },
-    "description": "Linie 10: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verunreinigung.",
-    "descriptionHTML": "<p><strong>Linie 10:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Verunreinigung.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p><strong>Linie 10:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Verunreinigung.</p>",
-       "descriptionPlain": "Linie 10: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verunreinigung.",
-       "title": "10: Fahrzeugausfall wegen Verunreinigung"
-      }
-     }
-    ],
-    "name": "I20261216-0019",
-    "owner": "WL",
-    "parentName": "I20261216-0019",
-    "priority": "1",
-    "reasonId": 36,
-    "reasonName": "Verunreinigung",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "10"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 110,
-      "lineName": "10",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-16T10:48:00.000+0100",
-     "lastUpdate": "2026-12-16T10:48:00.000+0100",
-     "resume": "2026-12-16T10:48:00.000+0100",
-     "start": "2026-12-16T10:48:00.000+0100"
-    },
-    "title": "10: Fahrzeugausfall wegen Verunreinigung"
    },
    {
     "alertCause": "police activity",
@@ -258,91 +167,116 @@
     "alertCauseId": 14,
     "attributes": {
      "relatedLineTypes": {
-      "74A": "ptBusCity"
+      "U2": "ptMetro"
      }
     },
-    "description": "Linie 74A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Rettungseinsatz.",
-    "descriptionHTML": "<p>Linie 74A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Rettungseinsatz.</p>",
+    "description": "Linie U2: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie U2: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p>Linie 74A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Rettungseinsatz.</p>",
-       "descriptionPlain": "Linie 74A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Rettungseinsatz.",
-       "title": "74A: Rettungseinsatz"
+       "descriptionHtml": "<p>Linie U2: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie U2: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "U2: Rettungseinsatz"
       }
      }
     ],
-    "name": "I20261216-0021",
+    "name": "I20261216-0023-F01",
     "owner": "WL",
-    "parentName": "I20261216-0021",
+    "parentName": "I20261216-0023",
     "priority": "1",
     "reasonId": 9,
     "reasonName": "Rettungseinsatz",
     "refTrafficInfoCategoryId": 2,
     "relatedLines": [
-     "74A"
+     "U2"
     ],
     "relatedLinesDetails": [
      {
-      "lineId": 474,
-      "lineName": "74A",
+      "lineId": 302,
+      "lineName": "U2",
+      "vehicleType": "ptMetro"
+     }
+    ],
+    "relatedStops": [
+     4252
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-16T11:35:00.000+0100",
+     "lastUpdate": "2026-12-16T11:35:00.000+0100",
+     "resume": "2026-12-16T11:35:00.000+0100",
+     "start": "2026-12-16T11:32:00.000+0100"
+    },
+    "title": "U2: Rettungseinsatz"
+   },
+   {
+    "alertCause": "accident",
+    "alertCauseId": 77,
+    "attributes": {
+     "relatedLineTypes": {
+      "7A": "ptBusCity"
+     }
+    },
+    "description": "Die Linie 7A wird in beiden Richtungen zwischen Hohenbergstraße und Meidling Hauptstraße U über Hohenbergstraße - Aichholzgasse umgeleitet. Voraussichtliche Dauer: 13:00 Uhr. Grund: Fremder Verkehrsunfall im Bereich Tivoligasse # Ruckergasse.",
+    "descriptionHTML": "<p>Die Linie 7A wird in beiden Richtungen zwischen Hohenbergstraße und Meidling Hauptstraße U über Hohenbergstraße - Aichholzgasse umgeleitet.</p><p>Voraussichtliche Dauer: 13:00 Uhr.</p><p>Grund: Fremder Verkehrsunfall im Bereich Tivoligasse # Ruckergasse.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Die Linie 7A wird in beiden Richtungen zwischen Hohenbergstraße und Meidling Hauptstraße U über Hohenbergstraße - Aichholzgasse umgeleitet.</p><p>Voraussichtliche Dauer: 13:00 Uhr.</p><p>Grund: Fremder Verkehrsunfall im Bereich Tivoligasse # Ruckergasse.</p>",
+       "descriptionPlain": "Die Linie 7A wird in beiden Richtungen zwischen Hohenbergstraße und Meidling Hauptstraße U über Hohenbergstraße - Aichholzgasse umgeleitet. Voraussichtliche Dauer: 13:00 Uhr. Grund: Fremder Verkehrsunfall im Bereich Tivoligasse # Ruckergasse.",
+       "title": "7A: Fremder Verkehrsunfall"
+      }
+     }
+    ],
+    "location": "Tivoligasse / Ruckergasse",
+    "name": "I20261216-0024",
+    "owner": "WL",
+    "parentName": "I20261216-0024",
+    "priority": "1",
+    "reasonId": 13,
+    "reasonName": "Fremder Verkehrsunfall",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "7A"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 407,
+      "lineName": "7A",
       "vehicleType": "ptBusCity"
      }
     ],
     "status": "active",
     "time": {
-     "created": "2026-12-16T11:05:00.000+0100",
-     "end": "2026-12-16T11:52:00.000+0100",
-     "lastUpdate": "2026-12-16T11:25:00.000+0100",
-     "resume": "2026-12-16T11:05:00.000+0100",
-     "start": "2026-12-16T11:05:00.000+0100"
+     "created": "2026-12-16T11:56:00.000+0100",
+     "lastUpdate": "2026-12-16T11:56:00.000+0100",
+     "start": "2026-12-16T11:50:00.000+0100"
     },
-    "title": "74A: Rettungseinsatz"
+    "title": "7A: Fremder Verkehrsunfall"
    },
    {
-    "alertCause": "defective vehicle",
-    "alertCauseId": 53,
-    "attributes": {
-     "relatedLineTypes": {
-      "38": "ptTram"
-     }
-    },
-    "description": "Linie 38: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
-    "descriptionHTML": "<p><strong>Linie 38:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Schadhaftes Fahrzeug.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p><strong>Linie 38:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Schadhaftes Fahrzeug.</p>",
-       "descriptionPlain": "Linie 38: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
-       "title": "38: Schadhaftes Fahrzeug"
-      }
-     }
-    ],
-    "name": "I20261216-0022",
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nFremder Verkehrsunfall",
+    "name": "R1837-407",
     "owner": "WL",
-    "parentName": "I20261216-0022",
+    "parentName": "R1837-407",
     "priority": "1",
-    "reasonId": 20,
-    "reasonName": "Schadhaftes Fahrzeug",
-    "refTrafficInfoCategoryId": 2,
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
     "relatedLines": [
-     "38"
+     "7A"
     ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 138,
-      "lineName": "38",
-      "vehicleType": "ptTram"
-     }
+    "relatedStops": [
+     1837
     ],
-    "status": "active",
     "time": {
-     "created": "2026-12-16T11:16:00.000+0100",
-     "lastUpdate": "2026-12-16T11:16:00.000+0100",
-     "resume": "2026-12-16T11:16:00.000+0100",
-     "start": "2026-12-16T11:16:00.000+0100"
+     "end": "2026-12-16T16:30:00.000+0100",
+     "start": "2026-12-16T11:53:30.000+0100"
     },
-    "title": "38: Schadhaftes Fahrzeug"
+    "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
    },
    {
     "alertCause": "undefined alert cause",
@@ -366,6 +300,29 @@
      "start": "2026-12-12T00:00:23.000+0100"
     },
     "title": "Bauarbeiten\nEinstieg Leberstraße vor S-Bahn-Gebäude"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fremdunfall\nBetrieb ab Hohenbergstraße",
+    "name": "R3213-407",
+    "owner": "WL",
+    "parentName": "R3213-407",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "7A"
+    ],
+    "relatedStops": [
+     3213
+    ],
+    "time": {
+     "end": "2026-12-16T15:00:00.000+0100",
+     "start": "2026-12-16T11:54:00.000+0100"
+    },
+    "title": "Fremdunfall\nBetrieb ab Hohenbergstraße"
    },
    {
     "alertCause": "undefined alert cause",

@@ -1,8 +1,8 @@
 {
  "version": 1,
  "description": "Feed-Wächter (scripts/feed_watch.py): the rules the last Update run broke, with the state the next run needs. A finding is a note; the feed is never changed. See docs/reference/feed_watch.md.",
- "updated": "2026-12-16T10:30:50.655482+00:00",
- "built": "2026-12-16T11:30:36+01:00",
+ "updated": "2026-12-16T11:00:53.556718+00:00",
+ "built": "2026-12-16T12:00:37+01:00",
  "findings": [
   {
    "rule": "quelle-einbruch",
@@ -15,33 +15,25 @@
  "rules": {
   "quelle-einbruch": {
    "since": "2026-12-16T10:30:50.655482+00:00",
-   "last": "2026-12-16T10:30:50.655482+00:00",
+   "last": "2026-12-16T11:00:53.556718+00:00",
    "held_runs": 0,
    "issue": 2261
   }
  },
  "previous_feed": {
-  "built": "2026-12-16T11:30:36+01:00",
+  "built": "2026-12-16T12:00:37+01:00",
   "items": [
    {
-    "title": "38: Schadhaftes Fahrzeug",
-    "time_line": "Seit 11:16"
+    "title": "7A: Fremder Verkehrsunfall",
+    "time_line": "Seit 11:50"
    },
    {
-    "title": "74A: Rettungseinsatz",
-    "time_line": "Seit 11:05"
-   },
-   {
-    "title": "10: Fahrzeugausfall wegen Verunreinigung",
-    "time_line": "Seit 10:48"
+    "title": "U2: Rettungseinsatz",
+    "time_line": "Seit 11:32"
    },
    {
     "title": "O: Polizeieinsatz",
     "time_line": "Seit 10:51"
-   },
-   {
-    "title": "12A: Falschparker",
-    "time_line": "Seit 10:18"
    },
    {
     "title": "3A: Verspätungen",
@@ -62,6 +54,14 @@
    {
     "title": "U6: Neue Donau Bahnsteigsanierung",
     "time_line": "Bis 15.03.2027"
+   },
+   {
+    "title": "47A: Haltestellenverlegung",
+    "time_line": "Bis Do 17.12."
+   },
+   {
+    "title": "93A/96A/N91R: Haltestellenverlegung",
+    "time_line": "Bis 04.12.2027"
    }
   ]
  },
@@ -6786,17 +6786,37 @@
     "oebb": 9,
     "wl": 50
    }
+  },
+  {
+   "t": "2026-12-16T11:00:53.556718+00:00",
+   "raw": {
+    "wl-stoerungen": 14,
+    "wl-hinweise": 76,
+    "oebb": 128,
+    "baustellen-linien": 36,
+    "baustellen-punkte": 9
+   },
+   "discarded": {
+    "wl": 26,
+    "oebb": 108,
+    "baustellen": 41
+   },
+   "cache": {
+    "baustellen": 2,
+    "oebb": 9,
+    "wl": 49
+   }
   }
  ],
  "fetch": {
   "wl": {
-   "last_ok": "2026-12-16T10:30:50.655482+00:00"
+   "last_ok": "2026-12-16T11:00:53.556718+00:00"
   },
   "oebb": {
-   "last_ok": "2026-12-16T10:30:50.655482+00:00"
+   "last_ok": "2026-12-16T11:00:53.556718+00:00"
   },
   "baustellen": {
-   "last_ok": "2026-12-16T10:30:50.655482+00:00"
+   "last_ok": "2026-12-16T11:00:53.556718+00:00"
   }
  }
 }
