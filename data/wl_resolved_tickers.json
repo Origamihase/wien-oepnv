@@ -1,7 +1,43 @@
 {
  "version": 1,
  "description": "Display-board tickers (stoerungkurz) of Wiener-Linien incidents WL marked resolved. src/providers/wl_resolved.py drops them while WL still sends them; key = name|start|title. owners: name|start of each ticker -> the incident its start dates, the ticker's title then and, for a ticker rewritten for a newer incident, that incident's begin (rewritten_starts).",
- "tickers": [],
+ "tickers": [
+  {
+   "key": "R2904-403|2026-12-16T14:04:42.000+0100|Fahrtbehinderung\nwegen Feuerwehreinsatz",
+   "name": "R2904-403",
+   "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz",
+   "end": "2026-12-16T15:28:00.000+0100",
+   "incident": "I20261216-0030-F01"
+  },
+  {
+   "key": "R2915-403|2026-12-16T13:51:41.000+0100|Fahrtbehinderung\nwegen Rettungseinsatz",
+   "name": "R2915-403",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz",
+   "end": "2026-12-16T14:51:00.000+0100",
+   "incident": "I20261216-0030-F01"
+  },
+  {
+   "key": "R2920-403|2026-12-16T13:51:41.000+0100|Fahrtbehinderung\nwegen Rettungseinsatz",
+   "name": "R2920-403",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz",
+   "end": "2026-12-16T14:51:00.000+0100",
+   "incident": "I20261216-0030-F01"
+  },
+  {
+   "key": "R2940-403|2026-12-16T14:28:44.000+0100|Fahrtbehinderung\nwegen Feuerwehreinsatz",
+   "name": "R2940-403",
+   "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz",
+   "end": "2026-12-16T15:28:00.000+0100",
+   "incident": "I20261216-0032"
+  },
+  {
+   "key": "R2947-403|2026-12-16T14:28:44.000+0100|Fahrtbehinderung\nwegen Feuerwehreinsatz",
+   "name": "R2947-403",
+   "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz",
+   "end": "2026-12-16T15:28:00.000+0100",
+   "incident": "I20261216-0032"
+  }
+ ],
  "owners": {
   "R13-101|2026-12-16T12:41:01.000+0100": {
    "incident": "I20261216-0025",
@@ -15,6 +51,14 @@
    "incident": "I20261216-0025",
    "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
   },
+  "R1375-149|2026-12-16T14:23:14.000+0100": {
+   "incident": "I20261216-0031",
+   "title": "Rettungseinsatz\nBetrieb ab Urban-Loritz-Platz"
+  },
+  "R1375-448|2026-12-16T14:24:14.000+0100": {
+   "incident": "I20261216-0031",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  },
   "R14-101|2026-12-16T12:41:01.000+0100": {
    "incident": "I20261216-0025",
    "title": "Fremdunfall\nBetrieb ab Julius-Raab-Platz"
@@ -26,6 +70,46 @@
   "R14-171|2026-12-16T12:39:01.000+0100": {
    "incident": "I20261216-0025",
    "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
+  },
+  "R1441-149|2026-12-16T14:25:41.000+0100": {
+   "incident": "I20261216-0031",
+   "title": "Rettungseinsatz\nBetrieb ab Urban-Loritz-Platz"
+  },
+  "R1442-149|2026-12-16T14:25:41.000+0100": {
+   "incident": "I20261216-0031",
+   "title": "Rettungseinsatz\nBetrieb ab Urban-Loritz-Platz"
+  },
+  "R1443-149|2026-12-16T14:25:41.000+0100": {
+   "incident": "I20261216-0031",
+   "title": "Rettungseinsatz\nBetrieb ab Urban-Loritz-Platz"
+  },
+  "R1444-149|2026-12-16T14:25:41.000+0100": {
+   "incident": "I20261216-0031",
+   "title": "Rettungseinsatz\nBetrieb ab Urban-Loritz-Platz"
+  },
+  "R1477-149|2026-12-16T14:24:41.000+0100": {
+   "incident": "I20261216-0031",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  },
+  "R1478-149|2026-12-16T14:24:41.000+0100": {
+   "incident": "I20261216-0031",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  },
+  "R1479-149|2026-12-16T14:24:41.000+0100": {
+   "incident": "I20261216-0031",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  },
+  "R1480-149|2026-12-16T14:24:41.000+0100": {
+   "incident": "I20261216-0031",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  },
+  "R1486-149|2026-12-16T14:25:41.000+0100": {
+   "incident": "I20261216-0031",
+   "title": "Rettungseinsatz\nBetrieb ab Urban-Loritz-Platz"
+  },
+  "R1487-149|2026-12-16T14:24:41.000+0100": {
+   "incident": "I20261216-0031",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
   },
   "R15-101|2026-12-16T12:41:01.000+0100": {
    "incident": "I20261216-0025",
@@ -79,69 +163,32 @@
    "incident": "I20261216-0025",
    "title": "Fremdunfall\nBetrieb ab Julius-Raab-Platz"
   },
-  "R2173-126|2026-12-16T13:27:08.000+0100": {
-   "incident": "I20261216-0026",
-   "title": "Fahrtbehinderung\nbeschädigte Oberleitung"
-  },
   "R22-101|2026-12-16T12:41:01.000+0100": {
    "incident": "I20261216-0025",
    "title": "Fremdunfall\nBetrieb ab Julius-Raab-Platz"
   },
-  "R2345-126|2026-12-16T13:23:08.000+0100": {
-   "incident": "I20261216-0026",
-   "title": "Fahrtbehinderung\nbeschädigte Oberleitung"
-  },
-  "R2345-127|2026-12-16T13:26:38.000+0100": {
-   "incident": "I20261216-0026",
-   "title": "Fahrtbehinderung\nbeschädigte Oberleitung"
-  },
-  "R2376-126|2026-12-16T13:23:08.000+0100": {
-   "incident": "I20261216-0026",
-   "title": "Fahrtbehinderung\nbeschädigte Oberleitung"
-  },
-  "R2376-127|2026-12-16T13:24:08.000+0100": {
-   "incident": "I20261216-0026",
-   "title": "Fahrtbehinderung\nbeschädigte Oberleitung"
-  },
-  "R2377-126|2026-12-16T13:23:08.000+0100": {
-   "incident": "I20261216-0026",
-   "title": "Fahrtbehinderung\nbeschädigte Oberleitung"
-  },
-  "R2377-127|2026-12-16T13:24:08.000+0100": {
-   "incident": "I20261216-0026",
-   "title": "Fahrtbehinderung\nbeschädigte Oberleitung"
-  },
-  "R2378-126|2026-12-16T13:23:08.000+0100": {
-   "incident": "I20261216-0026",
-   "title": "Fahrtbehinderung\nbeschädigte Oberleitung"
-  },
-  "R2378-127|2026-12-16T13:24:08.000+0100": {
-   "incident": "I20261216-0026",
-   "title": "Fahrtbehinderung\nbeschädigte Oberleitung"
-  },
-  "R2379-126|2026-12-16T13:23:08.000+0100": {
-   "incident": "I20261216-0026",
-   "title": "Fahrtbehinderung\nbeschädigte Oberleitung"
-  },
-  "R2379-127|2026-12-16T13:26:38.000+0100": {
-   "incident": "I20261216-0026",
-   "title": "Fahrtbehinderung\nbeschädigte Oberleitung"
-  },
-  "R2380-126|2026-12-16T13:23:08.000+0100": {
-   "incident": "I20261216-0026",
-   "title": "Fahrtbehinderung\nbeschädigte Oberleitung"
-  },
-  "R2380-127|2026-12-16T13:26:38.000+0100": {
-   "incident": "I20261216-0026",
-   "title": "Fahrtbehinderung\nbeschädigte Oberleitung"
+  "R2904-403|2026-12-16T14:04:42.000+0100": {
+   "incident": "I20261216-0032",
+   "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz",
+   "begin": "2026-12-16T14:28:00+01:00"
   },
   "R2915-403|2026-12-16T13:51:41.000+0100": {
-   "incident": "I20261216-0030",
-   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+   "incident": "I20261216-0032",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz",
+   "begin": "2026-12-16T14:28:00+01:00"
   },
   "R2920-403|2026-12-16T13:51:41.000+0100": {
-   "incident": "I20261216-0030",
-   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+   "incident": "I20261216-0032",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz",
+   "begin": "2026-12-16T14:28:00+01:00"
+  },
+  "R2940-403|2026-12-16T14:28:44.000+0100": {
+   "incident": "I20261216-0032",
+   "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz"
+  },
+  "R2947-403|2026-12-16T14:28:44.000+0100": {
+   "incident": "I20261216-0032",
+   "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz"
   },
   "R3213-407|2026-12-16T11:54:00.000+0100": {
    "incident": "I20261216-0024",
@@ -198,14 +245,6 @@
   "R81-171|2026-12-16T12:39:01.000+0100": {
    "incident": "I20261216-0025",
    "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
-  },
-  "R885-126|2026-12-16T13:23:06.000+0100": {
-   "incident": "I20261216-0026",
-   "title": "Fahrtbehinderung\nbeschädigte Oberleitung"
-  },
-  "R885-127|2026-12-16T13:24:06.000+0100": {
-   "incident": "I20261216-0026",
-   "title": "Fahrtbehinderung\nbeschädigte Oberleitung"
   }
  }
 }
