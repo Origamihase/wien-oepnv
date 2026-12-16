@@ -57,6 +57,48 @@ _AB_DATE_RE = re.compile(
 )
 
 
+# WL's display boards mark a direction with ``<`` / ``>`` behind a stop
+# ("Betrieb ab Schwedenplatz >"); the title drops these glyphs. In front of
+# a closing bracket or a punctuation mark the arrow takes the space before
+# it along: "Umleitung! Züge halten gegenüber (Richtung Schottenring >)"
+# read "(Richtung Schottenring )" in the feed (15.12.2026, KI-Wächter,
+# issue #2264), now "(Richtung Schottenring)". Real WL texts since October:
+# "(Karlsplatz >)", "(Umleitung via Schwedenplatz >)", "Thaliastraße >,
+# Koppstraße", "Oper, Karlsplatz >.". The match starts only at the first
+# character of a run of spaces and arrows (``(?<![\s<>])``), so a long run
+# (" > > > …") is read once, not once from each of its characters.
+_ARROW_BEFORE_MARK_RE = re.compile(r"(?<![\s<>])\s+[<>][\s<>]*(?=[)\],.;:!?])")
+_ANGLE_MARKS_RE = re.compile(r"[<>«»‹›]+")
+
+
+def drop_arrow_before_mark(text: str) -> str:
+    """Remove a WL board arrow, with the whitespace before it, in front of a closing mark.
+
+    Args:
+        text: A WL title or text, plain or with HTML.
+
+    Returns:
+        *text* without `` >`` / `` <`` runs that stand right before ``)``,
+        ``]``, ``,``, ``.``, ``;``, ``:``, ``!`` or ``?``; everything else is
+        unchanged.
+    """
+    return _ARROW_BEFORE_MARK_RE.sub("", text)
+
+
+def drop_angle_marks(text: str) -> str:
+    """Remove WL's board arrows and angle quotes; an arrow before a closing mark takes its space along.
+
+    Args:
+        text: A WL title or heading.
+
+    Returns:
+        *text* without ``<``, ``>``, ``«``, ``»``, ``‹`` and ``›``; the
+        whitespace before an arrow in front of a closing mark goes too
+        (:func:`drop_arrow_before_mark`). Other whitespace is left as it is.
+    """
+    return _ANGLE_MARKS_RE.sub("", drop_arrow_before_mark(text))
+
+
 def _tidy_title_wl(title: str) -> str:
     """Entfernt generische Label am Anfang, wenn danach informativer Text steht.
 
@@ -87,8 +129,8 @@ def _tidy_title_wl(title: str) -> str:
     stripped = _LABEL_HEAD_RE.sub("", t)
     if stripped and _is_informative(stripped):
         t = stripped
-    t = re.sub(r"[<>«»‹›]+", "", t)  # spitze Klammern/Anführungen
+    t = drop_angle_marks(t)  # spitze Klammern/Anführungen
     return re.sub(r"\s+", " ", t).strip(" -–—:/\t")
 
 
-__all__ = ["_AB_DATE_RE", "_tidy_title_wl"]
+__all__ = ["_AB_DATE_RE", "_tidy_title_wl", "drop_angle_marks", "drop_arrow_before_mark"]

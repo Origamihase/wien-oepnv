@@ -14,6 +14,7 @@ from ..feed_types import FeedItem
 from ..feed import config as feed_config
 from ..utils.text import html_to_text, repair_glued_words, repair_saint_abbreviation
 from ..utils.wl_stop_markers import without_stop_markers
+from ..providers.wl_title_tidy import drop_arrow_before_mark
 
 from .base import (
     _OEBB_SOURCE, _SENTENCE_SPLIT_RE, _VIENNA_TZ, _WHITESPACE_CLEANUP_RE, _WHITESPACE_RE, _sanitize_text,
@@ -68,7 +69,10 @@ __all__ = [
 # name stays ("Betrieb ab Schwedenplatz > Praterstern": it says where to),
 # so does a glyph glued to a word ("für <80", a literal "<b>" that
 # ``tests/test_description_html_injection.py`` carries as text); the
-# escaping of ``<description>`` is untouched.
+# escaping of ``<description>`` is untouched. An arrow in front of a closing
+# bracket or a punctuation mark goes first, together with the space before it
+# (``drop_arrow_before_mark``: "(Richtung Schottenring >)" ->
+# "(Richtung Schottenring)", issue #2264).
 _STANDALONE_ARROW_RE = re.compile(r"(?<!\S)[<>]+(?=\s+[a-zäöüß(])")
 
 # The same glyph also turns up GLUED to the token after it, and there it
@@ -253,7 +257,7 @@ def _summary_as_one_line(summary: str, it: FeedItem) -> str:
     # quoted strings or a URL fragment.
     summary = summary.replace(" # ", " / ")
     if str(it.get("source") or "").strip().casefold() == "wiener linien":
-        summary = _STANDALONE_ARROW_RE.sub(" ", summary)
+        summary = _STANDALONE_ARROW_RE.sub(" ", drop_arrow_before_mark(summary))
     summary = _WHITESPACE_CLEANUP_RE.sub(" ", summary).strip()
     if it.get("source") == _OEBB_SOURCE:
         summary = _oebb_long_date_lists_in_words(summary)

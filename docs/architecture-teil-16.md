@@ -500,3 +500,60 @@ Text vor dem Modell bei 67; mit dem echten Modell ändert sich das Englisch bei
 26.11.2026 ändert sich Deutsch nur bei „ha´lten“. Die Übersetzungs-Epoche
 steigt auf 37, damit zwischengespeicherte englische Texte neu entstehen.
 Tests: `tests/test_en_name_spellings_2260.py`, `tests/test_wl_name_typos.py`.
+
+## 20. WL-Zeilenumbruch als Wortgrenze, Tafel-Pfeil vor Klammer oder Satzzeichen (seit 2026-12-16)
+
+Der KI-Wächter fand am 15. und 16.12.2026 je einen kaputten deutschen Text
+(Issues #2262 und #2264), beide aus WLs eigener Schreibweise:
+
+- **Zeilenumbruch ohne Leerzeichen.** WL schickt jede ausführliche Störung
+  zweimal, als Text (`description`) und als HTML (`descriptionHTML`). Der
+  Text ist das HTML ohne seine Tags; ein `<br>` oder ein neuer Absatz lässt
+  darin nichts zurück. Endet eine Zeile ohne Punkt oder Doppelpunkt, werden
+  zwei Wörter eines: „Umleitung in Richtung Prater Hauptallee`<br>`zwischen
+  Karlsplatz U …“ kam als „Prater Hauptalleezwischen“, „Nußdorfzwischen“,
+  „Börseüber“ (I20261214-0036, 14.12.2026). `repair_wl_spacing`
+  (`src/feed_build/wl_spacing.py`, seit 03.12.) erkennt nur Lücken hinter
+  einem Punkt oder vor WLs Etiketten; zwischen zwei Wörtern sieht man dem
+  Text die Grenze nicht an. Das HTML zeigt sie: `plain_description`
+  (`src/providers/wl_html_breaks.py`) geht beim Abruf den Text entlang der
+  HTML-Zeilen durch und setzt ein Leerzeichen, wo eine Zeile ohne
+  Leerzeichen an die vorige stößt und mit einem Buchstaben oder einer Ziffer
+  beginnt. Ein Bindestrich, Schrägstrich oder eine öffnende Klammer am
+  Zeilenende bleibt angeklebt; passen Text und HTML nicht Zeichen für
+  Zeichen zusammen, bleibt der Text, wie WL ihn schickte. Kurzmeldungen der
+  Anzeigetafeln haben kein HTML und bleiben unberührt.
+- **Tafel-Pfeil vor Klammer oder Satzzeichen.** WLs Tafeln markieren eine
+  Richtung mit `<` oder `>` hinter der Haltestelle. Titel und Text lassen
+  den Pfeil weg; vor einer schließenden Klammer blieb sein Leerzeichen
+  stehen: „Umleitung! Züge halten gegenüber (Richtung Schottenring >)“ las
+  „(Richtung Schottenring )“ (R45-136, 15.12.2026). Ein Pfeil vor `)`, `]`,
+  `,`, `.`, `;`, `:`, `!` oder `?` geht jetzt mit dem Leerzeichen davor
+  (`drop_arrow_before_mark` in `src/providers/wl_title_tidy.py`, im Titel
+  über `drop_angle_marks`, im Text vor `_STANDALONE_ARROW_RE` in
+  `src/feed_build/item_format.py`). Ein Pfeil vor einem Namen bleibt im Text
+  („Betrieb ab Schwedenplatz > Praterstern“), ein angeklebter ebenso („für
+  <80“).
+
+Nachgespielt mit dem Abruf von heute über alle 3337 WL-Rohstände seit
+04.10.2026 (`data/raw/wl/trafficInfoList.json`, je Stand ein frischer
+Prozess, Zeit und Merkliste des Stands): Bei 91 Ständen ändert sich etwas,
+nur Text (100 Meldungsstände) und Titel (3, der Pfeil), keine GUID, kein
+Beginn, kein Ende, keine Meldung kommt oder geht. Jede Änderung ist ein
+Leerzeichen an einer HTML-Zeilengrenze; zwischen zwei Wörtern an elf
+Stellen („Hauptallee zwischen“, „Börse über“, „Resselgasse über“,
+„Stefan-Fadinger-Platz Wende“, „Richtungen zwischen“, „Zinnergasse Linie
+71“, „Koppstraße Voraussichtliche“ …), sonst hinter einem Punkt oder
+Doppelpunkt, wo `repair_wl_spacing` es ohnehin setzte. Durch die echte Kette
+(`build_feed.main()`) über 1179 Feed-Stände (jeder seit 23.11.2026 und jeder
+mit geändertem Abruf) ändert sich der deutsche Feed bei 5, jedes Mal nur an
+diesen Stellen: „1/71/D: Rettungseinsatz“ (14.12., zwei Stände) liest jetzt
+„1: Umleitung Karlsplatz – Julius-Raab-Platz; D: Umleitung
+Schwarzenbergplatz – Börse; 71: Betrieb nur Kaiserebersdorf –
+Schwarzenbergplatz. Voraussichtlich bis 18:30 Uhr.“, weil die Kurzform der
+Maßnahmen je Linie erst mit den Leerzeichen greift (vorher brach der Text
+nach „Nußdorfzwischen …“ ab); „D: Demonstration“ (15.12., zwei Stände) liest
+„(Richtung Schottenring).“, „48A: Fremder Verkehrsunfall“ (05.12.) „im
+Haltestellenbereich Thaliastraße, Koppstraße.“ statt „Thaliastraße >,
+Koppstraße.“. Tests: `tests/test_wl_html_breaks.py`,
+`tests/test_wl_arrow_before_mark.py`.

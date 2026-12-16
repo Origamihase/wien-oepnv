@@ -86,7 +86,9 @@ from .wl_ticker_fold import (
     _is_headline_only,
     _says_nothing_new,
 )
+from .wl_html_breaks import plain_description
 from .wl_phases import _phase_key, _phase_guids
+from .wl_title_tidy import drop_angle_marks
 from .wl_aggregates import (
     _drop_covered_aggregates,
     _drop_covered_subsets,
@@ -251,7 +253,8 @@ def fetch_events(timeout: int = 20) -> list[dict[str, Any]]:
             title_raw = str(ti.get("title") or ti.get("name") or "Meldung").strip()
             # Neither an empty nor a lines-only title reaches the feed (see
             # ``_title_or_heading``).
-            desc_raw = str(ti.get("description") or "").strip()
+            # WL's HTML says where two of its lines meet (``wl_html_breaks``).
+            desc_raw = plain_description(ti)
             title = _title_or_heading(title_raw, desc_raw)
             # Do NOT strip HTML here, we need to preserve links (Task 3)
             desc = desc_raw
@@ -544,7 +547,7 @@ def fetch_events(timeout: int = 20) -> list[dict[str, Any]]:
         if halt_cnt > 0 and not _HALT_SUFFIX_RE.search(title_with_lines):
             title_with_lines += f" ({halt_cnt} Halt{'e' if halt_cnt != 1 else ''})"
 
-        title_final = re.sub(r"[<>«»‹›]+", "", title_with_lines).strip()
+        title_final = drop_angle_marks(title_with_lines).strip()
 
         # Beschreibung aufbauen (ohne „Linien: …“ in extras)
         desc = b["desc_base"]

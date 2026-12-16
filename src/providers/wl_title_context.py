@@ -15,6 +15,7 @@ from ..utils.stations import canonical_name, display_name
 from ..utils.text import DROP_ACCESS, DROP_LIFT, facility_drop_label, is_station_access_only
 
 from .wl_lines import LINE_CODE_RE
+from .wl_title_tidy import drop_angle_marks
 from .wl_text import (
     FACILITY_ONLY,
     _is_facility_only,
@@ -114,7 +115,7 @@ def _title_or_heading(title_raw: str, desc: str) -> str:
     match = _HEADING_RE.search(desc)
     # Unescape before the tag strip, so entity-encoded tags go too.
     text = re.sub(r"<[^>]+>", " ", html.unescape(match.group(1))) if match else ""
-    heading = re.sub(r"[<>«»‹›]+", "", " ".join(text.split())).strip(" -–—:/")
+    heading = drop_angle_marks(" ".join(text.split())).strip(" -–—:/")
     return heading or title or "Meldung"
 
 

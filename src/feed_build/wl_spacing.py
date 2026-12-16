@@ -33,7 +33,9 @@ the full stop behind a line number before WL's next part (``80A.Voraussichtliche
 one full stop for two (``Richtungen.. Grund``), a space in ``ca.11:00`` and
 ``Uhr`` for ``uhr`` after a time. Words WL glued without any mark
 ("Richtungenzwischen", 1: Umleitung, 25.11.2026) cannot be told apart from
-real words and stay as they are. A text in HTML (a WL
+real words here; the fetch puts their space back from WL's HTML version of
+the text, which has a line break there (``src/providers/wl_html_breaks.py``,
+since 16.12.2026). A text in HTML (a WL
 notice) gets only the last two, because a link can hold a full stop before
 a capital letter.
 """
