@@ -6,7 +6,7 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261217-0003-F01, I20261217-0004-F01, I20261217-0004"
+    "trafficInfoNameList": "I20261217-0004-F01"
    },
    {
     "id": 3,
@@ -24,103 +24,6 @@
    }
   ],
   "trafficInfos": [
-   {
-    "alertCause": "defective vehicle",
-    "alertCauseId": 53,
-    "attributes": {
-     "relatedLineTypes": {
-      "U4": "ptMetro"
-     }
-    },
-    "description": "Linie U4: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie U4: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie U4: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie U4: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "U4: Schadhaftes Fahrzeug"
-      }
-     }
-    ],
-    "name": "I20261217-0003-F01",
-    "owner": "WL",
-    "parentName": "I20261217-0003",
-    "priority": "1",
-    "reasonId": 20,
-    "reasonName": "Schadhaftes Fahrzeug",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "U4"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 304,
-      "lineName": "U4",
-      "vehicleType": "ptMetro"
-     }
-    ],
-    "relatedStops": [
-     4435
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-17T05:56:00.000+0100",
-     "lastUpdate": "2026-12-17T05:56:00.000+0100",
-     "resume": "2026-12-17T05:56:00.000+0100",
-     "start": "2026-12-17T05:54:00.000+0100"
-    },
-    "title": "U4: Schadhaftes Fahrzeug"
-   },
-   {
-    "alertCause": "emergency medical services",
-    "alertCauseId": 14,
-    "attributes": {
-     "relatedLineTypes": {
-      "60": "ptTram"
-     }
-    },
-    "description": "Linie 60: Fahrtbehinderung in Richtung Westbahnhof S U. Voraussichtliche Dauer: 06:35 Uhr. Grund: Rettungseinsatz im Haltestellenbereich Riedelgasse.",
-    "descriptionHTML": "<p><strong>Linie 60:</strong><br>Fahrtbehinderung in Richtung Westbahnhof S U.<br></p><p>Voraussichtliche Dauer: 06:35 Uhr.</p><p>Grund: Rettungseinsatz im Haltestellenbereich Riedelgasse.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p><strong>Linie 60:</strong><br>Fahrtbehinderung in Richtung Westbahnhof S U.<br></p><p>Voraussichtliche Dauer: 06:35 Uhr.</p><p>Grund: Rettungseinsatz im Haltestellenbereich Riedelgasse.</p>",
-       "descriptionPlain": "Linie 60: Fahrtbehinderung in Richtung Westbahnhof S U. Voraussichtliche Dauer: 06:35 Uhr. Grund: Rettungseinsatz im Haltestellenbereich Riedelgasse.",
-       "title": "60: Rettungseinsatz"
-      }
-     }
-    ],
-    "name": "I20261217-0004",
-    "owner": "WL",
-    "parentName": "I20261217-0004",
-    "priority": "1",
-    "reasonId": 9,
-    "reasonName": "Rettungseinsatz",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "60"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 160,
-      "lineName": "60",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "relatedStops": [
-     1617
-    ],
-    "status": "resolved",
-    "time": {
-     "created": "2026-12-17T06:17:00.000+0100",
-     "end": "2026-12-17T06:29:00.000+0100",
-     "lastUpdate": "2026-12-17T06:29:00.000+0100",
-     "resume": "2026-12-17T06:29:00.000+0100",
-     "start": "2026-12-17T06:16:00.000+0100"
-    },
-    "title": "60: Rettungseinsatz"
-   },
    {
     "alertCause": "emergency medical services",
     "alertCauseId": 14,
