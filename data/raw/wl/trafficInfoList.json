@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261217-0014, I20261217-0009, I20261217-0017, I20261217-0018"
+    "trafficInfoNameList": "I20261217-0019, I20261217-0014, I20261217-0009, I20261217-0017, I20261217-0018, I20261217-0020"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R293-474, R3886-480, R1694-463, R1794-463, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R293-474, R3886-480, R1694-463, R1794-463, R578-110, R579-110, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -212,6 +212,101 @@
     "title": "U3: Betriebsstörung"
    },
    {
+    "alertCause": "police activity",
+    "alertCauseId": 3,
+    "attributes": {
+     "relatedLineTypes": {
+      "10": "ptTram",
+      "52": "ptTram"
+     }
+    },
+    "description": "Linie 10: Kein Betrieb zwischen Hütteldorfer Straße U und Penzinger Straße. Linie 52: Betrieb nur zwischen Westbahnhof S U und Penzinger Straße. Weiterfahrt über Hietzing U bis Unter St. Veit, Hummelgasse. Ersatz: Linien U3, 49, 10A. Voraussichtliche Dauer: 13:00 Uhr. Grund: Polizeieinsatz.",
+    "descriptionHTML": "<p><strong>Linie 10:</strong><br>Kein Betrieb zwischen Hütteldorfer Straße U und Penzinger Straße.<br>Linie 52:<br>Betrieb nur zwischen Westbahnhof S U und Penzinger Straße.<br>Weiterfahrt über Hietzing U bis Unter St. Veit, Hummelgasse.</p><p>Ersatz: Linien U3, 49, 10A.</p><p>Voraussichtliche Dauer: 13:00 Uhr.</p><p>Grund: Polizeieinsatz.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p><strong>Linie 10:</strong><br>Kein Betrieb zwischen Hütteldorfer Straße U und Penzinger Straße.<br>Linie 52:<br>Betrieb nur zwischen Westbahnhof S U und Penzinger Straße.<br>Weiterfahrt über Hietzing U bis Unter St. Veit, Hummelgasse.</p><p>Ersatz: Linien U3, 49, 10A.</p><p>Voraussichtliche Dauer: 13:00 Uhr.</p><p>Grund: Polizeieinsatz.</p>",
+       "descriptionPlain": "Linie 10: Kein Betrieb zwischen Hütteldorfer Straße U und Penzinger Straße. Linie 52: Betrieb nur zwischen Westbahnhof S U und Penzinger Straße. Weiterfahrt über Hietzing U bis Unter St. Veit, Hummelgasse. Ersatz: Linien U3, 49, 10A. Voraussichtliche Dauer: 13:00 Uhr. Grund: Polizeieinsatz.",
+       "title": "10, 52: Polizeieinsatz"
+      }
+     }
+    ],
+    "name": "I20261217-0019",
+    "owner": "WL",
+    "parentName": "I20261217-0019",
+    "priority": "1",
+    "reasonId": 47,
+    "reasonName": "Polizeieinsatz",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "10",
+     "52"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 110,
+      "lineName": "10",
+      "vehicleType": "ptTram"
+     },
+     {
+      "lineId": 152,
+      "lineName": "52",
+      "vehicleType": "ptTram"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-17T12:27:00.000+0100",
+     "lastUpdate": "2026-12-17T12:27:00.000+0100",
+     "start": "2026-12-17T12:21:00.000+0100"
+    },
+    "title": "10, 52: Polizeieinsatz"
+   },
+   {
+    "alertCause": "police activity",
+    "alertCauseId": 3,
+    "attributes": {
+     "relatedLineTypes": {
+      "40A": "ptBusCity"
+     }
+    },
+    "description": "Linie 40A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Polizeieinsatz.",
+    "descriptionHTML": "<p>Linie 40A:<br>Unregelmäßige Intervalle in beiden Richtungen.</p><p>Grund: Polizeieinsatz.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 40A:<br>Unregelmäßige Intervalle in beiden Richtungen.</p><p>Grund: Polizeieinsatz.</p>",
+       "descriptionPlain": "Linie 40A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Polizeieinsatz.",
+       "title": "40A: Polizeieinsatz"
+      }
+     }
+    ],
+    "name": "I20261217-0020",
+    "owner": "WL",
+    "parentName": "I20261217-0020",
+    "priority": "1",
+    "reasonId": 47,
+    "reasonName": "Polizeieinsatz",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "40A"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 440,
+      "lineName": "40A",
+      "vehicleType": "ptBusCity"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-17T12:28:00.000+0100",
+     "lastUpdate": "2026-12-17T12:28:00.000+0100",
+     "start": "2026-12-17T12:28:00.000+0100"
+    },
+    "title": "40A: Polizeieinsatz"
+   },
+   {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
     "description": "Busse halten bei\nN8, Längenfeldgasse 20",
@@ -302,6 +397,52 @@
      "start": "2026-12-17T00:00:11.000+0100"
     },
     "title": "Bauarbeiten\nBetrieb ab Vivariumstraße 2"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Polizeieinsatz\nBetrieb ab Hütteldorfer Straße >",
+    "name": "R578-110",
+    "owner": "WL",
+    "parentName": "R578-110",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "10"
+    ],
+    "relatedStops": [
+     578
+    ],
+    "time": {
+     "end": "2026-12-17T13:28:00.000+0100",
+     "start": "2026-12-17T12:29:40.000+0100"
+    },
+    "title": "Polizeieinsatz\nBetrieb ab Hütteldorfer Straße >"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Polizeieinsatz\nBetrieb ab Hütteldorfer Straße >",
+    "name": "R579-110",
+    "owner": "WL",
+    "parentName": "R579-110",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "10"
+    ],
+    "relatedStops": [
+     579
+    ],
+    "time": {
+     "end": "2026-12-17T13:28:00.000+0100",
+     "start": "2026-12-17T12:29:40.000+0100"
+    },
+    "title": "Polizeieinsatz\nBetrieb ab Hütteldorfer Straße >"
    },
    {
     "alertCause": "undefined alert cause",
