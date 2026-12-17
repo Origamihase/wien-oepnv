@@ -466,34 +466,18 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
-    "title": "48A: Verkehrsüberlastung",
-    "description": "Linie 48A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsüberlastung.",
+    "title": "57A: Schadhafter PKW",
+    "description": "Linie 57A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhafter PKW.",
     "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "68437700f8aeaee18ffffa29c3114cdeb4dd158a27bedb1178d146036ce0af2b",
-    "pubDate": "2026-12-17T16:29:00+01:00",
-    "starts_at": "2026-12-17T16:29:00+01:00",
+    "guid": "e5121e7b2c38fcec8dc44e598c421e836e30df52da5bde23dee52e0a485edd84",
+    "pubDate": "2026-12-17T16:57:00+01:00",
+    "starts_at": "2026-12-17T16:57:00+01:00",
     "ends_at": null,
-    "_identity": "wl|störung|L=48A|D=2026-12-17|TK=48a verkehrsüberlastung",
+    "_identity": "wl|störung|L=57A|D=2026-12-17|TK=57a schadhafter pkw",
     "_wl_ids": [
-      "I20261217-0030"
+      "I20261217-0035"
     ],
-    "_incident_start": "2026-12-17T16:29:00+01:00"
-  },
-  {
-    "source": "Wiener Linien",
-    "category": "Störung",
-    "title": "52: Schadhafter PKW",
-    "description": "Linie 52: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "13ddbae4c3fbe725cdbc57feffb503dbb6277d56b6ff7cf08563093d0aa7e3ae",
-    "pubDate": "2026-12-17T15:55:00+01:00",
-    "starts_at": "2026-12-17T15:55:00+01:00",
-    "ends_at": null,
-    "_identity": "wl|störung|L=52|D=2026-12-17|TK=52 schadhafter pkw",
-    "_wl_ids": [
-      "I20261217-0029"
-    ],
-    "_incident_start": "2026-12-17T15:55:00+01:00"
+    "_incident_start": "2026-12-17T16:57:00+01:00"
   },
   {
     "source": "Wiener Linien",
@@ -538,6 +522,38 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
+    "title": "67A: Polizeieinsatz",
+    "description": "Linie 67A: Unregelmäßige in beiden Richtungen. Grund: Polizeieinsatz.",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "e48064b0282fe8f0c127b80a482c6a808c92699f4158012c8f73012d382126aa",
+    "pubDate": "2026-12-17T16:32:00+01:00",
+    "starts_at": "2026-12-17T16:32:00+01:00",
+    "ends_at": null,
+    "_identity": "wl|störung|L=67A|D=2026-12-17|TK=polizeieinsatz",
+    "_wl_ids": [
+      "I20261217-0032"
+    ],
+    "_incident_start": "2026-12-17T16:32:00+01:00"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
+    "title": "68A: Verkehrsunfall",
+    "description": "Linie 68A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsunfall.",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "207211b9893c51bf1d4fff9bf7d56e779d23802f2b602e6608392b5426e70f11",
+    "pubDate": "2026-12-17T16:45:00+01:00",
+    "starts_at": "2026-12-17T16:45:00+01:00",
+    "ends_at": null,
+    "_identity": "wl|störung|L=68A|D=2026-12-17|TK=68a verkehrsunfall",
+    "_wl_ids": [
+      "I20261217-0034"
+    ],
+    "_incident_start": "2026-12-17T16:45:00+01:00"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
     "title": "74A: Einstieg Leberstraße vor S-Bahn-Gebäude",
     "description": "Bauarbeiten\nEinstieg Leberstraße vor S-Bahn-Gebäude",
     "link": "https://www.wienerlinien.at/betriebsinfo",
@@ -562,22 +578,6 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
-    "title": "9A: Falschparker",
-    "description": "Linie 9A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Falschparker.",
-    "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "20852ffbd37b67a912d01cdf6a60c7ca1adaa1fdce59570f1a3f057dd9c938a2",
-    "pubDate": "2026-12-17T14:53:00+01:00",
-    "starts_at": "2026-12-17T14:53:00+01:00",
-    "ends_at": null,
-    "_identity": "wl|störung|L=9A|D=2026-12-17|TK=falschparker",
-    "_wl_ids": [
-      "I20261217-0026"
-    ],
-    "_incident_start": "2026-12-17T14:53:00+01:00"
-  },
-  {
-    "source": "Wiener Linien",
-    "category": "Störung",
     "title": "U1: Betriebsstörung",
     "description": "Linie U1: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
     "link": "https://www.wienerlinien.at/betriebsinfo",
@@ -590,6 +590,38 @@
       "I20261217-0024"
     ],
     "_incident_start": "2026-12-17T14:44:00+01:00"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
+    "title": "U2: Schadhaftes Fahrzeug",
+    "description": "Linie U2: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "0505b555ec2855a7d37b804362163224564a7f4070933c4fa66bf65a2a17d104",
+    "pubDate": "2026-12-17T16:28:00+01:00",
+    "starts_at": "2026-12-17T16:28:00+01:00",
+    "ends_at": null,
+    "_identity": "wl|störung|L=U2|D=2026-12-17|TK=u2 schadhaftes fahrzeug",
+    "_wl_ids": [
+      "I20261217-0031"
+    ],
+    "_incident_start": "2026-12-17T16:28:00+01:00"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
+    "title": "U3: Schadhaftes Fahrzeug",
+    "description": "Linie U3: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "8e76790224576dfdae9b3e9aecc059199c8985a83a797cc102d6a192509bdbc3",
+    "pubDate": "2026-12-17T16:39:00+01:00",
+    "starts_at": "2026-12-17T16:39:00+01:00",
+    "ends_at": null,
+    "_identity": "wl|störung|L=U3|D=2026-12-17|TK=u3 schadhaftes fahrzeug",
+    "_wl_ids": [
+      "I20261217-0033"
+    ],
+    "_incident_start": "2026-12-17T16:39:00+01:00"
   },
   {
     "source": "Wiener Linien",
