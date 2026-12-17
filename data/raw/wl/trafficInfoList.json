@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261217-0031-F01, I20261217-0009-F01, I20261217-0009-F02, I20261217-0040-F01, I20261217-0040-F02, I20261217-0042, I20261217-0044, I20261217-0045, I20261217-0029-F02, I20261217-0035, I20261217-0036, I20261217-0039-F01, I20261217-0041-F01, I20261217-0043-F01, I20261217-0046"
+    "trafficInfoNameList": "I20261217-0047, I20261217-0040-F01, I20261217-0040-F02, I20261217-0046-F01, I20261217-0046-F02, I20261217-0046-F03, I20261217-0044, I20261217-0039-F01, I20261217-0041-F01, I20261217-0043-F01"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R293-474, R3886-480, R1394-146, R1392-146, R1393-146, R1379-146, R1380-146, R1381-146, R1382-146, R1376-146, R1375-146, R1377-146, R1378-146, R1479-149, R1477-149, R1480-149, R1487-149, R1478-149, R1375-149, R1486-149, R1441-149, R1442-149, R1443-149, R1444-149, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R293-474, R3886-480, R1382-146, R1376-146, R1377-146, R1378-146, R1379-146, R1375-146, R1380-146, R1381-146, R1487-149, R1477-149, R1478-149, R1479-149, R1480-149, R1443-149, R1444-149, R1486-149, R1442-149, R1441-149, R1375-149, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -24,282 +24,6 @@
    }
   ],
   "trafficInfos": [
-   {
-    "alertCause": "construction work",
-    "alertCauseId": 45,
-    "attributes": {
-     "relatedLineTypes": {
-      "63A": "ptBusCity"
-     }
-    },
-    "description": "Linie 63A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 63A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 63A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 63A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "63A: Bauarbeiten"
-      }
-     }
-    ],
-    "location": "Grieshofgasse",
-    "name": "I20261217-0009-F01",
-    "owner": "WL",
-    "parentName": "I20261217-0009",
-    "priority": "1",
-    "reasonId": 21,
-    "reasonName": "Bauarbeiten",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "63A"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 463,
-      "lineName": "63A",
-      "vehicleType": "ptBusCity"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-17T17:40:00.000+0100",
-     "lastUpdate": "2026-12-17T17:40:00.000+0100",
-     "resume": "2026-12-17T17:40:00.000+0100",
-     "start": "2026-12-17T08:01:00.000+0100"
-    },
-    "title": "63A: Bauarbeiten"
-   },
-   {
-    "alertCause": "construction work",
-    "alertCauseId": 45,
-    "attributes": {
-     "relatedLineTypes": {
-      "10A": "ptBusCity"
-     }
-    },
-    "description": "Linie 10A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 10A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 10A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 10A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "10A: Bauarbeiten"
-      }
-     }
-    ],
-    "location": "Grieshofgasse",
-    "name": "I20261217-0009-F02",
-    "owner": "WL",
-    "parentName": "I20261217-0009",
-    "priority": "1",
-    "reasonId": 21,
-    "reasonName": "Bauarbeiten",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "10A"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 410,
-      "lineName": "10A",
-      "vehicleType": "ptBusCity"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-17T17:40:00.000+0100",
-     "lastUpdate": "2026-12-17T17:40:00.000+0100",
-     "resume": "2026-12-17T17:40:00.000+0100",
-     "start": "2026-12-17T08:01:00.000+0100"
-    },
-    "title": "10A: Bauarbeiten"
-   },
-   {
-    "alertCause": "defective vehicle",
-    "alertCauseId": 53,
-    "attributes": {
-     "relatedLineTypes": {
-      "60": "ptTram"
-     }
-    },
-    "description": "Linie 60: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 60: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 60: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 60: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "60: Schadhafter PKW"
-      }
-     }
-    ],
-    "location": "Mariahilfer Straße 165",
-    "name": "I20261217-0029-F02",
-    "owner": "WL",
-    "parentName": "I20261217-0029",
-    "priority": "1",
-    "reasonId": 18,
-    "reasonName": "Schadhafter PKW",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "60"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 160,
-      "lineName": "60",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-17T15:57:00.000+0100",
-     "lastUpdate": "2026-12-17T15:57:00.000+0100",
-     "resume": "2026-12-17T15:57:00.000+0100",
-     "start": "2026-12-17T15:55:00.000+0100"
-    },
-    "title": "60: Schadhafter PKW"
-   },
-   {
-    "alertCause": "defective vehicle",
-    "alertCauseId": 53,
-    "attributes": {
-     "relatedLineTypes": {
-      "U2": "ptMetro"
-     }
-    },
-    "description": "Linie U2: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie U2: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie U2: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie U2: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "U2: Schadhaftes Fahrzeug"
-      }
-     }
-    ],
-    "name": "I20261217-0031-F01",
-    "owner": "WL",
-    "parentName": "I20261217-0031",
-    "priority": "1",
-    "reasonId": 20,
-    "reasonName": "Schadhaftes Fahrzeug",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "U2"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 302,
-      "lineName": "U2",
-      "vehicleType": "ptMetro"
-     }
-    ],
-    "relatedStops": [
-     4205
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-17T16:35:00.000+0100",
-     "lastUpdate": "2026-12-17T16:35:00.000+0100",
-     "resume": "2026-12-17T16:35:00.000+0100",
-     "start": "2026-12-17T16:28:00.000+0100"
-    },
-    "title": "U2: Schadhaftes Fahrzeug"
-   },
-   {
-    "alertCause": "defective vehicle",
-    "alertCauseId": 53,
-    "attributes": {
-     "relatedLineTypes": {
-      "57A": "ptBusCity"
-     }
-    },
-    "description": "Linie 57A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhafter PKW.",
-    "descriptionHTML": "<p>Linie 57A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Schadhafter PKW.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 57A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Schadhafter PKW.</p>",
-       "descriptionPlain": "Linie 57A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhafter PKW.",
-       "title": "57A: Schadhafter PKW"
-      }
-     }
-    ],
-    "name": "I20261217-0035",
-    "owner": "WL",
-    "parentName": "I20261217-0035",
-    "priority": "1",
-    "reasonId": 18,
-    "reasonName": "Schadhafter PKW",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "57A"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 457,
-      "lineName": "57A",
-      "vehicleType": "ptBusCity"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-17T16:58:00.000+0100",
-     "lastUpdate": "2026-12-17T16:58:00.000+0100",
-     "resume": "2026-12-17T16:57:00.000+0100",
-     "start": "2026-12-17T16:57:00.000+0100"
-    },
-    "title": "57A: Schadhafter PKW"
-   },
-   {
-    "alertCause": "heavy traffic",
-    "alertCauseId": 60,
-    "attributes": {
-     "relatedLineTypes": {
-      "7A": "ptBusCity"
-     }
-    },
-    "description": "Linie 7A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsüberlastung.",
-    "descriptionHTML": "<p>Linie 7A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Verkehrsüberlastung.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 7A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Verkehrsüberlastung.</p>",
-       "descriptionPlain": "Linie 7A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsüberlastung.",
-       "title": "7A: Verkehrsüberlastung"
-      }
-     }
-    ],
-    "name": "I20261217-0036",
-    "owner": "WL",
-    "parentName": "I20261217-0036",
-    "priority": "1",
-    "reasonId": 46,
-    "reasonName": "Verkehrsüberlastung",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "7A"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 407,
-      "lineName": "7A",
-      "vehicleType": "ptBusCity"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-17T17:00:00.000+0100",
-     "lastUpdate": "2026-12-17T17:00:00.000+0100",
-     "resume": "2026-12-17T17:00:00.000+0100",
-     "start": "2026-12-17T17:00:00.000+0100"
-    },
-    "title": "7A: Verkehrsüberlastung"
-   },
    {
     "alertCause": "defective vehicle",
     "alertCauseId": 53,
@@ -490,52 +214,6 @@
     "alertCauseId": 14,
     "attributes": {
      "relatedLineTypes": {
-      "U3": "ptMetro"
-     }
-    },
-    "description": "Linie U3: Fahrtbehinderung in Richtung Simmering. Grund: Rettungseinsatz.",
-    "descriptionHTML": "<p><strong>Linie U3:</strong><br>Fahrtbehinderung in Richtung Simmering.<br> <br><br>Grund: Rettungseinsatz.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p><strong>Linie U3:</strong><br>Fahrtbehinderung in Richtung Simmering.<br> <br><br>Grund: Rettungseinsatz.</p>",
-       "descriptionPlain": "Linie U3: Fahrtbehinderung in Richtung Simmering. Grund: Rettungseinsatz.",
-       "title": "U3: Rettungseinsatz"
-      }
-     }
-    ],
-    "location": "Stephansplatz",
-    "name": "I20261217-0042",
-    "owner": "WL",
-    "parentName": "I20261217-0042",
-    "priority": "1",
-    "reasonId": 9,
-    "reasonName": "Rettungseinsatz",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "U3"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 303,
-      "lineName": "U3",
-      "vehicleType": "ptMetro"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-17T18:01:00.000+0100",
-     "lastUpdate": "2026-12-17T18:01:00.000+0100",
-     "resume": "2026-12-17T18:00:00.000+0100",
-     "start": "2026-12-17T18:00:00.000+0100"
-    },
-    "title": "U3: Rettungseinsatz"
-   },
-   {
-    "alertCause": "emergency medical services",
-    "alertCauseId": 14,
-    "attributes": {
-     "relatedLineTypes": {
       "46": "ptTram"
      }
     },
@@ -587,13 +265,13 @@
       "49": "ptTram"
      }
     },
-    "description": "Linie 49: Betrieb nur zwischen Hütteldorf, Bujattigasse und Urban-Loritz-Platz. Ersatz: Linien U3, U6, 48A. Voraussichtliche Dauer: Nicht absehbar. Grund: Gleisschaden im Bereich Siebensterngasse.",
-    "descriptionHTML": "<p>Linie 49:<br>Betrieb nur zwischen Hütteldorf, Bujattigasse und Urban-Loritz-Platz.</p><p>Ersatz: Linien U3, U6, 48A.</p><p>Voraussichtliche Dauer: Nicht absehbar.</p><p>Grund: Gleisschaden im Bereich Siebensterngasse.</p>",
+    "description": "Linie 49: Betrieb nur zwischen Hütteldorf, Bujattigasse und Urban-Loritz-Platz. Ersatz: Linien U3, U6, 46, 48A. Voraussichtliche Dauer: Nicht absehbar. Grund: Gleisschaden im Bereich Siebensterngasse.",
+    "descriptionHTML": "<p>Linie 49:<br>Betrieb nur zwischen Hütteldorf, Bujattigasse und Urban-Loritz-Platz.</p><p>Ersatz: Linien U3, U6, 46, 48A.</p><p>Voraussichtliche Dauer: Nicht absehbar.</p><p>Grund: Gleisschaden im Bereich Siebensterngasse.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p>Linie 49:<br>Betrieb nur zwischen Hütteldorf, Bujattigasse und Urban-Loritz-Platz.</p><p>Ersatz: Linien U3, U6, 48A.</p><p>Voraussichtliche Dauer: Nicht absehbar.</p><p>Grund: Gleisschaden im Bereich Siebensterngasse.</p>",
-       "descriptionPlain": "Linie 49: Betrieb nur zwischen Hütteldorf, Bujattigasse und Urban-Loritz-Platz. Ersatz: Linien U3, U6, 48A. Voraussichtliche Dauer: Nicht absehbar. Grund: Gleisschaden im Bereich Siebensterngasse.",
+       "descriptionHtml": "<p>Linie 49:<br>Betrieb nur zwischen Hütteldorf, Bujattigasse und Urban-Loritz-Platz.</p><p>Ersatz: Linien U3, U6, 46, 48A.</p><p>Voraussichtliche Dauer: Nicht absehbar.</p><p>Grund: Gleisschaden im Bereich Siebensterngasse.</p>",
+       "descriptionPlain": "Linie 49: Betrieb nur zwischen Hütteldorf, Bujattigasse und Urban-Loritz-Platz. Ersatz: Linien U3, U6, 46, 48A. Voraussichtliche Dauer: Nicht absehbar. Grund: Gleisschaden im Bereich Siebensterngasse.",
        "title": "49: Gleisschaden"
       }
      }
@@ -619,79 +297,31 @@
     "status": "active",
     "time": {
      "created": "2026-12-17T18:43:00.000+0100",
-     "lastUpdate": "2026-12-17T18:43:00.000+0100",
+     "lastUpdate": "2026-12-17T19:18:00.000+0100",
      "start": "2026-12-17T18:40:00.000+0100"
     },
     "title": "49: Gleisschaden"
-   },
-   {
-    "alertCause": "accident",
-    "alertCauseId": 77,
-    "attributes": {
-     "relatedLineTypes": {
-      "60A": "ptBusCity"
-     }
-    },
-    "description": "Linie 60A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsunfall.",
-    "descriptionHTML": "<p>Linie 60A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Verkehrsunfall.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 60A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Verkehrsunfall.</p>",
-       "descriptionPlain": "Linie 60A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsunfall.",
-       "title": "60A: Verkehrsunfall"
-      }
-     }
-    ],
-    "name": "I20261217-0045",
-    "owner": "WL",
-    "parentName": "I20261217-0045",
-    "priority": "1",
-    "reasonId": 12,
-    "reasonName": "Verkehrsunfall",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "60A"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 460,
-      "lineName": "60A",
-      "vehicleType": "ptBusCity"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-17T18:51:00.000+0100",
-     "end": "2026-12-17T19:24:00.000+0100",
-     "lastUpdate": "2026-12-17T18:52:00.000+0100",
-     "resume": "2026-12-17T18:51:00.000+0100",
-     "start": "2026-12-17T18:51:00.000+0100"
-    },
-    "title": "60A: Verkehrsunfall"
    },
    {
     "alertCause": "emergency medical services",
     "alertCauseId": 14,
     "attributes": {
      "relatedLineTypes": {
-      "30A": "ptBusCity",
-      "36A": "ptBusCity",
-      "36B": "ptBusCity"
+      "30A": "ptBusCity"
      }
     },
-    "description": "Linie 36B: Fahrtbehinderung in Richtung Jedlesee, Bellgasse. Linie 30A: Fahrtbehinderung in Richtung Stammersdorf, Freiheitsplatz. Linie 36A: Fahrtbehinderung in Richtung Jedlesee, Bellgasse. Voraussichtliche Dauer: 19:10 Uhr. Grund: Rettungseinsatz.",
-    "descriptionHTML": "<p>Linie 36B:<br>Fahrtbehinderung in Richtung Jedlesee, Bellgasse.<br>Linie 30A:<br>Fahrtbehinderung in Richtung Stammersdorf, Freiheitsplatz.<br>Linie 36A:<br>Fahrtbehinderung in Richtung Jedlesee, Bellgasse.</p><p>Voraussichtliche Dauer: 19:10 Uhr.</p><p>Grund: Rettungseinsatz.</p>",
+    "description": "Linie 30A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 30A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p>Linie 36B:<br>Fahrtbehinderung in Richtung Jedlesee, Bellgasse.<br>Linie 30A:<br>Fahrtbehinderung in Richtung Stammersdorf, Freiheitsplatz.<br>Linie 36A:<br>Fahrtbehinderung in Richtung Jedlesee, Bellgasse.</p><p>Voraussichtliche Dauer: 19:10 Uhr.</p><p>Grund: Rettungseinsatz.</p>",
-       "descriptionPlain": "Linie 36B: Fahrtbehinderung in Richtung Jedlesee, Bellgasse. Linie 30A: Fahrtbehinderung in Richtung Stammersdorf, Freiheitsplatz. Linie 36A: Fahrtbehinderung in Richtung Jedlesee, Bellgasse. Voraussichtliche Dauer: 19:10 Uhr. Grund: Rettungseinsatz.",
-       "title": "30A, 36A, 36B: Rettungseinsatz"
+       "descriptionHtml": "<p>Linie 30A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 30A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "30A: Rettungseinsatz"
       }
      }
     ],
-    "name": "I20261217-0046",
+    "name": "I20261217-0046-F01",
     "owner": "WL",
     "parentName": "I20261217-0046",
     "priority": "1",
@@ -699,21 +329,54 @@
     "reasonName": "Rettungseinsatz",
     "refTrafficInfoCategoryId": 2,
     "relatedLines": [
-     "36B",
-     "30A",
-     "36A"
+     "30A"
     ],
     "relatedLinesDetails": [
-     {
-      "lineId": 236,
-      "lineName": "36B",
-      "vehicleType": "ptBusCity"
-     },
      {
       "lineId": 430,
       "lineName": "30A",
       "vehicleType": "ptBusCity"
-     },
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-17T19:05:00.000+0100",
+     "lastUpdate": "2026-12-17T19:05:00.000+0100",
+     "resume": "2026-12-17T19:05:00.000+0100",
+     "start": "2026-12-17T18:53:00.000+0100"
+    },
+    "title": "30A: Rettungseinsatz"
+   },
+   {
+    "alertCause": "emergency medical services",
+    "alertCauseId": 14,
+    "attributes": {
+     "relatedLineTypes": {
+      "36A": "ptBusCity"
+     }
+    },
+    "description": "Linie 36A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 36A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 36A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 36A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "36A: Rettungseinsatz"
+      }
+     }
+    ],
+    "name": "I20261217-0046-F02",
+    "owner": "WL",
+    "parentName": "I20261217-0046",
+    "priority": "1",
+    "reasonId": 9,
+    "reasonName": "Rettungseinsatz",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "36A"
+    ],
+    "relatedLinesDetails": [
      {
       "lineId": 436,
       "lineName": "36A",
@@ -722,11 +385,102 @@
     ],
     "status": "active",
     "time": {
-     "created": "2026-12-17T18:54:00.000+0100",
-     "lastUpdate": "2026-12-17T18:54:00.000+0100",
+     "created": "2026-12-17T19:05:00.000+0100",
+     "lastUpdate": "2026-12-17T19:05:00.000+0100",
+     "resume": "2026-12-17T19:05:00.000+0100",
      "start": "2026-12-17T18:53:00.000+0100"
     },
-    "title": "30A, 36A, 36B: Rettungseinsatz"
+    "title": "36A: Rettungseinsatz"
+   },
+   {
+    "alertCause": "emergency medical services",
+    "alertCauseId": 14,
+    "attributes": {
+     "relatedLineTypes": {
+      "36B": "ptBusCity"
+     }
+    },
+    "description": "Linie 36B: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 36B: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 36B: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 36B: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "36B: Rettungseinsatz"
+      }
+     }
+    ],
+    "name": "I20261217-0046-F03",
+    "owner": "WL",
+    "parentName": "I20261217-0046",
+    "priority": "1",
+    "reasonId": 9,
+    "reasonName": "Rettungseinsatz",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "36B"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 236,
+      "lineName": "36B",
+      "vehicleType": "ptBusCity"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-17T19:05:00.000+0100",
+     "lastUpdate": "2026-12-17T19:05:00.000+0100",
+     "resume": "2026-12-17T19:05:00.000+0100",
+     "start": "2026-12-17T18:53:00.000+0100"
+    },
+    "title": "36B: Rettungseinsatz"
+   },
+   {
+    "alertCause": "police activity",
+    "alertCauseId": 3,
+    "attributes": {
+     "relatedLineTypes": {
+      "4A": "ptBusCity"
+     }
+    },
+    "description": "Linie 4A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Polizeieinsatz.",
+    "descriptionHTML": "<p>Linie 4A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Polizeieinsatz.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 4A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Polizeieinsatz.</p>",
+       "descriptionPlain": "Linie 4A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Polizeieinsatz.",
+       "title": "4A: Polizeieinsatz"
+      }
+     }
+    ],
+    "name": "I20261217-0047",
+    "owner": "WL",
+    "parentName": "I20261217-0047",
+    "priority": "1",
+    "reasonId": 47,
+    "reasonName": "Polizeieinsatz",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "4A"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 404,
+      "lineName": "4A",
+      "vehicleType": "ptBusCity"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-17T19:13:00.000+0100",
+     "lastUpdate": "2026-12-17T19:13:00.000+0100",
+     "resume": "2026-12-17T19:12:00.000+0100",
+     "start": "2026-12-17T19:12:00.000+0100"
+    },
+    "title": "4A: Polizeieinsatz"
    },
    {
     "alertCause": "undefined alert cause",
@@ -932,75 +686,6 @@
     "time": {
      "end": "2026-12-17T19:38:00.000+0100",
      "start": "2026-12-17T18:39:17.000+0100"
-    },
-    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
-    "name": "R1392-146",
-    "owner": "WL",
-    "parentName": "R1392-146",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "46"
-    ],
-    "relatedStops": [
-     1392
-    ],
-    "time": {
-     "end": "2026-12-17T19:25:00.000+0100",
-     "start": "2026-12-17T18:25:45.000+0100"
-    },
-    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
-    "name": "R1393-146",
-    "owner": "WL",
-    "parentName": "R1393-146",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "46"
-    ],
-    "relatedStops": [
-     1393
-    ],
-    "time": {
-     "end": "2026-12-17T19:25:00.000+0100",
-     "start": "2026-12-17T18:25:45.000+0100"
-    },
-    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
-    "name": "R1394-146",
-    "owner": "WL",
-    "parentName": "R1394-146",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "46"
-    ],
-    "relatedStops": [
-     1394
-    ],
-    "time": {
-     "end": "2026-12-17T19:25:00.000+0100",
-     "start": "2026-12-17T18:25:45.000+0100"
     },
     "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
    },
