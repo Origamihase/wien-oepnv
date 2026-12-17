@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261217-0050, I20261217-0052, I20261217-0048-F01, I20261217-0047, I20261217-0039-F01"
+    "trafficInfoNameList": "I20261217-0053, I20261217-0052-F01, I20261217-0052, I20261217-0050"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R293-474, R3886-480, R1480-149, R1479-149, R1477-149, R1487-149, R1478-149, R1441-149, R1442-149, R1443-149, R1444-149, R1486-149, R1375-149, R343-170, R1926-170, R1925-170, R299-170, R1933-170, R1930-170, R1932-170, R1931-170, R881-227, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R293-474, R3886-480, R1480-149, R1478-149, R1477-149, R1487-149, R1479-149, R1375-149, R1441-149, R1442-149, R1443-149, R1444-149, R1486-149, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -24,143 +24,6 @@
    }
   ],
   "trafficInfos": [
-   {
-    "alertCause": "defective vehicle",
-    "alertCauseId": 53,
-    "attributes": {
-     "relatedLineTypes": {
-      "U1": "ptMetro"
-     }
-    },
-    "description": "Linie U1: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie U1: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie U1: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie U1: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "U1: Schadhaftes Fahrzeug"
-      }
-     }
-    ],
-    "name": "I20261217-0039-F01",
-    "owner": "WL",
-    "parentName": "I20261217-0039",
-    "priority": "1",
-    "reasonId": 20,
-    "reasonName": "Schadhaftes Fahrzeug",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "U1"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 301,
-      "lineName": "U1",
-      "vehicleType": "ptMetro"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-17T17:16:00.000+0100",
-     "lastUpdate": "2026-12-17T17:16:00.000+0100",
-     "resume": "2026-12-17T17:16:00.000+0100",
-     "start": "2026-12-17T17:11:00.000+0100"
-    },
-    "title": "U1: Schadhaftes Fahrzeug"
-   },
-   {
-    "alertCause": "police activity",
-    "alertCauseId": 3,
-    "attributes": {
-     "relatedLineTypes": {
-      "4A": "ptBusCity"
-     }
-    },
-    "description": "Linie 4A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Polizeieinsatz.",
-    "descriptionHTML": "<p>Linie 4A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Polizeieinsatz.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 4A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Polizeieinsatz.</p>",
-       "descriptionPlain": "Linie 4A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Polizeieinsatz.",
-       "title": "4A: Polizeieinsatz"
-      }
-     }
-    ],
-    "name": "I20261217-0047",
-    "owner": "WL",
-    "parentName": "I20261217-0047",
-    "priority": "1",
-    "reasonId": 47,
-    "reasonName": "Polizeieinsatz",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "4A"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 404,
-      "lineName": "4A",
-      "vehicleType": "ptBusCity"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-17T19:13:00.000+0100",
-     "end": "2026-12-17T20:54:00.000+0100",
-     "lastUpdate": "2026-12-17T20:08:00.000+0100",
-     "resume": "2026-12-17T19:12:00.000+0100",
-     "start": "2026-12-17T19:12:00.000+0100"
-    },
-    "title": "4A: Polizeieinsatz"
-   },
-   {
-    "alertCause": "accident",
-    "alertCauseId": 77,
-    "attributes": {
-     "relatedLineTypes": {
-      "O": "ptTram"
-     }
-    },
-    "description": "Linie O: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie O: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie O: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie O: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "O: Verkehrsunfall"
-      }
-     }
-    ],
-    "location": "Laxenburger Straße",
-    "name": "I20261217-0048-F01",
-    "owner": "WL",
-    "parentName": "I20261217-0048",
-    "priority": "1",
-    "reasonId": 12,
-    "reasonName": "Verkehrsunfall",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "O"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 170,
-      "lineName": "O",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-17T19:47:00.000+0100",
-     "lastUpdate": "2026-12-17T19:47:00.000+0100",
-     "resume": "2026-12-17T19:47:00.000+0100",
-     "start": "2026-12-17T19:39:00.000+0100"
-    },
-    "title": "O: Verkehrsunfall"
-   },
    {
     "alertCause": "defective vehicle",
     "alertCauseId": 53,
@@ -197,10 +60,11 @@
       "vehicleType": "ptMetro"
      }
     ],
-    "status": "active",
+    "status": "resolved",
     "time": {
      "created": "2026-12-17T19:44:00.000+0100",
-     "lastUpdate": "2026-12-17T19:44:00.000+0100",
+     "end": "2026-12-17T21:01:00.000+0100",
+     "lastUpdate": "2026-12-17T21:01:00.000+0100",
      "resume": "2026-12-17T19:44:00.000+0100",
      "start": "2026-12-17T19:44:00.000+0100"
     },
@@ -214,13 +78,13 @@
       "U2": "ptMetro"
      }
     },
-    "description": "Linie U2: Fahrtbehinderung in beiden Richtungen. Voraussichtliche Dauer: 21:00 Uhr. Grund: Polizeieinsatz im Bereich Aspernstraße.",
-    "descriptionHTML": "<p><strong>Linie U2:</strong><br>Fahrtbehinderung in beiden Richtungen.<br></p><p>Voraussichtliche Dauer: 21:00 Uhr.</p><p>Grund: Polizeieinsatz im Bereich Aspernstraße.</p>",
+    "description": "Die Linie U2 fährt derzeit nur zwischen Karlsplatz und Donauspital beziehungsweise zwischen Aspern Nord und Seestadt. Ersatz: Linie 84A. Voraussichtliche Dauer: 21:15 Uhr. Grund: Polizeieinsatz im Bereich Aspernstraße.",
+    "descriptionHTML": "<p>Die Linie U2 fährt derzeit nur zwischen Karlsplatz und Donauspital beziehungsweise zwischen Aspern Nord und Seestadt.</p><p>Ersatz: Linie 84A.</p><p>Voraussichtliche Dauer: 21:15 Uhr.</p><p>Grund: Polizeieinsatz im Bereich Aspernstraße.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p><strong>Linie U2:</strong><br>Fahrtbehinderung in beiden Richtungen.<br></p><p>Voraussichtliche Dauer: 21:00 Uhr.</p><p>Grund: Polizeieinsatz im Bereich Aspernstraße.</p>",
-       "descriptionPlain": "Linie U2: Fahrtbehinderung in beiden Richtungen. Voraussichtliche Dauer: 21:00 Uhr. Grund: Polizeieinsatz im Bereich Aspernstraße.",
+       "descriptionHtml": "<p>Die Linie U2 fährt derzeit nur zwischen Karlsplatz und Donauspital beziehungsweise zwischen Aspern Nord und Seestadt.</p><p>Ersatz: Linie 84A.</p><p>Voraussichtliche Dauer: 21:15 Uhr.</p><p>Grund: Polizeieinsatz im Bereich Aspernstraße.</p>",
+       "descriptionPlain": "Die Linie U2 fährt derzeit nur zwischen Karlsplatz und Donauspital beziehungsweise zwischen Aspern Nord und Seestadt. Ersatz: Linie 84A. Voraussichtliche Dauer: 21:15 Uhr. Grund: Polizeieinsatz im Bereich Aspernstraße.",
        "title": "U2: Polizeieinsatz"
       }
      }
@@ -243,13 +107,106 @@
       "vehicleType": "ptMetro"
      }
     ],
-    "status": "active",
+    "status": "resolved",
     "time": {
      "created": "2026-12-17T20:25:00.000+0100",
-     "lastUpdate": "2026-12-17T20:25:00.000+0100",
+     "end": "2026-12-17T20:59:00.000+0100",
+     "lastUpdate": "2026-12-17T20:59:00.000+0100",
+     "resume": "2026-12-17T20:59:00.000+0100",
      "start": "2026-12-17T20:24:00.000+0100"
     },
     "title": "U2: Polizeieinsatz"
+   },
+   {
+    "alertCause": "police activity",
+    "alertCauseId": 3,
+    "attributes": {
+     "relatedLineTypes": {
+      "U2": "ptMetro"
+     }
+    },
+    "description": "Linie U2: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie U2: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie U2: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie U2: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "U2: Polizeieinsatz"
+      }
+     }
+    ],
+    "location": " Aspernstraße",
+    "name": "I20261217-0052-F01",
+    "owner": "WL",
+    "parentName": "I20261217-0052",
+    "priority": "1",
+    "reasonId": 47,
+    "reasonName": "Polizeieinsatz",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "U2"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 302,
+      "lineName": "U2",
+      "vehicleType": "ptMetro"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-17T20:59:00.000+0100",
+     "lastUpdate": "2026-12-17T20:59:00.000+0100",
+     "resume": "2026-12-17T20:59:00.000+0100",
+     "start": "2026-12-17T20:24:00.000+0100"
+    },
+    "title": "U2: Polizeieinsatz"
+   },
+   {
+    "alertCause": "vehicle on the line",
+    "alertCauseId": 71,
+    "attributes": {
+     "relatedLineTypes": {
+      "64A": "ptBusCity"
+     }
+    },
+    "description": "Linie 64A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Falschparker.",
+    "descriptionHTML": "<p>Linie 64A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Falschparker.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 64A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Falschparker.</p>",
+       "descriptionPlain": "Linie 64A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Falschparker.",
+       "title": "64A: Falschparker"
+      }
+     }
+    ],
+    "name": "I20261217-0053",
+    "owner": "WL",
+    "parentName": "I20261217-0053",
+    "priority": "1",
+    "reasonId": 25,
+    "reasonName": "Falschparker",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "64A"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 464,
+      "lineName": "64A",
+      "vehicleType": "ptBusCity"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-17T20:59:00.000+0100",
+     "lastUpdate": "2026-12-17T20:59:00.000+0100",
+     "resume": "2026-12-17T20:58:00.000+0100",
+     "start": "2026-12-17T20:58:00.000+0100"
+    },
+    "title": "64A: Falschparker"
    },
    {
     "alertCause": "undefined alert cause",
@@ -507,144 +464,6 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nVerkehrsunfall",
-    "name": "R1925-170",
-    "owner": "WL",
-    "parentName": "R1925-170",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "O"
-    ],
-    "relatedStops": [
-     1925
-    ],
-    "time": {
-     "end": "2026-12-17T20:39:00.000+0100",
-     "start": "2026-12-17T19:39:54.000+0100"
-    },
-    "title": "Fahrtbehinderung\nVerkehrsunfall"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nVerkehrsunfall",
-    "name": "R1926-170",
-    "owner": "WL",
-    "parentName": "R1926-170",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "O"
-    ],
-    "relatedStops": [
-     1926
-    ],
-    "time": {
-     "end": "2026-12-17T20:39:00.000+0100",
-     "start": "2026-12-17T19:39:54.000+0100"
-    },
-    "title": "Fahrtbehinderung\nVerkehrsunfall"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nVerkehrsunfall",
-    "name": "R1930-170",
-    "owner": "WL",
-    "parentName": "R1930-170",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "O"
-    ],
-    "relatedStops": [
-     1930
-    ],
-    "time": {
-     "end": "2026-12-17T20:43:00.000+0100",
-     "start": "2026-12-17T19:44:25.000+0100"
-    },
-    "title": "Fahrtbehinderung\nVerkehrsunfall"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nVerkehrsunfall",
-    "name": "R1931-170",
-    "owner": "WL",
-    "parentName": "R1931-170",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "O"
-    ],
-    "relatedStops": [
-     1931
-    ],
-    "time": {
-     "end": "2026-12-17T20:43:00.000+0100",
-     "start": "2026-12-17T19:44:25.000+0100"
-    },
-    "title": "Fahrtbehinderung\nVerkehrsunfall"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nVerkehrsunfall",
-    "name": "R1932-170",
-    "owner": "WL",
-    "parentName": "R1932-170",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "O"
-    ],
-    "relatedStops": [
-     1932
-    ],
-    "time": {
-     "end": "2026-12-17T20:43:00.000+0100",
-     "start": "2026-12-17T19:44:25.000+0100"
-    },
-    "title": "Fahrtbehinderung\nVerkehrsunfall"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nVerkehrsunfall",
-    "name": "R1933-170",
-    "owner": "WL",
-    "parentName": "R1933-170",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "O"
-    ],
-    "relatedStops": [
-     1933
-    ],
-    "time": {
-     "end": "2026-12-17T20:43:00.000+0100",
-     "start": "2026-12-17T19:44:25.000+0100"
-    },
-    "title": "Fahrtbehinderung\nVerkehrsunfall"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
     "description": "Bauarbeiten\nEinstieg Leberstraße vor S-Bahn-Gebäude",
     "name": "R293-474",
     "owner": "WL",
@@ -668,52 +487,6 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nVerkehrsunfall",
-    "name": "R299-170",
-    "owner": "WL",
-    "parentName": "R299-170",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "O"
-    ],
-    "relatedStops": [
-     299
-    ],
-    "time": {
-     "end": "2026-12-17T20:43:00.000+0100",
-     "start": "2026-12-17T19:44:24.000+0100"
-    },
-    "title": "Fahrtbehinderung\nVerkehrsunfall"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nVerkehrsunfall",
-    "name": "R343-170",
-    "owner": "WL",
-    "parentName": "R343-170",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "O"
-    ],
-    "relatedStops": [
-     343
-    ],
-    "time": {
-     "end": "2026-12-17T20:39:00.000+0100",
-     "start": "2026-12-17T19:39:54.000+0100"
-    },
-    "title": "Fahrtbehinderung\nVerkehrsunfall"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
     "description": "Bauarbeiten\nBetrieb ab Vivariumstraße 2",
     "name": "R3886-480",
     "owner": "WL",
@@ -733,29 +506,6 @@
      "start": "2026-12-17T00:00:11.000+0100"
     },
     "title": "Bauarbeiten\nBetrieb ab Vivariumstraße 2"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nVerkehrsunfall",
-    "name": "R881-227",
-    "owner": "WL",
-    "parentName": "R881-227",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "27B"
-    ],
-    "relatedStops": [
-     881
-    ],
-    "time": {
-     "end": "2026-12-17T20:47:00.000+0100",
-     "start": "2026-12-17T19:47:25.000+0100"
-    },
-    "title": "Fahrtbehinderung\nVerkehrsunfall"
    },
    {
     "alertCause": "undefined alert cause",
