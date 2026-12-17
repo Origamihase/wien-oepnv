@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261217-0006, I20261217-0007-F01, I20261217-0007-F02, I20261217-0008"
+    "trafficInfoNameList": "I20261217-0006, I20261217-0007-F01, I20261217-0007-F02, I20261217-0010-F01, I20261217-0010, I20261217-0009"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R293-474, R3886-480, R406-106, R410-111, R408-111, R409-111, R406-111, R3435-111, R405-106, R418-106, R420-106, R421-106, R3434-106, R405-111, R404-111, R1933-111, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R293-474, R3886-480, R406-106, R410-111, R409-111, R408-111, R406-111, R3435-111, R405-106, R420-106, R421-106, R418-106, R3434-106, R405-111, R404-111, R1933-111, R1694-463, R1794-463, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -162,50 +162,199 @@
     "title": "11: Verkehrsunfall"
    },
    {
-    "alertCause": "defective vehicle",
-    "alertCauseId": 53,
+    "alertCause": "construction work",
+    "alertCauseId": 45,
     "attributes": {
      "relatedLineTypes": {
-      "84A": "ptBusCity"
+      "10A": "ptBusCity",
+      "63A": "ptBusCity"
      }
     },
-    "description": "Linie 84A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
-    "descriptionHTML": "<p>Linie 84A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Schadhaftes Fahrzeug.</p>",
+    "description": "Linie 10A: Unregelmäßige Intervalle in beiden Richtungen. Die Linie 63A wird in Richtung Gesundheitszentrum Süd zwischen Meidling Hauptstraße U und Flurschützstraße über Schönbrunner Straße und Längenfeldgasse umgeleitet. Die Haltestelle Niederhofstraße kann dadurch nicht eingehalten werden. Grund: Bauarbeiten im Bereich Grieshofgasse.",
+    "descriptionHTML": "<p>Linie 10A:<br>Unregelmäßige Intervalle in beiden Richtungen.<br>Die Linie 63A wird in Richtung Gesundheitszentrum Süd zwischen Meidling Hauptstraße U und Flurschützstraße über Schönbrunner Straße und Längenfeldgasse umgeleitet.</p><p>Die Haltestelle Niederhofstraße kann dadurch nicht eingehalten werden.</p><p>Grund: Bauarbeiten im Bereich Grieshofgasse.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p>Linie 84A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Schadhaftes Fahrzeug.</p>",
-       "descriptionPlain": "Linie 84A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
-       "title": "84A: Verspätungen"
+       "descriptionHtml": "<p>Linie 10A:<br>Unregelmäßige Intervalle in beiden Richtungen.<br>Die Linie 63A wird in Richtung Gesundheitszentrum Süd zwischen Meidling Hauptstraße U und Flurschützstraße über Schönbrunner Straße und Längenfeldgasse umgeleitet.</p><p>Die Haltestelle Niederhofstraße kann dadurch nicht eingehalten werden.</p><p>Grund: Bauarbeiten im Bereich Grieshofgasse.</p>",
+       "descriptionPlain": "Linie 10A: Unregelmäßige Intervalle in beiden Richtungen. Die Linie 63A wird in Richtung Gesundheitszentrum Süd zwischen Meidling Hauptstraße U und Flurschützstraße über Schönbrunner Straße und Längenfeldgasse umgeleitet. Die Haltestelle Niederhofstraße kann dadurch nicht eingehalten werden. Grund: Bauarbeiten im Bereich Grieshofgasse.",
+       "title": "63A, 10A: Bauarbeiten"
       }
      }
     ],
-    "name": "I20261217-0008",
+    "location": "Grieshofgasse",
+    "name": "I20261217-0009",
     "owner": "WL",
-    "parentName": "I20261217-0008",
+    "parentName": "I20261217-0009",
     "priority": "1",
-    "reasonId": 20,
-    "reasonName": "Schadhaftes Fahrzeug",
+    "reasonId": 21,
+    "reasonName": "Bauarbeiten",
     "refTrafficInfoCategoryId": 2,
     "relatedLines": [
-     "84A"
+     "10A",
+     "63A"
     ],
     "relatedLinesDetails": [
      {
-      "lineId": 484,
-      "lineName": "84A",
+      "lineId": 410,
+      "lineName": "10A",
+      "vehicleType": "ptBusCity"
+     },
+     {
+      "lineId": 463,
+      "lineName": "63A",
       "vehicleType": "ptBusCity"
      }
     ],
     "status": "active",
     "time": {
-     "created": "2026-12-17T07:57:00.000+0100",
-     "end": "2026-12-17T08:17:00.000+0100",
-     "lastUpdate": "2026-12-17T07:57:00.000+0100",
-     "resume": "2026-12-17T07:56:00.000+0100",
-     "start": "2026-12-17T07:56:00.000+0100"
+     "created": "2026-12-17T08:03:00.000+0100",
+     "lastUpdate": "2026-12-17T08:19:00.000+0100",
+     "start": "2026-12-17T08:01:00.000+0100"
     },
-    "title": "84A: Verspätungen"
+    "title": "63A, 10A: Bauarbeiten"
+   },
+   {
+    "alertCause": "emergency medical services",
+    "alertCauseId": 14,
+    "attributes": {
+     "relatedLineTypes": {
+      "U1": "ptMetro"
+     }
+    },
+    "description": "Linie U1: Fahrtbehinderung in Richtung Oberlaa U. Voraussichtliche Dauer: 09:00 Uhr. Grund: Rettungseinsatz im Haltestellenbereich Troststraße.",
+    "descriptionHTML": "<p><strong>Linie U1:</strong><br>Fahrtbehinderung in Richtung Oberlaa U.<br></p><p>Voraussichtliche Dauer: 09:00 Uhr.</p><p>Grund: Rettungseinsatz im Haltestellenbereich Troststraße.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p><strong>Linie U1:</strong><br>Fahrtbehinderung in Richtung Oberlaa U.<br></p><p>Voraussichtliche Dauer: 09:00 Uhr.</p><p>Grund: Rettungseinsatz im Haltestellenbereich Troststraße.</p>",
+       "descriptionPlain": "Linie U1: Fahrtbehinderung in Richtung Oberlaa U. Voraussichtliche Dauer: 09:00 Uhr. Grund: Rettungseinsatz im Haltestellenbereich Troststraße.",
+       "title": "U1: Rettungseinsatz"
+      }
+     }
+    ],
+    "name": "I20261217-0010",
+    "owner": "WL",
+    "parentName": "I20261217-0010",
+    "priority": "1",
+    "reasonId": 9,
+    "reasonName": "Rettungseinsatz",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "U1"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 301,
+      "lineName": "U1",
+      "vehicleType": "ptMetro"
+     }
+    ],
+    "relatedStops": [
+     4138
+    ],
+    "status": "resolved",
+    "time": {
+     "created": "2026-12-17T08:25:00.000+0100",
+     "end": "2026-12-17T08:27:00.000+0100",
+     "lastUpdate": "2026-12-17T08:27:00.000+0100",
+     "resume": "2026-12-17T08:27:00.000+0100",
+     "start": "2026-12-17T08:24:00.000+0100"
+    },
+    "title": "U1: Rettungseinsatz"
+   },
+   {
+    "alertCause": "emergency medical services",
+    "alertCauseId": 14,
+    "attributes": {
+     "relatedLineTypes": {
+      "U1": "ptMetro"
+     }
+    },
+    "description": "Linie U1: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie U1: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie U1: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie U1: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "U1: Rettungseinsatz"
+      }
+     }
+    ],
+    "name": "I20261217-0010-F01",
+    "owner": "WL",
+    "parentName": "I20261217-0010",
+    "priority": "1",
+    "reasonId": 9,
+    "reasonName": "Rettungseinsatz",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "U1"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 301,
+      "lineName": "U1",
+      "vehicleType": "ptMetro"
+     }
+    ],
+    "relatedStops": [
+     4138
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-17T08:27:00.000+0100",
+     "lastUpdate": "2026-12-17T08:27:00.000+0100",
+     "resume": "2026-12-17T08:27:00.000+0100",
+     "start": "2026-12-17T08:24:00.000+0100"
+    },
+    "title": "U1: Rettungseinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Busse halten bei\nN8, Längenfeldgasse 20",
+    "name": "R1694-463",
+    "owner": "WL",
+    "parentName": "R1694-463",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "63A"
+    ],
+    "relatedStops": [
+     1694
+    ],
+    "time": {
+     "end": "2026-12-17T18:15:00.000+0100",
+     "start": "2026-12-17T08:01:14.000+0100"
+    },
+    "title": "Busse halten bei\nN8, Längenfeldgasse 20"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Kranarbeiten",
+    "name": "R1794-463",
+    "owner": "WL",
+    "parentName": "R1794-463",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "63A"
+    ],
+    "relatedStops": [
+     1794
+    ],
+    "time": {
+     "end": "2026-12-17T18:15:00.000+0100",
+     "start": "2026-12-17T08:15:15.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Kranarbeiten"
    },
    {
     "alertCause": "undefined alert cause",
