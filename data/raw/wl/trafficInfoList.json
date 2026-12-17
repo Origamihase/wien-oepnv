@@ -6,7 +6,7 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261217-0053, I20261217-0052-F01, I20261217-0052, I20261217-0050"
+    "trafficInfoNameList": "I20261217-0053"
    },
    {
     "id": 3,
@@ -24,145 +24,6 @@
    }
   ],
   "trafficInfos": [
-   {
-    "alertCause": "defective vehicle",
-    "alertCauseId": 53,
-    "attributes": {
-     "relatedLineTypes": {
-      "U4": "ptMetro"
-     }
-    },
-    "description": "Linie U4: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
-    "descriptionHTML": "<p><strong>Linie U4:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Schadhaftes Fahrzeug.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p><strong>Linie U4:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Schadhaftes Fahrzeug.</p>",
-       "descriptionPlain": "Linie U4: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
-       "title": "U4: Schadhaftes Fahrzeug"
-      }
-     }
-    ],
-    "name": "I20261217-0050",
-    "owner": "WL",
-    "parentName": "I20261217-0050",
-    "priority": "1",
-    "reasonId": 20,
-    "reasonName": "Schadhaftes Fahrzeug",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "U4"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 304,
-      "lineName": "U4",
-      "vehicleType": "ptMetro"
-     }
-    ],
-    "status": "resolved",
-    "time": {
-     "created": "2026-12-17T19:44:00.000+0100",
-     "end": "2026-12-17T21:01:00.000+0100",
-     "lastUpdate": "2026-12-17T21:01:00.000+0100",
-     "resume": "2026-12-17T19:44:00.000+0100",
-     "start": "2026-12-17T19:44:00.000+0100"
-    },
-    "title": "U4: Schadhaftes Fahrzeug"
-   },
-   {
-    "alertCause": "police activity",
-    "alertCauseId": 3,
-    "attributes": {
-     "relatedLineTypes": {
-      "U2": "ptMetro"
-     }
-    },
-    "description": "Die Linie U2 fährt derzeit nur zwischen Karlsplatz und Donauspital beziehungsweise zwischen Aspern Nord und Seestadt. Ersatz: Linie 84A. Voraussichtliche Dauer: 21:15 Uhr. Grund: Polizeieinsatz im Bereich Aspernstraße.",
-    "descriptionHTML": "<p>Die Linie U2 fährt derzeit nur zwischen Karlsplatz und Donauspital beziehungsweise zwischen Aspern Nord und Seestadt.</p><p>Ersatz: Linie 84A.</p><p>Voraussichtliche Dauer: 21:15 Uhr.</p><p>Grund: Polizeieinsatz im Bereich Aspernstraße.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Die Linie U2 fährt derzeit nur zwischen Karlsplatz und Donauspital beziehungsweise zwischen Aspern Nord und Seestadt.</p><p>Ersatz: Linie 84A.</p><p>Voraussichtliche Dauer: 21:15 Uhr.</p><p>Grund: Polizeieinsatz im Bereich Aspernstraße.</p>",
-       "descriptionPlain": "Die Linie U2 fährt derzeit nur zwischen Karlsplatz und Donauspital beziehungsweise zwischen Aspern Nord und Seestadt. Ersatz: Linie 84A. Voraussichtliche Dauer: 21:15 Uhr. Grund: Polizeieinsatz im Bereich Aspernstraße.",
-       "title": "U2: Polizeieinsatz"
-      }
-     }
-    ],
-    "location": " Aspernstraße",
-    "name": "I20261217-0052",
-    "owner": "WL",
-    "parentName": "I20261217-0052",
-    "priority": "1",
-    "reasonId": 47,
-    "reasonName": "Polizeieinsatz",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "U2"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 302,
-      "lineName": "U2",
-      "vehicleType": "ptMetro"
-     }
-    ],
-    "status": "resolved",
-    "time": {
-     "created": "2026-12-17T20:25:00.000+0100",
-     "end": "2026-12-17T20:59:00.000+0100",
-     "lastUpdate": "2026-12-17T20:59:00.000+0100",
-     "resume": "2026-12-17T20:59:00.000+0100",
-     "start": "2026-12-17T20:24:00.000+0100"
-    },
-    "title": "U2: Polizeieinsatz"
-   },
-   {
-    "alertCause": "police activity",
-    "alertCauseId": 3,
-    "attributes": {
-     "relatedLineTypes": {
-      "U2": "ptMetro"
-     }
-    },
-    "description": "Linie U2: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie U2: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie U2: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie U2: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "U2: Polizeieinsatz"
-      }
-     }
-    ],
-    "location": " Aspernstraße",
-    "name": "I20261217-0052-F01",
-    "owner": "WL",
-    "parentName": "I20261217-0052",
-    "priority": "1",
-    "reasonId": 47,
-    "reasonName": "Polizeieinsatz",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "U2"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 302,
-      "lineName": "U2",
-      "vehicleType": "ptMetro"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-17T20:59:00.000+0100",
-     "lastUpdate": "2026-12-17T20:59:00.000+0100",
-     "resume": "2026-12-17T20:59:00.000+0100",
-     "start": "2026-12-17T20:24:00.000+0100"
-    },
-    "title": "U2: Polizeieinsatz"
-   },
    {
     "alertCause": "vehicle on the line",
     "alertCauseId": 71,
@@ -199,10 +60,11 @@
       "vehicleType": "ptBusCity"
      }
     ],
-    "status": "active",
+    "status": "resolved",
     "time": {
      "created": "2026-12-17T20:59:00.000+0100",
-     "lastUpdate": "2026-12-17T20:59:00.000+0100",
+     "end": "2026-12-17T21:29:00.000+0100",
+     "lastUpdate": "2026-12-17T21:29:00.000+0100",
      "resume": "2026-12-17T20:58:00.000+0100",
      "start": "2026-12-17T20:58:00.000+0100"
     },
