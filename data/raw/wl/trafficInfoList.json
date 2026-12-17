@@ -2,13 +2,6 @@
  "data": {
   "trafficInfoCategories": [
    {
-    "id": 2,
-    "name": "stoerunglang",
-    "refTrafficInfoCategoryGroupId": 1,
-    "title": "Störung Lang",
-    "trafficInfoNameList": "I20261217-0002"
-   },
-   {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
@@ -25,74 +18,6 @@
   ],
   "trafficInfos": [
    {
-    "alertCause": "vandalism",
-    "alertCauseId": 16,
-    "attributes": {
-     "relatedLineTypes": {
-      "N38": "ptBusNight"
-     }
-    },
-    "description": "Derzeit kommt es bei der Linie N38 in beiden Richtungen zu unterschiedlichen Intervallen. Grund: Verunreinigung.",
-    "descriptionHTML": "<p>Derzeit kommt es bei der Linie N38 in beiden Richtungen zu unterschiedlichen Intervallen. <br><br>Grund: Verunreinigung.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Derzeit kommt es bei der Linie N38 in beiden Richtungen zu unterschiedlichen Intervallen. <br><br>Grund: Verunreinigung.</p>",
-       "descriptionPlain": "Derzeit kommt es bei der Linie N38 in beiden Richtungen zu unterschiedlichen Intervallen. Grund: Verunreinigung.",
-       "title": "N38: Fahrzeugausfall wegen Verunreinigung"
-      }
-     }
-    ],
-    "name": "I20261217-0002",
-    "owner": "WL",
-    "parentName": "I20261217-0002",
-    "priority": "1",
-    "reasonId": 36,
-    "reasonName": "Verunreinigung",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "N38"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 538,
-      "lineName": "N38",
-      "vehicleType": "ptBusNight"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-17T02:01:00.000+0100",
-     "lastUpdate": "2026-12-17T02:01:00.000+0100",
-     "resume": "2026-12-17T02:01:00.000+0100",
-     "start": "2026-12-17T02:01:00.000+0100"
-    },
-    "title": "N38: Fahrzeugausfall wegen Verunreinigung"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Bauarbeiten\nEinstieg Leberstraße vor S-Bahn-Gebäude",
-    "name": "R293-474",
-    "owner": "WL",
-    "parentName": "R293-474",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "74A"
-    ],
-    "relatedStops": [
-     293
-    ],
-    "time": {
-     "end": "2026-12-17T23:59:59.000+0100",
-     "start": "2026-12-17T00:00:08.000+0100"
-    },
-    "title": "Bauarbeiten\nEinstieg Leberstraße vor S-Bahn-Gebäude"
-   },
-   {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
     "description": "Bauarbeiten\nEinstieg Leberstraße vor S-Bahn-Gebäude",
@@ -141,29 +66,6 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Bauarbeiten\nBetrieb ab Vivariumstraße 2",
-    "name": "R3886-480",
-    "owner": "WL",
-    "parentName": "R3886-480",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "80A"
-    ],
-    "relatedStops": [
-     3886
-    ],
-    "time": {
-     "end": "2026-12-17T23:59:59.000+0100",
-     "start": "2026-12-17T00:00:11.000+0100"
-    },
-    "title": "Bauarbeiten\nBetrieb ab Vivariumstraße 2"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
     "description": "Bauarbeiten \nBusse halten Neilreichgasse 20-22 ",
     "name": "R402-506",
     "owner": "WL",
@@ -183,52 +85,6 @@
      "start": "2026-12-17T00:55:08.000+0100"
     },
     "title": "Bauarbeiten \nBusse halten Neilreichgasse 20-22 "
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Bauarbeiten \nBusse halten Neilreichgasse 20-22 ",
-    "name": "R402-506",
-    "owner": "WL",
-    "parentName": "R402-506",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "N6"
-    ],
-    "relatedStops": [
-     402
-    ],
-    "time": {
-     "end": "2026-12-17T05:05:00.000+0100",
-     "start": "2026-12-17T00:55:08.000+0100"
-    },
-    "title": "Bauarbeiten \nBusse halten Neilreichgasse 20-22 "
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Bauarbeiten\nBusse halten Quellenstraße 189",
-    "name": "R407-506",
-    "owner": "WL",
-    "parentName": "R407-506",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "N6"
-    ],
-    "relatedStops": [
-     407
-    ],
-    "time": {
-     "end": "2026-12-17T05:04:00.000+0100",
-     "start": "2026-12-17T00:54:08.000+0100"
-    },
-    "title": "Bauarbeiten\nBusse halten Quellenstraße 189"
    },
    {
     "alertCause": "undefined alert cause",
