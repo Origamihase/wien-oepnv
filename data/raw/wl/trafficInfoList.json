@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261217-0047, I20261217-0050, I20261217-0051-F01, I20261217-0040-F01, I20261217-0044, I20261217-0049, I20261217-0048-F01, I20261217-0039-F01, I20261217-0041-F01, I20261217-0043-F01"
+    "trafficInfoNameList": "I20261217-0050, I20261217-0052, I20261217-0048-F01, I20261217-0047, I20261217-0039-F01"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R293-474, R3886-480, R1480-149, R1479-149, R1477-149, R1487-149, R1478-149, R1375-149, R1441-149, R1442-149, R1443-149, R1444-149, R1486-149, R343-170, R1926-170, R1925-170, R299-170, R1933-170, R1932-170, R1931-170, R1930-170, R881-227, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R293-474, R3886-480, R1480-149, R1479-149, R1477-149, R1487-149, R1478-149, R1441-149, R1442-149, R1443-149, R1444-149, R1486-149, R1375-149, R343-170, R1926-170, R1925-170, R299-170, R1933-170, R1930-170, R1932-170, R1931-170, R881-227, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -70,193 +70,6 @@
     "title": "U1: Schadhaftes Fahrzeug"
    },
    {
-    "alertCause": "defective vehicle",
-    "alertCauseId": 53,
-    "attributes": {
-     "relatedLineTypes": {
-      "11": "ptTram"
-     }
-    },
-    "description": "Linie 11: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 11: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 11: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 11: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "11: Schadhafter PKW"
-      }
-     }
-    ],
-    "location": "Laxenburger Straße",
-    "name": "I20261217-0040-F01",
-    "owner": "WL",
-    "parentName": "I20261217-0040",
-    "priority": "1",
-    "reasonId": 18,
-    "reasonName": "Schadhafter PKW",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "11"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 111,
-      "lineName": "11",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-17T18:01:00.000+0100",
-     "lastUpdate": "2026-12-17T18:01:00.000+0100",
-     "resume": "2026-12-17T18:01:00.000+0100",
-     "start": "2026-12-17T17:46:00.000+0100"
-    },
-    "title": "11: Schadhafter PKW"
-   },
-   {
-    "alertCause": "police activity",
-    "alertCauseId": 3,
-    "attributes": {
-     "relatedLineTypes": {
-      "66A": "ptBusCity"
-     }
-    },
-    "description": "Linie 66A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 66A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 66A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 66A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "66A: Polizeieinsatz"
-      }
-     }
-    ],
-    "name": "I20261217-0041-F01",
-    "owner": "WL",
-    "parentName": "I20261217-0041",
-    "priority": "1",
-    "reasonId": 47,
-    "reasonName": "Polizeieinsatz",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "66A"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 466,
-      "lineName": "66A",
-      "vehicleType": "ptBusCity"
-     }
-    ],
-    "relatedStops": [
-     1909
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-17T18:01:00.000+0100",
-     "lastUpdate": "2026-12-17T18:01:00.000+0100",
-     "resume": "2026-12-17T18:01:00.000+0100",
-     "start": "2026-12-17T17:58:00.000+0100"
-    },
-    "title": "66A: Polizeieinsatz"
-   },
-   {
-    "alertCause": "emergency medical services",
-    "alertCauseId": 14,
-    "attributes": {
-     "relatedLineTypes": {
-      "46": "ptTram"
-     }
-    },
-    "description": "Linie 46: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 46: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 46: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 46: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "46: Rettungseinsatz"
-      }
-     }
-    ],
-    "name": "I20261217-0043-F01",
-    "owner": "WL",
-    "parentName": "I20261217-0043",
-    "priority": "1",
-    "reasonId": 9,
-    "reasonName": "Rettungseinsatz",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "46"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 146,
-      "lineName": "46",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "relatedStops": [
-     1379
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-17T18:40:00.000+0100",
-     "lastUpdate": "2026-12-17T18:40:00.000+0100",
-     "resume": "2026-12-17T18:40:00.000+0100",
-     "start": "2026-12-17T18:25:00.000+0100"
-    },
-    "title": "46: Rettungseinsatz"
-   },
-   {
-    "alertCause": "roadway damage",
-    "alertCauseId": 67,
-    "attributes": {
-     "relatedLineTypes": {
-      "49": "ptTram"
-     }
-    },
-    "description": "Linie 49: Betrieb nur zwischen Hütteldorf, Bujattigasse und Urban-Loritz-Platz. Ersatz: Linien U3, U6, 46, 48A. Voraussichtliche Dauer: Nicht absehbar. Grund: Gleisschaden im Bereich Siebensterngasse.",
-    "descriptionHTML": "<p>Linie 49:<br>Betrieb nur zwischen Hütteldorf, Bujattigasse und Urban-Loritz-Platz.</p><p>Ersatz: Linien U3, U6, 46, 48A.</p><p>Voraussichtliche Dauer: Nicht absehbar.</p><p>Grund: Gleisschaden im Bereich Siebensterngasse.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 49:<br>Betrieb nur zwischen Hütteldorf, Bujattigasse und Urban-Loritz-Platz.</p><p>Ersatz: Linien U3, U6, 46, 48A.</p><p>Voraussichtliche Dauer: Nicht absehbar.</p><p>Grund: Gleisschaden im Bereich Siebensterngasse.</p>",
-       "descriptionPlain": "Linie 49: Betrieb nur zwischen Hütteldorf, Bujattigasse und Urban-Loritz-Platz. Ersatz: Linien U3, U6, 46, 48A. Voraussichtliche Dauer: Nicht absehbar. Grund: Gleisschaden im Bereich Siebensterngasse.",
-       "title": "49: Gleisschaden"
-      }
-     }
-    ],
-    "location": "Siebensterngasse",
-    "name": "I20261217-0044",
-    "owner": "WL",
-    "parentName": "I20261217-0044",
-    "priority": "1",
-    "reasonId": 28,
-    "reasonName": "Gleisschaden",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "49"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 149,
-      "lineName": "49",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-17T18:43:00.000+0100",
-     "lastUpdate": "2026-12-17T19:18:00.000+0100",
-     "start": "2026-12-17T18:40:00.000+0100"
-    },
-    "title": "49: Gleisschaden"
-   },
-   {
     "alertCause": "police activity",
     "alertCauseId": 3,
     "attributes": {
@@ -295,7 +108,8 @@
     "status": "active",
     "time": {
      "created": "2026-12-17T19:13:00.000+0100",
-     "lastUpdate": "2026-12-17T19:13:00.000+0100",
+     "end": "2026-12-17T20:54:00.000+0100",
+     "lastUpdate": "2026-12-17T20:08:00.000+0100",
      "resume": "2026-12-17T19:12:00.000+0100",
      "start": "2026-12-17T19:12:00.000+0100"
     },
@@ -348,51 +162,6 @@
     "title": "O: Verkehrsunfall"
    },
    {
-    "alertCause": "emergency medical services",
-    "alertCauseId": 14,
-    "attributes": {
-     "relatedLineTypes": {
-      "71": "ptTram"
-     }
-    },
-    "description": "Linie 71: Unregelmäßige Intervalle in beiden Richtungen. Grund: Rettungseinsatz.",
-    "descriptionHTML": "<p><strong>Linie 71:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Rettungseinsatz.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p><strong>Linie 71:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Rettungseinsatz.</p>",
-       "descriptionPlain": "Linie 71: Unregelmäßige Intervalle in beiden Richtungen. Grund: Rettungseinsatz.",
-       "title": "71: Rettungseinsatz"
-      }
-     }
-    ],
-    "name": "I20261217-0049",
-    "owner": "WL",
-    "parentName": "I20261217-0049",
-    "priority": "1",
-    "reasonId": 9,
-    "reasonName": "Rettungseinsatz",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "71"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 171,
-      "lineName": "71",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-17T19:41:00.000+0100",
-     "lastUpdate": "2026-12-17T19:41:00.000+0100",
-     "resume": "2026-12-17T19:40:00.000+0100",
-     "start": "2026-12-17T19:40:00.000+0100"
-    },
-    "title": "71: Rettungseinsatz"
-   },
-   {
     "alertCause": "defective vehicle",
     "alertCauseId": 53,
     "attributes": {
@@ -438,49 +207,49 @@
     "title": "U4: Schadhaftes Fahrzeug"
    },
    {
-    "alertCause": "accident",
-    "alertCauseId": 77,
+    "alertCause": "police activity",
+    "alertCauseId": 3,
     "attributes": {
      "relatedLineTypes": {
-      "27B": "ptBusCity"
+      "U2": "ptMetro"
      }
     },
-    "description": "Linie 27B: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 27B: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "description": "Linie U2: Fahrtbehinderung in beiden Richtungen. Voraussichtliche Dauer: 21:00 Uhr. Grund: Polizeieinsatz im Bereich Aspernstraße.",
+    "descriptionHTML": "<p><strong>Linie U2:</strong><br>Fahrtbehinderung in beiden Richtungen.<br></p><p>Voraussichtliche Dauer: 21:00 Uhr.</p><p>Grund: Polizeieinsatz im Bereich Aspernstraße.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p>Linie 27B: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 27B: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "27B: Verkehrsunfall"
+       "descriptionHtml": "<p><strong>Linie U2:</strong><br>Fahrtbehinderung in beiden Richtungen.<br></p><p>Voraussichtliche Dauer: 21:00 Uhr.</p><p>Grund: Polizeieinsatz im Bereich Aspernstraße.</p>",
+       "descriptionPlain": "Linie U2: Fahrtbehinderung in beiden Richtungen. Voraussichtliche Dauer: 21:00 Uhr. Grund: Polizeieinsatz im Bereich Aspernstraße.",
+       "title": "U2: Polizeieinsatz"
       }
      }
     ],
-    "name": "I20261217-0051-F01",
+    "location": " Aspernstraße",
+    "name": "I20261217-0052",
     "owner": "WL",
-    "parentName": "I20261217-0051",
+    "parentName": "I20261217-0052",
     "priority": "1",
-    "reasonId": 12,
-    "reasonName": "Verkehrsunfall",
+    "reasonId": 47,
+    "reasonName": "Polizeieinsatz",
     "refTrafficInfoCategoryId": 2,
     "relatedLines": [
-     "27B"
+     "U2"
     ],
     "relatedLinesDetails": [
      {
-      "lineId": 227,
-      "lineName": "27B",
-      "vehicleType": "ptBusCity"
+      "lineId": 302,
+      "lineName": "U2",
+      "vehicleType": "ptMetro"
      }
     ],
     "status": "active",
     "time": {
-     "created": "2026-12-17T19:53:00.000+0100",
-     "lastUpdate": "2026-12-17T19:53:00.000+0100",
-     "resume": "2026-12-17T19:53:00.000+0100",
-     "start": "2026-12-17T19:48:00.000+0100"
+     "created": "2026-12-17T20:25:00.000+0100",
+     "lastUpdate": "2026-12-17T20:25:00.000+0100",
+     "start": "2026-12-17T20:24:00.000+0100"
     },
-    "title": "27B: Verkehrsunfall"
+    "title": "U2: Polizeieinsatz"
    },
    {
     "alertCause": "undefined alert cause",
