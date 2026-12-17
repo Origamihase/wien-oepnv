@@ -3,6 +3,42 @@
  "description": "Display-board tickers (stoerungkurz) of Wiener-Linien incidents WL marked resolved. src/providers/wl_resolved.py drops them while WL still sends them; key = name|start|title. owners: name|start of each ticker -> the incident its start dates, the ticker's title then and, for a ticker rewritten for a newer incident, that incident's begin (rewritten_starts).",
  "tickers": [],
  "owners": {
+  "R1375-146|2026-12-17T18:39:17.000+0100": {
+   "incident": "I20261217-0043",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  },
+  "R1375-149|2026-12-17T18:42:47.000+0100": {
+   "incident": "I20261217-0044",
+   "title": "Gleisschaden\nBetrieb ab Urban-Loritz-Platz"
+  },
+  "R1376-146|2026-12-17T18:39:17.000+0100": {
+   "incident": "I20261217-0043",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  },
+  "R1377-146|2026-12-17T18:39:17.000+0100": {
+   "incident": "I20261217-0043",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  },
+  "R1378-146|2026-12-17T18:39:17.000+0100": {
+   "incident": "I20261217-0043",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  },
+  "R1379-146|2026-12-17T18:39:17.000+0100": {
+   "incident": "I20261217-0043",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  },
+  "R1380-146|2026-12-17T18:39:17.000+0100": {
+   "incident": "I20261217-0043",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  },
+  "R1381-146|2026-12-17T18:39:17.000+0100": {
+   "incident": "I20261217-0043",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  },
+  "R1382-146|2026-12-17T18:39:17.000+0100": {
+   "incident": "I20261217-0043",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  },
   "R1392-146|2026-12-17T18:25:45.000+0100": {
    "incident": "I20261217-0043",
    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
@@ -15,105 +51,45 @@
    "incident": "I20261217-0043",
    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
   },
-  "R1925-111|2026-12-17T17:52:13.000+0100": {
-   "incident": "I20261217-0040",
-   "title": "Fahrtbehinderung\nSchadhafter Pkw"
+  "R1441-149|2026-12-17T18:42:47.000+0100": {
+   "incident": "I20261217-0044",
+   "title": "Gleisschaden\nBetrieb ab Urban-Loritz-Platz"
   },
-  "R1925-170|2026-12-17T17:50:13.000+0100": {
-   "incident": "I20261217-0040",
-   "title": "Fahrtbehinderung\nSchadhafter Pkw"
+  "R1442-149|2026-12-17T18:42:47.000+0100": {
+   "incident": "I20261217-0044",
+   "title": "Gleisschaden\nBetrieb ab Urban-Loritz-Platz"
   },
-  "R1926-111|2026-12-17T17:52:13.000+0100": {
-   "incident": "I20261217-0040",
-   "title": "Fahrtbehinderung\nSchadhafter Pkw"
+  "R1443-149|2026-12-17T18:42:47.000+0100": {
+   "incident": "I20261217-0044",
+   "title": "Gleisschaden\nBetrieb ab Urban-Loritz-Platz"
   },
-  "R1926-170|2026-12-17T17:50:13.000+0100": {
-   "incident": "I20261217-0040",
-   "title": "Fahrtbehinderung\nSchadhafter Pkw"
+  "R1444-149|2026-12-17T18:42:47.000+0100": {
+   "incident": "I20261217-0044",
+   "title": "Gleisschaden\nBetrieb ab Urban-Loritz-Platz"
   },
-  "R1930-111|2026-12-17T17:52:44.000+0100": {
-   "incident": "I20261217-0040",
-   "title": "Schadhafter Pkw\nBetrieb ab Quellenplatz"
+  "R1477-149|2026-12-17T18:42:16.000+0100": {
+   "incident": "I20261217-0044",
+   "title": "Fahrtbehinderung\nGleisschaden"
   },
-  "R1930-170|2026-12-17T17:50:43.000+0100": {
-   "incident": "I20261217-0040",
-   "title": "Schadhafter Pkw\nBetrieb ab Quellenplatz"
+  "R1478-149|2026-12-17T18:42:16.000+0100": {
+   "incident": "I20261217-0044",
+   "title": "Fahrtbehinderung\nGleisschaden"
   },
-  "R1931-111|2026-12-17T17:49:13.000+0100": {
-   "incident": "I20261217-0040",
-   "title": "Schadhafter Pkw\nBetrieb ab Quellenplatz"
+  "R1479-149|2026-12-17T18:42:16.000+0100": {
+   "incident": "I20261217-0044",
+   "title": "Fahrtbehinderung\nGleisschaden"
   },
-  "R1931-170|2026-12-17T17:50:43.000+0100": {
-   "incident": "I20261217-0040",
-   "title": "Schadhafter Pkw\nBetrieb ab Quellenplatz"
+  "R1480-149|2026-12-17T18:42:16.000+0100": {
+   "incident": "I20261217-0044",
+   "title": "Fahrtbehinderung\nGleisschaden"
   },
-  "R1932-111|2026-12-17T17:49:13.000+0100": {
-   "incident": "I20261217-0040",
-   "title": "Schadhafter Pkw\nBetrieb ab Quellenplatz"
+  "R1486-149|2026-12-17T18:42:47.000+0100": {
+   "incident": "I20261217-0044",
+   "title": "Gleisschaden\nBetrieb ab Urban-Loritz-Platz"
   },
-  "R1932-170|2026-12-17T17:50:43.000+0100": {
-   "incident": "I20261217-0040",
-   "title": "Schadhafter Pkw\nBetrieb ab Quellenplatz"
-  },
-  "R1933-111|2026-12-17T17:49:13.000+0100": {
-   "incident": "I20261217-0040",
-   "title": "Fahrtbehinderung\nSchadhafter Pkw"
-  },
-  "R1933-170|2026-12-17T17:51:13.000+0100": {
-   "incident": "I20261217-0040",
-   "title": "Schadhafter Pkw\nZüge halten bei Linie 6 Richtung Burggasse"
-  },
-  "R2231-111|2026-12-17T17:52:43.000+0100": {
-   "incident": "I20261217-0040",
-   "title": "Schadhafter Pkw\nBetrieb ab Quellenplatz"
-  },
-  "R2232-111|2026-12-17T17:52:43.000+0100": {
-   "incident": "I20261217-0040",
-   "title": "Schadhafter Pkw\nBetrieb ab Quellenplatz"
-  },
-  "R2244-111|2026-12-17T17:52:43.000+0100": {
-   "incident": "I20261217-0040",
-   "title": "Schadhafter Pkw\nBetrieb ab Quellenplatz"
-  },
-  "R2254-111|2026-12-17T17:52:13.000+0100": {
-   "incident": "I20261217-0040",
-   "title": "Fahrtbehinderung\nSchadhafter Pkw"
-  },
-  "R2258-111|2026-12-17T17:52:43.000+0100": {
-   "incident": "I20261217-0040",
-   "title": "Schadhafter Pkw\nBetrieb ab Quellenplatz"
-  },
-  "R2259-111|2026-12-17T17:52:43.000+0100": {
-   "incident": "I20261217-0040",
-   "title": "Schadhafter Pkw\nBetrieb ab Quellenplatz"
-  },
-  "R2260-111|2026-12-17T17:52:43.000+0100": {
-   "incident": "I20261217-0040",
-   "title": "Schadhafter Pkw\nBetrieb ab Quellenplatz"
-  },
-  "R299-170|2026-12-17T17:50:43.000+0100": {
-   "incident": "I20261217-0040",
-   "title": "Schadhafter Pkw\nBetrieb ab Quellenplatz"
-  },
-  "R343-170|2026-12-17T17:50:13.000+0100": {
-   "incident": "I20261217-0040",
-   "title": "Fahrtbehinderung\nSchadhafter Pkw"
-  },
-  "R404-111|2026-12-17T17:49:12.000+0100": {
-   "incident": "I20261217-0040",
-   "title": "Fahrtbehinderung\nSchadhafter Pkw"
-  },
-  "R405-111|2026-12-17T17:49:12.000+0100": {
-   "incident": "I20261217-0040",
-   "title": "Fahrtbehinderung\nSchadhafter Pkw"
-  },
-  "R406-111|2026-12-17T17:49:12.000+0100": {
-   "incident": "I20261217-0040",
-   "title": "Fahrtbehinderung\nSchadhafter Pkw"
-  },
-  "R423-111|2026-12-17T17:52:12.000+0100": {
-   "incident": "I20261217-0040",
-   "title": "Fahrtbehinderung\nSchadhafter Pkw"
+  "R1487-149|2026-12-17T18:42:16.000+0100": {
+   "incident": "I20261217-0044",
+   "title": "Fahrtbehinderung\nGleisschaden"
   }
  }
 }

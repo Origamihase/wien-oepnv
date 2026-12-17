@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261217-0031-F01, I20261217-0009-F01, I20261217-0009-F02, I20261217-0040-F01, I20261217-0040-F02, I20261217-0042, I20261217-0043, I20261217-0029-F02, I20261217-0035, I20261217-0036, I20261217-0039-F01, I20261217-0041-F01"
+    "trafficInfoNameList": "I20261217-0031-F01, I20261217-0009-F01, I20261217-0009-F02, I20261217-0040-F01, I20261217-0040-F02, I20261217-0042, I20261217-0044, I20261217-0045, I20261217-0029-F02, I20261217-0035, I20261217-0036, I20261217-0039-F01, I20261217-0041-F01, I20261217-0043-F01, I20261217-0046"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R293-474, R3886-480, R405-111, R406-111, R404-111, R1933-111, R1932-111, R1931-111, R1925-170, R343-170, R1926-170, R299-170, R1930-170, R1931-170, R1932-170, R1933-170, R423-111, R2254-111, R1926-111, R1925-111, R2260-111, R2232-111, R2244-111, R2258-111, R2259-111, R2231-111, R1930-111, R1393-146, R1392-146, R1394-146, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R293-474, R3886-480, R1394-146, R1392-146, R1393-146, R1379-146, R1380-146, R1381-146, R1382-146, R1376-146, R1375-146, R1377-146, R1378-146, R1479-149, R1477-149, R1480-149, R1487-149, R1478-149, R1375-149, R1486-149, R1441-149, R1442-149, R1443-149, R1444-149, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -539,18 +539,18 @@
       "46": "ptTram"
      }
     },
-    "description": "Linie 46: Fahrtbehinderung in Richtung Parlament, U Volkstheater. Voraussichtliche Dauer: 18:55 Uhr. Grund: Rettungseinsatz im Haltestellenbereich Thaliastraße U.",
-    "descriptionHTML": "<p><strong>Linie 46:</strong><br>Fahrtbehinderung in Richtung Parlament, U Volkstheater.<br></p><p>Voraussichtliche Dauer: 18:55 Uhr.</p><p>Grund: Rettungseinsatz im Haltestellenbereich Thaliastraße U.</p>",
+    "description": "Linie 46: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 46: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p><strong>Linie 46:</strong><br>Fahrtbehinderung in Richtung Parlament, U Volkstheater.<br></p><p>Voraussichtliche Dauer: 18:55 Uhr.</p><p>Grund: Rettungseinsatz im Haltestellenbereich Thaliastraße U.</p>",
-       "descriptionPlain": "Linie 46: Fahrtbehinderung in Richtung Parlament, U Volkstheater. Voraussichtliche Dauer: 18:55 Uhr. Grund: Rettungseinsatz im Haltestellenbereich Thaliastraße U.",
+       "descriptionHtml": "<p>Linie 46: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 46: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
        "title": "46: Rettungseinsatz"
       }
      }
     ],
-    "name": "I20261217-0043",
+    "name": "I20261217-0043-F01",
     "owner": "WL",
     "parentName": "I20261217-0043",
     "priority": "1",
@@ -572,11 +572,368 @@
     ],
     "status": "active",
     "time": {
-     "created": "2026-12-17T18:26:00.000+0100",
-     "lastUpdate": "2026-12-17T18:26:00.000+0100",
+     "created": "2026-12-17T18:40:00.000+0100",
+     "lastUpdate": "2026-12-17T18:40:00.000+0100",
+     "resume": "2026-12-17T18:40:00.000+0100",
      "start": "2026-12-17T18:25:00.000+0100"
     },
     "title": "46: Rettungseinsatz"
+   },
+   {
+    "alertCause": "roadway damage",
+    "alertCauseId": 67,
+    "attributes": {
+     "relatedLineTypes": {
+      "49": "ptTram"
+     }
+    },
+    "description": "Linie 49: Betrieb nur zwischen Hütteldorf, Bujattigasse und Urban-Loritz-Platz. Ersatz: Linien U3, U6, 48A. Voraussichtliche Dauer: Nicht absehbar. Grund: Gleisschaden im Bereich Siebensterngasse.",
+    "descriptionHTML": "<p>Linie 49:<br>Betrieb nur zwischen Hütteldorf, Bujattigasse und Urban-Loritz-Platz.</p><p>Ersatz: Linien U3, U6, 48A.</p><p>Voraussichtliche Dauer: Nicht absehbar.</p><p>Grund: Gleisschaden im Bereich Siebensterngasse.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 49:<br>Betrieb nur zwischen Hütteldorf, Bujattigasse und Urban-Loritz-Platz.</p><p>Ersatz: Linien U3, U6, 48A.</p><p>Voraussichtliche Dauer: Nicht absehbar.</p><p>Grund: Gleisschaden im Bereich Siebensterngasse.</p>",
+       "descriptionPlain": "Linie 49: Betrieb nur zwischen Hütteldorf, Bujattigasse und Urban-Loritz-Platz. Ersatz: Linien U3, U6, 48A. Voraussichtliche Dauer: Nicht absehbar. Grund: Gleisschaden im Bereich Siebensterngasse.",
+       "title": "49: Gleisschaden"
+      }
+     }
+    ],
+    "location": "Siebensterngasse",
+    "name": "I20261217-0044",
+    "owner": "WL",
+    "parentName": "I20261217-0044",
+    "priority": "1",
+    "reasonId": 28,
+    "reasonName": "Gleisschaden",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "49"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 149,
+      "lineName": "49",
+      "vehicleType": "ptTram"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-17T18:43:00.000+0100",
+     "lastUpdate": "2026-12-17T18:43:00.000+0100",
+     "start": "2026-12-17T18:40:00.000+0100"
+    },
+    "title": "49: Gleisschaden"
+   },
+   {
+    "alertCause": "accident",
+    "alertCauseId": 77,
+    "attributes": {
+     "relatedLineTypes": {
+      "60A": "ptBusCity"
+     }
+    },
+    "description": "Linie 60A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsunfall.",
+    "descriptionHTML": "<p>Linie 60A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Verkehrsunfall.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 60A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Verkehrsunfall.</p>",
+       "descriptionPlain": "Linie 60A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsunfall.",
+       "title": "60A: Verkehrsunfall"
+      }
+     }
+    ],
+    "name": "I20261217-0045",
+    "owner": "WL",
+    "parentName": "I20261217-0045",
+    "priority": "1",
+    "reasonId": 12,
+    "reasonName": "Verkehrsunfall",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "60A"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 460,
+      "lineName": "60A",
+      "vehicleType": "ptBusCity"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-17T18:51:00.000+0100",
+     "end": "2026-12-17T19:24:00.000+0100",
+     "lastUpdate": "2026-12-17T18:52:00.000+0100",
+     "resume": "2026-12-17T18:51:00.000+0100",
+     "start": "2026-12-17T18:51:00.000+0100"
+    },
+    "title": "60A: Verkehrsunfall"
+   },
+   {
+    "alertCause": "emergency medical services",
+    "alertCauseId": 14,
+    "attributes": {
+     "relatedLineTypes": {
+      "30A": "ptBusCity",
+      "36A": "ptBusCity",
+      "36B": "ptBusCity"
+     }
+    },
+    "description": "Linie 36B: Fahrtbehinderung in Richtung Jedlesee, Bellgasse. Linie 30A: Fahrtbehinderung in Richtung Stammersdorf, Freiheitsplatz. Linie 36A: Fahrtbehinderung in Richtung Jedlesee, Bellgasse. Voraussichtliche Dauer: 19:10 Uhr. Grund: Rettungseinsatz.",
+    "descriptionHTML": "<p>Linie 36B:<br>Fahrtbehinderung in Richtung Jedlesee, Bellgasse.<br>Linie 30A:<br>Fahrtbehinderung in Richtung Stammersdorf, Freiheitsplatz.<br>Linie 36A:<br>Fahrtbehinderung in Richtung Jedlesee, Bellgasse.</p><p>Voraussichtliche Dauer: 19:10 Uhr.</p><p>Grund: Rettungseinsatz.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 36B:<br>Fahrtbehinderung in Richtung Jedlesee, Bellgasse.<br>Linie 30A:<br>Fahrtbehinderung in Richtung Stammersdorf, Freiheitsplatz.<br>Linie 36A:<br>Fahrtbehinderung in Richtung Jedlesee, Bellgasse.</p><p>Voraussichtliche Dauer: 19:10 Uhr.</p><p>Grund: Rettungseinsatz.</p>",
+       "descriptionPlain": "Linie 36B: Fahrtbehinderung in Richtung Jedlesee, Bellgasse. Linie 30A: Fahrtbehinderung in Richtung Stammersdorf, Freiheitsplatz. Linie 36A: Fahrtbehinderung in Richtung Jedlesee, Bellgasse. Voraussichtliche Dauer: 19:10 Uhr. Grund: Rettungseinsatz.",
+       "title": "30A, 36A, 36B: Rettungseinsatz"
+      }
+     }
+    ],
+    "name": "I20261217-0046",
+    "owner": "WL",
+    "parentName": "I20261217-0046",
+    "priority": "1",
+    "reasonId": 9,
+    "reasonName": "Rettungseinsatz",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "36B",
+     "30A",
+     "36A"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 236,
+      "lineName": "36B",
+      "vehicleType": "ptBusCity"
+     },
+     {
+      "lineId": 430,
+      "lineName": "30A",
+      "vehicleType": "ptBusCity"
+     },
+     {
+      "lineId": 436,
+      "lineName": "36A",
+      "vehicleType": "ptBusCity"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-17T18:54:00.000+0100",
+     "lastUpdate": "2026-12-17T18:54:00.000+0100",
+     "start": "2026-12-17T18:53:00.000+0100"
+    },
+    "title": "30A, 36A, 36B: Rettungseinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
+    "name": "R1375-146",
+    "owner": "WL",
+    "parentName": "R1375-146",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "46"
+    ],
+    "relatedStops": [
+     1375
+    ],
+    "time": {
+     "end": "2026-12-17T19:38:00.000+0100",
+     "start": "2026-12-17T18:39:17.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Gleisschaden\nBetrieb ab Urban-Loritz-Platz",
+    "name": "R1375-149",
+    "owner": "WL",
+    "parentName": "R1375-149",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "49"
+    ],
+    "relatedStops": [
+     1375
+    ],
+    "time": {
+     "end": "2026-12-17T23:45:00.000+0100",
+     "start": "2026-12-17T18:42:47.000+0100"
+    },
+    "title": "Gleisschaden\nBetrieb ab Urban-Loritz-Platz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
+    "name": "R1376-146",
+    "owner": "WL",
+    "parentName": "R1376-146",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "46"
+    ],
+    "relatedStops": [
+     1376
+    ],
+    "time": {
+     "end": "2026-12-17T19:38:00.000+0100",
+     "start": "2026-12-17T18:39:17.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
+    "name": "R1377-146",
+    "owner": "WL",
+    "parentName": "R1377-146",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "46"
+    ],
+    "relatedStops": [
+     1377
+    ],
+    "time": {
+     "end": "2026-12-17T19:38:00.000+0100",
+     "start": "2026-12-17T18:39:17.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
+    "name": "R1378-146",
+    "owner": "WL",
+    "parentName": "R1378-146",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "46"
+    ],
+    "relatedStops": [
+     1378
+    ],
+    "time": {
+     "end": "2026-12-17T19:38:00.000+0100",
+     "start": "2026-12-17T18:39:17.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
+    "name": "R1379-146",
+    "owner": "WL",
+    "parentName": "R1379-146",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "46"
+    ],
+    "relatedStops": [
+     1379
+    ],
+    "time": {
+     "end": "2026-12-17T19:38:00.000+0100",
+     "start": "2026-12-17T18:39:17.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
+    "name": "R1380-146",
+    "owner": "WL",
+    "parentName": "R1380-146",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "46"
+    ],
+    "relatedStops": [
+     1380
+    ],
+    "time": {
+     "end": "2026-12-17T19:38:00.000+0100",
+     "start": "2026-12-17T18:39:17.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
+    "name": "R1381-146",
+    "owner": "WL",
+    "parentName": "R1381-146",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "46"
+    ],
+    "relatedStops": [
+     1381
+    ],
+    "time": {
+     "end": "2026-12-17T19:38:00.000+0100",
+     "start": "2026-12-17T18:39:17.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
+    "name": "R1382-146",
+    "owner": "WL",
+    "parentName": "R1382-146",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "46"
+    ],
+    "relatedStops": [
+     1382
+    ],
+    "time": {
+     "end": "2026-12-17T19:38:00.000+0100",
+     "start": "2026-12-17T18:39:17.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
    },
    {
     "alertCause": "undefined alert cause",
@@ -650,439 +1007,232 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nSchadhafter Pkw",
-    "name": "R1925-111",
+    "description": "Gleisschaden\nBetrieb ab Urban-Loritz-Platz",
+    "name": "R1441-149",
     "owner": "WL",
-    "parentName": "R1925-111",
+    "parentName": "R1441-149",
     "priority": "1",
     "reasonId": 0,
     "reasonName": "undefined",
     "refTrafficInfoCategoryId": 3,
     "relatedLines": [
-     "11"
+     "49"
     ],
     "relatedStops": [
-     1925
+     1441
     ],
     "time": {
-     "end": "2026-12-17T18:51:00.000+0100",
-     "start": "2026-12-17T17:52:13.000+0100"
+     "end": "2026-12-17T23:45:00.000+0100",
+     "start": "2026-12-17T18:42:47.000+0100"
     },
-    "title": "Fahrtbehinderung\nSchadhafter Pkw"
+    "title": "Gleisschaden\nBetrieb ab Urban-Loritz-Platz"
    },
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nSchadhafter Pkw",
-    "name": "R1925-170",
+    "description": "Gleisschaden\nBetrieb ab Urban-Loritz-Platz",
+    "name": "R1442-149",
     "owner": "WL",
-    "parentName": "R1925-170",
+    "parentName": "R1442-149",
     "priority": "1",
     "reasonId": 0,
     "reasonName": "undefined",
     "refTrafficInfoCategoryId": 3,
     "relatedLines": [
-     "O"
+     "49"
     ],
     "relatedStops": [
-     1925
+     1442
     ],
     "time": {
-     "end": "2026-12-17T18:49:00.000+0100",
-     "start": "2026-12-17T17:50:13.000+0100"
+     "end": "2026-12-17T23:45:00.000+0100",
+     "start": "2026-12-17T18:42:47.000+0100"
     },
-    "title": "Fahrtbehinderung\nSchadhafter Pkw"
+    "title": "Gleisschaden\nBetrieb ab Urban-Loritz-Platz"
    },
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nSchadhafter Pkw",
-    "name": "R1926-111",
+    "description": "Gleisschaden\nBetrieb ab Urban-Loritz-Platz",
+    "name": "R1443-149",
     "owner": "WL",
-    "parentName": "R1926-111",
+    "parentName": "R1443-149",
     "priority": "1",
     "reasonId": 0,
     "reasonName": "undefined",
     "refTrafficInfoCategoryId": 3,
     "relatedLines": [
-     "11"
+     "49"
     ],
     "relatedStops": [
-     1926
+     1443
     ],
     "time": {
-     "end": "2026-12-17T18:51:00.000+0100",
-     "start": "2026-12-17T17:52:13.000+0100"
+     "end": "2026-12-17T23:45:00.000+0100",
+     "start": "2026-12-17T18:42:47.000+0100"
     },
-    "title": "Fahrtbehinderung\nSchadhafter Pkw"
+    "title": "Gleisschaden\nBetrieb ab Urban-Loritz-Platz"
    },
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nSchadhafter Pkw",
-    "name": "R1926-170",
+    "description": "Gleisschaden\nBetrieb ab Urban-Loritz-Platz",
+    "name": "R1444-149",
     "owner": "WL",
-    "parentName": "R1926-170",
+    "parentName": "R1444-149",
     "priority": "1",
     "reasonId": 0,
     "reasonName": "undefined",
     "refTrafficInfoCategoryId": 3,
     "relatedLines": [
-     "O"
+     "49"
     ],
     "relatedStops": [
-     1926
+     1444
     ],
     "time": {
-     "end": "2026-12-17T18:49:00.000+0100",
-     "start": "2026-12-17T17:50:13.000+0100"
+     "end": "2026-12-17T23:45:00.000+0100",
+     "start": "2026-12-17T18:42:47.000+0100"
     },
-    "title": "Fahrtbehinderung\nSchadhafter Pkw"
+    "title": "Gleisschaden\nBetrieb ab Urban-Loritz-Platz"
    },
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Schadhafter Pkw\nBetrieb ab Quellenplatz",
-    "name": "R1930-111",
+    "description": "Fahrtbehinderung\nGleisschaden",
+    "name": "R1477-149",
     "owner": "WL",
-    "parentName": "R1930-111",
+    "parentName": "R1477-149",
     "priority": "1",
     "reasonId": 0,
     "reasonName": "undefined",
     "refTrafficInfoCategoryId": 3,
     "relatedLines": [
-     "11"
+     "49"
     ],
     "relatedStops": [
-     1930
+     1477
     ],
     "time": {
-     "end": "2026-12-17T18:51:00.000+0100",
-     "start": "2026-12-17T17:52:44.000+0100"
+     "end": "2026-12-17T23:45:00.000+0100",
+     "start": "2026-12-17T18:42:16.000+0100"
     },
-    "title": "Schadhafter Pkw\nBetrieb ab Quellenplatz"
+    "title": "Fahrtbehinderung\nGleisschaden"
    },
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Schadhafter Pkw\nBetrieb ab Quellenplatz",
-    "name": "R1930-170",
+    "description": "Fahrtbehinderung\nGleisschaden",
+    "name": "R1478-149",
     "owner": "WL",
-    "parentName": "R1930-170",
+    "parentName": "R1478-149",
     "priority": "1",
     "reasonId": 0,
     "reasonName": "undefined",
     "refTrafficInfoCategoryId": 3,
     "relatedLines": [
-     "O"
+     "49"
     ],
     "relatedStops": [
-     1930
+     1478
     ],
     "time": {
-     "end": "2026-12-17T18:50:00.000+0100",
-     "start": "2026-12-17T17:50:43.000+0100"
+     "end": "2026-12-17T23:45:00.000+0100",
+     "start": "2026-12-17T18:42:16.000+0100"
     },
-    "title": "Schadhafter Pkw\nBetrieb ab Quellenplatz"
+    "title": "Fahrtbehinderung\nGleisschaden"
    },
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Schadhafter Pkw\nBetrieb ab Quellenplatz",
-    "name": "R1931-111",
+    "description": "Fahrtbehinderung\nGleisschaden",
+    "name": "R1479-149",
     "owner": "WL",
-    "parentName": "R1931-111",
+    "parentName": "R1479-149",
     "priority": "1",
     "reasonId": 0,
     "reasonName": "undefined",
     "refTrafficInfoCategoryId": 3,
     "relatedLines": [
-     "11"
+     "49"
     ],
     "relatedStops": [
-     1931
+     1479
     ],
     "time": {
-     "end": "2026-12-17T18:51:00.000+0100",
-     "start": "2026-12-17T17:49:13.000+0100"
+     "end": "2026-12-17T23:45:00.000+0100",
+     "start": "2026-12-17T18:42:16.000+0100"
     },
-    "title": "Schadhafter Pkw\nBetrieb ab Quellenplatz"
+    "title": "Fahrtbehinderung\nGleisschaden"
    },
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Schadhafter Pkw\nBetrieb ab Quellenplatz",
-    "name": "R1931-170",
+    "description": "Fahrtbehinderung\nGleisschaden",
+    "name": "R1480-149",
     "owner": "WL",
-    "parentName": "R1931-170",
+    "parentName": "R1480-149",
     "priority": "1",
     "reasonId": 0,
     "reasonName": "undefined",
     "refTrafficInfoCategoryId": 3,
     "relatedLines": [
-     "O"
+     "49"
     ],
     "relatedStops": [
-     1931
+     1480
     ],
     "time": {
-     "end": "2026-12-17T18:50:00.000+0100",
-     "start": "2026-12-17T17:50:43.000+0100"
+     "end": "2026-12-17T23:45:00.000+0100",
+     "start": "2026-12-17T18:42:16.000+0100"
     },
-    "title": "Schadhafter Pkw\nBetrieb ab Quellenplatz"
+    "title": "Fahrtbehinderung\nGleisschaden"
    },
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Schadhafter Pkw\nBetrieb ab Quellenplatz",
-    "name": "R1932-111",
+    "description": "Gleisschaden\nBetrieb ab Urban-Loritz-Platz",
+    "name": "R1486-149",
     "owner": "WL",
-    "parentName": "R1932-111",
+    "parentName": "R1486-149",
     "priority": "1",
     "reasonId": 0,
     "reasonName": "undefined",
     "refTrafficInfoCategoryId": 3,
     "relatedLines": [
-     "11"
+     "49"
     ],
     "relatedStops": [
-     1932
+     1486
     ],
     "time": {
-     "end": "2026-12-17T18:51:00.000+0100",
-     "start": "2026-12-17T17:49:13.000+0100"
+     "end": "2026-12-17T23:45:00.000+0100",
+     "start": "2026-12-17T18:42:47.000+0100"
     },
-    "title": "Schadhafter Pkw\nBetrieb ab Quellenplatz"
+    "title": "Gleisschaden\nBetrieb ab Urban-Loritz-Platz"
    },
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Schadhafter Pkw\nBetrieb ab Quellenplatz",
-    "name": "R1932-170",
+    "description": "Fahrtbehinderung\nGleisschaden",
+    "name": "R1487-149",
     "owner": "WL",
-    "parentName": "R1932-170",
+    "parentName": "R1487-149",
     "priority": "1",
     "reasonId": 0,
     "reasonName": "undefined",
     "refTrafficInfoCategoryId": 3,
     "relatedLines": [
-     "O"
+     "49"
     ],
     "relatedStops": [
-     1932
+     1487
     ],
     "time": {
-     "end": "2026-12-17T18:50:00.000+0100",
-     "start": "2026-12-17T17:50:43.000+0100"
+     "end": "2026-12-17T23:45:00.000+0100",
+     "start": "2026-12-17T18:42:16.000+0100"
     },
-    "title": "Schadhafter Pkw\nBetrieb ab Quellenplatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nSchadhafter Pkw",
-    "name": "R1933-111",
-    "owner": "WL",
-    "parentName": "R1933-111",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "11"
-    ],
-    "relatedStops": [
-     1933
-    ],
-    "time": {
-     "end": "2026-12-17T18:48:00.000+0100",
-     "start": "2026-12-17T17:49:13.000+0100"
-    },
-    "title": "Fahrtbehinderung\nSchadhafter Pkw"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Schadhafter Pkw\nZüge halten bei Linie 6 Richtung Burggasse",
-    "name": "R1933-170",
-    "owner": "WL",
-    "parentName": "R1933-170",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "O"
-    ],
-    "relatedStops": [
-     1933
-    ],
-    "time": {
-     "end": "2026-12-17T18:50:00.000+0100",
-     "start": "2026-12-17T17:51:13.000+0100"
-    },
-    "title": "Schadhafter Pkw\nZüge halten bei Linie 6 Richtung Burggasse"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Schadhafter Pkw\nBetrieb ab Quellenplatz",
-    "name": "R2231-111",
-    "owner": "WL",
-    "parentName": "R2231-111",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "11"
-    ],
-    "relatedStops": [
-     2231
-    ],
-    "time": {
-     "end": "2026-12-17T18:51:00.000+0100",
-     "start": "2026-12-17T17:52:43.000+0100"
-    },
-    "title": "Schadhafter Pkw\nBetrieb ab Quellenplatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Schadhafter Pkw\nBetrieb ab Quellenplatz",
-    "name": "R2232-111",
-    "owner": "WL",
-    "parentName": "R2232-111",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "11"
-    ],
-    "relatedStops": [
-     2232
-    ],
-    "time": {
-     "end": "2026-12-17T18:51:00.000+0100",
-     "start": "2026-12-17T17:52:43.000+0100"
-    },
-    "title": "Schadhafter Pkw\nBetrieb ab Quellenplatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Schadhafter Pkw\nBetrieb ab Quellenplatz",
-    "name": "R2244-111",
-    "owner": "WL",
-    "parentName": "R2244-111",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "11"
-    ],
-    "relatedStops": [
-     2244
-    ],
-    "time": {
-     "end": "2026-12-17T18:51:00.000+0100",
-     "start": "2026-12-17T17:52:43.000+0100"
-    },
-    "title": "Schadhafter Pkw\nBetrieb ab Quellenplatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nSchadhafter Pkw",
-    "name": "R2254-111",
-    "owner": "WL",
-    "parentName": "R2254-111",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "11"
-    ],
-    "relatedStops": [
-     2254
-    ],
-    "time": {
-     "end": "2026-12-17T18:51:00.000+0100",
-     "start": "2026-12-17T17:52:13.000+0100"
-    },
-    "title": "Fahrtbehinderung\nSchadhafter Pkw"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Schadhafter Pkw\nBetrieb ab Quellenplatz",
-    "name": "R2258-111",
-    "owner": "WL",
-    "parentName": "R2258-111",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "11"
-    ],
-    "relatedStops": [
-     2258
-    ],
-    "time": {
-     "end": "2026-12-17T18:51:00.000+0100",
-     "start": "2026-12-17T17:52:43.000+0100"
-    },
-    "title": "Schadhafter Pkw\nBetrieb ab Quellenplatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Schadhafter Pkw\nBetrieb ab Quellenplatz",
-    "name": "R2259-111",
-    "owner": "WL",
-    "parentName": "R2259-111",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "11"
-    ],
-    "relatedStops": [
-     2259
-    ],
-    "time": {
-     "end": "2026-12-17T18:51:00.000+0100",
-     "start": "2026-12-17T17:52:43.000+0100"
-    },
-    "title": "Schadhafter Pkw\nBetrieb ab Quellenplatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Schadhafter Pkw\nBetrieb ab Quellenplatz",
-    "name": "R2260-111",
-    "owner": "WL",
-    "parentName": "R2260-111",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "11"
-    ],
-    "relatedStops": [
-     2260
-    ],
-    "time": {
-     "end": "2026-12-17T18:51:00.000+0100",
-     "start": "2026-12-17T17:52:43.000+0100"
-    },
-    "title": "Schadhafter Pkw\nBetrieb ab Quellenplatz"
+    "title": "Fahrtbehinderung\nGleisschaden"
    },
    {
     "alertCause": "undefined alert cause",
@@ -1110,52 +1260,6 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Schadhafter Pkw\nBetrieb ab Quellenplatz",
-    "name": "R299-170",
-    "owner": "WL",
-    "parentName": "R299-170",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "O"
-    ],
-    "relatedStops": [
-     299
-    ],
-    "time": {
-     "end": "2026-12-17T18:50:00.000+0100",
-     "start": "2026-12-17T17:50:43.000+0100"
-    },
-    "title": "Schadhafter Pkw\nBetrieb ab Quellenplatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nSchadhafter Pkw",
-    "name": "R343-170",
-    "owner": "WL",
-    "parentName": "R343-170",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "O"
-    ],
-    "relatedStops": [
-     343
-    ],
-    "time": {
-     "end": "2026-12-17T18:49:00.000+0100",
-     "start": "2026-12-17T17:50:13.000+0100"
-    },
-    "title": "Fahrtbehinderung\nSchadhafter Pkw"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
     "description": "Bauarbeiten\nBetrieb ab Vivariumstraße 2",
     "name": "R3886-480",
     "owner": "WL",
@@ -1175,98 +1279,6 @@
      "start": "2026-12-17T00:00:11.000+0100"
     },
     "title": "Bauarbeiten\nBetrieb ab Vivariumstraße 2"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nSchadhafter Pkw",
-    "name": "R404-111",
-    "owner": "WL",
-    "parentName": "R404-111",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "11"
-    ],
-    "relatedStops": [
-     404
-    ],
-    "time": {
-     "end": "2026-12-17T18:48:00.000+0100",
-     "start": "2026-12-17T17:49:12.000+0100"
-    },
-    "title": "Fahrtbehinderung\nSchadhafter Pkw"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nSchadhafter Pkw",
-    "name": "R405-111",
-    "owner": "WL",
-    "parentName": "R405-111",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "11"
-    ],
-    "relatedStops": [
-     405
-    ],
-    "time": {
-     "end": "2026-12-17T18:48:00.000+0100",
-     "start": "2026-12-17T17:49:12.000+0100"
-    },
-    "title": "Fahrtbehinderung\nSchadhafter Pkw"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nSchadhafter Pkw",
-    "name": "R406-111",
-    "owner": "WL",
-    "parentName": "R406-111",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "11"
-    ],
-    "relatedStops": [
-     406
-    ],
-    "time": {
-     "end": "2026-12-17T18:48:00.000+0100",
-     "start": "2026-12-17T17:49:12.000+0100"
-    },
-    "title": "Fahrtbehinderung\nSchadhafter Pkw"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nSchadhafter Pkw",
-    "name": "R423-111",
-    "owner": "WL",
-    "parentName": "R423-111",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "11"
-    ],
-    "relatedStops": [
-     423
-    ],
-    "time": {
-     "end": "2026-12-17T18:51:00.000+0100",
-     "start": "2026-12-17T17:52:12.000+0100"
-    },
-    "title": "Fahrtbehinderung\nSchadhafter Pkw"
    },
    {
     "alertCause": "undefined alert cause",
