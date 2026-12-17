@@ -462,18 +462,18 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
-    "title": "11: Verkehrsunfall",
-    "description": "Linie 11: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "title": "13A: Verkehrsüberlastung",
+    "description": "Linie 13A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsüberlastung.",
     "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "e8e33c76113077bad68986b313e50b4fb03e2a76a6eda7c74d06c76b1a1f1f46",
-    "pubDate": "2026-12-17T07:45:00+01:00",
-    "starts_at": "2026-12-17T07:45:00+01:00",
+    "guid": "0b00fe24c2dd37aaf07ae252d80374592513223744f2d6ecc3fa197c58c6de52",
+    "pubDate": "2026-12-17T09:23:00+01:00",
+    "starts_at": "2026-12-17T09:23:00+01:00",
     "ends_at": null,
-    "_identity": "wl|störung|L=11|D=2026-12-17|TK=11 verkehrsunfall",
+    "_identity": "wl|störung|L=13A|D=2026-12-17|TK=13a verkehrsüberlastung",
     "_wl_ids": [
-      "I20261217-0007"
+      "I20261217-0014"
     ],
-    "_incident_start": "2026-12-17T07:45:00+01:00"
+    "_incident_start": "2026-12-17T09:23:00+01:00"
   },
   {
     "source": "Wiener Linien",
@@ -514,22 +514,6 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
-    "title": "6: Verkehrsunfall",
-    "description": "Linie 6: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "0db792f9373b33394ac9cbd54fe89c56f58770700c324d59539bd75f7e841cff",
-    "pubDate": "2026-12-17T07:45:00+01:00",
-    "starts_at": "2026-12-17T07:45:00+01:00",
-    "ends_at": null,
-    "_identity": "wl|störung|L=6|D=2026-12-17|TK=6 verkehrsunfall",
-    "_wl_ids": [
-      "I20261217-0007"
-    ],
-    "_incident_start": "2026-12-17T07:45:00+01:00"
-  },
-  {
-    "source": "Wiener Linien",
-    "category": "Störung",
     "title": "74A: Einstieg Leberstraße vor S-Bahn-Gebäude",
     "description": "Bauarbeiten\nEinstieg Leberstraße vor S-Bahn-Gebäude",
     "link": "https://www.wienerlinien.at/betriebsinfo",
@@ -554,6 +538,22 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
+    "title": "92A: Feuerwehreinsatz",
+    "description": "Linie 92A: Fahrtbehinderung in beiden Richtungen. Grund: Feuerwehreinsatz im Bereich Schüttaustraße 47.",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "08a45da951e2623523bc1c7a7fbc6c0bdeadb8137b62b74c520b14efba3da95c",
+    "pubDate": "2026-12-17T09:19:00+01:00",
+    "starts_at": "2026-12-17T09:19:00+01:00",
+    "ends_at": null,
+    "_identity": "wl|störung|L=92A|D=2026-12-17|TK=feuerwehreinsatz",
+    "_wl_ids": [
+      "I20261217-0013"
+    ],
+    "_incident_start": "2026-12-17T09:19:00+01:00"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
     "title": "U1: Rettungseinsatz",
     "description": "Linie U1: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
     "link": "https://www.wienerlinien.at/betriebsinfo",
@@ -566,6 +566,22 @@
       "I20261217-0010"
     ],
     "_incident_start": "2026-12-17T08:24:00+01:00"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
+    "title": "U2: Schadhaftes Fahrzeug",
+    "description": "Linie U2: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "0505b555ec2855a7d37b804362163224564a7f4070933c4fa66bf65a2a17d104",
+    "pubDate": "2026-12-17T09:04:00+01:00",
+    "starts_at": "2026-12-17T09:04:00+01:00",
+    "ends_at": null,
+    "_identity": "wl|störung|L=U2|D=2026-12-17|TK=u2 schadhaftes fahrzeug",
+    "_wl_ids": [
+      "I20261217-0012"
+    ],
+    "_incident_start": "2026-12-17T09:04:00+01:00"
   },
   {
     "source": "Wiener Linien",
