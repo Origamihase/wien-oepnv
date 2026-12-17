@@ -6,7 +6,7 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261217-0019-F01, I20261217-0019-F02, I20261217-0023, I20261217-0024-F01, I20261217-0026, I20261217-0009, I20261217-0025, I20261217-0027, I20261217-0021-F01"
+    "trafficInfoNameList": "I20261217-0023, I20261217-0024-F01, I20261217-0026, I20261217-0019-F02, I20261217-0009, I20261217-0025, I20261217-0027"
    },
    {
     "id": 3,
@@ -81,51 +81,6 @@
     "alertCauseId": 3,
     "attributes": {
      "relatedLineTypes": {
-      "10": "ptTram"
-     }
-    },
-    "description": "Linie 10: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 10: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 10: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 10: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "10: Polizeieinsatz"
-      }
-     }
-    ],
-    "name": "I20261217-0019-F01",
-    "owner": "WL",
-    "parentName": "I20261217-0019",
-    "priority": "1",
-    "reasonId": 47,
-    "reasonName": "Polizeieinsatz",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "10"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 110,
-      "lineName": "10",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-17T13:49:00.000+0100",
-     "lastUpdate": "2026-12-17T13:49:00.000+0100",
-     "resume": "2026-12-17T13:49:00.000+0100",
-     "start": "2026-12-17T12:21:00.000+0100"
-    },
-    "title": "10: Polizeieinsatz"
-   },
-   {
-    "alertCause": "police activity",
-    "alertCauseId": 3,
-    "attributes": {
-     "relatedLineTypes": {
       "52": "ptTram"
      }
     },
@@ -160,58 +115,11 @@
     "status": "active",
     "time": {
      "created": "2026-12-17T13:49:00.000+0100",
-     "lastUpdate": "2026-12-17T13:49:00.000+0100",
-     "resume": "2026-12-17T13:49:00.000+0100",
+     "end": "2026-12-17T15:32:00.000+0100",
+     "lastUpdate": "2026-12-17T15:17:00.000+0100",
      "start": "2026-12-17T12:21:00.000+0100"
     },
     "title": "52: Polizeieinsatz"
-   },
-   {
-    "alertCause": "vehicle on the line",
-    "alertCauseId": 71,
-    "attributes": {
-     "relatedLineTypes": {
-      "38A": "ptBusCity"
-     }
-    },
-    "description": "Linie 38A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 38A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 38A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 38A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "38A: Falschparker"
-      }
-     }
-    ],
-    "location": "Sandgasse",
-    "name": "I20261217-0021-F01",
-    "owner": "WL",
-    "parentName": "I20261217-0021",
-    "priority": "1",
-    "reasonId": 25,
-    "reasonName": "Falschparker",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "38A"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 438,
-      "lineName": "38A",
-      "vehicleType": "ptBusCity"
-     }
-    ],
-    "status": "resolved",
-    "time": {
-     "created": "2026-12-17T13:25:00.000+0100",
-     "end": "2026-12-17T15:00:00.000+0100",
-     "lastUpdate": "2026-12-17T15:00:00.000+0100",
-     "resume": "2026-12-17T15:00:00.000+0100",
-     "start": "2026-12-17T13:15:00.000+0100"
-    },
-    "title": "38A: Falschparker"
    },
    {
     "alertCause": "police activity",
