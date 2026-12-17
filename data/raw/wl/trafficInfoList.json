@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261217-0018, I20261217-0014, I20261217-0009, I20261217-0017, I20261217-0020, I20261217-0019"
+    "trafficInfoNameList": "I20261217-0022-F01, I20261217-0022-F02, I20261217-0022, I20261217-0014, I20261217-0009, I20261217-0017, I20261217-0020, I20261217-0019, I20261217-0021-F01"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R293-474, R3886-480, R1694-463, R1794-463, R578-110, R579-110, R570-110, R579-152, R578-152, R1542-152, R1539-152, R1465-152, R1553-152, R1556-152, R1558-152, R1537-152, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R293-474, R3886-480, R1694-463, R1794-463, R578-110, R579-110, R570-110, R579-152, R578-152, R1539-152, R1542-152, R1465-152, R1553-152, R1556-152, R1558-152, R1537-152, R396-118, R508-118, R482-118, R464-118, R462-118, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -167,52 +167,6 @@
     "title": "48A: Rettungseinsatz"
    },
    {
-    "alertCause": "miscellaneous",
-    "alertCauseId": 137,
-    "attributes": {
-     "relatedLineTypes": {
-      "U3": "ptMetro"
-     }
-    },
-    "description": "Linie U3: Unregelmäßige Intervalle in beiden Richtungen. Grund: Betriebsstörung.",
-    "descriptionHTML": "<p><strong>Linie U3:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Betriebsstörung.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p><strong>Linie U3:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Betriebsstörung.</p>",
-       "descriptionPlain": "Linie U3: Unregelmäßige Intervalle in beiden Richtungen. Grund: Betriebsstörung.",
-       "title": "U3: Betriebsstörung"
-      }
-     }
-    ],
-    "name": "I20261217-0018",
-    "owner": "WL",
-    "parentName": "I20261217-0018",
-    "priority": "1",
-    "reasonId": 14,
-    "reasonName": "Betriebsstörung",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "U3"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 303,
-      "lineName": "U3",
-      "vehicleType": "ptMetro"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-17T11:40:00.000+0100",
-     "end": "2026-12-17T13:10:00.000+0100",
-     "lastUpdate": "2026-12-17T12:48:00.000+0100",
-     "resume": "2026-12-17T11:40:00.000+0100",
-     "start": "2026-12-17T11:40:00.000+0100"
-    },
-    "title": "U3: Betriebsstörung"
-   },
-   {
     "alertCause": "police activity",
     "alertCauseId": 3,
     "attributes": {
@@ -308,6 +262,195 @@
     "title": "40A: Polizeieinsatz"
    },
    {
+    "alertCause": "vehicle on the line",
+    "alertCauseId": 71,
+    "attributes": {
+     "relatedLineTypes": {
+      "38A": "ptBusCity"
+     }
+    },
+    "description": "Linie 38A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 38A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 38A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 38A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "38A: Falschparker"
+      }
+     }
+    ],
+    "location": "Sandgasse",
+    "name": "I20261217-0021-F01",
+    "owner": "WL",
+    "parentName": "I20261217-0021",
+    "priority": "1",
+    "reasonId": 25,
+    "reasonName": "Falschparker",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "38A"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 438,
+      "lineName": "38A",
+      "vehicleType": "ptBusCity"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-17T13:25:00.000+0100",
+     "lastUpdate": "2026-12-17T13:25:00.000+0100",
+     "resume": "2026-12-17T13:25:00.000+0100",
+     "start": "2026-12-17T13:15:00.000+0100"
+    },
+    "title": "38A: Falschparker"
+   },
+   {
+    "alertCause": "emergency medical services",
+    "alertCauseId": 14,
+    "attributes": {
+     "relatedLineTypes": {
+      "18": "ptTram",
+      "6": "ptTram"
+     }
+    },
+    "description": "Linie 6: Fahrtbehinderung in Richtung Burggasse, Stadthalle U. Linie 18: Fahrtbehinderung in Richtung Burggasse, Stadthalle U. Voraussichtliche Dauer: 14:00 Uhr. Grund: Rettungseinsatz.",
+    "descriptionHTML": "<p><strong>Linie 6:</strong><br>Fahrtbehinderung in Richtung Burggasse, Stadthalle U.<br><strong>Linie 18:</strong><br>Fahrtbehinderung in Richtung Burggasse, Stadthalle U.<br></p><p>Voraussichtliche Dauer: 14:00 Uhr.</p><p>Grund: Rettungseinsatz.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p><strong>Linie 6:</strong><br>Fahrtbehinderung in Richtung Burggasse, Stadthalle U.<br><strong>Linie 18:</strong><br>Fahrtbehinderung in Richtung Burggasse, Stadthalle U.<br></p><p>Voraussichtliche Dauer: 14:00 Uhr.</p><p>Grund: Rettungseinsatz.</p>",
+       "descriptionPlain": "Linie 6: Fahrtbehinderung in Richtung Burggasse, Stadthalle U. Linie 18: Fahrtbehinderung in Richtung Burggasse, Stadthalle U. Voraussichtliche Dauer: 14:00 Uhr. Grund: Rettungseinsatz.",
+       "title": "6, 18: Rettungseinsatz"
+      }
+     }
+    ],
+    "name": "I20261217-0022",
+    "owner": "WL",
+    "parentName": "I20261217-0022",
+    "priority": "1",
+    "reasonId": 9,
+    "reasonName": "Rettungseinsatz",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "6",
+     "18"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 106,
+      "lineName": "6",
+      "vehicleType": "ptTram"
+     },
+     {
+      "lineId": 118,
+      "lineName": "18",
+      "vehicleType": "ptTram"
+     }
+    ],
+    "status": "resolved",
+    "time": {
+     "created": "2026-12-17T13:23:00.000+0100",
+     "end": "2026-12-17T13:29:00.000+0100",
+     "lastUpdate": "2026-12-17T13:29:00.000+0100",
+     "resume": "2026-12-17T13:29:00.000+0100",
+     "start": "2026-12-17T13:21:00.000+0100"
+    },
+    "title": "6, 18: Rettungseinsatz"
+   },
+   {
+    "alertCause": "emergency medical services",
+    "alertCauseId": 14,
+    "attributes": {
+     "relatedLineTypes": {
+      "6": "ptTram"
+     }
+    },
+    "description": "Linie 6: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 6: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 6: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 6: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "6: Rettungseinsatz"
+      }
+     }
+    ],
+    "name": "I20261217-0022-F01",
+    "owner": "WL",
+    "parentName": "I20261217-0022",
+    "priority": "1",
+    "reasonId": 9,
+    "reasonName": "Rettungseinsatz",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "6"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 106,
+      "lineName": "6",
+      "vehicleType": "ptTram"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-17T13:29:00.000+0100",
+     "lastUpdate": "2026-12-17T13:29:00.000+0100",
+     "resume": "2026-12-17T13:29:00.000+0100",
+     "start": "2026-12-17T13:21:00.000+0100"
+    },
+    "title": "6: Rettungseinsatz"
+   },
+   {
+    "alertCause": "emergency medical services",
+    "alertCauseId": 14,
+    "attributes": {
+     "relatedLineTypes": {
+      "18": "ptTram"
+     }
+    },
+    "description": "Linie 18: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 18: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 18: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 18: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "18: Rettungseinsatz"
+      }
+     }
+    ],
+    "name": "I20261217-0022-F02",
+    "owner": "WL",
+    "parentName": "I20261217-0022",
+    "priority": "1",
+    "reasonId": 9,
+    "reasonName": "Rettungseinsatz",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "18"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 118,
+      "lineName": "18",
+      "vehicleType": "ptTram"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-17T13:29:00.000+0100",
+     "lastUpdate": "2026-12-17T13:29:00.000+0100",
+     "resume": "2026-12-17T13:29:00.000+0100",
+     "start": "2026-12-17T13:21:00.000+0100"
+    },
+    "title": "18: Rettungseinsatz"
+   },
+   {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
     "description": "Polizeieinsatz\nBetrieb ab Anschützgasse",
@@ -325,7 +468,7 @@
      1465
     ],
     "time": {
-     "end": "2026-12-17T13:31:00.000+0100",
+     "end": "2026-12-17T14:30:00.000+0100",
      "start": "2026-12-17T12:31:41.000+0100"
     },
     "title": "Polizeieinsatz\nBetrieb ab Anschützgasse"
@@ -348,7 +491,7 @@
      1537
     ],
     "time": {
-     "end": "2026-12-17T13:31:00.000+0100",
+     "end": "2026-12-17T14:30:00.000+0100",
      "start": "2026-12-17T12:32:11.000+0100"
     },
     "title": "Polizeieinsatz\nUmleitung nach Unter St. Veit"
@@ -371,7 +514,7 @@
      1539
     ],
     "time": {
-     "end": "2026-12-17T13:30:00.000+0100",
+     "end": "2026-12-17T14:30:00.000+0100",
      "start": "2026-12-17T12:31:11.000+0100"
     },
     "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
@@ -394,7 +537,7 @@
      1542
     ],
     "time": {
-     "end": "2026-12-17T13:30:00.000+0100",
+     "end": "2026-12-17T14:30:00.000+0100",
      "start": "2026-12-17T12:31:11.000+0100"
     },
     "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
@@ -417,7 +560,7 @@
      1553
     ],
     "time": {
-     "end": "2026-12-17T13:31:00.000+0100",
+     "end": "2026-12-17T14:30:00.000+0100",
      "start": "2026-12-17T12:31:41.000+0100"
     },
     "title": "Polizeieinsatz\nBetrieb ab Anschützgasse"
@@ -440,7 +583,7 @@
      1556
     ],
     "time": {
-     "end": "2026-12-17T13:31:00.000+0100",
+     "end": "2026-12-17T14:30:00.000+0100",
      "start": "2026-12-17T12:31:41.000+0100"
     },
     "title": "Polizeieinsatz\nBetrieb ab Anschützgasse"
@@ -463,7 +606,7 @@
      1558
     ],
     "time": {
-     "end": "2026-12-17T13:31:00.000+0100",
+     "end": "2026-12-17T14:30:00.000+0100",
      "start": "2026-12-17T12:31:41.000+0100"
     },
     "title": "Polizeieinsatz\nBetrieb ab Anschützgasse"
@@ -563,6 +706,121 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
+    "name": "R396-118",
+    "owner": "WL",
+    "parentName": "R396-118",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "18"
+    ],
+    "relatedStops": [
+     396
+    ],
+    "time": {
+     "end": "2026-12-17T14:27:00.000+0100",
+     "start": "2026-12-17T13:28:16.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
+    "name": "R462-118",
+    "owner": "WL",
+    "parentName": "R462-118",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "18"
+    ],
+    "relatedStops": [
+     462
+    ],
+    "time": {
+     "end": "2026-12-17T14:27:00.000+0100",
+     "start": "2026-12-17T13:28:16.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
+    "name": "R464-118",
+    "owner": "WL",
+    "parentName": "R464-118",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "18"
+    ],
+    "relatedStops": [
+     464
+    ],
+    "time": {
+     "end": "2026-12-17T14:27:00.000+0100",
+     "start": "2026-12-17T13:28:16.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
+    "name": "R482-118",
+    "owner": "WL",
+    "parentName": "R482-118",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "18"
+    ],
+    "relatedStops": [
+     482
+    ],
+    "time": {
+     "end": "2026-12-17T14:27:00.000+0100",
+     "start": "2026-12-17T13:28:16.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
+    "name": "R508-118",
+    "owner": "WL",
+    "parentName": "R508-118",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "18"
+    ],
+    "relatedStops": [
+     508
+    ],
+    "time": {
+     "end": "2026-12-17T14:27:00.000+0100",
+     "start": "2026-12-17T13:28:16.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
     "description": "Polizeieinsatz\nBetrieb ab Penzinger Straße",
     "name": "R570-110",
     "owner": "WL",
@@ -578,7 +836,7 @@
      570
     ],
     "time": {
-     "end": "2026-12-17T13:29:00.000+0100",
+     "end": "2026-12-17T14:30:00.000+0100",
      "start": "2026-12-17T12:30:40.000+0100"
     },
     "title": "Polizeieinsatz\nBetrieb ab Penzinger Straße"
@@ -601,7 +859,7 @@
      578
     ],
     "time": {
-     "end": "2026-12-17T13:28:00.000+0100",
+     "end": "2026-12-17T14:30:00.000+0100",
      "start": "2026-12-17T12:29:40.000+0100"
     },
     "title": "Polizeieinsatz\nBetrieb ab Hütteldorfer Straße >"
@@ -624,7 +882,7 @@
      578
     ],
     "time": {
-     "end": "2026-12-17T13:30:00.000+0100",
+     "end": "2026-12-17T14:30:00.000+0100",
      "start": "2026-12-17T12:31:10.000+0100"
     },
     "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
@@ -647,7 +905,7 @@
      579
     ],
     "time": {
-     "end": "2026-12-17T13:28:00.000+0100",
+     "end": "2026-12-17T14:30:00.000+0100",
      "start": "2026-12-17T12:29:40.000+0100"
     },
     "title": "Polizeieinsatz\nBetrieb ab Hütteldorfer Straße >"
@@ -670,7 +928,7 @@
      579
     ],
     "time": {
-     "end": "2026-12-17T13:30:00.000+0100",
+     "end": "2026-12-17T14:30:00.000+0100",
      "start": "2026-12-17T12:31:10.000+0100"
     },
     "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
