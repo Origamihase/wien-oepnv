@@ -6,7 +6,7 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261217-0031-F01, I20261217-0033-F01, I20261217-0030, I20261217-0024-F01, I20261217-0029-F02, I20261217-0009, I20261217-0032, I20261217-0034, I20261217-0035, I20261217-0028"
+    "trafficInfoNameList": "I20261217-0031-F01, I20261217-0033-F01, I20261217-0037, I20261217-0029-F02, I20261217-0009, I20261217-0034, I20261217-0035, I20261217-0036, I20261217-0039-F01, I20261217-0028"
    },
    {
     "id": 3,
@@ -75,54 +75,6 @@
      "start": "2026-12-17T08:01:00.000+0100"
     },
     "title": "63A, 10A: Bauarbeiten"
-   },
-   {
-    "alertCause": "miscellaneous",
-    "alertCauseId": 137,
-    "attributes": {
-     "relatedLineTypes": {
-      "U1": "ptMetro"
-     }
-    },
-    "description": "Linie U1: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie U1: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie U1: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie U1: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "U1: Betriebsstörung"
-      }
-     }
-    ],
-    "name": "I20261217-0024-F01",
-    "owner": "WL",
-    "parentName": "I20261217-0024",
-    "priority": "1",
-    "reasonId": 14,
-    "reasonName": "Betriebsstörung",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "U1"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 301,
-      "lineName": "U1",
-      "vehicleType": "ptMetro"
-     }
-    ],
-    "relatedStops": [
-     4182
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-17T14:45:00.000+0100",
-     "lastUpdate": "2026-12-17T14:45:00.000+0100",
-     "resume": "2026-12-17T14:45:00.000+0100",
-     "start": "2026-12-17T14:44:00.000+0100"
-    },
-    "title": "U1: Betriebsstörung"
    },
    {
     "alertCause": "heavy traffic",
@@ -216,52 +168,6 @@
     "title": "60: Schadhafter PKW"
    },
    {
-    "alertCause": "heavy traffic",
-    "alertCauseId": 60,
-    "attributes": {
-     "relatedLineTypes": {
-      "48A": "ptBusCity"
-     }
-    },
-    "description": "Linie 48A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsüberlastung.",
-    "descriptionHTML": "<p>Linie 48A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Verkehrsüberlastung.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 48A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Verkehrsüberlastung.</p>",
-       "descriptionPlain": "Linie 48A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsüberlastung.",
-       "title": "48A: Verkehrsüberlastung"
-      }
-     }
-    ],
-    "name": "I20261217-0030",
-    "owner": "WL",
-    "parentName": "I20261217-0030",
-    "priority": "1",
-    "reasonId": 46,
-    "reasonName": "Verkehrsüberlastung",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "48A"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 448,
-      "lineName": "48A",
-      "vehicleType": "ptBusCity"
-     }
-    ],
-    "status": "resolved",
-    "time": {
-     "created": "2026-12-17T16:29:00.000+0100",
-     "end": "2026-12-17T16:59:00.000+0100",
-     "lastUpdate": "2026-12-17T16:59:00.000+0100",
-     "resume": "2026-12-17T16:29:00.000+0100",
-     "start": "2026-12-17T16:29:00.000+0100"
-    },
-    "title": "48A: Verkehrsüberlastung"
-   },
-   {
     "alertCause": "defective vehicle",
     "alertCauseId": 53,
     "attributes": {
@@ -308,52 +214,6 @@
      "start": "2026-12-17T16:28:00.000+0100"
     },
     "title": "U2: Schadhaftes Fahrzeug"
-   },
-   {
-    "alertCause": "police activity",
-    "alertCauseId": 3,
-    "attributes": {
-     "relatedLineTypes": {
-      "67A": "ptBusCity"
-     }
-    },
-    "description": "Linie 67A: Unregelmäßige in beiden Richtungen. Grund: Polizeieinsatz.",
-    "descriptionHTML": "<p>Linie 67A:<br>Unregelmäßige in beiden Richtungen. <br><br>Grund: Polizeieinsatz.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 67A:<br>Unregelmäßige in beiden Richtungen. <br><br>Grund: Polizeieinsatz.</p>",
-       "descriptionPlain": "Linie 67A: Unregelmäßige in beiden Richtungen. Grund: Polizeieinsatz.",
-       "title": "67A: Polizeieinsatz"
-      }
-     }
-    ],
-    "location": "Vösendorfer Straße",
-    "name": "I20261217-0032",
-    "owner": "WL",
-    "parentName": "I20261217-0032",
-    "priority": "1",
-    "reasonId": 47,
-    "reasonName": "Polizeieinsatz",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "67A"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 467,
-      "lineName": "67A",
-      "vehicleType": "ptBusCity"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-17T16:33:00.000+0100",
-     "lastUpdate": "2026-12-17T16:33:00.000+0100",
-     "resume": "2026-12-17T16:32:00.000+0100",
-     "start": "2026-12-17T16:32:00.000+0100"
-    },
-    "title": "67A: Polizeieinsatz"
    },
    {
     "alertCause": "defective vehicle",
@@ -492,6 +352,141 @@
      "start": "2026-12-17T16:57:00.000+0100"
     },
     "title": "57A: Schadhafter PKW"
+   },
+   {
+    "alertCause": "heavy traffic",
+    "alertCauseId": 60,
+    "attributes": {
+     "relatedLineTypes": {
+      "7A": "ptBusCity"
+     }
+    },
+    "description": "Linie 7A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsüberlastung.",
+    "descriptionHTML": "<p>Linie 7A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Verkehrsüberlastung.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 7A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Verkehrsüberlastung.</p>",
+       "descriptionPlain": "Linie 7A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsüberlastung.",
+       "title": "7A: Verkehrsüberlastung"
+      }
+     }
+    ],
+    "name": "I20261217-0036",
+    "owner": "WL",
+    "parentName": "I20261217-0036",
+    "priority": "1",
+    "reasonId": 46,
+    "reasonName": "Verkehrsüberlastung",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "7A"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 407,
+      "lineName": "7A",
+      "vehicleType": "ptBusCity"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-17T17:00:00.000+0100",
+     "lastUpdate": "2026-12-17T17:00:00.000+0100",
+     "resume": "2026-12-17T17:00:00.000+0100",
+     "start": "2026-12-17T17:00:00.000+0100"
+    },
+    "title": "7A: Verkehrsüberlastung"
+   },
+   {
+    "alertCause": "emergency medical services",
+    "alertCauseId": 14,
+    "attributes": {
+     "relatedLineTypes": {
+      "36B": "ptBusCity"
+     }
+    },
+    "description": "Linie 36B: Unregelmäßige Intervalle in beiden Richtungen. Grund: Rettungseinsatz.",
+    "descriptionHTML": "<p>Linie 36B:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Rettungseinsatz.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 36B:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Rettungseinsatz.</p>",
+       "descriptionPlain": "Linie 36B: Unregelmäßige Intervalle in beiden Richtungen. Grund: Rettungseinsatz.",
+       "title": "36B: Rettungseinsatz"
+      }
+     }
+    ],
+    "name": "I20261217-0037",
+    "owner": "WL",
+    "parentName": "I20261217-0037",
+    "priority": "1",
+    "reasonId": 9,
+    "reasonName": "Rettungseinsatz",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "36B"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 236,
+      "lineName": "36B",
+      "vehicleType": "ptBusCity"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-17T17:05:00.000+0100",
+     "lastUpdate": "2026-12-17T17:05:00.000+0100",
+     "resume": "2026-12-17T17:04:00.000+0100",
+     "start": "2026-12-17T17:04:00.000+0100"
+    },
+    "title": "36B: Rettungseinsatz"
+   },
+   {
+    "alertCause": "defective vehicle",
+    "alertCauseId": 53,
+    "attributes": {
+     "relatedLineTypes": {
+      "U1": "ptMetro"
+     }
+    },
+    "description": "Linie U1: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie U1: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie U1: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie U1: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "U1: Schadhaftes Fahrzeug"
+      }
+     }
+    ],
+    "name": "I20261217-0039-F01",
+    "owner": "WL",
+    "parentName": "I20261217-0039",
+    "priority": "1",
+    "reasonId": 20,
+    "reasonName": "Schadhaftes Fahrzeug",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "U1"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 301,
+      "lineName": "U1",
+      "vehicleType": "ptMetro"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-17T17:16:00.000+0100",
+     "lastUpdate": "2026-12-17T17:16:00.000+0100",
+     "resume": "2026-12-17T17:16:00.000+0100",
+     "start": "2026-12-17T17:11:00.000+0100"
+    },
+    "title": "U1: Schadhaftes Fahrzeug"
    },
    {
     "alertCause": "undefined alert cause",
