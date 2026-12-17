@@ -6,7 +6,7 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261217-0054"
+    "trafficInfoNameList": "I20261217-0054, I20261217-0055"
    },
    {
     "id": 3,
@@ -63,14 +63,63 @@
     "relatedStops": [
      4185
     ],
-    "status": "active",
+    "status": "resolved",
     "time": {
      "created": "2026-12-17T21:47:00.000+0100",
-     "lastUpdate": "2026-12-17T21:47:00.000+0100",
+     "end": "2026-12-17T22:30:00.000+0100",
+     "lastUpdate": "2026-12-17T22:30:00.000+0100",
      "resume": "2026-12-17T21:46:00.000+0100",
      "start": "2026-12-17T21:46:00.000+0100"
     },
     "title": "U1: Polizeieinsatz"
+   },
+   {
+    "alertCause": "police activity",
+    "alertCauseId": 3,
+    "attributes": {
+     "relatedLineTypes": {
+      "U4": "ptMetro"
+     }
+    },
+    "description": "Linie U4: Unregelmäßige Intervalle in beiden Richtungen. Grund: Polizeieinsatz.",
+    "descriptionHTML": "<p><strong>Linie U4:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Polizeieinsatz.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p><strong>Linie U4:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Polizeieinsatz.</p>",
+       "descriptionPlain": "Linie U4: Unregelmäßige Intervalle in beiden Richtungen. Grund: Polizeieinsatz.",
+       "title": "U4: Polizeieinsatz"
+      }
+     }
+    ],
+    "name": "I20261217-0055",
+    "owner": "WL",
+    "parentName": "I20261217-0055",
+    "priority": "1",
+    "reasonId": 47,
+    "reasonName": "Polizeieinsatz",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "U4"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 304,
+      "lineName": "U4",
+      "vehicleType": "ptMetro"
+     }
+    ],
+    "relatedStops": [
+     4435
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-17T22:32:00.000+0100",
+     "lastUpdate": "2026-12-17T22:32:00.000+0100",
+     "resume": "2026-12-17T22:32:00.000+0100",
+     "start": "2026-12-17T22:32:00.000+0100"
+    },
+    "title": "U4: Polizeieinsatz"
    },
    {
     "alertCause": "undefined alert cause",
