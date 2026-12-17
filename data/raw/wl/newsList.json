@@ -6,7 +6,7 @@
     "name": "aktuelles",
     "refPoiCategoryGroupId": 61,
     "title": "Aktuelles",
-    "trafficInfoNameList": "N20260209-0049, N20260209-3802, N20260209-4915, N20260211-5254, N20260210-5248, N20260223-5335, N20260224-5338, N20260513-5839, N20260610-5908, N20260610-5910, N20260610-5909, N20260623-5935, N20260625-5942, N20260702-5991, N20260817-6129, N20260820-6141, N20260821-6143, N20260825-6151, N20260831-6164, N20260831-6162, N20260831-6161, N20260918-6191, N20260923-6203, N20261006-6258, N20261007-6260, N20261023-0001, N20261104-0004, N20261105-0002, N20261111-0004, N20261111-0005, N20261012-6272, N20261118-0003, N20261119-0001, N20261120-0001, N20261123-0001, N20261124-0002, N20261130-0001, N20261204-0001, N20261210-0001, N20261202-0003, N20261202-0002, N20261211-0003, N20261211-0002, N20261202-0001, N20261209-0003, N20261211-0004, N20261201-0003, N20261216-0001, N20261113-0003"
+    "trafficInfoNameList": "N20260209-0049, N20260209-3802, N20260209-4915, N20260211-5254, N20260210-5248, N20260223-5335, N20260224-5338, N20260513-5839, N20260610-5908, N20260610-5910, N20260610-5909, N20260623-5935, N20260625-5942, N20260702-5991, N20260817-6129, N20260820-6141, N20260821-6143, N20260825-6151, N20260831-6164, N20260831-6162, N20260831-6161, N20260918-6191, N20260923-6203, N20261006-6258, N20261007-6260, N20261023-0001, N20261104-0004, N20261105-0002, N20261111-0004, N20261111-0005, N20261012-6272, N20261118-0003, N20261119-0001, N20261120-0001, N20261123-0001, N20261124-0002, N20261130-0001, N20261204-0001, N20261202-0003, N20261202-0002, N20261211-0003, N20261211-0002, N20261202-0001, N20261211-0004, N20261209-0003, N20261201-0003, N20261216-0001, N20261113-0003"
    },
    {
     "id": -1,
@@ -2304,52 +2304,6 @@
      "validFrom": "2026-12-15T12:00:00.000+0100"
     },
     "title": "16A: Netzänderung"
-   },
-   {
-    "alertCause": "unknown",
-    "alertCauseId": 0,
-    "description": "<p><strong><u>Haltestellenverlegung der Linie 47A in Richtung Unter-St.-Veit</u></strong></p><p><span style=\"color: rgba(0, 0, 0, 0.87);\"><br></span></p><p><strong><u>Haltestelle:</u></strong>&nbsp;Klinik Penzing</p><p><strong><u>Von:</u></strong>&nbsp;Sanatoriumstraße ggü. 2</p><p><strong><u>Nach:</u></strong>&nbsp;etwa 50 Meter in Richtung Raimannstraße</p><p><strong><u>Dauer:</u></strong>&nbsp;14. Dezember 2026, etwa 07:00 Uhr, bis 17. Dezember etwa 10:00 Uhr</p><p><strong><u>Grund:</u></strong>&nbsp;Straßenbau</p>",
-    "id": "N20261210-0001",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p><strong><u>Haltestellenverlegung der Linie 47A in Richtung Unter-St.-Veit</u></strong></p><p><span style=\"color: rgba(0, 0, 0, 0.87);\"><br></span></p><p><strong><u>Haltestelle:</u></strong>&nbsp;Klinik Penzing</p><p><strong><u>Von:</u></strong>&nbsp;Sanatoriumstraße ggü. 2</p><p><strong><u>Nach:</u></strong>&nbsp;etwa 50 Meter in Richtung Raimannstraße</p><p><strong><u>Dauer:</u></strong>&nbsp;14. Dezember 2026, etwa 07:00 Uhr, bis 17. Dezember etwa 10:00 Uhr</p><p><strong><u>Grund:</u></strong>&nbsp;Straßenbau</p>",
-       "descriptionPlain": "Haltestellenverlegung der Linie 47A in Richtung Unter-St.-Veit Haltestelle: Klinik Penzing Von: Sanatoriumstraße ggü. 2 Nach: etwa 50 Meter in Richtung Raimannstraße Dauer: 14. Dezember 2026, etwa 07:00 Uhr, bis 17. Dezember etwa 10:00 Uhr Grund: Straßenbau",
-       "title": "47A: Haltestellenverlegung"
-      }
-     }
-    ],
-    "location": {
-     "properties": {
-      "attributes": {},
-      "coordName": "WGS84",
-      "type": "news"
-     },
-     "type": "Feature"
-    },
-    "name": "N20261210-0001",
-    "reasonId": 223,
-    "reasonName": "Haltestellenverlegung",
-    "refPoiCategoryId": 13296,
-    "relatedLines": [
-     "47A"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 447,
-      "lineName": "47A",
-      "vehicleType": "ptBusCity"
-     }
-    ],
-    "relatedStops": [
-     2262
-    ],
-    "time": {
-     "end": "2026-12-17T10:00:00.000+0100",
-     "start": "2026-12-10T16:08:00.000+0100",
-     "validFrom": "2026-12-14T07:00:00.000+0100"
-    },
-    "title": "47A: Haltestellenverlegung"
    },
    {
     "alertCause": "undefined alert cause",

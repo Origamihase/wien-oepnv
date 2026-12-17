@@ -194,18 +194,6 @@
   {
     "source": "Wiener Linien",
     "category": "Hinweis",
-    "title": "47A: Haltestellenverlegung",
-    "description": "<p><strong><u>Haltestellenverlegung der Linie 47A in Richtung Unter-St.-Veit</u></strong></p><p><span style=\"color: rgba(0, 0, 0, 0.87);\"><br></span></p><p><strong><u>Haltestelle:</u></strong>&nbsp;Klinik Penzing</p><p><strong><u>Von:</u></strong>&nbsp;Sanatoriumstraße ggü. 2</p><p><strong><u>Nach:</u></strong>&nbsp;etwa 50 Meter in Richtung Raimannstraße</p><p><strong><u>Dauer:</u></strong>&nbsp;14. Dezember 2026, etwa 07:00 Uhr, bis 17. Dezember etwa 10:00 Uhr</p><p><strong><u>Grund:</u></strong>&nbsp;Straßenbau</p>",
-    "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "55b5822eba15af61ac0e58317fbe15164a9a4a4dbac9840ffa306432add0a3fa",
-    "pubDate": "2026-12-10T16:08:00+01:00",
-    "starts_at": "2026-12-14T00:00:00+01:00",
-    "ends_at": "2026-12-17T10:00:00+01:00",
-    "_identity": "wl|hinweis|L=47A|D=2026-12-14|TK=47a haltestellenverlegung"
-  },
-  {
-    "source": "Wiener Linien",
-    "category": "Hinweis",
     "title": "49A/50B: Hüttergasse",
     "description": "<p><strong><u>Haltestellenverlegung der Linien 49A und 50B in Richtung Wolfersberg bzw. Auhof</u></strong></p><p><strong><u>Haltestelle:</u></strong> Hüttergasse</p><p><strong><u>Von:</u></strong> Anzengruberstraße gegenüber 77a</p><p><strong><u>Nach:</u></strong> Hüttergasse 6A-6B</p><p><strong><u>Dauer:</u></strong> Ab 31. August 2026, etwa 08:00 Uhr bis 07. Dezember 2026, 11:30 Uhr</p><p><strong><u>Grund:</u></strong> Rohrleitungsarbeiten</p>",
     "link": "https://www.wienerlinien.at/betriebsinfo",
@@ -554,22 +542,6 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
-    "title": "U1: Rettungseinsatz",
-    "description": "Linie U1: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "06d928b6259b630b5aa902619b8ef0f371b59418c370690f3d2cb86245f9f945",
-    "pubDate": "2026-12-17T08:24:00+01:00",
-    "starts_at": "2026-12-17T08:24:00+01:00",
-    "ends_at": null,
-    "_identity": "wl|störung|L=U1|D=2026-12-17|TK=rettungseinsatz",
-    "_wl_ids": [
-      "I20261217-0010"
-    ],
-    "_incident_start": "2026-12-17T08:24:00+01:00"
-  },
-  {
-    "source": "Wiener Linien",
-    "category": "Störung",
     "title": "U2: Schadhaftes Fahrzeug",
     "description": "Linie U2: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
     "link": "https://www.wienerlinien.at/betriebsinfo",
@@ -586,18 +558,18 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
-    "title": "U3: Verspätungen",
-    "description": "Linie U3: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
+    "title": "U3: Betriebsstörung",
+    "description": "Linie U3: Unregelmäßige Intervalle in beiden Richtungen. Grund: Betriebsstörung.",
     "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "4ebe4fd6bb521a383e433389a9ca22167c52d8ae91c269c548b85e8733e8bc6c",
-    "pubDate": "2026-12-17T07:32:00+01:00",
-    "starts_at": "2026-12-17T07:32:00+01:00",
+    "guid": "36cffa94f96b6e3d8a334c43e470046466e537318ef5020924c0a8c5f4e97c1f",
+    "pubDate": "2026-12-17T09:49:00+01:00",
+    "starts_at": "2026-12-17T09:49:00+01:00",
     "ends_at": null,
-    "_identity": "wl|störung|L=U3|D=2026-12-17|TK=u3 verspätungen",
+    "_identity": "wl|störung|L=U3|D=2026-12-17|TK=u3 betriebsstörung",
     "_wl_ids": [
-      "I20261217-0006"
+      "I20261217-0015"
     ],
-    "_incident_start": "2026-12-17T07:32:00+01:00"
+    "_incident_start": "2026-12-17T09:49:00+01:00"
   },
   {
     "source": "Wiener Linien",
@@ -608,7 +580,7 @@
     "guid": "5cd408f9640b7dfe2cf96f4adf196c7bf0b0ab497bc00d676505750e30ef6bf4",
     "pubDate": "2026-12-17T08:55:00+01:00",
     "starts_at": "2026-12-17T08:55:00+01:00",
-    "ends_at": null,
+    "ends_at": "2026-12-17T10:20:00+01:00",
     "_identity": "wl|störung|L=U4|D=2026-12-17|TK=u4 schadhaftes fahrzeug",
     "_wl_ids": [
       "I20261217-0011"
