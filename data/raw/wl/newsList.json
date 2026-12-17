@@ -1041,13 +1041,13 @@
    {
     "alertCause": "unknown",
     "alertCauseId": 0,
-    "description": "<p><strong><u>Haltestellenauflassung der Linie N31 in Richtung Schwedenplatz U</u></strong></p><p><strong><u>Haltestelle:</u></strong> Stammersdorf&nbsp;(Brünner Straße gegenüber 262)</p><p><strong><u>Dauer:</u></strong> Ab 30. September 2026, etwa 13:00 Uhr, bis voraussichtlich Mai 2027</p><p><strong><u>Grund:</u></strong> Rohrleitungsarbeiten</p><p><strong><u>Ersatz:</u></strong> Bitte verwenden Sie die Endhaltestelle im Bereich der Straßenbahnendstation</p>",
+    "description": "<p><strong><u>Haltestellenauflassung der Linie N31 in Richtung Schwedenplatz U</u></strong></p><p><strong><u>Haltestelle:</u></strong> Stammersdorf&nbsp;(Brünner Straße gegenüber 262)</p><p><strong><u>Dauer:</u></strong> Ab 30. September 2026, etwa 13:00 Uhr, bis voraussichtlich Mai 2027</p><p><strong><u>Grund:</u></strong> Rohrleitungsarbeiten</p><p><strong><u>Ersatz:</u></strong> Bitte verwenden Sie die Endhaltestelle im Bereich der Straßenbahnendstation (Bahnhofplatz)</p>",
     "id": "N20260923-6203",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p><strong><u>Haltestellenauflassung der Linie N31 in Richtung Schwedenplatz U</u></strong></p><p><strong><u>Haltestelle:</u></strong> Stammersdorf&nbsp;(Brünner Straße gegenüber 262)</p><p><strong><u>Dauer:</u></strong> Ab 30. September 2026, etwa 13:00 Uhr, bis voraussichtlich Mai 2027</p><p><strong><u>Grund:</u></strong> Rohrleitungsarbeiten</p><p><strong><u>Ersatz:</u></strong> Bitte verwenden Sie die Endhaltestelle im Bereich der Straßenbahnendstation</p>",
-       "descriptionPlain": "Haltestellenauflassung der Linie N31 in Richtung Schwedenplatz U Haltestelle: Stammersdorf (Brünner Straße gegenüber 262) Dauer: Ab 30. September 2026, etwa 13:00 Uhr, bis voraussichtlich Mai 2027 Grund: Rohrleitungsarbeiten Ersatz: Bitte verwenden Sie die Endhaltestelle im Bereich der Straßenbahnendstation",
+       "descriptionHtml": "<p><strong><u>Haltestellenauflassung der Linie N31 in Richtung Schwedenplatz U</u></strong></p><p><strong><u>Haltestelle:</u></strong> Stammersdorf&nbsp;(Brünner Straße gegenüber 262)</p><p><strong><u>Dauer:</u></strong> Ab 30. September 2026, etwa 13:00 Uhr, bis voraussichtlich Mai 2027</p><p><strong><u>Grund:</u></strong> Rohrleitungsarbeiten</p><p><strong><u>Ersatz:</u></strong> Bitte verwenden Sie die Endhaltestelle im Bereich der Straßenbahnendstation (Bahnhofplatz)</p>",
+       "descriptionPlain": "Haltestellenauflassung der Linie N31 in Richtung Schwedenplatz U Haltestelle: Stammersdorf (Brünner Straße gegenüber 262) Dauer: Ab 30. September 2026, etwa 13:00 Uhr, bis voraussichtlich Mai 2027 Grund: Rohrleitungsarbeiten Ersatz: Bitte verwenden Sie die Endhaltestelle im Bereich der Straßenbahnendstation (Bahnhofplatz)",
        "title": "N31: Stammersdorf"
       }
      }
@@ -1918,6 +1918,8 @@
     "reasonName": "Veranstaltung",
     "refPoiCategoryId": 13296,
     "relatedLines": [
+     "1",
+     "2",
      "6",
      "11",
      "18",
@@ -1934,6 +1936,8 @@
      "62",
      "29B",
      "68B",
+     "U1",
+     "U2",
      "U3",
      "U4",
      "U6",
@@ -1944,9 +1948,19 @@
      "62A",
      "66A",
      "68A",
-     "73A"
+     "73A",
+     "N17R",
+     "N24R",
+     "N61R",
+     "N90R",
+     "N91R"
     ],
     "relatedLinesDetails": [
+     {
+      "lineId": 101,
+      "lineName": "1",
+      "vehicleType": "ptTram"
+     },
      {
       "lineId": 111,
       "lineName": "11",
@@ -1955,6 +1969,11 @@
      {
       "lineId": 118,
       "lineName": "18",
+      "vehicleType": "ptTram"
+     },
+     {
+      "lineId": 102,
+      "lineName": "2",
       "vehicleType": "ptTram"
      },
      {
@@ -2066,6 +2085,41 @@
       "lineId": 136,
       "lineName": "D",
       "vehicleType": "ptTram"
+     },
+     {
+      "lineId": 817,
+      "lineName": "N17R",
+      "vehicleType": ""
+     },
+     {
+      "lineId": 824,
+      "lineName": "N24R",
+      "vehicleType": ""
+     },
+     {
+      "lineId": 861,
+      "lineName": "N61R",
+      "vehicleType": ""
+     },
+     {
+      "lineId": 890,
+      "lineName": "N90R",
+      "vehicleType": ""
+     },
+     {
+      "lineId": 891,
+      "lineName": "N91R",
+      "vehicleType": ""
+     },
+     {
+      "lineId": 301,
+      "lineName": "U1",
+      "vehicleType": "ptMetro"
+     },
+     {
+      "lineId": 302,
+      "lineName": "U2",
+      "vehicleType": "ptMetro"
      },
      {
       "lineId": 303,

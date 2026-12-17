@@ -6,7 +6,7 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261217-0023, I20261217-0024-F01, I20261217-0026, I20261217-0029-F01, I20261217-0029-F02, I20261217-0029, I20261217-0009, I20261217-0028"
+    "trafficInfoNameList": "I20261217-0024-F01, I20261217-0026, I20261217-0029-F01, I20261217-0029-F02, I20261217-0030, I20261217-0009, I20261217-0028"
    },
    {
     "id": 3,
@@ -75,51 +75,6 @@
      "start": "2026-12-17T08:01:00.000+0100"
     },
     "title": "63A, 10A: Bauarbeiten"
-   },
-   {
-    "alertCause": "police activity",
-    "alertCauseId": 3,
-    "attributes": {
-     "relatedLineTypes": {
-      "29A": "ptBusCity"
-     }
-    },
-    "description": "Linie 29A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Polizeieinsatz.",
-    "descriptionHTML": "<p>Linie 29A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Polizeieinsatz.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 29A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Polizeieinsatz.</p>",
-       "descriptionPlain": "Linie 29A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Polizeieinsatz.",
-       "title": "29A: Polizeieinsatz"
-      }
-     }
-    ],
-    "name": "I20261217-0023",
-    "owner": "WL",
-    "parentName": "I20261217-0023",
-    "priority": "1",
-    "reasonId": 47,
-    "reasonName": "Polizeieinsatz",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "29A"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 429,
-      "lineName": "29A",
-      "vehicleType": "ptBusCity"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-17T14:11:00.000+0100",
-     "lastUpdate": "2026-12-17T14:11:00.000+0100",
-     "resume": "2026-12-17T14:10:00.000+0100",
-     "start": "2026-12-17T14:10:00.000+0100"
-    },
-    "title": "29A: Polizeieinsatz"
    },
    {
     "alertCause": "miscellaneous",
@@ -264,60 +219,6 @@
     "alertCauseId": 53,
     "attributes": {
      "relatedLineTypes": {
-      "52": "ptTram",
-      "60": "ptTram"
-     }
-    },
-    "description": "Linie 52: Fahrtbehinderung in Richtung Westbahnhof S U. Linie 60: Fahrtbehinderung in Richtung Westbahnhof S U. Voraussichtliche Dauer: 16:20 Uhr. Grund: Schadhafter PKW im Bereich Mariahilfer Straße 165.",
-    "descriptionHTML": "<p><strong>Linie 52:</strong><br>Fahrtbehinderung in Richtung Westbahnhof S U.<br><br><strong>Linie 60:</strong><br>Fahrtbehinderung in Richtung Westbahnhof S U.<br></p><p>Voraussichtliche Dauer: 16:20 Uhr.</p><p>Grund: Schadhafter PKW im Bereich Mariahilfer Straße 165.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p><strong>Linie 52:</strong><br>Fahrtbehinderung in Richtung Westbahnhof S U.<br><br><strong>Linie 60:</strong><br>Fahrtbehinderung in Richtung Westbahnhof S U.<br></p><p>Voraussichtliche Dauer: 16:20 Uhr.</p><p>Grund: Schadhafter PKW im Bereich Mariahilfer Straße 165.</p>",
-       "descriptionPlain": "Linie 52: Fahrtbehinderung in Richtung Westbahnhof S U. Linie 60: Fahrtbehinderung in Richtung Westbahnhof S U. Voraussichtliche Dauer: 16:20 Uhr. Grund: Schadhafter PKW im Bereich Mariahilfer Straße 165.",
-       "title": "52, 60: Schadhafter PKW"
-      }
-     }
-    ],
-    "location": "Mariahilfer Straße 165",
-    "name": "I20261217-0029",
-    "owner": "WL",
-    "parentName": "I20261217-0029",
-    "priority": "1",
-    "reasonId": 18,
-    "reasonName": "Schadhafter PKW",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "52",
-     "60"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 152,
-      "lineName": "52",
-      "vehicleType": "ptTram"
-     },
-     {
-      "lineId": 160,
-      "lineName": "60",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "status": "resolved",
-    "time": {
-     "created": "2026-12-17T15:57:00.000+0100",
-     "end": "2026-12-17T15:57:00.000+0100",
-     "lastUpdate": "2026-12-17T15:57:00.000+0100",
-     "resume": "2026-12-17T15:57:00.000+0100",
-     "start": "2026-12-17T15:55:00.000+0100"
-    },
-    "title": "52, 60: Schadhafter PKW"
-   },
-   {
-    "alertCause": "defective vehicle",
-    "alertCauseId": 53,
-    "attributes": {
-     "relatedLineTypes": {
       "52": "ptTram"
      }
     },
@@ -404,6 +305,51 @@
      "start": "2026-12-17T15:55:00.000+0100"
     },
     "title": "60: Schadhafter PKW"
+   },
+   {
+    "alertCause": "heavy traffic",
+    "alertCauseId": 60,
+    "attributes": {
+     "relatedLineTypes": {
+      "48A": "ptBusCity"
+     }
+    },
+    "description": "Linie 48A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsüberlastung.",
+    "descriptionHTML": "<p>Linie 48A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Verkehrsüberlastung.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 48A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Verkehrsüberlastung.</p>",
+       "descriptionPlain": "Linie 48A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsüberlastung.",
+       "title": "48A: Verkehrsüberlastung"
+      }
+     }
+    ],
+    "name": "I20261217-0030",
+    "owner": "WL",
+    "parentName": "I20261217-0030",
+    "priority": "1",
+    "reasonId": 46,
+    "reasonName": "Verkehrsüberlastung",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "48A"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 448,
+      "lineName": "48A",
+      "vehicleType": "ptBusCity"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-17T16:29:00.000+0100",
+     "lastUpdate": "2026-12-17T16:29:00.000+0100",
+     "resume": "2026-12-17T16:29:00.000+0100",
+     "start": "2026-12-17T16:29:00.000+0100"
+    },
+    "title": "48A: Verkehrsüberlastung"
    },
    {
     "alertCause": "undefined alert cause",
