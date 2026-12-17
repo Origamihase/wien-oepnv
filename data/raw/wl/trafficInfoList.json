@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261217-0031-F01, I20261217-0009-F01, I20261217-0009-F02, I20261217-0040, I20261217-0041, I20261217-0029-F02, I20261217-0035, I20261217-0036, I20261217-0039-F01, I20261217-0033-F01"
+    "trafficInfoNameList": "I20261217-0031-F01, I20261217-0009-F01, I20261217-0009-F02, I20261217-0040-F01, I20261217-0040-F02, I20261217-0042, I20261217-0043, I20261217-0029-F02, I20261217-0035, I20261217-0036, I20261217-0039-F01, I20261217-0041-F01"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R293-474, R3886-480, R1694-463, R1794-463, R404-111, R406-111, R405-111, R1933-111, R1932-111, R1931-111, R343-170, R1926-170, R1925-170, R1931-170, R299-170, R1932-170, R1930-170, R1933-170, R423-111, R2254-111, R1925-111, R1926-111, R2244-111, R2258-111, R2259-111, R2260-111, R2231-111, R2232-111, R1930-111, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R293-474, R3886-480, R405-111, R406-111, R404-111, R1933-111, R1932-111, R1931-111, R1925-170, R343-170, R1926-170, R299-170, R1930-170, R1931-170, R1932-170, R1933-170, R423-111, R2254-111, R1926-111, R1925-111, R2260-111, R2232-111, R2244-111, R2258-111, R2259-111, R2231-111, R1930-111, R1393-146, R1392-146, R1394-146, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -215,55 +215,6 @@
     "alertCauseId": 53,
     "attributes": {
      "relatedLineTypes": {
-      "U3": "ptMetro"
-     }
-    },
-    "description": "Linie U3: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie U3: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie U3: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie U3: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "U3: Schadhaftes Fahrzeug"
-      }
-     }
-    ],
-    "name": "I20261217-0033-F01",
-    "owner": "WL",
-    "parentName": "I20261217-0033",
-    "priority": "1",
-    "reasonId": 20,
-    "reasonName": "Schadhaftes Fahrzeug",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "U3"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 303,
-      "lineName": "U3",
-      "vehicleType": "ptMetro"
-     }
-    ],
-    "relatedStops": [
-     4927
-    ],
-    "status": "resolved",
-    "time": {
-     "created": "2026-12-17T16:44:00.000+0100",
-     "end": "2026-12-17T18:00:00.000+0100",
-     "lastUpdate": "2026-12-17T18:00:00.000+0100",
-     "resume": "2026-12-17T18:00:00.000+0100",
-     "start": "2026-12-17T16:39:00.000+0100"
-    },
-    "title": "U3: Schadhaftes Fahrzeug"
-   },
-   {
-    "alertCause": "defective vehicle",
-    "alertCauseId": 53,
-    "attributes": {
-     "relatedLineTypes": {
       "57A": "ptBusCity"
      }
     },
@@ -399,23 +350,22 @@
     "alertCauseId": 53,
     "attributes": {
      "relatedLineTypes": {
-      "11": "ptTram",
-      "O": "ptTram"
+      "11": "ptTram"
      }
     },
-    "description": "Linie 11: Betrieb nur zwischen Kaiserebersdorf, Zinnergasse und Quellenplatz. Linie O: Betrieb nur zwischen Bruno-Marek-Allee und Quellenplatz. Weiterfahrt bis Reumannplatz U. Ersatz: Linien U1, 16A, 66A. Voraussichtliche Dauer: 18:30 Uhr. Grund: Schadhafter PKW im Bereich Laxenburger Straße.",
-    "descriptionHTML": "<p><strong>Linie 11:</strong><br>Betrieb nur zwischen Kaiserebersdorf, Zinnergasse und Quellenplatz.<br>Linie O:<br>Betrieb nur zwischen Bruno-Marek-Allee und Quellenplatz.<br>Weiterfahrt bis Reumannplatz U.</p><p>Ersatz: Linien U1, 16A, 66A.</p><p>Voraussichtliche Dauer: 18:30 Uhr.</p><p>Grund: Schadhafter PKW im Bereich Laxenburger Straße.</p>",
+    "description": "Linie 11: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 11: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p><strong>Linie 11:</strong><br>Betrieb nur zwischen Kaiserebersdorf, Zinnergasse und Quellenplatz.<br>Linie O:<br>Betrieb nur zwischen Bruno-Marek-Allee und Quellenplatz.<br>Weiterfahrt bis Reumannplatz U.</p><p>Ersatz: Linien U1, 16A, 66A.</p><p>Voraussichtliche Dauer: 18:30 Uhr.</p><p>Grund: Schadhafter PKW im Bereich Laxenburger Straße.</p>",
-       "descriptionPlain": "Linie 11: Betrieb nur zwischen Kaiserebersdorf, Zinnergasse und Quellenplatz. Linie O: Betrieb nur zwischen Bruno-Marek-Allee und Quellenplatz. Weiterfahrt bis Reumannplatz U. Ersatz: Linien U1, 16A, 66A. Voraussichtliche Dauer: 18:30 Uhr. Grund: Schadhafter PKW im Bereich Laxenburger Straße.",
-       "title": "11, O: Schadhafter PKW"
+       "descriptionHtml": "<p>Linie 11: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 11: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "11: Schadhafter PKW"
       }
      }
     ],
     "location": "Laxenburger Straße",
-    "name": "I20261217-0040",
+    "name": "I20261217-0040-F01",
     "owner": "WL",
     "parentName": "I20261217-0040",
     "priority": "1",
@@ -423,15 +373,55 @@
     "reasonName": "Schadhafter PKW",
     "refTrafficInfoCategoryId": 2,
     "relatedLines": [
-     "11",
-     "O"
+     "11"
     ],
     "relatedLinesDetails": [
      {
       "lineId": 111,
       "lineName": "11",
       "vehicleType": "ptTram"
-     },
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-17T18:01:00.000+0100",
+     "lastUpdate": "2026-12-17T18:01:00.000+0100",
+     "resume": "2026-12-17T18:01:00.000+0100",
+     "start": "2026-12-17T17:46:00.000+0100"
+    },
+    "title": "11: Schadhafter PKW"
+   },
+   {
+    "alertCause": "defective vehicle",
+    "alertCauseId": 53,
+    "attributes": {
+     "relatedLineTypes": {
+      "O": "ptTram"
+     }
+    },
+    "description": "Linie O: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie O: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie O: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie O: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "O: Schadhafter PKW"
+      }
+     }
+    ],
+    "location": "Laxenburger Straße",
+    "name": "I20261217-0040-F02",
+    "owner": "WL",
+    "parentName": "I20261217-0040",
+    "priority": "1",
+    "reasonId": 18,
+    "reasonName": "Schadhafter PKW",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "O"
+    ],
+    "relatedLinesDetails": [
      {
       "lineId": 170,
       "lineName": "O",
@@ -440,11 +430,12 @@
     ],
     "status": "active",
     "time": {
-     "created": "2026-12-17T17:48:00.000+0100",
-     "lastUpdate": "2026-12-17T17:50:00.000+0100",
+     "created": "2026-12-17T18:01:00.000+0100",
+     "lastUpdate": "2026-12-17T18:01:00.000+0100",
+     "resume": "2026-12-17T18:01:00.000+0100",
      "start": "2026-12-17T17:46:00.000+0100"
     },
-    "title": "11, O: Schadhafter PKW"
+    "title": "O: Schadhafter PKW"
    },
    {
     "alertCause": "police activity",
@@ -454,18 +445,18 @@
       "66A": "ptBusCity"
      }
     },
-    "description": "Linie 66A: Fahrtbehinderung in Richtung Reumannplatz U. Voraussichtliche Dauer: 18:30 Uhr. Grund: Polizeieinsatz im Haltestellenbereich Corvinusgasse.",
-    "descriptionHTML": "<p>Linie 66A:<br>Fahrtbehinderung in Richtung Reumannplatz U.</p><p>Voraussichtliche Dauer: 18:30 Uhr.</p><p>Grund: Polizeieinsatz im Haltestellenbereich Corvinusgasse.</p>",
+    "description": "Linie 66A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 66A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p>Linie 66A:<br>Fahrtbehinderung in Richtung Reumannplatz U.</p><p>Voraussichtliche Dauer: 18:30 Uhr.</p><p>Grund: Polizeieinsatz im Haltestellenbereich Corvinusgasse.</p>",
-       "descriptionPlain": "Linie 66A: Fahrtbehinderung in Richtung Reumannplatz U. Voraussichtliche Dauer: 18:30 Uhr. Grund: Polizeieinsatz im Haltestellenbereich Corvinusgasse.",
+       "descriptionHtml": "<p>Linie 66A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 66A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
        "title": "66A: Polizeieinsatz"
       }
      }
     ],
-    "name": "I20261217-0041",
+    "name": "I20261217-0041-F01",
     "owner": "WL",
     "parentName": "I20261217-0041",
     "priority": "1",
@@ -487,57 +478,174 @@
     ],
     "status": "active",
     "time": {
-     "created": "2026-12-17T17:59:00.000+0100",
-     "lastUpdate": "2026-12-17T17:59:00.000+0100",
+     "created": "2026-12-17T18:01:00.000+0100",
+     "lastUpdate": "2026-12-17T18:01:00.000+0100",
+     "resume": "2026-12-17T18:01:00.000+0100",
      "start": "2026-12-17T17:58:00.000+0100"
     },
     "title": "66A: Polizeieinsatz"
    },
    {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Busse halten bei\nN8, Längenfeldgasse 20",
-    "name": "R1694-463",
+    "alertCause": "emergency medical services",
+    "alertCauseId": 14,
+    "attributes": {
+     "relatedLineTypes": {
+      "U3": "ptMetro"
+     }
+    },
+    "description": "Linie U3: Fahrtbehinderung in Richtung Simmering. Grund: Rettungseinsatz.",
+    "descriptionHTML": "<p><strong>Linie U3:</strong><br>Fahrtbehinderung in Richtung Simmering.<br> <br><br>Grund: Rettungseinsatz.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p><strong>Linie U3:</strong><br>Fahrtbehinderung in Richtung Simmering.<br> <br><br>Grund: Rettungseinsatz.</p>",
+       "descriptionPlain": "Linie U3: Fahrtbehinderung in Richtung Simmering. Grund: Rettungseinsatz.",
+       "title": "U3: Rettungseinsatz"
+      }
+     }
+    ],
+    "location": "Stephansplatz",
+    "name": "I20261217-0042",
     "owner": "WL",
-    "parentName": "R1694-463",
+    "parentName": "I20261217-0042",
     "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
+    "reasonId": 9,
+    "reasonName": "Rettungseinsatz",
+    "refTrafficInfoCategoryId": 2,
     "relatedLines": [
-     "63A"
+     "U3"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 303,
+      "lineName": "U3",
+      "vehicleType": "ptMetro"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-17T18:01:00.000+0100",
+     "lastUpdate": "2026-12-17T18:01:00.000+0100",
+     "resume": "2026-12-17T18:00:00.000+0100",
+     "start": "2026-12-17T18:00:00.000+0100"
+    },
+    "title": "U3: Rettungseinsatz"
+   },
+   {
+    "alertCause": "emergency medical services",
+    "alertCauseId": 14,
+    "attributes": {
+     "relatedLineTypes": {
+      "46": "ptTram"
+     }
+    },
+    "description": "Linie 46: Fahrtbehinderung in Richtung Parlament, U Volkstheater. Voraussichtliche Dauer: 18:55 Uhr. Grund: Rettungseinsatz im Haltestellenbereich Thaliastraße U.",
+    "descriptionHTML": "<p><strong>Linie 46:</strong><br>Fahrtbehinderung in Richtung Parlament, U Volkstheater.<br></p><p>Voraussichtliche Dauer: 18:55 Uhr.</p><p>Grund: Rettungseinsatz im Haltestellenbereich Thaliastraße U.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p><strong>Linie 46:</strong><br>Fahrtbehinderung in Richtung Parlament, U Volkstheater.<br></p><p>Voraussichtliche Dauer: 18:55 Uhr.</p><p>Grund: Rettungseinsatz im Haltestellenbereich Thaliastraße U.</p>",
+       "descriptionPlain": "Linie 46: Fahrtbehinderung in Richtung Parlament, U Volkstheater. Voraussichtliche Dauer: 18:55 Uhr. Grund: Rettungseinsatz im Haltestellenbereich Thaliastraße U.",
+       "title": "46: Rettungseinsatz"
+      }
+     }
+    ],
+    "name": "I20261217-0043",
+    "owner": "WL",
+    "parentName": "I20261217-0043",
+    "priority": "1",
+    "reasonId": 9,
+    "reasonName": "Rettungseinsatz",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "46"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 146,
+      "lineName": "46",
+      "vehicleType": "ptTram"
+     }
     ],
     "relatedStops": [
-     1694
+     1379
     ],
+    "status": "active",
     "time": {
-     "end": "2026-12-17T18:15:00.000+0100",
-     "start": "2026-12-17T08:01:14.000+0100"
+     "created": "2026-12-17T18:26:00.000+0100",
+     "lastUpdate": "2026-12-17T18:26:00.000+0100",
+     "start": "2026-12-17T18:25:00.000+0100"
     },
-    "title": "Busse halten bei\nN8, Längenfeldgasse 20"
+    "title": "46: Rettungseinsatz"
    },
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nwegen Kranarbeiten",
-    "name": "R1794-463",
+    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
+    "name": "R1392-146",
     "owner": "WL",
-    "parentName": "R1794-463",
+    "parentName": "R1392-146",
     "priority": "1",
     "reasonId": 0,
     "reasonName": "undefined",
     "refTrafficInfoCategoryId": 3,
     "relatedLines": [
-     "63A"
+     "46"
     ],
     "relatedStops": [
-     1794
+     1392
     ],
     "time": {
-     "end": "2026-12-17T18:15:00.000+0100",
-     "start": "2026-12-17T08:15:15.000+0100"
+     "end": "2026-12-17T19:25:00.000+0100",
+     "start": "2026-12-17T18:25:45.000+0100"
     },
-    "title": "Fahrtbehinderung\nwegen Kranarbeiten"
+    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
+    "name": "R1393-146",
+    "owner": "WL",
+    "parentName": "R1393-146",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "46"
+    ],
+    "relatedStops": [
+     1393
+    ],
+    "time": {
+     "end": "2026-12-17T19:25:00.000+0100",
+     "start": "2026-12-17T18:25:45.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
+    "name": "R1394-146",
+    "owner": "WL",
+    "parentName": "R1394-146",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "46"
+    ],
+    "relatedStops": [
+     1394
+    ],
+    "time": {
+     "end": "2026-12-17T19:25:00.000+0100",
+     "start": "2026-12-17T18:25:45.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
    },
    {
     "alertCause": "undefined alert cause",

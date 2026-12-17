@@ -1,16 +1,28 @@
 {
  "version": 1,
  "description": "Feed-Wächter (scripts/feed_watch.py): the rules the last Update run broke, with the state the next run needs. A finding is a note; the feed is never changed. See docs/reference/feed_watch.md.",
- "updated": "2026-12-17T17:01:17.136190+00:00",
- "built": "2026-12-17T18:00:59+01:00",
+ "updated": "2026-12-17T17:30:50.329072+00:00",
+ "built": "2026-12-17T18:30:35+01:00",
  "findings": [],
  "rules": {},
  "previous_feed": {
-  "built": "2026-12-17T18:00:59+01:00",
+  "built": "2026-12-17T18:30:35+01:00",
   "items": [
    {
-    "title": "11/O: Schadhafter PKW",
+    "title": "O: Schadhafter PKW",
     "time_line": "Seit 17:46"
+   },
+   {
+    "title": "46: Rettungseinsatz",
+    "time_line": "Seit 18:25"
+   },
+   {
+    "title": "11: Schadhafter PKW",
+    "time_line": "Seit 17:46"
+   },
+   {
+    "title": "U3: Rettungseinsatz",
+    "time_line": "Seit 18:00"
    },
    {
     "title": "66A: Polizeieinsatz",
@@ -35,18 +47,6 @@
    {
     "title": "60: Schadhafter PKW",
     "time_line": "Seit 15:55"
-   },
-   {
-    "title": "S80: Wien Hütteldorf ↔ Wien Meidling",
-    "time_line": "Bis 11.12.2027"
-   },
-   {
-    "title": "63A: Kranarbeiten, Bauarbeiten",
-    "time_line": "Seit heute"
-   },
-   {
-    "title": "10A: Bauarbeiten",
-    "time_line": "Seit heute"
    }
   ]
  },
@@ -6771,17 +6771,37 @@
     "oebb": 9,
     "wl": 51
    }
+  },
+  {
+   "t": "2026-12-17T17:30:50.329072+00:00",
+   "raw": {
+    "wl-stoerungen": 47,
+    "wl-hinweise": 57,
+    "oebb": 127,
+    "baustellen-linien": 35,
+    "baustellen-punkte": 9
+   },
+   "discarded": {
+    "wl": 17,
+    "oebb": 106,
+    "baustellen": 40
+   },
+   "cache": {
+    "baustellen": 2,
+    "oebb": 9,
+    "wl": 57
+   }
   }
  ],
  "fetch": {
   "wl": {
-   "last_ok": "2026-12-17T17:01:17.136190+00:00"
+   "last_ok": "2026-12-17T17:30:50.329072+00:00"
   },
   "oebb": {
-   "last_ok": "2026-12-17T17:01:17.136190+00:00"
+   "last_ok": "2026-12-17T17:30:50.329072+00:00"
   },
   "baustellen": {
-   "last_ok": "2026-12-17T17:01:17.136190+00:00"
+   "last_ok": "2026-12-17T17:30:50.329072+00:00"
   }
  }
 }
