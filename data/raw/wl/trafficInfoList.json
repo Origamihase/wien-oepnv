@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261217-0019, I20261217-0014, I20261217-0009, I20261217-0017, I20261217-0018, I20261217-0020"
+    "trafficInfoNameList": "I20261217-0018, I20261217-0014, I20261217-0009, I20261217-0017, I20261217-0020, I20261217-0019"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R293-474, R3886-480, R1694-463, R1794-463, R578-110, R579-110, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R293-474, R3886-480, R1694-463, R1794-463, R578-110, R579-110, R570-110, R579-152, R578-152, R1542-152, R1539-152, R1465-152, R1553-152, R1556-152, R1558-152, R1537-152, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -205,7 +205,8 @@
     "status": "active",
     "time": {
      "created": "2026-12-17T11:40:00.000+0100",
-     "lastUpdate": "2026-12-17T11:40:00.000+0100",
+     "end": "2026-12-17T13:10:00.000+0100",
+     "lastUpdate": "2026-12-17T12:48:00.000+0100",
      "resume": "2026-12-17T11:40:00.000+0100",
      "start": "2026-12-17T11:40:00.000+0100"
     },
@@ -220,13 +221,13 @@
       "52": "ptTram"
      }
     },
-    "description": "Linie 10: Kein Betrieb zwischen Hütteldorfer Straße U und Penzinger Straße. Linie 52: Betrieb nur zwischen Westbahnhof S U und Penzinger Straße. Weiterfahrt über Hietzing U bis Unter St. Veit, Hummelgasse. Ersatz: Linien U3, 49, 10A. Voraussichtliche Dauer: 13:00 Uhr. Grund: Polizeieinsatz.",
-    "descriptionHTML": "<p><strong>Linie 10:</strong><br>Kein Betrieb zwischen Hütteldorfer Straße U und Penzinger Straße.<br>Linie 52:<br>Betrieb nur zwischen Westbahnhof S U und Penzinger Straße.<br>Weiterfahrt über Hietzing U bis Unter St. Veit, Hummelgasse.</p><p>Ersatz: Linien U3, 49, 10A.</p><p>Voraussichtliche Dauer: 13:00 Uhr.</p><p>Grund: Polizeieinsatz.</p>",
+    "description": "Linie 10: Kein Betrieb zwischen Hütteldorfer Straße U und Penzinger Straße. Linie 52: Betrieb nur zwischen Westbahnhof S U und Penzinger Straße. Weiterfahrt über Hietzing U bis Unter St. Veit, Hummelgasse. Ersatz: Linien U3, 49, 10A. Voraussichtliche Dauer: 13:30 Uhr. Grund: Polizeieinsatz.",
+    "descriptionHTML": "<p><strong>Linie 10:</strong><br>Kein Betrieb zwischen Hütteldorfer Straße U und Penzinger Straße.<br>Linie 52:<br>Betrieb nur zwischen Westbahnhof S U und Penzinger Straße.<br>Weiterfahrt über Hietzing U bis Unter St. Veit, Hummelgasse.</p><p>Ersatz: Linien U3, 49, 10A.</p><p>Voraussichtliche Dauer: 13:30 Uhr.</p><p>Grund: Polizeieinsatz.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p><strong>Linie 10:</strong><br>Kein Betrieb zwischen Hütteldorfer Straße U und Penzinger Straße.<br>Linie 52:<br>Betrieb nur zwischen Westbahnhof S U und Penzinger Straße.<br>Weiterfahrt über Hietzing U bis Unter St. Veit, Hummelgasse.</p><p>Ersatz: Linien U3, 49, 10A.</p><p>Voraussichtliche Dauer: 13:00 Uhr.</p><p>Grund: Polizeieinsatz.</p>",
-       "descriptionPlain": "Linie 10: Kein Betrieb zwischen Hütteldorfer Straße U und Penzinger Straße. Linie 52: Betrieb nur zwischen Westbahnhof S U und Penzinger Straße. Weiterfahrt über Hietzing U bis Unter St. Veit, Hummelgasse. Ersatz: Linien U3, 49, 10A. Voraussichtliche Dauer: 13:00 Uhr. Grund: Polizeieinsatz.",
+       "descriptionHtml": "<p><strong>Linie 10:</strong><br>Kein Betrieb zwischen Hütteldorfer Straße U und Penzinger Straße.<br>Linie 52:<br>Betrieb nur zwischen Westbahnhof S U und Penzinger Straße.<br>Weiterfahrt über Hietzing U bis Unter St. Veit, Hummelgasse.</p><p>Ersatz: Linien U3, 49, 10A.</p><p>Voraussichtliche Dauer: 13:30 Uhr.</p><p>Grund: Polizeieinsatz.</p>",
+       "descriptionPlain": "Linie 10: Kein Betrieb zwischen Hütteldorfer Straße U und Penzinger Straße. Linie 52: Betrieb nur zwischen Westbahnhof S U und Penzinger Straße. Weiterfahrt über Hietzing U bis Unter St. Veit, Hummelgasse. Ersatz: Linien U3, 49, 10A. Voraussichtliche Dauer: 13:30 Uhr. Grund: Polizeieinsatz.",
        "title": "10, 52: Polizeieinsatz"
       }
      }
@@ -257,7 +258,7 @@
     "status": "active",
     "time": {
      "created": "2026-12-17T12:27:00.000+0100",
-     "lastUpdate": "2026-12-17T12:27:00.000+0100",
+     "lastUpdate": "2026-12-17T12:57:00.000+0100",
      "start": "2026-12-17T12:21:00.000+0100"
     },
     "title": "10, 52: Polizeieinsatz"
@@ -305,6 +306,167 @@
      "start": "2026-12-17T12:28:00.000+0100"
     },
     "title": "40A: Polizeieinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Polizeieinsatz\nBetrieb ab Anschützgasse",
+    "name": "R1465-152",
+    "owner": "WL",
+    "parentName": "R1465-152",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "52"
+    ],
+    "relatedStops": [
+     1465
+    ],
+    "time": {
+     "end": "2026-12-17T13:31:00.000+0100",
+     "start": "2026-12-17T12:31:41.000+0100"
+    },
+    "title": "Polizeieinsatz\nBetrieb ab Anschützgasse"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Polizeieinsatz\nUmleitung nach Unter St. Veit",
+    "name": "R1537-152",
+    "owner": "WL",
+    "parentName": "R1537-152",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "52"
+    ],
+    "relatedStops": [
+     1537
+    ],
+    "time": {
+     "end": "2026-12-17T13:31:00.000+0100",
+     "start": "2026-12-17T12:32:11.000+0100"
+    },
+    "title": "Polizeieinsatz\nUmleitung nach Unter St. Veit"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Polizeieinsatz",
+    "name": "R1539-152",
+    "owner": "WL",
+    "parentName": "R1539-152",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "52"
+    ],
+    "relatedStops": [
+     1539
+    ],
+    "time": {
+     "end": "2026-12-17T13:30:00.000+0100",
+     "start": "2026-12-17T12:31:11.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Polizeieinsatz",
+    "name": "R1542-152",
+    "owner": "WL",
+    "parentName": "R1542-152",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "52"
+    ],
+    "relatedStops": [
+     1542
+    ],
+    "time": {
+     "end": "2026-12-17T13:30:00.000+0100",
+     "start": "2026-12-17T12:31:11.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Polizeieinsatz\nBetrieb ab Anschützgasse",
+    "name": "R1553-152",
+    "owner": "WL",
+    "parentName": "R1553-152",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "52"
+    ],
+    "relatedStops": [
+     1553
+    ],
+    "time": {
+     "end": "2026-12-17T13:31:00.000+0100",
+     "start": "2026-12-17T12:31:41.000+0100"
+    },
+    "title": "Polizeieinsatz\nBetrieb ab Anschützgasse"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Polizeieinsatz\nBetrieb ab Anschützgasse",
+    "name": "R1556-152",
+    "owner": "WL",
+    "parentName": "R1556-152",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "52"
+    ],
+    "relatedStops": [
+     1556
+    ],
+    "time": {
+     "end": "2026-12-17T13:31:00.000+0100",
+     "start": "2026-12-17T12:31:41.000+0100"
+    },
+    "title": "Polizeieinsatz\nBetrieb ab Anschützgasse"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Polizeieinsatz\nBetrieb ab Anschützgasse",
+    "name": "R1558-152",
+    "owner": "WL",
+    "parentName": "R1558-152",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "52"
+    ],
+    "relatedStops": [
+     1558
+    ],
+    "time": {
+     "end": "2026-12-17T13:31:00.000+0100",
+     "start": "2026-12-17T12:31:41.000+0100"
+    },
+    "title": "Polizeieinsatz\nBetrieb ab Anschützgasse"
    },
    {
     "alertCause": "undefined alert cause",
@@ -401,6 +563,29 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
+    "description": "Polizeieinsatz\nBetrieb ab Penzinger Straße",
+    "name": "R570-110",
+    "owner": "WL",
+    "parentName": "R570-110",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "10"
+    ],
+    "relatedStops": [
+     570
+    ],
+    "time": {
+     "end": "2026-12-17T13:29:00.000+0100",
+     "start": "2026-12-17T12:30:40.000+0100"
+    },
+    "title": "Polizeieinsatz\nBetrieb ab Penzinger Straße"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
     "description": "Polizeieinsatz\nBetrieb ab Hütteldorfer Straße >",
     "name": "R578-110",
     "owner": "WL",
@@ -424,6 +609,29 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Polizeieinsatz",
+    "name": "R578-152",
+    "owner": "WL",
+    "parentName": "R578-152",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "52"
+    ],
+    "relatedStops": [
+     578
+    ],
+    "time": {
+     "end": "2026-12-17T13:30:00.000+0100",
+     "start": "2026-12-17T12:31:10.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
     "description": "Polizeieinsatz\nBetrieb ab Hütteldorfer Straße >",
     "name": "R579-110",
     "owner": "WL",
@@ -443,6 +651,29 @@
      "start": "2026-12-17T12:29:40.000+0100"
     },
     "title": "Polizeieinsatz\nBetrieb ab Hütteldorfer Straße >"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Polizeieinsatz",
+    "name": "R579-152",
+    "owner": "WL",
+    "parentName": "R579-152",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "52"
+    ],
+    "relatedStops": [
+     579
+    ],
+    "time": {
+     "end": "2026-12-17T13:30:00.000+0100",
+     "start": "2026-12-17T12:31:10.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
    },
    {
     "alertCause": "undefined alert cause",
