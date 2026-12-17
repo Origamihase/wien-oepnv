@@ -1,20 +1,28 @@
 {
  "version": 1,
  "description": "Feed-Wächter (scripts/feed_watch.py): the rules the last Update run broke, with the state the next run needs. A finding is a note; the feed is never changed. See docs/reference/feed_watch.md.",
- "updated": "2026-12-17T18:31:03.705853+00:00",
- "built": "2026-12-17T19:30:47+01:00",
+ "updated": "2026-12-17T19:00:56.965180+00:00",
+ "built": "2026-12-17T20:00:45+01:00",
  "findings": [],
  "rules": {},
  "previous_feed": {
-  "built": "2026-12-17T19:30:47+01:00",
+  "built": "2026-12-17T20:00:45+01:00",
   "items": [
+   {
+    "title": "U4: Schadhaftes Fahrzeug",
+    "time_line": "Seit 19:44"
+   },
+   {
+    "title": "71: Rettungseinsatz",
+    "time_line": "Seit 19:40"
+   },
+   {
+    "title": "O/27B: Verkehrsunfall",
+    "time_line": "Seit 19:39"
+   },
    {
     "title": "4A: Polizeieinsatz",
     "time_line": "Seit 19:12"
-   },
-   {
-    "title": "30A/36A/36B: Rettungseinsatz",
-    "time_line": "Seit 18:53"
    },
    {
     "title": "49: Gleisschaden",
@@ -25,7 +33,7 @@
     "time_line": "Seit 18:25"
    },
    {
-    "title": "11/O: Schadhafter PKW",
+    "title": "11: Schadhafter PKW",
     "time_line": "Seit 17:46"
    },
    {
@@ -39,14 +47,6 @@
    {
     "title": "S80: Wien Hütteldorf ↔ Wien Meidling",
     "time_line": "Bis 11.12.2027"
-   },
-   {
-    "title": "U6: Neue Donau Bahnsteigsanierung",
-    "time_line": "Bis 15.03.2027"
-   },
-   {
-    "title": "93A/96A/N91R: Haltestellenverlegung",
-    "time_line": "Bis 04.12.2027"
    }
   ]
  },
@@ -6771,19 +6771,37 @@
     "oebb": 9,
     "wl": 52
    }
+  },
+  {
+   "t": "2026-12-17T19:00:56.965180+00:00",
+   "raw": {
+    "wl-stoerungen": 37,
+    "wl-hinweise": 57,
+    "oebb": 129,
+    "baustellen-linien": 35,
+    "baustellen-punkte": 9
+   },
+   "discarded": {
+    "wl": 17,
+    "oebb": 108,
+    "baustellen": 40
+   },
+   "cache": {
+    "baustellen": 2,
+    "oebb": 9,
+    "wl": 54
+   }
   }
  ],
  "fetch": {
   "wl": {
-   "last_ok": "2026-12-17T18:31:03.705853+00:00"
+   "last_ok": "2026-12-17T19:00:56.965180+00:00"
   },
   "oebb": {
-   "last_ok": "2026-12-17T18:01:04.895045+00:00",
-   "last_exit": 1,
-   "failing_since": "2026-12-17T18:31:03.705853+00:00"
+   "last_ok": "2026-12-17T19:00:56.965180+00:00"
   },
   "baustellen": {
-   "last_ok": "2026-12-17T18:31:03.705853+00:00"
+   "last_ok": "2026-12-17T19:00:56.965180+00:00"
   }
  }
 }

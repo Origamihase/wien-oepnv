@@ -3,41 +3,9 @@
  "description": "Display-board tickers (stoerungkurz) of Wiener-Linien incidents WL marked resolved. src/providers/wl_resolved.py drops them while WL still sends them; key = name|start|title. owners: name|start of each ticker -> the incident its start dates, the ticker's title then and, for a ticker rewritten for a newer incident, that incident's begin (rewritten_starts).",
  "tickers": [],
  "owners": {
-  "R1375-146|2026-12-17T18:39:17.000+0100": {
-   "incident": "I20261217-0043",
-   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
-  },
   "R1375-149|2026-12-17T18:42:47.000+0100": {
    "incident": "I20261217-0044",
    "title": "Gleisschaden\nBetrieb ab Urban-Loritz-Platz"
-  },
-  "R1376-146|2026-12-17T18:39:17.000+0100": {
-   "incident": "I20261217-0043",
-   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
-  },
-  "R1377-146|2026-12-17T18:39:17.000+0100": {
-   "incident": "I20261217-0043",
-   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
-  },
-  "R1378-146|2026-12-17T18:39:17.000+0100": {
-   "incident": "I20261217-0043",
-   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
-  },
-  "R1379-146|2026-12-17T18:39:17.000+0100": {
-   "incident": "I20261217-0043",
-   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
-  },
-  "R1380-146|2026-12-17T18:39:17.000+0100": {
-   "incident": "I20261217-0043",
-   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
-  },
-  "R1381-146|2026-12-17T18:39:17.000+0100": {
-   "incident": "I20261217-0043",
-   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
-  },
-  "R1382-146|2026-12-17T18:39:17.000+0100": {
-   "incident": "I20261217-0043",
-   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
   },
   "R1441-149|2026-12-17T18:42:47.000+0100": {
    "incident": "I20261217-0044",
@@ -78,6 +46,42 @@
   "R1487-149|2026-12-17T18:42:16.000+0100": {
    "incident": "I20261217-0044",
    "title": "Fahrtbehinderung\nGleisschaden"
+  },
+  "R1925-170|2026-12-17T19:39:54.000+0100": {
+   "incident": "I20261217-0048",
+   "title": "Fahrtbehinderung\nVerkehrsunfall"
+  },
+  "R1926-170|2026-12-17T19:39:54.000+0100": {
+   "incident": "I20261217-0048",
+   "title": "Fahrtbehinderung\nVerkehrsunfall"
+  },
+  "R1930-170|2026-12-17T19:44:25.000+0100": {
+   "incident": "I20261217-0048",
+   "title": "Fahrtbehinderung\nVerkehrsunfall"
+  },
+  "R1931-170|2026-12-17T19:44:25.000+0100": {
+   "incident": "I20261217-0048",
+   "title": "Fahrtbehinderung\nVerkehrsunfall"
+  },
+  "R1932-170|2026-12-17T19:44:25.000+0100": {
+   "incident": "I20261217-0048",
+   "title": "Fahrtbehinderung\nVerkehrsunfall"
+  },
+  "R1933-170|2026-12-17T19:44:25.000+0100": {
+   "incident": "I20261217-0048",
+   "title": "Fahrtbehinderung\nVerkehrsunfall"
+  },
+  "R299-170|2026-12-17T19:44:24.000+0100": {
+   "incident": "I20261217-0048",
+   "title": "Fahrtbehinderung\nVerkehrsunfall"
+  },
+  "R343-170|2026-12-17T19:39:54.000+0100": {
+   "incident": "I20261217-0048",
+   "title": "Fahrtbehinderung\nVerkehrsunfall"
+  },
+  "R881-227|2026-12-17T19:47:25.000+0100": {
+   "incident": "I20261217-0051",
+   "title": "Fahrtbehinderung\nVerkehrsunfall"
   }
  }
 }
