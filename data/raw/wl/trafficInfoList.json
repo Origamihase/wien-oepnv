@@ -6,7 +6,7 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261217-0014, I20261217-0009, I20261217-0017"
+    "trafficInfoNameList": "I20261217-0014, I20261217-0009, I20261217-0017, I20261217-0018"
    },
    {
     "id": 3,
@@ -165,6 +165,51 @@
      "start": "2026-12-17T11:22:00.000+0100"
     },
     "title": "48A: Rettungseinsatz"
+   },
+   {
+    "alertCause": "miscellaneous",
+    "alertCauseId": 137,
+    "attributes": {
+     "relatedLineTypes": {
+      "U3": "ptMetro"
+     }
+    },
+    "description": "Linie U3: Unregelmäßige Intervalle in beiden Richtungen. Grund: Betriebsstörung.",
+    "descriptionHTML": "<p><strong>Linie U3:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Betriebsstörung.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p><strong>Linie U3:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Betriebsstörung.</p>",
+       "descriptionPlain": "Linie U3: Unregelmäßige Intervalle in beiden Richtungen. Grund: Betriebsstörung.",
+       "title": "U3: Betriebsstörung"
+      }
+     }
+    ],
+    "name": "I20261217-0018",
+    "owner": "WL",
+    "parentName": "I20261217-0018",
+    "priority": "1",
+    "reasonId": 14,
+    "reasonName": "Betriebsstörung",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "U3"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 303,
+      "lineName": "U3",
+      "vehicleType": "ptMetro"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-17T11:40:00.000+0100",
+     "lastUpdate": "2026-12-17T11:40:00.000+0100",
+     "resume": "2026-12-17T11:40:00.000+0100",
+     "start": "2026-12-17T11:40:00.000+0100"
+    },
+    "title": "U3: Betriebsstörung"
    },
    {
     "alertCause": "undefined alert cause",
