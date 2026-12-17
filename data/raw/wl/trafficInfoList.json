@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261217-0004-F01, I20261217-0005"
+    "trafficInfoNameList": "I20261217-0006, I20261217-0007-F01, I20261217-0007-F02, I20261217-0008"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R293-474, R3886-480, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R293-474, R3886-480, R406-106, R410-111, R408-111, R409-111, R406-111, R3435-111, R405-106, R418-106, R420-106, R421-106, R3434-106, R405-111, R404-111, R1933-111, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -25,98 +25,210 @@
   ],
   "trafficInfos": [
    {
-    "alertCause": "emergency medical services",
-    "alertCauseId": 14,
+    "alertCause": "defective vehicle",
+    "alertCauseId": 53,
     "attributes": {
      "relatedLineTypes": {
-      "60": "ptTram"
+      "U3": "ptMetro"
      }
     },
-    "description": "Linie 60: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 60: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "description": "Linie U3: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
+    "descriptionHTML": "<p><strong>Linie U3:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Schadhaftes Fahrzeug.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p>Linie 60: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 60: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "60: Rettungseinsatz"
+       "descriptionHtml": "<p><strong>Linie U3:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Schadhaftes Fahrzeug.</p>",
+       "descriptionPlain": "Linie U3: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
+       "title": "U3: Verspätungen"
       }
      }
     ],
-    "name": "I20261217-0004-F01",
+    "name": "I20261217-0006",
     "owner": "WL",
-    "parentName": "I20261217-0004",
+    "parentName": "I20261217-0006",
     "priority": "1",
-    "reasonId": 9,
-    "reasonName": "Rettungseinsatz",
+    "reasonId": 20,
+    "reasonName": "Schadhaftes Fahrzeug",
     "refTrafficInfoCategoryId": 2,
     "relatedLines": [
-     "60"
+     "U3"
     ],
     "relatedLinesDetails": [
      {
-      "lineId": 160,
-      "lineName": "60",
-      "vehicleType": "ptTram"
+      "lineId": 303,
+      "lineName": "U3",
+      "vehicleType": "ptMetro"
      }
-    ],
-    "relatedStops": [
-     1617
     ],
     "status": "active",
     "time": {
-     "created": "2026-12-17T06:29:00.000+0100",
-     "lastUpdate": "2026-12-17T06:29:00.000+0100",
-     "resume": "2026-12-17T06:29:00.000+0100",
-     "start": "2026-12-17T06:16:00.000+0100"
+     "created": "2026-12-17T07:32:00.000+0100",
+     "lastUpdate": "2026-12-17T07:32:00.000+0100",
+     "resume": "2026-12-17T07:32:00.000+0100",
+     "start": "2026-12-17T07:32:00.000+0100"
     },
-    "title": "60: Rettungseinsatz"
+    "title": "U3: Verspätungen"
+   },
+   {
+    "alertCause": "accident",
+    "alertCauseId": 77,
+    "attributes": {
+     "relatedLineTypes": {
+      "6": "ptTram"
+     }
+    },
+    "description": "Linie 6: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 6: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 6: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 6: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "6: Verkehrsunfall"
+      }
+     }
+    ],
+    "location": "Quellenstraße 75",
+    "name": "I20261217-0007-F01",
+    "owner": "WL",
+    "parentName": "I20261217-0007",
+    "priority": "1",
+    "reasonId": 12,
+    "reasonName": "Verkehrsunfall",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "6"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 106,
+      "lineName": "6",
+      "vehicleType": "ptTram"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-17T07:51:00.000+0100",
+     "lastUpdate": "2026-12-17T07:51:00.000+0100",
+     "resume": "2026-12-17T07:51:00.000+0100",
+     "start": "2026-12-17T07:45:00.000+0100"
+    },
+    "title": "6: Verkehrsunfall"
+   },
+   {
+    "alertCause": "accident",
+    "alertCauseId": 77,
+    "attributes": {
+     "relatedLineTypes": {
+      "11": "ptTram"
+     }
+    },
+    "description": "Linie 11: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 11: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 11: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 11: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "11: Verkehrsunfall"
+      }
+     }
+    ],
+    "location": "Quellenstraße 75",
+    "name": "I20261217-0007-F02",
+    "owner": "WL",
+    "parentName": "I20261217-0007",
+    "priority": "1",
+    "reasonId": 12,
+    "reasonName": "Verkehrsunfall",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "11"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 111,
+      "lineName": "11",
+      "vehicleType": "ptTram"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-17T07:51:00.000+0100",
+     "lastUpdate": "2026-12-17T07:51:00.000+0100",
+     "resume": "2026-12-17T07:51:00.000+0100",
+     "start": "2026-12-17T07:45:00.000+0100"
+    },
+    "title": "11: Verkehrsunfall"
    },
    {
     "alertCause": "defective vehicle",
     "alertCauseId": 53,
     "attributes": {
      "relatedLineTypes": {
-      "U1": "ptMetro"
+      "84A": "ptBusCity"
      }
     },
-    "description": "Linie U1: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
-    "descriptionHTML": "<p><strong>Linie U1:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Schadhaftes Fahrzeug.</p>",
+    "description": "Linie 84A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
+    "descriptionHTML": "<p>Linie 84A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Schadhaftes Fahrzeug.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p><strong>Linie U1:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Schadhaftes Fahrzeug.</p>",
-       "descriptionPlain": "Linie U1: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
-       "title": "U1: Verspätungen"
+       "descriptionHtml": "<p>Linie 84A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Schadhaftes Fahrzeug.</p>",
+       "descriptionPlain": "Linie 84A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
+       "title": "84A: Verspätungen"
       }
      }
     ],
-    "name": "I20261217-0005",
+    "name": "I20261217-0008",
     "owner": "WL",
-    "parentName": "I20261217-0005",
+    "parentName": "I20261217-0008",
     "priority": "1",
     "reasonId": 20,
     "reasonName": "Schadhaftes Fahrzeug",
     "refTrafficInfoCategoryId": 2,
     "relatedLines": [
-     "U1"
+     "84A"
     ],
     "relatedLinesDetails": [
      {
-      "lineId": 301,
-      "lineName": "U1",
-      "vehicleType": "ptMetro"
+      "lineId": 484,
+      "lineName": "84A",
+      "vehicleType": "ptBusCity"
      }
     ],
     "status": "active",
     "time": {
-     "created": "2026-12-17T07:12:00.000+0100",
-     "end": "2026-12-17T07:50:00.000+0100",
-     "lastUpdate": "2026-12-17T07:26:00.000+0100",
-     "resume": "2026-12-17T07:12:00.000+0100",
-     "start": "2026-12-17T07:12:00.000+0100"
+     "created": "2026-12-17T07:57:00.000+0100",
+     "end": "2026-12-17T08:17:00.000+0100",
+     "lastUpdate": "2026-12-17T07:57:00.000+0100",
+     "resume": "2026-12-17T07:56:00.000+0100",
+     "start": "2026-12-17T07:56:00.000+0100"
     },
-    "title": "U1: Verspätungen"
+    "title": "84A: Verspätungen"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Verkehrsunfall\nUmleitung über O und D",
+    "name": "R1933-111",
+    "owner": "WL",
+    "parentName": "R1933-111",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "11"
+    ],
+    "relatedStops": [
+     1933
+    ],
+    "time": {
+     "end": "2026-12-17T08:49:00.000+0100",
+     "start": "2026-12-17T07:50:14.000+0100"
+    },
+    "title": "Verkehrsunfall\nUmleitung über O und D"
    },
    {
     "alertCause": "undefined alert cause",
@@ -144,6 +256,52 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
+    "description": "Verkehrsunfall\nBetrieb ab Reumannplatz >",
+    "name": "R3434-106",
+    "owner": "WL",
+    "parentName": "R3434-106",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "6"
+    ],
+    "relatedStops": [
+     3434
+    ],
+    "time": {
+     "end": "2026-12-17T08:47:00.000+0100",
+     "start": "2026-12-17T07:48:45.000+0100"
+    },
+    "title": "Verkehrsunfall\nBetrieb ab Reumannplatz >"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nVerkehrsunfall",
+    "name": "R3435-111",
+    "owner": "WL",
+    "parentName": "R3435-111",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "11"
+    ],
+    "relatedStops": [
+     3435
+    ],
+    "time": {
+     "end": "2026-12-17T08:45:00.000+0100",
+     "start": "2026-12-17T07:45:45.000+0100"
+    },
+    "title": "Fahrtbehinderung\nVerkehrsunfall"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
     "description": "Bauarbeiten\nBetrieb ab Vivariumstraße 2",
     "name": "R3886-480",
     "owner": "WL",
@@ -163,6 +321,259 @@
      "start": "2026-12-17T00:00:11.000+0100"
     },
     "title": "Bauarbeiten\nBetrieb ab Vivariumstraße 2"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Verkehrsunfall\nBetrieb ab Absberggasse",
+    "name": "R404-111",
+    "owner": "WL",
+    "parentName": "R404-111",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "11"
+    ],
+    "relatedStops": [
+     404
+    ],
+    "time": {
+     "end": "2026-12-17T08:49:00.000+0100",
+     "start": "2026-12-17T07:49:43.000+0100"
+    },
+    "title": "Verkehrsunfall\nBetrieb ab Absberggasse"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nVerkehrsunfall",
+    "name": "R405-106",
+    "owner": "WL",
+    "parentName": "R405-106",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "6"
+    ],
+    "relatedStops": [
+     405
+    ],
+    "time": {
+     "end": "2026-12-17T08:47:00.000+0100",
+     "start": "2026-12-17T07:47:42.000+0100"
+    },
+    "title": "Fahrtbehinderung\nVerkehrsunfall"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Verkehrsunfall\nBetrieb ab Absberggasse",
+    "name": "R405-111",
+    "owner": "WL",
+    "parentName": "R405-111",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "11"
+    ],
+    "relatedStops": [
+     405
+    ],
+    "time": {
+     "end": "2026-12-17T08:49:00.000+0100",
+     "start": "2026-12-17T07:49:43.000+0100"
+    },
+    "title": "Verkehrsunfall\nBetrieb ab Absberggasse"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nVerkehrsunfall",
+    "name": "R406-106",
+    "owner": "WL",
+    "parentName": "R406-106",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "6"
+    ],
+    "relatedStops": [
+     406
+    ],
+    "time": {
+     "end": "2026-12-17T08:47:00.000+0100",
+     "start": "2026-12-17T07:44:42.000+0100"
+    },
+    "title": "Fahrtbehinderung\nVerkehrsunfall"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Verkehrsunfall\nBetrieb ab Absberggasse",
+    "name": "R406-111",
+    "owner": "WL",
+    "parentName": "R406-111",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "11"
+    ],
+    "relatedStops": [
+     406
+    ],
+    "time": {
+     "end": "2026-12-17T08:49:00.000+0100",
+     "start": "2026-12-17T07:45:42.000+0100"
+    },
+    "title": "Verkehrsunfall\nBetrieb ab Absberggasse"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nVerkehrsunfall",
+    "name": "R408-111",
+    "owner": "WL",
+    "parentName": "R408-111",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "11"
+    ],
+    "relatedStops": [
+     408
+    ],
+    "time": {
+     "end": "2026-12-17T08:45:00.000+0100",
+     "start": "2026-12-17T07:45:42.000+0100"
+    },
+    "title": "Fahrtbehinderung\nVerkehrsunfall"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nVerkehrsunfall",
+    "name": "R409-111",
+    "owner": "WL",
+    "parentName": "R409-111",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "11"
+    ],
+    "relatedStops": [
+     409
+    ],
+    "time": {
+     "end": "2026-12-17T08:45:00.000+0100",
+     "start": "2026-12-17T07:45:42.000+0100"
+    },
+    "title": "Fahrtbehinderung\nVerkehrsunfall"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nVerkehrsunfall",
+    "name": "R410-111",
+    "owner": "WL",
+    "parentName": "R410-111",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "11"
+    ],
+    "relatedStops": [
+     410
+    ],
+    "time": {
+     "end": "2026-12-17T08:45:00.000+0100",
+     "start": "2026-12-17T07:45:42.000+0100"
+    },
+    "title": "Fahrtbehinderung\nVerkehrsunfall"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Verkehrsunfall\nBetrieb ab Reumannplatz >",
+    "name": "R418-106",
+    "owner": "WL",
+    "parentName": "R418-106",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "6"
+    ],
+    "relatedStops": [
+     418
+    ],
+    "time": {
+     "end": "2026-12-17T08:47:00.000+0100",
+     "start": "2026-12-17T07:48:43.000+0100"
+    },
+    "title": "Verkehrsunfall\nBetrieb ab Reumannplatz >"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Verkehrsunfall\nBetrieb ab Reumannplatz >",
+    "name": "R420-106",
+    "owner": "WL",
+    "parentName": "R420-106",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "6"
+    ],
+    "relatedStops": [
+     420
+    ],
+    "time": {
+     "end": "2026-12-17T08:47:00.000+0100",
+     "start": "2026-12-17T07:48:43.000+0100"
+    },
+    "title": "Verkehrsunfall\nBetrieb ab Reumannplatz >"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Verkehrsunfall\nBetrieb ab Reumannplatz >",
+    "name": "R421-106",
+    "owner": "WL",
+    "parentName": "R421-106",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "6"
+    ],
+    "relatedStops": [
+     421
+    ],
+    "time": {
+     "end": "2026-12-17T08:47:00.000+0100",
+     "start": "2026-12-17T07:48:43.000+0100"
+    },
+    "title": "Verkehrsunfall\nBetrieb ab Reumannplatz >"
    },
    {
     "alertCause": "undefined alert cause",
