@@ -6,7 +6,7 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261217-0013-F01, I20261217-0012-F01, I20261217-0014, I20261217-0015, I20261217-0009"
+    "trafficInfoNameList": "I20261217-0013-F01, I20261217-0014, I20261217-0015, I20261217-0009, I20261217-0016"
    },
    {
     "id": 3,
@@ -75,54 +75,6 @@
      "start": "2026-12-17T08:01:00.000+0100"
     },
     "title": "63A, 10A: Bauarbeiten"
-   },
-   {
-    "alertCause": "defective vehicle",
-    "alertCauseId": 53,
-    "attributes": {
-     "relatedLineTypes": {
-      "U2": "ptMetro"
-     }
-    },
-    "description": "Linie U2: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie U2: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie U2: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie U2: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "U2: Schadhaftes Fahrzeug"
-      }
-     }
-    ],
-    "name": "I20261217-0012-F01",
-    "owner": "WL",
-    "parentName": "I20261217-0012",
-    "priority": "1",
-    "reasonId": 20,
-    "reasonName": "Schadhaftes Fahrzeug",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "U2"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 302,
-      "lineName": "U2",
-      "vehicleType": "ptMetro"
-     }
-    ],
-    "relatedStops": [
-     4261
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-17T09:05:00.000+0100",
-     "end": "2026-12-17T10:40:00.000+0100",
-     "lastUpdate": "2026-12-17T10:06:00.000+0100",
-     "start": "2026-12-17T09:04:00.000+0100"
-    },
-    "title": "U2: Schadhaftes Fahrzeug"
    },
    {
     "alertCause": "fire",
@@ -259,6 +211,51 @@
      "start": "2026-12-17T09:49:00.000+0100"
     },
     "title": "U3: Betriebsstörung"
+   },
+   {
+    "alertCause": "defective vehicle",
+    "alertCauseId": 53,
+    "attributes": {
+     "relatedLineTypes": {
+      "U6": "ptMetro"
+     }
+    },
+    "description": "Linie U6: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
+    "descriptionHTML": "<p><strong>Linie U6:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Schadhaftes Fahrzeug.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p><strong>Linie U6:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Schadhaftes Fahrzeug.</p>",
+       "descriptionPlain": "Linie U6: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
+       "title": "U6: Verspätungen"
+      }
+     }
+    ],
+    "name": "I20261217-0016",
+    "owner": "WL",
+    "parentName": "I20261217-0016",
+    "priority": "1",
+    "reasonId": 20,
+    "reasonName": "Schadhaftes Fahrzeug",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "U6"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 306,
+      "lineName": "U6",
+      "vehicleType": "ptMetro"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-17T10:42:00.000+0100",
+     "lastUpdate": "2026-12-17T10:42:00.000+0100",
+     "resume": "2026-12-17T10:42:00.000+0100",
+     "start": "2026-12-17T10:42:00.000+0100"
+    },
+    "title": "U6: Verspätungen"
    },
    {
     "alertCause": "undefined alert cause",
