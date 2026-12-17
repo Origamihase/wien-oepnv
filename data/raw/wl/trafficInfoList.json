@@ -6,7 +6,7 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261217-0022-F01, I20261217-0022-F02, I20261217-0019-F01, I20261217-0019-F02, I20261217-0023, I20261217-0009, I20261217-0021-F01"
+    "trafficInfoNameList": "I20261217-0019-F01, I20261217-0019-F02, I20261217-0023, I20261217-0024-F01, I20261217-0026, I20261217-0009, I20261217-0025, I20261217-0027, I20261217-0021-F01"
    },
    {
     "id": 3,
@@ -203,104 +203,15 @@
       "vehicleType": "ptBusCity"
      }
     ],
-    "status": "active",
+    "status": "resolved",
     "time": {
      "created": "2026-12-17T13:25:00.000+0100",
-     "lastUpdate": "2026-12-17T13:25:00.000+0100",
-     "resume": "2026-12-17T13:25:00.000+0100",
+     "end": "2026-12-17T15:00:00.000+0100",
+     "lastUpdate": "2026-12-17T15:00:00.000+0100",
+     "resume": "2026-12-17T15:00:00.000+0100",
      "start": "2026-12-17T13:15:00.000+0100"
     },
     "title": "38A: Falschparker"
-   },
-   {
-    "alertCause": "emergency medical services",
-    "alertCauseId": 14,
-    "attributes": {
-     "relatedLineTypes": {
-      "6": "ptTram"
-     }
-    },
-    "description": "Linie 6: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 6: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 6: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 6: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "6: Rettungseinsatz"
-      }
-     }
-    ],
-    "name": "I20261217-0022-F01",
-    "owner": "WL",
-    "parentName": "I20261217-0022",
-    "priority": "1",
-    "reasonId": 9,
-    "reasonName": "Rettungseinsatz",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "6"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 106,
-      "lineName": "6",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-17T13:29:00.000+0100",
-     "lastUpdate": "2026-12-17T13:29:00.000+0100",
-     "resume": "2026-12-17T13:29:00.000+0100",
-     "start": "2026-12-17T13:21:00.000+0100"
-    },
-    "title": "6: Rettungseinsatz"
-   },
-   {
-    "alertCause": "emergency medical services",
-    "alertCauseId": 14,
-    "attributes": {
-     "relatedLineTypes": {
-      "18": "ptTram"
-     }
-    },
-    "description": "Linie 18: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 18: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 18: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 18: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "18: Rettungseinsatz"
-      }
-     }
-    ],
-    "name": "I20261217-0022-F02",
-    "owner": "WL",
-    "parentName": "I20261217-0022",
-    "priority": "1",
-    "reasonId": 9,
-    "reasonName": "Rettungseinsatz",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "18"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 118,
-      "lineName": "18",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-17T13:29:00.000+0100",
-     "lastUpdate": "2026-12-17T13:29:00.000+0100",
-     "resume": "2026-12-17T13:29:00.000+0100",
-     "start": "2026-12-17T13:21:00.000+0100"
-    },
-    "title": "18: Rettungseinsatz"
    },
    {
     "alertCause": "police activity",
@@ -346,6 +257,192 @@
      "start": "2026-12-17T14:10:00.000+0100"
     },
     "title": "29A: Polizeieinsatz"
+   },
+   {
+    "alertCause": "miscellaneous",
+    "alertCauseId": 137,
+    "attributes": {
+     "relatedLineTypes": {
+      "U1": "ptMetro"
+     }
+    },
+    "description": "Linie U1: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie U1: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie U1: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie U1: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "U1: Betriebsstörung"
+      }
+     }
+    ],
+    "name": "I20261217-0024-F01",
+    "owner": "WL",
+    "parentName": "I20261217-0024",
+    "priority": "1",
+    "reasonId": 14,
+    "reasonName": "Betriebsstörung",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "U1"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 301,
+      "lineName": "U1",
+      "vehicleType": "ptMetro"
+     }
+    ],
+    "relatedStops": [
+     4182
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-17T14:45:00.000+0100",
+     "lastUpdate": "2026-12-17T14:45:00.000+0100",
+     "resume": "2026-12-17T14:45:00.000+0100",
+     "start": "2026-12-17T14:44:00.000+0100"
+    },
+    "title": "U1: Betriebsstörung"
+   },
+   {
+    "alertCause": "miscellaneous",
+    "alertCauseId": 137,
+    "attributes": {
+     "relatedLineTypes": {
+      "U2": "ptMetro"
+     }
+    },
+    "description": "Linie U2: Unregelmäßige Intervalle in beiden Richtungen. Grund: Betriebsstörung.",
+    "descriptionHTML": "<p><strong>Linie U2:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Betriebsstörung.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p><strong>Linie U2:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Betriebsstörung.</p>",
+       "descriptionPlain": "Linie U2: Unregelmäßige Intervalle in beiden Richtungen. Grund: Betriebsstörung.",
+       "title": "U2: Verspätungen"
+      }
+     }
+    ],
+    "name": "I20261217-0025",
+    "owner": "WL",
+    "parentName": "I20261217-0025",
+    "priority": "1",
+    "reasonId": 14,
+    "reasonName": "Betriebsstörung",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "U2"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 302,
+      "lineName": "U2",
+      "vehicleType": "ptMetro"
+     }
+    ],
+    "relatedStops": [
+     4213
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-17T14:51:00.000+0100",
+     "lastUpdate": "2026-12-17T14:51:00.000+0100",
+     "resume": "2026-12-17T14:50:00.000+0100",
+     "start": "2026-12-17T14:50:00.000+0100"
+    },
+    "title": "U2: Verspätungen"
+   },
+   {
+    "alertCause": "vehicle on the line",
+    "alertCauseId": 71,
+    "attributes": {
+     "relatedLineTypes": {
+      "9A": "ptBusCity"
+     }
+    },
+    "description": "Linie 9A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Falschparker.",
+    "descriptionHTML": "<p>Linie 9A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Falschparker.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 9A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Falschparker.</p>",
+       "descriptionPlain": "Linie 9A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Falschparker.",
+       "title": "9A: Falschparker"
+      }
+     }
+    ],
+    "name": "I20261217-0026",
+    "owner": "WL",
+    "parentName": "I20261217-0026",
+    "priority": "1",
+    "reasonId": 25,
+    "reasonName": "Falschparker",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "9A"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 409,
+      "lineName": "9A",
+      "vehicleType": "ptBusCity"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-17T14:54:00.000+0100",
+     "lastUpdate": "2026-12-17T14:54:00.000+0100",
+     "resume": "2026-12-17T14:53:00.000+0100",
+     "start": "2026-12-17T14:53:00.000+0100"
+    },
+    "title": "9A: Falschparker"
+   },
+   {
+    "alertCause": "miscellaneous",
+    "alertCauseId": 137,
+    "attributes": {
+     "relatedLineTypes": {
+      "U3": "ptMetro"
+     }
+    },
+    "description": "Linie U3: Unregelmäßige Intervalle in beiden Richtungen. Grund: Betriebsstörung.",
+    "descriptionHTML": "<p><strong>Linie U3:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Betriebsstörung.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p><strong>Linie U3:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Betriebsstörung.</p>",
+       "descriptionPlain": "Linie U3: Unregelmäßige Intervalle in beiden Richtungen. Grund: Betriebsstörung.",
+       "title": "U3: Verspätungen"
+      }
+     }
+    ],
+    "name": "I20261217-0027",
+    "owner": "WL",
+    "parentName": "I20261217-0027",
+    "priority": "1",
+    "reasonId": 14,
+    "reasonName": "Betriebsstörung",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "U3"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 303,
+      "lineName": "U3",
+      "vehicleType": "ptMetro"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-17T14:54:00.000+0100",
+     "lastUpdate": "2026-12-17T14:54:00.000+0100",
+     "resume": "2026-12-17T14:54:00.000+0100",
+     "start": "2026-12-17T14:54:00.000+0100"
+    },
+    "title": "U3: Verspätungen"
    },
    {
     "alertCause": "undefined alert cause",
