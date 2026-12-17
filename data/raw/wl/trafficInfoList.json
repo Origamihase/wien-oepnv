@@ -2,6 +2,13 @@
  "data": {
   "trafficInfoCategories": [
    {
+    "id": 2,
+    "name": "stoerunglang",
+    "refTrafficInfoCategoryGroupId": 1,
+    "title": "Störung Lang",
+    "trafficInfoNameList": "I20261217-0001, I20261217-0002"
+   },
+   {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
@@ -17,6 +24,97 @@
    }
   ],
   "trafficInfos": [
+   {
+    "alertCause": "defective vehicle",
+    "alertCauseId": 53,
+    "attributes": {
+     "relatedLineTypes": {
+      "N60": "ptBusNight"
+     }
+    },
+    "description": "Derzeit kommt es bei der Linie N60 in beiden Richtungen zu unterschiedlichen Intervallen. Grund: Schadhaftes Fahrzeug.",
+    "descriptionHTML": "<p>Derzeit kommt es bei der Linie N60 in beiden Richtungen zu unterschiedlichen Intervallen. <br><br>Grund: Schadhaftes Fahrzeug.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Derzeit kommt es bei der Linie N60 in beiden Richtungen zu unterschiedlichen Intervallen. <br><br>Grund: Schadhaftes Fahrzeug.</p>",
+       "descriptionPlain": "Derzeit kommt es bei der Linie N60 in beiden Richtungen zu unterschiedlichen Intervallen. Grund: Schadhaftes Fahrzeug.",
+       "title": "N60: Verspätungen"
+      }
+     }
+    ],
+    "name": "I20261217-0001",
+    "owner": "WL",
+    "parentName": "I20261217-0001",
+    "priority": "1",
+    "reasonId": 20,
+    "reasonName": "Schadhaftes Fahrzeug",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "N60"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 560,
+      "lineName": "N60",
+      "vehicleType": "ptBusNight"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-17T01:50:00.000+0100",
+     "end": "2026-12-17T02:32:00.000+0100",
+     "lastUpdate": "2026-12-17T01:51:00.000+0100",
+     "resume": "2026-12-17T01:50:00.000+0100",
+     "start": "2026-12-17T01:50:00.000+0100"
+    },
+    "title": "N60: Verspätungen"
+   },
+   {
+    "alertCause": "vandalism",
+    "alertCauseId": 16,
+    "attributes": {
+     "relatedLineTypes": {
+      "N38": "ptBusNight"
+     }
+    },
+    "description": "Derzeit kommt es bei der Linie N38 in beiden Richtungen zu unterschiedlichen Intervallen. Grund: Verunreinigung.",
+    "descriptionHTML": "<p>Derzeit kommt es bei der Linie N38 in beiden Richtungen zu unterschiedlichen Intervallen. <br><br>Grund: Verunreinigung.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Derzeit kommt es bei der Linie N38 in beiden Richtungen zu unterschiedlichen Intervallen. <br><br>Grund: Verunreinigung.</p>",
+       "descriptionPlain": "Derzeit kommt es bei der Linie N38 in beiden Richtungen zu unterschiedlichen Intervallen. Grund: Verunreinigung.",
+       "title": "N38: Fahrzeugausfall wegen Verunreinigung"
+      }
+     }
+    ],
+    "name": "I20261217-0002",
+    "owner": "WL",
+    "parentName": "I20261217-0002",
+    "priority": "1",
+    "reasonId": 36,
+    "reasonName": "Verunreinigung",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "N38"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 538,
+      "lineName": "N38",
+      "vehicleType": "ptBusNight"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-17T02:01:00.000+0100",
+     "lastUpdate": "2026-12-17T02:01:00.000+0100",
+     "resume": "2026-12-17T02:01:00.000+0100",
+     "start": "2026-12-17T02:01:00.000+0100"
+    },
+    "title": "N38: Fahrzeugausfall wegen Verunreinigung"
+   },
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
