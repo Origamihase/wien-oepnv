@@ -1,7 +1,78 @@
 {
  "version": 1,
  "description": "Display-board tickers (stoerungkurz) of Wiener-Linien incidents WL marked resolved. src/providers/wl_resolved.py drops them while WL still sends them; key = name|start|title. owners: name|start of each ticker -> the incident its start dates, the ticker's title then and, for a ticker rewritten for a newer incident, that incident's begin (rewritten_starts).",
- "tickers": [],
+ "tickers": [
+  {
+   "key": "R1797-407|2026-12-18T20:44:12.000+0100|Fahrtbehinderung\nwegen Feuerwehreinsatz",
+   "name": "R1797-407",
+   "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz",
+   "end": "2026-12-18T21:43:00.000+0100",
+   "incident": "I20261218-0042-F01"
+  },
+  {
+   "key": "R2579-407|2026-12-18T20:47:40.000+0100|Fahrtbehinderung\nwegen Feuerwehreinsatz",
+   "name": "R2579-407",
+   "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz",
+   "end": "2026-12-18T21:47:00.000+0100",
+   "incident": "I20261218-0042-F01"
+  },
+  {
+   "key": "R714-407|2026-12-18T20:43:38.000+0100|Fahrtbehinderung\nwegen Feuerwehreinsatz",
+   "name": "R714-407",
+   "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz",
+   "end": "2026-12-18T21:43:00.000+0100",
+   "incident": "I20261218-0042-F01"
+  },
+  {
+   "key": "R715-407|2026-12-18T20:43:38.000+0100|Fahrtbehinderung\nwegen Feuerwehreinsatz",
+   "name": "R715-407",
+   "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz",
+   "end": "2026-12-18T21:43:00.000+0100",
+   "incident": "I20261218-0042-F01"
+  },
+  {
+   "key": "R717-407|2026-12-18T20:47:39.000+0100|Fahrtbehinderung\nwegen Feuerwehreinsatz",
+   "name": "R717-407",
+   "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz",
+   "end": "2026-12-18T21:47:00.000+0100",
+   "incident": "I20261218-0042-F01"
+  },
+  {
+   "key": "R718-407|2026-12-18T20:47:39.000+0100|Fahrtbehinderung\nwegen Feuerwehreinsatz",
+   "name": "R718-407",
+   "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz",
+   "end": "2026-12-18T21:47:00.000+0100",
+   "incident": "I20261218-0042-F01"
+  },
+  {
+   "key": "R720-407|2026-12-18T20:44:08.000+0100|Fahrtbehinderung\nwegen Feuerwehreinsatz",
+   "name": "R720-407",
+   "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz",
+   "end": "2026-12-18T21:43:00.000+0100",
+   "incident": "I20261218-0042-F01"
+  },
+  {
+   "key": "R721-407|2026-12-18T20:44:08.000+0100|Fahrtbehinderung\nwegen Feuerwehreinsatz",
+   "name": "R721-407",
+   "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz",
+   "end": "2026-12-18T21:43:00.000+0100",
+   "incident": "I20261218-0042-F01"
+  },
+  {
+   "key": "R780-407|2026-12-18T20:44:09.000+0100|Fahrtbehinderung\nwegen Feuerwehreinsatz",
+   "name": "R780-407",
+   "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz",
+   "end": "2026-12-18T21:43:00.000+0100",
+   "incident": "I20261218-0042-F01"
+  },
+  {
+   "key": "R814-407|2026-12-18T20:44:09.000+0100|Fahrtbehinderung\nwegen Feuerwehreinsatz",
+   "name": "R814-407",
+   "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz",
+   "end": "2026-12-18T21:43:00.000+0100",
+   "incident": "I20261218-0042-F01"
+  }
+ ],
  "owners": {
   "R1797-407|2026-12-18T20:44:12.000+0100": {
    "incident": "I20261218-0042",

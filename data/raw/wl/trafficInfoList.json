@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261218-0042-F01, I20261218-0043, I20261218-0041-F01"
+    "trafficInfoNameList": "I20261218-0043, I20261218-0042-F01"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R293-474, R3886-480, R17-0, R47-0, R715-407, R714-407, R720-407, R721-407, R780-407, R814-407, R1797-407, R718-407, R717-407, R2579-407, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R3886-480, R293-474, R17-0, R47-0, R714-407, R715-407, R721-407, R720-407, R814-407, R780-407, R1797-407, R718-407, R717-407, R2579-407, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -24,54 +24,6 @@
    }
   ],
   "trafficInfos": [
-   {
-    "alertCause": "defective vehicle",
-    "alertCauseId": 53,
-    "attributes": {
-     "relatedLineTypes": {
-      "U2": "ptMetro"
-     }
-    },
-    "description": "Linie U2: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie U2: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie U2: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie U2: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "U2: Verspätungen"
-      }
-     }
-    ],
-    "name": "I20261218-0041-F01",
-    "owner": "WL",
-    "parentName": "I20261218-0041",
-    "priority": "1",
-    "reasonId": 20,
-    "reasonName": "Schadhaftes Fahrzeug",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "U2"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 302,
-      "lineName": "U2",
-      "vehicleType": "ptMetro"
-     }
-    ],
-    "relatedStops": [
-     4251
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-18T20:45:00.000+0100",
-     "lastUpdate": "2026-12-18T20:45:00.000+0100",
-     "resume": "2026-12-18T20:45:00.000+0100",
-     "start": "2026-12-18T20:23:00.000+0100"
-    },
-    "title": "U2: Verspätungen"
-   },
    {
     "alertCause": "fire",
     "alertCauseId": 5,
@@ -109,11 +61,12 @@
       "vehicleType": "ptBusCity"
      }
     ],
-    "status": "active",
+    "status": "resolved",
     "time": {
      "created": "2026-12-18T20:49:00.000+0100",
-     "lastUpdate": "2026-12-18T20:49:00.000+0100",
-     "resume": "2026-12-18T20:49:00.000+0100",
+     "end": "2026-12-18T21:30:00.000+0100",
+     "lastUpdate": "2026-12-18T21:30:00.000+0100",
+     "resume": "2026-12-18T21:30:00.000+0100",
      "start": "2026-12-18T20:41:00.000+0100"
     },
     "title": "7A: Feuerwehreinsatz"
