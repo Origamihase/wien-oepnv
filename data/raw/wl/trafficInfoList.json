@@ -6,7 +6,7 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261218-0045-F01, I20261218-0046-F01"
+    "trafficInfoNameList": "I20261218-0045-F01, I20261218-0047"
    },
    {
     "id": 3,
@@ -73,50 +73,49 @@
     "title": "U2: Betriebsstörung"
    },
    {
-    "alertCause": "vehicle on the line",
-    "alertCauseId": 71,
+    "alertCause": "vandalism",
+    "alertCauseId": 16,
     "attributes": {
      "relatedLineTypes": {
-      "2": "ptTram"
+      "27": "ptTram"
      }
     },
-    "description": "Linie 2: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 2: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "description": "Linie 27: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verunreinigung.",
+    "descriptionHTML": "<p><strong>Linie 27:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br><br> <br><br>Grund: Verunreinigung.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p>Linie 2: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 2: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "2: Falschparker"
+       "descriptionHtml": "<p><strong>Linie 27:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br><br> <br><br>Grund: Verunreinigung.</p>",
+       "descriptionPlain": "Linie 27: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verunreinigung.",
+       "title": "27: Fahrzeugausfall wegen Verunreinigung"
       }
      }
     ],
-    "location": "Taborstraße 46",
-    "name": "I20261218-0046-F01",
+    "name": "I20261218-0047",
     "owner": "WL",
-    "parentName": "I20261218-0046",
+    "parentName": "I20261218-0047",
     "priority": "1",
-    "reasonId": 25,
-    "reasonName": "Falschparker",
+    "reasonId": 36,
+    "reasonName": "Verunreinigung",
     "refTrafficInfoCategoryId": 2,
     "relatedLines": [
-     "2"
+     "27"
     ],
     "relatedLinesDetails": [
      {
-      "lineId": 102,
-      "lineName": "2",
+      "lineId": 127,
+      "lineName": "27",
       "vehicleType": "ptTram"
      }
     ],
     "status": "active",
     "time": {
-     "created": "2026-12-18T22:34:00.000+0100",
-     "lastUpdate": "2026-12-18T22:34:00.000+0100",
-     "resume": "2026-12-18T22:34:00.000+0100",
-     "start": "2026-12-18T22:33:00.000+0100"
+     "created": "2026-12-18T23:23:00.000+0100",
+     "lastUpdate": "2026-12-18T23:23:00.000+0100",
+     "resume": "2026-12-18T23:23:00.000+0100",
+     "start": "2026-12-18T23:23:00.000+0100"
     },
-    "title": "2: Falschparker"
+    "title": "27: Fahrzeugausfall wegen Verunreinigung"
    },
    {
     "alertCause": "undefined alert cause",
