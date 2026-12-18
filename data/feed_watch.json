@@ -1,20 +1,31 @@
 {
  "version": 1,
  "description": "Feed-Wächter (scripts/feed_watch.py): the rules the last Update run broke, with the state the next run needs. A finding is a note; the feed is never changed. See docs/reference/feed_watch.md.",
- "updated": "2026-12-18T22:30:53.721093+00:00",
- "built": "2026-12-18T23:30:42+01:00",
- "findings": [],
- "rules": {},
+ "updated": "2026-12-18T23:00:42.816855+00:00",
+ "built": "2026-12-19T00:00:36+01:00",
+ "findings": [
+  {
+   "rule": "quelle-einbruch",
+   "title": "Quelle liefert deutlich weniger",
+   "rank": "Quelle",
+   "subject": "wl-stoerungen",
+   "text": "7 Meldungen, üblich 17"
+  }
+ ],
+ "rules": {
+  "quelle-einbruch": {
+   "since": "2026-12-18T23:00:42.816855+00:00",
+   "last": "2026-12-18T23:00:42.816855+00:00",
+   "held_runs": 0,
+   "issue": 2261
+  }
+ },
  "previous_feed": {
-  "built": "2026-12-18T23:30:42+01:00",
+  "built": "2026-12-19T00:00:36+01:00",
   "items": [
    {
     "title": "27: Fahrzeugausfall wegen Verunreinigung",
-    "time_line": "Seit 23:23"
-   },
-   {
-    "title": "U2: Betriebsstörung",
-    "time_line": "Seit 22:03"
+    "time_line": "Seit 18.12."
    },
    {
     "title": "S80: Wien Hütteldorf ↔ Wien Meidling",
@@ -30,7 +41,7 @@
    },
    {
     "title": "1A/2A/3A/13A: Weihnachtseinkaufstage 2026",
-    "time_line": "Bis Sa 19.12."
+    "time_line": "Heute"
    },
    {
     "title": "74A: Rabengasse",
@@ -47,31 +58,15 @@
    {
     "title": "80A: ÖBB-Bauarbeiten",
     "time_line": "Seit 20.10."
+   },
+   {
+    "title": "1A/3A: Schwertgasse",
+    "time_line": "Seit 09.10."
    }
   ]
  },
  "seit_zu_frueh": [],
  "samples": [
-  {
-   "t": "2026-12-11T22:31:04.187294+00:00",
-   "raw": {
-    "wl-stoerungen": 27,
-    "wl-hinweise": 62,
-    "oebb": 125,
-    "baustellen-linien": 39,
-    "baustellen-punkte": 10
-   },
-   "discarded": {
-    "wl": 15,
-    "oebb": 105,
-    "baustellen": 45
-   },
-   "cache": {
-    "baustellen": 2,
-    "oebb": 9,
-    "wl": 60
-   }
-  },
   {
    "t": "2026-12-11T23:00:50.662537+00:00",
    "raw": {
@@ -6791,17 +6786,37 @@
     "oebb": 9,
     "wl": 39
    }
+  },
+  {
+   "t": "2026-12-18T23:00:42.816855+00:00",
+   "raw": {
+    "wl-stoerungen": 7,
+    "wl-hinweise": 47,
+    "oebb": 127,
+    "baustellen-linien": 30,
+    "baustellen-punkte": 7
+   },
+   "discarded": {
+    "wl": 12,
+    "oebb": 106,
+    "baustellen": 33
+   },
+   "cache": {
+    "baustellen": 2,
+    "oebb": 9,
+    "wl": 37
+   }
   }
  ],
  "fetch": {
   "wl": {
-   "last_ok": "2026-12-18T22:30:53.721093+00:00"
+   "last_ok": "2026-12-18T23:00:42.816855+00:00"
   },
   "oebb": {
-   "last_ok": "2026-12-18T22:30:53.721093+00:00"
+   "last_ok": "2026-12-18T23:00:42.816855+00:00"
   },
   "baustellen": {
-   "last_ok": "2026-12-18T22:30:53.721093+00:00"
+   "last_ok": "2026-12-18T23:00:42.816855+00:00"
   }
  }
 }
