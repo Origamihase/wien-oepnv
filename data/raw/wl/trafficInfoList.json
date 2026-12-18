@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261218-0020-F01, I20261218-0020-F02, I20261218-0025"
+    "trafficInfoNameList": "I20261218-0026, I20261218-0025-F01, I20261218-0020-F02"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R3886-480, R293-474, R521-109, R143-109, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R3886-480, R293-474, R521-109, R143-109, R17-0, R47-0, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -24,52 +24,6 @@
    }
   ],
   "trafficInfos": [
-   {
-    "alertCause": "police activity",
-    "alertCauseId": 3,
-    "attributes": {
-     "relatedLineTypes": {
-      "49": "ptTram"
-     }
-    },
-    "description": "Linie 49: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 49: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 49: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 49: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "49: Polizeieinsatz"
-      }
-     }
-    ],
-    "location": "Hütteldorfer Straße",
-    "name": "I20261218-0020-F01",
-    "owner": "WL",
-    "parentName": "I20261218-0020",
-    "priority": "1",
-    "reasonId": 47,
-    "reasonName": "Polizeieinsatz",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "49"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 149,
-      "lineName": "49",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-18T13:25:00.000+0100",
-     "lastUpdate": "2026-12-18T13:25:00.000+0100",
-     "resume": "2026-12-18T13:25:00.000+0100",
-     "start": "2026-12-18T13:04:00.000+0100"
-    },
-    "title": "49: Polizeieinsatz"
-   },
    {
     "alertCause": "police activity",
     "alertCauseId": 3,
@@ -124,19 +78,19 @@
       "9": "ptTram"
      }
     },
-    "description": "Linie 9: Betrieb nur zwischen Westbahnhof S U und Sommarugagasse. Weiterfahrt bis Antonigasse. Voraussichtliche Dauer: 14:30 Uhr. Grund: Falschparker im Bereich Simonygasse.",
-    "descriptionHTML": "<p><strong>Linie 9:</strong><br>Betrieb nur zwischen Westbahnhof S U und Sommarugagasse.<br>Weiterfahrt bis Antonigasse.</p><p>Voraussichtliche Dauer: 14:30 Uhr.</p><p>Grund: Falschparker im Bereich Simonygasse.</p>",
+    "description": "Linie 9: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 9: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p><strong>Linie 9:</strong><br>Betrieb nur zwischen Westbahnhof S U und Sommarugagasse.<br>Weiterfahrt bis Antonigasse.</p><p>Voraussichtliche Dauer: 14:30 Uhr.</p><p>Grund: Falschparker im Bereich Simonygasse.</p>",
-       "descriptionPlain": "Linie 9: Betrieb nur zwischen Westbahnhof S U und Sommarugagasse. Weiterfahrt bis Antonigasse. Voraussichtliche Dauer: 14:30 Uhr. Grund: Falschparker im Bereich Simonygasse.",
+       "descriptionHtml": "<p>Linie 9: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 9: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
        "title": "9: Falschparker"
       }
      }
     ],
     "location": "Simonygasse",
-    "name": "I20261218-0025",
+    "name": "I20261218-0025-F01",
     "owner": "WL",
     "parentName": "I20261218-0025",
     "priority": "1",
@@ -155,11 +109,106 @@
     ],
     "status": "active",
     "time": {
-     "created": "2026-12-18T14:03:00.000+0100",
-     "lastUpdate": "2026-12-18T14:11:00.000+0100",
+     "created": "2026-12-18T14:35:00.000+0100",
+     "lastUpdate": "2026-12-18T14:35:00.000+0100",
+     "resume": "2026-12-18T14:35:00.000+0100",
      "start": "2026-12-18T14:02:00.000+0100"
     },
     "title": "9: Falschparker"
+   },
+   {
+    "alertCause": "heavy traffic",
+    "alertCauseId": 60,
+    "attributes": {
+     "relatedLineTypes": {
+      "10A": "ptBusCity",
+      "16A": "ptBusCity",
+      "22A": "ptBusCity",
+      "33A": "ptBusCity",
+      "35A": "ptBusCity",
+      "4A": "ptBusCity",
+      "60A": "ptBusCity",
+      "63A": "ptBusCity"
+     }
+    },
+    "description": "Linie 4A: Unregelmäßige Intervalle in beiden Richtungen. Linie 10A: Unregelmäßige Intervalle in beiden Richtungen. Linie 16A: Unregelmäßige Intervalle in beiden Richtungen. Linie 22A: Unregelmäßige Intervalle in beiden Richtungen. Linie 33A: Unregelmäßige Intervalle in beiden Richtungen. Linie 35A: Unregelmäßige Intervalle in beiden Richtungen. Linie 60A: Unregelmäßige Intervalle in beiden Richtungen. Linie 63A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsüberlastung.",
+    "descriptionHTML": "<p>Linie 4A:<br>Unregelmäßige Intervalle in beiden Richtungen.<br>Linie 10A:<br>Unregelmäßige Intervalle in beiden Richtungen.<br>Linie 16A:<br>Unregelmäßige Intervalle in beiden Richtungen.<br>Linie 22A:<br>Unregelmäßige Intervalle in beiden Richtungen.<br>Linie 33A:<br>Unregelmäßige Intervalle in beiden Richtungen.<br>Linie 35A:<br>Unregelmäßige Intervalle in beiden Richtungen.<br>Linie 60A:<br>Unregelmäßige Intervalle in beiden Richtungen.<br>Linie 63A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Verkehrsüberlastung.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 4A:<br>Unregelmäßige Intervalle in beiden Richtungen.<br>Linie 10A:<br>Unregelmäßige Intervalle in beiden Richtungen.<br>Linie 16A:<br>Unregelmäßige Intervalle in beiden Richtungen.<br>Linie 22A:<br>Unregelmäßige Intervalle in beiden Richtungen.<br>Linie 33A:<br>Unregelmäßige Intervalle in beiden Richtungen.<br>Linie 35A:<br>Unregelmäßige Intervalle in beiden Richtungen.<br>Linie 60A:<br>Unregelmäßige Intervalle in beiden Richtungen.<br>Linie 63A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Verkehrsüberlastung.</p>",
+       "descriptionPlain": "Linie 4A: Unregelmäßige Intervalle in beiden Richtungen. Linie 10A: Unregelmäßige Intervalle in beiden Richtungen. Linie 16A: Unregelmäßige Intervalle in beiden Richtungen. Linie 22A: Unregelmäßige Intervalle in beiden Richtungen. Linie 33A: Unregelmäßige Intervalle in beiden Richtungen. Linie 35A: Unregelmäßige Intervalle in beiden Richtungen. Linie 60A: Unregelmäßige Intervalle in beiden Richtungen. Linie 63A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsüberlastung.",
+       "title": "4A, 10A, 63A, 16A, 60A, 22A, 33A, 35A: Verspätungen"
+      }
+     }
+    ],
+    "name": "I20261218-0026",
+    "owner": "WL",
+    "parentName": "I20261218-0026",
+    "priority": "1",
+    "reasonId": 46,
+    "reasonName": "Verkehrsüberlastung",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "4A",
+     "10A",
+     "16A",
+     "22A",
+     "33A",
+     "35A",
+     "60A",
+     "63A"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 404,
+      "lineName": "4A",
+      "vehicleType": "ptBusCity"
+     },
+     {
+      "lineId": 410,
+      "lineName": "10A",
+      "vehicleType": "ptBusCity"
+     },
+     {
+      "lineId": 416,
+      "lineName": "16A",
+      "vehicleType": "ptBusCity"
+     },
+     {
+      "lineId": 422,
+      "lineName": "22A",
+      "vehicleType": "ptBusCity"
+     },
+     {
+      "lineId": 433,
+      "lineName": "33A",
+      "vehicleType": "ptBusCity"
+     },
+     {
+      "lineId": 435,
+      "lineName": "35A",
+      "vehicleType": "ptBusCity"
+     },
+     {
+      "lineId": 460,
+      "lineName": "60A",
+      "vehicleType": "ptBusCity"
+     },
+     {
+      "lineId": 463,
+      "lineName": "63A",
+      "vehicleType": "ptBusCity"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-18T14:34:00.000+0100",
+     "lastUpdate": "2026-12-18T14:49:00.000+0100",
+     "resume": "2026-12-18T14:33:00.000+0100",
+     "start": "2026-12-18T14:33:00.000+0100"
+    },
+    "title": "4A, 10A, 63A, 16A, 60A, 22A, 33A, 35A: Verspätungen"
    },
    {
     "alertCause": "undefined alert cause",
@@ -183,6 +232,26 @@
      "start": "2026-12-18T14:12:02.000+0100"
     },
     "title": "Falschparker\nBetrieb ab Sommarugagasse "
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Kein Halt\nbis 22:30 Uhr\nNo Stop\nuntil 10:30 PM",
+    "name": "R17-0",
+    "owner": "WL",
+    "parentName": "R17-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     17
+    ],
+    "time": {
+     "end": "2026-12-18T22:30:00.000+0100",
+     "start": "2026-12-18T15:00:04.000+0100"
+    },
+    "title": "Kein Halt\nbis 22:30 Uhr\nNo Stop\nuntil 10:30 PM"
    },
    {
     "alertCause": "undefined alert cause",
@@ -229,6 +298,26 @@
      "start": "2026-12-18T00:00:20.000+0100"
     },
     "title": "Bauarbeiten\nBetrieb ab Vivariumstraße 2"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Kein Halt\nbis 22:30 Uhr\nNo Stop\nuntil 10:30 PM",
+    "name": "R47-0",
+    "owner": "WL",
+    "parentName": "R47-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     47
+    ],
+    "time": {
+     "end": "2026-12-18T22:30:00.000+0100",
+     "start": "2026-12-18T15:00:04.000+0100"
+    },
+    "title": "Kein Halt\nbis 22:30 Uhr\nNo Stop\nuntil 10:30 PM"
    },
    {
     "alertCause": "undefined alert cause",

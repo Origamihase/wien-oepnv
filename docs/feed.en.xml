@@ -8,8 +8,21 @@
     <atom:link rel="self" type="application/rss+xml" href="https://origamihase.github.io/wien-oepnv/feed.en.xml" />
     <language>en</language>
     <copyright>Unofficial project, not affiliated with Wiener Linien, ÖBB, the City of Vienna or VOR/VAO; the linked original notices are authoritative. Code: MIT licence. Notice texts remain with their sources and are shortened, edited and machine-translated for this feed: Wiener Linien and City of Vienna – data.wien.gv.at (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/), ÖBB (© ÖBB, not openly licensed). GeoRSS coordinates: Datenquelle: ÖBB-Infrastruktur AG (https://infrastruktur.oebb.at/de/; GeoNetz, CC BY 3.0 AT, https://creativecommons.org/licenses/by/3.0/at/deed.de), Wiener Linien (OGD stops) and City of Vienna – data.wien.gv.at (CC BY 4.0). S-Bahn trunk-line data: based on the VAO “Start” access of Verkehrsauskunft Österreich VAO GmbH. Details: https://github.com/Origamihase/wien-oepnv/blob/main/NOTICE.md</copyright>
-    <lastBuildDate>Fri, 18 Dec 2026 14:30:46 +0100</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 15:01:12 +0100</lastBuildDate>
     <ttl>15</ttl>
+    <item>
+      <title><![CDATA[4A/10A/16A/22A/33A/35A/60A/63A: Delays]]></title>
+      <link>https://www.wienerlinien.at/betriebsinfo</link>
+      <guid isPermaLink="false">f1889742bfdb5c34e94744eaba03f6805071128d70640ed1cf17464d1e04e512</guid>
+      <pubDate>Fri, 18 Dec 2026 14:33:00 +0100</pubDate>
+      <source url="https://www.wienerlinien.at/betriebsinfo">Wiener Linien</source>
+      <enclosure url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" length="281823" type="image/jpeg" />
+      <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
+      <ext:first_seen>Fri, 18 Dec 2026 15:01:12 +0100</ext:first_seen>
+      <ext:starts_at>Fri, 18 Dec 2026 14:33:00 +0100</ext:starts_at>
+      <description>Irregular intervals in both directions. Reason: traffic congestion. [Since 14:33]</description>
+      <content:encoded><![CDATA[Irregular intervals in both directions. Reason: traffic congestion.<br/>[Since 14:33]]]></content:encoded>
+    </item>
     <item>
       <title><![CDATA[9: Illegally parked vehicle]]></title>
       <link>https://www.wienerlinien.at/betriebsinfo</link>
@@ -20,13 +33,13 @@
       <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
       <ext:first_seen>Fri, 18 Dec 2026 13:10:00 +0100</ext:first_seen>
       <ext:starts_at>Fri, 18 Dec 2026 14:12:02 +0100</ext:starts_at>
-      <description>Service from Sommarugagasse. Service only between Westbahnhof and Sommarugagasse. Continue to Antonigasse. [Since 14:02]</description>
-      <content:encoded><![CDATA[Service from Sommarugagasse. Service only between Westbahnhof and Sommarugagasse. Continue to Antonigasse.<br/>[Since 14:02]]]></content:encoded>
+      <description>Service from Sommarugagasse. After a service obstruction, there are irregular intervals. [Since 14:02]</description>
+      <content:encoded><![CDATA[Service from Sommarugagasse. After a service obstruction, there are irregular intervals.<br/>[Since 14:02]]]></content:encoded>
     </item>
     <item>
-      <title><![CDATA[49/52: Police operation]]></title>
+      <title><![CDATA[52: Police operation]]></title>
       <link>https://www.wienerlinien.at/betriebsinfo</link>
-      <guid isPermaLink="false">1252a6d03226d3f1d21b0f0e84cdaf2b9637cd4ac88019850214fb459e92e018</guid>
+      <guid isPermaLink="false">e434fd6d0742cbac394675e6b2cc5f55ef6198710b99799268ba19266e8f7734</guid>
       <pubDate>Fri, 18 Dec 2026 13:04:00 +0100</pubDate>
       <source url="https://www.wienerlinien.at/betriebsinfo">Wiener Linien</source>
       <enclosure url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" length="281823" type="image/jpeg" />
@@ -135,19 +148,6 @@
       <georss:point>48.210445 16.360657</georss:point>
       <description>Stop closure of lines D, 1 and 71 in both directions, on Fridays, Saturdays, Sundays and on December 08 each from about 15:00 to 22:30. … [Until Sun 20.12.]</description>
       <content:encoded><![CDATA[Stop closure of lines D, 1 and 71 in both directions, on Fridays, Saturdays, Sundays and on December 08 each from about 15:00 to 22:30. …<br/>[Until Sun 20.12.]]]></content:encoded>
-    </item>
-    <item>
-      <title><![CDATA[80A: ÖBB-construction works]]></title>
-      <link>https://www.wienerlinien.at/betriebsinfo</link>
-      <guid isPermaLink="false">5a68b1fc449f7041118da0ac6c6652cede40d8eb9c245e412fcac285c52db7c7</guid>
-      <pubDate>Tue, 06 Oct 2026 14:00:00 +0200</pubDate>
-      <source url="https://www.wienerlinien.at/betriebsinfo">Wiener Linien</source>
-      <enclosure url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" length="281823" type="image/jpeg" />
-      <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
-      <ext:first_seen>Mon, 19 Oct 2026 00:00:57 +0200</ext:first_seen>
-      <ext:starts_at>Tue, 20 Oct 2026 00:00:00 +0200</ext:starts_at>
-      <description>Monday-Friday, line 80A towards Schlachthausgasse: diversion from Praterstern / Franzensbrückenstraße via Praterstern - Hauptallee - Sportklubstraße. [Since 20.10.]</description>
-      <content:encoded><![CDATA[Monday-Friday, line 80A towards Schlachthausgasse: diversion from Praterstern / Franzensbrückenstraße via Praterstern - Hauptallee - Sportklubstraße.<br/>[Since 20.10.]]]></content:encoded>
     </item>
   </channel>
 </rss>
