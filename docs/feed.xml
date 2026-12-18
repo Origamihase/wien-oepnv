@@ -8,10 +8,36 @@
     <atom:link rel="self" type="application/rss+xml" href="https://origamihase.github.io/wien-oepnv/feed.xml" />
     <language>de</language>
     <copyright>Inoffizielles Projekt ohne Verbindung zu Wiener Linien, ÖBB, Stadt Wien und VOR/VAO; maßgeblich sind die verlinkten Originalmeldungen. Code: MIT-Lizenz. Die Meldungstexte bleiben bei ihren Quellen und sind für den Feed gekürzt und bearbeitet: Wiener Linien und Stadt Wien – data.wien.gv.at (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/), ÖBB (© ÖBB, keine offene Lizenz). GeoRSS-Koordinaten: Datenquelle: ÖBB-Infrastruktur AG (https://infrastruktur.oebb.at/de/; GeoNetz, CC BY 3.0 AT, https://creativecommons.org/licenses/by/3.0/at/deed.de), Wiener Linien (OGD-Haltestellen) und Stadt Wien – data.wien.gv.at (CC BY 4.0). Stammstrecken-Daten: Grundlage ist der VAO-„Start“-Zugang der Verkehrsauskunft Österreich VAO GmbH. Details: https://github.com/Origamihase/wien-oepnv/blob/main/NOTICE.md</copyright>
-    <lastBuildDate>Fri, 18 Dec 2026 15:01:12 +0100</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 15:30:40 +0100</lastBuildDate>
     <ttl>15</ttl>
     <item>
-      <title><![CDATA[4A/10A/16A/22A/33A/35A/60A/63A: Verspätungen]]></title>
+      <title><![CDATA[11/71: Verkehrsunfall]]></title>
+      <link>https://www.wienerlinien.at/betriebsinfo</link>
+      <guid isPermaLink="false">f5cf205b8d1b9273b8615884df6483cdc6482b6336c7e3132314adae6a84f947</guid>
+      <pubDate>Fri, 18 Dec 2026 15:22:00 +0100</pubDate>
+      <source url="https://www.wienerlinien.at/betriebsinfo">Wiener Linien</source>
+      <enclosure url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" length="281823" type="image/jpeg" />
+      <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
+      <ext:first_seen>Fri, 18 Dec 2026 15:30:40 +0100</ext:first_seen>
+      <ext:starts_at>Fri, 18 Dec 2026 15:22:00 +0100</ext:starts_at>
+      <description>Fahrtbehinderung in Richtung Kaiserebersdorf, Zinnergasse. Voraussichtlich bis 16:00 Uhr. Grund: Verkehrsunfall im Bereich Svetelskystraße. [Seit 15:22]</description>
+      <content:encoded><![CDATA[Fahrtbehinderung in Richtung Kaiserebersdorf, Zinnergasse. Voraussichtlich bis 16:00 Uhr. Grund: Verkehrsunfall im Bereich Svetelskystraße.<br/>[Seit 15:22]]]></content:encoded>
+    </item>
+    <item>
+      <title><![CDATA[26/27/30: Verspätungen]]></title>
+      <link>https://www.wienerlinien.at/betriebsinfo</link>
+      <guid isPermaLink="false">5f2a2fae3493a42bf7701e8c26733aff5ee3becce22e10a884c2b42fbdd68c80</guid>
+      <pubDate>Fri, 18 Dec 2026 15:14:00 +0100</pubDate>
+      <source url="https://www.wienerlinien.at/betriebsinfo">Wiener Linien</source>
+      <enclosure url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" length="281823" type="image/jpeg" />
+      <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
+      <ext:first_seen>Fri, 18 Dec 2026 15:14:00 +0100</ext:first_seen>
+      <ext:starts_at>Fri, 18 Dec 2026 15:14:00 +0100</ext:starts_at>
+      <description>Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug. [Seit 15:14]</description>
+      <content:encoded><![CDATA[Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.<br/>[Seit 15:14]]]></content:encoded>
+    </item>
+    <item>
+      <title><![CDATA[10A/16A/22A/33A/35A/60A/63A: Verspätungen]]></title>
       <link>https://www.wienerlinien.at/betriebsinfo</link>
       <guid isPermaLink="false">f1889742bfdb5c34e94744eaba03f6805071128d70640ed1cf17464d1e04e512</guid>
       <pubDate>Fri, 18 Dec 2026 14:33:00 +0100</pubDate>
@@ -22,32 +48,6 @@
       <ext:starts_at>Fri, 18 Dec 2026 14:33:00 +0100</ext:starts_at>
       <description>Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsüberlastung. [Seit 14:33]</description>
       <content:encoded><![CDATA[Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsüberlastung.<br/>[Seit 14:33]]]></content:encoded>
-    </item>
-    <item>
-      <title><![CDATA[9: Falschparker]]></title>
-      <link>https://www.wienerlinien.at/betriebsinfo</link>
-      <guid isPermaLink="false">abc04ceb8ce4222ae87d913017de666c1c7b4270cf4d71087618d14cd9b72386</guid>
-      <pubDate>Fri, 18 Dec 2026 14:02:00 +0100</pubDate>
-      <source url="https://www.wienerlinien.at/betriebsinfo">Wiener Linien</source>
-      <enclosure url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" length="281823" type="image/jpeg" />
-      <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
-      <ext:first_seen>Fri, 18 Dec 2026 13:10:00 +0100</ext:first_seen>
-      <ext:starts_at>Fri, 18 Dec 2026 14:12:02 +0100</ext:starts_at>
-      <description>Betrieb ab Sommarugagasse. Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen. [Seit 14:02]</description>
-      <content:encoded><![CDATA[Betrieb ab Sommarugagasse. Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.<br/>[Seit 14:02]]]></content:encoded>
-    </item>
-    <item>
-      <title><![CDATA[52: Polizeieinsatz]]></title>
-      <link>https://www.wienerlinien.at/betriebsinfo</link>
-      <guid isPermaLink="false">e434fd6d0742cbac394675e6b2cc5f55ef6198710b99799268ba19266e8f7734</guid>
-      <pubDate>Fri, 18 Dec 2026 13:04:00 +0100</pubDate>
-      <source url="https://www.wienerlinien.at/betriebsinfo">Wiener Linien</source>
-      <enclosure url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" length="281823" type="image/jpeg" />
-      <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
-      <ext:first_seen>Fri, 18 Dec 2026 13:04:00 +0100</ext:first_seen>
-      <ext:starts_at>Fri, 18 Dec 2026 13:04:00 +0100</ext:starts_at>
-      <description>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen. [Seit 13:04]</description>
-      <content:encoded><![CDATA[Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.<br/>[Seit 13:04]]]></content:encoded>
     </item>
     <item>
       <title><![CDATA[S80: Wien Hütteldorf ↔ Wien Meidling]]></title>
