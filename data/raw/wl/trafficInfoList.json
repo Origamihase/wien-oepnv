@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261218-0002, I20261218-0003, I20261218-0005, I20261218-0006, I20261218-0007, I20261218-0008"
+    "trafficInfoNameList": "I20261218-0003, I20261218-0005, I20261218-0007, I20261218-0008, I20261218-0006-F01"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R293-474, R3886-480, R9-102, R10-102, R11-102, R12-102, R22-102, R1020-102, R1019-102, R328-102, R327-102, R326-102, R323-102, R324-102, R325-102, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R3886-480, R293-474, R22-102, R12-102, R11-102, R9-102, R10-102, R1019-102, R1020-102, R327-102, R328-102, R326-102, R323-102, R325-102, R324-102, R322-102, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -24,51 +24,6 @@
    }
   ],
   "trafficInfos": [
-   {
-    "alertCause": "defective vehicle",
-    "alertCauseId": 53,
-    "attributes": {
-     "relatedLineTypes": {
-      "5": "ptTram"
-     }
-    },
-    "description": "Linie 5: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
-    "descriptionHTML": "<p><strong>Linie 5:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Schadhaftes Fahrzeug.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p><strong>Linie 5:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Schadhaftes Fahrzeug.</p>",
-       "descriptionPlain": "Linie 5: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
-       "title": "5: Verspätungen"
-      }
-     }
-    ],
-    "name": "I20261218-0002",
-    "owner": "WL",
-    "parentName": "I20261218-0002",
-    "priority": "1",
-    "reasonId": 20,
-    "reasonName": "Schadhaftes Fahrzeug",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "5"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 105,
-      "lineName": "5",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-18T05:56:00.000+0100",
-     "lastUpdate": "2026-12-18T05:56:00.000+0100",
-     "resume": "2026-12-18T05:55:00.000+0100",
-     "start": "2026-12-18T05:55:00.000+0100"
-    },
-    "title": "5: Verspätungen"
-   },
    {
     "alertCause": "defective vehicle",
     "alertCauseId": 53,
@@ -167,19 +122,19 @@
       "2": "ptTram"
      }
     },
-    "description": "Linie 2: Umleitung in Richtung Dornbach zwischen Höchstädtplatz und Schwedenplatz U über die Linien 12, 31 und 1. Voraussichtliche Dauer: 07.30 Uhr. Grund: Schadhaftes Fahrzeug im Bereich Taborstraße 71.",
-    "descriptionHTML": "<p><strong>Linie 2:</strong><br>Umleitung in Richtung Dornbach<br>zwischen Höchstädtplatz und Schwedenplatz U<br>über die Linien 12, 31 und 1.</p><p>Voraussichtliche Dauer: 07.30 Uhr.</p><p>Grund: Schadhaftes Fahrzeug im Bereich Taborstraße 71.</p>",
+    "description": "Linie 2: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 2: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p><strong>Linie 2:</strong><br>Umleitung in Richtung Dornbach<br>zwischen Höchstädtplatz und Schwedenplatz U<br>über die Linien 12, 31 und 1.</p><p>Voraussichtliche Dauer: 07.30 Uhr.</p><p>Grund: Schadhaftes Fahrzeug im Bereich Taborstraße 71.</p>",
-       "descriptionPlain": "Linie 2: Umleitung in Richtung Dornbach zwischen Höchstädtplatz und Schwedenplatz U über die Linien 12, 31 und 1. Voraussichtliche Dauer: 07.30 Uhr. Grund: Schadhaftes Fahrzeug im Bereich Taborstraße 71.",
+       "descriptionHtml": "<p>Linie 2: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 2: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
        "title": "2: Schadhaftes Fahrzeug"
       }
      }
     ],
     "location": "Taborstraße  71",
-    "name": "I20261218-0006",
+    "name": "I20261218-0006-F01",
     "owner": "WL",
     "parentName": "I20261218-0006",
     "priority": "1",
@@ -198,8 +153,9 @@
     ],
     "status": "active",
     "time": {
-     "created": "2026-12-18T06:49:00.000+0100",
-     "lastUpdate": "2026-12-18T06:54:00.000+0100",
+     "created": "2026-12-18T07:09:00.000+0100",
+     "lastUpdate": "2026-12-18T07:09:00.000+0100",
+     "resume": "2026-12-18T07:09:00.000+0100",
      "start": "2026-12-18T06:48:00.000+0100"
     },
     "title": "2: Schadhaftes Fahrzeug"
@@ -457,6 +413,29 @@
      "start": "2026-12-18T00:00:20.000+0100"
     },
     "title": "Bauarbeiten\nEinstieg Leberstraße vor S-Bahn-Gebäude"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Schadhafter Zug \n Umleitung über die Linien 31 und 1",
+    "name": "R322-102",
+    "owner": "WL",
+    "parentName": "R322-102",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "2"
+    ],
+    "relatedStops": [
+     322
+    ],
+    "time": {
+     "end": "2026-12-18T08:02:00.000+0100",
+     "start": "2026-12-18T07:03:18.000+0100"
+    },
+    "title": "Schadhafter Zug \n Umleitung über die Linien 31 und 1"
    },
    {
     "alertCause": "undefined alert cause",
