@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261218-0003, I20261218-0006-F01, I20261218-0009-F01, I20261218-0009-F02, I20261218-0009, I20261218-0011, I20261218-0010"
+    "trafficInfoNameList": "I20261218-0006-F01, I20261218-0009-F01, I20261218-0009-F02, I20261218-0011, I20261218-0012-F01, I20261218-0010-F01, I20261218-0013"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R3886-480, R293-474, R322-102, R426-101, R1752-101, R831-101, R1751-101, R1880-101, R1882-101, R1883-101, R1884-101, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R293-474, R3886-480, R426-101, R1751-101, R1752-101, R831-101, R1880-101, R1882-101, R1883-101, R1884-101, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -24,51 +24,6 @@
    }
   ],
   "trafficInfos": [
-   {
-    "alertCause": "defective vehicle",
-    "alertCauseId": 53,
-    "attributes": {
-     "relatedLineTypes": {
-      "U1": "ptMetro"
-     }
-    },
-    "description": "Linie U1: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
-    "descriptionHTML": "<p><strong>Linie U1:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Schadhaftes Fahrzeug.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p><strong>Linie U1:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Schadhaftes Fahrzeug.</p>",
-       "descriptionPlain": "Linie U1: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
-       "title": "U1: Verspätungen"
-      }
-     }
-    ],
-    "name": "I20261218-0003",
-    "owner": "WL",
-    "parentName": "I20261218-0003",
-    "priority": "1",
-    "reasonId": 20,
-    "reasonName": "Schadhaftes Fahrzeug",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "U1"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 301,
-      "lineName": "U1",
-      "vehicleType": "ptMetro"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-18T06:04:00.000+0100",
-     "lastUpdate": "2026-12-18T06:04:00.000+0100",
-     "resume": "2026-12-18T06:03:00.000+0100",
-     "start": "2026-12-18T06:03:00.000+0100"
-    },
-    "title": "U1: Verspätungen"
-   },
    {
     "alertCause": "defective vehicle",
     "alertCauseId": 53,
@@ -114,62 +69,6 @@
      "start": "2026-12-18T06:48:00.000+0100"
     },
     "title": "2: Schadhaftes Fahrzeug"
-   },
-   {
-    "alertCause": "miscellaneous",
-    "alertCauseId": 137,
-    "attributes": {
-     "relatedLineTypes": {
-      "U4": "ptMetro",
-      "U6": "ptMetro"
-     }
-    },
-    "description": "Linie U4: Fahrtbehinderung in beiden Richtungen. Linie U6: Fahrtbehinderung in beiden Richtungen. Voraussichtliche Dauer: 08:10 Uhr. Grund: Betriebsstörung im Haltestellenbereich Längenfeldgasse.",
-    "descriptionHTML": "<p><strong>Linie U4:</strong><br>Fahrtbehinderung in beiden Richtungen.<br><br><strong>Linie U6:</strong><br>Fahrtbehinderung in beiden Richtungen.<br></p><p>Voraussichtliche Dauer: 08:10 Uhr.</p><p>Grund: Betriebsstörung im Haltestellenbereich Längenfeldgasse.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p><strong>Linie U4:</strong><br>Fahrtbehinderung in beiden Richtungen.<br><br><strong>Linie U6:</strong><br>Fahrtbehinderung in beiden Richtungen.<br></p><p>Voraussichtliche Dauer: 08:10 Uhr.</p><p>Grund: Betriebsstörung im Haltestellenbereich Längenfeldgasse.</p>",
-       "descriptionPlain": "Linie U4: Fahrtbehinderung in beiden Richtungen. Linie U6: Fahrtbehinderung in beiden Richtungen. Voraussichtliche Dauer: 08:10 Uhr. Grund: Betriebsstörung im Haltestellenbereich Längenfeldgasse.",
-       "title": "U4, U6: Betriebsstörung"
-      }
-     }
-    ],
-    "name": "I20261218-0009",
-    "owner": "WL",
-    "parentName": "I20261218-0009",
-    "priority": "1",
-    "reasonId": 14,
-    "reasonName": "Betriebsstörung",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "U4",
-     "U6"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 304,
-      "lineName": "U4",
-      "vehicleType": "ptMetro"
-     },
-     {
-      "lineId": 306,
-      "lineName": "U6",
-      "vehicleType": "ptMetro"
-     }
-    ],
-    "relatedStops": [
-     4437
-    ],
-    "status": "resolved",
-    "time": {
-     "created": "2026-12-18T07:51:00.000+0100",
-     "end": "2026-12-18T07:57:00.000+0100",
-     "lastUpdate": "2026-12-18T07:57:00.000+0100",
-     "resume": "2026-12-18T07:57:00.000+0100",
-     "start": "2026-12-18T07:50:00.000+0100"
-    },
-    "title": "U4, U6: Betriebsstörung"
    },
    {
     "alertCause": "miscellaneous",
@@ -275,18 +174,18 @@
       "1": "ptTram"
      }
     },
-    "description": "Linie 1: Betrieb nur zwischen Prater Hauptallee und Knöllgasse. Weiterfahrt zum Reumannplatz U. Ersatz: Linien U1, 15A 65A. Voraussichtliche Dauer: 08:45 Uhr. Grund: Weichenschaden im Haltestellenbereich Stefan-Fadinger-Platz.",
-    "descriptionHTML": "<p><strong>Linie 1: </strong><br>Betrieb nur zwischen Prater Hauptallee und Knöllgasse.<br>Weiterfahrt zum Reumannplatz U.</p><p>Ersatz: Linien U1, 15A 65A.</p><p>Voraussichtliche Dauer: 08:45 Uhr.</p><p>Grund: Weichenschaden im Haltestellenbereich Stefan-Fadinger-Platz.</p>",
+    "description": "Linie 1: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 1: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p><strong>Linie 1: </strong><br>Betrieb nur zwischen Prater Hauptallee und Knöllgasse.<br>Weiterfahrt zum Reumannplatz U.</p><p>Ersatz: Linien U1, 15A 65A.</p><p>Voraussichtliche Dauer: 08:45 Uhr.</p><p>Grund: Weichenschaden im Haltestellenbereich Stefan-Fadinger-Platz.</p>",
-       "descriptionPlain": "Linie 1: Betrieb nur zwischen Prater Hauptallee und Knöllgasse. Weiterfahrt zum Reumannplatz U. Ersatz: Linien U1, 15A 65A. Voraussichtliche Dauer: 08:45 Uhr. Grund: Weichenschaden im Haltestellenbereich Stefan-Fadinger-Platz.",
+       "descriptionHtml": "<p>Linie 1: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 1: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
        "title": "1: Weichenschaden"
       }
      }
     ],
-    "name": "I20261218-0010",
+    "name": "I20261218-0010-F01",
     "owner": "WL",
     "parentName": "I20261218-0010",
     "priority": "1",
@@ -308,8 +207,9 @@
     ],
     "status": "active",
     "time": {
-     "created": "2026-12-18T07:58:00.000+0100",
-     "lastUpdate": "2026-12-18T07:59:00.000+0100",
+     "created": "2026-12-18T08:18:00.000+0100",
+     "lastUpdate": "2026-12-18T08:18:00.000+0100",
+     "resume": "2026-12-18T08:18:00.000+0100",
      "start": "2026-12-18T07:57:00.000+0100"
     },
     "title": "1: Weichenschaden"
@@ -358,6 +258,99 @@
      "start": "2026-12-18T07:58:00.000+0100"
     },
     "title": "63A: Verkehrsüberlastung"
+   },
+   {
+    "alertCause": "miscellaneous",
+    "alertCauseId": 137,
+    "attributes": {
+     "relatedLineTypes": {
+      "U1": "ptMetro"
+     }
+    },
+    "description": "Linie U1: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie U1: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie U1: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie U1: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "U1: Betriebsstörung"
+      }
+     }
+    ],
+    "name": "I20261218-0012-F01",
+    "owner": "WL",
+    "parentName": "I20261218-0012",
+    "priority": "1",
+    "reasonId": 14,
+    "reasonName": "Betriebsstörung",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "U1"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 301,
+      "lineName": "U1",
+      "vehicleType": "ptMetro"
+     }
+    ],
+    "relatedStops": [
+     4117
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-18T08:09:00.000+0100",
+     "lastUpdate": "2026-12-18T08:09:00.000+0100",
+     "resume": "2026-12-18T08:09:00.000+0100",
+     "start": "2026-12-18T08:08:00.000+0100"
+    },
+    "title": "U1: Betriebsstörung"
+   },
+   {
+    "alertCause": "police activity",
+    "alertCauseId": 3,
+    "attributes": {
+     "relatedLineTypes": {
+      "15A": "ptBusCity"
+     }
+    },
+    "description": "Linie 15A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Polizeieinsatz.",
+    "descriptionHTML": "<p>Linie 15A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Polizeieinsatz.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 15A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Polizeieinsatz.</p>",
+       "descriptionPlain": "Linie 15A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Polizeieinsatz.",
+       "title": "15A: Polizeieinsatz"
+      }
+     }
+    ],
+    "name": "I20261218-0013",
+    "owner": "WL",
+    "parentName": "I20261218-0013",
+    "priority": "1",
+    "reasonId": 47,
+    "reasonName": "Polizeieinsatz",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "15A"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 415,
+      "lineName": "15A",
+      "vehicleType": "ptBusCity"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-18T08:20:00.000+0100",
+     "lastUpdate": "2026-12-18T08:20:00.000+0100",
+     "resume": "2026-12-18T08:20:00.000+0100",
+     "start": "2026-12-18T08:20:00.000+0100"
+    },
+    "title": "15A: Polizeieinsatz"
    },
    {
     "alertCause": "undefined alert cause",
@@ -519,29 +512,6 @@
      "start": "2026-12-18T00:00:20.000+0100"
     },
     "title": "Bauarbeiten\nEinstieg Leberstraße vor S-Bahn-Gebäude"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Schadhafter Zug \n Umleitung über die Linien 31 und 1",
-    "name": "R322-102",
-    "owner": "WL",
-    "parentName": "R322-102",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "2"
-    ],
-    "relatedStops": [
-     322
-    ],
-    "time": {
-     "end": "2026-12-18T08:02:00.000+0100",
-     "start": "2026-12-18T07:03:18.000+0100"
-    },
-    "title": "Schadhafter Zug \n Umleitung über die Linien 31 und 1"
    },
    {
     "alertCause": "undefined alert cause",
