@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261218-0028-F01, I20261218-0028-F02, I20261218-0030-F01, I20261218-0030-F02, I20261218-0031, I20261218-0027, I20261218-0026, I20261218-0032"
+    "trafficInfoNameList": "I20261218-0028-F01, I20261218-0028-F02, I20261218-0030-F01, I20261218-0030-F02, I20261218-0031-F01, I20261218-0031-F02, I20261218-0033, I20261218-0027, I20261218-0026, I20261218-0032"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R293-474, R3886-480, R47-0, R17-0, R2299-111, R2974-111, R2680-111, R2300-171, R2312-171, R2680-171, R2299-171, R2312-111, R2370-0, R2373-0, R2343-0, R2374-0, R2375-0, R2188-0, R3068-0, R2372-0, R2371-0, R2186-0, R2185-0, R3192-0, R3193-0, R3191-0, R2184-0, R2182-0, R2183-0, R193-0, R190-0, R192-0, R189-0, R177-0, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R293-474, R3886-480, R47-0, R17-0, R2372-0, R2373-0, R2374-0, R2375-0, R3068-0, R2343-0, R2370-0, R2371-0, R2188-0, R2186-0, R2185-0, R3192-0, R3191-0, R3193-0, R2182-0, R2184-0, R2183-0, R193-0, R190-0, R192-0, R189-0, R177-0, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -345,23 +345,22 @@
     "alertCauseId": 53,
     "attributes": {
      "relatedLineTypes": {
-      "40": "ptTram",
-      "41": "ptTram"
+      "40": "ptTram"
      }
     },
-    "description": "Linie 40: Umleitung in Richtung Gersthof, Herbeckstraße zwischen Währinger Straße, Volksoper U und Gersthof S über Michelbeuern-AKH U (Strecke Linien 42 und 9). Linie 41: Umleitung in Richtung Pötzleinsdorf zwischen Währinger Straße, Volksoper U und Gersthof S über Michelbeuern-AKH U (Strecke der Linien 42 und 9). Voraussichtliche Dauer: 16:30 Uhr. Grund: Schadhafter PKW im Bereich Währinger Straße.",
-    "descriptionHTML": "<p>Linie 40:<br>Umleitung in Richtung Gersthof, Herbeckstraße <br>zwischen Währinger Straße, Volksoper U und Gersthof S <br>über Michelbeuern-AKH U (Strecke Linien 42 und 9).<br>Linie 41:<br>Umleitung in Richtung Pötzleinsdorf <br>zwischen Währinger Straße, Volksoper U und Gersthof S <br>über Michelbeuern-AKH U (Strecke der Linien 42 und 9).</p><p>Voraussichtliche Dauer: 16:30 Uhr.</p><p>Grund: Schadhafter PKW im Bereich Währinger Straße.</p>",
+    "description": "Linie 40: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 40: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p>Linie 40:<br>Umleitung in Richtung Gersthof, Herbeckstraße <br>zwischen Währinger Straße, Volksoper U und Gersthof S <br>über Michelbeuern-AKH U (Strecke Linien 42 und 9).<br>Linie 41:<br>Umleitung in Richtung Pötzleinsdorf <br>zwischen Währinger Straße, Volksoper U und Gersthof S <br>über Michelbeuern-AKH U (Strecke der Linien 42 und 9).</p><p>Voraussichtliche Dauer: 16:30 Uhr.</p><p>Grund: Schadhafter PKW im Bereich Währinger Straße.</p>",
-       "descriptionPlain": "Linie 40: Umleitung in Richtung Gersthof, Herbeckstraße zwischen Währinger Straße, Volksoper U und Gersthof S über Michelbeuern-AKH U (Strecke Linien 42 und 9). Linie 41: Umleitung in Richtung Pötzleinsdorf zwischen Währinger Straße, Volksoper U und Gersthof S über Michelbeuern-AKH U (Strecke der Linien 42 und 9). Voraussichtliche Dauer: 16:30 Uhr. Grund: Schadhafter PKW im Bereich Währinger Straße.",
-       "title": "40, 41: Schadhafter PKW"
+       "descriptionHtml": "<p>Linie 40: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 40: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "40: Schadhafter PKW"
       }
      }
     ],
     "location": "Währinger Straße",
-    "name": "I20261218-0031",
+    "name": "I20261218-0031-F01",
     "owner": "WL",
     "parentName": "I20261218-0031",
     "priority": "1",
@@ -369,15 +368,55 @@
     "reasonName": "Schadhafter PKW",
     "refTrafficInfoCategoryId": 2,
     "relatedLines": [
-     "40",
-     "41"
+     "40"
     ],
     "relatedLinesDetails": [
      {
       "lineId": 140,
       "lineName": "40",
       "vehicleType": "ptTram"
-     },
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-18T16:01:00.000+0100",
+     "lastUpdate": "2026-12-18T16:01:00.000+0100",
+     "resume": "2026-12-18T16:01:00.000+0100",
+     "start": "2026-12-18T15:48:00.000+0100"
+    },
+    "title": "40: Schadhafter PKW"
+   },
+   {
+    "alertCause": "defective vehicle",
+    "alertCauseId": 53,
+    "attributes": {
+     "relatedLineTypes": {
+      "41": "ptTram"
+     }
+    },
+    "description": "Linie 41: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 41: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 41: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 41: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "41: Schadhafter PKW"
+      }
+     }
+    ],
+    "location": "Währinger Straße",
+    "name": "I20261218-0031-F02",
+    "owner": "WL",
+    "parentName": "I20261218-0031",
+    "priority": "1",
+    "reasonId": 18,
+    "reasonName": "Schadhafter PKW",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "41"
+    ],
+    "relatedLinesDetails": [
      {
       "lineId": 141,
       "lineName": "41",
@@ -386,11 +425,12 @@
     ],
     "status": "active",
     "time": {
-     "created": "2026-12-18T15:49:00.000+0100",
-     "lastUpdate": "2026-12-18T15:52:00.000+0100",
+     "created": "2026-12-18T16:01:00.000+0100",
+     "lastUpdate": "2026-12-18T16:01:00.000+0100",
+     "resume": "2026-12-18T16:01:00.000+0100",
      "start": "2026-12-18T15:48:00.000+0100"
     },
-    "title": "40, 41: Schadhafter PKW"
+    "title": "41: Schadhafter PKW"
    },
    {
     "alertCause": "miscellaneous",
@@ -436,6 +476,51 @@
      "start": "2026-12-18T15:58:00.000+0100"
     },
     "title": "U2: Betriebsstörung"
+   },
+   {
+    "alertCause": "miscellaneous",
+    "alertCauseId": 137,
+    "attributes": {
+     "relatedLineTypes": {
+      "U1": "ptMetro"
+     }
+    },
+    "description": "Linie U1: Unregelmäßige Intervalle in beiden Richtungen. Grund: Betriebsstörung.",
+    "descriptionHTML": "<p><strong>Linie U1:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Betriebsstörung.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p><strong>Linie U1:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Betriebsstörung.</p>",
+       "descriptionPlain": "Linie U1: Unregelmäßige Intervalle in beiden Richtungen. Grund: Betriebsstörung.",
+       "title": "U1: Betriebsstörung"
+      }
+     }
+    ],
+    "name": "I20261218-0033",
+    "owner": "WL",
+    "parentName": "I20261218-0033",
+    "priority": "1",
+    "reasonId": 14,
+    "reasonName": "Betriebsstörung",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "U1"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 301,
+      "lineName": "U1",
+      "vehicleType": "ptMetro"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-18T16:09:00.000+0100",
+     "lastUpdate": "2026-12-18T16:09:00.000+0100",
+     "resume": "2026-12-18T16:09:00.000+0100",
+     "start": "2026-12-18T16:09:00.000+0100"
+    },
+    "title": "U1: Betriebsstörung"
    },
    {
     "alertCause": "undefined alert cause",
@@ -680,121 +765,6 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nVerkehrsunfall",
-    "name": "R2299-111",
-    "owner": "WL",
-    "parentName": "R2299-111",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "11"
-    ],
-    "relatedStops": [
-     2299
-    ],
-    "time": {
-     "end": "2026-12-18T16:23:00.000+0100",
-     "start": "2026-12-18T15:24:09.000+0100"
-    },
-    "title": "Fahrtbehinderung\nVerkehrsunfall"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nVerkehrsunfall",
-    "name": "R2299-171",
-    "owner": "WL",
-    "parentName": "R2299-171",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "71"
-    ],
-    "relatedStops": [
-     2299
-    ],
-    "time": {
-     "end": "2026-12-18T16:30:00.000+0100",
-     "start": "2026-12-18T15:30:39.000+0100"
-    },
-    "title": "Fahrtbehinderung\nVerkehrsunfall"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nVerkehrsunfall",
-    "name": "R2300-171",
-    "owner": "WL",
-    "parentName": "R2300-171",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "71"
-    ],
-    "relatedStops": [
-     2300
-    ],
-    "time": {
-     "end": "2026-12-18T16:30:00.000+0100",
-     "start": "2026-12-18T15:30:39.000+0100"
-    },
-    "title": "Fahrtbehinderung\nVerkehrsunfall"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nVerkehrsunfall",
-    "name": "R2312-111",
-    "owner": "WL",
-    "parentName": "R2312-111",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "11"
-    ],
-    "relatedStops": [
-     2312
-    ],
-    "time": {
-     "end": "2026-12-18T16:30:00.000+0100",
-     "start": "2026-12-18T15:31:10.000+0100"
-    },
-    "title": "Fahrtbehinderung\nVerkehrsunfall"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nVerkehrsunfall",
-    "name": "R2312-171",
-    "owner": "WL",
-    "parentName": "R2312-171",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "71"
-    ],
-    "relatedStops": [
-     2312
-    ],
-    "time": {
-     "end": "2026-12-18T16:30:00.000+0100",
-     "start": "2026-12-18T15:30:39.000+0100"
-    },
-    "title": "Fahrtbehinderung\nVerkehrsunfall"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
     "description": "Fahrtbehinderung\nSchadhafter Zug",
     "name": "R2343-0",
     "owner": "WL",
@@ -935,52 +905,6 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nVerkehrsunfall",
-    "name": "R2680-111",
-    "owner": "WL",
-    "parentName": "R2680-111",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "11"
-    ],
-    "relatedStops": [
-     2680
-    ],
-    "time": {
-     "end": "2026-12-18T16:24:00.000+0100",
-     "start": "2026-12-18T15:25:08.000+0100"
-    },
-    "title": "Fahrtbehinderung\nVerkehrsunfall"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nVerkehrsunfall",
-    "name": "R2680-171",
-    "owner": "WL",
-    "parentName": "R2680-171",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "71"
-    ],
-    "relatedStops": [
-     2680
-    ],
-    "time": {
-     "end": "2026-12-18T16:30:00.000+0100",
-     "start": "2026-12-18T15:30:39.000+0100"
-    },
-    "title": "Fahrtbehinderung\nVerkehrsunfall"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
     "description": "Bauarbeiten\nEinstieg Leberstraße vor S-Bahn-Gebäude",
     "name": "R293-474",
     "owner": "WL",
@@ -1000,29 +924,6 @@
      "start": "2026-12-18T00:00:20.000+0100"
     },
     "title": "Bauarbeiten\nEinstieg Leberstraße vor S-Bahn-Gebäude"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nVerkehrsunfall",
-    "name": "R2974-111",
-    "owner": "WL",
-    "parentName": "R2974-111",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "11"
-    ],
-    "relatedStops": [
-     2974
-    ],
-    "time": {
-     "end": "2026-12-18T16:24:00.000+0100",
-     "start": "2026-12-18T15:25:08.000+0100"
-    },
-    "title": "Fahrtbehinderung\nVerkehrsunfall"
    },
    {
     "alertCause": "undefined alert cause",
