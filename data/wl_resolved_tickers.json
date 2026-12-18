@@ -2,38 +2,5 @@
  "version": 1,
  "description": "Display-board tickers (stoerungkurz) of Wiener-Linien incidents WL marked resolved. src/providers/wl_resolved.py drops them while WL still sends them; key = name|start|title. owners: name|start of each ticker -> the incident its start dates, the ticker's title then and, for a ticker rewritten for a newer incident, that incident's begin (rewritten_starts).",
  "tickers": [],
- "owners": {
-  "R1751-101|2026-12-18T07:56:23.000+0100": {
-   "incident": "I20261218-0010",
-   "title": "Fahrtbehinderung\nWeichenschaden"
-  },
-  "R1752-101|2026-12-18T07:56:23.000+0100": {
-   "incident": "I20261218-0010",
-   "title": "Fahrtbehinderung\nWeichenschaden"
-  },
-  "R1880-101|2026-12-18T07:56:25.000+0100": {
-   "incident": "I20261218-0010",
-   "title": "Weichenschaden \nBetrieb ab Knöllgasse"
-  },
-  "R1882-101|2026-12-18T07:56:25.000+0100": {
-   "incident": "I20261218-0010",
-   "title": "Weichenschaden \nBetrieb ab Knöllgasse"
-  },
-  "R1883-101|2026-12-18T07:56:25.000+0100": {
-   "incident": "I20261218-0010",
-   "title": "Weichenschaden \nBetrieb ab Knöllgasse"
-  },
-  "R1884-101|2026-12-18T07:56:25.000+0100": {
-   "incident": "I20261218-0010",
-   "title": "Weichenschade \nZüge halten bei Linie 6"
-  },
-  "R426-101|2026-12-18T07:56:22.000+0100": {
-   "incident": "I20261218-0010",
-   "title": "Fahrtbehinderung\nWeichenschaden"
-  },
-  "R831-101|2026-12-18T07:56:23.000+0100": {
-   "incident": "I20261218-0010",
-   "title": "Fahrtbehinderung\nWeichenschaden"
-  }
- }
+ "owners": {}
 }
