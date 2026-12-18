@@ -1,19 +1,27 @@
 {
  "version": 1,
  "description": "Feed-Wächter (scripts/feed_watch.py): the rules the last Update run broke, with the state the next run needs. A finding is a note; the feed is never changed. See docs/reference/feed_watch.md.",
- "updated": "2026-12-18T02:30:58.899037+00:00",
- "built": "2026-12-18T03:30:53+01:00",
- "findings": [],
+ "updated": "2026-12-18T03:00:50.158034+00:00",
+ "built": "2026-12-18T04:00:44+01:00",
+ "findings": [
+  {
+   "rule": "quelle-einbruch",
+   "title": "Quelle liefert deutlich weniger",
+   "rank": "Quelle",
+   "subject": "wl-stoerungen",
+   "text": "9 Meldungen, üblich 20"
+  }
+ ],
  "rules": {
   "quelle-einbruch": {
    "since": "2026-12-18T00:30:50.112383+00:00",
-   "last": "2026-12-18T02:01:00.647089+00:00",
-   "held_runs": 1,
+   "last": "2026-12-18T03:00:50.158034+00:00",
+   "held_runs": 0,
    "issue": 2261
   }
  },
  "previous_feed": {
-  "built": "2026-12-18T03:30:53+01:00",
+  "built": "2026-12-18T04:00:44+01:00",
   "items": [
    {
     "title": "S80: Wien Hütteldorf ↔ Wien Meidling",
@@ -59,26 +67,6 @@
  },
  "seit_zu_frueh": [],
  "samples": [
-  {
-   "t": "2026-12-11T03:00:48.346824+00:00",
-   "raw": {
-    "wl-stoerungen": 30,
-    "wl-hinweise": 55,
-    "oebb": 118,
-    "baustellen-linien": 39,
-    "baustellen-punkte": 10
-   },
-   "discarded": {
-    "wl": 12,
-    "oebb": 98,
-    "baustellen": 45
-   },
-   "cache": {
-    "baustellen": 2,
-    "oebb": 9,
-    "wl": 62
-   }
-  },
   {
    "t": "2026-12-11T03:30:51.061586+00:00",
    "raw": {
@@ -6778,17 +6766,37 @@
     "oebb": 9,
     "wl": 42
    }
+  },
+  {
+   "t": "2026-12-18T03:00:50.158034+00:00",
+   "raw": {
+    "wl-stoerungen": 9,
+    "wl-hinweise": 48,
+    "oebb": 127,
+    "baustellen-linien": 35,
+    "baustellen-punkte": 9
+   },
+   "discarded": {
+    "wl": 12,
+    "oebb": 106,
+    "baustellen": 40
+   },
+   "cache": {
+    "baustellen": 2,
+    "oebb": 9,
+    "wl": 42
+   }
   }
  ],
  "fetch": {
   "wl": {
-   "last_ok": "2026-12-18T02:30:58.899037+00:00"
+   "last_ok": "2026-12-18T03:00:50.158034+00:00"
   },
   "oebb": {
-   "last_ok": "2026-12-18T02:30:58.899037+00:00"
+   "last_ok": "2026-12-18T03:00:50.158034+00:00"
   },
   "baustellen": {
-   "last_ok": "2026-12-18T02:30:58.899037+00:00"
+   "last_ok": "2026-12-18T03:00:50.158034+00:00"
   }
  }
 }
