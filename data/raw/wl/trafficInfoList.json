@@ -6,7 +6,7 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261218-0030-F01, I20261218-0036, I20261218-0035, I20261218-0037-F01, I20261218-0039"
+    "trafficInfoNameList": "I20261218-0039, I20261218-0036, I20261218-0037-F01"
    },
    {
     "id": 3,
@@ -24,98 +24,6 @@
    }
   ],
   "trafficInfos": [
-   {
-    "alertCause": "defective vehicle",
-    "alertCauseId": 53,
-    "attributes": {
-     "relatedLineTypes": {
-      "26": "ptTram"
-     }
-    },
-    "description": "Linie 26: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 26: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 26: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 26: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "26: Schadhaftes Fahrzeug"
-      }
-     }
-    ],
-    "location": "Prager Straße",
-    "name": "I20261218-0030-F01",
-    "owner": "WL",
-    "parentName": "I20261218-0030",
-    "priority": "1",
-    "reasonId": 20,
-    "reasonName": "Schadhaftes Fahrzeug",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "26"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 126,
-      "lineName": "26",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-18T15:45:00.000+0100",
-     "lastUpdate": "2026-12-18T15:45:00.000+0100",
-     "resume": "2026-12-18T15:45:00.000+0100",
-     "start": "2026-12-18T15:39:00.000+0100"
-    },
-    "title": "26: Schadhaftes Fahrzeug"
-   },
-   {
-    "alertCause": "emergency medical services",
-    "alertCauseId": 14,
-    "attributes": {
-     "relatedLineTypes": {
-      "31A": "ptBusCity"
-     }
-    },
-    "description": "Linie 31A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Rettungseinsatz.",
-    "descriptionHTML": "<p>Linie 31A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Rettungseinsatz.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 31A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Rettungseinsatz.</p>",
-       "descriptionPlain": "Linie 31A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Rettungseinsatz.",
-       "title": "31A: Rettungseinsatz"
-      }
-     }
-    ],
-    "name": "I20261218-0035",
-    "owner": "WL",
-    "parentName": "I20261218-0035",
-    "priority": "1",
-    "reasonId": 9,
-    "reasonName": "Rettungseinsatz",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "31A"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 431,
-      "lineName": "31A",
-      "vehicleType": "ptBusCity"
-     }
-    ],
-    "status": "resolved",
-    "time": {
-     "created": "2026-12-18T17:57:00.000+0100",
-     "end": "2026-12-18T18:27:00.000+0100",
-     "lastUpdate": "2026-12-18T18:27:00.000+0100",
-     "resume": "2026-12-18T17:56:00.000+0100",
-     "start": "2026-12-18T17:56:00.000+0100"
-    },
-    "title": "31A: Rettungseinsatz"
-   },
    {
     "alertCause": "miscellaneous",
     "alertCauseId": 137,
@@ -246,7 +154,8 @@
     "status": "active",
     "time": {
      "created": "2026-12-18T18:24:00.000+0100",
-     "lastUpdate": "2026-12-18T18:24:00.000+0100",
+     "end": "2026-12-18T19:05:00.000+0100",
+     "lastUpdate": "2026-12-18T18:56:00.000+0100",
      "resume": "2026-12-18T18:23:00.000+0100",
      "start": "2026-12-18T18:23:00.000+0100"
     },
