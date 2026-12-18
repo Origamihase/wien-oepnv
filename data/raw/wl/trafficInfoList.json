@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261218-0009-F01, I20261218-0009-F02, I20261218-0011, I20261218-0012-F01, I20261218-0014, I20261218-0015"
+    "trafficInfoNameList": "I20261218-0016, I20261218-0017, I20261218-0009-F01, I20261218-0009-F02, I20261218-0012-F01, I20261218-0015, I20261218-0014-F01"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R3886-480, R293-474, R172-101, R165-101, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R3886-480, R293-474, R172-101, R165-101, R1602-110, R1603-110, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -121,51 +121,6 @@
     "title": "U6: Betriebsstörung"
    },
    {
-    "alertCause": "heavy traffic",
-    "alertCauseId": 60,
-    "attributes": {
-     "relatedLineTypes": {
-      "63A": "ptBusCity"
-     }
-    },
-    "description": "Linie 63A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsüberlastung.",
-    "descriptionHTML": "<p>Linie 63A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Verkehrsüberlastung.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 63A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Verkehrsüberlastung.</p>",
-       "descriptionPlain": "Linie 63A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsüberlastung.",
-       "title": "63A: Verkehrsüberlastung"
-      }
-     }
-    ],
-    "name": "I20261218-0011",
-    "owner": "WL",
-    "parentName": "I20261218-0011",
-    "priority": "1",
-    "reasonId": 46,
-    "reasonName": "Verkehrsüberlastung",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "63A"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 463,
-      "lineName": "63A",
-      "vehicleType": "ptBusCity"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-18T07:58:00.000+0100",
-     "lastUpdate": "2026-12-18T07:58:00.000+0100",
-     "resume": "2026-12-18T07:58:00.000+0100",
-     "start": "2026-12-18T07:58:00.000+0100"
-    },
-    "title": "63A: Verkehrsüberlastung"
-   },
-   {
     "alertCause": "miscellaneous",
     "alertCauseId": 137,
     "attributes": {
@@ -221,19 +176,19 @@
       "1": "ptTram"
      }
     },
-    "description": "Linie 1: Betrieb nur zwischen Stefan-Fadinger-Platz und Radetzkyplatz. Weiterfahrt zum Praterstern S U. Ersatz: Linie 80A. Voraussichtliche Dauer: 09:30 Uhr. Grund: Tiere im Gleis im Bereich Wittelsbachstraße 167.",
-    "descriptionHTML": "<p><strong>Linie 1: </strong><br>Betrieb nur zwischen Stefan-Fadinger-Platz und Radetzkyplatz.<br>Weiterfahrt zum Praterstern S U.</p><p>Ersatz: Linie 80A.</p><p>Voraussichtliche Dauer: 09:30 Uhr.</p><p>Grund: Tiere im Gleis im Bereich Wittelsbachstraße 167.</p>",
+    "description": "Linie 1: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 1: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p><strong>Linie 1: </strong><br>Betrieb nur zwischen Stefan-Fadinger-Platz und Radetzkyplatz.<br>Weiterfahrt zum Praterstern S U.</p><p>Ersatz: Linie 80A.</p><p>Voraussichtliche Dauer: 09:30 Uhr.</p><p>Grund: Tiere im Gleis im Bereich Wittelsbachstraße 167.</p>",
-       "descriptionPlain": "Linie 1: Betrieb nur zwischen Stefan-Fadinger-Platz und Radetzkyplatz. Weiterfahrt zum Praterstern S U. Ersatz: Linie 80A. Voraussichtliche Dauer: 09:30 Uhr. Grund: Tiere im Gleis im Bereich Wittelsbachstraße 167.",
+       "descriptionHtml": "<p>Linie 1: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 1: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
        "title": "1: Tiere im Gleis"
       }
      }
     ],
     "location": "Wittelsbachstraße 167",
-    "name": "I20261218-0014",
+    "name": "I20261218-0014-F01",
     "owner": "WL",
     "parentName": "I20261218-0014",
     "priority": "1",
@@ -252,8 +207,9 @@
     ],
     "status": "active",
     "time": {
-     "created": "2026-12-18T09:05:00.000+0100",
-     "lastUpdate": "2026-12-18T09:05:00.000+0100",
+     "created": "2026-12-18T09:33:00.000+0100",
+     "lastUpdate": "2026-12-18T09:33:00.000+0100",
+     "resume": "2026-12-18T09:33:00.000+0100",
      "start": "2026-12-18T09:02:00.000+0100"
     },
     "title": "1: Tiere im Gleis"
@@ -302,6 +258,142 @@
      "start": "2026-12-18T09:18:00.000+0100"
     },
     "title": "29A: Rettungseinsatz"
+   },
+   {
+    "alertCause": "emergency medical services",
+    "alertCauseId": 14,
+    "attributes": {
+     "relatedLineTypes": {
+      "U3": "ptMetro"
+     }
+    },
+    "description": "Linie U3: Unregelmäßige Intervalle in beiden Richtungen. Grund: Rettungseinsatz.",
+    "descriptionHTML": "<p><strong>Linie U3:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Rettungseinsatz.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p><strong>Linie U3:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Rettungseinsatz.</p>",
+       "descriptionPlain": "Linie U3: Unregelmäßige Intervalle in beiden Richtungen. Grund: Rettungseinsatz.",
+       "title": "U3: Rettungseinsatz"
+      }
+     }
+    ],
+    "name": "I20261218-0016",
+    "owner": "WL",
+    "parentName": "I20261218-0016",
+    "priority": "1",
+    "reasonId": 9,
+    "reasonName": "Rettungseinsatz",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "U3"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 303,
+      "lineName": "U3",
+      "vehicleType": "ptMetro"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-18T09:45:00.000+0100",
+     "lastUpdate": "2026-12-18T09:54:00.000+0100",
+     "resume": "2026-12-18T09:41:00.000+0100",
+     "start": "2026-12-18T09:41:00.000+0100"
+    },
+    "title": "U3: Rettungseinsatz"
+   },
+   {
+    "alertCause": "accident",
+    "alertCauseId": 77,
+    "attributes": {
+     "relatedLineTypes": {
+      "77A": "ptBusCity"
+     }
+    },
+    "description": "Linie 77A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsunfall.",
+    "descriptionHTML": "<p>Linie 77A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Verkehrsunfall.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 77A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Verkehrsunfall.</p>",
+       "descriptionPlain": "Linie 77A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsunfall.",
+       "title": "77A: Verkehrsunfall"
+      }
+     }
+    ],
+    "name": "I20261218-0017",
+    "owner": "WL",
+    "parentName": "I20261218-0017",
+    "priority": "1",
+    "reasonId": 12,
+    "reasonName": "Verkehrsunfall",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "77A"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 477,
+      "lineName": "77A",
+      "vehicleType": "ptBusCity"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-18T09:45:00.000+0100",
+     "lastUpdate": "2026-12-18T09:45:00.000+0100",
+     "resume": "2026-12-18T09:45:00.000+0100",
+     "start": "2026-12-18T09:45:00.000+0100"
+    },
+    "title": "77A: Verkehrsunfall"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nVerkehrsunfall",
+    "name": "R1602-110",
+    "owner": "WL",
+    "parentName": "R1602-110",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "10"
+    ],
+    "relatedStops": [
+     1602
+    ],
+    "time": {
+     "end": "2026-12-18T10:36:00.000+0100",
+     "start": "2026-12-18T09:37:05.000+0100"
+    },
+    "title": "Fahrtbehinderung\nVerkehrsunfall"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nVerkehrsunfall",
+    "name": "R1603-110",
+    "owner": "WL",
+    "parentName": "R1603-110",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "10"
+    ],
+    "relatedStops": [
+     1603
+    ],
+    "time": {
+     "end": "2026-12-18T10:36:00.000+0100",
+     "start": "2026-12-18T09:37:05.000+0100"
+    },
+    "title": "Fahrtbehinderung\nVerkehrsunfall"
    },
    {
     "alertCause": "undefined alert cause",
