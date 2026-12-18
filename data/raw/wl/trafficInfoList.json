@@ -6,7 +6,7 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261218-0030-F01, I20261218-0032, I20261218-0026"
+    "trafficInfoNameList": "I20261218-0030-F01, I20261218-0034, I20261218-0035"
    },
    {
     "id": 3,
@@ -24,51 +24,6 @@
    }
   ],
   "trafficInfos": [
-   {
-    "alertCause": "heavy traffic",
-    "alertCauseId": 60,
-    "attributes": {
-     "relatedLineTypes": {
-      "22A": "ptBusCity"
-     }
-    },
-    "description": "Linie 22A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsüberlastung.",
-    "descriptionHTML": "<p>Linie 22A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Verkehrsüberlastung.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 22A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Verkehrsüberlastung.</p>",
-       "descriptionPlain": "Linie 22A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsüberlastung.",
-       "title": "22A: Verspätungen"
-      }
-     }
-    ],
-    "name": "I20261218-0026",
-    "owner": "WL",
-    "parentName": "I20261218-0026",
-    "priority": "1",
-    "reasonId": 46,
-    "reasonName": "Verkehrsüberlastung",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "22A"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 422,
-      "lineName": "22A",
-      "vehicleType": "ptBusCity"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-18T14:34:00.000+0100",
-     "lastUpdate": "2026-12-18T16:33:00.000+0100",
-     "resume": "2026-12-18T14:33:00.000+0100",
-     "start": "2026-12-18T14:33:00.000+0100"
-    },
-    "title": "22A: Verspätungen"
-   },
    {
     "alertCause": "defective vehicle",
     "alertCauseId": 53,
@@ -134,9 +89,9 @@
       }
      }
     ],
-    "name": "I20261218-0032",
+    "name": "I20261218-0034",
     "owner": "WL",
-    "parentName": "I20261218-0032",
+    "parentName": "I20261218-0034",
     "priority": "1",
     "reasonId": 14,
     "reasonName": "Betriebsstörung",
@@ -153,12 +108,57 @@
     ],
     "status": "active",
     "time": {
-     "created": "2026-12-18T15:59:00.000+0100",
-     "lastUpdate": "2026-12-18T15:59:00.000+0100",
-     "resume": "2026-12-18T15:58:00.000+0100",
-     "start": "2026-12-18T15:58:00.000+0100"
+     "created": "2026-12-18T17:53:00.000+0100",
+     "lastUpdate": "2026-12-18T17:53:00.000+0100",
+     "resume": "2026-12-18T17:52:00.000+0100",
+     "start": "2026-12-18T17:52:00.000+0100"
     },
     "title": "U2: Betriebsstörung"
+   },
+   {
+    "alertCause": "emergency medical services",
+    "alertCauseId": 14,
+    "attributes": {
+     "relatedLineTypes": {
+      "31A": "ptBusCity"
+     }
+    },
+    "description": "Linie 31A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Rettungseinsatz.",
+    "descriptionHTML": "<p>Linie 31A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Rettungseinsatz.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 31A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Rettungseinsatz.</p>",
+       "descriptionPlain": "Linie 31A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Rettungseinsatz.",
+       "title": "31A: Rettungseinsatz"
+      }
+     }
+    ],
+    "name": "I20261218-0035",
+    "owner": "WL",
+    "parentName": "I20261218-0035",
+    "priority": "1",
+    "reasonId": 9,
+    "reasonName": "Rettungseinsatz",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "31A"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 431,
+      "lineName": "31A",
+      "vehicleType": "ptBusCity"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-18T17:57:00.000+0100",
+     "lastUpdate": "2026-12-18T17:57:00.000+0100",
+     "resume": "2026-12-18T17:56:00.000+0100",
+     "start": "2026-12-18T17:56:00.000+0100"
+    },
+    "title": "31A: Rettungseinsatz"
    },
    {
     "alertCause": "undefined alert cause",

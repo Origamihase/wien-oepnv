@@ -398,22 +398,6 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
-    "title": "22A: Verspätungen",
-    "description": "Linie 22A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsüberlastung.",
-    "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "64d88f357882396c9a5115dd6d0b7d9e1930c8e1858a79ead8d4acacc349f4f4",
-    "pubDate": "2026-12-18T14:33:00+01:00",
-    "starts_at": "2026-12-18T14:33:00+01:00",
-    "ends_at": null,
-    "_identity": "wl|störung|L=22A|D=2026-12-18|TK=22a verspätungen",
-    "_wl_ids": [
-      "I20261218-0026"
-    ],
-    "_incident_start": "2026-12-18T14:33:00+01:00"
-  },
-  {
-    "source": "Wiener Linien",
-    "category": "Störung",
     "title": "26: Schadhaftes Fahrzeug",
     "description": "Linie 26: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
     "link": "https://www.wienerlinien.at/betriebsinfo",
@@ -426,6 +410,22 @@
       "I20261218-0030"
     ],
     "_incident_start": "2026-12-18T15:39:00+01:00"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
+    "title": "31A: Rettungseinsatz",
+    "description": "Linie 31A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Rettungseinsatz.",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "f87c8d2f1aeddc32e8a24d5fcb114ac588507fe12f00aee5e316d5516307d9ea",
+    "pubDate": "2026-12-18T17:56:00+01:00",
+    "starts_at": "2026-12-18T17:56:00+01:00",
+    "ends_at": null,
+    "_identity": "wl|störung|L=31A|D=2026-12-18|TK=rettungseinsatz",
+    "_wl_ids": [
+      "I20261218-0035"
+    ],
+    "_incident_start": "2026-12-18T17:56:00+01:00"
   },
   {
     "source": "Wiener Linien",
@@ -458,14 +458,14 @@
     "description": "Linie U2: Unregelmäßige Intervalle in beiden Richtungen. Grund: Betriebsstörung.",
     "link": "https://www.wienerlinien.at/betriebsinfo",
     "guid": "fa04221bd15b193d8657be6bfd7aa78af1d8f7ab3d7531c08dad9bdbffc87aa4",
-    "pubDate": "2026-12-18T15:58:00+01:00",
-    "starts_at": "2026-12-18T15:58:00+01:00",
+    "pubDate": "2026-12-18T17:52:00+01:00",
+    "starts_at": "2026-12-18T17:52:00+01:00",
     "ends_at": null,
     "_identity": "wl|störung|L=U2|D=2026-12-18|TK=u2 betriebsstörung",
     "_wl_ids": [
-      "I20261218-0032"
+      "I20261218-0034"
     ],
-    "_incident_start": "2026-12-18T15:58:00+01:00"
+    "_incident_start": "2026-12-18T17:52:00+01:00"
   },
   {
     "source": "Wiener Linien",
