@@ -6,7 +6,7 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261218-0017, I20261218-0009-F02, I20261218-0014-F01"
+    "trafficInfoNameList": "I20261218-0018, I20261218-0019, I20261218-0009-F02"
    },
    {
     "id": 3,
@@ -73,95 +73,103 @@
     "title": "U6: Betriebsstörung"
    },
    {
-    "alertCause": "animal on the line",
-    "alertCauseId": 72,
+    "alertCause": "miscellaneous",
+    "alertCauseId": 137,
     "attributes": {
      "relatedLineTypes": {
-      "1": "ptTram"
+      "U2": "ptMetro"
      }
     },
-    "description": "Linie 1: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 1: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "description": "Die Linie U2 fährt derzeit in der Station Museumsquartier in beiden Richtungen über Gleis 2 und fährt daher unregelmäßig. Voraussichtliche Dauer: 12:00 Uhr. Grund: Betriebsstörung im Haltestellenbereich Museumsquartier.",
+    "descriptionHTML": "<p>Die Linie U2 fährt derzeit in der Station Museumsquartier in beiden Richtungen über Gleis 2 und fährt daher unregelmäßig.</p><p>Voraussichtliche Dauer: 12:00 Uhr.</p><p>Grund: Betriebsstörung im Haltestellenbereich Museumsquartier.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p>Linie 1: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 1: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "1: Tiere im Gleis"
+       "descriptionHtml": "<p>Die Linie U2 fährt derzeit in der Station Museumsquartier in beiden Richtungen über Gleis 2 und fährt daher unregelmäßig.</p><p>Voraussichtliche Dauer: 12:00 Uhr.</p><p>Grund: Betriebsstörung im Haltestellenbereich Museumsquartier.</p>",
+       "descriptionPlain": "Die Linie U2 fährt derzeit in der Station Museumsquartier in beiden Richtungen über Gleis 2 und fährt daher unregelmäßig. Voraussichtliche Dauer: 12:00 Uhr. Grund: Betriebsstörung im Haltestellenbereich Museumsquartier.",
+       "title": "U2: Betriebsstörung"
       }
      }
     ],
-    "location": "Wittelsbachstraße 167",
-    "name": "I20261218-0014-F01",
+    "name": "I20261218-0018",
     "owner": "WL",
-    "parentName": "I20261218-0014",
+    "parentName": "I20261218-0018",
     "priority": "1",
-    "reasonId": 41,
-    "reasonName": "Tiere im Gleis",
+    "reasonId": 14,
+    "reasonName": "Betriebsstörung",
     "refTrafficInfoCategoryId": 2,
     "relatedLines": [
-     "1"
+     "U2"
     ],
     "relatedLinesDetails": [
      {
-      "lineId": 101,
-      "lineName": "1",
-      "vehicleType": "ptTram"
+      "lineId": 302,
+      "lineName": "U2",
+      "vehicleType": "ptMetro"
      }
+    ],
+    "relatedStops": [
+     4211
     ],
     "status": "active",
     "time": {
-     "created": "2026-12-18T09:33:00.000+0100",
-     "lastUpdate": "2026-12-18T09:33:00.000+0100",
-     "resume": "2026-12-18T09:33:00.000+0100",
-     "start": "2026-12-18T09:02:00.000+0100"
+     "created": "2026-12-18T11:23:00.000+0100",
+     "lastUpdate": "2026-12-18T11:25:00.000+0100",
+     "start": "2026-12-18T11:22:00.000+0100"
     },
-    "title": "1: Tiere im Gleis"
+    "title": "U2: Betriebsstörung"
    },
    {
     "alertCause": "accident",
     "alertCauseId": 77,
     "attributes": {
      "relatedLineTypes": {
-      "77A": "ptBusCity"
+      "29A": "ptBusCity",
+      "29B": "ptBusCity"
      }
     },
-    "description": "Linie 77A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsunfall.",
-    "descriptionHTML": "<p>Linie 77A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Verkehrsunfall.</p>",
+    "description": "Linie 29B: Fahrtbehinderung in Richtung Großfeldsiedlung U. Linie 29A: Fahrtbehinderung in Richtung Großfeldsiedlung U. Voraussichtliche Dauer: 12:00 Uhr. Grund: Fremder Verkehrsunfall im Bereich Leopoldauer Straße.",
+    "descriptionHTML": "<p>Linie 29B:<br>Fahrtbehinderung in Richtung Großfeldsiedlung U.<br>Linie 29A:<br>Fahrtbehinderung in Richtung Großfeldsiedlung U.</p><p>Voraussichtliche Dauer: 12:00 Uhr.</p><p>Grund: Fremder Verkehrsunfall im Bereich Leopoldauer Straße.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p>Linie 77A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Verkehrsunfall.</p>",
-       "descriptionPlain": "Linie 77A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsunfall.",
-       "title": "77A: Verkehrsunfall"
+       "descriptionHtml": "<p>Linie 29B:<br>Fahrtbehinderung in Richtung Großfeldsiedlung U.<br>Linie 29A:<br>Fahrtbehinderung in Richtung Großfeldsiedlung U.</p><p>Voraussichtliche Dauer: 12:00 Uhr.</p><p>Grund: Fremder Verkehrsunfall im Bereich Leopoldauer Straße.</p>",
+       "descriptionPlain": "Linie 29B: Fahrtbehinderung in Richtung Großfeldsiedlung U. Linie 29A: Fahrtbehinderung in Richtung Großfeldsiedlung U. Voraussichtliche Dauer: 12:00 Uhr. Grund: Fremder Verkehrsunfall im Bereich Leopoldauer Straße.",
+       "title": "29A, 29B: Fremder Verkehrsunfall"
       }
      }
     ],
-    "name": "I20261218-0017",
+    "location": "Leopoldauer Straße",
+    "name": "I20261218-0019",
     "owner": "WL",
-    "parentName": "I20261218-0017",
+    "parentName": "I20261218-0019",
     "priority": "1",
-    "reasonId": 12,
-    "reasonName": "Verkehrsunfall",
+    "reasonId": 13,
+    "reasonName": "Fremder Verkehrsunfall",
     "refTrafficInfoCategoryId": 2,
     "relatedLines": [
-     "77A"
+     "29B",
+     "29A"
     ],
     "relatedLinesDetails": [
      {
-      "lineId": 477,
-      "lineName": "77A",
+      "lineId": 229,
+      "lineName": "29B",
+      "vehicleType": "ptBusCity"
+     },
+     {
+      "lineId": 429,
+      "lineName": "29A",
       "vehicleType": "ptBusCity"
      }
     ],
     "status": "active",
     "time": {
-     "created": "2026-12-18T09:45:00.000+0100",
-     "lastUpdate": "2026-12-18T09:45:00.000+0100",
-     "resume": "2026-12-18T09:45:00.000+0100",
-     "start": "2026-12-18T09:45:00.000+0100"
+     "created": "2026-12-18T11:25:00.000+0100",
+     "lastUpdate": "2026-12-18T11:25:00.000+0100",
+     "start": "2026-12-18T11:23:00.000+0100"
     },
-    "title": "77A: Verkehrsunfall"
+    "title": "29A, 29B: Fremder Verkehrsunfall"
    },
    {
     "alertCause": "undefined alert cause",
