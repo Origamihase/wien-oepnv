@@ -6,7 +6,7 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261218-0021-F01, I20261218-0021-F02, I20261218-0022-F01, I20261218-0020-F01, I20261218-0020-F02"
+    "trafficInfoNameList": "I20261218-0023, I20261218-0024-F01, I20261218-0021-F02, I20261218-0022-F01, I20261218-0020-F01, I20261218-0020-F02, I20261218-0021-F01"
    },
    {
     "id": 3,
@@ -153,11 +153,12 @@
       "vehicleType": "ptTram"
      }
     ],
-    "status": "active",
+    "status": "resolved",
     "time": {
      "created": "2026-12-18T13:08:00.000+0100",
-     "lastUpdate": "2026-12-18T13:08:00.000+0100",
-     "resume": "2026-12-18T13:08:00.000+0100",
+     "end": "2026-12-18T13:57:00.000+0100",
+     "lastUpdate": "2026-12-18T13:57:00.000+0100",
+     "resume": "2026-12-18T13:57:00.000+0100",
      "start": "2026-12-18T13:06:00.000+0100"
     },
     "title": "5: Falschparker"
@@ -199,11 +200,12 @@
       "vehicleType": "ptTram"
      }
     ],
-    "status": "active",
+    "status": "resolved",
     "time": {
      "created": "2026-12-18T13:08:00.000+0100",
-     "lastUpdate": "2026-12-18T13:08:00.000+0100",
-     "resume": "2026-12-18T13:08:00.000+0100",
+     "end": "2026-12-18T13:57:00.000+0100",
+     "lastUpdate": "2026-12-18T13:57:00.000+0100",
+     "resume": "2026-12-18T13:57:00.000+0100",
      "start": "2026-12-18T13:06:00.000+0100"
     },
     "title": "12: Falschparker"
@@ -245,14 +247,108 @@
       "vehicleType": "ptTram"
      }
     ],
-    "status": "active",
+    "status": "resolved",
     "time": {
      "created": "2026-12-18T13:13:00.000+0100",
-     "lastUpdate": "2026-12-18T13:13:00.000+0100",
-     "resume": "2026-12-18T13:13:00.000+0100",
+     "end": "2026-12-18T13:57:00.000+0100",
+     "lastUpdate": "2026-12-18T13:57:00.000+0100",
+     "resume": "2026-12-18T13:57:00.000+0100",
      "start": "2026-12-18T13:10:00.000+0100"
     },
     "title": "9: Falschparker"
+   },
+   {
+    "alertCause": "heavy traffic",
+    "alertCauseId": 60,
+    "attributes": {
+     "relatedLineTypes": {
+      "59A": "ptBusCity"
+     }
+    },
+    "description": "Linie 59A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsüberlastung.",
+    "descriptionHTML": "<p>Linie 59A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Verkehrsüberlastung.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 59A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Verkehrsüberlastung.</p>",
+       "descriptionPlain": "Linie 59A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsüberlastung.",
+       "title": "59A: Verkehrsüberlastung"
+      }
+     }
+    ],
+    "name": "I20261218-0023",
+    "owner": "WL",
+    "parentName": "I20261218-0023",
+    "priority": "1",
+    "reasonId": 46,
+    "reasonName": "Verkehrsüberlastung",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "59A"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 459,
+      "lineName": "59A",
+      "vehicleType": "ptBusCity"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-18T13:34:00.000+0100",
+     "lastUpdate": "2026-12-18T13:34:00.000+0100",
+     "resume": "2026-12-18T13:34:00.000+0100",
+     "start": "2026-12-18T13:34:00.000+0100"
+    },
+    "title": "59A: Verkehrsüberlastung"
+   },
+   {
+    "alertCause": "emergency medical services",
+    "alertCauseId": 14,
+    "attributes": {
+     "relatedLineTypes": {
+      "U4": "ptMetro"
+     }
+    },
+    "description": "Linie U4: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie U4: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie U4: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie U4: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "U4: Rettungseinsatz"
+      }
+     }
+    ],
+    "name": "I20261218-0024-F01",
+    "owner": "WL",
+    "parentName": "I20261218-0024",
+    "priority": "1",
+    "reasonId": 9,
+    "reasonName": "Rettungseinsatz",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "U4"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 304,
+      "lineName": "U4",
+      "vehicleType": "ptMetro"
+     }
+    ],
+    "relatedStops": [
+     4403
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-18T13:49:00.000+0100",
+     "lastUpdate": "2026-12-18T13:49:00.000+0100",
+     "resume": "2026-12-18T13:49:00.000+0100",
+     "start": "2026-12-18T13:38:00.000+0100"
+    },
+    "title": "U4: Rettungseinsatz"
    },
    {
     "alertCause": "undefined alert cause",
