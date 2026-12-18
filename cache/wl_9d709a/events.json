@@ -398,14 +398,30 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
-    "title": "29A/29B: Fremder Verkehrsunfall",
-    "description": "Linie 29B: Fahrtbehinderung in Richtung Großfeldsiedlung U. Linie 29A: Fahrtbehinderung in Richtung Großfeldsiedlung U. Voraussichtliche Dauer: 12:00 Uhr. Grund: Fremder Verkehrsunfall im Bereich Leopoldauer Straße.",
+    "title": "29A: Fremder Verkehrsunfall",
+    "description": "Linie 29A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
     "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "1f273d7eda27b02fa30edc0b1d9a8efcb48b65acac98a807012c3c436e606399",
+    "guid": "1534e244024c6fb9e3253e471eb9562f405710d4c44c22618d4cc9462129a50b",
     "pubDate": "2026-12-18T11:23:00+01:00",
     "starts_at": "2026-12-18T11:23:00+01:00",
     "ends_at": null,
-    "_identity": "wl|störung|L=29A,29B|D=2026-12-18|TK=29a 29b fremder verkehrsunfall",
+    "_identity": "wl|störung|L=29A|D=2026-12-18|TK=29a fremder verkehrsunfall",
+    "_wl_ids": [
+      "I20261218-0019"
+    ],
+    "_incident_start": "2026-12-18T11:23:00+01:00"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
+    "title": "29B: Fremder Verkehrsunfall",
+    "description": "Linie 29B: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "71c6038e79ff1a0d1ae69bd7198188af32d83ccbb7225dd446b74fe5b4b215ed",
+    "pubDate": "2026-12-18T11:23:00+01:00",
+    "starts_at": "2026-12-18T11:23:00+01:00",
+    "ends_at": null,
+    "_identity": "wl|störung|L=29B|D=2026-12-18|TK=29b fremder verkehrsunfall",
     "_wl_ids": [
       "I20261218-0019"
     ],
@@ -439,7 +455,7 @@
     "source": "Wiener Linien",
     "category": "Störung",
     "title": "U2: Betriebsstörung",
-    "description": "Die Linie U2 fährt derzeit in der Station Museumsquartier in beiden Richtungen über Gleis 2 und fährt daher unregelmäßig. Voraussichtliche Dauer: 12:00 Uhr. Grund: Betriebsstörung im Haltestellenbereich Museumsquartier.",
+    "description": "Linie U2: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
     "link": "https://www.wienerlinien.at/betriebsinfo",
     "guid": "fa04221bd15b193d8657be6bfd7aa78af1d8f7ab3d7531c08dad9bdbffc87aa4",
     "pubDate": "2026-12-18T11:22:00+01:00",
@@ -450,22 +466,6 @@
       "I20261218-0018"
     ],
     "_incident_start": "2026-12-18T11:22:00+01:00"
-  },
-  {
-    "source": "Wiener Linien",
-    "category": "Störung",
-    "title": "U6: Betriebsstörung",
-    "description": "Linie U6: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "8436d7c372e35f229b7350ebb6a7860314ebdfa557555003150b65e6c0800f22",
-    "pubDate": "2026-12-18T07:50:00+01:00",
-    "starts_at": "2026-12-18T07:50:00+01:00",
-    "ends_at": null,
-    "_identity": "wl|störung|L=U6|D=2026-12-18|TK=u6 betriebsstörung",
-    "_wl_ids": [
-      "I20261218-0009"
-    ],
-    "_incident_start": "2026-12-18T07:50:00+01:00"
   },
   {
     "source": "Wiener Linien",
