@@ -402,18 +402,30 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
-    "title": "11/71: Verkehrsunfall",
-    "description": "Linie 11: Fahrtbehinderung in Richtung Kaiserebersdorf, Zinnergasse. Linie 71: Fahrtbehinderung in Richtung Kaiserebersdorf, Zinnergasse. Voraussichtliche Dauer: 16:00 Uhr. Grund: Verkehrsunfall im Bereich Svetelskystraße.",
+    "title": "11: Verkehrsunfall",
+    "description": "Linie 11: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
     "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "f5cf205b8d1b9273b8615884df6483cdc6482b6336c7e3132314adae6a84f947",
+    "guid": "e8e33c76113077bad68986b313e50b4fb03e2a76a6eda7c74d06c76b1a1f1f46",
     "pubDate": "2026-12-18T15:22:00+01:00",
     "starts_at": "2026-12-18T15:22:00+01:00",
     "ends_at": null,
-    "_identity": "wl|störung|L=11,71|D=2026-12-18|TK=11 71 verkehrsunfall",
+    "_identity": "wl|störung|L=11|D=2026-12-18|TK=11 verkehrsunfall",
     "_wl_ids": [
       "I20261218-0028"
     ],
     "_incident_start": "2026-12-18T15:22:00+01:00"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
+    "title": "11: Fahrtbehinderung Verkehrsunfall",
+    "description": "Fahrtbehinderung\nVerkehrsunfall",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "faa2c75b2aaa3d9a162d6003d0bcec7e9a0d0132a2c6c3f2e5ebd42f317d3882",
+    "pubDate": "2026-12-18T15:24:09+01:00",
+    "starts_at": "2026-12-18T15:31:10+01:00",
+    "ends_at": "2026-12-18T16:30:00+01:00",
+    "_identity": "wl|störung|L=11|D=2026-12-18|TK=fahrtbehinderung verkehrsunfall"
   },
   {
     "source": "Wiener Linien",
@@ -430,18 +442,34 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
-    "title": "26/27: Verspätungen",
-    "description": "Linie 26: Unregelmäßige Intervalle in beiden Richtungen. Linie 27: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
+    "title": "26: Schadhaftes Fahrzeug",
+    "description": "Linie 26: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
     "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "afe647aaa45cf4c1f2a8063bbf07b99beb404552e4848659e946dc1500ae1b25",
-    "pubDate": "2026-12-18T15:24:00+01:00",
-    "starts_at": "2026-12-18T15:24:00+01:00",
+    "guid": "59e208367d2d4abd51c67734b05d4470604d748bf4d8210aec89186b2434cefa",
+    "pubDate": "2026-12-18T15:39:00+01:00",
+    "starts_at": "2026-12-18T15:39:00+01:00",
     "ends_at": null,
-    "_identity": "wl|störung|L=26,27|D=2026-12-18|TK=26 27 verspätungen",
+    "_identity": "wl|störung|L=26|D=2026-12-18|TK=26 schadhaftes fahrzeug",
     "_wl_ids": [
-      "I20261218-0029"
+      "I20261218-0030"
     ],
-    "_incident_start": "2026-12-18T15:24:00+01:00"
+    "_incident_start": "2026-12-18T15:39:00+01:00"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
+    "title": "27: Schadhaftes Fahrzeug",
+    "description": "Linie 27: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "8de0171cb5a82c20b0963bf79e2f59c4da0c97e94c58a5fdab5ede435ad86aba",
+    "pubDate": "2026-12-18T15:39:00+01:00",
+    "starts_at": "2026-12-18T15:39:00+01:00",
+    "ends_at": null,
+    "_identity": "wl|störung|L=27|D=2026-12-18|TK=27 schadhaftes fahrzeug",
+    "_wl_ids": [
+      "I20261218-0030"
+    ],
+    "_incident_start": "2026-12-18T15:39:00+01:00"
   },
   {
     "source": "Wiener Linien",
@@ -458,6 +486,62 @@
       "I20261218-0027"
     ],
     "_incident_start": "2026-12-18T15:14:00+01:00"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
+    "title": "40/41: Schadhafter PKW",
+    "description": "Linie 40: Umleitung in Richtung Gersthof, Herbeckstraße zwischen Währinger Straße, Volksoper U und Gersthof S über Michelbeuern-AKH U (Strecke Linien 42 und 9). Linie 41: Umleitung in Richtung Pötzleinsdorf zwischen Währinger Straße, Volksoper U und Gersthof S über Michelbeuern-AKH U (Strecke der Linien 42 und 9). Voraussichtliche Dauer: 16:30 Uhr. Grund: Schadhafter PKW im Bereich Währinger Straße.",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "55310e966f92d5cc6b965dc70d4bf7f5f2533272985799918e1178a1af68e83e",
+    "pubDate": "2026-12-18T15:48:00+01:00",
+    "starts_at": "2026-12-18T15:48:00+01:00",
+    "ends_at": null,
+    "_identity": "wl|störung|L=40,41|D=2026-12-18|TK=40 41 schadhafter pkw",
+    "_wl_ids": [
+      "I20261218-0031"
+    ],
+    "_incident_start": "2026-12-18T15:48:00+01:00"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
+    "title": "9/42: Schadhafter PKW Umleitung über die Linien 42 und 9",
+    "description": "Schadhafter PKW\nUmleitung über die Linien 42 und 9",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "c16c031a4402a30aff864e17701208b7b9b21898bb539351ea24ab0ae432494c",
+    "pubDate": "2026-12-18T15:52:42+01:00",
+    "starts_at": "2026-12-18T15:52:42+01:00",
+    "ends_at": "2026-12-18T16:51:00+01:00",
+    "_identity": "wl|störung|L=42,9|D=2026-12-18|TK=umleitung"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
+    "title": "71: Verkehrsunfall",
+    "description": "Linie 71: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "2caeb4baf3b29e0e30d9eeefd3e4438d2d58294d03eb90f5e10bc6f2d98754f7",
+    "pubDate": "2026-12-18T15:22:00+01:00",
+    "starts_at": "2026-12-18T15:22:00+01:00",
+    "ends_at": null,
+    "_identity": "wl|störung|L=71|D=2026-12-18|TK=71 verkehrsunfall",
+    "_wl_ids": [
+      "I20261218-0028"
+    ],
+    "_incident_start": "2026-12-18T15:22:00+01:00"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
+    "title": "71: Fahrtbehinderung Verkehrsunfall",
+    "description": "Fahrtbehinderung\nVerkehrsunfall",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "12c122fd59c34caf7f02ba0225ce436dc57cac19067265e4e00cf01131a3ccaf",
+    "pubDate": "2026-12-18T15:30:39+01:00",
+    "starts_at": "2026-12-18T15:30:39+01:00",
+    "ends_at": "2026-12-18T16:30:00+01:00",
+    "_identity": "wl|störung|L=71|D=2026-12-18|TK=fahrtbehinderung verkehrsunfall"
   },
   {
     "source": "Wiener Linien",
@@ -486,6 +570,22 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
+    "title": "U2: Betriebsstörung",
+    "description": "Linie U2: Unregelmäßige Intervalle in beiden Richtungen. Grund: Betriebsstörung.",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "fa04221bd15b193d8657be6bfd7aa78af1d8f7ab3d7531c08dad9bdbffc87aa4",
+    "pubDate": "2026-12-18T15:58:00+01:00",
+    "starts_at": "2026-12-18T15:58:00+01:00",
+    "ends_at": null,
+    "_identity": "wl|störung|L=U2|D=2026-12-18|TK=u2 betriebsstörung",
+    "_wl_ids": [
+      "I20261218-0032"
+    ],
+    "_incident_start": "2026-12-18T15:58:00+01:00"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
     "title": "Haltestelle Parlament zur Beschleunigung der Straßenbahnlinien dauerhaft aufgelassen. Bitte auf nahegelegene Haltestellen ausweichen.",
     "description": "Haltestelle Parlament zur Beschleunigung der Straßenbahnlinien dauerhaft aufgelassen. Bitte auf nahegelegene Haltestellen ausweichen.",
     "link": "https://www.wienerlinien.at/betriebsinfo",
@@ -510,6 +610,42 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
+    "title": "Fahrtbehinderung Schadhafter PKW",
+    "description": "Fahrtbehinderung\nSchadhafter PKW",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "3107b1db8a591fe44ca4108690f341b9a544607287cc94cb3a2edcfae435918c",
+    "pubDate": "2026-12-18T15:50:42+01:00",
+    "starts_at": "2026-12-18T15:50:42+01:00",
+    "ends_at": "2026-12-18T16:50:00+01:00",
+    "_identity": "wl|störung|L=|D=2026-12-18|TK=fahrtbehinderung schadhafter pkw"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
+    "title": "Fahrtbehinderung Schadhafter PKW Betrieb ab Gersthof",
+    "description": "Fahrtbehinderung\nSchadhafter PKW\nBetrieb ab Gersthof",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "3f0e26c5d3ec07e8b2bbca6ea1388acb0b4109f2314e2729b4e533c557122af2",
+    "pubDate": "2026-12-18T15:50:42+01:00",
+    "starts_at": "2026-12-18T15:53:42+01:00",
+    "ends_at": "2026-12-18T16:53:00+01:00",
+    "_identity": "wl|störung|L=|D=2026-12-18|TK=fahrtbehinderung schadhafter pkw betrieb ab gersthof"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
+    "title": "Fahrtbehinderung Schadhafter Zug",
+    "description": "Fahrtbehinderung\nSchadhafter Zug",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "0adadc0d52c1c4ca5640d9262b7d557e64527b5ae1096d8366a008580c44402a",
+    "pubDate": "2026-12-18T15:40:40+01:00",
+    "starts_at": "2026-12-18T15:40:41+01:00",
+    "ends_at": "2026-12-18T16:40:00+01:00",
+    "_identity": "wl|störung|L=|D=2026-12-18|TK=fahrtbehinderung schadhafter zug"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
     "title": "Kein Halt bis 22:30 Uhr No Stop until 10:30 PM",
     "description": "Kein Halt\nbis 22:30 Uhr\nNo Stop\nuntil 10:30 PM",
     "link": "https://www.wienerlinien.at/betriebsinfo",
@@ -518,5 +654,17 @@
     "starts_at": "2026-12-18T15:00:04+01:00",
     "ends_at": "2026-12-18T22:30:00+01:00",
     "_identity": "wl|störung|L=|D=2026-12-18|TK=kein halt bis 22 30 uhr no stop until 10 30 pm"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
+    "title": "Schadhafter Zug Betrieb ab Am Spitz",
+    "description": "Schadhafter Zug Betrieb ab Am Spitz",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "6901e20b317b772d14d1952aef704e23572ba4628d6fa98de8ea14dd40ee5fba",
+    "pubDate": "2026-12-18T15:40:40+01:00",
+    "starts_at": "2026-12-18T15:44:40+01:00",
+    "ends_at": "2026-12-18T16:43:00+01:00",
+    "_identity": "wl|störung|L=|D=2026-12-18|TK=schadhafter zug betrieb ab am spitz"
   }
 ]

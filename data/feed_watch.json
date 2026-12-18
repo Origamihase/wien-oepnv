@@ -1,19 +1,35 @@
 {
  "version": 1,
  "description": "Feed-Wächter (scripts/feed_watch.py): the rules the last Update run broke, with the state the next run needs. A finding is a note; the feed is never changed. See docs/reference/feed_watch.md.",
- "updated": "2026-12-18T14:30:54.890091+00:00",
- "built": "2026-12-18T15:30:40+01:00",
+ "updated": "2026-12-18T15:01:06.466565+00:00",
+ "built": "2026-12-18T16:00:52+01:00",
  "findings": [],
  "rules": {},
  "previous_feed": {
-  "built": "2026-12-18T15:30:40+01:00",
+  "built": "2026-12-18T16:00:52+01:00",
   "items": [
+   {
+    "title": "40/41: Schadhafter PKW",
+    "time_line": "Seit 15:48"
+   },
+   {
+    "title": "U2: Betriebsstörung",
+    "time_line": "Seit 15:58"
+   },
+   {
+    "title": "9/42: Schadhafter PKW",
+    "time_line": "Seit 15:52"
+   },
+   {
+    "title": "26/27: Schadhaftes Fahrzeug",
+    "time_line": "Seit 15:39"
+   },
    {
     "title": "11/71: Verkehrsunfall",
     "time_line": "Seit 15:22"
    },
    {
-    "title": "26/27/30: Verspätungen",
+    "title": "30: Verspätungen",
     "time_line": "Seit 15:14"
    },
    {
@@ -31,22 +47,6 @@
    {
     "title": "93A/96A/N91R: Haltestellenverlegung",
     "time_line": "Bis 04.12.2027"
-   },
-   {
-    "title": "1A/2A/3A/13A: Weihnachtseinkaufstage 2026",
-    "time_line": "Bis Sa 19.12."
-   },
-   {
-    "title": "74A: Rabengasse",
-    "time_line": "Seit 16.11."
-   },
-   {
-    "title": "74A: Viehmarktgasse",
-    "time_line": "Seit 16.11."
-   },
-   {
-    "title": "1/71/D: Rathausplatz, Burgtheater",
-    "time_line": "Bis So 20.12."
    }
   ]
  },
@@ -6771,17 +6771,37 @@
     "oebb": 9,
     "wl": 42
    }
+  },
+  {
+   "t": "2026-12-18T15:01:06.466565+00:00",
+   "raw": {
+    "wl-stoerungen": 47,
+    "wl-hinweise": 47,
+    "oebb": 126,
+    "baustellen-linien": 35,
+    "baustellen-punkte": 9
+   },
+   "discarded": {
+    "wl": 12,
+    "oebb": 105,
+    "baustellen": 40
+   },
+   "cache": {
+    "baustellen": 2,
+    "oebb": 9,
+    "wl": 53
+   }
   }
  ],
  "fetch": {
   "wl": {
-   "last_ok": "2026-12-18T14:30:54.890091+00:00"
+   "last_ok": "2026-12-18T15:01:06.466565+00:00"
   },
   "oebb": {
-   "last_ok": "2026-12-18T14:30:54.890091+00:00"
+   "last_ok": "2026-12-18T15:01:06.466565+00:00"
   },
   "baustellen": {
-   "last_ok": "2026-12-18T14:30:54.890091+00:00"
+   "last_ok": "2026-12-18T15:01:06.466565+00:00"
   }
  }
 }

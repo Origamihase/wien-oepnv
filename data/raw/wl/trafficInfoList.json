@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261218-0028, I20261218-0029, I20261218-0027, I20261218-0026"
+    "trafficInfoNameList": "I20261218-0028-F01, I20261218-0028-F02, I20261218-0030-F01, I20261218-0030-F02, I20261218-0031, I20261218-0027, I20261218-0026, I20261218-0032"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R293-474, R3886-480, R47-0, R17-0, R2299-111, R2974-111, R2680-111, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R293-474, R3886-480, R47-0, R17-0, R2299-111, R2974-111, R2680-111, R2300-171, R2312-171, R2680-171, R2299-171, R2312-111, R2370-0, R2373-0, R2343-0, R2374-0, R2375-0, R2188-0, R3068-0, R2372-0, R2371-0, R2186-0, R2185-0, R3192-0, R3193-0, R3191-0, R2184-0, R2182-0, R2183-0, R193-0, R190-0, R192-0, R189-0, R177-0, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -161,23 +161,22 @@
     "alertCauseId": 77,
     "attributes": {
      "relatedLineTypes": {
-      "11": "ptTram",
-      "71": "ptTram"
+      "11": "ptTram"
      }
     },
-    "description": "Linie 11: Fahrtbehinderung in Richtung Kaiserebersdorf, Zinnergasse. Linie 71: Fahrtbehinderung in Richtung Kaiserebersdorf, Zinnergasse. Voraussichtliche Dauer: 16:00 Uhr. Grund: Verkehrsunfall im Bereich Svetelskystraße.",
-    "descriptionHTML": "<p><strong>Linie 11:</strong><br>Fahrtbehinderung in Richtung Kaiserebersdorf, Zinnergasse.<br><br><strong>Linie 71:</strong><br>Fahrtbehinderung in Richtung Kaiserebersdorf, Zinnergasse.<br></p><p>Voraussichtliche Dauer: 16:00 Uhr.</p><p>Grund: Verkehrsunfall im Bereich Svetelskystraße.</p>",
+    "description": "Linie 11: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 11: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p><strong>Linie 11:</strong><br>Fahrtbehinderung in Richtung Kaiserebersdorf, Zinnergasse.<br><br><strong>Linie 71:</strong><br>Fahrtbehinderung in Richtung Kaiserebersdorf, Zinnergasse.<br></p><p>Voraussichtliche Dauer: 16:00 Uhr.</p><p>Grund: Verkehrsunfall im Bereich Svetelskystraße.</p>",
-       "descriptionPlain": "Linie 11: Fahrtbehinderung in Richtung Kaiserebersdorf, Zinnergasse. Linie 71: Fahrtbehinderung in Richtung Kaiserebersdorf, Zinnergasse. Voraussichtliche Dauer: 16:00 Uhr. Grund: Verkehrsunfall im Bereich Svetelskystraße.",
-       "title": "11, 71: Verkehrsunfall"
+       "descriptionHtml": "<p>Linie 11: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 11: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "11: Verkehrsunfall"
       }
      }
     ],
     "location": "Svetelskystraße",
-    "name": "I20261218-0028",
+    "name": "I20261218-0028-F01",
     "owner": "WL",
     "parentName": "I20261218-0028",
     "priority": "1",
@@ -185,15 +184,55 @@
     "reasonName": "Verkehrsunfall",
     "refTrafficInfoCategoryId": 2,
     "relatedLines": [
-     "11",
-     "71"
+     "11"
     ],
     "relatedLinesDetails": [
      {
       "lineId": 111,
       "lineName": "11",
       "vehicleType": "ptTram"
-     },
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-18T15:34:00.000+0100",
+     "lastUpdate": "2026-12-18T15:34:00.000+0100",
+     "resume": "2026-12-18T15:34:00.000+0100",
+     "start": "2026-12-18T15:22:00.000+0100"
+    },
+    "title": "11: Verkehrsunfall"
+   },
+   {
+    "alertCause": "accident",
+    "alertCauseId": 77,
+    "attributes": {
+     "relatedLineTypes": {
+      "71": "ptTram"
+     }
+    },
+    "description": "Linie 71: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 71: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 71: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 71: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "71: Verkehrsunfall"
+      }
+     }
+    ],
+    "location": "Svetelskystraße",
+    "name": "I20261218-0028-F02",
+    "owner": "WL",
+    "parentName": "I20261218-0028",
+    "priority": "1",
+    "reasonId": 12,
+    "reasonName": "Verkehrsunfall",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "71"
+    ],
+    "relatedLinesDetails": [
      {
       "lineId": 171,
       "lineName": "71",
@@ -202,49 +241,90 @@
     ],
     "status": "active",
     "time": {
-     "created": "2026-12-18T15:24:00.000+0100",
-     "lastUpdate": "2026-12-18T15:24:00.000+0100",
+     "created": "2026-12-18T15:34:00.000+0100",
+     "lastUpdate": "2026-12-18T15:34:00.000+0100",
+     "resume": "2026-12-18T15:34:00.000+0100",
      "start": "2026-12-18T15:22:00.000+0100"
     },
-    "title": "11, 71: Verkehrsunfall"
+    "title": "71: Verkehrsunfall"
    },
    {
     "alertCause": "defective vehicle",
     "alertCauseId": 53,
     "attributes": {
      "relatedLineTypes": {
-      "26": "ptTram",
-      "27": "ptTram"
+      "26": "ptTram"
      }
     },
-    "description": "Linie 26: Unregelmäßige Intervalle in beiden Richtungen. Linie 27: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
-    "descriptionHTML": "<p>Linie 26:<br>Unregelmäßige Intervalle in beiden Richtungen.<br><strong>Linie 27:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br><br> <br><br>Grund: Schadhaftes Fahrzeug.</p>",
+    "description": "Linie 26: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 26: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p>Linie 26:<br>Unregelmäßige Intervalle in beiden Richtungen.<br><strong>Linie 27:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br><br> <br><br>Grund: Schadhaftes Fahrzeug.</p>",
-       "descriptionPlain": "Linie 26: Unregelmäßige Intervalle in beiden Richtungen. Linie 27: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
-       "title": "26, 27: Verspätungen"
+       "descriptionHtml": "<p>Linie 26: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 26: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "26: Schadhaftes Fahrzeug"
       }
      }
     ],
-    "name": "I20261218-0029",
+    "location": "Prager Straße",
+    "name": "I20261218-0030-F01",
     "owner": "WL",
-    "parentName": "I20261218-0029",
+    "parentName": "I20261218-0030",
     "priority": "1",
     "reasonId": 20,
     "reasonName": "Schadhaftes Fahrzeug",
     "refTrafficInfoCategoryId": 2,
     "relatedLines": [
-     "26",
-     "27"
+     "26"
     ],
     "relatedLinesDetails": [
      {
       "lineId": 126,
       "lineName": "26",
       "vehicleType": "ptTram"
-     },
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-18T15:45:00.000+0100",
+     "lastUpdate": "2026-12-18T15:45:00.000+0100",
+     "resume": "2026-12-18T15:45:00.000+0100",
+     "start": "2026-12-18T15:39:00.000+0100"
+    },
+    "title": "26: Schadhaftes Fahrzeug"
+   },
+   {
+    "alertCause": "defective vehicle",
+    "alertCauseId": 53,
+    "attributes": {
+     "relatedLineTypes": {
+      "27": "ptTram"
+     }
+    },
+    "description": "Linie 27: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 27: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 27: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 27: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "27: Schadhaftes Fahrzeug"
+      }
+     }
+    ],
+    "location": "Prager Straße",
+    "name": "I20261218-0030-F02",
+    "owner": "WL",
+    "parentName": "I20261218-0030",
+    "priority": "1",
+    "reasonId": 20,
+    "reasonName": "Schadhaftes Fahrzeug",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "27"
+    ],
+    "relatedLinesDetails": [
      {
       "lineId": 127,
       "lineName": "27",
@@ -253,12 +333,109 @@
     ],
     "status": "active",
     "time": {
-     "created": "2026-12-18T15:25:00.000+0100",
-     "lastUpdate": "2026-12-18T15:26:00.000+0100",
-     "resume": "2026-12-18T15:24:00.000+0100",
-     "start": "2026-12-18T15:24:00.000+0100"
+     "created": "2026-12-18T15:45:00.000+0100",
+     "lastUpdate": "2026-12-18T15:45:00.000+0100",
+     "resume": "2026-12-18T15:45:00.000+0100",
+     "start": "2026-12-18T15:39:00.000+0100"
     },
-    "title": "26, 27: Verspätungen"
+    "title": "27: Schadhaftes Fahrzeug"
+   },
+   {
+    "alertCause": "defective vehicle",
+    "alertCauseId": 53,
+    "attributes": {
+     "relatedLineTypes": {
+      "40": "ptTram",
+      "41": "ptTram"
+     }
+    },
+    "description": "Linie 40: Umleitung in Richtung Gersthof, Herbeckstraße zwischen Währinger Straße, Volksoper U und Gersthof S über Michelbeuern-AKH U (Strecke Linien 42 und 9). Linie 41: Umleitung in Richtung Pötzleinsdorf zwischen Währinger Straße, Volksoper U und Gersthof S über Michelbeuern-AKH U (Strecke der Linien 42 und 9). Voraussichtliche Dauer: 16:30 Uhr. Grund: Schadhafter PKW im Bereich Währinger Straße.",
+    "descriptionHTML": "<p>Linie 40:<br>Umleitung in Richtung Gersthof, Herbeckstraße <br>zwischen Währinger Straße, Volksoper U und Gersthof S <br>über Michelbeuern-AKH U (Strecke Linien 42 und 9).<br>Linie 41:<br>Umleitung in Richtung Pötzleinsdorf <br>zwischen Währinger Straße, Volksoper U und Gersthof S <br>über Michelbeuern-AKH U (Strecke der Linien 42 und 9).</p><p>Voraussichtliche Dauer: 16:30 Uhr.</p><p>Grund: Schadhafter PKW im Bereich Währinger Straße.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 40:<br>Umleitung in Richtung Gersthof, Herbeckstraße <br>zwischen Währinger Straße, Volksoper U und Gersthof S <br>über Michelbeuern-AKH U (Strecke Linien 42 und 9).<br>Linie 41:<br>Umleitung in Richtung Pötzleinsdorf <br>zwischen Währinger Straße, Volksoper U und Gersthof S <br>über Michelbeuern-AKH U (Strecke der Linien 42 und 9).</p><p>Voraussichtliche Dauer: 16:30 Uhr.</p><p>Grund: Schadhafter PKW im Bereich Währinger Straße.</p>",
+       "descriptionPlain": "Linie 40: Umleitung in Richtung Gersthof, Herbeckstraße zwischen Währinger Straße, Volksoper U und Gersthof S über Michelbeuern-AKH U (Strecke Linien 42 und 9). Linie 41: Umleitung in Richtung Pötzleinsdorf zwischen Währinger Straße, Volksoper U und Gersthof S über Michelbeuern-AKH U (Strecke der Linien 42 und 9). Voraussichtliche Dauer: 16:30 Uhr. Grund: Schadhafter PKW im Bereich Währinger Straße.",
+       "title": "40, 41: Schadhafter PKW"
+      }
+     }
+    ],
+    "location": "Währinger Straße",
+    "name": "I20261218-0031",
+    "owner": "WL",
+    "parentName": "I20261218-0031",
+    "priority": "1",
+    "reasonId": 18,
+    "reasonName": "Schadhafter PKW",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "40",
+     "41"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 140,
+      "lineName": "40",
+      "vehicleType": "ptTram"
+     },
+     {
+      "lineId": 141,
+      "lineName": "41",
+      "vehicleType": "ptTram"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-18T15:49:00.000+0100",
+     "lastUpdate": "2026-12-18T15:52:00.000+0100",
+     "start": "2026-12-18T15:48:00.000+0100"
+    },
+    "title": "40, 41: Schadhafter PKW"
+   },
+   {
+    "alertCause": "miscellaneous",
+    "alertCauseId": 137,
+    "attributes": {
+     "relatedLineTypes": {
+      "U2": "ptMetro"
+     }
+    },
+    "description": "Linie U2: Unregelmäßige Intervalle in beiden Richtungen. Grund: Betriebsstörung.",
+    "descriptionHTML": "<p><strong>Linie U2:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Betriebsstörung.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p><strong>Linie U2:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Betriebsstörung.</p>",
+       "descriptionPlain": "Linie U2: Unregelmäßige Intervalle in beiden Richtungen. Grund: Betriebsstörung.",
+       "title": "U2: Betriebsstörung"
+      }
+     }
+    ],
+    "name": "I20261218-0032",
+    "owner": "WL",
+    "parentName": "I20261218-0032",
+    "priority": "1",
+    "reasonId": 14,
+    "reasonName": "Betriebsstörung",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "U2"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 302,
+      "lineName": "U2",
+      "vehicleType": "ptMetro"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-18T15:59:00.000+0100",
+     "lastUpdate": "2026-12-18T15:59:00.000+0100",
+     "resume": "2026-12-18T15:58:00.000+0100",
+     "start": "2026-12-18T15:58:00.000+0100"
+    },
+    "title": "U2: Betriebsstörung"
    },
    {
     "alertCause": "undefined alert cause",
@@ -279,6 +456,226 @@
      "start": "2026-12-18T15:00:04.000+0100"
     },
     "title": "Kein Halt\nbis 22:30 Uhr\nNo Stop\nuntil 10:30 PM"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nSchadhafter PKW\nBetrieb ab Gersthof \n",
+    "name": "R177-0",
+    "owner": "WL",
+    "parentName": "R177-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     177
+    ],
+    "time": {
+     "end": "2026-12-18T16:53:00.000+0100",
+     "start": "2026-12-18T15:53:42.000+0100"
+    },
+    "title": "Fahrtbehinderung\nSchadhafter PKW\nBetrieb ab Gersthof \n"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Schadhafter PKW\nUmleitung \nüber die Linien 42 und 9\n",
+    "name": "R189-0",
+    "owner": "WL",
+    "parentName": "R189-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     189
+    ],
+    "time": {
+     "end": "2026-12-18T16:51:00.000+0100",
+     "start": "2026-12-18T15:52:42.000+0100"
+    },
+    "title": "Schadhafter PKW\nUmleitung \nüber die Linien 42 und 9\n"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nSchadhafter PKW\nBetrieb ab Gersthof \n",
+    "name": "R190-0",
+    "owner": "WL",
+    "parentName": "R190-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     190
+    ],
+    "time": {
+     "end": "2026-12-18T16:53:00.000+0100",
+     "start": "2026-12-18T15:50:42.000+0100"
+    },
+    "title": "Fahrtbehinderung\nSchadhafter PKW\nBetrieb ab Gersthof \n"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nSchadhafter PKW\nBetrieb ab Gersthof \n",
+    "name": "R192-0",
+    "owner": "WL",
+    "parentName": "R192-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     192
+    ],
+    "time": {
+     "end": "2026-12-18T16:53:00.000+0100",
+     "start": "2026-12-18T15:50:42.000+0100"
+    },
+    "title": "Fahrtbehinderung\nSchadhafter PKW\nBetrieb ab Gersthof \n"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nSchadhafter PKW",
+    "name": "R193-0",
+    "owner": "WL",
+    "parentName": "R193-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     193
+    ],
+    "time": {
+     "end": "2026-12-18T16:50:00.000+0100",
+     "start": "2026-12-18T15:50:42.000+0100"
+    },
+    "title": "Fahrtbehinderung\nSchadhafter PKW"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Schadhafter Zug \nBetrieb ab Am Spitz",
+    "name": "R2182-0",
+    "owner": "WL",
+    "parentName": "R2182-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     2182
+    ],
+    "time": {
+     "end": "2026-12-18T16:43:00.000+0100",
+     "start": "2026-12-18T15:44:40.000+0100"
+    },
+    "title": "Schadhafter Zug \nBetrieb ab Am Spitz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Schadhafter Zug \nBetrieb ab Am Spitz",
+    "name": "R2183-0",
+    "owner": "WL",
+    "parentName": "R2183-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     2183
+    ],
+    "time": {
+     "end": "2026-12-18T16:43:00.000+0100",
+     "start": "2026-12-18T15:44:40.000+0100"
+    },
+    "title": "Schadhafter Zug \nBetrieb ab Am Spitz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Schadhafter Zug \nBetrieb ab Am Spitz",
+    "name": "R2184-0",
+    "owner": "WL",
+    "parentName": "R2184-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     2184
+    ],
+    "time": {
+     "end": "2026-12-18T16:43:00.000+0100",
+     "start": "2026-12-18T15:44:40.000+0100"
+    },
+    "title": "Schadhafter Zug \nBetrieb ab Am Spitz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Schadhafter Zug \nBetrieb ab Am Spitz",
+    "name": "R2185-0",
+    "owner": "WL",
+    "parentName": "R2185-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     2185
+    ],
+    "time": {
+     "end": "2026-12-18T16:43:00.000+0100",
+     "start": "2026-12-18T15:40:40.000+0100"
+    },
+    "title": "Schadhafter Zug \nBetrieb ab Am Spitz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Schadhafter Zug \nBetrieb ab Am Spitz",
+    "name": "R2186-0",
+    "owner": "WL",
+    "parentName": "R2186-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     2186
+    ],
+    "time": {
+     "end": "2026-12-18T16:43:00.000+0100",
+     "start": "2026-12-18T15:40:40.000+0100"
+    },
+    "title": "Schadhafter Zug \nBetrieb ab Am Spitz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nSchadhafter Zug",
+    "name": "R2188-0",
+    "owner": "WL",
+    "parentName": "R2188-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     2188
+    ],
+    "time": {
+     "end": "2026-12-18T16:40:00.000+0100",
+     "start": "2026-12-18T15:40:40.000+0100"
+    },
+    "title": "Fahrtbehinderung\nSchadhafter Zug"
    },
    {
     "alertCause": "undefined alert cause",
@@ -307,6 +704,238 @@
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
     "description": "Fahrtbehinderung\nVerkehrsunfall",
+    "name": "R2299-171",
+    "owner": "WL",
+    "parentName": "R2299-171",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "71"
+    ],
+    "relatedStops": [
+     2299
+    ],
+    "time": {
+     "end": "2026-12-18T16:30:00.000+0100",
+     "start": "2026-12-18T15:30:39.000+0100"
+    },
+    "title": "Fahrtbehinderung\nVerkehrsunfall"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nVerkehrsunfall",
+    "name": "R2300-171",
+    "owner": "WL",
+    "parentName": "R2300-171",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "71"
+    ],
+    "relatedStops": [
+     2300
+    ],
+    "time": {
+     "end": "2026-12-18T16:30:00.000+0100",
+     "start": "2026-12-18T15:30:39.000+0100"
+    },
+    "title": "Fahrtbehinderung\nVerkehrsunfall"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nVerkehrsunfall",
+    "name": "R2312-111",
+    "owner": "WL",
+    "parentName": "R2312-111",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "11"
+    ],
+    "relatedStops": [
+     2312
+    ],
+    "time": {
+     "end": "2026-12-18T16:30:00.000+0100",
+     "start": "2026-12-18T15:31:10.000+0100"
+    },
+    "title": "Fahrtbehinderung\nVerkehrsunfall"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nVerkehrsunfall",
+    "name": "R2312-171",
+    "owner": "WL",
+    "parentName": "R2312-171",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "71"
+    ],
+    "relatedStops": [
+     2312
+    ],
+    "time": {
+     "end": "2026-12-18T16:30:00.000+0100",
+     "start": "2026-12-18T15:30:39.000+0100"
+    },
+    "title": "Fahrtbehinderung\nVerkehrsunfall"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nSchadhafter Zug",
+    "name": "R2343-0",
+    "owner": "WL",
+    "parentName": "R2343-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     2343
+    ],
+    "time": {
+     "end": "2026-12-18T16:40:00.000+0100",
+     "start": "2026-12-18T15:40:40.000+0100"
+    },
+    "title": "Fahrtbehinderung\nSchadhafter Zug"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nSchadhafter Zug",
+    "name": "R2370-0",
+    "owner": "WL",
+    "parentName": "R2370-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     2370
+    ],
+    "time": {
+     "end": "2026-12-18T16:40:00.000+0100",
+     "start": "2026-12-18T15:40:40.000+0100"
+    },
+    "title": "Fahrtbehinderung\nSchadhafter Zug"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nSchadhafter Zug",
+    "name": "R2371-0",
+    "owner": "WL",
+    "parentName": "R2371-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     2371
+    ],
+    "time": {
+     "end": "2026-12-18T16:40:00.000+0100",
+     "start": "2026-12-18T15:40:40.000+0100"
+    },
+    "title": "Fahrtbehinderung\nSchadhafter Zug"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nSchadhafter Zug",
+    "name": "R2372-0",
+    "owner": "WL",
+    "parentName": "R2372-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     2372
+    ],
+    "time": {
+     "end": "2026-12-18T16:40:00.000+0100",
+     "start": "2026-12-18T15:40:40.000+0100"
+    },
+    "title": "Fahrtbehinderung\nSchadhafter Zug"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nSchadhafter Zug",
+    "name": "R2373-0",
+    "owner": "WL",
+    "parentName": "R2373-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     2373
+    ],
+    "time": {
+     "end": "2026-12-18T16:40:00.000+0100",
+     "start": "2026-12-18T15:40:40.000+0100"
+    },
+    "title": "Fahrtbehinderung\nSchadhafter Zug"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nSchadhafter Zug",
+    "name": "R2374-0",
+    "owner": "WL",
+    "parentName": "R2374-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     2374
+    ],
+    "time": {
+     "end": "2026-12-18T16:40:00.000+0100",
+     "start": "2026-12-18T15:40:40.000+0100"
+    },
+    "title": "Fahrtbehinderung\nSchadhafter Zug"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nSchadhafter Zug",
+    "name": "R2375-0",
+    "owner": "WL",
+    "parentName": "R2375-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     2375
+    ],
+    "time": {
+     "end": "2026-12-18T16:40:00.000+0100",
+     "start": "2026-12-18T15:40:40.000+0100"
+    },
+    "title": "Fahrtbehinderung\nSchadhafter Zug"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nVerkehrsunfall",
     "name": "R2680-111",
     "owner": "WL",
     "parentName": "R2680-111",
@@ -323,6 +952,29 @@
     "time": {
      "end": "2026-12-18T16:24:00.000+0100",
      "start": "2026-12-18T15:25:08.000+0100"
+    },
+    "title": "Fahrtbehinderung\nVerkehrsunfall"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nVerkehrsunfall",
+    "name": "R2680-171",
+    "owner": "WL",
+    "parentName": "R2680-171",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "71"
+    ],
+    "relatedStops": [
+     2680
+    ],
+    "time": {
+     "end": "2026-12-18T16:30:00.000+0100",
+     "start": "2026-12-18T15:30:39.000+0100"
     },
     "title": "Fahrtbehinderung\nVerkehrsunfall"
    },
@@ -371,6 +1023,86 @@
      "start": "2026-12-18T15:25:08.000+0100"
     },
     "title": "Fahrtbehinderung\nVerkehrsunfall"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nSchadhafter Zug",
+    "name": "R3068-0",
+    "owner": "WL",
+    "parentName": "R3068-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     3068
+    ],
+    "time": {
+     "end": "2026-12-18T16:40:00.000+0100",
+     "start": "2026-12-18T15:40:40.000+0100"
+    },
+    "title": "Fahrtbehinderung\nSchadhafter Zug"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nSchadhafter Zug",
+    "name": "R3191-0",
+    "owner": "WL",
+    "parentName": "R3191-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     3191
+    ],
+    "time": {
+     "end": "2026-12-18T16:40:00.000+0100",
+     "start": "2026-12-18T15:40:41.000+0100"
+    },
+    "title": "Fahrtbehinderung\nSchadhafter Zug"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nSchadhafter Zug",
+    "name": "R3192-0",
+    "owner": "WL",
+    "parentName": "R3192-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     3192
+    ],
+    "time": {
+     "end": "2026-12-18T16:40:00.000+0100",
+     "start": "2026-12-18T15:40:41.000+0100"
+    },
+    "title": "Fahrtbehinderung\nSchadhafter Zug"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nSchadhafter Zug",
+    "name": "R3193-0",
+    "owner": "WL",
+    "parentName": "R3193-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     3193
+    ],
+    "time": {
+     "end": "2026-12-18T16:40:00.000+0100",
+     "start": "2026-12-18T15:40:41.000+0100"
+    },
+    "title": "Fahrtbehinderung\nSchadhafter Zug"
    },
    {
     "alertCause": "undefined alert cause",
