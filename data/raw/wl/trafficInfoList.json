@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261218-0001-F02, I20261218-0002, I20261218-0003"
+    "trafficInfoNameList": "I20261218-0002, I20261218-0003, I20261218-0005, I20261218-0006, I20261218-0007, I20261218-0008"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R3886-480, R293-474, R1562-0, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R293-474, R3886-480, R9-102, R10-102, R11-102, R12-102, R22-102, R1020-102, R1019-102, R328-102, R327-102, R326-102, R323-102, R324-102, R325-102, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -24,52 +24,6 @@
    }
   ],
   "trafficInfos": [
-   {
-    "alertCause": "defective vehicle",
-    "alertCauseId": 53,
-    "attributes": {
-     "relatedLineTypes": {
-      "60": "ptTram"
-     }
-    },
-    "description": "Linie 60: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 60: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 60: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 60: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "60: Schadhaftes Fahrzeug"
-      }
-     }
-    ],
-    "location": "Mariahilfer Straße 221",
-    "name": "I20261218-0001-F02",
-    "owner": "WL",
-    "parentName": "I20261218-0001",
-    "priority": "1",
-    "reasonId": 20,
-    "reasonName": "Schadhaftes Fahrzeug",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "60"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 160,
-      "lineName": "60",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-18T05:52:00.000+0100",
-     "lastUpdate": "2026-12-18T05:52:00.000+0100",
-     "resume": "2026-12-18T05:52:00.000+0100",
-     "start": "2026-12-18T05:49:00.000+0100"
-    },
-    "title": "60: Schadhaftes Fahrzeug"
-   },
    {
     "alertCause": "defective vehicle",
     "alertCauseId": 53,
@@ -161,24 +115,325 @@
     "title": "U1: Verspätungen"
    },
    {
+    "alertCause": "defective vehicle",
+    "alertCauseId": 53,
+    "attributes": {
+     "relatedLineTypes": {
+      "26": "ptTram"
+     }
+    },
+    "description": "Linie 26: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
+    "descriptionHTML": "<p>Linie 26:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Schadhaftes Fahrzeug.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 26:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Schadhaftes Fahrzeug.</p>",
+       "descriptionPlain": "Linie 26: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
+       "title": "26: Verspätungen"
+      }
+     }
+    ],
+    "name": "I20261218-0005",
+    "owner": "WL",
+    "parentName": "I20261218-0005",
+    "priority": "1",
+    "reasonId": 20,
+    "reasonName": "Schadhaftes Fahrzeug",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "26"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 126,
+      "lineName": "26",
+      "vehicleType": "ptTram"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-18T06:47:00.000+0100",
+     "lastUpdate": "2026-12-18T06:47:00.000+0100",
+     "resume": "2026-12-18T06:47:00.000+0100",
+     "start": "2026-12-18T06:47:00.000+0100"
+    },
+    "title": "26: Verspätungen"
+   },
+   {
+    "alertCause": "defective vehicle",
+    "alertCauseId": 53,
+    "attributes": {
+     "relatedLineTypes": {
+      "2": "ptTram"
+     }
+    },
+    "description": "Linie 2: Umleitung in Richtung Dornbach zwischen Höchstädtplatz und Schwedenplatz U über die Linien 12, 31 und 1. Voraussichtliche Dauer: 07.30 Uhr. Grund: Schadhaftes Fahrzeug im Bereich Taborstraße 71.",
+    "descriptionHTML": "<p><strong>Linie 2:</strong><br>Umleitung in Richtung Dornbach<br>zwischen Höchstädtplatz und Schwedenplatz U<br>über die Linien 12, 31 und 1.</p><p>Voraussichtliche Dauer: 07.30 Uhr.</p><p>Grund: Schadhaftes Fahrzeug im Bereich Taborstraße 71.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p><strong>Linie 2:</strong><br>Umleitung in Richtung Dornbach<br>zwischen Höchstädtplatz und Schwedenplatz U<br>über die Linien 12, 31 und 1.</p><p>Voraussichtliche Dauer: 07.30 Uhr.</p><p>Grund: Schadhaftes Fahrzeug im Bereich Taborstraße 71.</p>",
+       "descriptionPlain": "Linie 2: Umleitung in Richtung Dornbach zwischen Höchstädtplatz und Schwedenplatz U über die Linien 12, 31 und 1. Voraussichtliche Dauer: 07.30 Uhr. Grund: Schadhaftes Fahrzeug im Bereich Taborstraße 71.",
+       "title": "2: Schadhaftes Fahrzeug"
+      }
+     }
+    ],
+    "location": "Taborstraße  71",
+    "name": "I20261218-0006",
+    "owner": "WL",
+    "parentName": "I20261218-0006",
+    "priority": "1",
+    "reasonId": 20,
+    "reasonName": "Schadhaftes Fahrzeug",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "2"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 102,
+      "lineName": "2",
+      "vehicleType": "ptTram"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-18T06:49:00.000+0100",
+     "lastUpdate": "2026-12-18T06:54:00.000+0100",
+     "start": "2026-12-18T06:48:00.000+0100"
+    },
+    "title": "2: Schadhaftes Fahrzeug"
+   },
+   {
+    "alertCause": "defective vehicle",
+    "alertCauseId": 53,
+    "attributes": {
+     "relatedLineTypes": {
+      "U3": "ptMetro"
+     }
+    },
+    "description": "Linie U3: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
+    "descriptionHTML": "<p><strong>Linie U3:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Schadhaftes Fahrzeug.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p><strong>Linie U3:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Schadhaftes Fahrzeug.</p>",
+       "descriptionPlain": "Linie U3: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
+       "title": "U3: Verspätungen"
+      }
+     }
+    ],
+    "name": "I20261218-0007",
+    "owner": "WL",
+    "parentName": "I20261218-0007",
+    "priority": "1",
+    "reasonId": 20,
+    "reasonName": "Schadhaftes Fahrzeug",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "U3"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 303,
+      "lineName": "U3",
+      "vehicleType": "ptMetro"
+     }
+    ],
+    "relatedStops": [
+     4911
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-18T06:59:00.000+0100",
+     "lastUpdate": "2026-12-18T06:59:00.000+0100",
+     "resume": "2026-12-18T06:58:00.000+0100",
+     "start": "2026-12-18T06:58:00.000+0100"
+    },
+    "title": "U3: Verspätungen"
+   },
+   {
+    "alertCause": "miscellaneous",
+    "alertCauseId": 137,
+    "attributes": {
+     "relatedLineTypes": {
+      "U4": "ptMetro"
+     }
+    },
+    "description": "Linie U4: Unregelmäßige Intervalle in beiden Richtungen. Grund: Betriebsstörung.",
+    "descriptionHTML": "<p><strong>Linie U4:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Betriebsstörung.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p><strong>Linie U4:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Betriebsstörung.</p>",
+       "descriptionPlain": "Linie U4: Unregelmäßige Intervalle in beiden Richtungen. Grund: Betriebsstörung.",
+       "title": "U4: Verspätungen"
+      }
+     }
+    ],
+    "name": "I20261218-0008",
+    "owner": "WL",
+    "parentName": "I20261218-0008",
+    "priority": "1",
+    "reasonId": 14,
+    "reasonName": "Betriebsstörung",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "U4"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 304,
+      "lineName": "U4",
+      "vehicleType": "ptMetro"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-18T07:00:00.000+0100",
+     "lastUpdate": "2026-12-18T07:00:00.000+0100",
+     "resume": "2026-12-18T06:59:00.000+0100",
+     "start": "2026-12-18T06:59:00.000+0100"
+    },
+    "title": "U4: Verspätungen"
+   },
+   {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nSchadhafter Zug\n\n\n\n",
-    "name": "R1562-0",
+    "description": "Fahrtbehinderung\nSchadhafter Zug",
+    "name": "R10-102",
     "owner": "WL",
-    "parentName": "R1562-0",
+    "parentName": "R10-102",
     "priority": "1",
     "reasonId": 0,
     "reasonName": "undefined",
     "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "2"
+    ],
     "relatedStops": [
-     1562
+     10
     ],
     "time": {
-     "end": "2026-12-18T06:50:00.000+0100",
-     "start": "2026-12-18T05:50:41.000+0100"
+     "end": "2026-12-18T07:49:00.000+0100",
+     "start": "2026-12-18T06:49:46.000+0100"
     },
-    "title": "Fahrtbehinderung\nSchadhafter Zug\n\n\n\n"
+    "title": "Fahrtbehinderung\nSchadhafter Zug"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Schadhafter Zug\nBetrieb ab Schwedenplatz",
+    "name": "R1019-102",
+    "owner": "WL",
+    "parentName": "R1019-102",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "2"
+    ],
+    "relatedStops": [
+     1019
+    ],
+    "time": {
+     "end": "2026-12-18T07:54:00.000+0100",
+     "start": "2026-12-18T06:49:46.000+0100"
+    },
+    "title": "Schadhafter Zug\nBetrieb ab Schwedenplatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Schadhafter Zug\nBetrieb ab Schwedenplatz",
+    "name": "R1020-102",
+    "owner": "WL",
+    "parentName": "R1020-102",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "2"
+    ],
+    "relatedStops": [
+     1020
+    ],
+    "time": {
+     "end": "2026-12-18T07:54:00.000+0100",
+     "start": "2026-12-18T06:49:46.000+0100"
+    },
+    "title": "Schadhafter Zug\nBetrieb ab Schwedenplatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nSchadhafter Zug",
+    "name": "R11-102",
+    "owner": "WL",
+    "parentName": "R11-102",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "2"
+    ],
+    "relatedStops": [
+     11
+    ],
+    "time": {
+     "end": "2026-12-18T07:49:00.000+0100",
+     "start": "2026-12-18T06:49:46.000+0100"
+    },
+    "title": "Fahrtbehinderung\nSchadhafter Zug"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nSchadhafter Zug",
+    "name": "R12-102",
+    "owner": "WL",
+    "parentName": "R12-102",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "2"
+    ],
+    "relatedStops": [
+     12
+    ],
+    "time": {
+     "end": "2026-12-18T07:49:00.000+0100",
+     "start": "2026-12-18T06:49:46.000+0100"
+    },
+    "title": "Fahrtbehinderung\nSchadhafter Zug"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nSchadhafter Zug",
+    "name": "R22-102",
+    "owner": "WL",
+    "parentName": "R22-102",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "2"
+    ],
+    "relatedStops": [
+     22
+    ],
+    "time": {
+     "end": "2026-12-18T07:49:00.000+0100",
+     "start": "2026-12-18T06:49:46.000+0100"
+    },
+    "title": "Fahrtbehinderung\nSchadhafter Zug"
    },
    {
     "alertCause": "undefined alert cause",
@@ -206,6 +461,144 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
+    "description": "Schadhafter Zug\nBetrieb ab Schwedenplatz",
+    "name": "R323-102",
+    "owner": "WL",
+    "parentName": "R323-102",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "2"
+    ],
+    "relatedStops": [
+     323
+    ],
+    "time": {
+     "end": "2026-12-18T07:54:00.000+0100",
+     "start": "2026-12-18T06:54:47.000+0100"
+    },
+    "title": "Schadhafter Zug\nBetrieb ab Schwedenplatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Schadhafter Zug\nBetrieb ab Schwedenplatz",
+    "name": "R324-102",
+    "owner": "WL",
+    "parentName": "R324-102",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "2"
+    ],
+    "relatedStops": [
+     324
+    ],
+    "time": {
+     "end": "2026-12-18T07:54:00.000+0100",
+     "start": "2026-12-18T06:54:47.000+0100"
+    },
+    "title": "Schadhafter Zug\nBetrieb ab Schwedenplatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Schadhafter Zug\nBetrieb ab Schwedenplatz",
+    "name": "R325-102",
+    "owner": "WL",
+    "parentName": "R325-102",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "2"
+    ],
+    "relatedStops": [
+     325
+    ],
+    "time": {
+     "end": "2026-12-18T07:54:00.000+0100",
+     "start": "2026-12-18T06:54:47.000+0100"
+    },
+    "title": "Schadhafter Zug\nBetrieb ab Schwedenplatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Schadhafter Zug\nBetrieb ab Schwedenplatz",
+    "name": "R326-102",
+    "owner": "WL",
+    "parentName": "R326-102",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "2"
+    ],
+    "relatedStops": [
+     326
+    ],
+    "time": {
+     "end": "2026-12-18T07:54:00.000+0100",
+     "start": "2026-12-18T06:54:47.000+0100"
+    },
+    "title": "Schadhafter Zug\nBetrieb ab Schwedenplatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Schadhafter Zug\nBetrieb ab Schwedenplatz",
+    "name": "R327-102",
+    "owner": "WL",
+    "parentName": "R327-102",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "2"
+    ],
+    "relatedStops": [
+     327
+    ],
+    "time": {
+     "end": "2026-12-18T07:54:00.000+0100",
+     "start": "2026-12-18T06:49:47.000+0100"
+    },
+    "title": "Schadhafter Zug\nBetrieb ab Schwedenplatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Schadhafter Zug\nBetrieb ab Schwedenplatz",
+    "name": "R328-102",
+    "owner": "WL",
+    "parentName": "R328-102",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "2"
+    ],
+    "relatedStops": [
+     328
+    ],
+    "time": {
+     "end": "2026-12-18T07:54:00.000+0100",
+     "start": "2026-12-18T06:49:47.000+0100"
+    },
+    "title": "Schadhafter Zug\nBetrieb ab Schwedenplatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
     "description": "Bauarbeiten\nBetrieb ab Vivariumstraße 2",
     "name": "R3886-480",
     "owner": "WL",
@@ -225,6 +618,29 @@
      "start": "2026-12-18T00:00:20.000+0100"
     },
     "title": "Bauarbeiten\nBetrieb ab Vivariumstraße 2"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nSchadhafter Zug",
+    "name": "R9-102",
+    "owner": "WL",
+    "parentName": "R9-102",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "2"
+    ],
+    "relatedStops": [
+     9
+    ],
+    "time": {
+     "end": "2026-12-18T07:49:00.000+0100",
+     "start": "2026-12-18T06:49:46.000+0100"
+    },
+    "title": "Fahrtbehinderung\nSchadhafter Zug"
    },
    {
     "alertCause": "undefined alert cause",

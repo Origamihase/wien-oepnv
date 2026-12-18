@@ -6,7 +6,7 @@
     "name": "aktuelles",
     "refPoiCategoryGroupId": 61,
     "title": "Aktuelles",
-    "trafficInfoNameList": "N20260209-0049, N20260209-3802, N20260209-4915, N20260211-5254, N20260210-5248, N20260223-5335, N20260224-5338, N20260513-5839, N20260610-5908, N20260610-5910, N20260610-5909, N20260623-5935, N20260625-5942, N20260702-5991, N20260817-6129, N20260820-6141, N20260821-6143, N20260831-6162, N20260831-6164, N20260831-6161, N20260918-6191, N20260923-6203, N20261006-6258, N20261007-6260, N20261023-0001, N20261104-0004, N20261105-0002, N20261111-0004, N20261111-0005, N20261012-6272, N20261119-0001, N20261120-0001, N20261123-0001, N20261124-0002, N20261130-0001, N20261204-0001, N20261202-0003, N20261202-0002, N20261211-0003, N20261211-0002, N20261211-0004, N20261209-0003, N20261202-0001, N20261201-0003, N20261113-0003"
+    "trafficInfoNameList": "N20260209-0049, N20260209-3802, N20260209-4915, N20260211-5254, N20260210-5248, N20260223-5335, N20260224-5338, N20260513-5839, N20260610-5908, N20260610-5910, N20260610-5909, N20260623-5935, N20260625-5942, N20260702-5991, N20260817-6129, N20260820-6141, N20260821-6143, N20260831-6162, N20260831-6164, N20260831-6161, N20260918-6191, N20260923-6203, N20261006-6258, N20261007-6260, N20261104-0004, N20261105-0002, N20261111-0004, N20261111-0005, N20261012-6272, N20261119-0001, N20261123-0001, N20261124-0002, N20261130-0001, N20261204-0001, N20261202-0003, N20261202-0002, N20261211-0003, N20261211-0002, N20261211-0004, N20261202-0001, N20261209-0003, N20261201-0003, N20261113-0003"
    },
    {
     "id": -1,
@@ -1240,52 +1240,6 @@
    {
     "alertCause": "unknown",
     "alertCauseId": 0,
-    "description": "<p><strong><u>Haltestellenverlegung der Linie 11 in Richtung Kaiserebersdorf, Zinnergasse</u></strong></p><p><strong><u>Haltestelle:</u></strong> Wienerfeldgasse</p><p><strong><u>Von:</u></strong> Neilreichgasse 139C - 141</p><p><strong><u>Nach:</u></strong> Neilreichgasse 139A- 139B</p><p><strong><u>Dauer:</u></strong> von 27. Oktober 2026 etwa 07:00 Uhr, bis 18. Dezember 2026 etwa 07:00 Uhr</p><p><strong><u>Grund:</u></strong> Gleisbauarbeiten</p>",
-    "id": "N20261023-0001",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p><strong><u>Haltestellenverlegung der Linie 11 in Richtung Kaiserebersdorf, Zinnergasse</u></strong></p><p><strong><u>Haltestelle:</u></strong> Wienerfeldgasse</p><p><strong><u>Von:</u></strong> Neilreichgasse 139C - 141</p><p><strong><u>Nach:</u></strong> Neilreichgasse 139A- 139B</p><p><strong><u>Dauer:</u></strong> von 27. Oktober 2026 etwa 07:00 Uhr, bis 18. Dezember 2026 etwa 07:00 Uhr</p><p><strong><u>Grund:</u></strong> Gleisbauarbeiten</p>",
-       "descriptionPlain": "Haltestellenverlegung der Linie 11 in Richtung Kaiserebersdorf, Zinnergasse Haltestelle: Wienerfeldgasse Von: Neilreichgasse 139C - 141 Nach: Neilreichgasse 139A- 139B Dauer: von 27. Oktober 2026 etwa 07:00 Uhr, bis 18. Dezember 2026 etwa 07:00 Uhr Grund: Gleisbauarbeiten",
-       "title": "11: Wienerfeldgasse"
-      }
-     }
-    ],
-    "location": {
-     "properties": {
-      "attributes": {},
-      "coordName": "WGS84",
-      "type": "news"
-     },
-     "type": "Feature"
-    },
-    "name": "N20261023-0001",
-    "reasonId": 223,
-    "reasonName": "Haltestellenverlegung",
-    "refPoiCategoryId": 13296,
-    "relatedLines": [
-     "11"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 111,
-      "lineName": "11",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "relatedStops": [
-     2258
-    ],
-    "time": {
-     "end": "2026-12-18T07:00:00.000+0100",
-     "start": "2026-10-23T08:25:00.000+0200",
-     "validFrom": "2026-10-23T08:25:00.000+0200"
-    },
-    "title": "11: Wienerfeldgasse"
-   },
-   {
-    "alertCause": "unknown",
-    "alertCauseId": 0,
     "description": "<p><strong><u>Haltestellenverlegung der Linie 64A in Richtung Liesing S sowie Rufbus N64 in Richtung Siebenhirten</u></strong></p><p><strong><u>Haltestelle:</u></strong> Zouvalgasse</p><p><strong><u>Von:</u></strong> Perfektastraße 6-8</p><p><strong><u>Nach:</u></strong> Perfektastraße 10-12</p><p><strong><u>Dauer:</u></strong> Von 09. November 2026, 07:00 Uhr bis 18. Dezember etwa 08:00 Uhr</p><p><strong><u>Grund:</u></strong> Rohrlegungsarbeiten</p>",
     "id": "N20261104-0004",
     "languages": [
@@ -1610,56 +1564,6 @@
      "validFrom": "2026-11-19T13:59:00.000+0100"
     },
     "title": "D, 1, 71: Rathausplatz, Burgtheater"
-   },
-   {
-    "alertCause": "unknown",
-    "alertCauseId": 0,
-    "description": "<p><strong><u>Haltestellenverlegung der Linie 11 in Richtung Otto-Probst-Platz</u></strong></p><p><strong><u>Haltestelle:</u></strong> Wienerfeldgasse</p><p><strong><u>Von:</u></strong> Neilreichgasse 139c - 141</p><p><strong><u>Nach:</u></strong> Neilreichgasse 139A - 139B</p><p><strong><u>Dauer:</u></strong> 24. November 2026, etwa 07:00 Uhr, bis 18. Dezember 2026, etwa 07:00 Uhr.</p><p><strong><u>Grund:</u></strong> Gleisbauarbeiten</p>",
-    "id": "N20261120-0001",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p><strong><u>Haltestellenverlegung der Linie 11 in Richtung Otto-Probst-Platz</u></strong></p><p><strong><u>Haltestelle:</u></strong> Wienerfeldgasse</p><p><strong><u>Von:</u></strong> Neilreichgasse 139c - 141</p><p><strong><u>Nach:</u></strong> Neilreichgasse 139A - 139B</p><p><strong><u>Dauer:</u></strong> 24. November 2026, etwa 07:00 Uhr, bis 18. Dezember 2026, etwa 07:00 Uhr.</p><p><strong><u>Grund:</u></strong> Gleisbauarbeiten</p>",
-       "descriptionPlain": "Haltestellenverlegung der Linie 11 in Richtung Otto-Probst-Platz Haltestelle: Wienerfeldgasse Von: Neilreichgasse 139c - 141 Nach: Neilreichgasse 139A - 139B Dauer: 24. November 2026, etwa 07:00 Uhr, bis 18. Dezember 2026, etwa 07:00 Uhr. Grund: Gleisbauarbeiten",
-       "title": "11: Haltestellenverlegung"
-      }
-     }
-    ],
-    "location": {
-     "properties": {
-      "attributes": {},
-      "coordName": "WGS84",
-      "type": "news"
-     },
-     "type": "Feature"
-    },
-    "name": "N20261120-0001",
-    "reasonId": 223,
-    "reasonName": "Haltestellenverlegung",
-    "refPoiCategoryId": 13296,
-    "relatedLines": [
-     "11"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 111,
-      "lineName": "11",
-      "relatedStops": [
-       2256
-      ],
-      "vehicleType": "ptTram"
-     }
-    ],
-    "relatedStops": [
-     2256,
-     2258
-    ],
-    "time": {
-     "end": "2026-12-18T07:00:00.000+0100",
-     "start": "2026-11-20T14:24:00.000+0100",
-     "validFrom": "2026-11-20T14:23:00.000+0100"
-    },
-    "title": "11: Haltestellenverlegung"
    },
    {
     "alertCause": "undefined alert cause",
