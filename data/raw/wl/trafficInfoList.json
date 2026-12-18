@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261218-0043, I20261218-0044-F01, I20261218-0044-F02"
+    "trafficInfoNameList": "I20261218-0045-F01, I20261218-0043"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R3886-480, R293-474, R47-0, R17-0, R276-144, R277-144, R1360-144, R555-144, R1349-143, R1348-143, R224-143, R219-144, R219-143, R220-143, R221-143, R222-143, R223-143, R1361-144, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R3886-480, R293-474, R276-144, R277-144, R555-144, R1348-143, R219-143, R220-143, R221-143, R222-143, R223-143, R224-143, R219-144, R1349-143, R1360-144, R1361-144, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -29,18 +29,17 @@
     "alertCauseId": 53,
     "attributes": {
      "relatedLineTypes": {
-      "11": "ptTram",
       "71": "ptTram"
      }
     },
-    "description": "Linie 11: Unregelmäßige Intervalle in beiden Richtungen. Linie 71: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
-    "descriptionHTML": "<p><strong>Linie 11:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br><br><strong>Linie 71:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Schadhaftes Fahrzeug.</p>",
+    "description": "Linie 71: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
+    "descriptionHTML": "<p><strong>Linie 71:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Schadhaftes Fahrzeug.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p><strong>Linie 11:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br><br><strong>Linie 71:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Schadhaftes Fahrzeug.</p>",
-       "descriptionPlain": "Linie 11: Unregelmäßige Intervalle in beiden Richtungen. Linie 71: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
-       "title": "11, 71: Verspätungen"
+       "descriptionHtml": "<p><strong>Linie 71:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Schadhaftes Fahrzeug.</p>",
+       "descriptionPlain": "Linie 71: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
+       "title": "71: Verspätungen"
       }
      }
     ],
@@ -52,15 +51,9 @@
     "reasonName": "Schadhaftes Fahrzeug",
     "refTrafficInfoCategoryId": 2,
     "relatedLines": [
-     "11",
      "71"
     ],
     "relatedLinesDetails": [
-     {
-      "lineId": 111,
-      "lineName": "11",
-      "vehicleType": "ptTram"
-     },
      {
       "lineId": 171,
       "lineName": "71",
@@ -70,107 +63,59 @@
     "status": "active",
     "time": {
      "created": "2026-12-18T20:52:00.000+0100",
-     "lastUpdate": "2026-12-18T20:52:00.000+0100",
+     "lastUpdate": "2026-12-18T22:08:00.000+0100",
      "resume": "2026-12-18T20:51:00.000+0100",
      "start": "2026-12-18T20:51:00.000+0100"
     },
-    "title": "11, 71: Verspätungen"
+    "title": "71: Verspätungen"
    },
    {
-    "alertCause": "emergency medical services",
-    "alertCauseId": 14,
+    "alertCause": "miscellaneous",
+    "alertCauseId": 137,
     "attributes": {
      "relatedLineTypes": {
-      "43": "ptTram"
+      "U2": "ptMetro"
      }
     },
-    "description": "Linie 43: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 43: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "description": "Linie U2: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie U2: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p>Linie 43: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 43: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "43: Rettungseinsatz"
+       "descriptionHtml": "<p>Linie U2: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie U2: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "U2: Betriebsstörung"
       }
      }
     ],
-    "name": "I20261218-0044-F01",
+    "name": "I20261218-0045-F01",
     "owner": "WL",
-    "parentName": "I20261218-0044",
+    "parentName": "I20261218-0045",
     "priority": "1",
-    "reasonId": 9,
-    "reasonName": "Rettungseinsatz",
+    "reasonId": 14,
+    "reasonName": "Betriebsstörung",
     "refTrafficInfoCategoryId": 2,
     "relatedLines": [
-     "43"
+     "U2"
     ],
     "relatedLinesDetails": [
      {
-      "lineId": 143,
-      "lineName": "43",
-      "vehicleType": "ptTram"
+      "lineId": 302,
+      "lineName": "U2",
+      "vehicleType": "ptMetro"
      }
     ],
     "relatedStops": [
-     219
+     4205
     ],
     "status": "active",
     "time": {
-     "created": "2026-12-18T21:38:00.000+0100",
-     "lastUpdate": "2026-12-18T21:38:00.000+0100",
-     "resume": "2026-12-18T21:38:00.000+0100",
-     "start": "2026-12-18T21:35:00.000+0100"
+     "created": "2026-12-18T22:05:00.000+0100",
+     "lastUpdate": "2026-12-18T22:05:00.000+0100",
+     "resume": "2026-12-18T22:05:00.000+0100",
+     "start": "2026-12-18T22:03:00.000+0100"
     },
-    "title": "43: Rettungseinsatz"
-   },
-   {
-    "alertCause": "emergency medical services",
-    "alertCauseId": 14,
-    "attributes": {
-     "relatedLineTypes": {
-      "44": "ptTram"
-     }
-    },
-    "description": "Linie 44: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 44: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 44: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 44: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "44: Rettungseinsatz"
-      }
-     }
-    ],
-    "name": "I20261218-0044-F02",
-    "owner": "WL",
-    "parentName": "I20261218-0044",
-    "priority": "1",
-    "reasonId": 9,
-    "reasonName": "Rettungseinsatz",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "44"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 144,
-      "lineName": "44",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "relatedStops": [
-     219
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-18T21:38:00.000+0100",
-     "lastUpdate": "2026-12-18T21:38:00.000+0100",
-     "resume": "2026-12-18T21:38:00.000+0100",
-     "start": "2026-12-18T21:35:00.000+0100"
-    },
-    "title": "44: Rettungseinsatz"
+    "title": "U2: Betriebsstörung"
    },
    {
     "alertCause": "undefined alert cause",
@@ -263,26 +208,6 @@
      "start": "2026-12-18T21:37:46.000+0100"
     },
     "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Kein Halt\nbis 22:30 Uhr\nNo Stop\nuntil 10:30 PM",
-    "name": "R17-0",
-    "owner": "WL",
-    "parentName": "R17-0",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedStops": [
-     17
-    ],
-    "time": {
-     "end": "2026-12-18T22:30:00.000+0100",
-     "start": "2026-12-18T15:00:04.000+0100"
-    },
-    "title": "Kein Halt\nbis 22:30 Uhr\nNo Stop\nuntil 10:30 PM"
    },
    {
     "alertCause": "undefined alert cause",
@@ -536,26 +461,6 @@
      "start": "2026-12-18T00:00:20.000+0100"
     },
     "title": "Bauarbeiten\nBetrieb ab Vivariumstraße 2"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Kein Halt\nbis 22:30 Uhr\nNo Stop\nuntil 10:30 PM",
-    "name": "R47-0",
-    "owner": "WL",
-    "parentName": "R47-0",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedStops": [
-     47
-    ],
-    "time": {
-     "end": "2026-12-18T22:30:00.000+0100",
-     "start": "2026-12-18T15:00:04.000+0100"
-    },
-    "title": "Kein Halt\nbis 22:30 Uhr\nNo Stop\nuntil 10:30 PM"
    },
    {
     "alertCause": "undefined alert cause",
