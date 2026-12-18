@@ -13,7 +13,7 @@
     "name": "aufzugsservice",
     "refPoiCategoryGroupId": -1,
     "title": "Aufzugsservice",
-    "trafficInfoNameList": "ftazW_166, ftazW_1031301, ftazW_734"
+    "trafficInfoNameList": "ftazW_166, ftazW_1031301, ftazW_734, ftazW_1031302, ftazW_736, ftazW_167"
    }
   ],
   "poiCategoryGroups": [
@@ -2554,6 +2554,43 @@
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
     "attributes": {
+     "ausBis": "21.12.2026 05:15",
+     "ausVon": "21.12.2026 01:15",
+     "location": "18 Bahnsteig Richtung Burggasse - Ausgang Innerer Wiedner Gürtel",
+     "rbls": [
+      832
+     ],
+     "reason": "",
+     "relatedLines": [
+      "18"
+     ],
+     "station": "Blechturmgasse",
+     "status": "geplante Wartung",
+     "towards": "18 Schlachthausgasse"
+    },
+    "description": "18 Bahnsteig Richtung Burggasse - Ausgang Innerer Wiedner Gürtel",
+    "elevatorId": "BL 02",
+    "name": "ftazW_1031302",
+    "parentName": "ftazW_1031302",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refPoiCategoryId": -1,
+    "relatedLines": [
+     "18"
+    ],
+    "relatedStops": [
+     832
+    ],
+    "time": {
+     "end": "2026-12-21T05:15:00.000+0100",
+     "start": "2026-12-21T01:15:00.000+0100"
+    },
+    "title": "Blechturmgasse"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "attributes": {
      "ausBis": "21.12.2026 00:45",
      "ausVon": "20.12.2026 20:45",
      "location": "U3 Mittelbahnsteig - Zwischengeschoss - Ausgang Markhofgasse",
@@ -2593,6 +2630,45 @@
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
     "attributes": {
+     "ausBis": "21.12.2026 05:15",
+     "ausVon": "21.12.2026 01:15",
+     "location": "U3 Mittelbahnsteig - Ausgang Schlachthausgasse - Ausgang Hainburger Weg",
+     "rbls": [
+      4916,
+      4901
+     ],
+     "reason": "",
+     "relatedLines": [
+      "U3"
+     ],
+     "station": "Schlachthausgasse",
+     "status": "geplante Wartung",
+     "towards": "U3 beide Richtungen"
+    },
+    "description": "U3 Mittelbahnsteig - Ausgang Schlachthausgasse - Ausgang Hainburger Weg",
+    "elevatorId": "SG 02",
+    "name": "ftazW_167",
+    "parentName": "ftazW_167",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refPoiCategoryId": -1,
+    "relatedLines": [
+     "U3"
+    ],
+    "relatedStops": [
+     4916,
+     4901
+    ],
+    "time": {
+     "end": "2026-12-21T05:15:00.000+0100",
+     "start": "2026-12-21T01:15:00.000+0100"
+    },
+    "title": "Schlachthausgasse"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "attributes": {
      "ausBis": "21.12.2026 00:45",
      "ausVon": "20.12.2026 20:45",
      "location": "U3 Bahnsteig Richtung Simmering - Ausgang Gasometer/Modecenterstraße",
@@ -2623,6 +2699,43 @@
     "time": {
      "end": "2026-12-21T00:45:00.000+0100",
      "start": "2026-12-20T20:45:00.000+0100"
+    },
+    "title": "Gasometer"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "attributes": {
+     "ausBis": "21.12.2026 05:15",
+     "ausVon": "21.12.2026 01:15",
+     "location": "U3 Bahnsteig Richtung Ottakring - Ausgang Gasometer/Modecenterstraße",
+     "rbls": [
+      4941
+     ],
+     "reason": "",
+     "relatedLines": [
+      "U3"
+     ],
+     "station": "Gasometer",
+     "status": "geplante Wartung",
+     "towards": "U3 Ottakring"
+    },
+    "description": "U3 Bahnsteig Richtung Ottakring - Ausgang Gasometer/Modecenterstraße",
+    "elevatorId": "AW 02",
+    "name": "ftazW_736",
+    "parentName": "ftazW_736",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refPoiCategoryId": -1,
+    "relatedLines": [
+     "U3"
+    ],
+    "relatedStops": [
+     4941
+    ],
+    "time": {
+     "end": "2026-12-21T05:15:00.000+0100",
+     "start": "2026-12-21T01:15:00.000+0100"
     },
     "title": "Gasometer"
    }
