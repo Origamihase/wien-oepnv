@@ -8,21 +8,8 @@
     <atom:link rel="self" type="application/rss+xml" href="https://origamihase.github.io/wien-oepnv/feed.en.xml" />
     <language>en</language>
     <copyright>Unofficial project, not affiliated with Wiener Linien, ÖBB, the City of Vienna or VOR/VAO; the linked original notices are authoritative. Code: MIT licence. Notice texts remain with their sources and are shortened, edited and machine-translated for this feed: Wiener Linien and City of Vienna – data.wien.gv.at (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/), ÖBB (© ÖBB, not openly licensed). GeoRSS coordinates: Datenquelle: ÖBB-Infrastruktur AG (https://infrastruktur.oebb.at/de/; GeoNetz, CC BY 3.0 AT, https://creativecommons.org/licenses/by/3.0/at/deed.de), Wiener Linien (OGD stops) and City of Vienna – data.wien.gv.at (CC BY 4.0). S-Bahn trunk-line data: based on the VAO “Start” access of Verkehrsauskunft Österreich VAO GmbH. Details: https://github.com/Origamihase/wien-oepnv/blob/main/NOTICE.md</copyright>
-    <lastBuildDate>Fri, 18 Dec 2026 01:00:40 +0100</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 01:30:34 +0100</lastBuildDate>
     <ttl>15</ttl>
-    <item>
-      <title><![CDATA[44: Third-party traffic accident]]></title>
-      <link>https://www.wienerlinien.at/betriebsinfo</link>
-      <guid isPermaLink="false">f53a283f3ee969f2582a7c1c05102b661c4ea8366276196d0cf3bbc0187a3be3</guid>
-      <pubDate>Thu, 17 Dec 2026 23:33:00 +0100</pubDate>
-      <source url="https://www.wienerlinien.at/betriebsinfo">Wiener Linien</source>
-      <enclosure url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" length="281823" type="image/jpeg" />
-      <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
-      <ext:first_seen>Thu, 17 Dec 2026 23:33:00 +0100</ext:first_seen>
-      <ext:starts_at>Thu, 17 Dec 2026 23:33:00 +0100</ext:starts_at>
-      <description>After a service obstruction, there are irregular intervals. [Since 17.12.]</description>
-      <content:encoded><![CDATA[After a service obstruction, there are irregular intervals.<br/>[Since 17.12.]]]></content:encoded>
-    </item>
     <item>
       <title><![CDATA[S80: Wien Hütteldorf ↔ Wien Meidling]]></title>
       <link>https://fahrplan.oebb.at/bin/help.exe/dn?L=vs_scotty&amp;tpl=showmap_external&amp;</link>
@@ -150,6 +137,21 @@
       <ext:ends_at>Fri, 18 Dec 2026 08:00:00 +0100</ext:ends_at>
       <description>Perfektastraße 21-23 → Perfektastraße 15-17. Stop relocation of line 64A towards Atzgersdorf, Ziedlergasse, and call bus N64 towards Alterlaa. … [Today]</description>
       <content:encoded><![CDATA[Perfektastraße 21-23 → Perfektastraße 15-17. Stop relocation of line 64A towards Atzgersdorf, Ziedlergasse, and call bus N64 towards Alterlaa. …<br/>[Today]]]></content:encoded>
+    </item>
+    <item>
+      <title><![CDATA[11: Wienerfeldgasse]]></title>
+      <link>https://www.wienerlinien.at/betriebsinfo</link>
+      <guid isPermaLink="false">6fcb2dbdc801695dc786479b97e858eebba95bec899f518ed2c7d0bd66d9f3fa</guid>
+      <pubDate>Fri, 23 Oct 2026 08:25:00 +0200</pubDate>
+      <source url="https://www.wienerlinien.at/betriebsinfo">Wiener Linien</source>
+      <enclosure url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" length="281823" type="image/jpeg" />
+      <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
+      <ext:first_seen>Fri, 23 Oct 2026 08:25:00 +0200</ext:first_seen>
+      <ext:starts_at>Tue, 27 Oct 2026 00:00:00 +0100</ext:starts_at>
+      <ext:ends_at>Fri, 18 Dec 2026 07:00:00 +0100</ext:ends_at>
+      <georss:point>48.158259 16.360289</georss:point>
+      <description>Neilreichgasse 139C - 141 → Neilreichgasse 139A- 139B. Stop relocation of line 11 towards Kaiserebersdorf, Zinnergasse. Reason: track construction works. [Today]</description>
+      <content:encoded><![CDATA[Neilreichgasse 139C - 141 → Neilreichgasse 139A- 139B. Stop relocation of line 11 towards Kaiserebersdorf, Zinnergasse. Reason: track construction works.<br/>[Today]]]></content:encoded>
     </item>
   </channel>
 </rss>
