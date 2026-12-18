@@ -55,12 +55,12 @@
     },
     "total": 2061
   },
-  "generated_at": "2026-12-18T04:30:57+01:00",
+  "generated_at": "2026-12-18T05:00:59+01:00",
   "schema_version": 1,
   "stammstrecke": {
     "avg_delay_minutes": 0.84,
     "by_direction": {
-      "Meidling": 8862,
+      "Meidling": 8863,
       "Praterstern": 3830
     },
     "by_hour_avg": {
@@ -68,7 +68,7 @@
       "01": 2.03,
       "02": 1.32,
       "03": 0.92,
-      "04": 0.63,
+      "04": 0.64,
       "05": 1.06,
       "06": 0.76,
       "07": 0.75,
@@ -92,7 +92,7 @@
     "by_weekday_avg": {
       "Di": 0.87,
       "Do": 0.85,
-      "Fr": 0.91,
+      "Fr": 0.92,
       "Mi": 1.11,
       "Mo": 0.95,
       "Sa": 0.63,
@@ -102,33 +102,33 @@
       "corridor_silence_hours": 8.0,
       "directions": {
         "Meidling": {
-          "last_seen": "2026-12-18T04:20:00+01:00",
+          "last_seen": "2026-12-18T04:55:00+01:00",
           "peer_rows_since": 0,
           "rows_in_window": 1198
         },
         "Praterstern": {
           "last_seen": "2026-08-14T13:57:00+02:00",
-          "peer_rows_since": 5012,
+          "peer_rows_since": 5013,
           "rows_in_window": 0
         }
       },
       "peer_rows_required": 6,
       "poll": {
-        "last_success": "2026-12-18T04:30:52+01:00",
+        "last_success": "2026-12-18T05:00:56+01:00",
         "stale_hours": 3.0
       },
       "silence_hours": 1.0,
       "window_days": 30
     },
     "live": {
-      "avg_delay_minutes": 0.0,
-      "observations": 1,
+      "avg_delay_minutes": 2.75,
+      "observations": 2,
       "window_minutes": 60
     },
     "max_delay_minutes": 203.0,
     "threshold_exceedances": 164,
     "threshold_minutes": 9.0,
-    "total_observations": 12692
+    "total_observations": 12693
   },
   "stoerungen": {
     "by_hour": {
