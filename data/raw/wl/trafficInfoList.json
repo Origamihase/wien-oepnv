@@ -6,7 +6,7 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261218-0018-F01, I20261218-0019-F01, I20261218-0019-F02"
+    "trafficInfoNameList": "I20261218-0018-F01, I20261218-0019-F02, I20261218-0019-F01"
    },
    {
     "id": 3,
@@ -66,8 +66,8 @@
     "status": "active",
     "time": {
      "created": "2026-12-18T11:33:00.000+0100",
-     "lastUpdate": "2026-12-18T11:33:00.000+0100",
-     "resume": "2026-12-18T11:33:00.000+0100",
+     "end": "2026-12-18T12:35:00.000+0100",
+     "lastUpdate": "2026-12-18T12:29:00.000+0100",
      "start": "2026-12-18T11:22:00.000+0100"
     },
     "title": "U2: Betriebsstörung"
@@ -109,11 +109,12 @@
       "vehicleType": "ptBusCity"
      }
     ],
-    "status": "active",
+    "status": "resolved",
     "time": {
      "created": "2026-12-18T11:32:00.000+0100",
-     "lastUpdate": "2026-12-18T11:32:00.000+0100",
-     "resume": "2026-12-18T11:32:00.000+0100",
+     "end": "2026-12-18T12:29:00.000+0100",
+     "lastUpdate": "2026-12-18T12:29:00.000+0100",
+     "resume": "2026-12-18T12:29:00.000+0100",
      "start": "2026-12-18T11:23:00.000+0100"
     },
     "title": "29A: Fremder Verkehrsunfall"
@@ -155,11 +156,12 @@
       "vehicleType": "ptBusCity"
      }
     ],
-    "status": "active",
+    "status": "resolved",
     "time": {
      "created": "2026-12-18T11:32:00.000+0100",
-     "lastUpdate": "2026-12-18T11:32:00.000+0100",
-     "resume": "2026-12-18T11:32:00.000+0100",
+     "end": "2026-12-18T12:29:00.000+0100",
+     "lastUpdate": "2026-12-18T12:29:00.000+0100",
+     "resume": "2026-12-18T12:29:00.000+0100",
      "start": "2026-12-18T11:23:00.000+0100"
     },
     "title": "29B: Fremder Verkehrsunfall"
