@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261218-0009-F01, I20261218-0009-F02, I20261218-0011, I20261218-0012-F01, I20261218-0010-F01, I20261218-0013, I20261218-0006-F01"
+    "trafficInfoNameList": "I20261218-0009-F01, I20261218-0009-F02, I20261218-0011, I20261218-0012-F01, I20261218-0014, I20261218-0015"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R3886-480, R293-474, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R3886-480, R293-474, R172-101, R165-101, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -24,53 +24,6 @@
    }
   ],
   "trafficInfos": [
-   {
-    "alertCause": "defective vehicle",
-    "alertCauseId": 53,
-    "attributes": {
-     "relatedLineTypes": {
-      "2": "ptTram"
-     }
-    },
-    "description": "Linie 2: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 2: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 2: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 2: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "2: Schadhaftes Fahrzeug"
-      }
-     }
-    ],
-    "location": "Taborstraße  71",
-    "name": "I20261218-0006-F01",
-    "owner": "WL",
-    "parentName": "I20261218-0006",
-    "priority": "1",
-    "reasonId": 20,
-    "reasonName": "Schadhaftes Fahrzeug",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "2"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 102,
-      "lineName": "2",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "status": "resolved",
-    "time": {
-     "created": "2026-12-18T07:09:00.000+0100",
-     "end": "2026-12-18T09:00:00.000+0100",
-     "lastUpdate": "2026-12-18T09:00:00.000+0100",
-     "resume": "2026-12-18T09:00:00.000+0100",
-     "start": "2026-12-18T06:48:00.000+0100"
-    },
-    "title": "2: Schadhaftes Fahrzeug"
-   },
    {
     "alertCause": "miscellaneous",
     "alertCauseId": 137,
@@ -168,54 +121,6 @@
     "title": "U6: Betriebsstörung"
    },
    {
-    "alertCause": "roadway damage",
-    "alertCauseId": 67,
-    "attributes": {
-     "relatedLineTypes": {
-      "1": "ptTram"
-     }
-    },
-    "description": "Linie 1: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 1: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 1: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 1: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "1: Weichenschaden"
-      }
-     }
-    ],
-    "name": "I20261218-0010-F01",
-    "owner": "WL",
-    "parentName": "I20261218-0010",
-    "priority": "1",
-    "reasonId": 39,
-    "reasonName": "Weichenschaden",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "1"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 101,
-      "lineName": "1",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "relatedStops": [
-     1878
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-18T08:18:00.000+0100",
-     "lastUpdate": "2026-12-18T08:18:00.000+0100",
-     "resume": "2026-12-18T08:18:00.000+0100",
-     "start": "2026-12-18T07:57:00.000+0100"
-    },
-    "title": "1: Weichenschaden"
-   },
-   {
     "alertCause": "heavy traffic",
     "alertCauseId": 60,
     "attributes": {
@@ -309,49 +214,140 @@
     "title": "U1: Betriebsstörung"
    },
    {
-    "alertCause": "police activity",
-    "alertCauseId": 3,
+    "alertCause": "animal on the line",
+    "alertCauseId": 72,
     "attributes": {
      "relatedLineTypes": {
-      "15A": "ptBusCity"
+      "1": "ptTram"
      }
     },
-    "description": "Linie 15A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Polizeieinsatz.",
-    "descriptionHTML": "<p>Linie 15A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Polizeieinsatz.</p>",
+    "description": "Linie 1: Betrieb nur zwischen Stefan-Fadinger-Platz und Radetzkyplatz. Weiterfahrt zum Praterstern S U. Ersatz: Linie 80A. Voraussichtliche Dauer: 09:30 Uhr. Grund: Tiere im Gleis im Bereich Wittelsbachstraße 167.",
+    "descriptionHTML": "<p><strong>Linie 1: </strong><br>Betrieb nur zwischen Stefan-Fadinger-Platz und Radetzkyplatz.<br>Weiterfahrt zum Praterstern S U.</p><p>Ersatz: Linie 80A.</p><p>Voraussichtliche Dauer: 09:30 Uhr.</p><p>Grund: Tiere im Gleis im Bereich Wittelsbachstraße 167.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p>Linie 15A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Polizeieinsatz.</p>",
-       "descriptionPlain": "Linie 15A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Polizeieinsatz.",
-       "title": "15A: Polizeieinsatz"
+       "descriptionHtml": "<p><strong>Linie 1: </strong><br>Betrieb nur zwischen Stefan-Fadinger-Platz und Radetzkyplatz.<br>Weiterfahrt zum Praterstern S U.</p><p>Ersatz: Linie 80A.</p><p>Voraussichtliche Dauer: 09:30 Uhr.</p><p>Grund: Tiere im Gleis im Bereich Wittelsbachstraße 167.</p>",
+       "descriptionPlain": "Linie 1: Betrieb nur zwischen Stefan-Fadinger-Platz und Radetzkyplatz. Weiterfahrt zum Praterstern S U. Ersatz: Linie 80A. Voraussichtliche Dauer: 09:30 Uhr. Grund: Tiere im Gleis im Bereich Wittelsbachstraße 167.",
+       "title": "1: Tiere im Gleis"
       }
      }
     ],
-    "name": "I20261218-0013",
+    "location": "Wittelsbachstraße 167",
+    "name": "I20261218-0014",
     "owner": "WL",
-    "parentName": "I20261218-0013",
+    "parentName": "I20261218-0014",
     "priority": "1",
-    "reasonId": 47,
-    "reasonName": "Polizeieinsatz",
+    "reasonId": 41,
+    "reasonName": "Tiere im Gleis",
     "refTrafficInfoCategoryId": 2,
     "relatedLines": [
-     "15A"
+     "1"
     ],
     "relatedLinesDetails": [
      {
-      "lineId": 415,
-      "lineName": "15A",
+      "lineId": 101,
+      "lineName": "1",
+      "vehicleType": "ptTram"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-18T09:05:00.000+0100",
+     "lastUpdate": "2026-12-18T09:05:00.000+0100",
+     "start": "2026-12-18T09:02:00.000+0100"
+    },
+    "title": "1: Tiere im Gleis"
+   },
+   {
+    "alertCause": "emergency medical services",
+    "alertCauseId": 14,
+    "attributes": {
+     "relatedLineTypes": {
+      "29A": "ptBusCity"
+     }
+    },
+    "description": "Linie 29A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Rettungseinsatz.",
+    "descriptionHTML": "<p>Linie 29A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Rettungseinsatz.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 29A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Rettungseinsatz.</p>",
+       "descriptionPlain": "Linie 29A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Rettungseinsatz.",
+       "title": "29A: Rettungseinsatz"
+      }
+     }
+    ],
+    "name": "I20261218-0015",
+    "owner": "WL",
+    "parentName": "I20261218-0015",
+    "priority": "1",
+    "reasonId": 9,
+    "reasonName": "Rettungseinsatz",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "29A"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 429,
+      "lineName": "29A",
       "vehicleType": "ptBusCity"
      }
     ],
     "status": "active",
     "time": {
-     "created": "2026-12-18T08:20:00.000+0100",
-     "lastUpdate": "2026-12-18T08:20:00.000+0100",
-     "resume": "2026-12-18T08:20:00.000+0100",
-     "start": "2026-12-18T08:20:00.000+0100"
+     "created": "2026-12-18T09:19:00.000+0100",
+     "lastUpdate": "2026-12-18T09:19:00.000+0100",
+     "resume": "2026-12-18T09:18:00.000+0100",
+     "start": "2026-12-18T09:18:00.000+0100"
     },
-    "title": "15A: Polizeieinsatz"
+    "title": "29A: Rettungseinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Tier im Gleisbereich ",
+    "name": "R165-101",
+    "owner": "WL",
+    "parentName": "R165-101",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "1"
+    ],
+    "relatedStops": [
+     165
+    ],
+    "time": {
+     "end": "2026-12-18T10:05:00.000+0100",
+     "start": "2026-12-18T09:06:01.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Tier im Gleisbereich "
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Tier im Gleisbereich ",
+    "name": "R172-101",
+    "owner": "WL",
+    "parentName": "R172-101",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "1"
+    ],
+    "relatedStops": [
+     172
+    ],
+    "time": {
+     "end": "2026-12-18T10:03:00.000+0100",
+     "start": "2026-12-18T09:04:00.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Tier im Gleisbereich "
    },
    {
     "alertCause": "undefined alert cause",
