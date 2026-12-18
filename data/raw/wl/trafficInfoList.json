@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261218-0003, I20261218-0005, I20261218-0007, I20261218-0008, I20261218-0006-F01"
+    "trafficInfoNameList": "I20261218-0003, I20261218-0006-F01, I20261218-0009-F01, I20261218-0009-F02, I20261218-0009, I20261218-0011, I20261218-0010"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R3886-480, R293-474, R22-102, R12-102, R11-102, R9-102, R10-102, R1019-102, R1020-102, R327-102, R328-102, R326-102, R323-102, R325-102, R324-102, R322-102, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R3886-480, R293-474, R322-102, R426-101, R1752-101, R831-101, R1751-101, R1880-101, R1882-101, R1883-101, R1884-101, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -74,51 +74,6 @@
     "alertCauseId": 53,
     "attributes": {
      "relatedLineTypes": {
-      "26": "ptTram"
-     }
-    },
-    "description": "Linie 26: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
-    "descriptionHTML": "<p>Linie 26:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Schadhaftes Fahrzeug.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 26:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Schadhaftes Fahrzeug.</p>",
-       "descriptionPlain": "Linie 26: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
-       "title": "26: Verspätungen"
-      }
-     }
-    ],
-    "name": "I20261218-0005",
-    "owner": "WL",
-    "parentName": "I20261218-0005",
-    "priority": "1",
-    "reasonId": 20,
-    "reasonName": "Schadhaftes Fahrzeug",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "26"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 126,
-      "lineName": "26",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-18T06:47:00.000+0100",
-     "lastUpdate": "2026-12-18T06:47:00.000+0100",
-     "resume": "2026-12-18T06:47:00.000+0100",
-     "start": "2026-12-18T06:47:00.000+0100"
-    },
-    "title": "26: Verspätungen"
-   },
-   {
-    "alertCause": "defective vehicle",
-    "alertCauseId": 53,
-    "attributes": {
-     "relatedLineTypes": {
       "2": "ptTram"
      }
     },
@@ -161,52 +116,60 @@
     "title": "2: Schadhaftes Fahrzeug"
    },
    {
-    "alertCause": "defective vehicle",
-    "alertCauseId": 53,
+    "alertCause": "miscellaneous",
+    "alertCauseId": 137,
     "attributes": {
      "relatedLineTypes": {
-      "U3": "ptMetro"
+      "U4": "ptMetro",
+      "U6": "ptMetro"
      }
     },
-    "description": "Linie U3: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
-    "descriptionHTML": "<p><strong>Linie U3:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Schadhaftes Fahrzeug.</p>",
+    "description": "Linie U4: Fahrtbehinderung in beiden Richtungen. Linie U6: Fahrtbehinderung in beiden Richtungen. Voraussichtliche Dauer: 08:10 Uhr. Grund: Betriebsstörung im Haltestellenbereich Längenfeldgasse.",
+    "descriptionHTML": "<p><strong>Linie U4:</strong><br>Fahrtbehinderung in beiden Richtungen.<br><br><strong>Linie U6:</strong><br>Fahrtbehinderung in beiden Richtungen.<br></p><p>Voraussichtliche Dauer: 08:10 Uhr.</p><p>Grund: Betriebsstörung im Haltestellenbereich Längenfeldgasse.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p><strong>Linie U3:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Schadhaftes Fahrzeug.</p>",
-       "descriptionPlain": "Linie U3: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
-       "title": "U3: Verspätungen"
+       "descriptionHtml": "<p><strong>Linie U4:</strong><br>Fahrtbehinderung in beiden Richtungen.<br><br><strong>Linie U6:</strong><br>Fahrtbehinderung in beiden Richtungen.<br></p><p>Voraussichtliche Dauer: 08:10 Uhr.</p><p>Grund: Betriebsstörung im Haltestellenbereich Längenfeldgasse.</p>",
+       "descriptionPlain": "Linie U4: Fahrtbehinderung in beiden Richtungen. Linie U6: Fahrtbehinderung in beiden Richtungen. Voraussichtliche Dauer: 08:10 Uhr. Grund: Betriebsstörung im Haltestellenbereich Längenfeldgasse.",
+       "title": "U4, U6: Betriebsstörung"
       }
      }
     ],
-    "name": "I20261218-0007",
+    "name": "I20261218-0009",
     "owner": "WL",
-    "parentName": "I20261218-0007",
+    "parentName": "I20261218-0009",
     "priority": "1",
-    "reasonId": 20,
-    "reasonName": "Schadhaftes Fahrzeug",
+    "reasonId": 14,
+    "reasonName": "Betriebsstörung",
     "refTrafficInfoCategoryId": 2,
     "relatedLines": [
-     "U3"
+     "U4",
+     "U6"
     ],
     "relatedLinesDetails": [
      {
-      "lineId": 303,
-      "lineName": "U3",
+      "lineId": 304,
+      "lineName": "U4",
+      "vehicleType": "ptMetro"
+     },
+     {
+      "lineId": 306,
+      "lineName": "U6",
       "vehicleType": "ptMetro"
      }
     ],
     "relatedStops": [
-     4911
+     4437
     ],
-    "status": "active",
+    "status": "resolved",
     "time": {
-     "created": "2026-12-18T06:59:00.000+0100",
-     "lastUpdate": "2026-12-18T06:59:00.000+0100",
-     "resume": "2026-12-18T06:58:00.000+0100",
-     "start": "2026-12-18T06:58:00.000+0100"
+     "created": "2026-12-18T07:51:00.000+0100",
+     "end": "2026-12-18T07:57:00.000+0100",
+     "lastUpdate": "2026-12-18T07:57:00.000+0100",
+     "resume": "2026-12-18T07:57:00.000+0100",
+     "start": "2026-12-18T07:50:00.000+0100"
     },
-    "title": "U3: Verspätungen"
+    "title": "U4, U6: Betriebsstörung"
    },
    {
     "alertCause": "miscellaneous",
@@ -216,20 +179,20 @@
       "U4": "ptMetro"
      }
     },
-    "description": "Linie U4: Unregelmäßige Intervalle in beiden Richtungen. Grund: Betriebsstörung.",
-    "descriptionHTML": "<p><strong>Linie U4:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Betriebsstörung.</p>",
+    "description": "Linie U4: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie U4: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p><strong>Linie U4:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Betriebsstörung.</p>",
-       "descriptionPlain": "Linie U4: Unregelmäßige Intervalle in beiden Richtungen. Grund: Betriebsstörung.",
-       "title": "U4: Verspätungen"
+       "descriptionHtml": "<p>Linie U4: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie U4: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "U4: Betriebsstörung"
       }
      }
     ],
-    "name": "I20261218-0008",
+    "name": "I20261218-0009-F01",
     "owner": "WL",
-    "parentName": "I20261218-0008",
+    "parentName": "I20261218-0009",
     "priority": "1",
     "reasonId": 14,
     "reasonName": "Betriebsstörung",
@@ -244,152 +207,295 @@
       "vehicleType": "ptMetro"
      }
     ],
+    "relatedStops": [
+     4437
+    ],
     "status": "active",
     "time": {
-     "created": "2026-12-18T07:00:00.000+0100",
-     "lastUpdate": "2026-12-18T07:00:00.000+0100",
-     "resume": "2026-12-18T06:59:00.000+0100",
-     "start": "2026-12-18T06:59:00.000+0100"
+     "created": "2026-12-18T07:57:00.000+0100",
+     "lastUpdate": "2026-12-18T07:57:00.000+0100",
+     "resume": "2026-12-18T07:57:00.000+0100",
+     "start": "2026-12-18T07:50:00.000+0100"
     },
-    "title": "U4: Verspätungen"
+    "title": "U4: Betriebsstörung"
+   },
+   {
+    "alertCause": "miscellaneous",
+    "alertCauseId": 137,
+    "attributes": {
+     "relatedLineTypes": {
+      "U6": "ptMetro"
+     }
+    },
+    "description": "Linie U6: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie U6: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie U6: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie U6: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "U6: Betriebsstörung"
+      }
+     }
+    ],
+    "name": "I20261218-0009-F02",
+    "owner": "WL",
+    "parentName": "I20261218-0009",
+    "priority": "1",
+    "reasonId": 14,
+    "reasonName": "Betriebsstörung",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "U6"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 306,
+      "lineName": "U6",
+      "vehicleType": "ptMetro"
+     }
+    ],
+    "relatedStops": [
+     4437
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-18T07:57:00.000+0100",
+     "lastUpdate": "2026-12-18T07:57:00.000+0100",
+     "resume": "2026-12-18T07:57:00.000+0100",
+     "start": "2026-12-18T07:50:00.000+0100"
+    },
+    "title": "U6: Betriebsstörung"
+   },
+   {
+    "alertCause": "roadway damage",
+    "alertCauseId": 67,
+    "attributes": {
+     "relatedLineTypes": {
+      "1": "ptTram"
+     }
+    },
+    "description": "Linie 1: Betrieb nur zwischen Prater Hauptallee und Knöllgasse. Weiterfahrt zum Reumannplatz U. Ersatz: Linien U1, 15A 65A. Voraussichtliche Dauer: 08:45 Uhr. Grund: Weichenschaden im Haltestellenbereich Stefan-Fadinger-Platz.",
+    "descriptionHTML": "<p><strong>Linie 1: </strong><br>Betrieb nur zwischen Prater Hauptallee und Knöllgasse.<br>Weiterfahrt zum Reumannplatz U.</p><p>Ersatz: Linien U1, 15A 65A.</p><p>Voraussichtliche Dauer: 08:45 Uhr.</p><p>Grund: Weichenschaden im Haltestellenbereich Stefan-Fadinger-Platz.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p><strong>Linie 1: </strong><br>Betrieb nur zwischen Prater Hauptallee und Knöllgasse.<br>Weiterfahrt zum Reumannplatz U.</p><p>Ersatz: Linien U1, 15A 65A.</p><p>Voraussichtliche Dauer: 08:45 Uhr.</p><p>Grund: Weichenschaden im Haltestellenbereich Stefan-Fadinger-Platz.</p>",
+       "descriptionPlain": "Linie 1: Betrieb nur zwischen Prater Hauptallee und Knöllgasse. Weiterfahrt zum Reumannplatz U. Ersatz: Linien U1, 15A 65A. Voraussichtliche Dauer: 08:45 Uhr. Grund: Weichenschaden im Haltestellenbereich Stefan-Fadinger-Platz.",
+       "title": "1: Weichenschaden"
+      }
+     }
+    ],
+    "name": "I20261218-0010",
+    "owner": "WL",
+    "parentName": "I20261218-0010",
+    "priority": "1",
+    "reasonId": 39,
+    "reasonName": "Weichenschaden",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "1"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 101,
+      "lineName": "1",
+      "vehicleType": "ptTram"
+     }
+    ],
+    "relatedStops": [
+     1878
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-18T07:58:00.000+0100",
+     "lastUpdate": "2026-12-18T07:59:00.000+0100",
+     "start": "2026-12-18T07:57:00.000+0100"
+    },
+    "title": "1: Weichenschaden"
+   },
+   {
+    "alertCause": "heavy traffic",
+    "alertCauseId": 60,
+    "attributes": {
+     "relatedLineTypes": {
+      "63A": "ptBusCity"
+     }
+    },
+    "description": "Linie 63A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsüberlastung.",
+    "descriptionHTML": "<p>Linie 63A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Verkehrsüberlastung.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 63A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Verkehrsüberlastung.</p>",
+       "descriptionPlain": "Linie 63A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsüberlastung.",
+       "title": "63A: Verkehrsüberlastung"
+      }
+     }
+    ],
+    "name": "I20261218-0011",
+    "owner": "WL",
+    "parentName": "I20261218-0011",
+    "priority": "1",
+    "reasonId": 46,
+    "reasonName": "Verkehrsüberlastung",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "63A"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 463,
+      "lineName": "63A",
+      "vehicleType": "ptBusCity"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-18T07:58:00.000+0100",
+     "lastUpdate": "2026-12-18T07:58:00.000+0100",
+     "resume": "2026-12-18T07:58:00.000+0100",
+     "start": "2026-12-18T07:58:00.000+0100"
+    },
+    "title": "63A: Verkehrsüberlastung"
    },
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nSchadhafter Zug",
-    "name": "R10-102",
+    "description": "Fahrtbehinderung\nWeichenschaden",
+    "name": "R1751-101",
     "owner": "WL",
-    "parentName": "R10-102",
+    "parentName": "R1751-101",
     "priority": "1",
     "reasonId": 0,
     "reasonName": "undefined",
     "refTrafficInfoCategoryId": 3,
     "relatedLines": [
-     "2"
+     "1"
     ],
     "relatedStops": [
-     10
+     1751
     ],
     "time": {
-     "end": "2026-12-18T07:49:00.000+0100",
-     "start": "2026-12-18T06:49:46.000+0100"
+     "end": "2026-12-18T08:54:00.000+0100",
+     "start": "2026-12-18T07:56:23.000+0100"
     },
-    "title": "Fahrtbehinderung\nSchadhafter Zug"
+    "title": "Fahrtbehinderung\nWeichenschaden"
    },
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Schadhafter Zug\nBetrieb ab Schwedenplatz",
-    "name": "R1019-102",
+    "description": "Fahrtbehinderung\nWeichenschaden",
+    "name": "R1752-101",
     "owner": "WL",
-    "parentName": "R1019-102",
+    "parentName": "R1752-101",
     "priority": "1",
     "reasonId": 0,
     "reasonName": "undefined",
     "refTrafficInfoCategoryId": 3,
     "relatedLines": [
-     "2"
+     "1"
     ],
     "relatedStops": [
-     1019
+     1752
     ],
     "time": {
-     "end": "2026-12-18T07:54:00.000+0100",
-     "start": "2026-12-18T06:49:46.000+0100"
+     "end": "2026-12-18T08:54:00.000+0100",
+     "start": "2026-12-18T07:56:23.000+0100"
     },
-    "title": "Schadhafter Zug\nBetrieb ab Schwedenplatz"
+    "title": "Fahrtbehinderung\nWeichenschaden"
    },
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Schadhafter Zug\nBetrieb ab Schwedenplatz",
-    "name": "R1020-102",
+    "description": "Weichenschaden \nBetrieb ab Knöllgasse",
+    "name": "R1880-101",
     "owner": "WL",
-    "parentName": "R1020-102",
+    "parentName": "R1880-101",
     "priority": "1",
     "reasonId": 0,
     "reasonName": "undefined",
     "refTrafficInfoCategoryId": 3,
     "relatedLines": [
-     "2"
+     "1"
     ],
     "relatedStops": [
-     1020
+     1880
     ],
     "time": {
-     "end": "2026-12-18T07:54:00.000+0100",
-     "start": "2026-12-18T06:49:46.000+0100"
+     "end": "2026-12-18T08:59:00.000+0100",
+     "start": "2026-12-18T07:56:25.000+0100"
     },
-    "title": "Schadhafter Zug\nBetrieb ab Schwedenplatz"
+    "title": "Weichenschaden \nBetrieb ab Knöllgasse"
    },
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nSchadhafter Zug",
-    "name": "R11-102",
+    "description": "Weichenschaden \nBetrieb ab Knöllgasse",
+    "name": "R1882-101",
     "owner": "WL",
-    "parentName": "R11-102",
+    "parentName": "R1882-101",
     "priority": "1",
     "reasonId": 0,
     "reasonName": "undefined",
     "refTrafficInfoCategoryId": 3,
     "relatedLines": [
-     "2"
+     "1"
     ],
     "relatedStops": [
-     11
+     1882
     ],
     "time": {
-     "end": "2026-12-18T07:49:00.000+0100",
-     "start": "2026-12-18T06:49:46.000+0100"
+     "end": "2026-12-18T08:59:00.000+0100",
+     "start": "2026-12-18T07:56:25.000+0100"
     },
-    "title": "Fahrtbehinderung\nSchadhafter Zug"
+    "title": "Weichenschaden \nBetrieb ab Knöllgasse"
    },
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nSchadhafter Zug",
-    "name": "R12-102",
+    "description": "Weichenschaden \nBetrieb ab Knöllgasse",
+    "name": "R1883-101",
     "owner": "WL",
-    "parentName": "R12-102",
+    "parentName": "R1883-101",
     "priority": "1",
     "reasonId": 0,
     "reasonName": "undefined",
     "refTrafficInfoCategoryId": 3,
     "relatedLines": [
-     "2"
+     "1"
     ],
     "relatedStops": [
-     12
+     1883
     ],
     "time": {
-     "end": "2026-12-18T07:49:00.000+0100",
-     "start": "2026-12-18T06:49:46.000+0100"
+     "end": "2026-12-18T08:59:00.000+0100",
+     "start": "2026-12-18T07:56:25.000+0100"
     },
-    "title": "Fahrtbehinderung\nSchadhafter Zug"
+    "title": "Weichenschaden \nBetrieb ab Knöllgasse"
    },
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nSchadhafter Zug",
-    "name": "R22-102",
+    "description": "Weichenschade \nZüge halten bei Linie 6",
+    "name": "R1884-101",
     "owner": "WL",
-    "parentName": "R22-102",
+    "parentName": "R1884-101",
     "priority": "1",
     "reasonId": 0,
     "reasonName": "undefined",
     "refTrafficInfoCategoryId": 3,
     "relatedLines": [
-     "2"
+     "1"
     ],
     "relatedStops": [
-     22
+     1884
     ],
     "time": {
-     "end": "2026-12-18T07:49:00.000+0100",
-     "start": "2026-12-18T06:49:46.000+0100"
+     "end": "2026-12-18T09:00:00.000+0100",
+     "start": "2026-12-18T07:56:25.000+0100"
     },
-    "title": "Fahrtbehinderung\nSchadhafter Zug"
+    "title": "Weichenschade \nZüge halten bei Linie 6"
    },
    {
     "alertCause": "undefined alert cause",
@@ -440,144 +546,6 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Schadhafter Zug\nBetrieb ab Schwedenplatz",
-    "name": "R323-102",
-    "owner": "WL",
-    "parentName": "R323-102",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "2"
-    ],
-    "relatedStops": [
-     323
-    ],
-    "time": {
-     "end": "2026-12-18T07:54:00.000+0100",
-     "start": "2026-12-18T06:54:47.000+0100"
-    },
-    "title": "Schadhafter Zug\nBetrieb ab Schwedenplatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Schadhafter Zug\nBetrieb ab Schwedenplatz",
-    "name": "R324-102",
-    "owner": "WL",
-    "parentName": "R324-102",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "2"
-    ],
-    "relatedStops": [
-     324
-    ],
-    "time": {
-     "end": "2026-12-18T07:54:00.000+0100",
-     "start": "2026-12-18T06:54:47.000+0100"
-    },
-    "title": "Schadhafter Zug\nBetrieb ab Schwedenplatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Schadhafter Zug\nBetrieb ab Schwedenplatz",
-    "name": "R325-102",
-    "owner": "WL",
-    "parentName": "R325-102",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "2"
-    ],
-    "relatedStops": [
-     325
-    ],
-    "time": {
-     "end": "2026-12-18T07:54:00.000+0100",
-     "start": "2026-12-18T06:54:47.000+0100"
-    },
-    "title": "Schadhafter Zug\nBetrieb ab Schwedenplatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Schadhafter Zug\nBetrieb ab Schwedenplatz",
-    "name": "R326-102",
-    "owner": "WL",
-    "parentName": "R326-102",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "2"
-    ],
-    "relatedStops": [
-     326
-    ],
-    "time": {
-     "end": "2026-12-18T07:54:00.000+0100",
-     "start": "2026-12-18T06:54:47.000+0100"
-    },
-    "title": "Schadhafter Zug\nBetrieb ab Schwedenplatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Schadhafter Zug\nBetrieb ab Schwedenplatz",
-    "name": "R327-102",
-    "owner": "WL",
-    "parentName": "R327-102",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "2"
-    ],
-    "relatedStops": [
-     327
-    ],
-    "time": {
-     "end": "2026-12-18T07:54:00.000+0100",
-     "start": "2026-12-18T06:49:47.000+0100"
-    },
-    "title": "Schadhafter Zug\nBetrieb ab Schwedenplatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Schadhafter Zug\nBetrieb ab Schwedenplatz",
-    "name": "R328-102",
-    "owner": "WL",
-    "parentName": "R328-102",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "2"
-    ],
-    "relatedStops": [
-     328
-    ],
-    "time": {
-     "end": "2026-12-18T07:54:00.000+0100",
-     "start": "2026-12-18T06:49:47.000+0100"
-    },
-    "title": "Schadhafter Zug\nBetrieb ab Schwedenplatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
     "description": "Bauarbeiten\nBetrieb ab Vivariumstraße 2",
     "name": "R3886-480",
     "owner": "WL",
@@ -601,25 +569,48 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nSchadhafter Zug",
-    "name": "R9-102",
+    "description": "Fahrtbehinderung\nWeichenschaden",
+    "name": "R426-101",
     "owner": "WL",
-    "parentName": "R9-102",
+    "parentName": "R426-101",
     "priority": "1",
     "reasonId": 0,
     "reasonName": "undefined",
     "refTrafficInfoCategoryId": 3,
     "relatedLines": [
-     "2"
+     "1"
     ],
     "relatedStops": [
-     9
+     426
     ],
     "time": {
-     "end": "2026-12-18T07:49:00.000+0100",
-     "start": "2026-12-18T06:49:46.000+0100"
+     "end": "2026-12-18T08:54:00.000+0100",
+     "start": "2026-12-18T07:56:22.000+0100"
     },
-    "title": "Fahrtbehinderung\nSchadhafter Zug"
+    "title": "Fahrtbehinderung\nWeichenschaden"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nWeichenschaden",
+    "name": "R831-101",
+    "owner": "WL",
+    "parentName": "R831-101",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "1"
+    ],
+    "relatedStops": [
+     831
+    ],
+    "time": {
+     "end": "2026-12-18T08:54:00.000+0100",
+     "start": "2026-12-18T07:56:23.000+0100"
+    },
+    "title": "Fahrtbehinderung\nWeichenschaden"
    },
    {
     "alertCause": "undefined alert cause",
