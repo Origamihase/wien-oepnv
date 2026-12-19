@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261219-0027, I20261219-0026-F01, I20261219-0028"
+    "trafficInfoNameList": "I20261219-0029, I20261219-0026-F01, I20261219-0027, I20261219-0028-F01"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R3886-480, R293-474, R664-413, R665-413, R688-413, R773-413, R3528-413, R3527-413, R3529-413, R47-0, R17-0, R2988-410, R2961-410, R1206-410, R2986-410, R2987-410, R2960-410, R2989-410, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R3886-480, R293-474, R688-413, R664-413, R665-413, R773-413, R3529-413, R3528-413, R3527-413, R47-0, R17-0, R2960-410, R1206-410, R2989-410, R2988-410, R2987-410, R2986-410, R2961-410, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -61,11 +61,12 @@
       "vehicleType": "ptTram"
      }
     ],
-    "status": "active",
+    "status": "resolved",
     "time": {
      "created": "2026-12-19T15:03:00.000+0100",
-     "lastUpdate": "2026-12-19T15:03:00.000+0100",
-     "resume": "2026-12-19T15:03:00.000+0100",
+     "end": "2026-12-19T16:30:00.000+0100",
+     "lastUpdate": "2026-12-19T16:30:00.000+0100",
+     "resume": "2026-12-19T16:30:00.000+0100",
      "start": "2026-12-19T14:41:00.000+0100"
     },
     "title": "9: Falschparker"
@@ -123,18 +124,18 @@
       "10A": "ptBusCity"
      }
     },
-    "description": "Linie 10A: Fahrtbehinderung in Richtung Bahnhof Heiligenstadt S U. Voraussichtliche Dauer: 16:30 Uhr. Grund: Fremder Verkehrsunfall.",
-    "descriptionHTML": "<p>Linie 10A:<br>Fahrtbehinderung in Richtung Bahnhof Heiligenstadt S U.</p><p>Voraussichtliche Dauer: 16:30 Uhr.</p><p>Grund: Fremder Verkehrsunfall.</p>",
+    "description": "Linie 10A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 10A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p>Linie 10A:<br>Fahrtbehinderung in Richtung Bahnhof Heiligenstadt S U.</p><p>Voraussichtliche Dauer: 16:30 Uhr.</p><p>Grund: Fremder Verkehrsunfall.</p>",
-       "descriptionPlain": "Linie 10A: Fahrtbehinderung in Richtung Bahnhof Heiligenstadt S U. Voraussichtliche Dauer: 16:30 Uhr. Grund: Fremder Verkehrsunfall.",
+       "descriptionHtml": "<p>Linie 10A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 10A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
        "title": "10A: Fremder Verkehrsunfall"
       }
      }
     ],
-    "name": "I20261219-0028",
+    "name": "I20261219-0028-F01",
     "owner": "WL",
     "parentName": "I20261219-0028",
     "priority": "1",
@@ -153,11 +154,57 @@
     ],
     "status": "active",
     "time": {
-     "created": "2026-12-19T15:58:00.000+0100",
-     "lastUpdate": "2026-12-19T15:58:00.000+0100",
+     "created": "2026-12-19T16:03:00.000+0100",
+     "lastUpdate": "2026-12-19T16:03:00.000+0100",
+     "resume": "2026-12-19T16:03:00.000+0100",
      "start": "2026-12-19T15:57:00.000+0100"
     },
     "title": "10A: Fremder Verkehrsunfall"
+   },
+   {
+    "alertCause": "accident",
+    "alertCauseId": 77,
+    "attributes": {
+     "relatedLineTypes": {
+      "12A": "ptBusCity"
+     }
+    },
+    "description": "Linie 12A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsunfall.",
+    "descriptionHTML": "<p>Linie 12A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Verkehrsunfall.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 12A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Verkehrsunfall.</p>",
+       "descriptionPlain": "Linie 12A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsunfall.",
+       "title": "12A: Verkehrsunfall"
+      }
+     }
+    ],
+    "name": "I20261219-0029",
+    "owner": "WL",
+    "parentName": "I20261219-0029",
+    "priority": "1",
+    "reasonId": 12,
+    "reasonName": "Verkehrsunfall",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "12A"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 412,
+      "lineName": "12A",
+      "vehicleType": "ptBusCity"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-19T16:19:00.000+0100",
+     "lastUpdate": "2026-12-19T16:19:00.000+0100",
+     "resume": "2026-12-19T16:19:00.000+0100",
+     "start": "2026-12-19T16:19:00.000+0100"
+    },
+    "title": "12A: Verkehrsunfall"
    },
    {
     "alertCause": "undefined alert cause",
