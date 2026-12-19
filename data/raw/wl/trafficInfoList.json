@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261219-0048-F02, I20261219-0050"
+    "trafficInfoNameList": "I20261219-0048-F02, I20261219-0050, I20261219-0051-F01, I20261219-0052-F01, I20261219-0052"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R3886-480, R293-474, R209-137, R207-137, R211-137, R210-137, R208-137, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R3886-480, R293-474, R3604-118, R2420-118, R2422-118, R3606-118, R3605-118, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -118,119 +118,191 @@
     "title": "66A: Rettungseinsatz"
    },
    {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nVerkehrsunfall",
-    "name": "R207-137",
+    "alertCause": "police activity",
+    "alertCauseId": 3,
+    "attributes": {
+     "relatedLineTypes": {
+      "U3": "ptMetro"
+     }
+    },
+    "description": "Linie U3: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie U3: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie U3: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie U3: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "U3: Polizeieinsatz"
+      }
+     }
+    ],
+    "name": "I20261219-0051-F01",
     "owner": "WL",
-    "parentName": "R207-137",
+    "parentName": "I20261219-0051",
     "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
+    "reasonId": 47,
+    "reasonName": "Polizeieinsatz",
+    "refTrafficInfoCategoryId": 2,
     "relatedLines": [
-     "37"
+     "U3"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 303,
+      "lineName": "U3",
+      "vehicleType": "ptMetro"
+     }
     ],
     "relatedStops": [
-     207
+     4915
     ],
+    "status": "active",
     "time": {
-     "end": "2026-12-19T23:17:00.000+0100",
-     "start": "2026-12-19T22:17:57.000+0100"
+     "created": "2026-12-19T23:22:00.000+0100",
+     "lastUpdate": "2026-12-19T23:22:00.000+0100",
+     "resume": "2026-12-19T23:22:00.000+0100",
+     "start": "2026-12-19T23:13:00.000+0100"
     },
-    "title": "Fahrtbehinderung\nVerkehrsunfall"
+    "title": "U3: Polizeieinsatz"
+   },
+   {
+    "alertCause": "emergency medical services",
+    "alertCauseId": 14,
+    "attributes": {
+     "relatedLineTypes": {
+      "18": "ptTram"
+     }
+    },
+    "description": "Linie 18: Betrieb nur zwischen Burggasse, Stadthalle U und Ernst-Happel-Stadion. Voraussichtliche Dauer: 23:40 Uhr. Grund: Rettungseinsatz im Bereich Dr.-Natterer-Gasse.",
+    "descriptionHTML": "<p><strong>Linie 18:</strong><br>Betrieb nur zwischen Burggasse, Stadthalle U und Ernst-Happel-Stadion.</p><p>Voraussichtliche Dauer: 23:40 Uhr.</p><p>Grund: Rettungseinsatz im Bereich Dr.-Natterer-Gasse.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p><strong>Linie 18:</strong><br>Betrieb nur zwischen Burggasse, Stadthalle U und Ernst-Happel-Stadion.</p><p>Voraussichtliche Dauer: 23:40 Uhr.</p><p>Grund: Rettungseinsatz im Bereich Dr.-Natterer-Gasse.</p>",
+       "descriptionPlain": "Linie 18: Betrieb nur zwischen Burggasse, Stadthalle U und Ernst-Happel-Stadion. Voraussichtliche Dauer: 23:40 Uhr. Grund: Rettungseinsatz im Bereich Dr.-Natterer-Gasse.",
+       "title": "18: Rettungseinsatz"
+      }
+     }
+    ],
+    "location": "Dr.-Natterer-Gasse",
+    "name": "I20261219-0052",
+    "owner": "WL",
+    "parentName": "I20261219-0052",
+    "priority": "1",
+    "reasonId": 9,
+    "reasonName": "Rettungseinsatz",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "18"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 118,
+      "lineName": "18",
+      "vehicleType": "ptTram"
+     }
+    ],
+    "status": "resolved",
+    "time": {
+     "created": "2026-12-19T23:16:00.000+0100",
+     "end": "2026-12-19T23:28:00.000+0100",
+     "lastUpdate": "2026-12-19T23:28:00.000+0100",
+     "resume": "2026-12-19T23:28:00.000+0100",
+     "start": "2026-12-19T23:14:00.000+0100"
+    },
+    "title": "18: Rettungseinsatz"
+   },
+   {
+    "alertCause": "emergency medical services",
+    "alertCauseId": 14,
+    "attributes": {
+     "relatedLineTypes": {
+      "18": "ptTram"
+     }
+    },
+    "description": "Linie 18: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 18: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 18: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 18: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "18: Rettungseinsatz"
+      }
+     }
+    ],
+    "location": "Dr.-Natterer-Gasse",
+    "name": "I20261219-0052-F01",
+    "owner": "WL",
+    "parentName": "I20261219-0052",
+    "priority": "1",
+    "reasonId": 9,
+    "reasonName": "Rettungseinsatz",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "18"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 118,
+      "lineName": "18",
+      "vehicleType": "ptTram"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-19T23:28:00.000+0100",
+     "lastUpdate": "2026-12-19T23:28:00.000+0100",
+     "resume": "2026-12-19T23:28:00.000+0100",
+     "start": "2026-12-19T23:14:00.000+0100"
+    },
+    "title": "18: Rettungseinsatz"
    },
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nVerkehrsunfall",
-    "name": "R208-137",
+    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
+    "name": "R2420-118",
     "owner": "WL",
-    "parentName": "R208-137",
+    "parentName": "R2420-118",
     "priority": "1",
     "reasonId": 0,
     "reasonName": "undefined",
     "refTrafficInfoCategoryId": 3,
     "relatedLines": [
-     "37"
+     "18"
     ],
     "relatedStops": [
-     208
+     2420
     ],
     "time": {
-     "end": "2026-12-19T23:17:00.000+0100",
-     "start": "2026-12-19T22:17:57.000+0100"
+     "end": "2026-12-19T23:59:59.000+0100",
+     "start": "2026-12-19T23:17:05.000+0100"
     },
-    "title": "Fahrtbehinderung\nVerkehrsunfall"
+    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
    },
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nVerkehrsunfall",
-    "name": "R209-137",
+    "description": "Rettungseinsatz\nBetrieb ab Ernst-Happel-Stadion",
+    "name": "R2422-118",
     "owner": "WL",
-    "parentName": "R209-137",
+    "parentName": "R2422-118",
     "priority": "1",
     "reasonId": 0,
     "reasonName": "undefined",
     "refTrafficInfoCategoryId": 3,
     "relatedLines": [
-     "37"
+     "18"
     ],
     "relatedStops": [
-     209
+     2422
     ],
     "time": {
-     "end": "2026-12-19T23:17:00.000+0100",
-     "start": "2026-12-19T22:17:57.000+0100"
+     "end": "2026-12-19T23:59:59.000+0100",
+     "start": "2026-12-19T23:17:35.000+0100"
     },
-    "title": "Fahrtbehinderung\nVerkehrsunfall"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nVerkehrsunfall",
-    "name": "R210-137",
-    "owner": "WL",
-    "parentName": "R210-137",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "37"
-    ],
-    "relatedStops": [
-     210
-    ],
-    "time": {
-     "end": "2026-12-19T23:17:00.000+0100",
-     "start": "2026-12-19T22:17:57.000+0100"
-    },
-    "title": "Fahrtbehinderung\nVerkehrsunfall"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nVerkehrsunfall",
-    "name": "R211-137",
-    "owner": "WL",
-    "parentName": "R211-137",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "37"
-    ],
-    "relatedStops": [
-     211
-    ],
-    "time": {
-     "end": "2026-12-19T23:17:00.000+0100",
-     "start": "2026-12-19T22:17:57.000+0100"
-    },
-    "title": "Fahrtbehinderung\nVerkehrsunfall"
+    "title": "Rettungseinsatz\nBetrieb ab Ernst-Happel-Stadion"
    },
    {
     "alertCause": "undefined alert cause",
@@ -254,6 +326,75 @@
      "start": "2026-12-19T00:00:28.000+0100"
     },
     "title": "Bauarbeiten\nEinstieg Leberstraße vor S-Bahn-Gebäude"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
+    "name": "R3604-118",
+    "owner": "WL",
+    "parentName": "R3604-118",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "18"
+    ],
+    "relatedStops": [
+     3604
+    ],
+    "time": {
+     "end": "2026-12-19T23:59:59.000+0100",
+     "start": "2026-12-19T23:17:04.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Rettungseinsatz\nBetrieb ab Ernst-Happel-Stadion",
+    "name": "R3605-118",
+    "owner": "WL",
+    "parentName": "R3605-118",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "18"
+    ],
+    "relatedStops": [
+     3605
+    ],
+    "time": {
+     "end": "2026-12-19T23:59:59.000+0100",
+     "start": "2026-12-19T23:17:35.000+0100"
+    },
+    "title": "Rettungseinsatz\nBetrieb ab Ernst-Happel-Stadion"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Rettungseinsatz\nBetrieb ab Ernst-Happel-Stadion",
+    "name": "R3606-118",
+    "owner": "WL",
+    "parentName": "R3606-118",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "18"
+    ],
+    "relatedStops": [
+     3606
+    ],
+    "time": {
+     "end": "2026-12-19T23:59:59.000+0100",
+     "start": "2026-12-19T23:17:35.000+0100"
+    },
+    "title": "Rettungseinsatz\nBetrieb ab Ernst-Happel-Stadion"
    },
    {
     "alertCause": "undefined alert cause",
