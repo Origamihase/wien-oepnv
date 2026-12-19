@@ -450,14 +450,66 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
-    "title": "31: Falschparker Betrieb ab Gaußplatz",
-    "description": "Falschparker Betrieb ab Gaußplatz",
+    "title": "2: Fremder Verkehrsunfall",
+    "description": "Linie 2: Umleitung in Richtung Friedrich-Engels-Platz zwischen Dornbach und Mayssengasse über die Strecke der Linien 43 und 9. Haltestelle Mayssengasse: Es wird die Haltestelle der Linie 9 Richtung Westbahnhof eingehalten. Voraussichtliche Dauer: 13:00 Uhr. Grund: Fremder Verkehrsunfall im Bereich Wilhelminenstraße 81.",
     "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "7fc5dec6c1828e780870a54d956a3e47494ba66068f3920d342fbe84b2c28065",
-    "pubDate": "2026-12-19T11:02:50+01:00",
-    "starts_at": "2026-12-19T11:08:20+01:00",
-    "ends_at": "2026-12-19T12:06:00+01:00",
-    "_identity": "wl|störung|L=31|D=2026-12-19|TK=falschparker"
+    "guid": "0749610181f65ab0658c177429fbd2fa37ffe19a156e13edf490d50626a4aa1b",
+    "pubDate": "2026-12-19T12:29:00+01:00",
+    "starts_at": "2026-12-19T12:29:00+01:00",
+    "ends_at": null,
+    "_identity": "wl|störung|L=2|D=2026-12-19|TK=2 fremder verkehrsunfall",
+    "_wl_ids": [
+      "I20261219-0020"
+    ],
+    "_incident_start": "2026-12-19T12:29:00+01:00"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
+    "title": "42: Fahrtbehinderung Falschparker",
+    "description": "Linie 42: Fahrtbehinderung in Richtung Schottentor U. Voraussichtliche Dauer: 12:50 Uhr. Grund: Falschparker im Bereich Kreuzgasse 55.",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "7f4e7478bc96a696c709e2e41742f066fa8bf7bf22aa3d9f4035d606ad94551c",
+    "pubDate": "2026-12-19T12:21:00+01:00",
+    "starts_at": "2026-12-19T12:23:28+01:00",
+    "ends_at": null,
+    "_identity": "wl|störung|L=42|D=2026-12-19|TK=falschparker",
+    "_wl_ids": [
+      "I20261219-0018"
+    ],
+    "_incident_start": "2026-12-19T12:21:00+01:00"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
+    "title": "46: Fremder Verkehrsunfall",
+    "description": "Linie 46: Fahrtbehinderung in Richtung Joachimsthalerplatz. Voraussichtliche Dauer: 12:50 Uhr. Grund: Fremder Verkehrsunfall im Bereich Lerchenfelder Straße.",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "eed4ea629d44bb9f67a32b24760e7fc7e9fbb8fab9efd3a43457846fae26b28d",
+    "pubDate": "2026-12-19T12:20:00+01:00",
+    "starts_at": "2026-12-19T12:20:00+01:00",
+    "ends_at": null,
+    "_identity": "wl|störung|L=46|D=2026-12-19|TK=46 fremder verkehrsunfall",
+    "_wl_ids": [
+      "I20261219-0017"
+    ],
+    "_incident_start": "2026-12-19T12:20:00+01:00"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
+    "title": "5B: Verspätungen",
+    "description": "Linie 5B: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "0a3c1c1be1c32d176aab8a2531b59a455f7d75eb4dddd961bb205ecf78eff835",
+    "pubDate": "2026-12-19T12:25:00+01:00",
+    "starts_at": "2026-12-19T12:25:00+01:00",
+    "ends_at": null,
+    "_identity": "wl|störung|L=5B|D=2026-12-19|TK=5b verspätungen",
+    "_wl_ids": [
+      "I20261219-0019"
+    ],
+    "_incident_start": "2026-12-19T12:25:00+01:00"
   },
   {
     "source": "Wiener Linien",
@@ -470,22 +522,6 @@
     "starts_at": "2026-12-19T00:00:28+01:00",
     "ends_at": "2026-12-19T23:59:59+01:00",
     "_identity": "wl|störung|L=74A|D=2026-12-19|TK=einstieg leberstrasse vor s bahn gebäude"
-  },
-  {
-    "source": "Wiener Linien",
-    "category": "Störung",
-    "title": "7A: Fahrzeugausfall wegen Verunreinigung",
-    "description": "Linie 7A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verunreinigung.",
-    "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "0360c540ff88f0b9c3ee30fcacb2242eb172b4f3d7bae0a5bba1956de0ae67f9",
-    "pubDate": "2026-12-19T11:25:00+01:00",
-    "starts_at": "2026-12-19T11:25:00+01:00",
-    "ends_at": "2026-12-19T12:30:00+01:00",
-    "_identity": "wl|störung|L=7A|D=2026-12-19|TK=7a fahrzeugausfall wegen verunreinigung",
-    "_wl_ids": [
-      "I20261219-0014"
-    ],
-    "_incident_start": "2026-12-19T11:25:00+01:00"
   },
   {
     "source": "Wiener Linien",
