@@ -1,64 +1,8 @@
 {
  "version": 1,
  "description": "Display-board tickers (stoerungkurz) of Wiener-Linien incidents WL marked resolved. src/providers/wl_resolved.py drops them while WL still sends them; key = name|start|title. owners: name|start of each ticker -> the incident its start dates, the ticker's title then and, for a ticker rewritten for a newer incident, that incident's begin (rewritten_starts).",
- "tickers": [
-  {
-   "key": "R1441-149|2026-12-19T10:52:18.000+0100|Fahrtbehinderung\nVerkehrsunfall",
-   "name": "R1441-149",
-   "title": "Fahrtbehinderung\nVerkehrsunfall",
-   "end": "2026-12-19T11:51:00.000+0100",
-   "incident": "I20261219-0012"
-  },
-  {
-   "key": "R1442-149|2026-12-19T10:52:18.000+0100|Fahrtbehinderung\nVerkehrsunfall",
-   "name": "R1442-149",
-   "title": "Fahrtbehinderung\nVerkehrsunfall",
-   "end": "2026-12-19T11:51:00.000+0100",
-   "incident": "I20261219-0012"
-  },
-  {
-   "key": "R1443-149|2026-12-19T10:52:18.000+0100|Fahrtbehinderung\nVerkehrsunfall",
-   "name": "R1443-149",
-   "title": "Fahrtbehinderung\nVerkehrsunfall",
-   "end": "2026-12-19T11:51:00.000+0100",
-   "incident": "I20261219-0012"
-  },
-  {
-   "key": "R1444-149|2026-12-19T10:52:18.000+0100|Fahrtbehinderung\nVerkehrsunfall",
-   "name": "R1444-149",
-   "title": "Fahrtbehinderung\nVerkehrsunfall",
-   "end": "2026-12-19T11:51:00.000+0100",
-   "incident": "I20261219-0012"
-  },
-  {
-   "key": "R1486-149|2026-12-19T10:52:18.000+0100|Fahrtbehinderung\nVerkehrsunfall",
-   "name": "R1486-149",
-   "title": "Fahrtbehinderung\nVerkehrsunfall",
-   "end": "2026-12-19T11:51:00.000+0100",
-   "incident": "I20261219-0012"
-  }
- ],
+ "tickers": [],
  "owners": {
-  "R1441-149|2026-12-19T10:52:18.000+0100": {
-   "incident": "I20261219-0012",
-   "title": "Fahrtbehinderung\nVerkehrsunfall"
-  },
-  "R1442-149|2026-12-19T10:52:18.000+0100": {
-   "incident": "I20261219-0012",
-   "title": "Fahrtbehinderung\nVerkehrsunfall"
-  },
-  "R1443-149|2026-12-19T10:52:18.000+0100": {
-   "incident": "I20261219-0012",
-   "title": "Fahrtbehinderung\nVerkehrsunfall"
-  },
-  "R1444-149|2026-12-19T10:52:18.000+0100": {
-   "incident": "I20261219-0012",
-   "title": "Fahrtbehinderung\nVerkehrsunfall"
-  },
-  "R1486-149|2026-12-19T10:52:18.000+0100": {
-   "incident": "I20261219-0012",
-   "title": "Fahrtbehinderung\nVerkehrsunfall"
-  },
   "R2193-131|2026-12-19T11:08:20.000+0100": {
    "incident": "I20261219-0013",
    "title": "Falschparker \nBetrieb ab Gaußplatz"
