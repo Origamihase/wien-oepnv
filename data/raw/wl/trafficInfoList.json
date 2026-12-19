@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261219-0016, I20261219-0022, I20261219-0024, I20261219-0025, I20261219-0026, I20261219-0027"
+    "trafficInfoNameList": "I20261219-0024, I20261219-0027, I20261219-0026-F01"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R3886-480, R293-474, R688-413, R773-413, R664-413, R665-413, R3528-413, R3529-413, R3527-413, R1792-463, R1794-463, R1796-463, R1797-463, R1694-463, R556-109, R526-109, R223-109, R524-109, R143-109, R47-0, R17-0, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R3886-480, R293-474, R664-413, R665-413, R688-413, R773-413, R3528-413, R3527-413, R3529-413, R556-109, R526-109, R223-109, R524-109, R143-109, R17-0, R47-0, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -24,96 +24,6 @@
    }
   ],
   "trafficInfos": [
-   {
-    "alertCause": "heavy traffic",
-    "alertCauseId": 60,
-    "attributes": {
-     "relatedLineTypes": {
-      "22A": "ptBusCity"
-     }
-    },
-    "description": "Linie 22A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsüberlastung.",
-    "descriptionHTML": "<p>Linie 22A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Verkehrsüberlastung.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 22A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Verkehrsüberlastung.</p>",
-       "descriptionPlain": "Linie 22A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsüberlastung.",
-       "title": "22A: Verspätungen"
-      }
-     }
-    ],
-    "name": "I20261219-0016",
-    "owner": "WL",
-    "parentName": "I20261219-0016",
-    "priority": "1",
-    "reasonId": 46,
-    "reasonName": "Verkehrsüberlastung",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "22A"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 422,
-      "lineName": "22A",
-      "vehicleType": "ptBusCity"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-19T11:51:00.000+0100",
-     "lastUpdate": "2026-12-19T11:51:00.000+0100",
-     "resume": "2026-12-19T11:51:00.000+0100",
-     "start": "2026-12-19T11:51:00.000+0100"
-    },
-    "title": "22A: Verspätungen"
-   },
-   {
-    "alertCause": "vandalism",
-    "alertCauseId": 16,
-    "attributes": {
-     "relatedLineTypes": {
-      "U6": "ptMetro"
-     }
-    },
-    "description": "Linie U6: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verunreinigung.",
-    "descriptionHTML": "<p><strong>Linie U6:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Verunreinigung.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p><strong>Linie U6:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Verunreinigung.</p>",
-       "descriptionPlain": "Linie U6: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verunreinigung.",
-       "title": "U6: Fahrzeugausfall wegen Verunreinigung"
-      }
-     }
-    ],
-    "name": "I20261219-0022",
-    "owner": "WL",
-    "parentName": "I20261219-0022",
-    "priority": "1",
-    "reasonId": 36,
-    "reasonName": "Verunreinigung",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "U6"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 306,
-      "lineName": "U6",
-      "vehicleType": "ptMetro"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-19T13:40:00.000+0100",
-     "lastUpdate": "2026-12-19T13:40:00.000+0100",
-     "resume": "2026-12-19T13:39:00.000+0100",
-     "start": "2026-12-19T13:39:00.000+0100"
-    },
-    "title": "U6: Fahrzeugausfall wegen Verunreinigung"
-   },
    {
     "alertCause": "accident",
     "alertCauseId": 77,
@@ -160,51 +70,6 @@
     "title": "63A: Verkehrsunfall"
    },
    {
-    "alertCause": "defective vehicle",
-    "alertCauseId": 53,
-    "attributes": {
-     "relatedLineTypes": {
-      "5B": "ptBusCity"
-     }
-    },
-    "description": "Linie 5B: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
-    "descriptionHTML": "<p>Linie 5B:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Schadhaftes Fahrzeug.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 5B:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Schadhaftes Fahrzeug.</p>",
-       "descriptionPlain": "Linie 5B: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
-       "title": "5B: Verspätungen"
-      }
-     }
-    ],
-    "name": "I20261219-0025",
-    "owner": "WL",
-    "parentName": "I20261219-0025",
-    "priority": "1",
-    "reasonId": 20,
-    "reasonName": "Schadhaftes Fahrzeug",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "5B"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 205,
-      "lineName": "5B",
-      "vehicleType": "ptBusCity"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-19T14:31:00.000+0100",
-     "lastUpdate": "2026-12-19T14:31:00.000+0100",
-     "resume": "2026-12-19T14:30:00.000+0100",
-     "start": "2026-12-19T14:30:00.000+0100"
-    },
-    "title": "5B: Verspätungen"
-   },
-   {
     "alertCause": "vehicle on the line",
     "alertCauseId": 71,
     "attributes": {
@@ -212,19 +77,19 @@
       "9": "ptTram"
      }
     },
-    "description": "Linie 9: Betrieb nur zwischen Gersthof und Rosensteingasse. Weiterfahrt bis Hernals, Wattgasse. Ersatz: Linie 10A. Voraussichtliche Dauer: 15:15 Uhr. Grund: Falschparker im Bereich Hormayrgasse 17.",
-    "descriptionHTML": "<p><strong>Linie 9:</strong><br>Betrieb nur zwischen Gersthof und Rosensteingasse.<br>Weiterfahrt bis Hernals, Wattgasse.</p><p>Ersatz: Linie 10A.</p><p>Voraussichtliche Dauer: 15:15 Uhr.</p><p>Grund: Falschparker im Bereich Hormayrgasse 17.</p>",
+    "description": "Linie 9: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 9: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p><strong>Linie 9:</strong><br>Betrieb nur zwischen Gersthof und Rosensteingasse.<br>Weiterfahrt bis Hernals, Wattgasse.</p><p>Ersatz: Linie 10A.</p><p>Voraussichtliche Dauer: 15:15 Uhr.</p><p>Grund: Falschparker im Bereich Hormayrgasse 17.</p>",
-       "descriptionPlain": "Linie 9: Betrieb nur zwischen Gersthof und Rosensteingasse. Weiterfahrt bis Hernals, Wattgasse. Ersatz: Linie 10A. Voraussichtliche Dauer: 15:15 Uhr. Grund: Falschparker im Bereich Hormayrgasse 17.",
+       "descriptionHtml": "<p>Linie 9: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 9: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
        "title": "9: Falschparker"
       }
      }
     ],
     "location": "Hormayrgasse 17",
-    "name": "I20261219-0026",
+    "name": "I20261219-0026-F01",
     "owner": "WL",
     "parentName": "I20261219-0026",
     "priority": "1",
@@ -243,8 +108,9 @@
     ],
     "status": "active",
     "time": {
-     "created": "2026-12-19T14:42:00.000+0100",
-     "lastUpdate": "2026-12-19T14:50:00.000+0100",
+     "created": "2026-12-19T15:03:00.000+0100",
+     "lastUpdate": "2026-12-19T15:03:00.000+0100",
+     "resume": "2026-12-19T15:03:00.000+0100",
      "start": "2026-12-19T14:41:00.000+0100"
     },
     "title": "9: Falschparker"
@@ -320,29 +186,6 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nVerkehrsunfall",
-    "name": "R1694-463",
-    "owner": "WL",
-    "parentName": "R1694-463",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "63A"
-    ],
-    "relatedStops": [
-     1694
-    ],
-    "time": {
-     "end": "2026-12-19T15:08:00.000+0100",
-     "start": "2026-12-19T14:09:08.000+0100"
-    },
-    "title": "Fahrtbehinderung\nVerkehrsunfall"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
     "description": "Kein Halt\nbis 22:30 Uhr\nNo Stop\nuntil 10:30 PM",
     "name": "R17-0",
     "owner": "WL",
@@ -359,98 +202,6 @@
      "start": "2026-12-19T15:00:12.000+0100"
     },
     "title": "Kein Halt\nbis 22:30 Uhr\nNo Stop\nuntil 10:30 PM"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nVerkehrsunfall",
-    "name": "R1792-463",
-    "owner": "WL",
-    "parentName": "R1792-463",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "63A"
-    ],
-    "relatedStops": [
-     1792
-    ],
-    "time": {
-     "end": "2026-12-19T15:08:00.000+0100",
-     "start": "2026-12-19T14:09:08.000+0100"
-    },
-    "title": "Fahrtbehinderung\nVerkehrsunfall"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nVerkehrsunfall",
-    "name": "R1794-463",
-    "owner": "WL",
-    "parentName": "R1794-463",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "63A"
-    ],
-    "relatedStops": [
-     1794
-    ],
-    "time": {
-     "end": "2026-12-19T15:08:00.000+0100",
-     "start": "2026-12-19T14:09:08.000+0100"
-    },
-    "title": "Fahrtbehinderung\nVerkehrsunfall"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nVerkehrsunfall",
-    "name": "R1796-463",
-    "owner": "WL",
-    "parentName": "R1796-463",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "63A"
-    ],
-    "relatedStops": [
-     1796
-    ],
-    "time": {
-     "end": "2026-12-19T15:08:00.000+0100",
-     "start": "2026-12-19T14:09:08.000+0100"
-    },
-    "title": "Fahrtbehinderung\nVerkehrsunfall"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nVerkehrsunfall",
-    "name": "R1797-463",
-    "owner": "WL",
-    "parentName": "R1797-463",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "63A"
-    ],
-    "relatedStops": [
-     1797
-    ],
-    "time": {
-     "end": "2026-12-19T15:08:00.000+0100",
-     "start": "2026-12-19T14:09:08.000+0100"
-    },
-    "title": "Fahrtbehinderung\nVerkehrsunfall"
    },
    {
     "alertCause": "undefined alert cause",
