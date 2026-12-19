@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261219-0031, I20261219-0037-F01, I20261219-0040-F01, I20261219-0038-F01, I20261219-0041, I20261219-0039-F01, I20261219-0033-F01, I20261219-0043, I20261219-0042-F01, I20261219-0042"
+    "trafficInfoNameList": "I20261219-0041, I20261219-0039-F01, I20261219-0042-F01, I20261219-0044-F01, I20261219-0044-F02, I20261219-0043-F01, I20261219-0045-F01, I20261219-0038-F01"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R3886-480, R293-474, R664-413, R665-413, R688-413, R773-413, R3529-413, R3527-413, R3528-413, R47-0, R17-0, R125-136, R126-136, R93-136, R90-136, R91-136, R590-405, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R3886-480, R293-474, R17-0, R47-0, R126-136, R125-136, R93-136, R90-136, R91-136, R590-405, R1797-463, R1796-463, R1794-463, R1694-463, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -24,143 +24,6 @@
    }
   ],
   "trafficInfos": [
-   {
-    "alertCause": "police activity",
-    "alertCauseId": 3,
-    "attributes": {
-     "relatedLineTypes": {
-      "U1": "ptMetro"
-     }
-    },
-    "description": "Linie U1: Unregelmäßige Intervalle in beiden Richtungen. Grund: Polizeieinsatz.",
-    "descriptionHTML": "<p><strong>Linie U1:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Polizeieinsatz.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p><strong>Linie U1:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Polizeieinsatz.</p>",
-       "descriptionPlain": "Linie U1: Unregelmäßige Intervalle in beiden Richtungen. Grund: Polizeieinsatz.",
-       "title": "U1: Verspätungen"
-      }
-     }
-    ],
-    "name": "I20261219-0031",
-    "owner": "WL",
-    "parentName": "I20261219-0031",
-    "priority": "1",
-    "reasonId": 47,
-    "reasonName": "Polizeieinsatz",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "U1"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 301,
-      "lineName": "U1",
-      "vehicleType": "ptMetro"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-19T16:41:00.000+0100",
-     "lastUpdate": "2026-12-19T16:41:00.000+0100",
-     "resume": "2026-12-19T16:41:00.000+0100",
-     "start": "2026-12-19T16:41:00.000+0100"
-    },
-    "title": "U1: Verspätungen"
-   },
-   {
-    "alertCause": "vehicle on the line",
-    "alertCauseId": 71,
-    "attributes": {
-     "relatedLineTypes": {
-      "9": "ptTram"
-     }
-    },
-    "description": "Linie 9: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 9: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 9: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 9: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "9: Falschparker"
-      }
-     }
-    ],
-    "location": "Kreuzgasse",
-    "name": "I20261219-0033-F01",
-    "owner": "WL",
-    "parentName": "I20261219-0033",
-    "priority": "1",
-    "reasonId": 25,
-    "reasonName": "Falschparker",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "9"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 109,
-      "lineName": "9",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-19T17:17:00.000+0100",
-     "end": "2026-12-19T19:35:00.000+0100",
-     "lastUpdate": "2026-12-19T19:23:00.000+0100",
-     "start": "2026-12-19T16:58:00.000+0100"
-    },
-    "title": "9: Falschparker"
-   },
-   {
-    "alertCause": "emergency medical services",
-    "alertCauseId": 14,
-    "attributes": {
-     "relatedLineTypes": {
-      "71": "ptTram"
-     }
-    },
-    "description": "Linie 71: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 71: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 71: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 71: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "71: Rettungseinsatz"
-      }
-     }
-    ],
-    "location": "Grillgasse",
-    "name": "I20261219-0037-F01",
-    "owner": "WL",
-    "parentName": "I20261219-0037",
-    "priority": "1",
-    "reasonId": 9,
-    "reasonName": "Rettungseinsatz",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "71"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 171,
-      "lineName": "71",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-19T17:45:00.000+0100",
-     "lastUpdate": "2026-12-19T17:45:00.000+0100",
-     "resume": "2026-12-19T17:45:00.000+0100",
-     "start": "2026-12-19T17:43:00.000+0100"
-    },
-    "title": "71: Rettungseinsatz"
-   },
    {
     "alertCause": "vehicle on the line",
     "alertCauseId": 71,
@@ -254,52 +117,6 @@
     "title": "49: Fremder Verkehrsunfall"
    },
    {
-    "alertCause": "accident",
-    "alertCauseId": 77,
-    "attributes": {
-     "relatedLineTypes": {
-      "2": "ptTram"
-     }
-    },
-    "description": "Linie 2: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 2: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 2: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 2: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "2: Verkehrsunfall"
-      }
-     }
-    ],
-    "location": "Schubertring / Fichtegasse",
-    "name": "I20261219-0040-F01",
-    "owner": "WL",
-    "parentName": "I20261219-0040",
-    "priority": "1",
-    "reasonId": 12,
-    "reasonName": "Verkehrsunfall",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "2"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 102,
-      "lineName": "2",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-19T18:03:00.000+0100",
-     "lastUpdate": "2026-12-19T18:03:00.000+0100",
-     "resume": "2026-12-19T18:03:00.000+0100",
-     "start": "2026-12-19T18:01:00.000+0100"
-    },
-    "title": "2: Verkehrsunfall"
-   },
-   {
     "alertCause": "emergency medical services",
     "alertCauseId": 14,
     "attributes": {
@@ -343,55 +160,6 @@
      "start": "2026-12-19T18:12:00.000+0100"
     },
     "title": "66A: Rettungseinsatz"
-   },
-   {
-    "alertCause": "emergency medical services",
-    "alertCauseId": 14,
-    "attributes": {
-     "relatedLineTypes": {
-      "D": "ptTram"
-     }
-    },
-    "description": "Linie D: Fahrtbehinderung in Richtung Nußdorf, Beethovengang. Voraussichtliche Dauer: 19:45 Uhr. Grund: Rettungseinsatz im Haltestellenbereich Halteraugasse.",
-    "descriptionHTML": "<p><strong>Linie D:</strong><br>Fahrtbehinderung in Richtung Nußdorf, Beethovengang.<br></p><p>Voraussichtliche Dauer: 19:45 Uhr.</p><p>Grund: Rettungseinsatz im Haltestellenbereich Halteraugasse.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p><strong>Linie D:</strong><br>Fahrtbehinderung in Richtung Nußdorf, Beethovengang.<br></p><p>Voraussichtliche Dauer: 19:45 Uhr.</p><p>Grund: Rettungseinsatz im Haltestellenbereich Halteraugasse.</p>",
-       "descriptionPlain": "Linie D: Fahrtbehinderung in Richtung Nußdorf, Beethovengang. Voraussichtliche Dauer: 19:45 Uhr. Grund: Rettungseinsatz im Haltestellenbereich Halteraugasse.",
-       "title": "D: Rettungseinsatz"
-      }
-     }
-    ],
-    "name": "I20261219-0042",
-    "owner": "WL",
-    "parentName": "I20261219-0042",
-    "priority": "1",
-    "reasonId": 9,
-    "reasonName": "Rettungseinsatz",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "D"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 136,
-      "lineName": "D",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "relatedStops": [
-     94
-    ],
-    "status": "resolved",
-    "time": {
-     "created": "2026-12-19T19:16:00.000+0100",
-     "end": "2026-12-19T19:28:00.000+0100",
-     "lastUpdate": "2026-12-19T19:28:00.000+0100",
-     "resume": "2026-12-19T19:28:00.000+0100",
-     "start": "2026-12-19T19:15:00.000+0100"
-    },
-    "title": "D: Rettungseinsatz"
    },
    {
     "alertCause": "emergency medical services",
@@ -449,18 +217,18 @@
       "5A": "ptBusCity"
      }
     },
-    "description": "Linie 5A: Fahrtbehinderung in Richtung Nestroyplatz U. Voraussichtliche Dauer: 19:50 Uhr. Grund: Falschparker im Haltestellenbereich Griegstraße.",
-    "descriptionHTML": "<p>Linie 5A:<br>Fahrtbehinderung in Richtung Nestroyplatz U.</p><p>Voraussichtliche Dauer: 19:50 Uhr.</p><p>Grund: Falschparker im Haltestellenbereich Griegstraße.</p>",
+    "description": "Linie 5A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 5A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p>Linie 5A:<br>Fahrtbehinderung in Richtung Nestroyplatz U.</p><p>Voraussichtliche Dauer: 19:50 Uhr.</p><p>Grund: Falschparker im Haltestellenbereich Griegstraße.</p>",
-       "descriptionPlain": "Linie 5A: Fahrtbehinderung in Richtung Nestroyplatz U. Voraussichtliche Dauer: 19:50 Uhr. Grund: Falschparker im Haltestellenbereich Griegstraße.",
+       "descriptionHtml": "<p>Linie 5A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 5A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
        "title": "5A: Falschparker"
       }
      }
     ],
-    "name": "I20261219-0043",
+    "name": "I20261219-0043-F01",
     "owner": "WL",
     "parentName": "I20261219-0043",
     "priority": "1",
@@ -482,11 +250,152 @@
     ],
     "status": "active",
     "time": {
-     "created": "2026-12-19T19:23:00.000+0100",
-     "lastUpdate": "2026-12-19T19:23:00.000+0100",
+     "created": "2026-12-19T19:50:00.000+0100",
+     "lastUpdate": "2026-12-19T19:50:00.000+0100",
+     "resume": "2026-12-19T19:50:00.000+0100",
      "start": "2026-12-19T19:23:00.000+0100"
     },
     "title": "5A: Falschparker"
+   },
+   {
+    "alertCause": "defective vehicle",
+    "alertCauseId": 53,
+    "attributes": {
+     "relatedLineTypes": {
+      "63A": "ptBusCity"
+     }
+    },
+    "description": "Linie 63A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 63A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 63A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 63A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "63A: Schadhafter PKW"
+      }
+     }
+    ],
+    "location": "Schönbrunner Straße / Grieshofgasse",
+    "name": "I20261219-0044-F01",
+    "owner": "WL",
+    "parentName": "I20261219-0044",
+    "priority": "1",
+    "reasonId": 18,
+    "reasonName": "Schadhafter PKW",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "63A"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 463,
+      "lineName": "63A",
+      "vehicleType": "ptBusCity"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-19T19:46:00.000+0100",
+     "lastUpdate": "2026-12-19T19:46:00.000+0100",
+     "resume": "2026-12-19T19:46:00.000+0100",
+     "start": "2026-12-19T19:32:00.000+0100"
+    },
+    "title": "63A: Schadhafter PKW"
+   },
+   {
+    "alertCause": "defective vehicle",
+    "alertCauseId": 53,
+    "attributes": {
+     "relatedLineTypes": {
+      "10A": "ptBusCity"
+     }
+    },
+    "description": "Linie 10A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 10A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 10A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 10A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "10A: Schadhafter PKW"
+      }
+     }
+    ],
+    "location": "Schönbrunner Straße / Grieshofgasse",
+    "name": "I20261219-0044-F02",
+    "owner": "WL",
+    "parentName": "I20261219-0044",
+    "priority": "1",
+    "reasonId": 18,
+    "reasonName": "Schadhafter PKW",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "10A"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 410,
+      "lineName": "10A",
+      "vehicleType": "ptBusCity"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-19T19:46:00.000+0100",
+     "lastUpdate": "2026-12-19T19:46:00.000+0100",
+     "resume": "2026-12-19T19:46:00.000+0100",
+     "start": "2026-12-19T19:32:00.000+0100"
+    },
+    "title": "10A: Schadhafter PKW"
+   },
+   {
+    "alertCause": "defective vehicle",
+    "alertCauseId": 53,
+    "attributes": {
+     "relatedLineTypes": {
+      "U4": "ptMetro"
+     }
+    },
+    "description": "Linie U4: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie U4: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie U4: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie U4: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "U4: Schadhaftes Fahrzeug"
+      }
+     }
+    ],
+    "name": "I20261219-0045-F01",
+    "owner": "WL",
+    "parentName": "I20261219-0045",
+    "priority": "1",
+    "reasonId": 20,
+    "reasonName": "Schadhaftes Fahrzeug",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "U4"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 304,
+      "lineName": "U4",
+      "vehicleType": "ptMetro"
+     }
+    ],
+    "relatedStops": [
+     4415
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-19T19:55:00.000+0100",
+     "lastUpdate": "2026-12-19T19:55:00.000+0100",
+     "resume": "2026-12-19T19:55:00.000+0100",
+     "start": "2026-12-19T19:49:00.000+0100"
+    },
+    "title": "U4: Schadhaftes Fahrzeug"
    },
    {
     "alertCause": "undefined alert cause",
@@ -537,6 +446,29 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
+    "description": "Schadhafter Pkw\nBetrieb ab Hans-Mandl-Berufschule",
+    "name": "R1694-463",
+    "owner": "WL",
+    "parentName": "R1694-463",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "63A"
+    ],
+    "relatedStops": [
+     1694
+    ],
+    "time": {
+     "end": "2026-12-19T20:35:00.000+0100",
+     "start": "2026-12-19T19:33:41.000+0100"
+    },
+    "title": "Schadhafter Pkw\nBetrieb ab Hans-Mandl-Berufschule"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
     "description": "Kein Halt\nbis 22:30 Uhr\nNo Stop\nuntil 10:30 PM",
     "name": "R17-0",
     "owner": "WL",
@@ -553,6 +485,75 @@
      "start": "2026-12-19T15:00:12.000+0100"
     },
     "title": "Kein Halt\nbis 22:30 Uhr\nNo Stop\nuntil 10:30 PM"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Schadhafter Pkw\nBetrieb ab Hans-Mandl-Berufschule",
+    "name": "R1794-463",
+    "owner": "WL",
+    "parentName": "R1794-463",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "63A"
+    ],
+    "relatedStops": [
+     1794
+    ],
+    "time": {
+     "end": "2026-12-19T20:35:00.000+0100",
+     "start": "2026-12-19T19:33:40.000+0100"
+    },
+    "title": "Schadhafter Pkw\nBetrieb ab Hans-Mandl-Berufschule"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nSchadhafter Pkw",
+    "name": "R1796-463",
+    "owner": "WL",
+    "parentName": "R1796-463",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "63A"
+    ],
+    "relatedStops": [
+     1796
+    ],
+    "time": {
+     "end": "2026-12-19T20:32:00.000+0100",
+     "start": "2026-12-19T19:33:40.000+0100"
+    },
+    "title": "Fahrtbehinderung\nSchadhafter Pkw"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nSchadhafter Pkw",
+    "name": "R1797-463",
+    "owner": "WL",
+    "parentName": "R1797-463",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "63A"
+    ],
+    "relatedStops": [
+     1797
+    ],
+    "time": {
+     "end": "2026-12-19T20:32:00.000+0100",
+     "start": "2026-12-19T19:33:40.000+0100"
+    },
+    "title": "Fahrtbehinderung\nSchadhafter Pkw"
    },
    {
     "alertCause": "undefined alert cause",
@@ -576,75 +577,6 @@
      "start": "2026-12-19T00:00:28.000+0100"
     },
     "title": "Bauarbeiten\nEinstieg Leberstraße vor S-Bahn-Gebäude"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Advent-Einkaufssamstag \nBetrieb ab Kellermanngasse ",
-    "name": "R3527-413",
-    "owner": "WL",
-    "parentName": "R3527-413",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "13A"
-    ],
-    "relatedStops": [
-     3527
-    ],
-    "time": {
-     "end": "2026-12-19T20:00:00.000+0100",
-     "start": "2026-12-19T09:00:09.000+0100"
-    },
-    "title": "Advent-Einkaufssamstag \nBetrieb ab Kellermanngasse "
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Advent-Einkaufssamstag \nBetrieb ab Kellermanngasse ",
-    "name": "R3528-413",
-    "owner": "WL",
-    "parentName": "R3528-413",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "13A"
-    ],
-    "relatedStops": [
-     3528
-    ],
-    "time": {
-     "end": "2026-12-19T20:00:00.000+0100",
-     "start": "2026-12-19T09:00:09.000+0100"
-    },
-    "title": "Advent-Einkaufssamstag \nBetrieb ab Kellermanngasse "
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Advent-Einkaufssamstag \nBetrieb ab Kellermanngasse ",
-    "name": "R3529-413",
-    "owner": "WL",
-    "parentName": "R3529-413",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "13A"
-    ],
-    "relatedStops": [
-     3529
-    ],
-    "time": {
-     "end": "2026-12-19T20:00:00.000+0100",
-     "start": "2026-12-19T09:00:09.000+0100"
-    },
-    "title": "Advent-Einkaufssamstag \nBetrieb ab Kellermanngasse "
    },
    {
     "alertCause": "undefined alert cause",
@@ -711,98 +643,6 @@
      "start": "2026-12-19T19:27:37.000+0100"
     },
     "title": "Fahrtbehinderung\nFalschparker"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Umleitung zum Parlament, Volkstheater \nBetrieb ab Neubaugasse ",
-    "name": "R664-413",
-    "owner": "WL",
-    "parentName": "R664-413",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "13A"
-    ],
-    "relatedStops": [
-     664
-    ],
-    "time": {
-     "end": "2026-12-19T20:00:00.000+0100",
-     "start": "2026-12-19T09:00:07.000+0100"
-    },
-    "title": "Umleitung zum Parlament, Volkstheater \nBetrieb ab Neubaugasse "
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Advent-Einkaufssamstag\nBetrieb ab Neubausgasse U",
-    "name": "R665-413",
-    "owner": "WL",
-    "parentName": "R665-413",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "13A"
-    ],
-    "relatedStops": [
-     665
-    ],
-    "time": {
-     "end": "2026-12-19T20:00:00.000+0100",
-     "start": "2026-12-19T09:00:07.000+0100"
-    },
-    "title": "Advent-Einkaufssamstag\nBetrieb ab Neubausgasse U"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Advent-Einkaufssamstag \nBetrieb ab Kellermanngasse ",
-    "name": "R688-413",
-    "owner": "WL",
-    "parentName": "R688-413",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "13A"
-    ],
-    "relatedStops": [
-     688
-    ],
-    "time": {
-     "end": "2026-12-19T20:00:00.000+0100",
-     "start": "2026-12-19T09:00:07.000+0100"
-    },
-    "title": "Advent-Einkaufssamstag \nBetrieb ab Kellermanngasse "
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Advent-Einkaufssamstag \nBetrieb ab Kellermanngasse ",
-    "name": "R773-413",
-    "owner": "WL",
-    "parentName": "R773-413",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "13A"
-    ],
-    "relatedStops": [
-     773
-    ],
-    "time": {
-     "end": "2026-12-19T20:00:00.000+0100",
-     "start": "2026-12-19T09:00:07.000+0100"
-    },
-    "title": "Advent-Einkaufssamstag \nBetrieb ab Kellermanngasse "
    },
    {
     "alertCause": "undefined alert cause",
