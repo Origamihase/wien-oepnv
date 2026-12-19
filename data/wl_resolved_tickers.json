@@ -1,27 +1,67 @@
 {
  "version": 1,
  "description": "Display-board tickers (stoerungkurz) of Wiener-Linien incidents WL marked resolved. src/providers/wl_resolved.py drops them while WL still sends them; key = name|start|title. owners: name|start of each ticker -> the incident its start dates, the ticker's title then and, for a ticker rewritten for a newer incident, that incident's begin (rewritten_starts).",
- "tickers": [],
+ "tickers": [
+  {
+   "key": "R125-136|2026-12-19T19:17:37.000+0100|Fahrtbehinderung\nwegen Rettungseinsatz",
+   "name": "R125-136",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz",
+   "end": "2026-12-19T20:17:00.000+0100",
+   "incident": "I20261219-0042"
+  },
+  {
+   "key": "R126-136|2026-12-19T19:17:37.000+0100|Fahrtbehinderung\nwegen Rettungseinsatz",
+   "name": "R126-136",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz",
+   "end": "2026-12-19T20:17:00.000+0100",
+   "incident": "I20261219-0042"
+  },
+  {
+   "key": "R90-136|2026-12-19T19:21:08.000+0100|Fahrtbehinderung\nwegen Rettungseinsatz",
+   "name": "R90-136",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz",
+   "end": "2026-12-19T20:20:00.000+0100",
+   "incident": "I20261219-0042"
+  },
+  {
+   "key": "R91-136|2026-12-19T19:21:08.000+0100|Fahrtbehinderung\nwegen Rettungseinsatz",
+   "name": "R91-136",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz",
+   "end": "2026-12-19T20:20:00.000+0100",
+   "incident": "I20261219-0042"
+  },
+  {
+   "key": "R93-136|2026-12-19T19:21:08.000+0100|Fahrtbehinderung\nwegen Rettungseinsatz",
+   "name": "R93-136",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz",
+   "end": "2026-12-19T20:20:00.000+0100",
+   "incident": "I20261219-0042"
+  }
+ ],
  "owners": {
-  "R1001-102|2026-12-19T18:02:02.000+0100": {
-   "incident": "I20261219-0040",
-   "title": "Fahrtbehinderung\nVerkehrsunfall"
+  "R125-136|2026-12-19T19:17:37.000+0100": {
+   "incident": "I20261219-0042",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
   },
-  "R1002-102|2026-12-19T18:02:02.000+0100": {
-   "incident": "I20261219-0040",
-   "title": "Fahrtbehinderung\nVerkehrsunfall"
+  "R126-136|2026-12-19T19:17:37.000+0100": {
+   "incident": "I20261219-0042",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
   },
-  "R134-102|2026-12-19T18:01:59.000+0100": {
-   "incident": "I20261219-0040",
-   "title": "Fahrtbehinderung\nVerkehrsunfall"
+  "R590-405|2026-12-19T19:27:37.000+0100": {
+   "incident": "I20261219-0043",
+   "title": "Fahrtbehinderung\nFalschparker"
   },
-  "R54-102|2026-12-19T18:01:59.000+0100": {
-   "incident": "I20261219-0040",
-   "title": "Fahrtbehinderung\nVerkehrsunfall"
+  "R90-136|2026-12-19T19:21:08.000+0100": {
+   "incident": "I20261219-0042",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
   },
-  "R55-102|2026-12-19T18:01:59.000+0100": {
-   "incident": "I20261219-0040",
-   "title": "Fahrtbehinderung\nVerkehrsunfall"
+  "R91-136|2026-12-19T19:21:08.000+0100": {
+   "incident": "I20261219-0042",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  },
+  "R93-136|2026-12-19T19:21:08.000+0100": {
+   "incident": "I20261219-0042",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
   }
  }
 }
