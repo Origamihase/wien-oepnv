@@ -1,13 +1,21 @@
 {
  "version": 1,
  "description": "Feed-Wächter (scripts/feed_watch.py): the rules the last Update run broke, with the state the next run needs. A finding is a note; the feed is never changed. See docs/reference/feed_watch.md.",
- "updated": "2026-12-19T09:30:49.540509+00:00",
- "built": "2026-12-19T10:30:37+01:00",
+ "updated": "2026-12-19T10:00:38.673408+00:00",
+ "built": "2026-12-19T11:00:29+01:00",
  "findings": [],
  "rules": {},
  "previous_feed": {
-  "built": "2026-12-19T10:30:37+01:00",
+  "built": "2026-12-19T11:00:29+01:00",
   "items": [
+   {
+    "title": "Wien Hauptbahnhof ↔ Wien Grillgasse",
+    "time_line": "Seit 10:57"
+   },
+   {
+    "title": "49: Verkehrsunfall",
+    "time_line": "Seit 10:51"
+   },
    {
     "title": "U3: Betriebsstörung",
     "time_line": "Seit 10:19"
@@ -15,10 +23,6 @@
    {
     "title": "71: Rettungseinsatz",
     "time_line": "Seit 10:06"
-   },
-   {
-    "title": "U6: Verspätungen",
-    "time_line": "Seit 09:54"
    },
    {
     "title": "U2: Weichenschaden",
@@ -43,10 +47,6 @@
    {
     "title": "1A/2A/3A/13A: Weihnachtseinkaufstage 2026",
     "time_line": "Heute"
-   },
-   {
-    "title": "74A: Rabengasse",
-    "time_line": "Seit 16.11."
    }
   ]
  },
@@ -6771,17 +6771,37 @@
     "oebb": 9,
     "wl": 44
    }
+  },
+  {
+   "t": "2026-12-19T10:00:38.673408+00:00",
+   "raw": {
+    "wl-stoerungen": 35,
+    "wl-hinweise": 52,
+    "oebb": 128,
+    "baustellen-linien": 30,
+    "baustellen-punkte": 7
+   },
+   "discarded": {
+    "wl": 17,
+    "oebb": 106,
+    "baustellen": 33
+   },
+   "cache": {
+    "baustellen": 2,
+    "oebb": 10,
+    "wl": 44
+   }
   }
  ],
  "fetch": {
   "wl": {
-   "last_ok": "2026-12-19T09:30:49.540509+00:00"
+   "last_ok": "2026-12-19T10:00:38.673408+00:00"
   },
   "oebb": {
-   "last_ok": "2026-12-19T09:30:49.540509+00:00"
+   "last_ok": "2026-12-19T10:00:38.673408+00:00"
   },
   "baustellen": {
-   "last_ok": "2026-12-19T09:30:49.540509+00:00"
+   "last_ok": "2026-12-19T10:00:38.673408+00:00"
   }
  }
 }
