@@ -6,7 +6,7 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261219-0002"
+    "trafficInfoNameList": "I20261219-0003-F01, I20261219-0003"
    },
    {
     "id": 3,
@@ -29,46 +29,97 @@
     "alertCauseId": 14,
     "attributes": {
      "relatedLineTypes": {
-      "U6": "ptMetro"
+      "U2": "ptMetro"
      }
     },
-    "description": "Linie U6: Unregelmäßige Intervalle in beiden Richtungen. Grund: Rettungseinsatz.",
-    "descriptionHTML": "<p><strong>Linie U6:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Rettungseinsatz.</p>",
+    "description": "Die Linie U2 fährt derzeit in der Station Aspernstraße in beiden Richtungen über Gleis 2 und fährt daher unregelmäßig. Voraussichtliche Dauer: 07:45 Uhr. Grund: Rettungseinsatz im Haltestellenbereich Aspernstraße.",
+    "descriptionHTML": "<p>Die Linie U2 fährt derzeit in der Station Aspernstraße in beiden Richtungen über Gleis 2 und fährt daher unregelmäßig.</p><p>Voraussichtliche Dauer: 07:45 Uhr.</p><p>Grund: Rettungseinsatz im Haltestellenbereich Aspernstraße.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p><strong>Linie U6:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Rettungseinsatz.</p>",
-       "descriptionPlain": "Linie U6: Unregelmäßige Intervalle in beiden Richtungen. Grund: Rettungseinsatz.",
-       "title": "U6: Rettungseinsatz"
+       "descriptionHtml": "<p>Die Linie U2 fährt derzeit in der Station Aspernstraße in beiden Richtungen über Gleis 2 und fährt daher unregelmäßig.</p><p>Voraussichtliche Dauer: 07:45 Uhr.</p><p>Grund: Rettungseinsatz im Haltestellenbereich Aspernstraße.</p>",
+       "descriptionPlain": "Die Linie U2 fährt derzeit in der Station Aspernstraße in beiden Richtungen über Gleis 2 und fährt daher unregelmäßig. Voraussichtliche Dauer: 07:45 Uhr. Grund: Rettungseinsatz im Haltestellenbereich Aspernstraße.",
+       "title": "U2: Rettungseinsatz"
       }
      }
     ],
-    "name": "I20261219-0002",
+    "name": "I20261219-0003",
     "owner": "WL",
-    "parentName": "I20261219-0002",
+    "parentName": "I20261219-0003",
     "priority": "1",
     "reasonId": 9,
     "reasonName": "Rettungseinsatz",
     "refTrafficInfoCategoryId": 2,
     "relatedLines": [
-     "U6"
+     "U2"
     ],
     "relatedLinesDetails": [
      {
-      "lineId": 306,
-      "lineName": "U6",
+      "lineId": 302,
+      "lineName": "U2",
       "vehicleType": "ptMetro"
      }
     ],
+    "relatedStops": [
+     4251
+    ],
+    "status": "resolved",
+    "time": {
+     "created": "2026-12-19T07:14:00.000+0100",
+     "end": "2026-12-19T07:30:00.000+0100",
+     "lastUpdate": "2026-12-19T07:30:00.000+0100",
+     "resume": "2026-12-19T07:30:00.000+0100",
+     "start": "2026-12-19T07:14:00.000+0100"
+    },
+    "title": "U2: Rettungseinsatz"
+   },
+   {
+    "alertCause": "emergency medical services",
+    "alertCauseId": 14,
+    "attributes": {
+     "relatedLineTypes": {
+      "U2": "ptMetro"
+     }
+    },
+    "description": "Linie U2: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie U2: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie U2: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie U2: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "U2: Rettungseinsatz"
+      }
+     }
+    ],
+    "name": "I20261219-0003-F01",
+    "owner": "WL",
+    "parentName": "I20261219-0003",
+    "priority": "1",
+    "reasonId": 9,
+    "reasonName": "Rettungseinsatz",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "U2"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 302,
+      "lineName": "U2",
+      "vehicleType": "ptMetro"
+     }
+    ],
+    "relatedStops": [
+     4251
+    ],
     "status": "active",
     "time": {
-     "created": "2026-12-19T06:40:00.000+0100",
-     "end": "2026-12-19T07:11:00.000+0100",
-     "lastUpdate": "2026-12-19T06:40:00.000+0100",
-     "resume": "2026-12-19T06:39:00.000+0100",
-     "start": "2026-12-19T06:39:00.000+0100"
+     "created": "2026-12-19T07:30:00.000+0100",
+     "lastUpdate": "2026-12-19T07:30:00.000+0100",
+     "resume": "2026-12-19T07:30:00.000+0100",
+     "start": "2026-12-19T07:14:00.000+0100"
     },
-    "title": "U6: Rettungseinsatz"
+    "title": "U2: Rettungseinsatz"
    },
    {
     "alertCause": "undefined alert cause",
