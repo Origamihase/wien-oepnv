@@ -434,6 +434,22 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
+    "title": "71: Fahrtbehinderung wegen Rettungseinsatz",
+    "description": "Linie 71: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "2ff3864248c7d1ac649550e5b399000ef2be10af9fb7220ea72ea4db90bded5c",
+    "pubDate": "2026-12-19T10:06:00+01:00",
+    "starts_at": "2026-12-19T10:22:46+01:00",
+    "ends_at": null,
+    "_identity": "wl|störung|L=71|D=2026-12-19|TK=rettungseinsatz",
+    "_wl_ids": [
+      "I20261219-0010"
+    ],
+    "_incident_start": "2026-12-19T10:06:00+01:00"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
     "title": "74A: Einstieg Leberstraße vor S-Bahn-Gebäude",
     "description": "Bauarbeiten\nEinstieg Leberstraße vor S-Bahn-Gebäude",
     "link": "https://www.wienerlinien.at/betriebsinfo",
@@ -459,7 +475,7 @@
     "source": "Wiener Linien",
     "category": "Störung",
     "title": "U2: Weichenschaden",
-    "description": "Die Linie U2 fährt derzeit zwischen den Stationen Stadion und Messe in beiden Richtungen über Gleis 2 und fährt daher unregelmäßig. Voraussichtliche Dauer: Nicht absehbar. Grund: Weichenschaden im Haltestellenbereich Krieau.",
+    "description": "Linie U2: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
     "link": "https://www.wienerlinien.at/betriebsinfo",
     "guid": "9ea08b17ad8ad4a4cc58e824c68f4203e3aa8b6a147cb0eea0a6b151a6f8eb57",
     "pubDate": "2026-12-19T09:16:00+01:00",
@@ -470,6 +486,22 @@
       "I20261219-0008"
     ],
     "_incident_start": "2026-12-19T09:16:00+01:00"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
+    "title": "U3: Betriebsstörung",
+    "description": "Linie U3: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "36cffa94f96b6e3d8a334c43e470046466e537318ef5020924c0a8c5f4e97c1f",
+    "pubDate": "2026-12-19T10:19:00+01:00",
+    "starts_at": "2026-12-19T10:19:00+01:00",
+    "ends_at": null,
+    "_identity": "wl|störung|L=U3|D=2026-12-19|TK=u3 betriebsstörung",
+    "_wl_ids": [
+      "I20261219-0011"
+    ],
+    "_incident_start": "2026-12-19T10:19:00+01:00"
   },
   {
     "source": "Wiener Linien",

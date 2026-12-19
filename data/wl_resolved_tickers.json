@@ -2,5 +2,50 @@
  "version": 1,
  "description": "Display-board tickers (stoerungkurz) of Wiener-Linien incidents WL marked resolved. src/providers/wl_resolved.py drops them while WL still sends them; key = name|start|title. owners: name|start of each ticker -> the incident its start dates, the ticker's title then and, for a ticker rewritten for a newer incident, that incident's begin (rewritten_starts).",
  "tickers": [],
- "owners": {}
+ "owners": {
+  "R2009-171|2026-12-19T10:08:14.000+0100": {
+   "incident": "I20261219-0010",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  },
+  "R2016-171|2026-12-19T10:08:14.000+0100": {
+   "incident": "I20261219-0010",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  },
+  "R2020-171|2026-12-19T10:08:14.000+0100": {
+   "incident": "I20261219-0010",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  },
+  "R2021-171|2026-12-19T10:08:14.000+0100": {
+   "incident": "I20261219-0010",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  },
+  "R2023-171|2026-12-19T10:08:14.000+0100": {
+   "incident": "I20261219-0010",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  },
+  "R2024-171|2026-12-19T10:08:14.000+0100": {
+   "incident": "I20261219-0010",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  },
+  "R2025-171|2026-12-19T10:16:14.000+0100": {
+   "incident": "I20261219-0010",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  },
+  "R2026-171|2026-12-19T10:16:14.000+0100": {
+   "incident": "I20261219-0010",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  },
+  "R2027-171|2026-12-19T10:16:14.000+0100": {
+   "incident": "I20261219-0010",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  },
+  "R2299-171|2026-12-19T10:22:46.000+0100": {
+   "incident": "I20261219-0010",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  },
+  "R4732-171|2026-12-19T10:16:17.000+0100": {
+   "incident": "I20261219-0010",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  }
+ }
 }
