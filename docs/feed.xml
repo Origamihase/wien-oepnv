@@ -8,8 +8,21 @@
     <atom:link rel="self" type="application/rss+xml" href="https://origamihase.github.io/wien-oepnv/feed.xml" />
     <language>de</language>
     <copyright>Inoffizielles Projekt ohne Verbindung zu Wiener Linien, ÖBB, Stadt Wien und VOR/VAO; maßgeblich sind die verlinkten Originalmeldungen. Code: MIT-Lizenz. Die Meldungstexte bleiben bei ihren Quellen und sind für den Feed gekürzt und bearbeitet: Wiener Linien und Stadt Wien – data.wien.gv.at (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/), ÖBB (© ÖBB, keine offene Lizenz). GeoRSS-Koordinaten: Datenquelle: ÖBB-Infrastruktur AG (https://infrastruktur.oebb.at/de/; GeoNetz, CC BY 3.0 AT, https://creativecommons.org/licenses/by/3.0/at/deed.de), Wiener Linien (OGD-Haltestellen) und Stadt Wien – data.wien.gv.at (CC BY 4.0). Stammstrecken-Daten: Grundlage ist der VAO-„Start“-Zugang der Verkehrsauskunft Österreich VAO GmbH. Details: https://github.com/Origamihase/wien-oepnv/blob/main/NOTICE.md</copyright>
-    <lastBuildDate>Sat, 19 Dec 2026 13:01:12 +0100</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 13:30:37 +0100</lastBuildDate>
     <ttl>15</ttl>
+    <item>
+      <title><![CDATA[52: Verspätungen]]></title>
+      <link>https://www.wienerlinien.at/betriebsinfo</link>
+      <guid isPermaLink="false">347bf9ad635bed065df985f7e527768d84656a8f32637791368fa2d47a92883c</guid>
+      <pubDate>Sat, 19 Dec 2026 13:11:00 +0100</pubDate>
+      <source url="https://www.wienerlinien.at/betriebsinfo">Wiener Linien</source>
+      <enclosure url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" length="281823" type="image/jpeg" />
+      <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
+      <ext:first_seen>Sat, 19 Dec 2026 13:11:00 +0100</ext:first_seen>
+      <ext:starts_at>Sat, 19 Dec 2026 13:11:00 +0100</ext:starts_at>
+      <description>Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug. [Seit 13:11]</description>
+      <content:encoded><![CDATA[Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.<br/>[Seit 13:11]]]></content:encoded>
+    </item>
     <item>
       <title><![CDATA[2: Fremder Verkehrsunfall]]></title>
       <link>https://www.wienerlinien.at/betriebsinfo</link>
@@ -21,22 +34,8 @@
       <ext:first_seen>Sat, 19 Dec 2026 12:29:00 +0100</ext:first_seen>
       <ext:starts_at>Sat, 19 Dec 2026 12:29:00 +0100</ext:starts_at>
       <ext:ends_at>Sat, 19 Dec 2026 13:49:00 +0100</ext:ends_at>
-      <description>Züge halten Passinggasse, bei Linie 9; Umleitung über 9 und 42; Betrieb ab Mayssengasse. [Seit 12:29]</description>
-      <content:encoded><![CDATA[Züge halten Passinggasse, bei Linie 9; Umleitung über 9 und 42; Betrieb ab Mayssengasse.<br/>[Seit 12:29]]]></content:encoded>
-    </item>
-    <item>
-      <title><![CDATA[46: Fremder Verkehrsunfall]]></title>
-      <link>https://www.wienerlinien.at/betriebsinfo</link>
-      <guid isPermaLink="false">ca3f320972243b037074321441d828580185f68cae3de0b8d41ea5abc0bd3d31</guid>
-      <pubDate>Sat, 19 Dec 2026 12:22:26 +0100</pubDate>
-      <source url="https://www.wienerlinien.at/betriebsinfo">Wiener Linien</source>
-      <enclosure url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" length="281823" type="image/jpeg" />
-      <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
-      <ext:first_seen>Sat, 19 Dec 2026 12:22:26 +0100</ext:first_seen>
-      <ext:starts_at>Sat, 19 Dec 2026 12:22:27 +0100</ext:starts_at>
-      <ext:ends_at>Sat, 19 Dec 2026 13:21:00 +0100</ext:ends_at>
-      <description>Fahrtbehinderung. [Seit 12:22]</description>
-      <content:encoded><![CDATA[Fahrtbehinderung.<br/>[Seit 12:22]]]></content:encoded>
+      <description>Umleitung über 9 und 42; Betrieb ab Mayssengasse; Züge halten bei Linie 9. [Seit 12:29]</description>
+      <content:encoded><![CDATA[Umleitung über 9 und 42; Betrieb ab Mayssengasse; Züge halten bei Linie 9.<br/>[Seit 12:29]]]></content:encoded>
     </item>
     <item>
       <title><![CDATA[42: Falschparker]]></title>
