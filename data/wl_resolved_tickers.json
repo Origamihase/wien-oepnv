@@ -1,6 +1,173 @@
 {
  "version": 1,
  "description": "Display-board tickers (stoerungkurz) of Wiener-Linien incidents WL marked resolved. src/providers/wl_resolved.py drops them while WL still sends them; key = name|start|title. owners: name|start of each ticker -> the incident its start dates, the ticker's title then and, for a ticker rewritten for a newer incident, that incident's begin (rewritten_starts).",
- "tickers": [],
- "owners": {}
+ "tickers": [
+  {
+   "key": "R396-106|2026-12-19T21:48:53.000+0100|Fahrtbehinderung\nwegen Polizeieinsatz",
+   "name": "R396-106",
+   "title": "Fahrtbehinderung\nwegen Polizeieinsatz",
+   "end": "2026-12-19T22:48:00.000+0100",
+   "incident": "I20261219-0048"
+  },
+  {
+   "key": "R396-118|2026-12-19T21:49:23.000+0100|Fahrtbehinderung\nwegen Polizeieinsatz",
+   "name": "R396-118",
+   "title": "Fahrtbehinderung\nwegen Polizeieinsatz",
+   "end": "2026-12-19T22:48:00.000+0100",
+   "incident": "I20261219-0048"
+  },
+  {
+   "key": "R397-106|2026-12-19T21:48:53.000+0100|Fahrtbehinderung\nwegen Polizeieinsatz",
+   "name": "R397-106",
+   "title": "Fahrtbehinderung\nwegen Polizeieinsatz",
+   "end": "2026-12-19T22:48:00.000+0100",
+   "incident": "I20261219-0048"
+  },
+  {
+   "key": "R397-118|2026-12-19T21:49:23.000+0100|Fahrtbehinderung\nwegen Polizeieinsatz",
+   "name": "R397-118",
+   "title": "Fahrtbehinderung\nwegen Polizeieinsatz",
+   "end": "2026-12-19T22:48:00.000+0100",
+   "incident": "I20261219-0048"
+  },
+  {
+   "key": "R398-106|2026-12-19T21:48:53.000+0100|Fahrtbehinderung\nwegen Polizeieinsatz",
+   "name": "R398-106",
+   "title": "Fahrtbehinderung\nwegen Polizeieinsatz",
+   "end": "2026-12-19T22:48:00.000+0100",
+   "incident": "I20261219-0048"
+  },
+  {
+   "key": "R398-118|2026-12-19T21:49:23.000+0100|Fahrtbehinderung\nwegen Polizeieinsatz",
+   "name": "R398-118",
+   "title": "Fahrtbehinderung\nwegen Polizeieinsatz",
+   "end": "2026-12-19T22:48:00.000+0100",
+   "incident": "I20261219-0048"
+  },
+  {
+   "key": "R399-118|2026-12-19T21:49:23.000+0100|Fahrtbehinderung\nwegen Polizeieinsatz",
+   "name": "R399-118",
+   "title": "Fahrtbehinderung\nwegen Polizeieinsatz",
+   "end": "2026-12-19T22:48:00.000+0100",
+   "incident": "I20261219-0048"
+  },
+  {
+   "key": "R400-118|2026-12-19T21:49:23.000+0100|Fahrtbehinderung\nwegen Polizeieinsatz",
+   "name": "R400-118",
+   "title": "Fahrtbehinderung\nwegen Polizeieinsatz",
+   "end": "2026-12-19T22:48:00.000+0100",
+   "incident": "I20261219-0048"
+  },
+  {
+   "key": "R430-106|2026-12-19T21:50:23.000+0100|Fahrtbehinderung\nwegen Polizeieinsatz",
+   "name": "R430-106",
+   "title": "Fahrtbehinderung\nwegen Polizeieinsatz",
+   "end": "2026-12-19T22:49:00.000+0100",
+   "incident": "I20261219-0048"
+  },
+  {
+   "key": "R430-118|2026-12-19T21:49:53.000+0100|Fahrtbehinderung\nwegen Polizeieinsatz",
+   "name": "R430-118",
+   "title": "Fahrtbehinderung\nwegen Polizeieinsatz",
+   "end": "2026-12-19T22:49:00.000+0100",
+   "incident": "I20261219-0048"
+  },
+  {
+   "key": "R481-106|2026-12-19T21:50:23.000+0100|Fahrtbehinderung\nwegen Polizeieinsatz",
+   "name": "R481-106",
+   "title": "Fahrtbehinderung\nwegen Polizeieinsatz",
+   "end": "2026-12-19T22:49:00.000+0100",
+   "incident": "I20261219-0048"
+  },
+  {
+   "key": "R481-118|2026-12-19T21:49:53.000+0100|Fahrtbehinderung\nwegen Polizeieinsatz",
+   "name": "R481-118",
+   "title": "Fahrtbehinderung\nwegen Polizeieinsatz",
+   "end": "2026-12-19T22:49:00.000+0100",
+   "incident": "I20261219-0048"
+  },
+  {
+   "key": "R483-106|2026-12-19T21:50:23.000+0100|Fahrtbehinderung\nwegen Polizeieinsatz",
+   "name": "R483-106",
+   "title": "Fahrtbehinderung\nwegen Polizeieinsatz",
+   "end": "2026-12-19T22:49:00.000+0100",
+   "incident": "I20261219-0048"
+  },
+  {
+   "key": "R483-118|2026-12-19T21:49:53.000+0100|Fahrtbehinderung\nwegen Polizeieinsatz",
+   "name": "R483-118",
+   "title": "Fahrtbehinderung\nwegen Polizeieinsatz",
+   "end": "2026-12-19T22:49:00.000+0100",
+   "incident": "I20261219-0048"
+  },
+  {
+   "key": "R831-118|2026-12-19T21:48:55.000+0100|Fahrtbehinderung\nwegen Polizeieinsatz",
+   "name": "R831-118",
+   "title": "Fahrtbehinderung\nwegen Polizeieinsatz",
+   "end": "2026-12-19T22:48:00.000+0100",
+   "incident": "I20261219-0048"
+  }
+ ],
+ "owners": {
+  "R396-106|2026-12-19T21:48:53.000+0100": {
+   "incident": "I20261219-0048",
+   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+  },
+  "R396-118|2026-12-19T21:49:23.000+0100": {
+   "incident": "I20261219-0048",
+   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+  },
+  "R397-106|2026-12-19T21:48:53.000+0100": {
+   "incident": "I20261219-0048",
+   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+  },
+  "R397-118|2026-12-19T21:49:23.000+0100": {
+   "incident": "I20261219-0048",
+   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+  },
+  "R398-106|2026-12-19T21:48:53.000+0100": {
+   "incident": "I20261219-0048",
+   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+  },
+  "R398-118|2026-12-19T21:49:23.000+0100": {
+   "incident": "I20261219-0048",
+   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+  },
+  "R399-118|2026-12-19T21:49:23.000+0100": {
+   "incident": "I20261219-0048",
+   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+  },
+  "R400-118|2026-12-19T21:49:23.000+0100": {
+   "incident": "I20261219-0048",
+   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+  },
+  "R430-106|2026-12-19T21:50:23.000+0100": {
+   "incident": "I20261219-0048",
+   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+  },
+  "R430-118|2026-12-19T21:49:53.000+0100": {
+   "incident": "I20261219-0048",
+   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+  },
+  "R481-106|2026-12-19T21:50:23.000+0100": {
+   "incident": "I20261219-0048",
+   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+  },
+  "R481-118|2026-12-19T21:49:53.000+0100": {
+   "incident": "I20261219-0048",
+   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+  },
+  "R483-106|2026-12-19T21:50:23.000+0100": {
+   "incident": "I20261219-0048",
+   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+  },
+  "R483-118|2026-12-19T21:49:53.000+0100": {
+   "incident": "I20261219-0048",
+   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+  },
+  "R831-118|2026-12-19T21:48:55.000+0100": {
+   "incident": "I20261219-0048",
+   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+  }
+ }
 }
