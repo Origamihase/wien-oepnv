@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261219-0016, I20261219-0022, I20261219-0023, I20261219-0024, I20261219-0025"
+    "trafficInfoNameList": "I20261219-0016, I20261219-0022, I20261219-0024, I20261219-0025, I20261219-0026, I20261219-0027"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R3886-480, R293-474, R664-413, R773-413, R688-413, R665-413, R3528-413, R3527-413, R3529-413, R1792-463, R1694-463, R1797-463, R1796-463, R1794-463, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R3886-480, R293-474, R688-413, R773-413, R664-413, R665-413, R3528-413, R3529-413, R3527-413, R1792-463, R1794-463, R1796-463, R1797-463, R1694-463, R556-109, R526-109, R223-109, R524-109, R143-109, R47-0, R17-0, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -115,51 +115,6 @@
     "title": "U6: Fahrzeugausfall wegen Verunreinigung"
    },
    {
-    "alertCause": "defective vehicle",
-    "alertCauseId": 53,
-    "attributes": {
-     "relatedLineTypes": {
-      "30": "ptTram"
-     }
-    },
-    "description": "Linie 30: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
-    "descriptionHTML": "<p><strong>Linie 30:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Schadhaftes Fahrzeug.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p><strong>Linie 30:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Schadhaftes Fahrzeug.</p>",
-       "descriptionPlain": "Linie 30: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
-       "title": "30: Verspätungen"
-      }
-     }
-    ],
-    "name": "I20261219-0023",
-    "owner": "WL",
-    "parentName": "I20261219-0023",
-    "priority": "1",
-    "reasonId": 20,
-    "reasonName": "Schadhaftes Fahrzeug",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "30"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 130,
-      "lineName": "30",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-19T13:54:00.000+0100",
-     "lastUpdate": "2026-12-19T13:54:00.000+0100",
-     "resume": "2026-12-19T13:53:00.000+0100",
-     "start": "2026-12-19T13:53:00.000+0100"
-    },
-    "title": "30: Verspätungen"
-   },
-   {
     "alertCause": "accident",
     "alertCauseId": 77,
     "attributes": {
@@ -250,6 +205,119 @@
     "title": "5B: Verspätungen"
    },
    {
+    "alertCause": "vehicle on the line",
+    "alertCauseId": 71,
+    "attributes": {
+     "relatedLineTypes": {
+      "9": "ptTram"
+     }
+    },
+    "description": "Linie 9: Betrieb nur zwischen Gersthof und Rosensteingasse. Weiterfahrt bis Hernals, Wattgasse. Ersatz: Linie 10A. Voraussichtliche Dauer: 15:15 Uhr. Grund: Falschparker im Bereich Hormayrgasse 17.",
+    "descriptionHTML": "<p><strong>Linie 9:</strong><br>Betrieb nur zwischen Gersthof und Rosensteingasse.<br>Weiterfahrt bis Hernals, Wattgasse.</p><p>Ersatz: Linie 10A.</p><p>Voraussichtliche Dauer: 15:15 Uhr.</p><p>Grund: Falschparker im Bereich Hormayrgasse 17.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p><strong>Linie 9:</strong><br>Betrieb nur zwischen Gersthof und Rosensteingasse.<br>Weiterfahrt bis Hernals, Wattgasse.</p><p>Ersatz: Linie 10A.</p><p>Voraussichtliche Dauer: 15:15 Uhr.</p><p>Grund: Falschparker im Bereich Hormayrgasse 17.</p>",
+       "descriptionPlain": "Linie 9: Betrieb nur zwischen Gersthof und Rosensteingasse. Weiterfahrt bis Hernals, Wattgasse. Ersatz: Linie 10A. Voraussichtliche Dauer: 15:15 Uhr. Grund: Falschparker im Bereich Hormayrgasse 17.",
+       "title": "9: Falschparker"
+      }
+     }
+    ],
+    "location": "Hormayrgasse 17",
+    "name": "I20261219-0026",
+    "owner": "WL",
+    "parentName": "I20261219-0026",
+    "priority": "1",
+    "reasonId": 25,
+    "reasonName": "Falschparker",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "9"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 109,
+      "lineName": "9",
+      "vehicleType": "ptTram"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-19T14:42:00.000+0100",
+     "lastUpdate": "2026-12-19T14:50:00.000+0100",
+     "start": "2026-12-19T14:41:00.000+0100"
+    },
+    "title": "9: Falschparker"
+   },
+   {
+    "alertCause": "accident",
+    "alertCauseId": 77,
+    "attributes": {
+     "relatedLineTypes": {
+      "26A": "ptBusCity"
+     }
+    },
+    "description": "Linie 26A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsunfall.",
+    "descriptionHTML": "<p>Linie 26A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Verkehrsunfall.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 26A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Verkehrsunfall.</p>",
+       "descriptionPlain": "Linie 26A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsunfall.",
+       "title": "26A: Verspätungen"
+      }
+     }
+    ],
+    "name": "I20261219-0027",
+    "owner": "WL",
+    "parentName": "I20261219-0027",
+    "priority": "1",
+    "reasonId": 12,
+    "reasonName": "Verkehrsunfall",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "26A"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 426,
+      "lineName": "26A",
+      "vehicleType": "ptBusCity"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-19T14:59:00.000+0100",
+     "lastUpdate": "2026-12-19T14:59:00.000+0100",
+     "resume": "2026-12-19T14:58:00.000+0100",
+     "start": "2026-12-19T14:58:00.000+0100"
+    },
+    "title": "26A: Verspätungen"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Falschparker\nBetrieb ab Rosensteingasse ",
+    "name": "R143-109",
+    "owner": "WL",
+    "parentName": "R143-109",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "9"
+    ],
+    "relatedStops": [
+     143
+    ],
+    "time": {
+     "end": "2026-12-19T15:52:00.000+0100",
+     "start": "2026-12-19T14:52:42.000+0100"
+    },
+    "title": "Falschparker\nBetrieb ab Rosensteingasse "
+   },
+   {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
     "description": "Fahrtbehinderung\nVerkehrsunfall",
@@ -271,6 +339,26 @@
      "start": "2026-12-19T14:09:08.000+0100"
     },
     "title": "Fahrtbehinderung\nVerkehrsunfall"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Kein Halt\nbis 22:30 Uhr\nNo Stop\nuntil 10:30 PM",
+    "name": "R17-0",
+    "owner": "WL",
+    "parentName": "R17-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     17
+    ],
+    "time": {
+     "end": "2026-12-19T22:30:00.000+0100",
+     "start": "2026-12-19T15:00:12.000+0100"
+    },
+    "title": "Kein Halt\nbis 22:30 Uhr\nNo Stop\nuntil 10:30 PM"
    },
    {
     "alertCause": "undefined alert cause",
@@ -363,6 +451,29 @@
      "start": "2026-12-19T14:09:08.000+0100"
     },
     "title": "Fahrtbehinderung\nVerkehrsunfall"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Falschparker\nZüge halten Rosensteingasse 61",
+    "name": "R223-109",
+    "owner": "WL",
+    "parentName": "R223-109",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "9"
+    ],
+    "relatedStops": [
+     223
+    ],
+    "time": {
+     "end": "2026-12-19T15:51:00.000+0100",
+     "start": "2026-12-19T14:42:11.000+0100"
+    },
+    "title": "Falschparker\nZüge halten Rosensteingasse 61"
    },
    {
     "alertCause": "undefined alert cause",
@@ -478,6 +589,95 @@
      "start": "2026-12-18T00:00:20.000+0100"
     },
     "title": "Bauarbeiten\nBetrieb ab Vivariumstraße 2"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Kein Halt\nbis 22:30 Uhr\nNo Stop\nuntil 10:30 PM",
+    "name": "R47-0",
+    "owner": "WL",
+    "parentName": "R47-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     47
+    ],
+    "time": {
+     "end": "2026-12-19T22:30:00.000+0100",
+     "start": "2026-12-19T15:00:12.000+0100"
+    },
+    "title": "Kein Halt\nbis 22:30 Uhr\nNo Stop\nuntil 10:30 PM"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Falschparker\nBetrieb ab Rosensteingasse ",
+    "name": "R524-109",
+    "owner": "WL",
+    "parentName": "R524-109",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "9"
+    ],
+    "relatedStops": [
+     524
+    ],
+    "time": {
+     "end": "2026-12-19T15:52:00.000+0100",
+     "start": "2026-12-19T14:52:41.000+0100"
+    },
+    "title": "Falschparker\nBetrieb ab Rosensteingasse "
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Falschparker\nBetrieb ab Rosensteingasse ",
+    "name": "R526-109",
+    "owner": "WL",
+    "parentName": "R526-109",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "9"
+    ],
+    "relatedStops": [
+     526
+    ],
+    "time": {
+     "end": "2026-12-19T15:52:00.000+0100",
+     "start": "2026-12-19T14:42:10.000+0100"
+    },
+    "title": "Falschparker\nBetrieb ab Rosensteingasse "
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nFalschparker",
+    "name": "R556-109",
+    "owner": "WL",
+    "parentName": "R556-109",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "9"
+    ],
+    "relatedStops": [
+     556
+    ],
+    "time": {
+     "end": "2026-12-19T15:41:00.000+0100",
+     "start": "2026-12-19T14:42:10.000+0100"
+    },
+    "title": "Fahrtbehinderung\nFalschparker"
    },
    {
     "alertCause": "undefined alert cause",

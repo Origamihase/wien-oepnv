@@ -450,18 +450,18 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
-    "title": "30: Verspätungen",
-    "description": "Linie 30: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
+    "title": "26A: Verspätungen",
+    "description": "Linie 26A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsunfall.",
     "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "5f2a2fae3493a42bf7701e8c26733aff5ee3becce22e10a884c2b42fbdd68c80",
-    "pubDate": "2026-12-19T13:53:00+01:00",
-    "starts_at": "2026-12-19T13:53:00+01:00",
+    "guid": "7f9a2af401b97e330d7ac59be04b75db63099ba28a23d02de44b605e1ec65a5b",
+    "pubDate": "2026-12-19T14:58:00+01:00",
+    "starts_at": "2026-12-19T14:58:00+01:00",
     "ends_at": null,
-    "_identity": "wl|störung|L=30|D=2026-12-19|TK=30 verspätungen",
+    "_identity": "wl|störung|L=26A|D=2026-12-19|TK=26a verspätungen",
     "_wl_ids": [
-      "I20261219-0023"
+      "I20261219-0027"
     ],
-    "_incident_start": "2026-12-19T13:53:00+01:00"
+    "_incident_start": "2026-12-19T14:58:00+01:00"
   },
   {
     "source": "Wiener Linien",
@@ -534,6 +534,22 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
+    "title": "9: Falschparker Züge halten Rosensteingasse 61",
+    "description": "Linie 9: Betrieb nur zwischen Gersthof und Rosensteingasse. Weiterfahrt bis Hernals, Wattgasse. Ersatz: Linie 10A. Voraussichtliche Dauer: 15:15 Uhr. Grund: Falschparker im Bereich Hormayrgasse 17.",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "abc04ceb8ce4222ae87d913017de666c1c7b4270cf4d71087618d14cd9b72386",
+    "pubDate": "2026-12-19T14:41:00+01:00",
+    "starts_at": "2026-12-19T14:52:42+01:00",
+    "ends_at": null,
+    "_identity": "wl|störung|L=9|D=2026-12-19|TK=falschparker",
+    "_wl_ids": [
+      "I20261219-0026"
+    ],
+    "_incident_start": "2026-12-19T14:41:00+01:00"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
     "title": "U6: Fahrzeugausfall wegen Verunreinigung",
     "description": "Linie U6: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verunreinigung.",
     "link": "https://www.wienerlinien.at/betriebsinfo",
@@ -570,5 +586,17 @@
     "starts_at": "2026-09-14T04:00:00+02:00",
     "ends_at": "2026-12-31T23:59:00+01:00",
     "_identity": "wl|störung|L=|D=2026-09-14|TK=sperre"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
+    "title": "Kein Halt bis 22:30 Uhr No Stop until 10:30 PM",
+    "description": "Kein Halt\nbis 22:30 Uhr\nNo Stop\nuntil 10:30 PM",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "8baaf25da1720026bf66f8e81e3c681b629e5a2ff3761d499d75fcf5a7150774",
+    "pubDate": "2026-12-19T15:00:12+01:00",
+    "starts_at": "2026-12-19T15:00:12+01:00",
+    "ends_at": "2026-12-19T22:30:00+01:00",
+    "_identity": "wl|störung|L=|D=2026-12-19|TK=kein halt bis 22 30 uhr no stop until 10 30 pm"
   }
 ]
