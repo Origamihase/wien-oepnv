@@ -1,12 +1,12 @@
 {
  "version": 1,
  "description": "Feed-Wächter (scripts/feed_watch.py): the rules the last Update run broke, with the state the next run needs. A finding is a note; the feed is never changed. See docs/reference/feed_watch.md.",
- "updated": "2026-12-19T17:31:01.897930+00:00",
- "built": "2026-12-19T18:30:51+01:00",
+ "updated": "2026-12-19T18:00:55.127180+00:00",
+ "built": "2026-12-19T19:00:41+01:00",
  "findings": [],
  "rules": {},
  "previous_feed": {
-  "built": "2026-12-19T18:30:51+01:00",
+  "built": "2026-12-19T19:00:41+01:00",
   "items": [
    {
     "title": "66A: Rettungseinsatz",
@@ -21,7 +21,7 @@
     "time_line": "Seit 18:00"
    },
    {
-    "title": "40/41: Falschparker",
+    "title": "40: Falschparker",
     "time_line": "Seit 17:57"
    },
    {
@@ -37,16 +37,16 @@
     "time_line": "Seit 16:41"
    },
    {
-    "title": "U3: Polizeieinsatz",
-    "time_line": "Seit 16:30"
-   },
-   {
     "title": "9: Falschparker",
     "time_line": "Seit 16:58"
    },
    {
     "title": "13A: Advent-Einkaufssamstag",
     "time_line": "Seit 09:00"
+   },
+   {
+    "title": "S80: Wien Hütteldorf ↔ Wien Meidling",
+    "time_line": "Bis 11.12.2027"
    }
   ]
  },
@@ -6771,17 +6771,37 @@
     "oebb": 9,
     "wl": 54
    }
+  },
+  {
+   "t": "2026-12-19T18:00:55.127180+00:00",
+   "raw": {
+    "wl-stoerungen": 29,
+    "wl-hinweise": 53,
+    "oebb": 126,
+    "baustellen-linien": 30,
+    "baustellen-punkte": 7
+   },
+   "discarded": {
+    "wl": 15,
+    "oebb": 105,
+    "baustellen": 33
+   },
+   "cache": {
+    "baustellen": 2,
+    "oebb": 9,
+    "wl": 50
+   }
   }
  ],
  "fetch": {
   "wl": {
-   "last_ok": "2026-12-19T17:31:01.897930+00:00"
+   "last_ok": "2026-12-19T18:00:55.127180+00:00"
   },
   "oebb": {
-   "last_ok": "2026-12-19T17:31:01.897930+00:00"
+   "last_ok": "2026-12-19T18:00:55.127180+00:00"
   },
   "baustellen": {
-   "last_ok": "2026-12-19T17:31:01.897930+00:00"
+   "last_ok": "2026-12-19T18:00:55.127180+00:00"
   }
  }
 }
