@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261219-0007, I20261219-0008"
+    "trafficInfoNameList": "I20261219-0008, I20261219-0009"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R3886-480, R293-474, R665-413, R688-413, R773-413, R664-413, R3527-413, R3528-413, R3529-413, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R3886-480, R293-474, R688-413, R773-413, R664-413, R665-413, R3527-413, R3528-413, R3529-413, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -24,51 +24,6 @@
    }
   ],
   "trafficInfos": [
-   {
-    "alertCause": "vandalism",
-    "alertCauseId": 16,
-    "attributes": {
-     "relatedLineTypes": {
-      "U1": "ptMetro"
-     }
-    },
-    "description": "Linie U1: Unregelmäßige Intervalle in Richtung Leopoldau S U. Grund: Verunreinigung.",
-    "descriptionHTML": "<p><strong>Linie U1:</strong><br>Unregelmäßige Intervalle in Richtung Leopoldau S U.<br> <br><br>Grund: Verunreinigung.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p><strong>Linie U1:</strong><br>Unregelmäßige Intervalle in Richtung Leopoldau S U.<br> <br><br>Grund: Verunreinigung.</p>",
-       "descriptionPlain": "Linie U1: Unregelmäßige Intervalle in Richtung Leopoldau S U. Grund: Verunreinigung.",
-       "title": "U1: Fahrzeugausfall wegen Verunreinigung"
-      }
-     }
-    ],
-    "name": "I20261219-0007",
-    "owner": "WL",
-    "parentName": "I20261219-0007",
-    "priority": "1",
-    "reasonId": 36,
-    "reasonName": "Verunreinigung",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "U1"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 301,
-      "lineName": "U1",
-      "vehicleType": "ptMetro"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-19T09:05:00.000+0100",
-     "lastUpdate": "2026-12-19T09:05:00.000+0100",
-     "resume": "2026-12-19T09:04:00.000+0100",
-     "start": "2026-12-19T09:04:00.000+0100"
-    },
-    "title": "U1: Fahrzeugausfall wegen Verunreinigung"
-   },
    {
     "alertCause": "roadway damage",
     "alertCauseId": 67,
@@ -115,6 +70,51 @@
      "start": "2026-12-19T09:16:00.000+0100"
     },
     "title": "U2: Weichenschaden"
+   },
+   {
+    "alertCause": "defective vehicle",
+    "alertCauseId": 53,
+    "attributes": {
+     "relatedLineTypes": {
+      "U6": "ptMetro"
+     }
+    },
+    "description": "Linie U6: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
+    "descriptionHTML": "<p><strong>Linie U6:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Schadhaftes Fahrzeug.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p><strong>Linie U6:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Schadhaftes Fahrzeug.</p>",
+       "descriptionPlain": "Linie U6: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
+       "title": "U6: Verspätungen"
+      }
+     }
+    ],
+    "name": "I20261219-0009",
+    "owner": "WL",
+    "parentName": "I20261219-0009",
+    "priority": "1",
+    "reasonId": 20,
+    "reasonName": "Schadhaftes Fahrzeug",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "U6"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 306,
+      "lineName": "U6",
+      "vehicleType": "ptMetro"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-19T09:55:00.000+0100",
+     "lastUpdate": "2026-12-19T09:55:00.000+0100",
+     "resume": "2026-12-19T09:54:00.000+0100",
+     "start": "2026-12-19T09:54:00.000+0100"
+    },
+    "title": "U6: Verspätungen"
    },
    {
     "alertCause": "undefined alert cause",

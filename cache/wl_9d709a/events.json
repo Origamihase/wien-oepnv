@@ -458,22 +458,6 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
-    "title": "U1: Fahrzeugausfall wegen Verunreinigung",
-    "description": "Linie U1: Unregelmäßige Intervalle in Richtung Leopoldau S U. Grund: Verunreinigung.",
-    "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "af9c4e7dfe64957824293cf340ab30f93ea1d8527679c49cb435457dca4bcb47",
-    "pubDate": "2026-12-19T09:04:00+01:00",
-    "starts_at": "2026-12-19T09:04:00+01:00",
-    "ends_at": null,
-    "_identity": "wl|störung|L=U1|D=2026-12-19|TK=u1 fahrzeugausfall wegen verunreinigung",
-    "_wl_ids": [
-      "I20261219-0007"
-    ],
-    "_incident_start": "2026-12-19T09:04:00+01:00"
-  },
-  {
-    "source": "Wiener Linien",
-    "category": "Störung",
     "title": "U2: Weichenschaden",
     "description": "Die Linie U2 fährt derzeit zwischen den Stationen Stadion und Messe in beiden Richtungen über Gleis 2 und fährt daher unregelmäßig. Voraussichtliche Dauer: Nicht absehbar. Grund: Weichenschaden im Haltestellenbereich Krieau.",
     "link": "https://www.wienerlinien.at/betriebsinfo",
@@ -486,6 +470,22 @@
       "I20261219-0008"
     ],
     "_incident_start": "2026-12-19T09:16:00+01:00"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
+    "title": "U6: Verspätungen",
+    "description": "Linie U6: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "7372c47df614588c23190a3b67df161df4e4d2f811b00ee43371fce213e6463e",
+    "pubDate": "2026-12-19T09:54:00+01:00",
+    "starts_at": "2026-12-19T09:54:00+01:00",
+    "ends_at": null,
+    "_identity": "wl|störung|L=U6|D=2026-12-19|TK=u6 verspätungen",
+    "_wl_ids": [
+      "I20261219-0009"
+    ],
+    "_incident_start": "2026-12-19T09:54:00+01:00"
   },
   {
     "source": "Wiener Linien",
