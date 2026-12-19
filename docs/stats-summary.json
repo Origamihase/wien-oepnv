@@ -55,7 +55,7 @@
     },
     "total": 2063
   },
-  "generated_at": "2026-12-19T05:30:37+01:00",
+  "generated_at": "2026-12-19T06:01:07+01:00",
   "schema_version": 1,
   "stammstrecke": {
     "avg_delay_minutes": 0.84,
@@ -114,15 +114,15 @@
       },
       "peer_rows_required": 6,
       "poll": {
-        "last_success": "2026-12-19T05:30:32+01:00",
+        "last_success": "2026-12-19T06:00:58+01:00",
         "stale_hours": 3.0
       },
       "silence_hours": 1.0,
       "window_days": 30
     },
     "live": {
-      "avg_delay_minutes": 0.0,
-      "observations": 1,
+      "avg_delay_minutes": null,
+      "observations": 0,
       "window_minutes": 60
     },
     "max_delay_minutes": 203.0,
@@ -138,7 +138,7 @@
       "03": 32,
       "04": 99,
       "05": 187,
-      "06": 218,
+      "06": 219,
       "07": 265,
       "08": 380,
       "09": 357,
@@ -160,7 +160,7 @@
     "by_provider": {
       "Stadt Wien – Baustellen": 180,
       "VOR/VAO": 13,
-      "Wiener Linien": 6657,
+      "Wiener Linien": 6658,
       "ÖBB": 358
     },
     "by_weekday": {
@@ -169,10 +169,10 @@
       "Fr": 1218,
       "Mi": 1080,
       "Mo": 963,
-      "Sa": 902,
+      "Sa": 903,
       "So": 761
     },
-    "total": 7208
+    "total": 7209
   },
   "year": 2026
 }
