@@ -1,28 +1,16 @@
 {
  "version": 1,
  "description": "Feed-Wächter (scripts/feed_watch.py): the rules the last Update run broke, with the state the next run needs. A finding is a note; the feed is never changed. See docs/reference/feed_watch.md.",
- "updated": "2026-12-19T20:01:05.563149+00:00",
- "built": "2026-12-19T21:00:50+01:00",
+ "updated": "2026-12-19T20:30:43.237492+00:00",
+ "built": "2026-12-19T21:30:35+01:00",
  "findings": [],
  "rules": {},
  "previous_feed": {
-  "built": "2026-12-19T21:00:50+01:00",
+  "built": "2026-12-19T21:30:35+01:00",
   "items": [
    {
     "title": "5: Fahrzeugausfall wegen Verunreinigung",
     "time_line": "Seit 20:06"
-   },
-   {
-    "title": "10A/63A: Schadhafter PKW",
-    "time_line": "Seit 19:32"
-   },
-   {
-    "title": "5A: Falschparker",
-    "time_line": "Seit 19:23"
-   },
-   {
-    "title": "D: Rettungseinsatz",
-    "time_line": "Seit 19:15"
    },
    {
     "title": "S80: Wien Hütteldorf ↔ Wien Meidling",
@@ -47,6 +35,18 @@
    {
     "title": "74A: Viehmarktgasse",
     "time_line": "Seit 16.11."
+   },
+   {
+    "title": "1/71/D: Rathausplatz, Burgtheater",
+    "time_line": "Bis So 20.12."
+   },
+   {
+    "title": "80A: ÖBB-Bauarbeiten",
+    "time_line": "Seit 20.10."
+   },
+   {
+    "title": "1A/3A: Schwertgasse",
+    "time_line": "Seit 09.10."
    }
   ]
  },
@@ -6771,17 +6771,37 @@
     "oebb": 9,
     "wl": 43
    }
+  },
+  {
+   "t": "2026-12-19T20:30:43.237492+00:00",
+   "raw": {
+    "wl-stoerungen": 10,
+    "wl-hinweise": 53,
+    "oebb": 126,
+    "baustellen-linien": 30,
+    "baustellen-punkte": 7
+   },
+   "discarded": {
+    "wl": 15,
+    "oebb": 105,
+    "baustellen": 33
+   },
+   "cache": {
+    "baustellen": 2,
+    "oebb": 9,
+    "wl": 39
+   }
   }
  ],
  "fetch": {
   "wl": {
-   "last_ok": "2026-12-19T20:01:05.563149+00:00"
+   "last_ok": "2026-12-19T20:30:43.237492+00:00"
   },
   "oebb": {
-   "last_ok": "2026-12-19T20:01:05.563149+00:00"
+   "last_ok": "2026-12-19T20:30:43.237492+00:00"
   },
   "baustellen": {
-   "last_ok": "2026-12-19T20:01:05.563149+00:00"
+   "last_ok": "2026-12-19T20:30:43.237492+00:00"
   }
  }
 }
