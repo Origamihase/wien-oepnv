@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261219-0016, I20261219-0022, I20261219-0023"
+    "trafficInfoNameList": "I20261219-0016, I20261219-0022, I20261219-0023, I20261219-0024, I20261219-0025"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R3886-480, R293-474, R773-413, R664-413, R665-413, R688-413, R3528-413, R3529-413, R3527-413, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R3886-480, R293-474, R664-413, R773-413, R688-413, R665-413, R3528-413, R3527-413, R3529-413, R1792-463, R1694-463, R1797-463, R1796-463, R1794-463, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -158,6 +158,211 @@
      "start": "2026-12-19T13:53:00.000+0100"
     },
     "title": "30: Verspätungen"
+   },
+   {
+    "alertCause": "accident",
+    "alertCauseId": 77,
+    "attributes": {
+     "relatedLineTypes": {
+      "63A": "ptBusCity"
+     }
+    },
+    "description": "Linie 63A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsunfall.",
+    "descriptionHTML": "<p>Linie 63A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Verkehrsunfall.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 63A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Verkehrsunfall.</p>",
+       "descriptionPlain": "Linie 63A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsunfall.",
+       "title": "63A: Verkehrsunfall"
+      }
+     }
+    ],
+    "name": "I20261219-0024",
+    "owner": "WL",
+    "parentName": "I20261219-0024",
+    "priority": "1",
+    "reasonId": 12,
+    "reasonName": "Verkehrsunfall",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "63A"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 463,
+      "lineName": "63A",
+      "vehicleType": "ptBusCity"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-19T14:09:00.000+0100",
+     "lastUpdate": "2026-12-19T14:09:00.000+0100",
+     "resume": "2026-12-19T14:08:00.000+0100",
+     "start": "2026-12-19T14:08:00.000+0100"
+    },
+    "title": "63A: Verkehrsunfall"
+   },
+   {
+    "alertCause": "defective vehicle",
+    "alertCauseId": 53,
+    "attributes": {
+     "relatedLineTypes": {
+      "5B": "ptBusCity"
+     }
+    },
+    "description": "Linie 5B: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
+    "descriptionHTML": "<p>Linie 5B:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Schadhaftes Fahrzeug.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 5B:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Schadhaftes Fahrzeug.</p>",
+       "descriptionPlain": "Linie 5B: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
+       "title": "5B: Verspätungen"
+      }
+     }
+    ],
+    "name": "I20261219-0025",
+    "owner": "WL",
+    "parentName": "I20261219-0025",
+    "priority": "1",
+    "reasonId": 20,
+    "reasonName": "Schadhaftes Fahrzeug",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "5B"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 205,
+      "lineName": "5B",
+      "vehicleType": "ptBusCity"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-19T14:31:00.000+0100",
+     "lastUpdate": "2026-12-19T14:31:00.000+0100",
+     "resume": "2026-12-19T14:30:00.000+0100",
+     "start": "2026-12-19T14:30:00.000+0100"
+    },
+    "title": "5B: Verspätungen"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nVerkehrsunfall",
+    "name": "R1694-463",
+    "owner": "WL",
+    "parentName": "R1694-463",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "63A"
+    ],
+    "relatedStops": [
+     1694
+    ],
+    "time": {
+     "end": "2026-12-19T15:08:00.000+0100",
+     "start": "2026-12-19T14:09:08.000+0100"
+    },
+    "title": "Fahrtbehinderung\nVerkehrsunfall"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nVerkehrsunfall",
+    "name": "R1792-463",
+    "owner": "WL",
+    "parentName": "R1792-463",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "63A"
+    ],
+    "relatedStops": [
+     1792
+    ],
+    "time": {
+     "end": "2026-12-19T15:08:00.000+0100",
+     "start": "2026-12-19T14:09:08.000+0100"
+    },
+    "title": "Fahrtbehinderung\nVerkehrsunfall"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nVerkehrsunfall",
+    "name": "R1794-463",
+    "owner": "WL",
+    "parentName": "R1794-463",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "63A"
+    ],
+    "relatedStops": [
+     1794
+    ],
+    "time": {
+     "end": "2026-12-19T15:08:00.000+0100",
+     "start": "2026-12-19T14:09:08.000+0100"
+    },
+    "title": "Fahrtbehinderung\nVerkehrsunfall"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nVerkehrsunfall",
+    "name": "R1796-463",
+    "owner": "WL",
+    "parentName": "R1796-463",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "63A"
+    ],
+    "relatedStops": [
+     1796
+    ],
+    "time": {
+     "end": "2026-12-19T15:08:00.000+0100",
+     "start": "2026-12-19T14:09:08.000+0100"
+    },
+    "title": "Fahrtbehinderung\nVerkehrsunfall"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nVerkehrsunfall",
+    "name": "R1797-463",
+    "owner": "WL",
+    "parentName": "R1797-463",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "63A"
+    ],
+    "relatedStops": [
+     1797
+    ],
+    "time": {
+     "end": "2026-12-19T15:08:00.000+0100",
+     "start": "2026-12-19T14:09:08.000+0100"
+    },
+    "title": "Fahrtbehinderung\nVerkehrsunfall"
    },
    {
     "alertCause": "undefined alert cause",
