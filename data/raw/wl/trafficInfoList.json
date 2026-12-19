@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261219-0042-F01, I20261219-0044-F01, I20261219-0044-F02, I20261219-0043-F01, I20261219-0045-F01, I20261219-0046"
+    "trafficInfoNameList": "I20261219-0042-F01, I20261219-0044-F01, I20261219-0044-F02, I20261219-0046, I20261219-0043-F01"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R3886-480, R293-474, R17-0, R47-0, R1797-463, R1796-463, R1794-463, R1694-463, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R3886-480, R293-474, R17-0, R47-0, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -114,8 +114,8 @@
     "status": "active",
     "time": {
      "created": "2026-12-19T19:50:00.000+0100",
-     "lastUpdate": "2026-12-19T19:50:00.000+0100",
-     "resume": "2026-12-19T19:50:00.000+0100",
+     "end": "2026-12-19T21:15:00.000+0100",
+     "lastUpdate": "2026-12-19T20:59:00.000+0100",
      "start": "2026-12-19T19:23:00.000+0100"
     },
     "title": "5A: Falschparker"
@@ -213,54 +213,6 @@
     "title": "10A: Schadhafter PKW"
    },
    {
-    "alertCause": "defective vehicle",
-    "alertCauseId": 53,
-    "attributes": {
-     "relatedLineTypes": {
-      "U4": "ptMetro"
-     }
-    },
-    "description": "Linie U4: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie U4: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie U4: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie U4: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "U4: Schadhaftes Fahrzeug"
-      }
-     }
-    ],
-    "name": "I20261219-0045-F01",
-    "owner": "WL",
-    "parentName": "I20261219-0045",
-    "priority": "1",
-    "reasonId": 20,
-    "reasonName": "Schadhaftes Fahrzeug",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "U4"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 304,
-      "lineName": "U4",
-      "vehicleType": "ptMetro"
-     }
-    ],
-    "relatedStops": [
-     4415
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-19T19:55:00.000+0100",
-     "lastUpdate": "2026-12-19T19:55:00.000+0100",
-     "resume": "2026-12-19T19:55:00.000+0100",
-     "start": "2026-12-19T19:49:00.000+0100"
-    },
-    "title": "U4: Schadhaftes Fahrzeug"
-   },
-   {
     "alertCause": "vandalism",
     "alertCauseId": 16,
     "attributes": {
@@ -308,29 +260,6 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Schadhafter Pkw\nBetrieb ab Hans-Mandl-Berufschule",
-    "name": "R1694-463",
-    "owner": "WL",
-    "parentName": "R1694-463",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "63A"
-    ],
-    "relatedStops": [
-     1694
-    ],
-    "time": {
-     "end": "2026-12-19T20:35:00.000+0100",
-     "start": "2026-12-19T19:33:41.000+0100"
-    },
-    "title": "Schadhafter Pkw\nBetrieb ab Hans-Mandl-Berufschule"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
     "description": "Kein Halt\nbis 22:30 Uhr\nNo Stop\nuntil 10:30 PM",
     "name": "R17-0",
     "owner": "WL",
@@ -347,75 +276,6 @@
      "start": "2026-12-19T15:00:12.000+0100"
     },
     "title": "Kein Halt\nbis 22:30 Uhr\nNo Stop\nuntil 10:30 PM"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Schadhafter Pkw\nBetrieb ab Hans-Mandl-Berufschule",
-    "name": "R1794-463",
-    "owner": "WL",
-    "parentName": "R1794-463",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "63A"
-    ],
-    "relatedStops": [
-     1794
-    ],
-    "time": {
-     "end": "2026-12-19T20:35:00.000+0100",
-     "start": "2026-12-19T19:33:40.000+0100"
-    },
-    "title": "Schadhafter Pkw\nBetrieb ab Hans-Mandl-Berufschule"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nSchadhafter Pkw",
-    "name": "R1796-463",
-    "owner": "WL",
-    "parentName": "R1796-463",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "63A"
-    ],
-    "relatedStops": [
-     1796
-    ],
-    "time": {
-     "end": "2026-12-19T20:32:00.000+0100",
-     "start": "2026-12-19T19:33:40.000+0100"
-    },
-    "title": "Fahrtbehinderung\nSchadhafter Pkw"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nSchadhafter Pkw",
-    "name": "R1797-463",
-    "owner": "WL",
-    "parentName": "R1797-463",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "63A"
-    ],
-    "relatedStops": [
-     1797
-    ],
-    "time": {
-     "end": "2026-12-19T20:32:00.000+0100",
-     "start": "2026-12-19T19:33:40.000+0100"
-    },
-    "title": "Fahrtbehinderung\nSchadhafter Pkw"
    },
    {
     "alertCause": "undefined alert cause",
