@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261219-0004-F01, I20261219-0005-F01"
+    "trafficInfoNameList": "I20261219-0006"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R3886-480, R293-474, R421-106, R418-106, R420-106, R422-106, R423-106, R3434-106, R424-106, R411-106, R425-106, R571-110, R570-110, R1599-110, R1597-110, R1610-110, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R3886-480, R293-474, R773-413, R664-413, R665-413, R688-413, R3529-413, R3528-413, R3527-413, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -25,169 +25,49 @@
   ],
   "trafficInfos": [
    {
-    "alertCause": "emergency medical services",
-    "alertCauseId": 14,
+    "alertCause": "vandalism",
+    "alertCauseId": 16,
     "attributes": {
      "relatedLineTypes": {
-      "6": "ptTram"
+      "U4": "ptMetro"
      }
     },
-    "description": "Linie 6: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 6: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "description": "Linie U4: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verunreinigung.",
+    "descriptionHTML": "<p><strong>Linie U4:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Verunreinigung.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p>Linie 6: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 6: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "6: Rettungseinsatz"
+       "descriptionHtml": "<p><strong>Linie U4:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Verunreinigung.</p>",
+       "descriptionPlain": "Linie U4: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verunreinigung.",
+       "title": "U4: Fahrzeugausfall wegen Verunreinigung"
       }
      }
     ],
-    "name": "I20261219-0004-F01",
+    "name": "I20261219-0006",
     "owner": "WL",
-    "parentName": "I20261219-0004",
+    "parentName": "I20261219-0006",
     "priority": "1",
-    "reasonId": 9,
-    "reasonName": "Rettungseinsatz",
+    "reasonId": 36,
+    "reasonName": "Verunreinigung",
     "refTrafficInfoCategoryId": 2,
     "relatedLines": [
-     "6"
+     "U4"
     ],
     "relatedLinesDetails": [
      {
-      "lineId": 106,
-      "lineName": "6",
-      "vehicleType": "ptTram"
+      "lineId": 304,
+      "lineName": "U4",
+      "vehicleType": "ptMetro"
      }
-    ],
-    "relatedStops": [
-     3441
     ],
     "status": "active",
     "time": {
-     "created": "2026-12-19T07:51:00.000+0100",
-     "lastUpdate": "2026-12-19T07:51:00.000+0100",
-     "resume": "2026-12-19T07:51:00.000+0100",
-     "start": "2026-12-19T07:42:00.000+0100"
+     "created": "2026-12-19T08:37:00.000+0100",
+     "lastUpdate": "2026-12-19T08:37:00.000+0100",
+     "resume": "2026-12-19T08:36:00.000+0100",
+     "start": "2026-12-19T08:36:00.000+0100"
     },
-    "title": "6: Rettungseinsatz"
-   },
-   {
-    "alertCause": "police activity",
-    "alertCauseId": 3,
-    "attributes": {
-     "relatedLineTypes": {
-      "10": "ptTram"
-     }
-    },
-    "description": "Linie 10: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 10: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 10: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 10: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "10: Polizeieinsatz"
-      }
-     }
-    ],
-    "name": "I20261219-0005-F01",
-    "owner": "WL",
-    "parentName": "I20261219-0005",
-    "priority": "1",
-    "reasonId": 47,
-    "reasonName": "Polizeieinsatz",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "10"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 110,
-      "lineName": "10",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "relatedStops": [
-     569
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-19T08:05:00.000+0100",
-     "lastUpdate": "2026-12-19T08:05:00.000+0100",
-     "resume": "2026-12-19T08:05:00.000+0100",
-     "start": "2026-12-19T08:00:00.000+0100"
-    },
-    "title": "10: Polizeieinsatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nwegen Polizeieinsatz",
-    "name": "R1597-110",
-    "owner": "WL",
-    "parentName": "R1597-110",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "10"
-    ],
-    "relatedStops": [
-     1597
-    ],
-    "time": {
-     "end": "2026-12-19T09:00:00.000+0100",
-     "start": "2026-12-19T08:00:31.000+0100"
-    },
-    "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nwegen Polizeieinsatz",
-    "name": "R1599-110",
-    "owner": "WL",
-    "parentName": "R1599-110",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "10"
-    ],
-    "relatedStops": [
-     1599
-    ],
-    "time": {
-     "end": "2026-12-19T09:00:00.000+0100",
-     "start": "2026-12-19T08:00:31.000+0100"
-    },
-    "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nwegen Polizeieinsatz",
-    "name": "R1610-110",
-    "owner": "WL",
-    "parentName": "R1610-110",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "10"
-    ],
-    "relatedStops": [
-     1610
-    ],
-    "time": {
-     "end": "2026-12-19T09:00:00.000+0100",
-     "start": "2026-12-19T08:00:31.000+0100"
-    },
-    "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+    "title": "U4: Fahrzeugausfall wegen Verunreinigung"
    },
    {
     "alertCause": "undefined alert cause",
@@ -215,25 +95,71 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
-    "name": "R3434-106",
+    "description": "Advent-Einkaufssamstag \nBetrieb ab Kellermanngasse ",
+    "name": "R3527-413",
     "owner": "WL",
-    "parentName": "R3434-106",
+    "parentName": "R3527-413",
     "priority": "1",
     "reasonId": 0,
     "reasonName": "undefined",
     "refTrafficInfoCategoryId": 3,
     "relatedLines": [
-     "6"
+     "13A"
     ],
     "relatedStops": [
-     3434
+     3527
     ],
     "time": {
-     "end": "2026-12-19T08:45:00.000+0100",
-     "start": "2026-12-19T07:44:32.000+0100"
+     "end": "2026-12-19T20:00:00.000+0100",
+     "start": "2026-12-19T09:00:09.000+0100"
     },
-    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+    "title": "Advent-Einkaufssamstag \nBetrieb ab Kellermanngasse "
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Advent-Einkaufssamstag \nBetrieb ab Kellermanngasse ",
+    "name": "R3528-413",
+    "owner": "WL",
+    "parentName": "R3528-413",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "13A"
+    ],
+    "relatedStops": [
+     3528
+    ],
+    "time": {
+     "end": "2026-12-19T20:00:00.000+0100",
+     "start": "2026-12-19T09:00:09.000+0100"
+    },
+    "title": "Advent-Einkaufssamstag \nBetrieb ab Kellermanngasse "
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Advent-Einkaufssamstag \nBetrieb ab Kellermanngasse ",
+    "name": "R3529-413",
+    "owner": "WL",
+    "parentName": "R3529-413",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "13A"
+    ],
+    "relatedStops": [
+     3529
+    ],
+    "time": {
+     "end": "2026-12-19T20:00:00.000+0100",
+     "start": "2026-12-19T09:00:09.000+0100"
+    },
+    "title": "Advent-Einkaufssamstag \nBetrieb ab Kellermanngasse "
    },
    {
     "alertCause": "undefined alert cause",
@@ -261,232 +187,94 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
-    "name": "R411-106",
+    "description": "Umleitung zum Parlament, Volkstheater \nBetrieb ab Neubaugasse ",
+    "name": "R664-413",
     "owner": "WL",
-    "parentName": "R411-106",
+    "parentName": "R664-413",
     "priority": "1",
     "reasonId": 0,
     "reasonName": "undefined",
     "refTrafficInfoCategoryId": 3,
     "relatedLines": [
-     "6"
+     "13A"
     ],
     "relatedStops": [
-     411
+     664
     ],
     "time": {
-     "end": "2026-12-19T08:49:00.000+0100",
-     "start": "2026-12-19T07:49:29.000+0100"
+     "end": "2026-12-19T20:00:00.000+0100",
+     "start": "2026-12-19T09:00:07.000+0100"
     },
-    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+    "title": "Umleitung zum Parlament, Volkstheater \nBetrieb ab Neubaugasse "
    },
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
-    "name": "R418-106",
+    "description": "Advent-Einkaufssamstag\nBetrieb ab Neubausgasse U",
+    "name": "R665-413",
     "owner": "WL",
-    "parentName": "R418-106",
+    "parentName": "R665-413",
     "priority": "1",
     "reasonId": 0,
     "reasonName": "undefined",
     "refTrafficInfoCategoryId": 3,
     "relatedLines": [
-     "6"
+     "13A"
     ],
     "relatedStops": [
-     418
+     665
     ],
     "time": {
-     "end": "2026-12-19T08:45:00.000+0100",
-     "start": "2026-12-19T07:44:29.000+0100"
+     "end": "2026-12-19T20:00:00.000+0100",
+     "start": "2026-12-19T09:00:07.000+0100"
     },
-    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+    "title": "Advent-Einkaufssamstag\nBetrieb ab Neubausgasse U"
    },
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
-    "name": "R420-106",
+    "description": "Advent-Einkaufssamstag \nBetrieb ab Kellermanngasse ",
+    "name": "R688-413",
     "owner": "WL",
-    "parentName": "R420-106",
+    "parentName": "R688-413",
     "priority": "1",
     "reasonId": 0,
     "reasonName": "undefined",
     "refTrafficInfoCategoryId": 3,
     "relatedLines": [
-     "6"
+     "13A"
     ],
     "relatedStops": [
-     420
+     688
     ],
     "time": {
-     "end": "2026-12-19T08:45:00.000+0100",
-     "start": "2026-12-19T07:44:29.000+0100"
+     "end": "2026-12-19T20:00:00.000+0100",
+     "start": "2026-12-19T09:00:07.000+0100"
     },
-    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+    "title": "Advent-Einkaufssamstag \nBetrieb ab Kellermanngasse "
    },
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
-    "name": "R421-106",
+    "description": "Advent-Einkaufssamstag \nBetrieb ab Kellermanngasse ",
+    "name": "R773-413",
     "owner": "WL",
-    "parentName": "R421-106",
+    "parentName": "R773-413",
     "priority": "1",
     "reasonId": 0,
     "reasonName": "undefined",
     "refTrafficInfoCategoryId": 3,
     "relatedLines": [
-     "6"
+     "13A"
     ],
     "relatedStops": [
-     421
+     773
     ],
     "time": {
-     "end": "2026-12-19T08:45:00.000+0100",
-     "start": "2026-12-19T07:44:29.000+0100"
+     "end": "2026-12-19T20:00:00.000+0100",
+     "start": "2026-12-19T09:00:07.000+0100"
     },
-    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
-    "name": "R422-106",
-    "owner": "WL",
-    "parentName": "R422-106",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "6"
-    ],
-    "relatedStops": [
-     422
-    ],
-    "time": {
-     "end": "2026-12-19T08:45:00.000+0100",
-     "start": "2026-12-19T07:44:29.000+0100"
-    },
-    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
-    "name": "R423-106",
-    "owner": "WL",
-    "parentName": "R423-106",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "6"
-    ],
-    "relatedStops": [
-     423
-    ],
-    "time": {
-     "end": "2026-12-19T08:45:00.000+0100",
-     "start": "2026-12-19T07:44:29.000+0100"
-    },
-    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
-    "name": "R424-106",
-    "owner": "WL",
-    "parentName": "R424-106",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "6"
-    ],
-    "relatedStops": [
-     424
-    ],
-    "time": {
-     "end": "2026-12-19T08:49:00.000+0100",
-     "start": "2026-12-19T07:49:29.000+0100"
-    },
-    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
-    "name": "R425-106",
-    "owner": "WL",
-    "parentName": "R425-106",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "6"
-    ],
-    "relatedStops": [
-     425
-    ],
-    "time": {
-     "end": "2026-12-19T08:49:00.000+0100",
-     "start": "2026-12-19T07:49:29.000+0100"
-    },
-    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nwegen Polizeieinsatz",
-    "name": "R570-110",
-    "owner": "WL",
-    "parentName": "R570-110",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "10"
-    ],
-    "relatedStops": [
-     570
-    ],
-    "time": {
-     "end": "2026-12-19T09:00:00.000+0100",
-     "start": "2026-12-19T08:00:30.000+0100"
-    },
-    "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nwegen Polizeieinsatz",
-    "name": "R571-110",
-    "owner": "WL",
-    "parentName": "R571-110",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "10"
-    ],
-    "relatedStops": [
-     571
-    ],
-    "time": {
-     "end": "2026-12-19T09:00:00.000+0100",
-     "start": "2026-12-19T08:00:30.000+0100"
-    },
-    "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+    "title": "Advent-Einkaufssamstag \nBetrieb ab Kellermanngasse "
    },
    {
     "alertCause": "undefined alert cause",
