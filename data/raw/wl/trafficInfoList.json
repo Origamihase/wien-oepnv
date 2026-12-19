@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261219-0006"
+    "trafficInfoNameList": "I20261219-0007, I20261219-0008"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R3886-480, R293-474, R773-413, R664-413, R665-413, R688-413, R3529-413, R3528-413, R3527-413, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R3886-480, R293-474, R665-413, R688-413, R773-413, R664-413, R3527-413, R3528-413, R3529-413, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -29,45 +29,92 @@
     "alertCauseId": 16,
     "attributes": {
      "relatedLineTypes": {
-      "U4": "ptMetro"
+      "U1": "ptMetro"
      }
     },
-    "description": "Linie U4: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verunreinigung.",
-    "descriptionHTML": "<p><strong>Linie U4:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Verunreinigung.</p>",
+    "description": "Linie U1: Unregelmäßige Intervalle in Richtung Leopoldau S U. Grund: Verunreinigung.",
+    "descriptionHTML": "<p><strong>Linie U1:</strong><br>Unregelmäßige Intervalle in Richtung Leopoldau S U.<br> <br><br>Grund: Verunreinigung.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p><strong>Linie U4:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Verunreinigung.</p>",
-       "descriptionPlain": "Linie U4: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verunreinigung.",
-       "title": "U4: Fahrzeugausfall wegen Verunreinigung"
+       "descriptionHtml": "<p><strong>Linie U1:</strong><br>Unregelmäßige Intervalle in Richtung Leopoldau S U.<br> <br><br>Grund: Verunreinigung.</p>",
+       "descriptionPlain": "Linie U1: Unregelmäßige Intervalle in Richtung Leopoldau S U. Grund: Verunreinigung.",
+       "title": "U1: Fahrzeugausfall wegen Verunreinigung"
       }
      }
     ],
-    "name": "I20261219-0006",
+    "name": "I20261219-0007",
     "owner": "WL",
-    "parentName": "I20261219-0006",
+    "parentName": "I20261219-0007",
     "priority": "1",
     "reasonId": 36,
     "reasonName": "Verunreinigung",
     "refTrafficInfoCategoryId": 2,
     "relatedLines": [
-     "U4"
+     "U1"
     ],
     "relatedLinesDetails": [
      {
-      "lineId": 304,
-      "lineName": "U4",
+      "lineId": 301,
+      "lineName": "U1",
       "vehicleType": "ptMetro"
      }
     ],
     "status": "active",
     "time": {
-     "created": "2026-12-19T08:37:00.000+0100",
-     "lastUpdate": "2026-12-19T08:37:00.000+0100",
-     "resume": "2026-12-19T08:36:00.000+0100",
-     "start": "2026-12-19T08:36:00.000+0100"
+     "created": "2026-12-19T09:05:00.000+0100",
+     "lastUpdate": "2026-12-19T09:05:00.000+0100",
+     "resume": "2026-12-19T09:04:00.000+0100",
+     "start": "2026-12-19T09:04:00.000+0100"
     },
-    "title": "U4: Fahrzeugausfall wegen Verunreinigung"
+    "title": "U1: Fahrzeugausfall wegen Verunreinigung"
+   },
+   {
+    "alertCause": "roadway damage",
+    "alertCauseId": 67,
+    "attributes": {
+     "relatedLineTypes": {
+      "U2": "ptMetro"
+     }
+    },
+    "description": "Die Linie U2 fährt derzeit zwischen den Stationen Stadion und Messe in beiden Richtungen über Gleis 2 und fährt daher unregelmäßig. Voraussichtliche Dauer: Nicht absehbar. Grund: Weichenschaden im Haltestellenbereich Krieau.",
+    "descriptionHTML": "<p>Die Linie U2 fährt derzeit zwischen den Stationen Stadion und Messe in beiden Richtungen über Gleis 2 und fährt daher unregelmäßig.</p><p>Voraussichtliche Dauer: Nicht absehbar.</p><p>Grund: Weichenschaden im Haltestellenbereich Krieau.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Die Linie U2 fährt derzeit zwischen den Stationen Stadion und Messe in beiden Richtungen über Gleis 2 und fährt daher unregelmäßig.</p><p>Voraussichtliche Dauer: Nicht absehbar.</p><p>Grund: Weichenschaden im Haltestellenbereich Krieau.</p>",
+       "descriptionPlain": "Die Linie U2 fährt derzeit zwischen den Stationen Stadion und Messe in beiden Richtungen über Gleis 2 und fährt daher unregelmäßig. Voraussichtliche Dauer: Nicht absehbar. Grund: Weichenschaden im Haltestellenbereich Krieau.",
+       "title": "U2: Weichenschaden"
+      }
+     }
+    ],
+    "name": "I20261219-0008",
+    "owner": "WL",
+    "parentName": "I20261219-0008",
+    "priority": "1",
+    "reasonId": 39,
+    "reasonName": "Weichenschaden",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "U2"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 302,
+      "lineName": "U2",
+      "vehicleType": "ptMetro"
+     }
+    ],
+    "relatedStops": [
+     4258
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-19T09:19:00.000+0100",
+     "lastUpdate": "2026-12-19T09:19:00.000+0100",
+     "start": "2026-12-19T09:16:00.000+0100"
+    },
+    "title": "U2: Weichenschaden"
    },
    {
     "alertCause": "undefined alert cause",

@@ -458,18 +458,34 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
-    "title": "U4: Fahrzeugausfall wegen Verunreinigung",
-    "description": "Linie U4: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verunreinigung.",
+    "title": "U1: Fahrzeugausfall wegen Verunreinigung",
+    "description": "Linie U1: Unregelmäßige Intervalle in Richtung Leopoldau S U. Grund: Verunreinigung.",
     "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "448365311bf182806eaeb3cf767e2cccc008b815919a1a6d67d251ff4263ebde",
-    "pubDate": "2026-12-19T08:36:00+01:00",
-    "starts_at": "2026-12-19T08:36:00+01:00",
+    "guid": "af9c4e7dfe64957824293cf340ab30f93ea1d8527679c49cb435457dca4bcb47",
+    "pubDate": "2026-12-19T09:04:00+01:00",
+    "starts_at": "2026-12-19T09:04:00+01:00",
     "ends_at": null,
-    "_identity": "wl|störung|L=U4|D=2026-12-19|TK=u4 fahrzeugausfall wegen verunreinigung",
+    "_identity": "wl|störung|L=U1|D=2026-12-19|TK=u1 fahrzeugausfall wegen verunreinigung",
     "_wl_ids": [
-      "I20261219-0006"
+      "I20261219-0007"
     ],
-    "_incident_start": "2026-12-19T08:36:00+01:00"
+    "_incident_start": "2026-12-19T09:04:00+01:00"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
+    "title": "U2: Weichenschaden",
+    "description": "Die Linie U2 fährt derzeit zwischen den Stationen Stadion und Messe in beiden Richtungen über Gleis 2 und fährt daher unregelmäßig. Voraussichtliche Dauer: Nicht absehbar. Grund: Weichenschaden im Haltestellenbereich Krieau.",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "9ea08b17ad8ad4a4cc58e824c68f4203e3aa8b6a147cb0eea0a6b151a6f8eb57",
+    "pubDate": "2026-12-19T09:16:00+01:00",
+    "starts_at": "2026-12-19T09:16:00+01:00",
+    "ends_at": null,
+    "_identity": "wl|störung|L=U2|D=2026-12-19|TK=u2 weichenschaden",
+    "_wl_ids": [
+      "I20261219-0008"
+    ],
+    "_incident_start": "2026-12-19T09:16:00+01:00"
   },
   {
     "source": "Wiener Linien",
