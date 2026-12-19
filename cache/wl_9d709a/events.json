@@ -386,6 +386,22 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
+    "title": "10A: Fremder Verkehrsunfall",
+    "description": "Linie 10A: Fahrtbehinderung in Richtung Bahnhof Heiligenstadt S U. Voraussichtliche Dauer: 16:30 Uhr. Grund: Fremder Verkehrsunfall.",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "69bf84ed2d92c43fb9999e573aa34981c804f4c13f0177a30ce634d9c2393458",
+    "pubDate": "2026-12-19T15:57:00+01:00",
+    "starts_at": "2026-12-19T15:57:00+01:00",
+    "ends_at": null,
+    "_identity": "wl|störung|L=10A|D=2026-12-19|TK=10a fremder verkehrsunfall",
+    "_wl_ids": [
+      "I20261219-0028"
+    ],
+    "_incident_start": "2026-12-19T15:57:00+01:00"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
     "title": "13A: Advent-Einkaufssamstag Betrieb ab Kellermanngasse",
     "description": "Advent-Einkaufssamstag Betrieb ab Kellermanngasse",
     "link": "https://www.wienerlinien.at/betriebsinfo",
@@ -450,22 +466,6 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
-    "title": "63A: Verkehrsunfall",
-    "description": "Linie 63A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsunfall.",
-    "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "256dd0cdb2b1c0eb23186e5c51158dfe6e5a1b6abe24847907b9a52340324733",
-    "pubDate": "2026-12-19T14:08:00+01:00",
-    "starts_at": "2026-12-19T14:08:00+01:00",
-    "ends_at": null,
-    "_identity": "wl|störung|L=63A|D=2026-12-19|TK=63a verkehrsunfall",
-    "_wl_ids": [
-      "I20261219-0024"
-    ],
-    "_incident_start": "2026-12-19T14:08:00+01:00"
-  },
-  {
-    "source": "Wiener Linien",
-    "category": "Störung",
     "title": "74A: Einstieg Leberstraße vor S-Bahn-Gebäude",
     "description": "Bauarbeiten\nEinstieg Leberstraße vor S-Bahn-Gebäude",
     "link": "https://www.wienerlinien.at/betriebsinfo",
@@ -490,12 +490,12 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
-    "title": "9: Falschparker Züge halten Rosensteingasse 61",
+    "title": "9: Falschparker",
     "description": "Linie 9: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
     "link": "https://www.wienerlinien.at/betriebsinfo",
     "guid": "abc04ceb8ce4222ae87d913017de666c1c7b4270cf4d71087618d14cd9b72386",
     "pubDate": "2026-12-19T14:41:00+01:00",
-    "starts_at": "2026-12-19T14:52:42+01:00",
+    "starts_at": "2026-12-19T14:41:00+01:00",
     "ends_at": null,
     "_identity": "wl|störung|L=9|D=2026-12-19|TK=falschparker",
     "_wl_ids": [

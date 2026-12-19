@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261219-0024, I20261219-0027, I20261219-0026-F01"
+    "trafficInfoNameList": "I20261219-0027, I20261219-0026-F01, I20261219-0028"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R3886-480, R293-474, R664-413, R665-413, R688-413, R773-413, R3528-413, R3527-413, R3529-413, R556-109, R526-109, R223-109, R524-109, R143-109, R17-0, R47-0, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R3886-480, R293-474, R664-413, R665-413, R688-413, R773-413, R3528-413, R3527-413, R3529-413, R47-0, R17-0, R2988-410, R2961-410, R1206-410, R2986-410, R2987-410, R2960-410, R2989-410, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -24,51 +24,6 @@
    }
   ],
   "trafficInfos": [
-   {
-    "alertCause": "accident",
-    "alertCauseId": 77,
-    "attributes": {
-     "relatedLineTypes": {
-      "63A": "ptBusCity"
-     }
-    },
-    "description": "Linie 63A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsunfall.",
-    "descriptionHTML": "<p>Linie 63A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Verkehrsunfall.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 63A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Verkehrsunfall.</p>",
-       "descriptionPlain": "Linie 63A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsunfall.",
-       "title": "63A: Verkehrsunfall"
-      }
-     }
-    ],
-    "name": "I20261219-0024",
-    "owner": "WL",
-    "parentName": "I20261219-0024",
-    "priority": "1",
-    "reasonId": 12,
-    "reasonName": "Verkehrsunfall",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "63A"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 463,
-      "lineName": "63A",
-      "vehicleType": "ptBusCity"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-19T14:09:00.000+0100",
-     "lastUpdate": "2026-12-19T14:09:00.000+0100",
-     "resume": "2026-12-19T14:08:00.000+0100",
-     "start": "2026-12-19T14:08:00.000+0100"
-    },
-    "title": "63A: Verkehrsunfall"
-   },
    {
     "alertCause": "vehicle on the line",
     "alertCauseId": 71,
@@ -161,27 +116,71 @@
     "title": "26A: Verspätungen"
    },
    {
+    "alertCause": "accident",
+    "alertCauseId": 77,
+    "attributes": {
+     "relatedLineTypes": {
+      "10A": "ptBusCity"
+     }
+    },
+    "description": "Linie 10A: Fahrtbehinderung in Richtung Bahnhof Heiligenstadt S U. Voraussichtliche Dauer: 16:30 Uhr. Grund: Fremder Verkehrsunfall.",
+    "descriptionHTML": "<p>Linie 10A:<br>Fahrtbehinderung in Richtung Bahnhof Heiligenstadt S U.</p><p>Voraussichtliche Dauer: 16:30 Uhr.</p><p>Grund: Fremder Verkehrsunfall.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 10A:<br>Fahrtbehinderung in Richtung Bahnhof Heiligenstadt S U.</p><p>Voraussichtliche Dauer: 16:30 Uhr.</p><p>Grund: Fremder Verkehrsunfall.</p>",
+       "descriptionPlain": "Linie 10A: Fahrtbehinderung in Richtung Bahnhof Heiligenstadt S U. Voraussichtliche Dauer: 16:30 Uhr. Grund: Fremder Verkehrsunfall.",
+       "title": "10A: Fremder Verkehrsunfall"
+      }
+     }
+    ],
+    "name": "I20261219-0028",
+    "owner": "WL",
+    "parentName": "I20261219-0028",
+    "priority": "1",
+    "reasonId": 13,
+    "reasonName": "Fremder Verkehrsunfall",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "10A"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 410,
+      "lineName": "10A",
+      "vehicleType": "ptBusCity"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-19T15:58:00.000+0100",
+     "lastUpdate": "2026-12-19T15:58:00.000+0100",
+     "start": "2026-12-19T15:57:00.000+0100"
+    },
+    "title": "10A: Fremder Verkehrsunfall"
+   },
+   {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Falschparker\nBetrieb ab Rosensteingasse ",
-    "name": "R143-109",
+    "description": "Fahrtbehinderung\nFremder Verkehrsunfall",
+    "name": "R1206-410",
     "owner": "WL",
-    "parentName": "R143-109",
+    "parentName": "R1206-410",
     "priority": "1",
     "reasonId": 0,
     "reasonName": "undefined",
     "refTrafficInfoCategoryId": 3,
     "relatedLines": [
-     "9"
+     "10A"
     ],
     "relatedStops": [
-     143
+     1206
     ],
     "time": {
-     "end": "2026-12-19T15:52:00.000+0100",
-     "start": "2026-12-19T14:52:42.000+0100"
+     "end": "2026-12-19T16:58:00.000+0100",
+     "start": "2026-12-19T15:58:20.000+0100"
     },
-    "title": "Falschparker\nBetrieb ab Rosensteingasse "
+    "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
    },
    {
     "alertCause": "undefined alert cause",
@@ -206,29 +205,6 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Falschparker\nZüge halten Rosensteingasse 61",
-    "name": "R223-109",
-    "owner": "WL",
-    "parentName": "R223-109",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "9"
-    ],
-    "relatedStops": [
-     223
-    ],
-    "time": {
-     "end": "2026-12-19T15:51:00.000+0100",
-     "start": "2026-12-19T14:42:11.000+0100"
-    },
-    "title": "Falschparker\nZüge halten Rosensteingasse 61"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
     "description": "Bauarbeiten\nEinstieg Leberstraße vor S-Bahn-Gebäude",
     "name": "R293-474",
     "owner": "WL",
@@ -248,6 +224,144 @@
      "start": "2026-12-19T00:00:28.000+0100"
     },
     "title": "Bauarbeiten\nEinstieg Leberstraße vor S-Bahn-Gebäude"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nFremder Verkehrsunfall",
+    "name": "R2960-410",
+    "owner": "WL",
+    "parentName": "R2960-410",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "10A"
+    ],
+    "relatedStops": [
+     2960
+    ],
+    "time": {
+     "end": "2026-12-19T16:58:00.000+0100",
+     "start": "2026-12-19T15:58:20.000+0100"
+    },
+    "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nFremder Verkehrsunfall",
+    "name": "R2961-410",
+    "owner": "WL",
+    "parentName": "R2961-410",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "10A"
+    ],
+    "relatedStops": [
+     2961
+    ],
+    "time": {
+     "end": "2026-12-19T16:58:00.000+0100",
+     "start": "2026-12-19T15:58:20.000+0100"
+    },
+    "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nFremder Verkehrsunfall",
+    "name": "R2986-410",
+    "owner": "WL",
+    "parentName": "R2986-410",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "10A"
+    ],
+    "relatedStops": [
+     2986
+    ],
+    "time": {
+     "end": "2026-12-19T16:58:00.000+0100",
+     "start": "2026-12-19T15:58:20.000+0100"
+    },
+    "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nFremder Verkehrsunfall",
+    "name": "R2987-410",
+    "owner": "WL",
+    "parentName": "R2987-410",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "10A"
+    ],
+    "relatedStops": [
+     2987
+    ],
+    "time": {
+     "end": "2026-12-19T16:58:00.000+0100",
+     "start": "2026-12-19T15:58:20.000+0100"
+    },
+    "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nFremder Verkehrsunfall",
+    "name": "R2988-410",
+    "owner": "WL",
+    "parentName": "R2988-410",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "10A"
+    ],
+    "relatedStops": [
+     2988
+    ],
+    "time": {
+     "end": "2026-12-19T16:58:00.000+0100",
+     "start": "2026-12-19T15:58:20.000+0100"
+    },
+    "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nFremder Verkehrsunfall",
+    "name": "R2989-410",
+    "owner": "WL",
+    "parentName": "R2989-410",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "10A"
+    ],
+    "relatedStops": [
+     2989
+    ],
+    "time": {
+     "end": "2026-12-19T16:58:00.000+0100",
+     "start": "2026-12-19T15:58:20.000+0100"
+    },
+    "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
    },
    {
     "alertCause": "undefined alert cause",
@@ -360,75 +474,6 @@
      "start": "2026-12-19T15:00:12.000+0100"
     },
     "title": "Kein Halt\nbis 22:30 Uhr\nNo Stop\nuntil 10:30 PM"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Falschparker\nBetrieb ab Rosensteingasse ",
-    "name": "R524-109",
-    "owner": "WL",
-    "parentName": "R524-109",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "9"
-    ],
-    "relatedStops": [
-     524
-    ],
-    "time": {
-     "end": "2026-12-19T15:52:00.000+0100",
-     "start": "2026-12-19T14:52:41.000+0100"
-    },
-    "title": "Falschparker\nBetrieb ab Rosensteingasse "
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Falschparker\nBetrieb ab Rosensteingasse ",
-    "name": "R526-109",
-    "owner": "WL",
-    "parentName": "R526-109",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "9"
-    ],
-    "relatedStops": [
-     526
-    ],
-    "time": {
-     "end": "2026-12-19T15:52:00.000+0100",
-     "start": "2026-12-19T14:42:10.000+0100"
-    },
-    "title": "Falschparker\nBetrieb ab Rosensteingasse "
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nFalschparker",
-    "name": "R556-109",
-    "owner": "WL",
-    "parentName": "R556-109",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "9"
-    ],
-    "relatedStops": [
-     556
-    ],
-    "time": {
-     "end": "2026-12-19T15:41:00.000+0100",
-     "start": "2026-12-19T14:42:10.000+0100"
-    },
-    "title": "Fahrtbehinderung\nFalschparker"
    },
    {
     "alertCause": "undefined alert cause",
