@@ -3,9 +3,41 @@
  "description": "Display-board tickers (stoerungkurz) of Wiener-Linien incidents WL marked resolved. src/providers/wl_resolved.py drops them while WL still sends them; key = name|start|title. owners: name|start of each ticker -> the incident its start dates, the ticker's title then and, for a ticker rewritten for a newer incident, that incident's begin (rewritten_starts).",
  "tickers": [],
  "owners": {
+  "R1336-142|2026-12-19T12:33:59.000+0100": {
+   "incident": "I20261219-0018",
+   "title": "Fahrtbehinderung\nFalschparker"
+  },
   "R1342-142|2026-12-19T12:23:28.000+0100": {
    "incident": "I20261219-0018",
    "title": "Fahrtbehinderung\nFalschparker"
+  },
+  "R1362-102|2026-12-19T12:35:59.000+0100": {
+   "incident": "I20261219-0020",
+   "title": "Fremdunfall\nBetrieb ab Mayssengasse "
+  },
+  "R1363-102|2026-12-19T12:35:59.000+0100": {
+   "incident": "I20261219-0020",
+   "title": "Fremdunfall\nBetrieb ab Mayssengasse "
+  },
+  "R1364-102|2026-12-19T12:35:59.000+0100": {
+   "incident": "I20261219-0020",
+   "title": "Fremdunfall\nBetrieb ab Mayssengasse "
+  },
+  "R1365-102|2026-12-19T12:35:59.000+0100": {
+   "incident": "I20261219-0020",
+   "title": "Fremdunfall\nBetrieb ab Mayssengasse "
+  },
+  "R1366-102|2026-12-19T12:36:29.000+0100": {
+   "incident": "I20261219-0020",
+   "title": "Fremdunfall\nBetrieb ab Mayssengasse "
+  },
+  "R1367-102|2026-12-19T12:36:29.000+0100": {
+   "incident": "I20261219-0020",
+   "title": "Fremdunfall\nBetrieb ab Mayssengasse "
+  },
+  "R1368-102|2026-12-19T12:38:29.000+0100": {
+   "incident": "I20261219-0020",
+   "title": "Fremdunfall\nZüge halten bei Linie 9"
   },
   "R1378-146|2026-12-19T12:22:27.000+0100": {
    "incident": "I20261219-0017",
@@ -43,9 +75,33 @@
    "incident": "I20261219-0018",
    "title": "Fahrtbehinderung\nFalschparker"
   },
+  "R150-142|2026-12-19T12:33:58.000+0100": {
+   "incident": "I20261219-0018",
+   "title": "Fahrtbehinderung\nFalschparker"
+  },
+  "R188-142|2026-12-19T12:33:58.000+0100": {
+   "incident": "I20261219-0018",
+   "title": "Fahrtbehinderung\nFalschparker"
+  },
   "R493-142|2026-12-19T12:23:26.000+0100": {
    "incident": "I20261219-0018",
    "title": "Fahrtbehinderung\nFalschparker"
+  },
+  "R548-102|2026-12-19T12:35:58.000+0100": {
+   "incident": "I20261219-0020",
+   "title": "Fremder Verkehrsunfall\nUmleitung über 9 und 42"
+  },
+  "R560-102|2026-12-19T12:30:57.000+0100": {
+   "incident": "I20261219-0020",
+   "title": "Fremdunfall\nZüge halten Passinggasse "
+  },
+  "R561-102|2026-12-19T12:37:58.000+0100": {
+   "incident": "I20261219-0020",
+   "title": "Fremdunfall\nBetrieb ab Mayssengasse "
+  },
+  "R562-102|2026-12-19T12:37:58.000+0100": {
+   "incident": "I20261219-0020",
+   "title": "Fremdunfall\nBetrieb ab Mayssengasse "
   },
   "R564-146|2026-12-19T12:22:26.000+0100": {
    "incident": "I20261219-0017",
@@ -53,6 +109,10 @@
   },
   "R565-146|2026-12-19T12:22:26.000+0100": {
    "incident": "I20261219-0017",
+   "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
+  },
+  "R588-102|2026-12-19T12:35:58.000+0100": {
+   "incident": "I20261219-0020",
    "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
   }
  }
