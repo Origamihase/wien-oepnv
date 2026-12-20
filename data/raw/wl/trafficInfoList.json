@@ -6,7 +6,7 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261220-0009, I20261220-0010"
+    "trafficInfoNameList": "I20261220-0010-F01, I20261220-0010-F02"
    },
    {
     "id": 3,
@@ -25,71 +25,25 @@
   ],
   "trafficInfos": [
    {
-    "alertCause": "defective vehicle",
-    "alertCauseId": 53,
-    "attributes": {
-     "relatedLineTypes": {
-      "17A": "ptBusCity"
-     }
-    },
-    "description": "Linie 17A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
-    "descriptionHTML": "<p>Linie 17A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Schadhaftes Fahrzeug.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 17A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Schadhaftes Fahrzeug.</p>",
-       "descriptionPlain": "Linie 17A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
-       "title": "17A: Verspätungen"
-      }
-     }
-    ],
-    "name": "I20261220-0009",
-    "owner": "WL",
-    "parentName": "I20261220-0009",
-    "priority": "1",
-    "reasonId": 20,
-    "reasonName": "Schadhaftes Fahrzeug",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "17A"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 417,
-      "lineName": "17A",
-      "vehicleType": "ptBusCity"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-20T10:06:00.000+0100",
-     "lastUpdate": "2026-12-20T10:06:00.000+0100",
-     "resume": "2026-12-20T10:05:00.000+0100",
-     "start": "2026-12-20T10:05:00.000+0100"
-    },
-    "title": "17A: Verspätungen"
-   },
-   {
     "alertCause": "police activity",
     "alertCauseId": 3,
     "attributes": {
      "relatedLineTypes": {
-      "U4": "ptMetro",
       "U6": "ptMetro"
      }
     },
-    "description": "Linie U4: Fahrtbehinderung in beiden Richtungen. Linie U6: Fahrtbehinderung in beiden Richtungen. Voraussichtliche Dauer: 10:50 Uhr. Grund: Polizeieinsatz im Haltestellenbereich Gumpendorfer Straße.",
-    "descriptionHTML": "<p><strong>Linie U4:</strong><br>Fahrtbehinderung in beiden Richtungen.<br><br><strong>Linie U6:</strong><br>Fahrtbehinderung in beiden Richtungen.<br></p><p>Voraussichtliche Dauer: 10:50 Uhr.</p><p>Grund: Polizeieinsatz im Haltestellenbereich Gumpendorfer Straße.</p>",
+    "description": "Linie U6: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie U6: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p><strong>Linie U4:</strong><br>Fahrtbehinderung in beiden Richtungen.<br><br><strong>Linie U6:</strong><br>Fahrtbehinderung in beiden Richtungen.<br></p><p>Voraussichtliche Dauer: 10:50 Uhr.</p><p>Grund: Polizeieinsatz im Haltestellenbereich Gumpendorfer Straße.</p>",
-       "descriptionPlain": "Linie U4: Fahrtbehinderung in beiden Richtungen. Linie U6: Fahrtbehinderung in beiden Richtungen. Voraussichtliche Dauer: 10:50 Uhr. Grund: Polizeieinsatz im Haltestellenbereich Gumpendorfer Straße.",
-       "title": "U6, U4: Polizeieinsatz"
+       "descriptionHtml": "<p>Linie U6: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie U6: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "U6: Polizeieinsatz"
       }
      }
     ],
-    "name": "I20261220-0010",
+    "name": "I20261220-0010-F01",
     "owner": "WL",
     "parentName": "I20261220-0010",
     "priority": "1",
@@ -97,15 +51,9 @@
     "reasonName": "Polizeieinsatz",
     "refTrafficInfoCategoryId": 2,
     "relatedLines": [
-     "U4",
      "U6"
     ],
     "relatedLinesDetails": [
-     {
-      "lineId": 304,
-      "lineName": "U4",
-      "vehicleType": "ptMetro"
-     },
      {
       "lineId": 306,
       "lineName": "U6",
@@ -117,11 +65,60 @@
     ],
     "status": "active",
     "time": {
-     "created": "2026-12-20T10:17:00.000+0100",
-     "lastUpdate": "2026-12-20T10:23:00.000+0100",
+     "created": "2026-12-20T10:31:00.000+0100",
+     "lastUpdate": "2026-12-20T10:31:00.000+0100",
+     "resume": "2026-12-20T10:31:00.000+0100",
      "start": "2026-12-20T10:16:00.000+0100"
     },
-    "title": "U6, U4: Polizeieinsatz"
+    "title": "U6: Polizeieinsatz"
+   },
+   {
+    "alertCause": "police activity",
+    "alertCauseId": 3,
+    "attributes": {
+     "relatedLineTypes": {
+      "U4": "ptMetro"
+     }
+    },
+    "description": "Linie U4: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie U4: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie U4: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie U4: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "U4: Polizeieinsatz"
+      }
+     }
+    ],
+    "name": "I20261220-0010-F02",
+    "owner": "WL",
+    "parentName": "I20261220-0010",
+    "priority": "1",
+    "reasonId": 47,
+    "reasonName": "Polizeieinsatz",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "U4"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 304,
+      "lineName": "U4",
+      "vehicleType": "ptMetro"
+     }
+    ],
+    "relatedStops": [
+     4618
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-20T10:31:00.000+0100",
+     "lastUpdate": "2026-12-20T10:31:00.000+0100",
+     "resume": "2026-12-20T10:31:00.000+0100",
+     "start": "2026-12-20T10:16:00.000+0100"
+    },
+    "title": "U4: Polizeieinsatz"
    },
    {
     "alertCause": "undefined alert cause",
