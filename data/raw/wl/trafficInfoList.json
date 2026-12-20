@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261220-0018-F01, I20261220-0019"
+    "trafficInfoNameList": "I20261220-0019-F01"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R3886-480, R293-474, R17-0, R47-0, R2035-111, R2036-111, R418-111, R2584-111, R2033-111, R2034-111, R415-111, R416-111, R2036-171, R2038-171, R2033-171, R2034-171, R2035-171, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R3886-480, R293-474, R47-0, R17-0, R2035-111, R2036-111, R418-111, R2584-111, R2033-111, R2034-111, R415-111, R416-111, R2036-171, R2038-171, R2033-171, R2034-171, R2035-171, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -25,54 +25,6 @@
   ],
   "trafficInfos": [
    {
-    "alertCause": "accident",
-    "alertCauseId": 77,
-    "attributes": {
-     "relatedLineTypes": {
-      "11": "ptTram"
-     }
-    },
-    "description": "Linie 11: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 11: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 11: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 11: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "11: Verkehrsunfall"
-      }
-     }
-    ],
-    "name": "I20261220-0018-F01",
-    "owner": "WL",
-    "parentName": "I20261220-0018",
-    "priority": "1",
-    "reasonId": 12,
-    "reasonName": "Verkehrsunfall",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "11"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 111,
-      "lineName": "11",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "relatedStops": [
-     2025
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-20T17:08:00.000+0100",
-     "lastUpdate": "2026-12-20T17:08:00.000+0100",
-     "resume": "2026-12-20T17:08:00.000+0100",
-     "start": "2026-12-20T17:03:00.000+0100"
-    },
-    "title": "11: Verkehrsunfall"
-   },
-   {
     "alertCause": "miscellaneous",
     "alertCauseId": 137,
     "attributes": {
@@ -80,18 +32,18 @@
       "U6": "ptMetro"
      }
     },
-    "description": "Linie U6: Fahrtbehinderung in beiden Richtungen. Voraussichtliche Dauer: 17:50 Uht. Grund: Betriebsstörung im Haltestellenbereich Bahnhof Meidling.",
-    "descriptionHTML": "<p><strong>Linie U6:</strong><br>Fahrtbehinderung in beiden Richtungen.<br></p><p>Voraussichtliche Dauer: 17:50 Uht.</p><p>Grund: Betriebsstörung im Haltestellenbereich Bahnhof Meidling.</p>",
+    "description": "Linie U6: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie U6: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p><strong>Linie U6:</strong><br>Fahrtbehinderung in beiden Richtungen.<br></p><p>Voraussichtliche Dauer: 17:50 Uht.</p><p>Grund: Betriebsstörung im Haltestellenbereich Bahnhof Meidling.</p>",
-       "descriptionPlain": "Linie U6: Fahrtbehinderung in beiden Richtungen. Voraussichtliche Dauer: 17:50 Uht. Grund: Betriebsstörung im Haltestellenbereich Bahnhof Meidling.",
+       "descriptionHtml": "<p>Linie U6: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie U6: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
        "title": "U6: Betriebsstörung"
       }
      }
     ],
-    "name": "I20261220-0019",
+    "name": "I20261220-0019-F01",
     "owner": "WL",
     "parentName": "I20261220-0019",
     "priority": "1",
@@ -113,8 +65,9 @@
     ],
     "status": "active",
     "time": {
-     "created": "2026-12-20T17:28:00.000+0100",
-     "lastUpdate": "2026-12-20T17:28:00.000+0100",
+     "created": "2026-12-20T17:33:00.000+0100",
+     "lastUpdate": "2026-12-20T17:33:00.000+0100",
+     "resume": "2026-12-20T17:33:00.000+0100",
      "start": "2026-12-20T17:28:00.000+0100"
     },
     "title": "U6: Betriebsstörung"
