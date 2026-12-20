@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261220-0032"
+    "trafficInfoNameList": "I20261220-0032-F01"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R3886-480, R293-474, R697-413, R698-413, R699-413, R773-413, R695-413, R696-413, R3528-413, R3527-413, R2639-459, R1678-459, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R3886-480, R293-474, R698-413, R695-413, R696-413, R697-413, R699-413, R773-413, R3527-413, R3528-413, R2639-459, R1678-459, R1687-459, R1685-459, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -32,19 +32,19 @@
       "59A": "ptBusCity"
      }
     },
-    "description": "Linie 59A: Fahrtbehinderung in Richtung Oper, Karlsplatz U. Voraussichtliche Dauer: 22:55 Uhr. Grund: Rettungseinsatz im Bereich Schönbrunner Straße.",
-    "descriptionHTML": "<p>Linie 59A:<br>Fahrtbehinderung in Richtung Oper, Karlsplatz U.</p><p>Voraussichtliche Dauer: 22:55 Uhr.</p><p>Grund: Rettungseinsatz im Bereich Schönbrunner Straße.</p>",
+    "description": "Linie 59A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 59A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p>Linie 59A:<br>Fahrtbehinderung in Richtung Oper, Karlsplatz U.</p><p>Voraussichtliche Dauer: 22:55 Uhr.</p><p>Grund: Rettungseinsatz im Bereich Schönbrunner Straße.</p>",
-       "descriptionPlain": "Linie 59A: Fahrtbehinderung in Richtung Oper, Karlsplatz U. Voraussichtliche Dauer: 22:55 Uhr. Grund: Rettungseinsatz im Bereich Schönbrunner Straße.",
+       "descriptionHtml": "<p>Linie 59A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 59A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
        "title": "59A: Rettungseinsatz"
       }
      }
     ],
     "location": "Schönbrunner Straße",
-    "name": "I20261220-0032",
+    "name": "I20261220-0032-F01",
     "owner": "WL",
     "parentName": "I20261220-0032",
     "priority": "1",
@@ -63,8 +63,9 @@
     ],
     "status": "active",
     "time": {
-     "created": "2026-12-20T22:26:00.000+0100",
-     "lastUpdate": "2026-12-20T22:26:00.000+0100",
+     "created": "2026-12-20T22:38:00.000+0100",
+     "end": "2026-12-20T23:07:00.000+0100",
+     "lastUpdate": "2026-12-20T22:40:00.000+0100",
      "start": "2026-12-20T22:22:00.000+0100"
     },
     "title": "59A: Rettungseinsatz"
@@ -89,6 +90,52 @@
     "time": {
      "end": "2026-12-20T23:27:00.000+0100",
      "start": "2026-12-20T22:28:06.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
+    "name": "R1685-459",
+    "owner": "WL",
+    "parentName": "R1685-459",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "59A"
+    ],
+    "relatedStops": [
+     1685
+    ],
+    "time": {
+     "end": "2026-12-20T23:33:00.000+0100",
+     "start": "2026-12-20T22:34:07.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
+    "name": "R1687-459",
+    "owner": "WL",
+    "parentName": "R1687-459",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "59A"
+    ],
+    "relatedStops": [
+     1687
+    ],
+    "time": {
+     "end": "2026-12-20T23:32:00.000+0100",
+     "start": "2026-12-20T22:32:37.000+0100"
     },
     "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
    },
