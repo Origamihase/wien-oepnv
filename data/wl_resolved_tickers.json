@@ -2,50 +2,5 @@
  "version": 1,
  "description": "Display-board tickers (stoerungkurz) of Wiener-Linien incidents WL marked resolved. src/providers/wl_resolved.py drops them while WL still sends them; key = name|start|title. owners: name|start of each ticker -> the incident its start dates, the ticker's title then and, for a ticker rewritten for a newer incident, that incident's begin (rewritten_starts).",
  "tickers": [],
- "owners": {
-  "R1212-137|2026-12-20T15:09:22.000+0100": {
-   "incident": "I20261220-0015",
-   "title": "Fahrtbehinderung\nFalschparker"
-  },
-  "R149-137|2026-12-20T15:03:20.000+0100": {
-   "incident": "I20261220-0015",
-   "title": "Fahrtbehinderung\nFalschparker"
-  },
-  "R150-137|2026-12-20T15:09:21.000+0100": {
-   "incident": "I20261220-0015",
-   "title": "Fahrtbehinderung\nFalschparker"
-  },
-  "R204-137|2026-12-20T15:03:20.000+0100": {
-   "incident": "I20261220-0015",
-   "title": "Fahrtbehinderung\nFalschparker"
-  },
-  "R205-137|2026-12-20T15:03:20.000+0100": {
-   "incident": "I20261220-0015",
-   "title": "Fahrtbehinderung\nFalschparker"
-  },
-  "R206-137|2026-12-20T15:03:20.000+0100": {
-   "incident": "I20261220-0015",
-   "title": "Fahrtbehinderung\nFalschparker"
-  },
-  "R207-137|2026-12-20T15:03:20.000+0100": {
-   "incident": "I20261220-0015",
-   "title": "Fahrtbehinderung\nFalschparker"
-  },
-  "R208-137|2026-12-20T15:03:20.000+0100": {
-   "incident": "I20261220-0015",
-   "title": "Fahrtbehinderung\nFalschparker"
-  },
-  "R209-137|2026-12-20T15:03:20.000+0100": {
-   "incident": "I20261220-0015",
-   "title": "Fahrtbehinderung\nFalschparker"
-  },
-  "R210-137|2026-12-20T15:03:20.000+0100": {
-   "incident": "I20261220-0015",
-   "title": "Fahrtbehinderung\nFalschparker"
-  },
-  "R211-137|2026-12-20T15:03:20.000+0100": {
-   "incident": "I20261220-0015",
-   "title": "Fahrtbehinderung\nFalschparker"
-  }
- }
+ "owners": {}
 }
