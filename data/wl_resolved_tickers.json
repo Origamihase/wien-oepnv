@@ -3,6 +3,42 @@
  "description": "Display-board tickers (stoerungkurz) of Wiener-Linien incidents WL marked resolved. src/providers/wl_resolved.py drops them while WL still sends them; key = name|start|title. owners: name|start of each ticker -> the incident its start dates, the ticker's title then and, for a ticker rewritten for a newer incident, that incident's begin (rewritten_starts).",
  "tickers": [],
  "owners": {
+  "R1348-143|2026-12-20T18:47:14.000+0100": {
+   "incident": "I20261220-0024",
+   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+  },
+  "R1349-143|2026-12-20T18:47:14.000+0100": {
+   "incident": "I20261220-0024",
+   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+  },
+  "R1350-143|2026-12-20T18:47:14.000+0100": {
+   "incident": "I20261220-0024",
+   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+  },
+  "R1351-143|2026-12-20T18:47:14.000+0100": {
+   "incident": "I20261220-0024",
+   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+  },
+  "R1353-143|2026-12-20T18:48:44.000+0100": {
+   "incident": "I20261220-0024",
+   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+  },
+  "R1354-143|2026-12-20T18:48:44.000+0100": {
+   "incident": "I20261220-0024",
+   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+  },
+  "R1355-143|2026-12-20T18:51:45.000+0100": {
+   "incident": "I20261220-0024",
+   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+  },
+  "R1356-143|2026-12-20T18:51:45.000+0100": {
+   "incident": "I20261220-0024",
+   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+  },
+  "R1357-143|2026-12-20T18:51:45.000+0100": {
+   "incident": "I20261220-0024",
+   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+  },
   "R1751-101|2026-12-20T18:29:13.000+0100": {
    "incident": "I20261220-0020",
    "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
