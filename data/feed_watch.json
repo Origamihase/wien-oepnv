@@ -1,15 +1,15 @@
 {
  "version": 1,
  "description": "Feed-Wächter (scripts/feed_watch.py): the rules the last Update run broke, with the state the next run needs. A finding is a note; the feed is never changed. See docs/reference/feed_watch.md.",
- "updated": "2026-12-20T10:01:13.978445+00:00",
- "built": "2026-12-20T11:01:04+01:00",
+ "updated": "2026-12-20T10:31:12.378348+00:00",
+ "built": "2026-12-20T11:31:02+01:00",
  "findings": [],
  "rules": {},
  "previous_feed": {
-  "built": "2026-12-20T11:01:04+01:00",
+  "built": "2026-12-20T11:31:02+01:00",
   "items": [
    {
-    "title": "U4/U6: Polizeieinsatz",
+    "title": "U6: Polizeieinsatz",
     "time_line": "Seit 10:16"
    },
    {
@@ -52,26 +52,6 @@
  },
  "seit_zu_frueh": [],
  "samples": [
-  {
-   "t": "2026-12-13T10:30:45.945555+00:00",
-   "raw": {
-    "wl-stoerungen": 34,
-    "wl-hinweise": 84,
-    "oebb": 103,
-    "baustellen-linien": 37,
-    "baustellen-punkte": 10
-   },
-   "discarded": {
-    "wl": 29,
-    "oebb": 85,
-    "baustellen": 43
-   },
-   "cache": {
-    "baustellen": 2,
-    "oebb": 9,
-    "wl": 47
-   }
-  },
   {
    "t": "2026-12-13T11:01:00.625137+00:00",
    "raw": {
@@ -6771,17 +6751,37 @@
     "oebb": 9,
     "wl": 38
    }
+  },
+  {
+   "t": "2026-12-20T10:31:12.378348+00:00",
+   "raw": {
+    "wl-stoerungen": 9,
+    "wl-hinweise": 54,
+    "oebb": 127,
+    "baustellen-linien": 30,
+    "baustellen-punkte": 7
+   },
+   "discarded": {
+    "wl": 18,
+    "oebb": 106,
+    "baustellen": 33
+   },
+   "cache": {
+    "baustellen": 2,
+    "oebb": 9,
+    "wl": 37
+   }
   }
  ],
  "fetch": {
   "wl": {
-   "last_ok": "2026-12-20T10:01:13.978445+00:00"
+   "last_ok": "2026-12-20T10:31:12.378348+00:00"
   },
   "oebb": {
-   "last_ok": "2026-12-20T10:01:13.978445+00:00"
+   "last_ok": "2026-12-20T10:31:12.378348+00:00"
   },
   "baustellen": {
-   "last_ok": "2026-12-20T10:01:13.978445+00:00"
+   "last_ok": "2026-12-20T10:31:12.378348+00:00"
   }
  }
 }
