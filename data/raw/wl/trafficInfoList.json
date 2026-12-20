@@ -6,7 +6,7 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261220-0005-F01, I20261220-0007, I20261220-0006-F01, I20261220-0006-F02"
+    "trafficInfoNameList": "I20261220-0005-F01, I20261220-0006-F02"
    },
    {
     "id": 3,
@@ -75,54 +75,6 @@
     "alertCauseId": 77,
     "attributes": {
      "relatedLineTypes": {
-      "71": "ptTram"
-     }
-    },
-    "description": "Linie 71: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 71: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 71: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 71: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "71: Verkehrsunfall"
-      }
-     }
-    ],
-    "name": "I20261220-0006-F01",
-    "owner": "WL",
-    "parentName": "I20261220-0006",
-    "priority": "1",
-    "reasonId": 12,
-    "reasonName": "Verkehrsunfall",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "71"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 171,
-      "lineName": "71",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "relatedStops": [
-     105
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-20T09:21:00.000+0100",
-     "lastUpdate": "2026-12-20T09:21:00.000+0100",
-     "resume": "2026-12-20T09:21:00.000+0100",
-     "start": "2026-12-20T09:11:00.000+0100"
-    },
-    "title": "71: Verkehrsunfall"
-   },
-   {
-    "alertCause": "accident",
-    "alertCauseId": 77,
-    "attributes": {
-     "relatedLineTypes": {
       "D": "ptTram"
      }
     },
@@ -165,51 +117,6 @@
      "start": "2026-12-20T09:11:00.000+0100"
     },
     "title": "D: Verkehrsunfall"
-   },
-   {
-    "alertCause": "miscellaneous",
-    "alertCauseId": 137,
-    "attributes": {
-     "relatedLineTypes": {
-      "85A": "ptBusCity"
-     }
-    },
-    "description": "Linie 85A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Betriebsstörung.",
-    "descriptionHTML": "<p>Linie 85A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Betriebsstörung.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 85A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Betriebsstörung.</p>",
-       "descriptionPlain": "Linie 85A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Betriebsstörung.",
-       "title": "85A: Verspätungen"
-      }
-     }
-    ],
-    "name": "I20261220-0007",
-    "owner": "WL",
-    "parentName": "I20261220-0007",
-    "priority": "1",
-    "reasonId": 14,
-    "reasonName": "Betriebsstörung",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "85A"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 485,
-      "lineName": "85A",
-      "vehicleType": "ptBusCity"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-20T09:14:00.000+0100",
-     "lastUpdate": "2026-12-20T09:14:00.000+0100",
-     "resume": "2026-12-20T09:14:00.000+0100",
-     "start": "2026-12-20T09:14:00.000+0100"
-    },
-    "title": "85A: Verspätungen"
    },
    {
     "alertCause": "undefined alert cause",
