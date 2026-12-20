@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261220-0012, I20261220-0013, I20261220-0015-F01-F01"
+    "trafficInfoNameList": "I20261220-0016, I20261220-0013, I20261220-0015-F01-F01"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R3886-480, R293-474, R17-0, R47-0, R207-137, R208-137, R209-137, R210-137, R211-137, R149-137, R204-137, R205-137, R206-137, R150-137, R1212-137, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R3886-480, R293-474, R17-0, R47-0, R206-137, R208-137, R209-137, R210-137, R211-137, R207-137, R149-137, R204-137, R205-137, R150-137, R1212-137, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -24,52 +24,6 @@
    }
   ],
   "trafficInfos": [
-   {
-    "alertCause": "miscellaneous",
-    "alertCauseId": 137,
-    "attributes": {
-     "relatedLineTypes": {
-      "U2": "ptMetro"
-     }
-    },
-    "description": "Linie U2: Unregelmäßige Intervalle in beiden Richtungen. Grund: Betriebsstörung.",
-    "descriptionHTML": "<p><strong>Linie U2:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Betriebsstörung.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p><strong>Linie U2:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Betriebsstörung.</p>",
-       "descriptionPlain": "Linie U2: Unregelmäßige Intervalle in beiden Richtungen. Grund: Betriebsstörung.",
-       "title": "U2: Verspätungen"
-      }
-     }
-    ],
-    "name": "I20261220-0012",
-    "owner": "WL",
-    "parentName": "I20261220-0012",
-    "priority": "1",
-    "reasonId": 14,
-    "reasonName": "Betriebsstörung",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "U2"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 302,
-      "lineName": "U2",
-      "vehicleType": "ptMetro"
-     }
-    ],
-    "status": "resolved",
-    "time": {
-     "created": "2026-12-20T14:04:00.000+0100",
-     "end": "2026-12-20T15:29:00.000+0100",
-     "lastUpdate": "2026-12-20T15:29:00.000+0100",
-     "resume": "2026-12-20T14:03:00.000+0100",
-     "start": "2026-12-20T14:03:00.000+0100"
-    },
-    "title": "U2: Verspätungen"
-   },
    {
     "alertCause": "defective vehicle",
     "alertCauseId": 53,
@@ -160,6 +114,51 @@
      "start": "2026-12-20T15:02:00.000+0100"
     },
     "title": "37: Falschparker"
+   },
+   {
+    "alertCause": "accident",
+    "alertCauseId": 77,
+    "attributes": {
+     "relatedLineTypes": {
+      "66A": "ptBusCity"
+     }
+    },
+    "description": "Linie 66A: Unregelmäßige Intervalle in Richtung Liesing S. Grund: Verkehrsunfall.",
+    "descriptionHTML": "<p>Linie 66A:<br>Unregelmäßige Intervalle in Richtung Liesing S. <br><br>Grund: Verkehrsunfall.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 66A:<br>Unregelmäßige Intervalle in Richtung Liesing S. <br><br>Grund: Verkehrsunfall.</p>",
+       "descriptionPlain": "Linie 66A: Unregelmäßige Intervalle in Richtung Liesing S. Grund: Verkehrsunfall.",
+       "title": "66A: Verkehrsunfall"
+      }
+     }
+    ],
+    "name": "I20261220-0016",
+    "owner": "WL",
+    "parentName": "I20261220-0016",
+    "priority": "1",
+    "reasonId": 12,
+    "reasonName": "Verkehrsunfall",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "66A"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 466,
+      "lineName": "66A",
+      "vehicleType": "ptBusCity"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-20T15:45:00.000+0100",
+     "lastUpdate": "2026-12-20T15:45:00.000+0100",
+     "resume": "2026-12-20T15:44:00.000+0100",
+     "start": "2026-12-20T15:44:00.000+0100"
+    },
+    "title": "66A: Verkehrsunfall"
    },
    {
     "alertCause": "undefined alert cause",
