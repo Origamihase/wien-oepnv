@@ -6,7 +6,7 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261220-0028-F01, I20261220-0028"
+    "trafficInfoNameList": "I20261220-0029"
    },
    {
     "id": 3,
@@ -25,97 +25,49 @@
   ],
   "trafficInfos": [
    {
-    "alertCause": "vehicle on the line",
-    "alertCauseId": 71,
+    "alertCause": "emergency medical services",
+    "alertCauseId": 14,
     "attributes": {
      "relatedLineTypes": {
-      "5": "ptTram"
+      "48A": "ptBusCity"
      }
     },
-    "description": "Linie 5: Fahrtbehinderung in Richtung Praterstern S U. Voraussichtliche Dauer: 21:15 Uhr. Grund: Falschparker im Bereich Kaiserstraße 26.",
-    "descriptionHTML": "<p><strong>Linie 5:</strong><br>Fahrtbehinderung in Richtung Praterstern S U.<br></p><p>Voraussichtliche Dauer: 21:15 Uhr.</p><p>Grund: Falschparker im Bereich Kaiserstraße 26.</p>",
+    "description": "Linie 48A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Rettungseinsatz.",
+    "descriptionHTML": "<p>Linie 48A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Rettungseinsatz.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p><strong>Linie 5:</strong><br>Fahrtbehinderung in Richtung Praterstern S U.<br></p><p>Voraussichtliche Dauer: 21:15 Uhr.</p><p>Grund: Falschparker im Bereich Kaiserstraße 26.</p>",
-       "descriptionPlain": "Linie 5: Fahrtbehinderung in Richtung Praterstern S U. Voraussichtliche Dauer: 21:15 Uhr. Grund: Falschparker im Bereich Kaiserstraße 26.",
-       "title": "5: Falschparker"
+       "descriptionHtml": "<p>Linie 48A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Rettungseinsatz.</p>",
+       "descriptionPlain": "Linie 48A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Rettungseinsatz.",
+       "title": "48A: Rettungseinsatz"
       }
      }
     ],
-    "location": "Kaiserstraße 26",
-    "name": "I20261220-0028",
+    "name": "I20261220-0029",
     "owner": "WL",
-    "parentName": "I20261220-0028",
+    "parentName": "I20261220-0029",
     "priority": "1",
-    "reasonId": 25,
-    "reasonName": "Falschparker",
+    "reasonId": 9,
+    "reasonName": "Rettungseinsatz",
     "refTrafficInfoCategoryId": 2,
     "relatedLines": [
-     "5"
+     "48A"
     ],
     "relatedLinesDetails": [
      {
-      "lineId": 105,
-      "lineName": "5",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "status": "resolved",
-    "time": {
-     "created": "2026-12-20T20:52:00.000+0100",
-     "end": "2026-12-20T20:57:00.000+0100",
-     "lastUpdate": "2026-12-20T20:57:00.000+0100",
-     "resume": "2026-12-20T20:57:00.000+0100",
-     "start": "2026-12-20T20:51:00.000+0100"
-    },
-    "title": "5: Falschparker"
-   },
-   {
-    "alertCause": "vehicle on the line",
-    "alertCauseId": 71,
-    "attributes": {
-     "relatedLineTypes": {
-      "5": "ptTram"
-     }
-    },
-    "description": "Linie 5: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 5: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 5: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 5: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "5: Falschparker"
-      }
-     }
-    ],
-    "location": "Kaiserstraße 26",
-    "name": "I20261220-0028-F01",
-    "owner": "WL",
-    "parentName": "I20261220-0028",
-    "priority": "1",
-    "reasonId": 25,
-    "reasonName": "Falschparker",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "5"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 105,
-      "lineName": "5",
-      "vehicleType": "ptTram"
+      "lineId": 448,
+      "lineName": "48A",
+      "vehicleType": "ptBusCity"
      }
     ],
     "status": "active",
     "time": {
-     "created": "2026-12-20T20:57:00.000+0100",
-     "lastUpdate": "2026-12-20T20:57:00.000+0100",
-     "resume": "2026-12-20T20:57:00.000+0100",
-     "start": "2026-12-20T20:51:00.000+0100"
+     "created": "2026-12-20T21:21:00.000+0100",
+     "lastUpdate": "2026-12-20T21:21:00.000+0100",
+     "resume": "2026-12-20T21:21:00.000+0100",
+     "start": "2026-12-20T21:21:00.000+0100"
     },
-    "title": "5: Falschparker"
+    "title": "48A: Rettungseinsatz"
    },
    {
     "alertCause": "undefined alert cause",
