@@ -8,7 +8,7 @@
     <atom:link rel="self" type="application/rss+xml" href="https://origamihase.github.io/wien-oepnv/feed.xml" />
     <language>de</language>
     <copyright>Inoffizielles Projekt ohne Verbindung zu Wiener Linien, ÖBB, Stadt Wien und VOR/VAO; maßgeblich sind die verlinkten Originalmeldungen. Code: MIT-Lizenz. Die Meldungstexte bleiben bei ihren Quellen und sind für den Feed gekürzt und bearbeitet: Wiener Linien und Stadt Wien – data.wien.gv.at (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/), ÖBB (© ÖBB, keine offene Lizenz). GeoRSS-Koordinaten: Datenquelle: ÖBB-Infrastruktur AG (https://infrastruktur.oebb.at/de/; GeoNetz, CC BY 3.0 AT, https://creativecommons.org/licenses/by/3.0/at/deed.de), Wiener Linien (OGD-Haltestellen) und Stadt Wien – data.wien.gv.at (CC BY 4.0). Stammstrecken-Daten: Grundlage ist der VAO-„Start“-Zugang der Verkehrsauskunft Österreich VAO GmbH. Details: https://github.com/Origamihase/wien-oepnv/blob/main/NOTICE.md</copyright>
-    <lastBuildDate>Sun, 20 Dec 2026 20:00:42 +0100</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 20:30:42 +0100</lastBuildDate>
     <ttl>15</ttl>
     <item>
       <title><![CDATA[13A: Feuerwehreinsatz]]></title>
@@ -19,62 +19,10 @@
       <enclosure url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" length="281823" type="image/jpeg" />
       <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
       <ext:first_seen>Sun, 20 Dec 2026 19:22:00 +0100</ext:first_seen>
-      <ext:starts_at>Sun, 20 Dec 2026 19:22:51 +0100</ext:starts_at>
+      <ext:starts_at>Sun, 20 Dec 2026 19:34:19 +0100</ext:starts_at>
       <ext:ends_at>Sun, 20 Dec 2026 20:33:00 +0100</ext:ends_at>
-      <description>Fahrtbehinderung; Umleitung über Margaretenstr., Wiedner Hauptstr. [Seit 19:22]</description>
-      <content:encoded><![CDATA[Fahrtbehinderung; Umleitung über Margaretenstr., Wiedner Hauptstr.<br/>[Seit 19:22]]]></content:encoded>
-    </item>
-    <item>
-      <title><![CDATA[14A: Verkehrsunfall]]></title>
-      <link>https://www.wienerlinien.at/betriebsinfo</link>
-      <guid isPermaLink="false">45135f0f9023593102b885c7d89c0c028d3a4d83421c93a8a39180b147612974</guid>
-      <pubDate>Sun, 20 Dec 2026 19:21:00 +0100</pubDate>
-      <source url="https://www.wienerlinien.at/betriebsinfo">Wiener Linien</source>
-      <enclosure url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" length="281823" type="image/jpeg" />
-      <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
-      <ext:first_seen>Sun, 20 Dec 2026 19:21:00 +0100</ext:first_seen>
-      <ext:starts_at>Sun, 20 Dec 2026 19:21:00 +0100</ext:starts_at>
-      <description>Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsunfall. [Seit 19:21]</description>
-      <content:encoded><![CDATA[Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsunfall.<br/>[Seit 19:21]]]></content:encoded>
-    </item>
-    <item>
-      <title><![CDATA[48A: Verkehrsüberlastung]]></title>
-      <link>https://www.wienerlinien.at/betriebsinfo</link>
-      <guid isPermaLink="false">68437700f8aeaee18ffffa29c3114cdeb4dd158a27bedb1178d146036ce0af2b</guid>
-      <pubDate>Sun, 20 Dec 2026 18:56:00 +0100</pubDate>
-      <source url="https://www.wienerlinien.at/betriebsinfo">Wiener Linien</source>
-      <enclosure url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" length="281823" type="image/jpeg" />
-      <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
-      <ext:first_seen>Sun, 20 Dec 2026 18:56:00 +0100</ext:first_seen>
-      <ext:starts_at>Sun, 20 Dec 2026 18:56:00 +0100</ext:starts_at>
-      <description>Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsüberlastung. [Seit 18:56]</description>
-      <content:encoded><![CDATA[Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsüberlastung.<br/>[Seit 18:56]]]></content:encoded>
-    </item>
-    <item>
-      <title><![CDATA[U6: Rettungseinsatz]]></title>
-      <link>https://www.wienerlinien.at/betriebsinfo</link>
-      <guid isPermaLink="false">ba296464d8cb0a7de2d8309c1a5dc8baec7b8773af9e356f95f0836432e33306</guid>
-      <pubDate>Sun, 20 Dec 2026 18:38:00 +0100</pubDate>
-      <source url="https://www.wienerlinien.at/betriebsinfo">Wiener Linien</source>
-      <enclosure url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" length="281823" type="image/jpeg" />
-      <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
-      <ext:first_seen>Sun, 20 Dec 2026 18:38:00 +0100</ext:first_seen>
-      <ext:starts_at>Sun, 20 Dec 2026 18:38:00 +0100</ext:starts_at>
-      <description>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen. [Seit 18:38]</description>
-      <content:encoded><![CDATA[Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.<br/>[Seit 18:38]]]></content:encoded>
-    </item>
-    <item>
-      <title><![CDATA[U2: Verspätungen]]></title>
-      <link>https://www.wienerlinien.at/betriebsinfo</link>
-      <guid isPermaLink="false">1a8c5ac23197d9454e26b35fea58b6015cacd04ee11d468a3abaf8d3554000c1</guid>
-      <pubDate>Sun, 20 Dec 2026 18:33:00 +0100</pubDate>
-      <source url="https://www.wienerlinien.at/betriebsinfo">Wiener Linien</source>
-      <enclosure url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" length="281823" type="image/jpeg" />
-      <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
-      <ext:first_seen>Sun, 20 Dec 2026 18:33:00 +0100</ext:first_seen>
-      <ext:starts_at>Sun, 20 Dec 2026 18:33:00 +0100</ext:starts_at>
-      <description>Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug. [Seit 18:33]</description>
-      <content:encoded><![CDATA[Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.<br/>[Seit 18:33]]]></content:encoded>
+      <description>Umleitung über Margaretenstr., Wiedner Hauptstr. [Seit 19:22]</description>
+      <content:encoded><![CDATA[Umleitung über Margaretenstr., Wiedner Hauptstr.<br/>[Seit 19:22]]]></content:encoded>
     </item>
     <item>
       <title><![CDATA[U6: Neue Donau Bahnsteigsanierung]]></title>
@@ -146,6 +94,61 @@
       <georss:point>48.190488 16.401090</georss:point>
       <description>Landstraßer Hauptstraße 148 vor Schlachthausgasse → Landstraßer Hauptstraße gegenüber 173-175. Haltestellenverlegung der Linie 74A in Richtung St. Marx. Grund: Straßenbau. [Seit 16.11.]</description>
       <content:encoded><![CDATA[Landstraßer Hauptstraße 148 vor Schlachthausgasse → Landstraßer Hauptstraße gegenüber 173-175. Haltestellenverlegung der Linie 74A in Richtung St. Marx. Grund: Straßenbau.<br/>[Seit 16.11.]]]></content:encoded>
+    </item>
+    <item>
+      <title><![CDATA[1/71/D: Rathausplatz, Burgtheater]]></title>
+      <link>https://www.wienerlinien.at/betriebsinfo</link>
+      <guid isPermaLink="false">8b53fb5a344796ca3ed900926c78ca0ae73b8735e3dc3859a1286705933af314</guid>
+      <pubDate>Thu, 19 Nov 2026 13:59:00 +0100</pubDate>
+      <source url="https://www.wienerlinien.at/betriebsinfo">Wiener Linien</source>
+      <enclosure url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" length="281823" type="image/jpeg" />
+      <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
+      <ext:first_seen>Fri, 06 Nov 2026 06:00:00 +0100</ext:first_seen>
+      <ext:starts_at>Thu, 19 Nov 2026 13:59:00 +0100</ext:starts_at>
+      <ext:ends_at>Sun, 20 Dec 2026 22:30:00 +0100</ext:ends_at>
+      <georss:point>48.210445 16.360657</georss:point>
+      <description>Haltestellenauflassung der Linien D, 1 und 71 in beiden Richtungen, an Freitagen, Samstagen, Sonntagen sowie am 08. Dezember jeweils von etwa 15:00 Uhr bis 22:30 Uhr. … [Heute]</description>
+      <content:encoded><![CDATA[Haltestellenauflassung der Linien D, 1 und 71 in beiden Richtungen, an Freitagen, Samstagen, Sonntagen sowie am 08. Dezember jeweils von etwa 15:00 Uhr bis 22:30 Uhr. …<br/>[Heute]]]></content:encoded>
+    </item>
+    <item>
+      <title><![CDATA[80A: ÖBB-Bauarbeiten]]></title>
+      <link>https://www.wienerlinien.at/betriebsinfo</link>
+      <guid isPermaLink="false">5a68b1fc449f7041118da0ac6c6652cede40d8eb9c245e412fcac285c52db7c7</guid>
+      <pubDate>Tue, 06 Oct 2026 14:00:00 +0200</pubDate>
+      <source url="https://www.wienerlinien.at/betriebsinfo">Wiener Linien</source>
+      <enclosure url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" length="281823" type="image/jpeg" />
+      <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
+      <ext:first_seen>Mon, 19 Oct 2026 00:00:57 +0200</ext:first_seen>
+      <ext:starts_at>Tue, 20 Oct 2026 00:00:00 +0200</ext:starts_at>
+      <description>Montag-Freitag, Linie 80A in Richtung Schlachthausgasse: Umleitung ab Praterstern / Franzensbrückenstraße über Praterstern - Hauptallee - Sportklubstraße. [Seit 20.10.]</description>
+      <content:encoded><![CDATA[Montag-Freitag, Linie 80A in Richtung Schlachthausgasse: Umleitung ab Praterstern / Franzensbrückenstraße über Praterstern - Hauptallee - Sportklubstraße.<br/>[Seit 20.10.]]]></content:encoded>
+    </item>
+    <item>
+      <title><![CDATA[1A/3A: Schwertgasse]]></title>
+      <link>https://www.wienerlinien.at/betriebsinfo</link>
+      <guid isPermaLink="false">8e826a05334bacaf00c52d8a2230774e868655b74d3d813152577c71bbf07797</guid>
+      <pubDate>Wed, 07 Oct 2026 00:00:00 +0200</pubDate>
+      <source url="https://www.wienerlinien.at/betriebsinfo">Wiener Linien</source>
+      <enclosure url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" length="281823" type="image/jpeg" />
+      <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
+      <ext:first_seen>Wed, 07 Oct 2026 00:00:00 +0200</ext:first_seen>
+      <ext:starts_at>Fri, 09 Oct 2026 00:00:00 +0200</ext:starts_at>
+      <georss:point>48.212312 16.369604</georss:point>
+      <description>Wipplingerstraße 14-16 → Wipplingerstraße 18. Haltestellenverlegung der Linien 1A und 3A in Richtung Schottentor bzw. Schottenring. Grund: Haussanierung. [Seit 09.10.]</description>
+      <content:encoded><![CDATA[Wipplingerstraße 14-16 → Wipplingerstraße 18. Haltestellenverlegung der Linien 1A und 3A in Richtung Schottentor bzw. Schottenring. Grund: Haussanierung.<br/>[Seit 09.10.]]]></content:encoded>
+    </item>
+    <item>
+      <title><![CDATA[N31: Stammersdorf ersatzlos aufgelassen]]></title>
+      <link>https://www.wienerlinien.at/betriebsinfo</link>
+      <guid isPermaLink="false">c6414f05e0d7316905e3faa36cf0ae3462bb94b5012ef094ee688e0b738e70df</guid>
+      <pubDate>Wed, 23 Sep 2026 00:00:00 +0200</pubDate>
+      <source url="https://www.wienerlinien.at/betriebsinfo">Wiener Linien</source>
+      <enclosure url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" length="281823" type="image/jpeg" />
+      <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
+      <ext:first_seen>Wed, 23 Sep 2026 14:30:56 +0200</ext:first_seen>
+      <ext:starts_at>Wed, 30 Sep 2026 00:00:00 +0200</ext:starts_at>
+      <description>Haltestellenauflassung der Linie N31 in Richtung Schwedenplatz. Haltestelle: Stammersdorf (Brünner Straße gegenüber 262). Grund: Rohrleitungsarbeiten. Ersatz: Bitte … [Seit 30.09.]</description>
+      <content:encoded><![CDATA[Haltestellenauflassung der Linie N31 in Richtung Schwedenplatz. Haltestelle: Stammersdorf (Brünner Straße gegenüber 262). Grund: Rohrleitungsarbeiten. Ersatz: Bitte …<br/>[Seit 30.09.]]]></content:encoded>
     </item>
   </channel>
 </rss>
