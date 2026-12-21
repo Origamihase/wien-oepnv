@@ -1,12 +1,12 @@
 {
  "version": 1,
  "description": "Feed-Wächter (scripts/feed_watch.py): the rules the last Update run broke, with the state the next run needs. A finding is a note; the feed is never changed. See docs/reference/feed_watch.md.",
- "updated": "2026-12-21T03:00:43.198047+00:00",
- "built": "2026-12-21T04:00:35+01:00",
+ "updated": "2026-12-21T03:30:42.531658+00:00",
+ "built": "2026-12-21T04:30:37+01:00",
  "findings": [],
  "rules": {},
  "previous_feed": {
-  "built": "2026-12-21T04:00:35+01:00",
+  "built": "2026-12-21T04:30:37+01:00",
   "items": [
    {
     "title": "U6: Neue Donau Bahnsteigsanierung",
@@ -52,46 +52,6 @@
  },
  "seit_zu_frueh": [],
  "samples": [
-  {
-   "t": "2026-12-14T03:00:56.650362+00:00",
-   "raw": {
-    "wl-stoerungen": 10,
-    "wl-hinweise": 77,
-    "oebb": 104,
-    "baustellen-linien": 37,
-    "baustellen-punkte": 10
-   },
-   "discarded": {
-    "wl": 28,
-    "oebb": 86,
-    "baustellen": 43
-   },
-   "cache": {
-    "baustellen": 2,
-    "oebb": 9,
-    "wl": 43
-   }
-  },
-  {
-   "t": "2026-12-14T03:30:38.675052+00:00",
-   "raw": {
-    "wl-stoerungen": 9,
-    "wl-hinweise": 77,
-    "oebb": 104,
-    "baustellen-linien": 37,
-    "baustellen-punkte": 10
-   },
-   "discarded": {
-    "wl": 28,
-    "oebb": 86,
-    "baustellen": 43
-   },
-   "cache": {
-    "baustellen": 2,
-    "oebb": 9,
-    "wl": 42
-   }
-  },
   {
    "t": "2026-12-14T04:02:07.500344+00:00",
    "raw": {
@@ -6791,17 +6751,37 @@
     "oebb": 9,
     "wl": 37
    }
+  },
+  {
+   "t": "2026-12-21T03:30:42.531658+00:00",
+   "raw": {
+    "wl-stoerungen": 9,
+    "wl-hinweise": 49,
+    "oebb": 126,
+    "baustellen-linien": 30,
+    "baustellen-punkte": 7
+   },
+   "discarded": {
+    "wl": 14,
+    "oebb": 105,
+    "baustellen": 33
+   },
+   "cache": {
+    "baustellen": 2,
+    "oebb": 9,
+    "wl": 38
+   }
   }
  ],
  "fetch": {
   "wl": {
-   "last_ok": "2026-12-21T03:00:43.198047+00:00"
+   "last_ok": "2026-12-21T03:30:42.531658+00:00"
   },
   "oebb": {
-   "last_ok": "2026-12-21T03:00:43.198047+00:00"
+   "last_ok": "2026-12-21T03:30:42.531658+00:00"
   },
   "baustellen": {
-   "last_ok": "2026-12-21T03:00:43.198047+00:00"
+   "last_ok": "2026-12-21T03:30:42.531658+00:00"
   }
  }
 }
