@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261221-0026, I20261221-0029, I20261221-0031, I20261221-0032, I20261221-0021-F03, I20261221-0025, I20261221-0019"
+    "trafficInfoNameList": "I20261221-0029, I20261221-0031, I20261221-0032-F01, I20261221-0019, I20261221-0033-F01"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R3886-480, R293-474, R1342-142, R148-142, R149-142, R150-142, R493-142, R1212-142, R1837-409, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R3886-480, R293-474, R1342-142, R148-142, R149-142, R150-142, R493-142, R1212-142, R1837-409, R3207-409, R3213-409, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -68,144 +68,6 @@
      "start": "2026-12-21T15:33:00.000+0100"
     },
     "title": "13A: Verspätungen"
-   },
-   {
-    "alertCause": "defective vehicle",
-    "alertCauseId": 53,
-    "attributes": {
-     "relatedLineTypes": {
-      "D": "ptTram"
-     }
-    },
-    "description": "Linie D: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie D: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie D: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie D: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "D: Schadhafter LKW"
-      }
-     }
-    ],
-    "location": "Dr. Karl Renner-Ring",
-    "name": "I20261221-0021-F03",
-    "owner": "WL",
-    "parentName": "I20261221-0021",
-    "priority": "1",
-    "reasonId": 19,
-    "reasonName": "Schadhafter LKW",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "D"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 136,
-      "lineName": "D",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "status": "resolved",
-    "time": {
-     "created": "2026-12-21T16:45:00.000+0100",
-     "end": "2026-12-21T18:58:00.000+0100",
-     "lastUpdate": "2026-12-21T18:58:00.000+0100",
-     "resume": "2026-12-21T18:58:00.000+0100",
-     "start": "2026-12-21T16:28:00.000+0100"
-    },
-    "title": "D: Schadhafter LKW"
-   },
-   {
-    "alertCause": "heavy traffic",
-    "alertCauseId": 60,
-    "attributes": {
-     "relatedLineTypes": {
-      "49": "ptTram"
-     }
-    },
-    "description": "Linie 49: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsüberlastung.",
-    "descriptionHTML": "<p><strong>Linie 49:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Verkehrsüberlastung.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p><strong>Linie 49:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Verkehrsüberlastung.</p>",
-       "descriptionPlain": "Linie 49: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsüberlastung.",
-       "title": "49: Verkehrsüberlastung"
-      }
-     }
-    ],
-    "name": "I20261221-0025",
-    "owner": "WL",
-    "parentName": "I20261221-0025",
-    "priority": "1",
-    "reasonId": 46,
-    "reasonName": "Verkehrsüberlastung",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "49"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 149,
-      "lineName": "49",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "status": "resolved",
-    "time": {
-     "created": "2026-12-21T16:50:00.000+0100",
-     "end": "2026-12-21T18:59:00.000+0100",
-     "lastUpdate": "2026-12-21T18:59:00.000+0100",
-     "resume": "2026-12-21T16:50:00.000+0100",
-     "start": "2026-12-21T16:50:00.000+0100"
-    },
-    "title": "49: Verkehrsüberlastung"
-   },
-   {
-    "alertCause": "heavy traffic",
-    "alertCauseId": 60,
-    "attributes": {
-     "relatedLineTypes": {
-      "48A": "ptBusCity"
-     }
-    },
-    "description": "Linie 48A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsüberlastung.",
-    "descriptionHTML": "<p>Linie 48A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Verkehrsüberlastung.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 48A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Verkehrsüberlastung.</p>",
-       "descriptionPlain": "Linie 48A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsüberlastung.",
-       "title": "48A: Verkehrsüberlastung"
-      }
-     }
-    ],
-    "name": "I20261221-0026",
-    "owner": "WL",
-    "parentName": "I20261221-0026",
-    "priority": "1",
-    "reasonId": 46,
-    "reasonName": "Verkehrsüberlastung",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "48A"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 448,
-      "lineName": "48A",
-      "vehicleType": "ptBusCity"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-21T16:51:00.000+0100",
-     "lastUpdate": "2026-12-21T16:51:00.000+0100",
-     "resume": "2026-12-21T16:51:00.000+0100",
-     "start": "2026-12-21T16:51:00.000+0100"
-    },
-    "title": "48A: Verkehrsüberlastung"
    },
    {
     "alertCause": "defective vehicle",
@@ -305,19 +167,19 @@
       "42": "ptTram"
      }
     },
-    "description": "Linie 42: Fahrtbehinderung in Richtung Schottentor U. Voraussichtliche Dauer: 19:30 Uhr. Grund: Falschparker im Bereich Kreuzgasse.",
-    "descriptionHTML": "<p><strong>Linie 42:</strong><br>Fahrtbehinderung in Richtung Schottentor U.<br></p><p>Voraussichtliche Dauer: 19:30 Uhr.</p><p>Grund: Falschparker im Bereich Kreuzgasse.</p>",
+    "description": "Linie 42: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 42: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p><strong>Linie 42:</strong><br>Fahrtbehinderung in Richtung Schottentor U.<br></p><p>Voraussichtliche Dauer: 19:30 Uhr.</p><p>Grund: Falschparker im Bereich Kreuzgasse.</p>",
-       "descriptionPlain": "Linie 42: Fahrtbehinderung in Richtung Schottentor U. Voraussichtliche Dauer: 19:30 Uhr. Grund: Falschparker im Bereich Kreuzgasse.",
+       "descriptionHtml": "<p>Linie 42: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 42: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
        "title": "42: Falschparker"
       }
      }
     ],
     "location": "Kreuzgasse",
-    "name": "I20261221-0032",
+    "name": "I20261221-0032-F01",
     "owner": "WL",
     "parentName": "I20261221-0032",
     "priority": "1",
@@ -336,11 +198,58 @@
     ],
     "status": "active",
     "time": {
-     "created": "2026-12-21T18:54:00.000+0100",
-     "lastUpdate": "2026-12-21T18:54:00.000+0100",
+     "created": "2026-12-21T19:04:00.000+0100",
+     "lastUpdate": "2026-12-21T19:04:00.000+0100",
+     "resume": "2026-12-21T19:04:00.000+0100",
      "start": "2026-12-21T18:53:00.000+0100"
     },
     "title": "42: Falschparker"
+   },
+   {
+    "alertCause": "emergency medical services",
+    "alertCauseId": 14,
+    "attributes": {
+     "relatedLineTypes": {
+      "9A": "ptBusCity"
+     }
+    },
+    "description": "Linie 9A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 9A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 9A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 9A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "9A: Rettungseinsatz"
+      }
+     }
+    ],
+    "location": "Ratschkygasse",
+    "name": "I20261221-0033-F01",
+    "owner": "WL",
+    "parentName": "I20261221-0033",
+    "priority": "1",
+    "reasonId": 9,
+    "reasonName": "Rettungseinsatz",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "9A"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 409,
+      "lineName": "9A",
+      "vehicleType": "ptBusCity"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-21T19:06:00.000+0100",
+     "lastUpdate": "2026-12-21T19:06:00.000+0100",
+     "resume": "2026-12-21T19:06:00.000+0100",
+     "start": "2026-12-21T19:00:00.000+0100"
+    },
+    "title": "9A: Rettungseinsatz"
    },
    {
     "alertCause": "undefined alert cause",
@@ -502,6 +411,52 @@
      "start": "2026-12-19T00:00:28.000+0100"
     },
     "title": "Bauarbeiten\nEinstieg Leberstraße vor S-Bahn-Gebäude"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
+    "name": "R3207-409",
+    "owner": "WL",
+    "parentName": "R3207-409",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "9A"
+    ],
+    "relatedStops": [
+     3207
+    ],
+    "time": {
+     "end": "2026-12-21T20:03:00.000+0100",
+     "start": "2026-12-21T19:03:29.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
+    "name": "R3213-409",
+    "owner": "WL",
+    "parentName": "R3213-409",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "9A"
+    ],
+    "relatedStops": [
+     3213
+    ],
+    "time": {
+     "end": "2026-12-21T20:03:00.000+0100",
+     "start": "2026-12-21T19:03:29.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
    },
    {
     "alertCause": "undefined alert cause",
