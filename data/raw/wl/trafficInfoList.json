@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261221-0012-F01-F01, I20261221-0013, I20261221-0015, I20261221-0016-F01, I20261221-0016-F02, I20261221-0017, I20261221-0019, I20261221-0020-F01, I20261221-0018-F01, I20261221-0018-F02"
+    "trafficInfoNameList": "I20261221-0017, I20261221-0019, I20261221-0022-F01, I20261221-0023, I20261221-0021-F01, I20261221-0021-F02, I20261221-0021-F03, I20261221-0025, I20261221-0026, I20261221-0024, I20261221-0027-F01, I20261221-0027, I20261221-0016-F01, I20261221-0016-F02, I20261221-0012-F01-F01, I20261221-0013"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R3886-480, R293-474, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R3886-480, R293-474, R22-101, R20-101, R19-101, R18-101, R17-101, R15-101, R14-101, R13-101, R18-136, R13-136, R14-136, R15-136, R17-136, R14-171, R13-171, R19-171, R18-171, R17-171, R15-171, R50-171, R51-171, R44-171, R45-171, R46-171, R47-171, R49-171, R2632-118, R2619-118, R2420-118, R3603-118, R3604-118, R3602-118, R1015-125, R966-125, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -121,54 +121,6 @@
     "title": "10A: Rettungseinsatz"
    },
    {
-    "alertCause": "accident",
-    "alertCauseId": 77,
-    "attributes": {
-     "relatedLineTypes": {
-      "29B": "ptBusCity"
-     }
-    },
-    "description": "Linie 29B: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsunfall.",
-    "descriptionHTML": "<p>Linie 29B:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Verkehrsunfall.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 29B:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Verkehrsunfall.</p>",
-       "descriptionPlain": "Linie 29B: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsunfall.",
-       "title": "29B: Verkehrsunfall"
-      }
-     }
-    ],
-    "name": "I20261221-0015",
-    "owner": "WL",
-    "parentName": "I20261221-0015",
-    "priority": "1",
-    "reasonId": 12,
-    "reasonName": "Verkehrsunfall",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "29B"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 229,
-      "lineName": "29B",
-      "vehicleType": "ptBusCity"
-     }
-    ],
-    "relatedStops": [
-     1130
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-21T15:06:00.000+0100",
-     "lastUpdate": "2026-12-21T15:06:00.000+0100",
-     "resume": "2026-12-21T15:05:00.000+0100",
-     "start": "2026-12-21T15:05:00.000+0100"
-    },
-    "title": "29B: Verkehrsunfall"
-   },
-   {
     "alertCause": "emergency medical services",
     "alertCauseId": 14,
     "attributes": {
@@ -207,11 +159,12 @@
     "relatedStops": [
      355
     ],
-    "status": "active",
+    "status": "resolved",
     "time": {
      "created": "2026-12-21T15:19:00.000+0100",
-     "lastUpdate": "2026-12-21T15:19:00.000+0100",
-     "resume": "2026-12-21T15:19:00.000+0100",
+     "end": "2026-12-21T16:59:00.000+0100",
+     "lastUpdate": "2026-12-21T16:59:00.000+0100",
+     "resume": "2026-12-21T16:59:00.000+0100",
      "start": "2026-12-21T15:07:00.000+0100"
     },
     "title": "5: Rettungseinsatz"
@@ -255,11 +208,12 @@
     "relatedStops": [
      355
     ],
-    "status": "active",
+    "status": "resolved",
     "time": {
      "created": "2026-12-21T15:19:00.000+0100",
-     "lastUpdate": "2026-12-21T15:19:00.000+0100",
-     "resume": "2026-12-21T15:19:00.000+0100",
+     "end": "2026-12-21T16:59:00.000+0100",
+     "lastUpdate": "2026-12-21T16:59:00.000+0100",
+     "resume": "2026-12-21T16:59:00.000+0100",
      "start": "2026-12-21T15:07:00.000+0100"
     },
     "title": "12: Rettungseinsatz"
@@ -310,98 +264,6 @@
     "title": "U1: Betriebsstörung"
    },
    {
-    "alertCause": "vehicle on the line",
-    "alertCauseId": 71,
-    "attributes": {
-     "relatedLineTypes": {
-      "40": "ptTram"
-     }
-    },
-    "description": "Linie 40: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 40: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 40: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 40: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "40: Falschparker"
-      }
-     }
-    ],
-    "location": "Gentzgasse",
-    "name": "I20261221-0018-F01",
-    "owner": "WL",
-    "parentName": "I20261221-0018",
-    "priority": "1",
-    "reasonId": 25,
-    "reasonName": "Falschparker",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "40"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 140,
-      "lineName": "40",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-21T15:37:00.000+0100",
-     "end": "2026-12-21T16:32:00.000+0100",
-     "lastUpdate": "2026-12-21T16:24:00.000+0100",
-     "start": "2026-12-21T15:20:00.000+0100"
-    },
-    "title": "40: Falschparker"
-   },
-   {
-    "alertCause": "vehicle on the line",
-    "alertCauseId": 71,
-    "attributes": {
-     "relatedLineTypes": {
-      "41": "ptTram"
-     }
-    },
-    "description": "Linie 41: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 41: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 41: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 41: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "41: Falschparker"
-      }
-     }
-    ],
-    "location": "Gentzgasse",
-    "name": "I20261221-0018-F02",
-    "owner": "WL",
-    "parentName": "I20261221-0018",
-    "priority": "1",
-    "reasonId": 25,
-    "reasonName": "Falschparker",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "41"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 141,
-      "lineName": "41",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-21T15:37:00.000+0100",
-     "end": "2026-12-21T16:36:00.000+0100",
-     "lastUpdate": "2026-12-21T16:24:00.000+0100",
-     "start": "2026-12-21T15:20:00.000+0100"
-    },
-    "title": "41: Falschparker"
-   },
-   {
     "alertCause": "miscellaneous",
     "alertCauseId": 137,
     "attributes": {
@@ -447,52 +309,990 @@
     "title": "13A: Verspätungen"
    },
    {
-    "alertCause": "vehicle on the line",
-    "alertCauseId": 71,
+    "alertCause": "defective vehicle",
+    "alertCauseId": 53,
     "attributes": {
      "relatedLineTypes": {
-      "66A": "ptBusCity"
+      "1": "ptTram"
      }
     },
-    "description": "Linie 66A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 66A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "description": "Linie 1: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 1: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p>Linie 66A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 66A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "66A: Falschparker"
+       "descriptionHtml": "<p>Linie 1: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 1: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "1: Schadhafter LKW"
       }
      }
     ],
-    "name": "I20261221-0020-F01",
+    "location": "Dr. Karl Renner-Ring",
+    "name": "I20261221-0021-F01",
     "owner": "WL",
-    "parentName": "I20261221-0020",
+    "parentName": "I20261221-0021",
     "priority": "1",
-    "reasonId": 25,
-    "reasonName": "Falschparker",
+    "reasonId": 19,
+    "reasonName": "Schadhafter LKW",
     "refTrafficInfoCategoryId": 2,
     "relatedLines": [
-     "66A"
+     "1"
     ],
     "relatedLinesDetails": [
      {
-      "lineId": 466,
-      "lineName": "66A",
-      "vehicleType": "ptBusCity"
+      "lineId": 101,
+      "lineName": "1",
+      "vehicleType": "ptTram"
      }
-    ],
-    "relatedStops": [
-     1666
     ],
     "status": "active",
     "time": {
-     "created": "2026-12-21T15:49:00.000+0100",
-     "lastUpdate": "2026-12-21T15:49:00.000+0100",
-     "resume": "2026-12-21T15:49:00.000+0100",
-     "start": "2026-12-21T15:46:00.000+0100"
+     "created": "2026-12-21T16:45:00.000+0100",
+     "lastUpdate": "2026-12-21T16:45:00.000+0100",
+     "resume": "2026-12-21T16:45:00.000+0100",
+     "start": "2026-12-21T16:28:00.000+0100"
     },
-    "title": "66A: Falschparker"
+    "title": "1: Schadhafter LKW"
+   },
+   {
+    "alertCause": "defective vehicle",
+    "alertCauseId": 53,
+    "attributes": {
+     "relatedLineTypes": {
+      "71": "ptTram"
+     }
+    },
+    "description": "Linie 71: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 71: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 71: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 71: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "71: Schadhafter LKW"
+      }
+     }
+    ],
+    "location": "Dr. Karl Renner-Ring",
+    "name": "I20261221-0021-F02",
+    "owner": "WL",
+    "parentName": "I20261221-0021",
+    "priority": "1",
+    "reasonId": 19,
+    "reasonName": "Schadhafter LKW",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "71"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 171,
+      "lineName": "71",
+      "vehicleType": "ptTram"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-21T16:45:00.000+0100",
+     "lastUpdate": "2026-12-21T16:45:00.000+0100",
+     "resume": "2026-12-21T16:45:00.000+0100",
+     "start": "2026-12-21T16:28:00.000+0100"
+    },
+    "title": "71: Schadhafter LKW"
+   },
+   {
+    "alertCause": "defective vehicle",
+    "alertCauseId": 53,
+    "attributes": {
+     "relatedLineTypes": {
+      "D": "ptTram"
+     }
+    },
+    "description": "Linie D: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie D: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie D: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie D: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "D: Schadhafter LKW"
+      }
+     }
+    ],
+    "location": "Dr. Karl Renner-Ring",
+    "name": "I20261221-0021-F03",
+    "owner": "WL",
+    "parentName": "I20261221-0021",
+    "priority": "1",
+    "reasonId": 19,
+    "reasonName": "Schadhafter LKW",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "D"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 136,
+      "lineName": "D",
+      "vehicleType": "ptTram"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-21T16:45:00.000+0100",
+     "lastUpdate": "2026-12-21T16:45:00.000+0100",
+     "resume": "2026-12-21T16:45:00.000+0100",
+     "start": "2026-12-21T16:28:00.000+0100"
+    },
+    "title": "D: Schadhafter LKW"
+   },
+   {
+    "alertCause": "emergency medical services",
+    "alertCauseId": 14,
+    "attributes": {
+     "relatedLineTypes": {
+      "18": "ptTram"
+     }
+    },
+    "description": "Linie 18: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 18: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 18: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 18: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "18: Rettungseinsatz"
+      }
+     }
+    ],
+    "name": "I20261221-0022-F01",
+    "owner": "WL",
+    "parentName": "I20261221-0022",
+    "priority": "1",
+    "reasonId": 9,
+    "reasonName": "Rettungseinsatz",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "18"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 118,
+      "lineName": "18",
+      "vehicleType": "ptTram"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-21T16:43:00.000+0100",
+     "lastUpdate": "2026-12-21T16:43:00.000+0100",
+     "resume": "2026-12-21T16:43:00.000+0100",
+     "start": "2026-12-21T16:32:00.000+0100"
+    },
+    "title": "18: Rettungseinsatz"
+   },
+   {
+    "alertCause": "police activity",
+    "alertCauseId": 3,
+    "attributes": {
+     "relatedLineTypes": {
+      "63A": "ptBusCity"
+     }
+    },
+    "description": "Linie 63A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Polizeieinsatz.",
+    "descriptionHTML": "<p>Linie 63A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Polizeieinsatz.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 63A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Polizeieinsatz.</p>",
+       "descriptionPlain": "Linie 63A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Polizeieinsatz.",
+       "title": "63A: Polizeieinsatz"
+      }
+     }
+    ],
+    "name": "I20261221-0023",
+    "owner": "WL",
+    "parentName": "I20261221-0023",
+    "priority": "1",
+    "reasonId": 47,
+    "reasonName": "Polizeieinsatz",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "63A"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 463,
+      "lineName": "63A",
+      "vehicleType": "ptBusCity"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-21T16:44:00.000+0100",
+     "lastUpdate": "2026-12-21T16:44:00.000+0100",
+     "resume": "2026-12-21T16:44:00.000+0100",
+     "start": "2026-12-21T16:44:00.000+0100"
+    },
+    "title": "63A: Polizeieinsatz"
+   },
+   {
+    "alertCause": "defective vehicle",
+    "alertCauseId": 53,
+    "attributes": {
+     "relatedLineTypes": {
+      "2": "ptTram"
+     }
+    },
+    "description": "Linie 2: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhafter LKW.",
+    "descriptionHTML": "<p><strong>Linie 2:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Schadhafter LKW.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p><strong>Linie 2:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Schadhafter LKW.</p>",
+       "descriptionPlain": "Linie 2: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhafter LKW.",
+       "title": "2: Schadhafter LKW"
+      }
+     }
+    ],
+    "location": "Dr. Karl Renner-Ring",
+    "name": "I20261221-0024",
+    "owner": "WL",
+    "parentName": "I20261221-0024",
+    "priority": "1",
+    "reasonId": 19,
+    "reasonName": "Schadhafter LKW",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "2"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 102,
+      "lineName": "2",
+      "vehicleType": "ptTram"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-21T16:47:00.000+0100",
+     "lastUpdate": "2026-12-21T16:53:00.000+0100",
+     "resume": "2026-12-21T16:46:00.000+0100",
+     "start": "2026-12-21T16:46:00.000+0100"
+    },
+    "title": "2: Schadhafter LKW"
+   },
+   {
+    "alertCause": "heavy traffic",
+    "alertCauseId": 60,
+    "attributes": {
+     "relatedLineTypes": {
+      "49": "ptTram"
+     }
+    },
+    "description": "Linie 49: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsüberlastung.",
+    "descriptionHTML": "<p><strong>Linie 49:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Verkehrsüberlastung.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p><strong>Linie 49:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Verkehrsüberlastung.</p>",
+       "descriptionPlain": "Linie 49: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsüberlastung.",
+       "title": "49: Verkehrsüberlastung"
+      }
+     }
+    ],
+    "name": "I20261221-0025",
+    "owner": "WL",
+    "parentName": "I20261221-0025",
+    "priority": "1",
+    "reasonId": 46,
+    "reasonName": "Verkehrsüberlastung",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "49"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 149,
+      "lineName": "49",
+      "vehicleType": "ptTram"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-21T16:50:00.000+0100",
+     "lastUpdate": "2026-12-21T16:50:00.000+0100",
+     "resume": "2026-12-21T16:50:00.000+0100",
+     "start": "2026-12-21T16:50:00.000+0100"
+    },
+    "title": "49: Verkehrsüberlastung"
+   },
+   {
+    "alertCause": "heavy traffic",
+    "alertCauseId": 60,
+    "attributes": {
+     "relatedLineTypes": {
+      "48A": "ptBusCity"
+     }
+    },
+    "description": "Linie 48A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsüberlastung.",
+    "descriptionHTML": "<p>Linie 48A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Verkehrsüberlastung.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 48A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Verkehrsüberlastung.</p>",
+       "descriptionPlain": "Linie 48A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsüberlastung.",
+       "title": "48A: Verkehrsüberlastung"
+      }
+     }
+    ],
+    "name": "I20261221-0026",
+    "owner": "WL",
+    "parentName": "I20261221-0026",
+    "priority": "1",
+    "reasonId": 46,
+    "reasonName": "Verkehrsüberlastung",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "48A"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 448,
+      "lineName": "48A",
+      "vehicleType": "ptBusCity"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-21T16:51:00.000+0100",
+     "lastUpdate": "2026-12-21T16:51:00.000+0100",
+     "resume": "2026-12-21T16:51:00.000+0100",
+     "start": "2026-12-21T16:51:00.000+0100"
+    },
+    "title": "48A: Verkehrsüberlastung"
+   },
+   {
+    "alertCause": "accident",
+    "alertCauseId": 77,
+    "attributes": {
+     "relatedLineTypes": {
+      "25": "ptTram"
+     }
+    },
+    "description": "Linie 25: Fahrtbehinderung in beiden Richtungen. Voraussichtliche Dauer: 17:30 Uhr. Grund: Verkehrsunfall im Bereich Langobardenstraße.",
+    "descriptionHTML": "<p><strong>Linie 25:</strong><br>Fahrtbehinderung in beiden Richtungen.</p><p>Voraussichtliche Dauer: 17:30 Uhr.</p><p>Grund: Verkehrsunfall im Bereich Langobardenstraße.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p><strong>Linie 25:</strong><br>Fahrtbehinderung in beiden Richtungen.</p><p>Voraussichtliche Dauer: 17:30 Uhr.</p><p>Grund: Verkehrsunfall im Bereich Langobardenstraße.</p>",
+       "descriptionPlain": "Linie 25: Fahrtbehinderung in beiden Richtungen. Voraussichtliche Dauer: 17:30 Uhr. Grund: Verkehrsunfall im Bereich Langobardenstraße.",
+       "title": "25: Verkehrsunfall"
+      }
+     }
+    ],
+    "location": "Langobardenstraße",
+    "name": "I20261221-0027",
+    "owner": "WL",
+    "parentName": "I20261221-0027",
+    "priority": "1",
+    "reasonId": 12,
+    "reasonName": "Verkehrsunfall",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "25"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 125,
+      "lineName": "25",
+      "vehicleType": "ptTram"
+     }
+    ],
+    "status": "resolved",
+    "time": {
+     "created": "2026-12-21T16:55:00.000+0100",
+     "end": "2026-12-21T16:57:00.000+0100",
+     "lastUpdate": "2026-12-21T16:57:00.000+0100",
+     "resume": "2026-12-21T16:57:00.000+0100",
+     "start": "2026-12-21T16:54:00.000+0100"
+    },
+    "title": "25: Verkehrsunfall"
+   },
+   {
+    "alertCause": "accident",
+    "alertCauseId": 77,
+    "attributes": {
+     "relatedLineTypes": {
+      "25": "ptTram"
+     }
+    },
+    "description": "Linie 25: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 25: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 25: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 25: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "25: Verkehrsunfall"
+      }
+     }
+    ],
+    "location": "Langobardenstraße",
+    "name": "I20261221-0027-F01",
+    "owner": "WL",
+    "parentName": "I20261221-0027",
+    "priority": "1",
+    "reasonId": 12,
+    "reasonName": "Verkehrsunfall",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "25"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 125,
+      "lineName": "25",
+      "vehicleType": "ptTram"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-21T16:57:00.000+0100",
+     "lastUpdate": "2026-12-21T16:57:00.000+0100",
+     "resume": "2026-12-21T16:57:00.000+0100",
+     "start": "2026-12-21T16:54:00.000+0100"
+    },
+    "title": "25: Verkehrsunfall"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nVerkehrsunfall",
+    "name": "R1015-125",
+    "owner": "WL",
+    "parentName": "R1015-125",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "25"
+    ],
+    "relatedStops": [
+     1015
+    ],
+    "time": {
+     "end": "2026-12-21T17:55:00.000+0100",
+     "start": "2026-12-21T16:56:16.000+0100"
+    },
+    "title": "Fahrtbehinderung\nVerkehrsunfall"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Schadhafter Lkw\nBetrieb ab Julius Raab Platz",
+    "name": "R13-101",
+    "owner": "WL",
+    "parentName": "R13-101",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "1"
+    ],
+    "relatedStops": [
+     13
+    ],
+    "time": {
+     "end": "2026-12-21T17:32:00.000+0100",
+     "start": "2026-12-21T16:33:12.000+0100"
+    },
+    "title": "Schadhafter Lkw\nBetrieb ab Julius Raab Platz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Schadhafter Lkw\nBetrieb ab Börse",
+    "name": "R13-136",
+    "owner": "WL",
+    "parentName": "R13-136",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "D"
+    ],
+    "relatedStops": [
+     13
+    ],
+    "time": {
+     "end": "2026-12-21T17:32:00.000+0100",
+     "start": "2026-12-21T16:34:12.000+0100"
+    },
+    "title": "Schadhafter Lkw\nBetrieb ab Börse"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nSchadhafter Lkw",
+    "name": "R13-171",
+    "owner": "WL",
+    "parentName": "R13-171",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "71"
+    ],
+    "relatedStops": [
+     13
+    ],
+    "time": {
+     "end": "2026-12-21T17:34:00.000+0100",
+     "start": "2026-12-21T16:34:42.000+0100"
+    },
+    "title": "Fahrtbehinderung\nSchadhafter Lkw"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Schadhafter Lkw\nBetrieb ab Julius Raab Platz",
+    "name": "R14-101",
+    "owner": "WL",
+    "parentName": "R14-101",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "1"
+    ],
+    "relatedStops": [
+     14
+    ],
+    "time": {
+     "end": "2026-12-21T17:32:00.000+0100",
+     "start": "2026-12-21T16:33:12.000+0100"
+    },
+    "title": "Schadhafter Lkw\nBetrieb ab Julius Raab Platz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Schadhafter Lkw\nBetrieb ab Börse",
+    "name": "R14-136",
+    "owner": "WL",
+    "parentName": "R14-136",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "D"
+    ],
+    "relatedStops": [
+     14
+    ],
+    "time": {
+     "end": "2026-12-21T17:32:00.000+0100",
+     "start": "2026-12-21T16:34:12.000+0100"
+    },
+    "title": "Schadhafter Lkw\nBetrieb ab Börse"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nSchadhafter Lkw",
+    "name": "R14-171",
+    "owner": "WL",
+    "parentName": "R14-171",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "71"
+    ],
+    "relatedStops": [
+     14
+    ],
+    "time": {
+     "end": "2026-12-21T17:34:00.000+0100",
+     "start": "2026-12-21T16:34:42.000+0100"
+    },
+    "title": "Fahrtbehinderung\nSchadhafter Lkw"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Schadhafter Lkw\nBetrieb ab Julius Raab Platz",
+    "name": "R15-101",
+    "owner": "WL",
+    "parentName": "R15-101",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "1"
+    ],
+    "relatedStops": [
+     15
+    ],
+    "time": {
+     "end": "2026-12-21T17:32:00.000+0100",
+     "start": "2026-12-21T16:33:12.000+0100"
+    },
+    "title": "Schadhafter Lkw\nBetrieb ab Julius Raab Platz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Schadhafter Lkw\nBetrieb ab Börse",
+    "name": "R15-136",
+    "owner": "WL",
+    "parentName": "R15-136",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "D"
+    ],
+    "relatedStops": [
+     15
+    ],
+    "time": {
+     "end": "2026-12-21T17:32:00.000+0100",
+     "start": "2026-12-21T16:34:12.000+0100"
+    },
+    "title": "Schadhafter Lkw\nBetrieb ab Börse"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nSchadhafter Lkw",
+    "name": "R15-171",
+    "owner": "WL",
+    "parentName": "R15-171",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "71"
+    ],
+    "relatedStops": [
+     15
+    ],
+    "time": {
+     "end": "2026-12-21T17:34:00.000+0100",
+     "start": "2026-12-21T16:34:42.000+0100"
+    },
+    "title": "Fahrtbehinderung\nSchadhafter Lkw"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Schadhafter Lkw\nBetrieb ab Julius Raab Platz",
+    "name": "R17-101",
+    "owner": "WL",
+    "parentName": "R17-101",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "1"
+    ],
+    "relatedStops": [
+     17
+    ],
+    "time": {
+     "end": "2026-12-21T17:32:00.000+0100",
+     "start": "2026-12-21T16:33:12.000+0100"
+    },
+    "title": "Schadhafter Lkw\nBetrieb ab Julius Raab Platz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Schadhafter Lkw\nBetrieb ab Börse",
+    "name": "R17-136",
+    "owner": "WL",
+    "parentName": "R17-136",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "D"
+    ],
+    "relatedStops": [
+     17
+    ],
+    "time": {
+     "end": "2026-12-21T17:32:00.000+0100",
+     "start": "2026-12-21T16:34:12.000+0100"
+    },
+    "title": "Schadhafter Lkw\nBetrieb ab Börse"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nSchadhafter Lkw",
+    "name": "R17-171",
+    "owner": "WL",
+    "parentName": "R17-171",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "71"
+    ],
+    "relatedStops": [
+     17
+    ],
+    "time": {
+     "end": "2026-12-21T17:34:00.000+0100",
+     "start": "2026-12-21T16:34:42.000+0100"
+    },
+    "title": "Fahrtbehinderung\nSchadhafter Lkw"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Schadhafter Lkw\nBetrieb ab Julius Raab Platz",
+    "name": "R18-101",
+    "owner": "WL",
+    "parentName": "R18-101",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "1"
+    ],
+    "relatedStops": [
+     18
+    ],
+    "time": {
+     "end": "2026-12-21T17:32:00.000+0100",
+     "start": "2026-12-21T16:33:12.000+0100"
+    },
+    "title": "Schadhafter Lkw\nBetrieb ab Julius Raab Platz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Schadhafter Lkw\nBetrieb ab Börse",
+    "name": "R18-136",
+    "owner": "WL",
+    "parentName": "R18-136",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "D"
+    ],
+    "relatedStops": [
+     18
+    ],
+    "time": {
+     "end": "2026-12-21T17:32:00.000+0100",
+     "start": "2026-12-21T16:34:12.000+0100"
+    },
+    "title": "Schadhafter Lkw\nBetrieb ab Börse"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nSchadhafter Lkw",
+    "name": "R18-171",
+    "owner": "WL",
+    "parentName": "R18-171",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "71"
+    ],
+    "relatedStops": [
+     18
+    ],
+    "time": {
+     "end": "2026-12-21T17:34:00.000+0100",
+     "start": "2026-12-21T16:34:42.000+0100"
+    },
+    "title": "Fahrtbehinderung\nSchadhafter Lkw"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Schadhafter Lkw\nBetrieb ab Julius Raab Platz",
+    "name": "R19-101",
+    "owner": "WL",
+    "parentName": "R19-101",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "1"
+    ],
+    "relatedStops": [
+     19
+    ],
+    "time": {
+     "end": "2026-12-21T17:32:00.000+0100",
+     "start": "2026-12-21T16:33:12.000+0100"
+    },
+    "title": "Schadhafter Lkw\nBetrieb ab Julius Raab Platz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nSchadhafter Lkw",
+    "name": "R19-171",
+    "owner": "WL",
+    "parentName": "R19-171",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "71"
+    ],
+    "relatedStops": [
+     19
+    ],
+    "time": {
+     "end": "2026-12-21T17:34:00.000+0100",
+     "start": "2026-12-21T16:34:42.000+0100"
+    },
+    "title": "Fahrtbehinderung\nSchadhafter Lkw"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Schadhafter Lkw\nBetrieb ab Julius Raab Platz",
+    "name": "R20-101",
+    "owner": "WL",
+    "parentName": "R20-101",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "1"
+    ],
+    "relatedStops": [
+     20
+    ],
+    "time": {
+     "end": "2026-12-21T17:32:00.000+0100",
+     "start": "2026-12-21T16:33:12.000+0100"
+    },
+    "title": "Schadhafter Lkw\nBetrieb ab Julius Raab Platz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Schadhafter Lkw\nBetrieb ab Julius Raab Platz",
+    "name": "R22-101",
+    "owner": "WL",
+    "parentName": "R22-101",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "1"
+    ],
+    "relatedStops": [
+     22
+    ],
+    "time": {
+     "end": "2026-12-21T17:32:00.000+0100",
+     "start": "2026-12-21T16:33:12.000+0100"
+    },
+    "title": "Schadhafter Lkw\nBetrieb ab Julius Raab Platz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
+    "name": "R2420-118",
+    "owner": "WL",
+    "parentName": "R2420-118",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "18"
+    ],
+    "relatedStops": [
+     2420
+    ],
+    "time": {
+     "end": "2026-12-21T17:35:00.000+0100",
+     "start": "2026-12-21T16:36:14.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
+    "name": "R2619-118",
+    "owner": "WL",
+    "parentName": "R2619-118",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "18"
+    ],
+    "relatedStops": [
+     2619
+    ],
+    "time": {
+     "end": "2026-12-21T17:35:00.000+0100",
+     "start": "2026-12-21T16:36:13.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
+    "name": "R2632-118",
+    "owner": "WL",
+    "parentName": "R2632-118",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "18"
+    ],
+    "relatedStops": [
+     2632
+    ],
+    "time": {
+     "end": "2026-12-21T17:35:00.000+0100",
+     "start": "2026-12-21T16:36:13.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
    },
    {
     "alertCause": "undefined alert cause",
@@ -520,6 +1320,75 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
+    "name": "R3602-118",
+    "owner": "WL",
+    "parentName": "R3602-118",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "18"
+    ],
+    "relatedStops": [
+     3602
+    ],
+    "time": {
+     "end": "2026-12-21T17:35:00.000+0100",
+     "start": "2026-12-21T16:36:14.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
+    "name": "R3603-118",
+    "owner": "WL",
+    "parentName": "R3603-118",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "18"
+    ],
+    "relatedStops": [
+     3603
+    ],
+    "time": {
+     "end": "2026-12-21T17:35:00.000+0100",
+     "start": "2026-12-21T16:36:14.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
+    "name": "R3604-118",
+    "owner": "WL",
+    "parentName": "R3604-118",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "18"
+    ],
+    "relatedStops": [
+     3604
+    ],
+    "time": {
+     "end": "2026-12-21T17:35:00.000+0100",
+     "start": "2026-12-21T16:36:14.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
     "description": "Bauarbeiten\nBetrieb ab Vivariumstraße 2",
     "name": "R3886-480",
     "owner": "WL",
@@ -539,6 +1408,190 @@
      "start": "2026-12-18T00:00:20.000+0100"
     },
     "title": "Bauarbeiten\nBetrieb ab Vivariumstraße 2"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Schadhafter Lkw\nBetrieb ab Schwarzenbergplatz",
+    "name": "R44-171",
+    "owner": "WL",
+    "parentName": "R44-171",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "71"
+    ],
+    "relatedStops": [
+     44
+    ],
+    "time": {
+     "end": "2026-12-21T17:34:00.000+0100",
+     "start": "2026-12-21T16:35:42.000+0100"
+    },
+    "title": "Schadhafter Lkw\nBetrieb ab Schwarzenbergplatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Schadhafter Lkw\nBetrieb ab Schwarzenbergplatz",
+    "name": "R45-171",
+    "owner": "WL",
+    "parentName": "R45-171",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "71"
+    ],
+    "relatedStops": [
+     45
+    ],
+    "time": {
+     "end": "2026-12-21T17:34:00.000+0100",
+     "start": "2026-12-21T16:35:42.000+0100"
+    },
+    "title": "Schadhafter Lkw\nBetrieb ab Schwarzenbergplatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Schadhafter Lkw\nBetrieb ab Schwarzenbergplatz",
+    "name": "R46-171",
+    "owner": "WL",
+    "parentName": "R46-171",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "71"
+    ],
+    "relatedStops": [
+     46
+    ],
+    "time": {
+     "end": "2026-12-21T17:34:00.000+0100",
+     "start": "2026-12-21T16:35:42.000+0100"
+    },
+    "title": "Schadhafter Lkw\nBetrieb ab Schwarzenbergplatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Schadhafter Lkw\nBetrieb ab Schwarzenbergplatz",
+    "name": "R47-171",
+    "owner": "WL",
+    "parentName": "R47-171",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "71"
+    ],
+    "relatedStops": [
+     47
+    ],
+    "time": {
+     "end": "2026-12-21T17:34:00.000+0100",
+     "start": "2026-12-21T16:35:42.000+0100"
+    },
+    "title": "Schadhafter Lkw\nBetrieb ab Schwarzenbergplatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Schadhafter Lkw\nBetrieb ab Schwarzenbergplatz",
+    "name": "R49-171",
+    "owner": "WL",
+    "parentName": "R49-171",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "71"
+    ],
+    "relatedStops": [
+     49
+    ],
+    "time": {
+     "end": "2026-12-21T17:34:00.000+0100",
+     "start": "2026-12-21T16:35:42.000+0100"
+    },
+    "title": "Schadhafter Lkw\nBetrieb ab Schwarzenbergplatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Schadhafter Lkw\nBetrieb ab Schwarzenbergplatz",
+    "name": "R50-171",
+    "owner": "WL",
+    "parentName": "R50-171",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "71"
+    ],
+    "relatedStops": [
+     50
+    ],
+    "time": {
+     "end": "2026-12-21T17:34:00.000+0100",
+     "start": "2026-12-21T16:35:42.000+0100"
+    },
+    "title": "Schadhafter Lkw\nBetrieb ab Schwarzenbergplatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Schadhafter Lkw\nBetrieb ab Schwarzenbergplatz",
+    "name": "R51-171",
+    "owner": "WL",
+    "parentName": "R51-171",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "71"
+    ],
+    "relatedStops": [
+     51
+    ],
+    "time": {
+     "end": "2026-12-21T17:34:00.000+0100",
+     "start": "2026-12-21T16:35:42.000+0100"
+    },
+    "title": "Schadhafter Lkw\nBetrieb ab Schwarzenbergplatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nVerkehrsunfall",
+    "name": "R966-125",
+    "owner": "WL",
+    "parentName": "R966-125",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "25"
+    ],
+    "relatedStops": [
+     966
+    ],
+    "time": {
+     "end": "2026-12-21T17:55:00.000+0100",
+     "start": "2026-12-21T16:56:16.000+0100"
+    },
+    "title": "Fahrtbehinderung\nVerkehrsunfall"
    },
    {
     "alertCause": "undefined alert cause",
