@@ -374,6 +374,22 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
+    "title": "10A: Rettungseinsatz",
+    "description": "Linie 10A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Rettungseinsatz.",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "219e547df2be869f9c5e196043c5ef1b5d356073d50ea5347540dd618f54101f",
+    "pubDate": "2026-12-21T14:27:00+01:00",
+    "starts_at": "2026-12-21T14:27:00+01:00",
+    "ends_at": null,
+    "_identity": "wl|störung|L=10A|D=2026-12-21|TK=rettungseinsatz",
+    "_wl_ids": [
+      "I20261221-0013"
+    ],
+    "_incident_start": "2026-12-21T14:27:00+01:00"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
     "title": "18: Haltestelle Stadionbrücke im Rahmen des Straßenbahn-Neubaus der Linie 18 aufgelassen. Bitte auf nahegelegene Haltestellen ausweichen.",
     "description": "Haltestelle Stadionbrücke im Rahmen des Straßenbahn-Neubaus der Linie 18 aufgelassen. Bitte auf nahegelegene Haltestellen ausweichen.",
     "link": "https://www.wienerlinien.at/betriebsinfo",
@@ -392,7 +408,7 @@
     "guid": "54bc809d85229c6a09e43a7de307b52c3b4983748375648087f4d7c0df6854ef",
     "pubDate": "2026-12-21T13:13:00+01:00",
     "starts_at": "2026-12-21T13:13:00+01:00",
-    "ends_at": null,
+    "ends_at": "2026-12-21T14:59:00+01:00",
     "_identity": "wl|störung|L=1A|D=2026-12-21|TK=1a verkehrsüberlastung",
     "_wl_ids": [
       "I20261221-0010"
@@ -408,7 +424,7 @@
     "guid": "9f9e6187c209c35f7459a15952d47555cbf84b2191172cf18db8d559f94cca69",
     "pubDate": "2026-12-21T13:13:00+01:00",
     "starts_at": "2026-12-21T13:13:00+01:00",
-    "ends_at": null,
+    "ends_at": "2026-12-21T14:35:00+01:00",
     "_identity": "wl|störung|L=3A|D=2026-12-21|TK=3a verkehrsüberlastung",
     "_wl_ids": [
       "I20261221-0010"
@@ -442,22 +458,6 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
-    "title": "95A: Verkehrsunfall",
-    "description": "Linie 95A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "26218f23db35229564cb6299604cd4c4b744e397a9bfdfcb421b42ad547b0242",
-    "pubDate": "2026-12-21T13:42:00+01:00",
-    "starts_at": "2026-12-21T13:42:00+01:00",
-    "ends_at": null,
-    "_identity": "wl|störung|L=95A|D=2026-12-21|TK=95a verkehrsunfall",
-    "_wl_ids": [
-      "I20261221-0011"
-    ],
-    "_incident_start": "2026-12-21T13:42:00+01:00"
-  },
-  {
-    "source": "Wiener Linien",
-    "category": "Störung",
     "title": "U1: Betriebsstörung",
     "description": "Linie U1: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
     "link": "https://www.wienerlinien.at/betriebsinfo",
@@ -470,6 +470,18 @@
       "I20261221-0009"
     ],
     "_incident_start": "2026-12-21T11:59:00+01:00"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
+    "title": "U3: Rettungseinsatz",
+    "description": "Linie U3: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "789819d7ff7eabc6e3d9f853e2ceb777750bd2b2b6514c2643f63d14d5776fc6",
+    "pubDate": "2026-12-21T14:18:00+01:00",
+    "starts_at": "2026-12-21T14:18:00+01:00",
+    "ends_at": null,
+    "_identity": "wl|störung|L=U3|D=2026-12-21|TK=rettungseinsatz"
   },
   {
     "source": "Wiener Linien",

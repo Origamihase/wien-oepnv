@@ -6,7 +6,7 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261221-0009-F01, I20261221-0010-F01, I20261221-0010-F02, I20261221-0011-F01"
+    "trafficInfoNameList": "I20261221-0009-F01, I20261221-0010-F01, I20261221-0012-F01-F01, I20261221-0010-F02, I20261221-0013"
    },
    {
     "id": 3,
@@ -114,8 +114,8 @@
     "status": "active",
     "time": {
      "created": "2026-12-21T13:26:00.000+0100",
-     "lastUpdate": "2026-12-21T13:26:00.000+0100",
-     "resume": "2026-12-21T13:26:00.000+0100",
+     "end": "2026-12-21T14:35:00.000+0100",
+     "lastUpdate": "2026-12-21T14:12:00.000+0100",
      "start": "2026-12-21T13:13:00.000+0100"
     },
     "title": "3A: Verkehrsüberlastung"
@@ -162,59 +162,107 @@
     "status": "active",
     "time": {
      "created": "2026-12-21T13:26:00.000+0100",
-     "lastUpdate": "2026-12-21T13:26:00.000+0100",
-     "resume": "2026-12-21T13:26:00.000+0100",
+     "end": "2026-12-21T14:59:00.000+0100",
+     "lastUpdate": "2026-12-21T14:23:00.000+0100",
      "start": "2026-12-21T13:13:00.000+0100"
     },
     "title": "1A: Verkehrsüberlastung"
    },
    {
-    "alertCause": "accident",
-    "alertCauseId": 77,
+    "alertCause": "emergency medical services",
+    "alertCauseId": 14,
     "attributes": {
      "relatedLineTypes": {
-      "95A": "ptBusCity"
+      "U3": "ptMetro"
      }
     },
-    "description": "Linie 95A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 95A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "description": "Linie U3: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie U3: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p>Linie 95A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 95A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "95A: Verkehrsunfall"
+       "descriptionHtml": "<p>Linie U3: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie U3: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "U3: Rettungseinsatz"
       }
      }
     ],
-    "name": "I20261221-0011-F01",
+    "name": "I20261221-0012-F01-F01",
     "owner": "WL",
-    "parentName": "I20261221-0011",
+    "parentName": "I20261221-0012",
     "priority": "1",
-    "reasonId": 12,
-    "reasonName": "Verkehrsunfall",
+    "reasonId": 9,
+    "reasonName": "Rettungseinsatz",
     "refTrafficInfoCategoryId": 2,
     "relatedLines": [
-     "95A"
+     "U3"
     ],
     "relatedLinesDetails": [
      {
-      "lineId": 495,
-      "lineName": "95A",
+      "lineId": 303,
+      "lineName": "U3",
+      "vehicleType": "ptMetro"
+     }
+    ],
+    "relatedStops": [
+     4914
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-21T14:22:00.000+0100",
+     "lastUpdate": "2026-12-21T14:22:00.000+0100",
+     "resume": "2026-12-21T14:22:00.000+0100",
+     "start": "2026-12-21T14:18:00.000+0100"
+    },
+    "title": "U3: Rettungseinsatz"
+   },
+   {
+    "alertCause": "emergency medical services",
+    "alertCauseId": 14,
+    "attributes": {
+     "relatedLineTypes": {
+      "10A": "ptBusCity"
+     }
+    },
+    "description": "Linie 10A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Rettungseinsatz.",
+    "descriptionHTML": "<p>Linie 10A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Rettungseinsatz.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 10A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Rettungseinsatz.</p>",
+       "descriptionPlain": "Linie 10A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Rettungseinsatz.",
+       "title": "10A: Rettungseinsatz"
+      }
+     }
+    ],
+    "name": "I20261221-0013",
+    "owner": "WL",
+    "parentName": "I20261221-0013",
+    "priority": "1",
+    "reasonId": 9,
+    "reasonName": "Rettungseinsatz",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "10A"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 410,
+      "lineName": "10A",
       "vehicleType": "ptBusCity"
      }
     ],
     "relatedStops": [
-     2481
+     2953
     ],
     "status": "active",
     "time": {
-     "created": "2026-12-21T13:43:00.000+0100",
-     "lastUpdate": "2026-12-21T13:43:00.000+0100",
-     "resume": "2026-12-21T13:43:00.000+0100",
-     "start": "2026-12-21T13:42:00.000+0100"
+     "created": "2026-12-21T14:28:00.000+0100",
+     "lastUpdate": "2026-12-21T14:28:00.000+0100",
+     "resume": "2026-12-21T14:27:00.000+0100",
+     "start": "2026-12-21T14:27:00.000+0100"
     },
-    "title": "95A: Verkehrsunfall"
+    "title": "10A: Rettungseinsatz"
    },
    {
     "alertCause": "undefined alert cause",
