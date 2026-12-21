@@ -6,7 +6,7 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261221-0034, I20261221-0035"
+    "trafficInfoNameList": "I20261221-0035"
    },
    {
     "id": 3,
@@ -24,52 +24,6 @@
    }
   ],
   "trafficInfos": [
-   {
-    "alertCause": "vehicle on the line",
-    "alertCauseId": 71,
-    "attributes": {
-     "relatedLineTypes": {
-      "77A": "ptBusCity"
-     }
-    },
-    "description": "Linie 77A: Fahrtbehinderung in Richtung Rennweg S. Grund: Falschparker im Bereich Rabengasse.",
-    "descriptionHTML": "<p>Linie 77A:<br>Fahrtbehinderung in Richtung Rennweg S.</p><p>Grund: Falschparker im Bereich Rabengasse.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 77A:<br>Fahrtbehinderung in Richtung Rennweg S.</p><p>Grund: Falschparker im Bereich Rabengasse.</p>",
-       "descriptionPlain": "Linie 77A: Fahrtbehinderung in Richtung Rennweg S. Grund: Falschparker im Bereich Rabengasse.",
-       "title": "77A: Falschparker"
-      }
-     }
-    ],
-    "location": "Rabengasse",
-    "name": "I20261221-0034",
-    "owner": "WL",
-    "parentName": "I20261221-0034",
-    "priority": "1",
-    "reasonId": 25,
-    "reasonName": "Falschparker",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "77A"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 477,
-      "lineName": "77A",
-      "vehicleType": "ptBusCity"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-21T20:17:00.000+0100",
-     "end": "2026-12-21T21:30:00.000+0100",
-     "lastUpdate": "2026-12-21T20:57:00.000+0100",
-     "start": "2026-12-21T20:16:00.000+0100"
-    },
-    "title": "77A: Falschparker"
-   },
    {
     "alertCause": "defective vehicle",
     "alertCauseId": 53,
