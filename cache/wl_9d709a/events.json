@@ -390,18 +390,6 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
-    "title": "12: Fahrtbehinderung Verkehrsunfall",
-    "description": "Fahrtbehinderung\nVerkehrsunfall",
-    "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "97adf6c22e3757c40295c7b33026892a5b076c7957ec8e36dd1f384fc092607a",
-    "pubDate": "2026-12-21T15:07:00+01:00",
-    "starts_at": "2026-12-21T15:07:00+01:00",
-    "ends_at": "2026-12-21T15:46:00+01:00",
-    "_identity": "wl|störung|L=12|D=2026-12-21|TK=fahrtbehinderung verkehrsunfall"
-  },
-  {
-    "source": "Wiener Linien",
-    "category": "Störung",
     "title": "12: Fahrtbehinderung wegen Rettungseinsatz",
     "description": "Linie 12: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
     "link": "https://www.wienerlinien.at/betriebsinfo",
@@ -414,6 +402,22 @@
       "I20261221-0016"
     ],
     "_incident_start": "2026-12-21T15:07:00+01:00"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
+    "title": "13A: Verspätungen",
+    "description": "Linie 13A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Betriebsstörung.",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "d3dc32d95116a344df29b9d029c234687104192559130554ececa8852d4e12bf",
+    "pubDate": "2026-12-21T15:33:00+01:00",
+    "starts_at": "2026-12-21T15:33:00+01:00",
+    "ends_at": null,
+    "_identity": "wl|störung|L=13A|D=2026-12-21|TK=13a verspätungen",
+    "_wl_ids": [
+      "I20261221-0019"
+    ],
+    "_incident_start": "2026-12-21T15:33:00+01:00"
   },
   {
     "source": "Wiener Linien",
@@ -446,14 +450,30 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
-    "title": "40/41: Falschparker",
-    "description": "Linie 40: Umleitung in Richtung Gersthof, Herbeckstraße zwischen Währinger Straße, Volksoper U und Gersthof S über Michelbeuern-AKH U (Strecke Linien 42 und 9). Linie 41: Umleitung in Richtung Pötzleinsdorf zwischen Währinger Straße, Volksoper U und Gersthof S über Michelbeuern-AKH U (Strecke der Linien 42 und 9). Voraussichtliche Dauer: 16:00 Uhr. Grund: Falschparker im Bereich Gentzgasse.",
+    "title": "40: Fahrtbehinderung Falschparker",
+    "description": "Linie 40: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
     "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "46770cbdcca7b3b0724e5953b64353d0a982642ac049261e3dfdc906c581b130",
+    "guid": "0b0aa3f3299c601e02b8ec8ee4e302f584612836c1e6bb3a6dcd683a3abc5919",
     "pubDate": "2026-12-21T15:20:00+01:00",
-    "starts_at": "2026-12-21T15:20:00+01:00",
+    "starts_at": "2026-12-21T15:22:07+01:00",
     "ends_at": null,
-    "_identity": "wl|störung|L=40,41|D=2026-12-21|TK=falschparker",
+    "_identity": "wl|störung|L=40|D=2026-12-21|TK=falschparker",
+    "_wl_ids": [
+      "I20261221-0018"
+    ],
+    "_incident_start": "2026-12-21T15:20:00+01:00"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
+    "title": "41: Fahrtbehinderung Falschparker",
+    "description": "Linie 41: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "ee62a8ad49a9b94bbfb4f9c1770efb6182d582605a00cbfbac9c4e16be335aaa",
+    "pubDate": "2026-12-21T15:20:00+01:00",
+    "starts_at": "2026-12-21T15:21:34+01:00",
+    "ends_at": null,
+    "_identity": "wl|störung|L=41|D=2026-12-21|TK=falschparker",
     "_wl_ids": [
       "I20261221-0018"
     ],
@@ -474,18 +494,6 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
-    "title": "5: Fahrtbehinderung Verkehrsunfall",
-    "description": "Fahrtbehinderung\nVerkehrsunfall",
-    "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "90f3e9ae80b1ced372efb169e9553a734be9ad86fa0539d9008f2c17a5442faf",
-    "pubDate": "2026-12-21T15:07:00+01:00",
-    "starts_at": "2026-12-21T15:07:00+01:00",
-    "ends_at": "2026-12-21T15:47:00+01:00",
-    "_identity": "wl|störung|L=5|D=2026-12-21|TK=fahrtbehinderung verkehrsunfall"
-  },
-  {
-    "source": "Wiener Linien",
-    "category": "Störung",
     "title": "5: Fahrtbehinderung wegen Rettungseinsatz",
     "description": "Linie 5: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
     "link": "https://www.wienerlinien.at/betriebsinfo",
@@ -498,6 +506,22 @@
       "I20261221-0016"
     ],
     "_incident_start": "2026-12-21T15:07:00+01:00"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
+    "title": "66A: Falschparker",
+    "description": "Linie 66A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "7fdb8d218c98770afcae364ee84c6bae842a6db49d7e944b0574b390a1d1a214",
+    "pubDate": "2026-12-21T15:46:00+01:00",
+    "starts_at": "2026-12-21T15:46:00+01:00",
+    "ends_at": null,
+    "_identity": "wl|störung|L=66A|D=2026-12-21|TK=falschparker",
+    "_wl_ids": [
+      "I20261221-0020"
+    ],
+    "_incident_start": "2026-12-21T15:46:00+01:00"
   },
   {
     "source": "Wiener Linien",
