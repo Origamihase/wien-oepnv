@@ -2,13 +2,6 @@
  "data": {
   "trafficInfoCategories": [
    {
-    "id": 2,
-    "name": "stoerunglang",
-    "refTrafficInfoCategoryGroupId": 1,
-    "title": "Störung Lang",
-    "trafficInfoNameList": "I20261221-0001"
-   },
-   {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
@@ -25,53 +18,27 @@
   ],
   "trafficInfos": [
    {
-    "alertCause": "police activity",
-    "alertCauseId": 3,
-    "attributes": {
-     "relatedLineTypes": {
-      "N66": "ptBusNight"
-     }
-    },
-    "description": "Derzeit kommt es bei der Linie N66 in beiden Richtungen zu unterschiedlichen Intervallen. Grund: Polizeieinsatz.",
-    "descriptionHTML": "<p>Derzeit kommt es bei der Linie N66 in beiden Richtungen zu unterschiedlichen Intervallen. <br><br>Grund: Polizeieinsatz.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Derzeit kommt es bei der Linie N66 in beiden Richtungen zu unterschiedlichen Intervallen. <br><br>Grund: Polizeieinsatz.</p>",
-       "descriptionPlain": "Derzeit kommt es bei der Linie N66 in beiden Richtungen zu unterschiedlichen Intervallen. Grund: Polizeieinsatz.",
-       "title": "N66: Polizeieinsatz"
-      }
-     }
-    ],
-    "name": "I20261221-0001",
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Bauarbeiten\nEinstieg Leberstraße vor S-Bahn-Gebäude",
+    "name": "R293-474",
     "owner": "WL",
-    "parentName": "I20261221-0001",
+    "parentName": "R293-474",
     "priority": "1",
-    "reasonId": 47,
-    "reasonName": "Polizeieinsatz",
-    "refTrafficInfoCategoryId": 2,
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
     "relatedLines": [
-     "N66"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 566,
-      "lineName": "N66",
-      "vehicleType": "ptBusNight"
-     }
+     "74A"
     ],
     "relatedStops": [
-     1679
+     293
     ],
-    "status": "active",
     "time": {
-     "created": "2026-12-21T02:38:00.000+0100",
-     "end": "2026-12-21T03:15:00.000+0100",
-     "lastUpdate": "2026-12-21T02:48:00.000+0100",
-     "resume": "2026-12-21T02:35:00.000+0100",
-     "start": "2026-12-21T02:35:00.000+0100"
+     "end": "2026-12-21T23:59:59.000+0100",
+     "start": "2026-12-19T00:00:28.000+0100"
     },
-    "title": "N66: Polizeieinsatz"
+    "title": "Bauarbeiten\nEinstieg Leberstraße vor S-Bahn-Gebäude"
    },
    {
     "alertCause": "undefined alert cause",
@@ -122,6 +89,29 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
+    "description": "Bauarbeiten\nBetrieb ab Vivariumstraße 2",
+    "name": "R3886-480",
+    "owner": "WL",
+    "parentName": "R3886-480",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "80A"
+    ],
+    "relatedStops": [
+     3886
+    ],
+    "time": {
+     "end": "2026-12-21T23:59:59.000+0100",
+     "start": "2026-12-18T00:00:20.000+0100"
+    },
+    "title": "Bauarbeiten\nBetrieb ab Vivariumstraße 2"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
     "description": "Bauarbeiten \nBusse halten Neilreichgasse 20-22 ",
     "name": "R402-506",
     "owner": "WL",
@@ -141,6 +131,52 @@
      "start": "2026-12-21T00:55:19.000+0100"
     },
     "title": "Bauarbeiten \nBusse halten Neilreichgasse 20-22 "
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Bauarbeiten \nBusse halten Neilreichgasse 20-22 ",
+    "name": "R402-506",
+    "owner": "WL",
+    "parentName": "R402-506",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "N6"
+    ],
+    "relatedStops": [
+     402
+    ],
+    "time": {
+     "end": "2026-12-21T05:05:00.000+0100",
+     "start": "2026-12-21T00:55:19.000+0100"
+    },
+    "title": "Bauarbeiten \nBusse halten Neilreichgasse 20-22 "
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Bauarbeiten\nBusse halten Quellenstraße 189",
+    "name": "R407-506",
+    "owner": "WL",
+    "parentName": "R407-506",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "N6"
+    ],
+    "relatedStops": [
+     407
+    ],
+    "time": {
+     "end": "2026-12-21T05:04:00.000+0100",
+     "start": "2026-12-21T00:54:19.000+0100"
+    },
+    "title": "Bauarbeiten\nBusse halten Quellenstraße 189"
    },
    {
     "alertCause": "undefined alert cause",
