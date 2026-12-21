@@ -2,5 +2,114 @@
  "version": 1,
  "description": "Display-board tickers (stoerungkurz) of Wiener-Linien incidents WL marked resolved. src/providers/wl_resolved.py drops them while WL still sends them; key = name|start|title. owners: name|start of each ticker -> the incident its start dates, the ticker's title then and, for a ticker rewritten for a newer incident, that incident's begin (rewritten_starts).",
  "tickers": [],
- "owners": {}
+ "owners": {
+  "R13-101|2026-12-21T09:08:28.000+0100": {
+   "incident": "I20261221-0005",
+   "title": "Rettungseinsatz\nBetrieb ab Julius Raab Platz"
+  },
+  "R13-136|2026-12-21T09:08:58.000+0100": {
+   "incident": "I20261221-0005",
+   "title": "Rettungseinsatz\nBetrieb ab Börse"
+  },
+  "R13-171|2026-12-21T09:09:28.000+0100": {
+   "incident": "I20261221-0005",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  },
+  "R14-101|2026-12-21T09:08:28.000+0100": {
+   "incident": "I20261221-0005",
+   "title": "Rettungseinsatz\nBetrieb ab Julius Raab Platz"
+  },
+  "R14-136|2026-12-21T09:08:58.000+0100": {
+   "incident": "I20261221-0005",
+   "title": "Rettungseinsatz\nBetrieb ab Börse"
+  },
+  "R14-171|2026-12-21T09:09:28.000+0100": {
+   "incident": "I20261221-0005",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  },
+  "R15-101|2026-12-21T09:08:28.000+0100": {
+   "incident": "I20261221-0005",
+   "title": "Rettungseinsatz\nBetrieb ab Julius Raab Platz"
+  },
+  "R15-136|2026-12-21T09:08:58.000+0100": {
+   "incident": "I20261221-0005",
+   "title": "Rettungseinsatz\nBetrieb ab Börse"
+  },
+  "R15-171|2026-12-21T09:09:28.000+0100": {
+   "incident": "I20261221-0005",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  },
+  "R17-101|2026-12-21T09:08:28.000+0100": {
+   "incident": "I20261221-0005",
+   "title": "Rettungseinsatz\nBetrieb ab Julius Raab Platz"
+  },
+  "R17-136|2026-12-21T09:08:58.000+0100": {
+   "incident": "I20261221-0005",
+   "title": "Rettungseinsatz\nBetrieb ab Börse"
+  },
+  "R17-171|2026-12-21T09:09:28.000+0100": {
+   "incident": "I20261221-0005",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  },
+  "R18-101|2026-12-21T09:08:28.000+0100": {
+   "incident": "I20261221-0005",
+   "title": "Rettungseinsatz\nBetrieb ab Julius Raab Platz"
+  },
+  "R18-136|2026-12-21T09:08:58.000+0100": {
+   "incident": "I20261221-0005",
+   "title": "Rettungseinsatz\nBetrieb ab Börse"
+  },
+  "R18-171|2026-12-21T09:09:28.000+0100": {
+   "incident": "I20261221-0005",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  },
+  "R19-101|2026-12-21T09:08:28.000+0100": {
+   "incident": "I20261221-0005",
+   "title": "Rettungseinsatz\nBetrieb ab Julius Raab Platz"
+  },
+  "R19-136|2026-12-21T09:11:28.000+0100": {
+   "incident": "I20261221-0005",
+   "title": "Rettungseinsatz\nZüge halten Schottenring 19"
+  },
+  "R19-171|2026-12-21T09:09:28.000+0100": {
+   "incident": "I20261221-0005",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  },
+  "R20-101|2026-12-21T09:08:28.000+0100": {
+   "incident": "I20261221-0005",
+   "title": "Rettungseinsatz\nBetrieb ab Julius Raab Platz"
+  },
+  "R22-101|2026-12-21T09:08:28.000+0100": {
+   "incident": "I20261221-0005",
+   "title": "Rettungseinsatz\nBetrieb ab Julius Raab Platz"
+  },
+  "R44-171|2026-12-21T09:10:28.000+0100": {
+   "incident": "I20261221-0005",
+   "title": "Rettungseinsatz\nBetrieb ab Schwarzenbergplatz"
+  },
+  "R45-171|2026-12-21T09:10:28.000+0100": {
+   "incident": "I20261221-0005",
+   "title": "Rettungseinsatz\nBetrieb ab Schwarzenbergplatz"
+  },
+  "R46-171|2026-12-21T09:10:28.000+0100": {
+   "incident": "I20261221-0005",
+   "title": "Rettungseinsatz\nBetrieb ab Schwarzenbergplatz"
+  },
+  "R47-171|2026-12-21T09:10:28.000+0100": {
+   "incident": "I20261221-0005",
+   "title": "Rettungseinsatz\nBetrieb ab Schwarzenbergplatz"
+  },
+  "R49-171|2026-12-21T09:10:28.000+0100": {
+   "incident": "I20261221-0005",
+   "title": "Rettungseinsatz\nBetrieb ab Schwarzenbergplatz"
+  },
+  "R50-171|2026-12-21T09:10:28.000+0100": {
+   "incident": "I20261221-0005",
+   "title": "Rettungseinsatz\nBetrieb ab Schwarzenbergplatz"
+  },
+  "R51-171|2026-12-21T09:10:28.000+0100": {
+   "incident": "I20261221-0005",
+   "title": "Rettungseinsatz\nBetrieb ab Schwarzenbergplatz"
+  }
+ }
 }
