@@ -8,22 +8,8 @@
     <atom:link rel="self" type="application/rss+xml" href="https://origamihase.github.io/wien-oepnv/feed.en.xml" />
     <language>en</language>
     <copyright>Unofficial project, not affiliated with Wiener Linien, ÖBB, the City of Vienna or VOR/VAO; the linked original notices are authoritative. Code: MIT licence. Notice texts remain with their sources and are shortened, edited and machine-translated for this feed: Wiener Linien and City of Vienna – data.wien.gv.at (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/), ÖBB (© ÖBB, not openly licensed). GeoRSS coordinates: Datenquelle: ÖBB-Infrastruktur AG (https://infrastruktur.oebb.at/de/; GeoNetz, CC BY 3.0 AT, https://creativecommons.org/licenses/by/3.0/at/deed.de), Wiener Linien (OGD stops) and City of Vienna – data.wien.gv.at (CC BY 4.0). S-Bahn trunk-line data: based on the VAO “Start” access of Verkehrsauskunft Österreich VAO GmbH. Details: https://github.com/Origamihase/wien-oepnv/blob/main/NOTICE.md</copyright>
-    <lastBuildDate>Mon, 21 Dec 2026 23:30:45 +0100</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 00:01:03 +0100</lastBuildDate>
     <ttl>15</ttl>
-    <item>
-      <title><![CDATA[U4: Service disruption]]></title>
-      <link>https://www.wienerlinien.at/betriebsinfo</link>
-      <guid isPermaLink="false">2f362347fdb50112dac9e757cd78f8d886699ae0cfb2c4ed81858f3cdb1f4682</guid>
-      <pubDate>Mon, 21 Dec 2026 23:18:00 +0100</pubDate>
-      <source url="https://www.wienerlinien.at/betriebsinfo">Wiener Linien</source>
-      <enclosure url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" length="281823" type="image/jpeg" />
-      <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
-      <ext:first_seen>Mon, 21 Dec 2026 23:18:00 +0100</ext:first_seen>
-      <ext:starts_at>Mon, 21 Dec 2026 23:18:00 +0100</ext:starts_at>
-      <ext:ends_at>Mon, 21 Dec 2026 23:35:00 +0100</ext:ends_at>
-      <description>Irregular intervals in both directions. Reason: service disruption. [Since 23:18]</description>
-      <content:encoded><![CDATA[Irregular intervals in both directions. Reason: service disruption.<br/>[Since 23:18]]]></content:encoded>
-    </item>
     <item>
       <title><![CDATA[U6: Neue Donau platform renovation]]></title>
       <link>https://www.wienerlinien.at/betriebsinfo</link>
@@ -148,6 +134,20 @@
       <georss:point>48.183583 16.429908</georss:point>
       <description>1. Haidequerstraße 2 → 1. Haidequerstraße 510. Stop relocation of line 72A towards Hasenleiten. Reason: cable works. [Since 22.09.]</description>
       <content:encoded><![CDATA[1. Haidequerstraße 2 → 1. Haidequerstraße 510. Stop relocation of line 72A towards Hasenleiten. Reason: cable works.<br/>[Since 22.09.]]]></content:encoded>
+    </item>
+    <item>
+      <title><![CDATA[4A: Rasumofskygasse]]></title>
+      <link>https://www.wienerlinien.at/betriebsinfo</link>
+      <guid isPermaLink="false">758352da9a275a08c35e0ac339917edb5294738f80bc3b48cb3a315a38f43d8b</guid>
+      <pubDate>Fri, 21 Aug 2026 00:00:00 +0200</pubDate>
+      <source url="https://www.wienerlinien.at/betriebsinfo">Wiener Linien</source>
+      <enclosure url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" length="281823" type="image/jpeg" />
+      <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
+      <ext:first_seen>Fri, 04 Sep 2026 07:01:06 +0200</ext:first_seen>
+      <ext:starts_at>Thu, 27 Aug 2026 00:00:00 +0200</ext:starts_at>
+      <georss:point>48.205542 16.394362</georss:point>
+      <description>Marxergasse 35 → Marxergasse 37-39. Stop relocation of line 4A towards Wittelsbachstraße. Reason: excavation works. [Since 27.08.]</description>
+      <content:encoded><![CDATA[Marxergasse 35 → Marxergasse 37-39. Stop relocation of line 4A towards Wittelsbachstraße. Reason: excavation works.<br/>[Since 27.08.]]]></content:encoded>
     </item>
   </channel>
 </rss>
