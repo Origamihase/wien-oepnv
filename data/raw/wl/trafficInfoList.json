@@ -2,6 +2,13 @@
  "data": {
   "trafficInfoCategories": [
    {
+    "id": 2,
+    "name": "stoerunglang",
+    "refTrafficInfoCategoryGroupId": 1,
+    "title": "Störung Lang",
+    "trafficInfoNameList": "I20261221-0001"
+   },
+   {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
@@ -17,6 +24,55 @@
    }
   ],
   "trafficInfos": [
+   {
+    "alertCause": "police activity",
+    "alertCauseId": 3,
+    "attributes": {
+     "relatedLineTypes": {
+      "N66": "ptBusNight"
+     }
+    },
+    "description": "Derzeit kommt es bei der Linie N66 in beiden Richtungen zu unterschiedlichen Intervallen. Grund: Polizeieinsatz.",
+    "descriptionHTML": "<p>Derzeit kommt es bei der Linie N66 in beiden Richtungen zu unterschiedlichen Intervallen. <br><br>Grund: Polizeieinsatz.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Derzeit kommt es bei der Linie N66 in beiden Richtungen zu unterschiedlichen Intervallen. <br><br>Grund: Polizeieinsatz.</p>",
+       "descriptionPlain": "Derzeit kommt es bei der Linie N66 in beiden Richtungen zu unterschiedlichen Intervallen. Grund: Polizeieinsatz.",
+       "title": "N66: Polizeieinsatz"
+      }
+     }
+    ],
+    "name": "I20261221-0001",
+    "owner": "WL",
+    "parentName": "I20261221-0001",
+    "priority": "1",
+    "reasonId": 47,
+    "reasonName": "Polizeieinsatz",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "N66"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 566,
+      "lineName": "N66",
+      "vehicleType": "ptBusNight"
+     }
+    ],
+    "relatedStops": [
+     1679
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-21T02:38:00.000+0100",
+     "end": "2026-12-21T03:15:00.000+0100",
+     "lastUpdate": "2026-12-21T02:48:00.000+0100",
+     "resume": "2026-12-21T02:35:00.000+0100",
+     "start": "2026-12-21T02:35:00.000+0100"
+    },
+    "title": "N66: Polizeieinsatz"
+   },
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
