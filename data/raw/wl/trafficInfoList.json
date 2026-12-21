@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261221-0002, I20261221-0003"
+    "trafficInfoNameList": "I20261221-0004, I20261221-0003-F01, I20261221-0003-F02"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R3886-480, R293-474, R3193-126, R3192-126, R3191-126, R3196-126, R3197-126, R3005-126, R3068-126, R3113-126, R5728-126, R2867-127, R2866-127, R3192-127, R3191-127, R3193-127, R3196-127, R3197-127, R3005-127, R3068-127, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R3886-480, R293-474, R3196-126, R3197-126, R3193-126, R3191-126, R3192-126, R5728-126, R3005-126, R3068-126, R3113-126, R2867-127, R2866-127, R3191-127, R3192-127, R3193-127, R3196-127, R3197-127, R3005-127, R3068-127, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -25,71 +25,25 @@
   ],
   "trafficInfos": [
    {
-    "alertCause": "defective vehicle",
-    "alertCauseId": 53,
-    "attributes": {
-     "relatedLineTypes": {
-      "U3": "ptMetro"
-     }
-    },
-    "description": "Linie U3: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
-    "descriptionHTML": "<p><strong>Linie U3:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Schadhaftes Fahrzeug.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p><strong>Linie U3:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Schadhaftes Fahrzeug.</p>",
-       "descriptionPlain": "Linie U3: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
-       "title": "U3: Verspätungen"
-      }
-     }
-    ],
-    "name": "I20261221-0002",
-    "owner": "WL",
-    "parentName": "I20261221-0002",
-    "priority": "1",
-    "reasonId": 20,
-    "reasonName": "Schadhaftes Fahrzeug",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "U3"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 303,
-      "lineName": "U3",
-      "vehicleType": "ptMetro"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-21T07:18:00.000+0100",
-     "lastUpdate": "2026-12-21T07:18:00.000+0100",
-     "resume": "2026-12-21T07:16:00.000+0100",
-     "start": "2026-12-21T07:16:00.000+0100"
-    },
-    "title": "U3: Verspätungen"
-   },
-   {
     "alertCause": "accident",
     "alertCauseId": 77,
     "attributes": {
      "relatedLineTypes": {
-      "26": "ptTram",
-      "27": "ptTram"
+      "26": "ptTram"
      }
     },
-    "description": "Linie 26: Fahrtbehinderung in Richtung Hausfeldstraße U. Linie 27: Fahrtbehinderung in Richtung Aspern Nord S U. Voraussichtliche Dauer: 07:40 Uhr. Grund: Verkehrsunfall im Haltestellenbereich Kagraner Platz U.",
-    "descriptionHTML": "<p><strong>Linie 26:</strong><br>Fahrtbehinderung in Richtung Hausfeldstraße U.<br><strong>Linie 27:</strong><br>Fahrtbehinderung in Richtung Aspern Nord S U.<br></p><p>Voraussichtliche Dauer: 07:40 Uhr.</p><p>Grund: Verkehrsunfall im Haltestellenbereich Kagraner Platz U.</p>",
+    "description": "Linie 26: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 26: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p><strong>Linie 26:</strong><br>Fahrtbehinderung in Richtung Hausfeldstraße U.<br><strong>Linie 27:</strong><br>Fahrtbehinderung in Richtung Aspern Nord S U.<br></p><p>Voraussichtliche Dauer: 07:40 Uhr.</p><p>Grund: Verkehrsunfall im Haltestellenbereich Kagraner Platz U.</p>",
-       "descriptionPlain": "Linie 26: Fahrtbehinderung in Richtung Hausfeldstraße U. Linie 27: Fahrtbehinderung in Richtung Aspern Nord S U. Voraussichtliche Dauer: 07:40 Uhr. Grund: Verkehrsunfall im Haltestellenbereich Kagraner Platz U.",
-       "title": "26, 27: Verkehrsunfall"
+       "descriptionHtml": "<p>Linie 26: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 26: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "26: Verkehrsunfall"
       }
      }
     ],
-    "name": "I20261221-0003",
+    "name": "I20261221-0003-F01",
     "owner": "WL",
     "parentName": "I20261221-0003",
     "priority": "1",
@@ -97,15 +51,57 @@
     "reasonName": "Verkehrsunfall",
     "refTrafficInfoCategoryId": 2,
     "relatedLines": [
-     "26",
-     "27"
+     "26"
     ],
     "relatedLinesDetails": [
      {
       "lineId": 126,
       "lineName": "26",
       "vehicleType": "ptTram"
-     },
+     }
+    ],
+    "relatedStops": [
+     885
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-21T07:41:00.000+0100",
+     "lastUpdate": "2026-12-21T07:41:00.000+0100",
+     "resume": "2026-12-21T07:41:00.000+0100",
+     "start": "2026-12-21T07:24:00.000+0100"
+    },
+    "title": "26: Verkehrsunfall"
+   },
+   {
+    "alertCause": "accident",
+    "alertCauseId": 77,
+    "attributes": {
+     "relatedLineTypes": {
+      "27": "ptTram"
+     }
+    },
+    "description": "Linie 27: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 27: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 27: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 27: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "27: Verkehrsunfall"
+      }
+     }
+    ],
+    "name": "I20261221-0003-F02",
+    "owner": "WL",
+    "parentName": "I20261221-0003",
+    "priority": "1",
+    "reasonId": 12,
+    "reasonName": "Verkehrsunfall",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "27"
+    ],
+    "relatedLinesDetails": [
      {
       "lineId": 127,
       "lineName": "27",
@@ -117,11 +113,57 @@
     ],
     "status": "active",
     "time": {
-     "created": "2026-12-21T07:26:00.000+0100",
-     "lastUpdate": "2026-12-21T07:26:00.000+0100",
+     "created": "2026-12-21T07:41:00.000+0100",
+     "lastUpdate": "2026-12-21T07:41:00.000+0100",
+     "resume": "2026-12-21T07:41:00.000+0100",
      "start": "2026-12-21T07:24:00.000+0100"
     },
-    "title": "26, 27: Verkehrsunfall"
+    "title": "27: Verkehrsunfall"
+   },
+   {
+    "alertCause": "defective vehicle",
+    "alertCauseId": 53,
+    "attributes": {
+     "relatedLineTypes": {
+      "44": "ptTram"
+     }
+    },
+    "description": "Linie 44: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
+    "descriptionHTML": "<p><strong>Linie 44:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Schadhaftes Fahrzeug.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p><strong>Linie 44:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Schadhaftes Fahrzeug.</p>",
+       "descriptionPlain": "Linie 44: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
+       "title": "44: Verspätungen"
+      }
+     }
+    ],
+    "name": "I20261221-0004",
+    "owner": "WL",
+    "parentName": "I20261221-0004",
+    "priority": "1",
+    "reasonId": 20,
+    "reasonName": "Schadhaftes Fahrzeug",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "44"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 144,
+      "lineName": "44",
+      "vehicleType": "ptTram"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-21T07:37:00.000+0100",
+     "lastUpdate": "2026-12-21T07:37:00.000+0100",
+     "resume": "2026-12-21T07:37:00.000+0100",
+     "start": "2026-12-21T07:37:00.000+0100"
+    },
+    "title": "44: Verspätungen"
    },
    {
     "alertCause": "undefined alert cause",
