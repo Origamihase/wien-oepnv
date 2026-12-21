@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261221-0032-F01, I20261221-0029"
+    "trafficInfoNameList": "I20261221-0034"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R3886-480, R293-474, R3207-409, R3213-409, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R3886-480, R293-474, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -25,96 +25,49 @@
   ],
   "trafficInfos": [
    {
-    "alertCause": "defective vehicle",
-    "alertCauseId": 53,
-    "attributes": {
-     "relatedLineTypes": {
-      "U2": "ptMetro"
-     }
-    },
-    "description": "Linie U2: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
-    "descriptionHTML": "<p><strong>Linie U2:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Schadhaftes Fahrzeug.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p><strong>Linie U2:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Schadhaftes Fahrzeug.</p>",
-       "descriptionPlain": "Linie U2: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
-       "title": "U2: Verspätungen"
-      }
-     }
-    ],
-    "name": "I20261221-0029",
-    "owner": "WL",
-    "parentName": "I20261221-0029",
-    "priority": "1",
-    "reasonId": 20,
-    "reasonName": "Schadhaftes Fahrzeug",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "U2"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 302,
-      "lineName": "U2",
-      "vehicleType": "ptMetro"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-21T18:13:00.000+0100",
-     "lastUpdate": "2026-12-21T18:13:00.000+0100",
-     "resume": "2026-12-21T18:13:00.000+0100",
-     "start": "2026-12-21T18:13:00.000+0100"
-    },
-    "title": "U2: Verspätungen"
-   },
-   {
     "alertCause": "vehicle on the line",
     "alertCauseId": 71,
     "attributes": {
      "relatedLineTypes": {
-      "42": "ptTram"
+      "77A": "ptBusCity"
      }
     },
-    "description": "Linie 42: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 42: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "description": "Linie 77A: Fahrtbehinderung in Richtung Rennweg S. Grund: Falschparker im Bereich Rabengasse.",
+    "descriptionHTML": "<p>Linie 77A:<br>Fahrtbehinderung in Richtung Rennweg S.</p><p>Grund: Falschparker im Bereich Rabengasse.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p>Linie 42: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 42: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "42: Falschparker"
+       "descriptionHtml": "<p>Linie 77A:<br>Fahrtbehinderung in Richtung Rennweg S.</p><p>Grund: Falschparker im Bereich Rabengasse.</p>",
+       "descriptionPlain": "Linie 77A: Fahrtbehinderung in Richtung Rennweg S. Grund: Falschparker im Bereich Rabengasse.",
+       "title": "77A: Falschparker"
       }
      }
     ],
-    "location": "Kreuzgasse",
-    "name": "I20261221-0032-F01",
+    "location": "Rabengasse",
+    "name": "I20261221-0034",
     "owner": "WL",
-    "parentName": "I20261221-0032",
+    "parentName": "I20261221-0034",
     "priority": "1",
     "reasonId": 25,
     "reasonName": "Falschparker",
     "refTrafficInfoCategoryId": 2,
     "relatedLines": [
-     "42"
+     "77A"
     ],
     "relatedLinesDetails": [
      {
-      "lineId": 142,
-      "lineName": "42",
-      "vehicleType": "ptTram"
+      "lineId": 477,
+      "lineName": "77A",
+      "vehicleType": "ptBusCity"
      }
     ],
-    "status": "resolved",
+    "status": "active",
     "time": {
-     "created": "2026-12-21T19:04:00.000+0100",
-     "end": "2026-12-21T20:00:00.000+0100",
-     "lastUpdate": "2026-12-21T20:00:00.000+0100",
-     "resume": "2026-12-21T20:00:00.000+0100",
-     "start": "2026-12-21T18:53:00.000+0100"
+     "created": "2026-12-21T20:17:00.000+0100",
+     "lastUpdate": "2026-12-21T20:17:00.000+0100",
+     "start": "2026-12-21T20:16:00.000+0100"
     },
-    "title": "42: Falschparker"
+    "title": "77A: Falschparker"
    },
    {
     "alertCause": "undefined alert cause",
@@ -138,52 +91,6 @@
      "start": "2026-12-19T00:00:28.000+0100"
     },
     "title": "Bauarbeiten\nEinstieg Leberstraße vor S-Bahn-Gebäude"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
-    "name": "R3207-409",
-    "owner": "WL",
-    "parentName": "R3207-409",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "9A"
-    ],
-    "relatedStops": [
-     3207
-    ],
-    "time": {
-     "end": "2026-12-21T20:03:00.000+0100",
-     "start": "2026-12-21T19:03:29.000+0100"
-    },
-    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
-    "name": "R3213-409",
-    "owner": "WL",
-    "parentName": "R3213-409",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "9A"
-    ],
-    "relatedStops": [
-     3213
-    ],
-    "time": {
-     "end": "2026-12-21T20:03:00.000+0100",
-     "start": "2026-12-21T19:03:29.000+0100"
-    },
-    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
    },
    {
     "alertCause": "undefined alert cause",
