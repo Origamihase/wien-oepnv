@@ -374,22 +374,6 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
-    "title": "10A: Rettungseinsatz",
-    "description": "Linie 10A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Rettungseinsatz.",
-    "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "219e547df2be869f9c5e196043c5ef1b5d356073d50ea5347540dd618f54101f",
-    "pubDate": "2026-12-21T14:27:00+01:00",
-    "starts_at": "2026-12-21T14:27:00+01:00",
-    "ends_at": null,
-    "_identity": "wl|störung|L=10A|D=2026-12-21|TK=rettungseinsatz",
-    "_wl_ids": [
-      "I20261221-0013"
-    ],
-    "_incident_start": "2026-12-21T14:27:00+01:00"
-  },
-  {
-    "source": "Wiener Linien",
-    "category": "Störung",
     "title": "13A: Verspätungen",
     "description": "Linie 13A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Betriebsstörung.",
     "link": "https://www.wienerlinien.at/betriebsinfo",
@@ -418,66 +402,18 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
-    "title": "18: Rettungseinsatz",
-    "description": "Linie 18: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "title": "26A: Verspätungen",
+    "description": "Linie 26A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
     "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "421ba2969cd14cb5112a5a584151b7d4a85739e61c9ae54c85cf5d23129ea723",
-    "pubDate": "2026-12-21T16:32:00+01:00",
-    "starts_at": "2026-12-21T16:32:00+01:00",
+    "guid": "7f9a2af401b97e330d7ac59be04b75db63099ba28a23d02de44b605e1ec65a5b",
+    "pubDate": "2026-12-21T18:19:00+01:00",
+    "starts_at": "2026-12-21T18:19:00+01:00",
     "ends_at": null,
-    "_identity": "wl|störung|L=18|D=2026-12-21|TK=rettungseinsatz",
+    "_identity": "wl|störung|L=26A|D=2026-12-21|TK=26a verspätungen",
     "_wl_ids": [
-      "I20261221-0022"
+      "I20261221-0030"
     ],
-    "_incident_start": "2026-12-21T16:32:00+01:00"
-  },
-  {
-    "source": "Wiener Linien",
-    "category": "Störung",
-    "title": "1: Schadhafter LKW",
-    "description": "Linie 1: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "bf763254a4e4ebd15dfa7f9fa7e0eb312d84c238840ac4b9cd42fdc73a93bc3f",
-    "pubDate": "2026-12-21T16:28:00+01:00",
-    "starts_at": "2026-12-21T16:28:00+01:00",
-    "ends_at": null,
-    "_identity": "wl|störung|L=1|D=2026-12-21|TK=1 schadhafter lkw",
-    "_wl_ids": [
-      "I20261221-0021"
-    ],
-    "_incident_start": "2026-12-21T16:28:00+01:00"
-  },
-  {
-    "source": "Wiener Linien",
-    "category": "Störung",
-    "title": "25: Verkehrsunfall",
-    "description": "Linie 25: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "904ba03627e216651c3fe7a87850a5c4243041de296f0ebcb4c445c1842de781",
-    "pubDate": "2026-12-21T16:54:00+01:00",
-    "starts_at": "2026-12-21T16:54:00+01:00",
-    "ends_at": null,
-    "_identity": "wl|störung|L=25|D=2026-12-21|TK=25 verkehrsunfall",
-    "_wl_ids": [
-      "I20261221-0027"
-    ],
-    "_incident_start": "2026-12-21T16:54:00+01:00"
-  },
-  {
-    "source": "Wiener Linien",
-    "category": "Störung",
-    "title": "2: Schadhafter LKW",
-    "description": "Linie 2: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhafter LKW.",
-    "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "738da55fa43106fae0085130410cb1b21da033765339f049d6ea2ff5a05537e4",
-    "pubDate": "2026-12-21T16:46:00+01:00",
-    "starts_at": "2026-12-21T16:46:00+01:00",
-    "ends_at": null,
-    "_identity": "wl|störung|L=2|D=2026-12-21|TK=2 schadhafter lkw",
-    "_wl_ids": [
-      "I20261221-0024"
-    ],
-    "_incident_start": "2026-12-21T16:46:00+01:00"
+    "_incident_start": "2026-12-21T18:19:00+01:00"
   },
   {
     "source": "Wiener Linien",
@@ -510,38 +446,6 @@
       "I20261221-0025"
     ],
     "_incident_start": "2026-12-21T16:50:00+01:00"
-  },
-  {
-    "source": "Wiener Linien",
-    "category": "Störung",
-    "title": "63A: Polizeieinsatz",
-    "description": "Linie 63A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Polizeieinsatz.",
-    "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "331d36bbb863ec81e7a9068122a46d6fce9e155ea6c2871969e8abf56ea81d01",
-    "pubDate": "2026-12-21T16:44:00+01:00",
-    "starts_at": "2026-12-21T16:44:00+01:00",
-    "ends_at": null,
-    "_identity": "wl|störung|L=63A|D=2026-12-21|TK=polizeieinsatz",
-    "_wl_ids": [
-      "I20261221-0023"
-    ],
-    "_incident_start": "2026-12-21T16:44:00+01:00"
-  },
-  {
-    "source": "Wiener Linien",
-    "category": "Störung",
-    "title": "71: Schadhafter LKW",
-    "description": "Linie 71: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "e0cc9bd7fedfe2529fb39de2ee99d98d7e6014945e3407db1f5a268f53c833c5",
-    "pubDate": "2026-12-21T16:28:00+01:00",
-    "starts_at": "2026-12-21T16:28:00+01:00",
-    "ends_at": null,
-    "_identity": "wl|störung|L=71|D=2026-12-21|TK=71 schadhafter lkw",
-    "_wl_ids": [
-      "I20261221-0021"
-    ],
-    "_incident_start": "2026-12-21T16:28:00+01:00"
   },
   {
     "source": "Wiener Linien",
@@ -586,18 +490,18 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
-    "title": "U1: Verspätungen",
-    "description": "Linie U1: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
+    "title": "U2: Verspätungen",
+    "description": "Linie U2: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
     "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "7eae744fbeb95dced662f8a7c2e8b5356f7b551a99bbc6a607f3b57c8b7b9f42",
-    "pubDate": "2026-12-21T17:14:00+01:00",
-    "starts_at": "2026-12-21T17:14:00+01:00",
+    "guid": "1a8c5ac23197d9454e26b35fea58b6015cacd04ee11d468a3abaf8d3554000c1",
+    "pubDate": "2026-12-21T18:13:00+01:00",
+    "starts_at": "2026-12-21T18:13:00+01:00",
     "ends_at": null,
-    "_identity": "wl|störung|L=U1|D=2026-12-21|TK=u1 verspätungen",
+    "_identity": "wl|störung|L=U2|D=2026-12-21|TK=u2 verspätungen",
     "_wl_ids": [
-      "I20261221-0028"
+      "I20261221-0029"
     ],
-    "_incident_start": "2026-12-21T17:14:00+01:00"
+    "_incident_start": "2026-12-21T18:13:00+01:00"
   },
   {
     "source": "Wiener Linien",

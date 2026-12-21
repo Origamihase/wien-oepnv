@@ -6,7 +6,7 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261221-0019, I20261221-0022-F01, I20261221-0023, I20261221-0021-F01, I20261221-0021-F02, I20261221-0021-F03, I20261221-0025, I20261221-0026, I20261221-0024, I20261221-0027-F01, I20261221-0028, I20261221-0013"
+    "trafficInfoNameList": "I20261221-0021-F03, I20261221-0025, I20261221-0026, I20261221-0029, I20261221-0030, I20261221-0019"
    },
    {
     "id": 3,
@@ -24,54 +24,6 @@
    }
   ],
   "trafficInfos": [
-   {
-    "alertCause": "emergency medical services",
-    "alertCauseId": 14,
-    "attributes": {
-     "relatedLineTypes": {
-      "10A": "ptBusCity"
-     }
-    },
-    "description": "Linie 10A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Rettungseinsatz.",
-    "descriptionHTML": "<p>Linie 10A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Rettungseinsatz.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 10A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Rettungseinsatz.</p>",
-       "descriptionPlain": "Linie 10A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Rettungseinsatz.",
-       "title": "10A: Rettungseinsatz"
-      }
-     }
-    ],
-    "name": "I20261221-0013",
-    "owner": "WL",
-    "parentName": "I20261221-0013",
-    "priority": "1",
-    "reasonId": 9,
-    "reasonName": "Rettungseinsatz",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "10A"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 410,
-      "lineName": "10A",
-      "vehicleType": "ptBusCity"
-     }
-    ],
-    "relatedStops": [
-     2953
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-21T14:28:00.000+0100",
-     "lastUpdate": "2026-12-21T14:28:00.000+0100",
-     "resume": "2026-12-21T14:27:00.000+0100",
-     "start": "2026-12-21T14:27:00.000+0100"
-    },
-    "title": "10A: Rettungseinsatz"
-   },
    {
     "alertCause": "miscellaneous",
     "alertCauseId": 137,
@@ -122,98 +74,6 @@
     "alertCauseId": 53,
     "attributes": {
      "relatedLineTypes": {
-      "1": "ptTram"
-     }
-    },
-    "description": "Linie 1: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 1: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 1: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 1: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "1: Schadhafter LKW"
-      }
-     }
-    ],
-    "location": "Dr. Karl Renner-Ring",
-    "name": "I20261221-0021-F01",
-    "owner": "WL",
-    "parentName": "I20261221-0021",
-    "priority": "1",
-    "reasonId": 19,
-    "reasonName": "Schadhafter LKW",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "1"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 101,
-      "lineName": "1",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-21T16:45:00.000+0100",
-     "lastUpdate": "2026-12-21T16:45:00.000+0100",
-     "resume": "2026-12-21T16:45:00.000+0100",
-     "start": "2026-12-21T16:28:00.000+0100"
-    },
-    "title": "1: Schadhafter LKW"
-   },
-   {
-    "alertCause": "defective vehicle",
-    "alertCauseId": 53,
-    "attributes": {
-     "relatedLineTypes": {
-      "71": "ptTram"
-     }
-    },
-    "description": "Linie 71: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 71: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 71: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 71: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "71: Schadhafter LKW"
-      }
-     }
-    ],
-    "location": "Dr. Karl Renner-Ring",
-    "name": "I20261221-0021-F02",
-    "owner": "WL",
-    "parentName": "I20261221-0021",
-    "priority": "1",
-    "reasonId": 19,
-    "reasonName": "Schadhafter LKW",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "71"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 171,
-      "lineName": "71",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-21T16:45:00.000+0100",
-     "lastUpdate": "2026-12-21T16:45:00.000+0100",
-     "resume": "2026-12-21T16:45:00.000+0100",
-     "start": "2026-12-21T16:28:00.000+0100"
-    },
-    "title": "71: Schadhafter LKW"
-   },
-   {
-    "alertCause": "defective vehicle",
-    "alertCauseId": 53,
-    "attributes": {
-     "relatedLineTypes": {
       "D": "ptTram"
      }
     },
@@ -254,142 +114,6 @@
      "start": "2026-12-21T16:28:00.000+0100"
     },
     "title": "D: Schadhafter LKW"
-   },
-   {
-    "alertCause": "emergency medical services",
-    "alertCauseId": 14,
-    "attributes": {
-     "relatedLineTypes": {
-      "18": "ptTram"
-     }
-    },
-    "description": "Linie 18: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 18: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 18: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 18: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "18: Rettungseinsatz"
-      }
-     }
-    ],
-    "name": "I20261221-0022-F01",
-    "owner": "WL",
-    "parentName": "I20261221-0022",
-    "priority": "1",
-    "reasonId": 9,
-    "reasonName": "Rettungseinsatz",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "18"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 118,
-      "lineName": "18",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-21T16:43:00.000+0100",
-     "lastUpdate": "2026-12-21T16:43:00.000+0100",
-     "resume": "2026-12-21T16:43:00.000+0100",
-     "start": "2026-12-21T16:32:00.000+0100"
-    },
-    "title": "18: Rettungseinsatz"
-   },
-   {
-    "alertCause": "police activity",
-    "alertCauseId": 3,
-    "attributes": {
-     "relatedLineTypes": {
-      "63A": "ptBusCity"
-     }
-    },
-    "description": "Linie 63A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Polizeieinsatz.",
-    "descriptionHTML": "<p>Linie 63A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Polizeieinsatz.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 63A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Polizeieinsatz.</p>",
-       "descriptionPlain": "Linie 63A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Polizeieinsatz.",
-       "title": "63A: Polizeieinsatz"
-      }
-     }
-    ],
-    "name": "I20261221-0023",
-    "owner": "WL",
-    "parentName": "I20261221-0023",
-    "priority": "1",
-    "reasonId": 47,
-    "reasonName": "Polizeieinsatz",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "63A"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 463,
-      "lineName": "63A",
-      "vehicleType": "ptBusCity"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-21T16:44:00.000+0100",
-     "lastUpdate": "2026-12-21T16:44:00.000+0100",
-     "resume": "2026-12-21T16:44:00.000+0100",
-     "start": "2026-12-21T16:44:00.000+0100"
-    },
-    "title": "63A: Polizeieinsatz"
-   },
-   {
-    "alertCause": "defective vehicle",
-    "alertCauseId": 53,
-    "attributes": {
-     "relatedLineTypes": {
-      "2": "ptTram"
-     }
-    },
-    "description": "Linie 2: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhafter LKW.",
-    "descriptionHTML": "<p><strong>Linie 2:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Schadhafter LKW.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p><strong>Linie 2:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Schadhafter LKW.</p>",
-       "descriptionPlain": "Linie 2: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhafter LKW.",
-       "title": "2: Schadhafter LKW"
-      }
-     }
-    ],
-    "location": "Dr. Karl Renner-Ring",
-    "name": "I20261221-0024",
-    "owner": "WL",
-    "parentName": "I20261221-0024",
-    "priority": "1",
-    "reasonId": 19,
-    "reasonName": "Schadhafter LKW",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "2"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 102,
-      "lineName": "2",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-21T16:47:00.000+0100",
-     "lastUpdate": "2026-12-21T16:53:00.000+0100",
-     "resume": "2026-12-21T16:46:00.000+0100",
-     "start": "2026-12-21T16:46:00.000+0100"
-    },
-    "title": "2: Schadhafter LKW"
    },
    {
     "alertCause": "heavy traffic",
@@ -482,95 +206,94 @@
     "title": "48A: Verkehrsüberlastung"
    },
    {
-    "alertCause": "accident",
-    "alertCauseId": 77,
+    "alertCause": "defective vehicle",
+    "alertCauseId": 53,
     "attributes": {
      "relatedLineTypes": {
-      "25": "ptTram"
+      "U2": "ptMetro"
      }
     },
-    "description": "Linie 25: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 25: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "description": "Linie U2: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
+    "descriptionHTML": "<p><strong>Linie U2:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Schadhaftes Fahrzeug.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p>Linie 25: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 25: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "25: Verkehrsunfall"
+       "descriptionHtml": "<p><strong>Linie U2:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Schadhaftes Fahrzeug.</p>",
+       "descriptionPlain": "Linie U2: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
+       "title": "U2: Verspätungen"
       }
      }
     ],
-    "location": "Langobardenstraße",
-    "name": "I20261221-0027-F01",
+    "name": "I20261221-0029",
     "owner": "WL",
-    "parentName": "I20261221-0027",
+    "parentName": "I20261221-0029",
     "priority": "1",
-    "reasonId": 12,
-    "reasonName": "Verkehrsunfall",
+    "reasonId": 20,
+    "reasonName": "Schadhaftes Fahrzeug",
     "refTrafficInfoCategoryId": 2,
     "relatedLines": [
-     "25"
+     "U2"
     ],
     "relatedLinesDetails": [
      {
-      "lineId": 125,
-      "lineName": "25",
-      "vehicleType": "ptTram"
+      "lineId": 302,
+      "lineName": "U2",
+      "vehicleType": "ptMetro"
      }
     ],
     "status": "active",
     "time": {
-     "created": "2026-12-21T16:57:00.000+0100",
-     "lastUpdate": "2026-12-21T16:57:00.000+0100",
-     "resume": "2026-12-21T16:57:00.000+0100",
-     "start": "2026-12-21T16:54:00.000+0100"
+     "created": "2026-12-21T18:13:00.000+0100",
+     "lastUpdate": "2026-12-21T18:13:00.000+0100",
+     "resume": "2026-12-21T18:13:00.000+0100",
+     "start": "2026-12-21T18:13:00.000+0100"
     },
-    "title": "25: Verkehrsunfall"
+    "title": "U2: Verspätungen"
    },
    {
     "alertCause": "defective vehicle",
     "alertCauseId": 53,
     "attributes": {
      "relatedLineTypes": {
-      "U1": "ptMetro"
+      "26A": "ptBusCity"
      }
     },
-    "description": "Linie U1: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
-    "descriptionHTML": "<p><strong>Linie U1:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Schadhaftes Fahrzeug.</p>",
+    "description": "Linie 26A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
+    "descriptionHTML": "<p>Linie 26A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Schadhaftes Fahrzeug.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p><strong>Linie U1:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Schadhaftes Fahrzeug.</p>",
-       "descriptionPlain": "Linie U1: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
-       "title": "U1: Verspätungen"
+       "descriptionHtml": "<p>Linie 26A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Schadhaftes Fahrzeug.</p>",
+       "descriptionPlain": "Linie 26A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
+       "title": "26A: Verspätungen"
       }
      }
     ],
-    "name": "I20261221-0028",
+    "name": "I20261221-0030",
     "owner": "WL",
-    "parentName": "I20261221-0028",
+    "parentName": "I20261221-0030",
     "priority": "1",
     "reasonId": 20,
     "reasonName": "Schadhaftes Fahrzeug",
     "refTrafficInfoCategoryId": 2,
     "relatedLines": [
-     "U1"
+     "26A"
     ],
     "relatedLinesDetails": [
      {
-      "lineId": 301,
-      "lineName": "U1",
-      "vehicleType": "ptMetro"
+      "lineId": 426,
+      "lineName": "26A",
+      "vehicleType": "ptBusCity"
      }
     ],
     "status": "active",
     "time": {
-     "created": "2026-12-21T17:20:00.000+0100",
-     "lastUpdate": "2026-12-21T17:20:00.000+0100",
-     "resume": "2026-12-21T17:14:00.000+0100",
-     "start": "2026-12-21T17:14:00.000+0100"
+     "created": "2026-12-21T18:19:00.000+0100",
+     "lastUpdate": "2026-12-21T18:19:00.000+0100",
+     "resume": "2026-12-21T18:19:00.000+0100",
+     "start": "2026-12-21T18:19:00.000+0100"
     },
-    "title": "U1: Verspätungen"
+    "title": "26A: Verspätungen"
    },
    {
     "alertCause": "undefined alert cause",
