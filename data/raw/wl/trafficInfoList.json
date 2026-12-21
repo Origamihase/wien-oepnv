@@ -6,7 +6,7 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261221-0004, I20261221-0003-F01, I20261221-0003-F02"
+    "trafficInfoNameList": "I20261221-0003-F01, I20261221-0003-F02"
    },
    {
     "id": 3,
@@ -119,51 +119,6 @@
      "start": "2026-12-21T07:24:00.000+0100"
     },
     "title": "27: Verkehrsunfall"
-   },
-   {
-    "alertCause": "defective vehicle",
-    "alertCauseId": 53,
-    "attributes": {
-     "relatedLineTypes": {
-      "44": "ptTram"
-     }
-    },
-    "description": "Linie 44: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
-    "descriptionHTML": "<p><strong>Linie 44:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Schadhaftes Fahrzeug.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p><strong>Linie 44:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Schadhaftes Fahrzeug.</p>",
-       "descriptionPlain": "Linie 44: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
-       "title": "44: Verspätungen"
-      }
-     }
-    ],
-    "name": "I20261221-0004",
-    "owner": "WL",
-    "parentName": "I20261221-0004",
-    "priority": "1",
-    "reasonId": 20,
-    "reasonName": "Schadhaftes Fahrzeug",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "44"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 144,
-      "lineName": "44",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-21T07:37:00.000+0100",
-     "lastUpdate": "2026-12-21T07:37:00.000+0100",
-     "resume": "2026-12-21T07:37:00.000+0100",
-     "start": "2026-12-21T07:37:00.000+0100"
-    },
-    "title": "44: Verspätungen"
    },
    {
     "alertCause": "undefined alert cause",

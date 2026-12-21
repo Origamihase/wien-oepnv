@@ -1,20 +1,16 @@
 {
  "version": 1,
  "description": "Feed-Wächter (scripts/feed_watch.py): the rules the last Update run broke, with the state the next run needs. A finding is a note; the feed is never changed. See docs/reference/feed_watch.md.",
- "updated": "2026-12-21T07:30:48.776299+00:00",
- "built": "2026-12-21T08:30:41+01:00",
+ "updated": "2026-12-21T08:01:04.807689+00:00",
+ "built": "2026-12-21T09:00:59+01:00",
  "findings": [],
  "rules": {},
  "previous_feed": {
-  "built": "2026-12-21T08:30:41+01:00",
+  "built": "2026-12-21T09:00:59+01:00",
   "items": [
    {
     "title": "Wien Meidling ↔ Wien Liesing ↔ Mödling",
     "time_line": "Seit 07:56"
-   },
-   {
-    "title": "44: Verspätungen",
-    "time_line": "Seit 07:37"
    },
    {
     "title": "26/27: Verkehrsunfall",
@@ -47,51 +43,15 @@
    {
     "title": "1A/3A: Schwertgasse",
     "time_line": "Seit 09.10."
+   },
+   {
+    "title": "N31: Stammersdorf ersatzlos aufgelassen",
+    "time_line": "Seit 30.09."
    }
   ]
  },
  "seit_zu_frueh": [],
  "samples": [
-  {
-   "t": "2026-12-14T07:30:54.290925+00:00",
-   "raw": {
-    "wl-stoerungen": 18,
-    "wl-hinweise": 85,
-    "oebb": 106,
-    "baustellen-linien": 37,
-    "baustellen-punkte": 10
-   },
-   "discarded": {
-    "wl": 32,
-    "oebb": 87,
-    "baustellen": 43
-   },
-   "cache": {
-    "baustellen": 2,
-    "oebb": 10,
-    "wl": 47
-   }
-  },
-  {
-   "t": "2026-12-14T08:00:51.726798+00:00",
-   "raw": {
-    "wl-stoerungen": 22,
-    "wl-hinweise": 85,
-    "oebb": 119,
-    "baustellen-linien": 37,
-    "baustellen-punkte": 10
-   },
-   "discarded": {
-    "wl": 34,
-    "oebb": 100,
-    "baustellen": 43
-   },
-   "cache": {
-    "baustellen": 2,
-    "oebb": 10,
-    "wl": 49
-   }
-  },
   {
    "t": "2026-12-14T08:30:40.850523+00:00",
    "raw": {
@@ -6791,17 +6751,37 @@
     "oebb": 10,
     "wl": 39
    }
+  },
+  {
+   "t": "2026-12-21T08:01:04.807689+00:00",
+   "raw": {
+    "wl-stoerungen": 9,
+    "wl-hinweise": 47,
+    "oebb": 129,
+    "baustellen-linien": 30,
+    "baustellen-punkte": 7
+   },
+   "discarded": {
+    "wl": 14,
+    "oebb": 107,
+    "baustellen": 33
+   },
+   "cache": {
+    "baustellen": 2,
+    "oebb": 10,
+    "wl": 38
+   }
   }
  ],
  "fetch": {
   "wl": {
-   "last_ok": "2026-12-21T07:30:48.776299+00:00"
+   "last_ok": "2026-12-21T08:01:04.807689+00:00"
   },
   "oebb": {
-   "last_ok": "2026-12-21T07:30:48.776299+00:00"
+   "last_ok": "2026-12-21T08:01:04.807689+00:00"
   },
   "baustellen": {
-   "last_ok": "2026-12-21T07:30:48.776299+00:00"
+   "last_ok": "2026-12-21T08:01:04.807689+00:00"
   }
  }
 }
