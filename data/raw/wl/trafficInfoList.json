@@ -6,7 +6,7 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261221-0009-F01, I20261221-0010-F01, I20261221-0010-F02"
+    "trafficInfoNameList": "I20261221-0009-F01, I20261221-0010-F01, I20261221-0010-F02, I20261221-0011-F01"
    },
    {
     "id": 3,
@@ -167,6 +167,54 @@
      "start": "2026-12-21T13:13:00.000+0100"
     },
     "title": "1A: Verkehrsüberlastung"
+   },
+   {
+    "alertCause": "accident",
+    "alertCauseId": 77,
+    "attributes": {
+     "relatedLineTypes": {
+      "95A": "ptBusCity"
+     }
+    },
+    "description": "Linie 95A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 95A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 95A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 95A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "95A: Verkehrsunfall"
+      }
+     }
+    ],
+    "name": "I20261221-0011-F01",
+    "owner": "WL",
+    "parentName": "I20261221-0011",
+    "priority": "1",
+    "reasonId": 12,
+    "reasonName": "Verkehrsunfall",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "95A"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 495,
+      "lineName": "95A",
+      "vehicleType": "ptBusCity"
+     }
+    ],
+    "relatedStops": [
+     2481
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-21T13:43:00.000+0100",
+     "lastUpdate": "2026-12-21T13:43:00.000+0100",
+     "resume": "2026-12-21T13:43:00.000+0100",
+     "start": "2026-12-21T13:42:00.000+0100"
+    },
+    "title": "95A: Verkehrsunfall"
    },
    {
     "alertCause": "undefined alert cause",
