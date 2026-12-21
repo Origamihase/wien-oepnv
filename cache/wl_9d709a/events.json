@@ -402,18 +402,34 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
-    "title": "26A: Verspätungen",
-    "description": "Linie 26A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
+    "title": "29A: Verkehrsstörung",
+    "description": "Linie 29A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsstörung.",
     "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "7f9a2af401b97e330d7ac59be04b75db63099ba28a23d02de44b605e1ec65a5b",
-    "pubDate": "2026-12-21T18:19:00+01:00",
-    "starts_at": "2026-12-21T18:19:00+01:00",
+    "guid": "8ae68f938071521cb7c42c436c5d4986e5f2af895de71fdcc343fef24b4190e8",
+    "pubDate": "2026-12-21T18:38:00+01:00",
+    "starts_at": "2026-12-21T18:38:00+01:00",
     "ends_at": null,
-    "_identity": "wl|störung|L=26A|D=2026-12-21|TK=26a verspätungen",
+    "_identity": "wl|störung|L=29A|D=2026-12-21|TK=29a verkehrsstörung",
     "_wl_ids": [
-      "I20261221-0030"
+      "I20261221-0031"
     ],
-    "_incident_start": "2026-12-21T18:19:00+01:00"
+    "_incident_start": "2026-12-21T18:38:00+01:00"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
+    "title": "42: Fahrtbehinderung Falschparker",
+    "description": "Linie 42: Fahrtbehinderung in Richtung Schottentor U. Voraussichtliche Dauer: 19:30 Uhr. Grund: Falschparker im Bereich Kreuzgasse.",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "7f4e7478bc96a696c709e2e41742f066fa8bf7bf22aa3d9f4035d606ad94551c",
+    "pubDate": "2026-12-21T18:53:00+01:00",
+    "starts_at": "2026-12-21T18:56:56+01:00",
+    "ends_at": null,
+    "_identity": "wl|störung|L=42|D=2026-12-21|TK=falschparker",
+    "_wl_ids": [
+      "I20261221-0032"
+    ],
+    "_incident_start": "2026-12-21T18:53:00+01:00"
   },
   {
     "source": "Wiener Linien",
@@ -430,22 +446,6 @@
       "I20261221-0026"
     ],
     "_incident_start": "2026-12-21T16:51:00+01:00"
-  },
-  {
-    "source": "Wiener Linien",
-    "category": "Störung",
-    "title": "49: Verkehrsüberlastung",
-    "description": "Linie 49: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsüberlastung.",
-    "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "a08d601ce4f67e6a57747563365b5a21e1beb738b126773fb9cdb6ff9154d5b4",
-    "pubDate": "2026-12-21T16:50:00+01:00",
-    "starts_at": "2026-12-21T16:50:00+01:00",
-    "ends_at": null,
-    "_identity": "wl|störung|L=49|D=2026-12-21|TK=49 verkehrsüberlastung",
-    "_wl_ids": [
-      "I20261221-0025"
-    ],
-    "_incident_start": "2026-12-21T16:50:00+01:00"
   },
   {
     "source": "Wiener Linien",
@@ -474,18 +474,14 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
-    "title": "D: Schadhafter LKW",
-    "description": "Linie D: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "title": "9A: Fahrtbehinderung wegen Rettungseinsatz",
+    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
     "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "df84d99e7230daffd78376272d06cb40014b4be3473f5dcb83a4acfa0b614aa7",
-    "pubDate": "2026-12-21T16:28:00+01:00",
-    "starts_at": "2026-12-21T16:28:00+01:00",
-    "ends_at": null,
-    "_identity": "wl|störung|L=D|D=2026-12-21|TK=d schadhafter lkw",
-    "_wl_ids": [
-      "I20261221-0021"
-    ],
-    "_incident_start": "2026-12-21T16:28:00+01:00"
+    "guid": "210b08a061991185eeff2755a4bd167b6c9a20d1703d1c621da74ef84d96a1b5",
+    "pubDate": "2026-12-21T19:00:27+01:00",
+    "starts_at": "2026-12-21T19:00:27+01:00",
+    "ends_at": "2026-12-21T20:00:00+01:00",
+    "_identity": "wl|störung|L=9A|D=2026-12-21|TK=rettungseinsatz"
   },
   {
     "source": "Wiener Linien",
