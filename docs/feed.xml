@@ -8,7 +8,7 @@
     <atom:link rel="self" type="application/rss+xml" href="https://origamihase.github.io/wien-oepnv/feed.xml" />
     <language>de</language>
     <copyright>Inoffizielles Projekt ohne Verbindung zu Wiener Linien, ÖBB, Stadt Wien und VOR/VAO; maßgeblich sind die verlinkten Originalmeldungen. Code: MIT-Lizenz. Die Meldungstexte bleiben bei ihren Quellen und sind für den Feed gekürzt und bearbeitet: Wiener Linien und Stadt Wien – data.wien.gv.at (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/), ÖBB (© ÖBB, keine offene Lizenz). GeoRSS-Koordinaten: Datenquelle: ÖBB-Infrastruktur AG (https://infrastruktur.oebb.at/de/; GeoNetz, CC BY 3.0 AT, https://creativecommons.org/licenses/by/3.0/at/deed.de), Wiener Linien (OGD-Haltestellen) und Stadt Wien – data.wien.gv.at (CC BY 4.0). Stammstrecken-Daten: Grundlage ist der VAO-„Start“-Zugang der Verkehrsauskunft Österreich VAO GmbH. Details: https://github.com/Origamihase/wien-oepnv/blob/main/NOTICE.md</copyright>
-    <lastBuildDate>Mon, 21 Dec 2026 17:30:44 +0100</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 18:00:49 +0100</lastBuildDate>
     <ttl>15</ttl>
     <item>
       <title><![CDATA[U1: Verspätungen]]></title>
@@ -50,7 +50,7 @@
       <content:encoded><![CDATA[Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhafter LKW.<br/>[Seit 16:46]]]></content:encoded>
     </item>
     <item>
-      <title><![CDATA[1: Schadhafter LKW]]></title>
+      <title><![CDATA[1/71/D: Schadhafter LKW]]></title>
       <link>https://www.wienerlinien.at/betriebsinfo</link>
       <guid isPermaLink="false">bf763254a4e4ebd15dfa7f9fa7e0eb312d84c238840ac4b9cd42fdc73a93bc3f</guid>
       <pubDate>Mon, 21 Dec 2026 16:28:00 +0100</pubDate>
@@ -59,34 +59,8 @@
       <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
       <ext:first_seen>Mon, 21 Dec 2026 17:00:44 +0100</ext:first_seen>
       <ext:starts_at>Mon, 21 Dec 2026 16:28:00 +0100</ext:starts_at>
-      <description>Betrieb ab Julius Raab Platz. [Seit 16:28]</description>
-      <content:encoded><![CDATA[Betrieb ab Julius Raab Platz.<br/>[Seit 16:28]]]></content:encoded>
-    </item>
-    <item>
-      <title><![CDATA[D: Schadhafter LKW]]></title>
-      <link>https://www.wienerlinien.at/betriebsinfo</link>
-      <guid isPermaLink="false">df84d99e7230daffd78376272d06cb40014b4be3473f5dcb83a4acfa0b614aa7</guid>
-      <pubDate>Mon, 21 Dec 2026 16:28:00 +0100</pubDate>
-      <source url="https://www.wienerlinien.at/betriebsinfo">Wiener Linien</source>
-      <enclosure url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" length="281823" type="image/jpeg" />
-      <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
-      <ext:first_seen>Mon, 21 Dec 2026 17:00:44 +0100</ext:first_seen>
-      <ext:starts_at>Mon, 21 Dec 2026 16:28:00 +0100</ext:starts_at>
-      <description>Betrieb ab Börse. [Seit 16:28]</description>
-      <content:encoded><![CDATA[Betrieb ab Börse.<br/>[Seit 16:28]]]></content:encoded>
-    </item>
-    <item>
-      <title><![CDATA[71: Schadhafter LKW]]></title>
-      <link>https://www.wienerlinien.at/betriebsinfo</link>
-      <guid isPermaLink="false">e0cc9bd7fedfe2529fb39de2ee99d98d7e6014945e3407db1f5a268f53c833c5</guid>
-      <pubDate>Mon, 21 Dec 2026 16:28:00 +0100</pubDate>
-      <source url="https://www.wienerlinien.at/betriebsinfo">Wiener Linien</source>
-      <enclosure url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" length="281823" type="image/jpeg" />
-      <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
-      <ext:first_seen>Mon, 21 Dec 2026 17:00:44 +0100</ext:first_seen>
-      <ext:starts_at>Mon, 21 Dec 2026 16:28:00 +0100</ext:starts_at>
-      <description>Betrieb ab Schwarzenbergplatz. [Seit 16:28]</description>
-      <content:encoded><![CDATA[Betrieb ab Schwarzenbergplatz.<br/>[Seit 16:28]]]></content:encoded>
+      <description>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen. [Seit 16:28]</description>
+      <content:encoded><![CDATA[Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.<br/>[Seit 16:28]]]></content:encoded>
     </item>
     <item>
       <title><![CDATA[25: Verkehrsunfall]]></title>
@@ -123,7 +97,7 @@
       <enclosure url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" length="281823" type="image/jpeg" />
       <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
       <ext:first_seen>Mon, 21 Dec 2026 16:32:00 +0100</ext:first_seen>
-      <ext:starts_at>Mon, 21 Dec 2026 16:36:14 +0100</ext:starts_at>
+      <ext:starts_at>Mon, 21 Dec 2026 16:32:00 +0100</ext:starts_at>
       <description>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen. [Seit 16:32]</description>
       <content:encoded><![CDATA[Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.<br/>[Seit 16:32]]]></content:encoded>
     </item>
@@ -139,6 +113,33 @@
       <ext:starts_at>Mon, 21 Dec 2026 15:33:00 +0100</ext:starts_at>
       <description>Unregelmäßige Intervalle in beiden Richtungen. Grund: Betriebsstörung. [Seit 15:33]</description>
       <content:encoded><![CDATA[Unregelmäßige Intervalle in beiden Richtungen. Grund: Betriebsstörung.<br/>[Seit 15:33]]]></content:encoded>
+    </item>
+    <item>
+      <title><![CDATA[10A: Rettungseinsatz]]></title>
+      <link>https://www.wienerlinien.at/betriebsinfo</link>
+      <guid isPermaLink="false">219e547df2be869f9c5e196043c5ef1b5d356073d50ea5347540dd618f54101f</guid>
+      <pubDate>Mon, 21 Dec 2026 14:27:00 +0100</pubDate>
+      <source url="https://www.wienerlinien.at/betriebsinfo">Wiener Linien</source>
+      <enclosure url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" length="281823" type="image/jpeg" />
+      <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
+      <ext:first_seen>Mon, 21 Dec 2026 14:27:00 +0100</ext:first_seen>
+      <ext:starts_at>Mon, 21 Dec 2026 14:27:00 +0100</ext:starts_at>
+      <description>Unregelmäßige Intervalle in beiden Richtungen. Grund: Rettungseinsatz. [Seit 14:27]</description>
+      <content:encoded><![CDATA[Unregelmäßige Intervalle in beiden Richtungen. Grund: Rettungseinsatz.<br/>[Seit 14:27]]]></content:encoded>
+    </item>
+    <item>
+      <title><![CDATA[U6: Neue Donau Bahnsteigsanierung]]></title>
+      <link>https://www.wienerlinien.at/betriebsinfo</link>
+      <guid isPermaLink="false">79321af5d18292e374a9cf754b8ffc6adbc9e3bf221d93858b17e113d5da2071</guid>
+      <pubDate>Mon, 30 Nov 2026 12:02:00 +0100</pubDate>
+      <source url="https://www.wienerlinien.at/betriebsinfo">Wiener Linien</source>
+      <enclosure url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" length="281823" type="image/jpeg" />
+      <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
+      <ext:first_seen>Mon, 14 Dec 2026 14:00:53 +0100</ext:first_seen>
+      <ext:starts_at>Mon, 30 Nov 2026 12:02:00 +0100</ext:starts_at>
+      <ext:ends_at>Mon, 15 Mar 2027 01:00:00 +0100</ext:ends_at>
+      <description>Wegen Sanierung des Bahnsteigs hält die Linie U6 die Station Neue Donau nur in Richtung Siebenhirten ein. Sie erreichen die Station Neue Donau mit der U6 von Floridsdorf. [Bis 15.03.2027]</description>
+      <content:encoded><![CDATA[Wegen Sanierung des Bahnsteigs hält die Linie U6 die Station Neue Donau nur in Richtung Siebenhirten ein. Sie erreichen die Station Neue Donau mit der U6 von Floridsdorf.<br/>[Bis 15.03.2027]]]></content:encoded>
     </item>
   </channel>
 </rss>
