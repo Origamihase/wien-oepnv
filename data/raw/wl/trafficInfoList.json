@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261221-0009-F01, I20261221-0010-F01, I20261221-0012-F01-F01, I20261221-0010-F02, I20261221-0013"
+    "trafficInfoNameList": "I20261221-0014, I20261221-0010-F02, I20261221-0012-F01-F01, I20261221-0013"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R3886-480, R293-474, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R3886-480, R293-474, R2203-112, R2204-112, R324-112, R326-112, R323-112, R325-112, R385-112, R386-112, R387-112, R384-112, R2168-112, R384-105, R385-105, R386-105, R387-105, R388-105, R390-105, R392-105, R383-105, R383-112, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -24,102 +24,6 @@
    }
   ],
   "trafficInfos": [
-   {
-    "alertCause": "miscellaneous",
-    "alertCauseId": 137,
-    "attributes": {
-     "relatedLineTypes": {
-      "U1": "ptMetro"
-     }
-    },
-    "description": "Linie U1: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie U1: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie U1: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie U1: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "U1: Betriebsstörung"
-      }
-     }
-    ],
-    "name": "I20261221-0009-F01",
-    "owner": "WL",
-    "parentName": "I20261221-0009",
-    "priority": "1",
-    "reasonId": 14,
-    "reasonName": "Betriebsstörung",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "U1"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 301,
-      "lineName": "U1",
-      "vehicleType": "ptMetro"
-     }
-    ],
-    "relatedStops": [
-     4107
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-21T12:00:00.000+0100",
-     "lastUpdate": "2026-12-21T12:00:00.000+0100",
-     "resume": "2026-12-21T12:00:00.000+0100",
-     "start": "2026-12-21T11:59:00.000+0100"
-    },
-    "title": "U1: Betriebsstörung"
-   },
-   {
-    "alertCause": "heavy traffic",
-    "alertCauseId": 60,
-    "attributes": {
-     "relatedLineTypes": {
-      "3A": "ptBusCity"
-     }
-    },
-    "description": "Linie 3A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 3A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 3A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 3A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "3A: Verkehrsüberlastung"
-      }
-     }
-    ],
-    "name": "I20261221-0010-F01",
-    "owner": "WL",
-    "parentName": "I20261221-0010",
-    "priority": "1",
-    "reasonId": 46,
-    "reasonName": "Verkehrsüberlastung",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "3A"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 403,
-      "lineName": "3A",
-      "vehicleType": "ptBusCity"
-     }
-    ],
-    "relatedStops": [
-     2903
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-21T13:26:00.000+0100",
-     "end": "2026-12-21T14:35:00.000+0100",
-     "lastUpdate": "2026-12-21T14:12:00.000+0100",
-     "start": "2026-12-21T13:13:00.000+0100"
-    },
-    "title": "3A: Verkehrsüberlastung"
-   },
    {
     "alertCause": "heavy traffic",
     "alertCauseId": 60,
@@ -159,11 +63,12 @@
     "relatedStops": [
      2903
     ],
-    "status": "active",
+    "status": "resolved",
     "time": {
      "created": "2026-12-21T13:26:00.000+0100",
      "end": "2026-12-21T14:59:00.000+0100",
-     "lastUpdate": "2026-12-21T14:23:00.000+0100",
+     "lastUpdate": "2026-12-21T14:59:00.000+0100",
+     "resume": "2026-12-21T14:59:00.000+0100",
      "start": "2026-12-21T13:13:00.000+0100"
     },
     "title": "1A: Verkehrsüberlastung"
@@ -265,6 +170,127 @@
     "title": "10A: Rettungseinsatz"
    },
    {
+    "alertCause": "accident",
+    "alertCauseId": 77,
+    "attributes": {
+     "relatedLineTypes": {
+      "12": "ptTram",
+      "5": "ptTram"
+     }
+    },
+    "description": "Linie 5: Umleitung in Richtung Praterstern S U zwischen Alserbachstraße und Franz-Josefs-Bahnhof S über Nußdorfer Straße U - Liechtenwerder Platz. Linie 12: Umleitung in Richtung Hillerstraße zwischen Alserbachstraße und Franz-Josefs-Bahnhof S über Liechtenwerder Platz. Voraussichtliche Dauer: 15:15 Uhr. Grund: Verkehrsunfall im Bereich Alserbachstraße.",
+    "descriptionHTML": "<p><strong>Linie 5: </strong><br>Umleitung in Richtung Praterstern S U <br>zwischen Alserbachstraße und Franz-Josefs-Bahnhof S<br>über Nußdorfer Straße U - Liechtenwerder Platz.<br><strong>Linie 12:</strong><br>Umleitung in Richtung Hillerstraße<br>zwischen Alserbachstraße und Franz-Josefs-Bahnhof S <br>über Liechtenwerder Platz.</p><p>Voraussichtliche Dauer: 15:15 Uhr.</p><p>Grund: Verkehrsunfall im Bereich Alserbachstraße.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p><strong>Linie 5: </strong><br>Umleitung in Richtung Praterstern S U <br>zwischen Alserbachstraße und Franz-Josefs-Bahnhof S<br>über Nußdorfer Straße U - Liechtenwerder Platz.<br><strong>Linie 12:</strong><br>Umleitung in Richtung Hillerstraße<br>zwischen Alserbachstraße und Franz-Josefs-Bahnhof S <br>über Liechtenwerder Platz.</p><p>Voraussichtliche Dauer: 15:15 Uhr.</p><p>Grund: Verkehrsunfall im Bereich Alserbachstraße.</p>",
+       "descriptionPlain": "Linie 5: Umleitung in Richtung Praterstern S U zwischen Alserbachstraße und Franz-Josefs-Bahnhof S über Nußdorfer Straße U - Liechtenwerder Platz. Linie 12: Umleitung in Richtung Hillerstraße zwischen Alserbachstraße und Franz-Josefs-Bahnhof S über Liechtenwerder Platz. Voraussichtliche Dauer: 15:15 Uhr. Grund: Verkehrsunfall im Bereich Alserbachstraße.",
+       "title": "5, 12: Verkehrsunfall"
+      }
+     }
+    ],
+    "location": "Alserbachstraße",
+    "name": "I20261221-0014",
+    "owner": "WL",
+    "parentName": "I20261221-0014",
+    "priority": "1",
+    "reasonId": 12,
+    "reasonName": "Verkehrsunfall",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "5",
+     "12"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 105,
+      "lineName": "5",
+      "vehicleType": "ptTram"
+     },
+     {
+      "lineId": 112,
+      "lineName": "12",
+      "vehicleType": "ptTram"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-21T14:47:00.000+0100",
+     "lastUpdate": "2026-12-21T14:48:00.000+0100",
+     "start": "2026-12-21T14:46:00.000+0100"
+    },
+    "title": "5, 12: Verkehrsunfall"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nVerkehrsunfall",
+    "name": "R2168-112",
+    "owner": "WL",
+    "parentName": "R2168-112",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "12"
+    ],
+    "relatedStops": [
+     2168
+    ],
+    "time": {
+     "end": "2026-12-21T15:46:00.000+0100",
+     "start": "2026-12-21T14:47:05.000+0100"
+    },
+    "title": "Fahrtbehinderung\nVerkehrsunfall"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nVerkehrsunfall",
+    "name": "R2203-112",
+    "owner": "WL",
+    "parentName": "R2203-112",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "12"
+    ],
+    "relatedStops": [
+     2203
+    ],
+    "time": {
+     "end": "2026-12-21T15:46:00.000+0100",
+     "start": "2026-12-21T14:47:02.000+0100"
+    },
+    "title": "Fahrtbehinderung\nVerkehrsunfall"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nVerkehrsunfall",
+    "name": "R2204-112",
+    "owner": "WL",
+    "parentName": "R2204-112",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "12"
+    ],
+    "relatedStops": [
+     2204
+    ],
+    "time": {
+     "end": "2026-12-21T15:46:00.000+0100",
+     "start": "2026-12-21T14:47:02.000+0100"
+    },
+    "title": "Fahrtbehinderung\nVerkehrsunfall"
+   },
+   {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
     "description": "Bauarbeiten\nEinstieg Leberstraße vor S-Bahn-Gebäude",
@@ -290,6 +316,351 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nVerkehrsunfall",
+    "name": "R323-112",
+    "owner": "WL",
+    "parentName": "R323-112",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "12"
+    ],
+    "relatedStops": [
+     323
+    ],
+    "time": {
+     "end": "2026-12-21T15:46:00.000+0100",
+     "start": "2026-12-21T14:47:02.000+0100"
+    },
+    "title": "Fahrtbehinderung\nVerkehrsunfall"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nVerkehrsunfall",
+    "name": "R324-112",
+    "owner": "WL",
+    "parentName": "R324-112",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "12"
+    ],
+    "relatedStops": [
+     324
+    ],
+    "time": {
+     "end": "2026-12-21T15:46:00.000+0100",
+     "start": "2026-12-21T14:47:02.000+0100"
+    },
+    "title": "Fahrtbehinderung\nVerkehrsunfall"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nVerkehrsunfall",
+    "name": "R325-112",
+    "owner": "WL",
+    "parentName": "R325-112",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "12"
+    ],
+    "relatedStops": [
+     325
+    ],
+    "time": {
+     "end": "2026-12-21T15:46:00.000+0100",
+     "start": "2026-12-21T14:47:02.000+0100"
+    },
+    "title": "Fahrtbehinderung\nVerkehrsunfall"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nVerkehrsunfall",
+    "name": "R326-112",
+    "owner": "WL",
+    "parentName": "R326-112",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "12"
+    ],
+    "relatedStops": [
+     326
+    ],
+    "time": {
+     "end": "2026-12-21T15:46:00.000+0100",
+     "start": "2026-12-21T14:47:02.000+0100"
+    },
+    "title": "Fahrtbehinderung\nVerkehrsunfall"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Verkehrsunfall\nBetrieb ab Julius Tandler Platz",
+    "name": "R383-105",
+    "owner": "WL",
+    "parentName": "R383-105",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "5"
+    ],
+    "relatedStops": [
+     383
+    ],
+    "time": {
+     "end": "2026-12-21T15:51:00.000+0100",
+     "start": "2026-12-21T14:53:04.000+0100"
+    },
+    "title": "Verkehrsunfall\nBetrieb ab Julius Tandler Platz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Verkehrsunfall\nBetrieb ab Julius Tandler Platz",
+    "name": "R383-112",
+    "owner": "WL",
+    "parentName": "R383-112",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "12"
+    ],
+    "relatedStops": [
+     383
+    ],
+    "time": {
+     "end": "2026-12-21T15:52:00.000+0100",
+     "start": "2026-12-21T14:53:34.000+0100"
+    },
+    "title": "Verkehrsunfall\nBetrieb ab Julius Tandler Platz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nVerkehrsunfall",
+    "name": "R384-105",
+    "owner": "WL",
+    "parentName": "R384-105",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "5"
+    ],
+    "relatedStops": [
+     384
+    ],
+    "time": {
+     "end": "2026-12-21T15:47:00.000+0100",
+     "start": "2026-12-21T14:48:03.000+0100"
+    },
+    "title": "Fahrtbehinderung\nVerkehrsunfall"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nVerkehrsunfall",
+    "name": "R384-112",
+    "owner": "WL",
+    "parentName": "R384-112",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "12"
+    ],
+    "relatedStops": [
+     384
+    ],
+    "time": {
+     "end": "2026-12-21T15:46:00.000+0100",
+     "start": "2026-12-21T14:47:03.000+0100"
+    },
+    "title": "Fahrtbehinderung\nVerkehrsunfall"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nVerkehrsunfall",
+    "name": "R385-105",
+    "owner": "WL",
+    "parentName": "R385-105",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "5"
+    ],
+    "relatedStops": [
+     385
+    ],
+    "time": {
+     "end": "2026-12-21T15:47:00.000+0100",
+     "start": "2026-12-21T14:48:03.000+0100"
+    },
+    "title": "Fahrtbehinderung\nVerkehrsunfall"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nVerkehrsunfall",
+    "name": "R385-112",
+    "owner": "WL",
+    "parentName": "R385-112",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "12"
+    ],
+    "relatedStops": [
+     385
+    ],
+    "time": {
+     "end": "2026-12-21T15:46:00.000+0100",
+     "start": "2026-12-21T14:47:03.000+0100"
+    },
+    "title": "Fahrtbehinderung\nVerkehrsunfall"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nVerkehrsunfall",
+    "name": "R386-105",
+    "owner": "WL",
+    "parentName": "R386-105",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "5"
+    ],
+    "relatedStops": [
+     386
+    ],
+    "time": {
+     "end": "2026-12-21T15:47:00.000+0100",
+     "start": "2026-12-21T14:48:03.000+0100"
+    },
+    "title": "Fahrtbehinderung\nVerkehrsunfall"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nVerkehrsunfall",
+    "name": "R386-112",
+    "owner": "WL",
+    "parentName": "R386-112",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "12"
+    ],
+    "relatedStops": [
+     386
+    ],
+    "time": {
+     "end": "2026-12-21T15:46:00.000+0100",
+     "start": "2026-12-21T14:47:03.000+0100"
+    },
+    "title": "Fahrtbehinderung\nVerkehrsunfall"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nVerkehrsunfall",
+    "name": "R387-105",
+    "owner": "WL",
+    "parentName": "R387-105",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "5"
+    ],
+    "relatedStops": [
+     387
+    ],
+    "time": {
+     "end": "2026-12-21T15:47:00.000+0100",
+     "start": "2026-12-21T14:48:03.000+0100"
+    },
+    "title": "Fahrtbehinderung\nVerkehrsunfall"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nVerkehrsunfall",
+    "name": "R387-112",
+    "owner": "WL",
+    "parentName": "R387-112",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "12"
+    ],
+    "relatedStops": [
+     387
+    ],
+    "time": {
+     "end": "2026-12-21T15:46:00.000+0100",
+     "start": "2026-12-21T14:47:03.000+0100"
+    },
+    "title": "Fahrtbehinderung\nVerkehrsunfall"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nVerkehrsunfall",
+    "name": "R388-105",
+    "owner": "WL",
+    "parentName": "R388-105",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "5"
+    ],
+    "relatedStops": [
+     388
+    ],
+    "time": {
+     "end": "2026-12-21T15:47:00.000+0100",
+     "start": "2026-12-21T14:48:03.000+0100"
+    },
+    "title": "Fahrtbehinderung\nVerkehrsunfall"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
     "description": "Bauarbeiten\nBetrieb ab Vivariumstraße 2",
     "name": "R3886-480",
     "owner": "WL",
@@ -309,6 +680,52 @@
      "start": "2026-12-18T00:00:20.000+0100"
     },
     "title": "Bauarbeiten\nBetrieb ab Vivariumstraße 2"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nVerkehrsunfall",
+    "name": "R390-105",
+    "owner": "WL",
+    "parentName": "R390-105",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "5"
+    ],
+    "relatedStops": [
+     390
+    ],
+    "time": {
+     "end": "2026-12-21T15:47:00.000+0100",
+     "start": "2026-12-21T14:48:03.000+0100"
+    },
+    "title": "Fahrtbehinderung\nVerkehrsunfall"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nVerkehrsunfall",
+    "name": "R392-105",
+    "owner": "WL",
+    "parentName": "R392-105",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "5"
+    ],
+    "relatedStops": [
+     392
+    ],
+    "time": {
+     "end": "2026-12-21T15:47:00.000+0100",
+     "start": "2026-12-21T14:48:03.000+0100"
+    },
+    "title": "Fahrtbehinderung\nVerkehrsunfall"
    },
    {
     "alertCause": "undefined alert cause",
