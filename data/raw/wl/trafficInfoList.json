@@ -6,7 +6,7 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261221-0034"
+    "trafficInfoNameList": "I20261221-0034, I20261221-0035"
    },
    {
     "id": 3,
@@ -64,10 +64,56 @@
     "status": "active",
     "time": {
      "created": "2026-12-21T20:17:00.000+0100",
-     "lastUpdate": "2026-12-21T20:17:00.000+0100",
+     "end": "2026-12-21T21:30:00.000+0100",
+     "lastUpdate": "2026-12-21T20:57:00.000+0100",
      "start": "2026-12-21T20:16:00.000+0100"
     },
     "title": "77A: Falschparker"
+   },
+   {
+    "alertCause": "defective vehicle",
+    "alertCauseId": 53,
+    "attributes": {
+     "relatedLineTypes": {
+      "71A": "ptBusCity"
+     }
+    },
+    "description": "Linie 71A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
+    "descriptionHTML": "<p>Linie 71A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Schadhaftes Fahrzeug.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 71A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Schadhaftes Fahrzeug.</p>",
+       "descriptionPlain": "Linie 71A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
+       "title": "71A: Verspätungen"
+      }
+     }
+    ],
+    "name": "I20261221-0035",
+    "owner": "WL",
+    "parentName": "I20261221-0035",
+    "priority": "1",
+    "reasonId": 20,
+    "reasonName": "Schadhaftes Fahrzeug",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "71A"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 471,
+      "lineName": "71A",
+      "vehicleType": "ptBusCity"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-21T21:00:00.000+0100",
+     "lastUpdate": "2026-12-21T21:00:00.000+0100",
+     "resume": "2026-12-21T20:59:00.000+0100",
+     "start": "2026-12-21T20:59:00.000+0100"
+    },
+    "title": "71A: Verspätungen"
    },
    {
     "alertCause": "undefined alert cause",

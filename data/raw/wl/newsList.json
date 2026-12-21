@@ -13,7 +13,7 @@
     "name": "aufzugsservice",
     "refPoiCategoryGroupId": -1,
     "title": "Aufzugsservice",
-    "trafficInfoNameList": "ftazW_1031899, ftazW_766, ftazW_771, ftazW_1031898, ftazW_772, ftazW_1018634, ftazW_576, ftazW_1017126"
+    "trafficInfoNameList": "ftazW_1031898, ftazW_772, ftazW_1018634, ftazW_576, ftazW_1017126"
    }
   ],
   "poiCategoryGroups": [
@@ -2374,43 +2374,6 @@
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
     "attributes": {
-     "ausBis": "22.12.2026 00:45",
-     "ausVon": "21.12.2026 20:45",
-     "location": "Fahrtrichtung 18 Schlachthausgasse - Zugang ÖBB Bahnsteig - Ausgang Favoritenstraße",
-     "rbls": [
-      847
-     ],
-     "reason": "",
-     "relatedLines": [
-      "18"
-     ],
-     "station": "Südtiroler Platz-Hauptbahnhof",
-     "status": "geplante Wartung",
-     "towards": "18 Burggasse-Stadthalle"
-    },
-    "description": "Fahrtrichtung 18 Schlachthausgasse - Zugang ÖBB Bahnsteig - Ausgang Favoritenstraße",
-    "elevatorId": "SL 07",
-    "name": "ftazW_1031899",
-    "parentName": "ftazW_1031899",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refPoiCategoryId": -1,
-    "relatedLines": [
-     "18"
-    ],
-    "relatedStops": [
-     847
-    ],
-    "time": {
-     "end": "2026-12-22T00:45:00.000+0100",
-     "start": "2026-12-21T20:45:00.000+0100"
-    },
-    "title": "Südtiroler Platz-Hauptbahnhof"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "attributes": {
      "ausBis": "23.12.2026 00:45",
      "ausVon": "22.12.2026 20:45",
      "location": "U4 beide Fahrtrichtungen - Passage",
@@ -2445,75 +2408,6 @@
      "start": "2026-12-22T20:45:00.000+0100"
     },
     "title": "Hütteldorf"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "attributes": {
-     "ausBis": "22.12.2026 00:45",
-     "ausVon": "21.12.2026 20:45",
-     "location": "Zwischengeschoss - Ausgang Strachegasse",
-     "rbls": [],
-     "reason": "",
-     "relatedLines": [
-      "U3"
-     ],
-     "station": "Simmering",
-     "status": "geplante Wartung",
-     "towards": ""
-    },
-    "description": "Zwischengeschoss - Ausgang Strachegasse",
-    "elevatorId": "SA 04",
-    "name": "ftazW_766",
-    "parentName": "ftazW_766",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refPoiCategoryId": -1,
-    "relatedLines": [
-     "U3"
-    ],
-    "time": {
-     "end": "2026-12-22T00:45:00.000+0100",
-     "start": "2026-12-21T20:45:00.000+0100"
-    },
-    "title": "Simmering"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "attributes": {
-     "ausBis": "22.12.2026 00:45",
-     "ausVon": "21.12.2026 20:45",
-     "location": "Oberfläche - Passage - U2 Bahnsteig in Fahrtrichtung Karlsplatz",
-     "rbls": [
-      4211
-     ],
-     "reason": "",
-     "relatedLines": [
-      "U2"
-     ],
-     "station": "Museumsquartier",
-     "status": "geplante Wartung",
-     "towards": "U2 Karlsplatz"
-    },
-    "description": "Oberfläche - Passage - U2 Bahnsteig in Fahrtrichtung Karlsplatz",
-    "elevatorId": "BA 01",
-    "name": "ftazW_771",
-    "parentName": "ftazW_771",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refPoiCategoryId": -1,
-    "relatedLines": [
-     "U2"
-    ],
-    "relatedStops": [
-     4211
-    ],
-    "time": {
-     "end": "2026-12-22T00:45:00.000+0100",
-     "start": "2026-12-21T20:45:00.000+0100"
-    },
-    "title": "Museumsquartier"
    },
    {
     "alertCause": "undefined alert cause",
