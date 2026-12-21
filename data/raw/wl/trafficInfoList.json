@@ -6,7 +6,7 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261221-0009-F01, I20261221-0009"
+    "trafficInfoNameList": "I20261221-0009-F01"
    },
    {
     "id": 3,
@@ -24,55 +24,6 @@
    }
   ],
   "trafficInfos": [
-   {
-    "alertCause": "miscellaneous",
-    "alertCauseId": 137,
-    "attributes": {
-     "relatedLineTypes": {
-      "U1": "ptMetro"
-     }
-    },
-    "description": "Linie U1: Fahrtbehinderung in Richtung Leopoldau S U. Voraussichtliche Dauer: 12:20 Uhr. Grund: Betriebsstörung im Haltestellenbereich Taubstummengasse.",
-    "descriptionHTML": "<p><strong>Linie U1:</strong><br>Fahrtbehinderung in Richtung Leopoldau S U.<br></p><p>Voraussichtliche Dauer: 12:20 Uhr.</p><p>Grund: Betriebsstörung im Haltestellenbereich Taubstummengasse.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p><strong>Linie U1:</strong><br>Fahrtbehinderung in Richtung Leopoldau S U.<br></p><p>Voraussichtliche Dauer: 12:20 Uhr.</p><p>Grund: Betriebsstörung im Haltestellenbereich Taubstummengasse.</p>",
-       "descriptionPlain": "Linie U1: Fahrtbehinderung in Richtung Leopoldau S U. Voraussichtliche Dauer: 12:20 Uhr. Grund: Betriebsstörung im Haltestellenbereich Taubstummengasse.",
-       "title": "U1: Betriebsstörung"
-      }
-     }
-    ],
-    "name": "I20261221-0009",
-    "owner": "WL",
-    "parentName": "I20261221-0009",
-    "priority": "1",
-    "reasonId": 14,
-    "reasonName": "Betriebsstörung",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "U1"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 301,
-      "lineName": "U1",
-      "vehicleType": "ptMetro"
-     }
-    ],
-    "relatedStops": [
-     4107
-    ],
-    "status": "resolved",
-    "time": {
-     "created": "2026-12-21T11:59:00.000+0100",
-     "end": "2026-12-21T12:00:00.000+0100",
-     "lastUpdate": "2026-12-21T12:00:00.000+0100",
-     "resume": "2026-12-21T12:00:00.000+0100",
-     "start": "2026-12-21T11:59:00.000+0100"
-    },
-    "title": "U1: Betriebsstörung"
-   },
    {
     "alertCause": "miscellaneous",
     "alertCauseId": 137,
