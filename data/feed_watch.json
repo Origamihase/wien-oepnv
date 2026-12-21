@@ -1,32 +1,20 @@
 {
  "version": 1,
  "description": "Feed-Wächter (scripts/feed_watch.py): the rules the last Update run broke, with the state the next run needs. A finding is a note; the feed is never changed. See docs/reference/feed_watch.md.",
- "updated": "2026-12-21T18:30:53.891249+00:00",
- "built": "2026-12-21T19:30:42+01:00",
+ "updated": "2026-12-21T19:01:16.513459+00:00",
+ "built": "2026-12-21T20:01:06+01:00",
  "findings": [],
  "rules": {},
  "previous_feed": {
-  "built": "2026-12-21T19:30:42+01:00",
+  "built": "2026-12-21T20:01:06+01:00",
   "items": [
-   {
-    "title": "29A: Verkehrsstörung",
-    "time_line": "Seit 18:38"
-   },
    {
     "title": "9A: Rettungseinsatz",
     "time_line": "Seit 19:03"
    },
    {
-    "title": "42: Falschparker",
-    "time_line": "Seit 18:53"
-   },
-   {
     "title": "U2: Verspätungen",
     "time_line": "Seit 18:13"
-   },
-   {
-    "title": "13A: Verspätungen",
-    "time_line": "Seit 15:33"
    },
    {
     "title": "U6: Neue Donau Bahnsteigsanierung",
@@ -47,51 +35,23 @@
    {
     "title": "74A: Viehmarktgasse",
     "time_line": "Seit 16.11."
+   },
+   {
+    "title": "80A: ÖBB-Bauarbeiten",
+    "time_line": "Seit 20.10."
+   },
+   {
+    "title": "1A/3A: Schwertgasse",
+    "time_line": "Seit 09.10."
+   },
+   {
+    "title": "N31: Stammersdorf ersatzlos aufgelassen",
+    "time_line": "Seit 30.09."
    }
   ]
  },
  "seit_zu_frueh": [],
  "samples": [
-  {
-   "t": "2026-12-14T18:30:59.183961+00:00",
-   "raw": {
-    "wl-stoerungen": 66,
-    "wl-hinweise": 85,
-    "oebb": 121,
-    "baustellen-linien": 37,
-    "baustellen-punkte": 10
-   },
-   "discarded": {
-    "wl": 37,
-    "oebb": 102,
-    "baustellen": 43
-   },
-   "cache": {
-    "baustellen": 2,
-    "oebb": 9,
-    "wl": 55
-   }
-  },
-  {
-   "t": "2026-12-14T19:00:50.151334+00:00",
-   "raw": {
-    "wl-stoerungen": 76,
-    "wl-hinweise": 85,
-    "oebb": 121,
-    "baustellen-linien": 37,
-    "baustellen-punkte": 10
-   },
-   "discarded": {
-    "wl": 33,
-    "oebb": 102,
-    "baustellen": 43
-   },
-   "cache": {
-    "baustellen": 2,
-    "oebb": 9,
-    "wl": 55
-   }
-  },
   {
    "t": "2026-12-14T19:30:36.583201+00:00",
    "raw": {
@@ -6791,17 +6751,37 @@
     "oebb": 9,
     "wl": 41
    }
+  },
+  {
+   "t": "2026-12-21T19:01:16.513459+00:00",
+   "raw": {
+    "wl-stoerungen": 11,
+    "wl-hinweise": 48,
+    "oebb": 135,
+    "baustellen-linien": 30,
+    "baustellen-punkte": 7
+   },
+   "discarded": {
+    "wl": 15,
+    "oebb": 114,
+    "baustellen": 33
+   },
+   "cache": {
+    "baustellen": 2,
+    "oebb": 9,
+    "wl": 38
+   }
   }
  ],
  "fetch": {
   "wl": {
-   "last_ok": "2026-12-21T18:30:53.891249+00:00"
+   "last_ok": "2026-12-21T19:01:16.513459+00:00"
   },
   "oebb": {
-   "last_ok": "2026-12-21T18:30:53.891249+00:00"
+   "last_ok": "2026-12-21T19:01:16.513459+00:00"
   },
   "baustellen": {
-   "last_ok": "2026-12-21T18:30:53.891249+00:00"
+   "last_ok": "2026-12-21T19:01:16.513459+00:00"
   }
  }
 }

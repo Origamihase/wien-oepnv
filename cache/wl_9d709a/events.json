@@ -374,22 +374,6 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
-    "title": "13A: Verspätungen",
-    "description": "Linie 13A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Betriebsstörung.",
-    "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "d3dc32d95116a344df29b9d029c234687104192559130554ececa8852d4e12bf",
-    "pubDate": "2026-12-21T15:33:00+01:00",
-    "starts_at": "2026-12-21T15:33:00+01:00",
-    "ends_at": null,
-    "_identity": "wl|störung|L=13A|D=2026-12-21|TK=13a verspätungen",
-    "_wl_ids": [
-      "I20261221-0019"
-    ],
-    "_incident_start": "2026-12-21T15:33:00+01:00"
-  },
-  {
-    "source": "Wiener Linien",
-    "category": "Störung",
     "title": "18: Haltestelle Stadionbrücke im Rahmen des Straßenbahn-Neubaus der Linie 18 aufgelassen. Bitte auf nahegelegene Haltestellen ausweichen.",
     "description": "Haltestelle Stadionbrücke im Rahmen des Straßenbahn-Neubaus der Linie 18 aufgelassen. Bitte auf nahegelegene Haltestellen ausweichen.",
     "link": "https://www.wienerlinien.at/betriebsinfo",
@@ -398,38 +382,6 @@
     "starts_at": "2026-07-13T14:07:00+02:00",
     "ends_at": "2026-12-31T14:07:00+01:00",
     "_identity": "wl|störung|L=18|D=2026-07-13|TK=haltestelle stadionbrücke im rahmen des strassenbahn neubaus der linie 18 aufgelassen bitte auf nahegelegene haltestellen ausweichen"
-  },
-  {
-    "source": "Wiener Linien",
-    "category": "Störung",
-    "title": "29A: Verkehrsstörung",
-    "description": "Linie 29A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsstörung.",
-    "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "8ae68f938071521cb7c42c436c5d4986e5f2af895de71fdcc343fef24b4190e8",
-    "pubDate": "2026-12-21T18:38:00+01:00",
-    "starts_at": "2026-12-21T18:38:00+01:00",
-    "ends_at": null,
-    "_identity": "wl|störung|L=29A|D=2026-12-21|TK=29a verkehrsstörung",
-    "_wl_ids": [
-      "I20261221-0031"
-    ],
-    "_incident_start": "2026-12-21T18:38:00+01:00"
-  },
-  {
-    "source": "Wiener Linien",
-    "category": "Störung",
-    "title": "42: Fahrtbehinderung Falschparker",
-    "description": "Linie 42: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "7f4e7478bc96a696c709e2e41742f066fa8bf7bf22aa3d9f4035d606ad94551c",
-    "pubDate": "2026-12-21T18:53:00+01:00",
-    "starts_at": "2026-12-21T18:56:56+01:00",
-    "ends_at": null,
-    "_identity": "wl|störung|L=42|D=2026-12-21|TK=falschparker",
-    "_wl_ids": [
-      "I20261221-0032"
-    ],
-    "_incident_start": "2026-12-21T18:53:00+01:00"
   },
   {
     "source": "Wiener Linien",
@@ -459,17 +411,13 @@
     "source": "Wiener Linien",
     "category": "Störung",
     "title": "9A: Fahrtbehinderung wegen Rettungseinsatz",
-    "description": "Linie 9A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
     "link": "https://www.wienerlinien.at/betriebsinfo",
     "guid": "210b08a061991185eeff2755a4bd167b6c9a20d1703d1c621da74ef84d96a1b5",
-    "pubDate": "2026-12-21T19:00:00+01:00",
+    "pubDate": "2026-12-21T19:03:29+01:00",
     "starts_at": "2026-12-21T19:03:29+01:00",
-    "ends_at": null,
-    "_identity": "wl|störung|L=9A|D=2026-12-21|TK=rettungseinsatz",
-    "_wl_ids": [
-      "I20261221-0033"
-    ],
-    "_incident_start": "2026-12-21T19:00:00+01:00"
+    "ends_at": "2026-12-21T20:03:00+01:00",
+    "_identity": "wl|störung|L=9A|D=2026-12-21|TK=rettungseinsatz"
   },
   {
     "source": "Wiener Linien",
