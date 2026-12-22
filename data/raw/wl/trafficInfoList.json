@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261222-0014-F01, I20261222-0015, I20261222-0016-F01, I20261222-0018, I20261222-0020-F01, I20261222-0022, I20261222-0023, I20261222-0019, I20261222-0021-F01, I20261222-0021"
+    "trafficInfoNameList": "I20261222-0015, I20261222-0016-F01, I20261222-0020-F01, I20261222-0022, I20261222-0023, I20261222-0021-F01"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R3886-480, R293-474, R210-137, R211-137, R209-137, R207-137, R208-137, R215-137, R216-137, R2198-131, R2193-131, R2196-131, R2195-131, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R3886-480, R293-474, R2198-131, R2193-131, R2195-131, R2196-131, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -24,52 +24,6 @@
    }
   ],
   "trafficInfos": [
-   {
-    "alertCause": "emergency medical services",
-    "alertCauseId": 14,
-    "attributes": {
-     "relatedLineTypes": {
-      "13A": "ptBusCity"
-     }
-    },
-    "description": "Linie 13A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 13A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 13A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 13A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "13A: Rettungseinsatz"
-      }
-     }
-    ],
-    "location": "Kolschitzkygasse 7",
-    "name": "I20261222-0014-F01",
-    "owner": "WL",
-    "parentName": "I20261222-0014",
-    "priority": "1",
-    "reasonId": 9,
-    "reasonName": "Rettungseinsatz",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "13A"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 413,
-      "lineName": "13A",
-      "vehicleType": "ptBusCity"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-22T13:01:00.000+0100",
-     "lastUpdate": "2026-12-22T13:01:00.000+0100",
-     "resume": "2026-12-22T13:01:00.000+0100",
-     "start": "2026-12-22T12:49:00.000+0100"
-    },
-    "title": "13A: Rettungseinsatz"
-   },
    {
     "alertCause": "defective vehicle",
     "alertCauseId": 53,
@@ -171,104 +125,6 @@
     "alertCauseId": 71,
     "attributes": {
      "relatedLineTypes": {
-      "40": "ptTram"
-     }
-    },
-    "description": "Linie 40: Unregelmäßige Intervalle in Richtung Gersthof, Herbeckstraße. Grund: Falschparker.",
-    "descriptionHTML": "<p><strong>Linie 40:</strong><br>Unregelmäßige Intervalle in Richtung Gersthof, Herbeckstraße.<br> <br><br>Grund: Falschparker.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p><strong>Linie 40:</strong><br>Unregelmäßige Intervalle in Richtung Gersthof, Herbeckstraße.<br> <br><br>Grund: Falschparker.</p>",
-       "descriptionPlain": "Linie 40: Unregelmäßige Intervalle in Richtung Gersthof, Herbeckstraße. Grund: Falschparker.",
-       "title": "40: Falschparker"
-      }
-     }
-    ],
-    "name": "I20261222-0018",
-    "owner": "WL",
-    "parentName": "I20261222-0018",
-    "priority": "1",
-    "reasonId": 25,
-    "reasonName": "Falschparker",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "40"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 140,
-      "lineName": "40",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-22T13:49:00.000+0100",
-     "lastUpdate": "2026-12-22T13:49:00.000+0100",
-     "resume": "2026-12-22T13:49:00.000+0100",
-     "start": "2026-12-22T13:49:00.000+0100"
-    },
-    "title": "40: Falschparker"
-   },
-   {
-    "alertCause": "heavy traffic",
-    "alertCauseId": 60,
-    "attributes": {
-     "relatedLineTypes": {
-      "1A": "ptBusCity",
-      "3A": "ptBusCity"
-     }
-    },
-    "description": "Linie 1A: Unregelmäßige Intervalle in beiden Richtungen. Linie 3A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsüberlastung.",
-    "descriptionHTML": "<p>Linie 1A:<br>Unregelmäßige Intervalle in beiden Richtungen.<br>Linie 3A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Verkehrsüberlastung.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 1A:<br>Unregelmäßige Intervalle in beiden Richtungen.<br>Linie 3A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Verkehrsüberlastung.</p>",
-       "descriptionPlain": "Linie 1A: Unregelmäßige Intervalle in beiden Richtungen. Linie 3A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsüberlastung.",
-       "title": "3A, 1A: Verkehrsüberlastung"
-      }
-     }
-    ],
-    "name": "I20261222-0019",
-    "owner": "WL",
-    "parentName": "I20261222-0019",
-    "priority": "1",
-    "reasonId": 46,
-    "reasonName": "Verkehrsüberlastung",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "1A",
-     "3A"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 401,
-      "lineName": "1A",
-      "vehicleType": "ptBusCity"
-     },
-     {
-      "lineId": 403,
-      "lineName": "3A",
-      "vehicleType": "ptBusCity"
-     }
-    ],
-    "status": "resolved",
-    "time": {
-     "created": "2026-12-22T13:50:00.000+0100",
-     "end": "2026-12-22T14:27:00.000+0100",
-     "lastUpdate": "2026-12-22T14:27:00.000+0100",
-     "resume": "2026-12-22T13:49:00.000+0100",
-     "start": "2026-12-22T13:49:00.000+0100"
-    },
-    "title": "3A, 1A: Verkehrsüberlastung"
-   },
-   {
-    "alertCause": "vehicle on the line",
-    "alertCauseId": 71,
-    "attributes": {
-     "relatedLineTypes": {
       "37": "ptTram"
      }
     },
@@ -309,55 +165,6 @@
      "start": "2026-12-22T13:51:00.000+0100"
     },
     "title": "37: Falschparker"
-   },
-   {
-    "alertCause": "police activity",
-    "alertCauseId": 3,
-    "attributes": {
-     "relatedLineTypes": {
-      "31": "ptTram"
-     }
-    },
-    "description": "Linie 31: Umleitung in Richtung Schottenring U zwischen Jägerstraße U und Gaußplatz über Jägerstraße. Voraussichtliche Dauer: 14:45 Uhr. Grund: Polizeieinsatz im Haltestellenbereich Gaußplatz.",
-    "descriptionHTML": "<p>Linie 31:<br>Umleitung in Richtung Schottenring U<br>zwischen Jägerstraße U und Gaußplatz<br>über Jägerstraße.</p><p>Voraussichtliche Dauer: 14:45 Uhr.</p><p>Grund: Polizeieinsatz im Haltestellenbereich Gaußplatz.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 31:<br>Umleitung in Richtung Schottenring U<br>zwischen Jägerstraße U und Gaußplatz<br>über Jägerstraße.</p><p>Voraussichtliche Dauer: 14:45 Uhr.</p><p>Grund: Polizeieinsatz im Haltestellenbereich Gaußplatz.</p>",
-       "descriptionPlain": "Linie 31: Umleitung in Richtung Schottenring U zwischen Jägerstraße U und Gaußplatz über Jägerstraße. Voraussichtliche Dauer: 14:45 Uhr. Grund: Polizeieinsatz im Haltestellenbereich Gaußplatz.",
-       "title": "31: Polizeieinsatz"
-      }
-     }
-    ],
-    "name": "I20261222-0021",
-    "owner": "WL",
-    "parentName": "I20261222-0021",
-    "priority": "1",
-    "reasonId": 47,
-    "reasonName": "Polizeieinsatz",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "31"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 131,
-      "lineName": "31",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "relatedStops": [
-     2163
-    ],
-    "status": "resolved",
-    "time": {
-     "created": "2026-12-22T14:13:00.000+0100",
-     "end": "2026-12-22T14:29:00.000+0100",
-     "lastUpdate": "2026-12-22T14:29:00.000+0100",
-     "resume": "2026-12-22T14:29:00.000+0100",
-     "start": "2026-12-22T14:12:00.000+0100"
-    },
-    "title": "31: Polizeieinsatz"
    },
    {
     "alertCause": "police activity",
@@ -502,167 +309,6 @@
      "start": "2026-12-22T14:22:00.000+0100"
     },
     "title": "U3: Verspätungen"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Falschparker\nBetrieb ab Nußdorfer Straße",
-    "name": "R207-137",
-    "owner": "WL",
-    "parentName": "R207-137",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "37"
-    ],
-    "relatedStops": [
-     207
-    ],
-    "time": {
-     "end": "2026-12-22T14:56:00.000+0100",
-     "start": "2026-12-22T13:53:04.000+0100"
-    },
-    "title": "Falschparker\nBetrieb ab Nußdorfer Straße"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Falschparker\nEinstieg am Inneren Währinger Gürtel",
-    "name": "R208-137",
-    "owner": "WL",
-    "parentName": "R208-137",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "37"
-    ],
-    "relatedStops": [
-     208
-    ],
-    "time": {
-     "end": "2026-12-22T14:57:00.000+0100",
-     "start": "2026-12-22T13:53:04.000+0100"
-    },
-    "title": "Falschparker\nEinstieg am Inneren Währinger Gürtel"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nFalschparker",
-    "name": "R209-137",
-    "owner": "WL",
-    "parentName": "R209-137",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "37"
-    ],
-    "relatedStops": [
-     209
-    ],
-    "time": {
-     "end": "2026-12-22T14:52:00.000+0100",
-     "start": "2026-12-22T13:53:04.000+0100"
-    },
-    "title": "Fahrtbehinderung\nFalschparker"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nFalschparker",
-    "name": "R210-137",
-    "owner": "WL",
-    "parentName": "R210-137",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "37"
-    ],
-    "relatedStops": [
-     210
-    ],
-    "time": {
-     "end": "2026-12-22T14:52:00.000+0100",
-     "start": "2026-12-22T13:53:04.000+0100"
-    },
-    "title": "Fahrtbehinderung\nFalschparker"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nFalschparker",
-    "name": "R211-137",
-    "owner": "WL",
-    "parentName": "R211-137",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "37"
-    ],
-    "relatedStops": [
-     211
-    ],
-    "time": {
-     "end": "2026-12-22T14:52:00.000+0100",
-     "start": "2026-12-22T13:53:04.000+0100"
-    },
-    "title": "Fahrtbehinderung\nFalschparker"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nFalschparker",
-    "name": "R215-137",
-    "owner": "WL",
-    "parentName": "R215-137",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "37"
-    ],
-    "relatedStops": [
-     215
-    ],
-    "time": {
-     "end": "2026-12-22T14:56:00.000+0100",
-     "start": "2026-12-22T13:57:05.000+0100"
-    },
-    "title": "Fahrtbehinderung\nFalschparker"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nFalschparker",
-    "name": "R216-137",
-    "owner": "WL",
-    "parentName": "R216-137",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "37"
-    ],
-    "relatedStops": [
-     216
-    ],
-    "time": {
-     "end": "2026-12-22T14:56:00.000+0100",
-     "start": "2026-12-22T13:57:05.000+0100"
-    },
-    "title": "Fahrtbehinderung\nFalschparker"
    },
    {
     "alertCause": "undefined alert cause",
