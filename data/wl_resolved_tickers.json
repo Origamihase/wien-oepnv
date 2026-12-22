@@ -1,6 +1,129 @@
 {
  "version": 1,
  "description": "Display-board tickers (stoerungkurz) of Wiener-Linien incidents WL marked resolved. src/providers/wl_resolved.py drops them while WL still sends them; key = name|start|title. owners: name|start of each ticker -> the incident its start dates, the ticker's title then and, for a ticker rewritten for a newer incident, that incident's begin (rewritten_starts).",
- "tickers": [],
- "owners": {}
+ "tickers": [
+  {
+   "key": "R143-109|2026-12-22T09:54:10.000+0100|Falschparker\nBetrieb ab Rosensteingasse",
+   "name": "R143-109",
+   "title": "Falschparker\nBetrieb ab Rosensteingasse",
+   "end": "2026-12-22T10:53:00.000+0100",
+   "incident": "I20261222-0008"
+  },
+  {
+   "key": "R223-109|2026-12-22T09:33:38.000+0100|Falschparker\nEinstieg in der Rosensteingasse",
+   "name": "R223-109",
+   "title": "Falschparker\nEinstieg in der Rosensteingasse",
+   "end": "2026-12-22T10:42:00.000+0100",
+   "incident": "I20261222-0008"
+  },
+  {
+   "key": "R521-109|2026-12-22T09:49:10.000+0100|Fahrtbehinderung\nFalschparker",
+   "name": "R521-109",
+   "title": "Fahrtbehinderung\nFalschparker",
+   "end": "2026-12-22T10:48:00.000+0100",
+   "incident": "I20261222-0008"
+  },
+  {
+   "key": "R524-109|2026-12-22T09:45:10.000+0100|Falschparker\nBetrieb ab Rosensteingasse",
+   "name": "R524-109",
+   "title": "Falschparker\nBetrieb ab Rosensteingasse",
+   "end": "2026-12-22T10:44:00.000+0100",
+   "incident": "I20261222-0008"
+  },
+  {
+   "key": "R526-109|2026-12-22T09:33:39.000+0100|Falschparker\nBetrieb ab Rosensteingasse",
+   "name": "R526-109",
+   "title": "Falschparker\nBetrieb ab Rosensteingasse",
+   "end": "2026-12-22T10:41:00.000+0100",
+   "incident": "I20261222-0008"
+  },
+  {
+   "key": "R530-109|2026-12-22T09:33:39.000+0100|Fahrtbehinderung\nFalschparker",
+   "name": "R530-109",
+   "title": "Fahrtbehinderung\nFalschparker",
+   "end": "2026-12-22T10:33:00.000+0100",
+   "incident": "I20261222-0008"
+  },
+  {
+   "key": "R531-109|2026-12-22T09:33:39.000+0100|Fahrtbehinderung\nFalschparker",
+   "name": "R531-109",
+   "title": "Fahrtbehinderung\nFalschparker",
+   "end": "2026-12-22T10:33:00.000+0100",
+   "incident": "I20261222-0008"
+  },
+  {
+   "key": "R532-109|2026-12-22T09:33:39.000+0100|Fahrtbehinderung\nFalschparker",
+   "name": "R532-109",
+   "title": "Fahrtbehinderung\nFalschparker",
+   "end": "2026-12-22T10:33:00.000+0100",
+   "incident": "I20261222-0008"
+  },
+  {
+   "key": "R550-109|2026-12-22T09:41:10.000+0100|Fahrtbehinderung\nFalschparker",
+   "name": "R550-109",
+   "title": "Fahrtbehinderung\nFalschparker",
+   "end": "2026-12-22T10:40:00.000+0100",
+   "incident": "I20261222-0008"
+  },
+  {
+   "key": "R552-109|2026-12-22T09:43:10.000+0100|Fahrtbehinderung\nFalschparker",
+   "name": "R552-109",
+   "title": "Fahrtbehinderung\nFalschparker",
+   "end": "2026-12-22T10:42:00.000+0100",
+   "incident": "I20261222-0008"
+  },
+  {
+   "key": "R556-109|2026-12-22T09:33:39.000+0100|Fahrtbehinderung\nFalschparker",
+   "name": "R556-109",
+   "title": "Fahrtbehinderung\nFalschparker",
+   "end": "2026-12-22T10:33:00.000+0100",
+   "incident": "I20261222-0008"
+  }
+ ],
+ "owners": {
+  "R143-109|2026-12-22T09:54:10.000+0100": {
+   "incident": "I20261222-0008",
+   "title": "Falschparker\nBetrieb ab Rosensteingasse"
+  },
+  "R223-109|2026-12-22T09:33:38.000+0100": {
+   "incident": "I20261222-0008",
+   "title": "Falschparker\nEinstieg in der Rosensteingasse"
+  },
+  "R521-109|2026-12-22T09:49:10.000+0100": {
+   "incident": "I20261222-0008",
+   "title": "Fahrtbehinderung\nFalschparker"
+  },
+  "R524-109|2026-12-22T09:45:10.000+0100": {
+   "incident": "I20261222-0008",
+   "title": "Falschparker\nBetrieb ab Rosensteingasse"
+  },
+  "R526-109|2026-12-22T09:33:39.000+0100": {
+   "incident": "I20261222-0008",
+   "title": "Falschparker\nBetrieb ab Rosensteingasse"
+  },
+  "R530-109|2026-12-22T09:33:39.000+0100": {
+   "incident": "I20261222-0008",
+   "title": "Fahrtbehinderung\nFalschparker"
+  },
+  "R531-109|2026-12-22T09:33:39.000+0100": {
+   "incident": "I20261222-0008",
+   "title": "Fahrtbehinderung\nFalschparker"
+  },
+  "R532-109|2026-12-22T09:33:39.000+0100": {
+   "incident": "I20261222-0008",
+   "title": "Fahrtbehinderung\nFalschparker"
+  },
+  "R550-109|2026-12-22T09:41:10.000+0100": {
+   "incident": "I20261222-0008",
+   "title": "Fahrtbehinderung\nFalschparker"
+  },
+  "R552-109|2026-12-22T09:43:10.000+0100": {
+   "incident": "I20261222-0008",
+   "title": "Fahrtbehinderung\nFalschparker"
+  },
+  "R556-109|2026-12-22T09:33:39.000+0100": {
+   "incident": "I20261222-0008",
+   "title": "Fahrtbehinderung\nFalschparker"
+  }
+ }
 }
