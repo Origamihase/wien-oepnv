@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261222-0026-F01, I20261222-0031, I20261222-0034, I20261222-0037-F01, I20261222-0038, I20261222-0039, I20261222-0022, I20261222-0023"
+    "trafficInfoNameList": "I20261222-0026-F01, I20261222-0031, I20261222-0034, I20261222-0037-F01, I20261222-0038, I20261222-0022, I20261222-0023, I20261222-0040-F01, I20261222-0040-F02, I20261222-0041"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R3886-480, R293-474, R570-110, R568-110, R569-110, R571-110, R1610-110, R1597-110, R1599-110, R575-110, R567-110, R565-110, R566-110, R579-110, R580-110, R577-110, R578-110, R581-110, R675-413, R673-413, R674-413, R676-413, R39-413, R668-413, R669-413, R670-413, R682-413, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R3886-480, R293-474, R675-413, R674-413, R676-413, R673-413, R39-413, R668-413, R669-413, R670-413, R682-413, R40-413, R754-414, R753-414, R751-414, R682-414, R668-414, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -364,31 +364,31 @@
     "title": "U1: Polizeieinsatz"
    },
    {
-    "alertCause": "fire",
-    "alertCauseId": 5,
+    "alertCause": "vehicle on the line",
+    "alertCauseId": 71,
     "attributes": {
      "relatedLineTypes": {
       "13A": "ptBusCity"
      }
     },
-    "description": "Linie 13A: Fahrtbehinderung in Richtung Hauptbahnhof S U. Voraussichtliche Dauer: 19:00 Uhr. Grund: Feuerwehreinsatz im Bereich Johann Strauß-Gasse.",
-    "descriptionHTML": "<p>Linie 13A:<br>Fahrtbehinderung in Richtung Hauptbahnhof S U.</p><p>Voraussichtliche Dauer: 19:00 Uhr.</p><p>Grund: Feuerwehreinsatz im Bereich Johann Strauß-Gasse.</p>",
+    "description": "Linie 13A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 13A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p>Linie 13A:<br>Fahrtbehinderung in Richtung Hauptbahnhof S U.</p><p>Voraussichtliche Dauer: 19:00 Uhr.</p><p>Grund: Feuerwehreinsatz im Bereich Johann Strauß-Gasse.</p>",
-       "descriptionPlain": "Linie 13A: Fahrtbehinderung in Richtung Hauptbahnhof S U. Voraussichtliche Dauer: 19:00 Uhr. Grund: Feuerwehreinsatz im Bereich Johann Strauß-Gasse.",
-       "title": "13A: Feuerwehreinsatz"
+       "descriptionHtml": "<p>Linie 13A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 13A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "13A: Falschparker"
       }
      }
     ],
-    "location": "Johann Strauß-Gasse",
-    "name": "I20261222-0039",
+    "location": "Kaunitzgasse",
+    "name": "I20261222-0040-F01",
     "owner": "WL",
-    "parentName": "I20261222-0039",
+    "parentName": "I20261222-0040",
     "priority": "1",
-    "reasonId": 11,
-    "reasonName": "Feuerwehreinsatz",
+    "reasonId": 25,
+    "reasonName": "Falschparker",
     "refTrafficInfoCategoryId": 2,
     "relatedLines": [
      "13A"
@@ -402,80 +402,103 @@
     ],
     "status": "active",
     "time": {
-     "created": "2026-12-22T18:29:00.000+0100",
-     "lastUpdate": "2026-12-22T18:29:00.000+0100",
-     "start": "2026-12-22T18:28:00.000+0100"
+     "created": "2026-12-22T18:36:00.000+0100",
+     "lastUpdate": "2026-12-22T18:36:00.000+0100",
+     "resume": "2026-12-22T18:36:00.000+0100",
+     "start": "2026-12-22T18:35:00.000+0100"
     },
-    "title": "13A: Feuerwehreinsatz"
+    "title": "13A: Falschparker"
    },
    {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
-    "name": "R1597-110",
-    "owner": "WL",
-    "parentName": "R1597-110",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "10"
-    ],
-    "relatedStops": [
-     1597
-    ],
-    "time": {
-     "end": "2026-12-22T18:40:00.000+0100",
-     "start": "2026-12-22T17:40:59.000+0100"
+    "alertCause": "vehicle on the line",
+    "alertCauseId": 71,
+    "attributes": {
+     "relatedLineTypes": {
+      "14A": "ptBusCity"
+     }
     },
-    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+    "description": "Linie 14A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 14A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 14A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 14A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "14A: Falschparker"
+      }
+     }
+    ],
+    "location": "Kaunitzgasse",
+    "name": "I20261222-0040-F02",
+    "owner": "WL",
+    "parentName": "I20261222-0040",
+    "priority": "1",
+    "reasonId": 25,
+    "reasonName": "Falschparker",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "14A"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 414,
+      "lineName": "14A",
+      "vehicleType": "ptBusCity"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-22T18:36:00.000+0100",
+     "lastUpdate": "2026-12-22T18:36:00.000+0100",
+     "resume": "2026-12-22T18:36:00.000+0100",
+     "start": "2026-12-22T18:35:00.000+0100"
+    },
+    "title": "14A: Falschparker"
    },
    {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
-    "name": "R1599-110",
-    "owner": "WL",
-    "parentName": "R1599-110",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "10"
-    ],
-    "relatedStops": [
-     1599
-    ],
-    "time": {
-     "end": "2026-12-22T18:43:00.000+0100",
-     "start": "2026-12-22T17:44:29.000+0100"
+    "alertCause": "vandalism",
+    "alertCauseId": 16,
+    "attributes": {
+     "relatedLineTypes": {
+      "9": "ptTram"
+     }
     },
-    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
-    "name": "R1610-110",
+    "description": "Linie 9: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verunreinigung.",
+    "descriptionHTML": "<p><strong>Linie 9:</strong><br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Verunreinigung.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p><strong>Linie 9:</strong><br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Verunreinigung.</p>",
+       "descriptionPlain": "Linie 9: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verunreinigung.",
+       "title": "9: Fahrzeugausfall wegen Verunreinigung"
+      }
+     }
+    ],
+    "name": "I20261222-0041",
     "owner": "WL",
-    "parentName": "R1610-110",
+    "parentName": "I20261222-0041",
     "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
+    "reasonId": 36,
+    "reasonName": "Verunreinigung",
+    "refTrafficInfoCategoryId": 2,
     "relatedLines": [
-     "10"
+     "9"
     ],
-    "relatedStops": [
-     1610
+    "relatedLinesDetails": [
+     {
+      "lineId": 109,
+      "lineName": "9",
+      "vehicleType": "ptTram"
+     }
     ],
+    "status": "active",
     "time": {
-     "end": "2026-12-22T18:39:00.000+0100",
-     "start": "2026-12-22T17:39:59.000+0100"
+     "created": "2026-12-22T18:52:00.000+0100",
+     "lastUpdate": "2026-12-22T18:52:00.000+0100",
+     "resume": "2026-12-22T18:52:00.000+0100",
+     "start": "2026-12-22T18:52:00.000+0100"
     },
-    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+    "title": "9: Fahrzeugausfall wegen Verunreinigung"
    },
    {
     "alertCause": "undefined alert cause",
@@ -549,301 +572,25 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Rettungseinsatz\nBetrieb ab Schloss Schönbrunn",
-    "name": "R565-110",
+    "description": "Fahrtbehinderung\nwegen Feuerwehreinsatz",
+    "name": "R40-413",
     "owner": "WL",
-    "parentName": "R565-110",
+    "parentName": "R40-413",
     "priority": "1",
     "reasonId": 0,
     "reasonName": "undefined",
     "refTrafficInfoCategoryId": 3,
     "relatedLines": [
-     "10"
+     "13A"
     ],
     "relatedStops": [
-     565
+     40
     ],
     "time": {
-     "end": "2026-12-22T18:46:00.000+0100",
-     "start": "2026-12-22T17:46:58.000+0100"
+     "end": "2026-12-22T19:30:00.000+0100",
+     "start": "2026-12-22T18:31:33.000+0100"
     },
-    "title": "Rettungseinsatz\nBetrieb ab Schloss Schönbrunn"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Rettungseinsatz\nBetrieb ab Schloss Schönbrunn",
-    "name": "R566-110",
-    "owner": "WL",
-    "parentName": "R566-110",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "10"
-    ],
-    "relatedStops": [
-     566
-    ],
-    "time": {
-     "end": "2026-12-22T18:46:00.000+0100",
-     "start": "2026-12-22T17:46:58.000+0100"
-    },
-    "title": "Rettungseinsatz\nBetrieb ab Schloss Schönbrunn"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Rettungseinsatz\nBetrieb ab Schloss Schönbrunn",
-    "name": "R567-110",
-    "owner": "WL",
-    "parentName": "R567-110",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "10"
-    ],
-    "relatedStops": [
-     567
-    ],
-    "time": {
-     "end": "2026-12-22T18:46:00.000+0100",
-     "start": "2026-12-22T17:46:58.000+0100"
-    },
-    "title": "Rettungseinsatz\nBetrieb ab Schloss Schönbrunn"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Rettungseinsatz\nBetrieb ab Schloss Schönbrunn",
-    "name": "R568-110",
-    "owner": "WL",
-    "parentName": "R568-110",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "10"
-    ],
-    "relatedStops": [
-     568
-    ],
-    "time": {
-     "end": "2026-12-22T18:46:00.000+0100",
-     "start": "2026-12-22T17:39:58.000+0100"
-    },
-    "title": "Rettungseinsatz\nBetrieb ab Schloss Schönbrunn"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Rettungseinsatz\nBetrieb ab Schloss Schönbrunn",
-    "name": "R569-110",
-    "owner": "WL",
-    "parentName": "R569-110",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "10"
-    ],
-    "relatedStops": [
-     569
-    ],
-    "time": {
-     "end": "2026-12-22T18:46:00.000+0100",
-     "start": "2026-12-22T17:39:58.000+0100"
-    },
-    "title": "Rettungseinsatz\nBetrieb ab Schloss Schönbrunn"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Rettungseinsatz\nBetrieb ab Schloss Schönbrunn",
-    "name": "R570-110",
-    "owner": "WL",
-    "parentName": "R570-110",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "10"
-    ],
-    "relatedStops": [
-     570
-    ],
-    "time": {
-     "end": "2026-12-22T18:46:00.000+0100",
-     "start": "2026-12-22T17:39:58.000+0100"
-    },
-    "title": "Rettungseinsatz\nBetrieb ab Schloss Schönbrunn"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Rettungseinsatz\nBetrieb ab Schloss Schönbrunn",
-    "name": "R571-110",
-    "owner": "WL",
-    "parentName": "R571-110",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "10"
-    ],
-    "relatedStops": [
-     571
-    ],
-    "time": {
-     "end": "2026-12-22T18:46:00.000+0100",
-     "start": "2026-12-22T17:39:58.000+0100"
-    },
-    "title": "Rettungseinsatz\nBetrieb ab Schloss Schönbrunn"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Rettungseinsatz\nBetrieb ab Schloss Schönbrunn",
-    "name": "R575-110",
-    "owner": "WL",
-    "parentName": "R575-110",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "10"
-    ],
-    "relatedStops": [
-     575
-    ],
-    "time": {
-     "end": "2026-12-22T18:46:00.000+0100",
-     "start": "2026-12-22T17:46:58.000+0100"
-    },
-    "title": "Rettungseinsatz\nBetrieb ab Schloss Schönbrunn"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Rettungseinsatz\nBetrieb ab Joachimsthalerplatz",
-    "name": "R577-110",
-    "owner": "WL",
-    "parentName": "R577-110",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "10"
-    ],
-    "relatedStops": [
-     577
-    ],
-    "time": {
-     "end": "2026-12-22T18:46:00.000+0100",
-     "start": "2026-12-22T17:47:28.000+0100"
-    },
-    "title": "Rettungseinsatz\nBetrieb ab Joachimsthalerplatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Rettungseinsatz\nBetrieb ab Joachimsthalerplatz",
-    "name": "R578-110",
-    "owner": "WL",
-    "parentName": "R578-110",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "10"
-    ],
-    "relatedStops": [
-     578
-    ],
-    "time": {
-     "end": "2026-12-22T18:46:00.000+0100",
-     "start": "2026-12-22T17:47:28.000+0100"
-    },
-    "title": "Rettungseinsatz\nBetrieb ab Joachimsthalerplatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Rettungseinsatz\nBetrieb ab Joachimsthalerplatz",
-    "name": "R579-110",
-    "owner": "WL",
-    "parentName": "R579-110",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "10"
-    ],
-    "relatedStops": [
-     579
-    ],
-    "time": {
-     "end": "2026-12-22T18:46:00.000+0100",
-     "start": "2026-12-22T17:47:28.000+0100"
-    },
-    "title": "Rettungseinsatz\nBetrieb ab Joachimsthalerplatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Rettungseinsatz\nBetrieb ab Joachimsthalerplatz",
-    "name": "R580-110",
-    "owner": "WL",
-    "parentName": "R580-110",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "10"
-    ],
-    "relatedStops": [
-     580
-    ],
-    "time": {
-     "end": "2026-12-22T18:46:00.000+0100",
-     "start": "2026-12-22T17:47:28.000+0100"
-    },
-    "title": "Rettungseinsatz\nBetrieb ab Joachimsthalerplatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Rettungseinsatz\nBetrieb ab Joachimsthalerplatz",
-    "name": "R581-110",
-    "owner": "WL",
-    "parentName": "R581-110",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "10"
-    ],
-    "relatedStops": [
-     581
-    ],
-    "time": {
-     "end": "2026-12-22T18:46:00.000+0100",
-     "start": "2026-12-22T17:47:58.000+0100"
-    },
-    "title": "Rettungseinsatz\nBetrieb ab Joachimsthalerplatz"
+    "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz"
    },
    {
     "alertCause": "undefined alert cause",
@@ -865,6 +612,29 @@
     "time": {
      "end": "2026-12-22T19:29:00.000+0100",
      "start": "2026-12-22T18:30:00.000+0100"
+    },
+    "title": "Fahrtbehinderung\nFalschparker"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nFalschparker",
+    "name": "R668-414",
+    "owner": "WL",
+    "parentName": "R668-414",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "14A"
+    ],
+    "relatedStops": [
+     668
+    ],
+    "time": {
+     "end": "2026-12-22T19:35:00.000+0100",
+     "start": "2026-12-22T18:36:31.000+0100"
     },
     "title": "Fahrtbehinderung\nFalschparker"
    },
@@ -932,7 +702,7 @@
      673
     ],
     "time": {
-     "end": "2026-12-22T19:27:00.000+0100",
+     "end": "2026-12-22T19:35:00.000+0100",
      "start": "2026-12-22T18:28:00.000+0100"
     },
     "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz"
@@ -1026,6 +796,98 @@
     "time": {
      "end": "2026-12-22T19:29:00.000+0100",
      "start": "2026-12-22T18:30:00.000+0100"
+    },
+    "title": "Fahrtbehinderung\nFalschparker"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nFalschparker",
+    "name": "R682-414",
+    "owner": "WL",
+    "parentName": "R682-414",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "14A"
+    ],
+    "relatedStops": [
+     682
+    ],
+    "time": {
+     "end": "2026-12-22T19:35:00.000+0100",
+     "start": "2026-12-22T18:36:31.000+0100"
+    },
+    "title": "Fahrtbehinderung\nFalschparker"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nFalschparker",
+    "name": "R751-414",
+    "owner": "WL",
+    "parentName": "R751-414",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "14A"
+    ],
+    "relatedStops": [
+     751
+    ],
+    "time": {
+     "end": "2026-12-22T19:35:00.000+0100",
+     "start": "2026-12-22T18:36:31.000+0100"
+    },
+    "title": "Fahrtbehinderung\nFalschparker"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nFalschparker",
+    "name": "R753-414",
+    "owner": "WL",
+    "parentName": "R753-414",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "14A"
+    ],
+    "relatedStops": [
+     753
+    ],
+    "time": {
+     "end": "2026-12-22T19:35:00.000+0100",
+     "start": "2026-12-22T18:36:31.000+0100"
+    },
+    "title": "Fahrtbehinderung\nFalschparker"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nFalschparker",
+    "name": "R754-414",
+    "owner": "WL",
+    "parentName": "R754-414",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "14A"
+    ],
+    "relatedStops": [
+     754
+    ],
+    "time": {
+     "end": "2026-12-22T19:35:00.000+0100",
+     "start": "2026-12-22T18:36:31.000+0100"
     },
     "title": "Fahrtbehinderung\nFalschparker"
    },
