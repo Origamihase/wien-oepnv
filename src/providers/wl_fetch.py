@@ -58,6 +58,7 @@ from .wl_item_fields import (
     _is_finished,
     _is_inactive_status,
     _iso,
+    _shown_period,
     _status_drop_reason,
 )
 from .wl_title_context import (
@@ -404,6 +405,9 @@ def fetch_events(timeout: int = 20) -> list[dict[str, Any]]:
 
             topic_key = _topic_key_from_title(title_raw)
             identity = _wl_identity("hinweis", line_pairs, real_start, topic_key)
+            # A notice of separate days shows the one that holds today or
+            # comes next (operator decision 2026-12-22, ``wl_named_days``).
+            shown_start, shown_end = _shown_period(desc_raw, real_start, _notice_end(desc_raw, end), start, now)
 
             raw.append(
                 {
@@ -417,8 +421,8 @@ def fetch_events(timeout: int = 20) -> list[dict[str, Any]]:
                     "lines_pairs": line_pairs,  # [(tok, disp), …]
                     "stop_names": set(stop_names),
                     "pubDate": start,
-                    "starts_at": real_start,
-                    "ends_at": _notice_end(desc_raw, end),
+                    "starts_at": shown_start,
+                    "ends_at": shown_end,
                     "_identity": identity,
                 }
             )

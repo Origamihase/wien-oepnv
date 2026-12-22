@@ -607,3 +607,66 @@ Zollamtsstraße.“ Englisch mit dem echten Modell: „Service from
 Hans-Mandl-Berufsschule.“ Die Übersetzungs-Epoche bleibt, weil der berichtigte
 deutsche Text ohnehin neu übersetzt wird.
 Tests: `tests/test_wl_name_typos.py`.
+
+## 22. WL-Hinweis mit mehreren Tagen: jeder Tag für sich (seit 2026-12-22)
+
+WL schreibt den Monat bei mehreren Tagen eines Monats nur einmal:
+„Zeitpunkt: Am 24. und 31. Dezember 2026.“ (geänderte Betriebszeiten von 14
+Buslinien zu Heiligabend und Silvester, N20261202-0003, veröffentlicht am
+15.12.2026) oder „Dauer: Am 02. und 03. Dezember 2026“ (Rufbus 41A,
+Haltestelle Khevenhüllerstraße aufgelassen, N20261201-0005). Der Beginn war
+der erste Tag, der mit seinem Monat dasteht, hier also der letzte. Am
+Mittwoch, 02.12.2026, dem ersten Sperrtag, stand die 41A-Haltestelle mit
+„[Ab Do 03.12. bis Fr 04.12.]“ im Feed; die Buslinien wären am 24.12. als
+„[Am 31.12.]“ hinter allem gestanden, was läuft. Ein Zeitraum in derselben
+Schreibweise („vom 24. bis 26. Dezember“) begann ebenso erst an seinem
+letzten Tag.
+
+**Betreiberentscheidung 22.12.2026** (Entscheidungskarte, Michael: „Jeder
+genannte Tag für sich“): Ein Hinweis, der mehrere Tage nennt, gilt an jedem
+dieser Tage. Die Regel (`src/providers/wl_named_days.py`):
+
+- Der erste genannte Tag ist der Beginn. Ein Tag ohne Monat („24.“, „5.,
+  6.“, „24./“, „vom 24. bis“, auch mit Wochentag: „Von Montag, 28. bis
+  Mittwoch, 30. Dezember 2026“) bekommt den Monat des nächsten Tags, der
+  einen hat; ein fehlendes Jahr folgt dem Nachbarn, der eines nennt, und
+  wechselt nur, wo der Monat zurückgeht („Am 30. Dezember und 2. Jänner
+  2027“). Tage, die nicht aufsteigen, ein Tag, den es nicht gibt, und ein
+  Jahr außerhalb 2000 bis 2100 lassen den Zeitraum, wie er war: Es zählt der
+  erste Tag mit Monat.
+- Tage hintereinander („Am 02. und 03. Dezember“) und ein Zeitraum („vom 24.
+  bis 26.“) gelten durchgehend, mit WLs Ende.
+- Fallen die Tage auseinander („24. und 31.“), zeigt der Hinweis den Tag, der
+  heute gilt, sonst den nächsten (`shown_period`, bei jedem Abruf neu): bis
+  23.12. „[Am 24.12.]“ (in der Woche davor „[Am Do 24.12.]“), am 24.12.
+  „[Heute]“ bis 23:59, vom 25. bis 30.12. „[Am Do 31.12.]“, am 31.12. wieder
+  „[Heute]“. Der letzte Tag behält WLs Ende.
+  Ab Mitternacht zählt der Hinweis als angekündigt, auch wenn ein Nachtbetrieb
+  bis in den nächsten Morgen reicht.
+- Nur, wenn der Beginn, auf den sich die Quellen geeinigt haben
+  (`plausible_start`), zwischen dem ersten und dem letzten genannten Tag
+  liegt; ein Titeldatum oder ein berichtigtes Jahr anderswo behalten ihren
+  Zeitraum. Endet WL vor dem nächsten Tag, bleibt der Zeitraum, wie er war.
+- Die Kennung (`_identity`) behält den ersten genannten Tag, die GUID ändert
+  sich nicht. `_note_announced_starts` merkt sich den nächsten Tag als
+  angekündigten Beginn, so zählt der Hinweis an jedem seiner Tage als neu.
+- Nur Hinweise lesen ihre Tage: Kein Störungstext seit 13.10.2026 hat einen
+  Zeitraum (0 von 3.434).
+
+In den WL-Texten seit 15.02.2026 (8.831 Texte aus Rohständen und WL-Cache)
+nennen vier Zeiträume mehrere Tage: die zwei oben und zwei mit vollem Datum je
+Tag, „Samstag, 21. März 2026 und Sonntag, 22. März 2026“ (11A) und „Mittwoch,
+05. August 2026 und Donnerstag, 06. August 2026“ (85A), die schon mit ihrem
+ersten Tag begannen.
+
+Nachgespielt, alter gegen neuen Code: Der Abruf über alle 3.609 WL-Rohstände
+seit 04.10.2026 ändert 418 Stände, immer nur Beginn, Ende und Kennung der zwei
+Hinweise oben, keine GUID. Die ganze Kette (`build_feed.main()`) über diese 418
+und 60 zufällige Stände: die 60 gleich, im Feed ändert sich nur der 41A. Er
+steht am 01.12. ab 15:30 als Ankündigung „[Ab Mi 02.12. bis Fr 04.12.]“ unter
+den ersten zehn und am 02.12. mit „[Bis Fr 04.12.]“ statt „[Ab Do 03.12. bis
+Fr 04.12.]“. Die Buslinien zu Heiligabend stehen bis 22.12. in beiden
+Fassungen hinter dem Feld, weil eine Ankündigung erst am Vortag ihres Beginns
+vorn steht (`DEFAULT_UPCOMING_PREVIEW_DAYS`): jetzt ab 23.12. als „[Am Do
+24.12.]“ und ab 30.12. wieder, bisher erst ab 30.12.
+Tests: `tests/test_wl_named_days.py`.

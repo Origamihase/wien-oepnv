@@ -240,6 +240,7 @@ class Reader:
 
 _WL_TITLE = "src/providers/wl_title_dates.py"
 _WL_PERIOD = "src/providers/wl_period.py"
+_WL_DAYS = "src/providers/wl_named_days.py"
 
 # Every function under src/ that applies the rule, in every form of input it
 # accepts. A function that applies it and is missing here fails
@@ -275,6 +276,8 @@ READERS: tuple[Reader, ...] = (
     Reader(_WL_PERIOD, "extract_end_from_description", "day in digits", lambda s: period_end(f"<p>Zeitraum: bis {s.oebb_day()}</p>")),
     Reader(_WL_PERIOD, "extract_end_from_description", "month by name", lambda s: period_end(f"<p>Zeitraum: bis {s.named_day()}</p>")),
     Reader(_WL_PERIOD, "extract_end_from_description", "end of the year", lambda s: period_end(f"<p>Zeitraum: bis Ende {s.year:04d}</p>")),
+    # The days of a list or range ("vom 24. bis 26. Dezember", ``wl_named_days``).
+    Reader(_WL_DAYS, "_day", "range of days", lambda s: period_start(f"<p>Zeitraum: Vom {s.day}. bis {s.named_day()}</p>")),
     Reader("src/stammstrecke/legs.py", "_parse_vao_dt", "date and time", lambda s: _parse_vao_dt(*s.vao())),
 )
 

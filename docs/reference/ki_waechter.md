@@ -259,7 +259,10 @@ wäre. Am 22.12.2026 kam die Ausnahme davon dazu, der Haltestellenname mit
 genau einem Tippfehler, den der Feed wie das Stationsverzeichnis schreibt
 (`docs/architecture-teil-16.md`, §21), und mit ihr vier Formen seit dem
 03.12., die noch fehlten: die erste Tafelzeile als Titel, der Folge-Satz
-zuerst, Stationen ohne „Bahnhof“, der weggelassene Tafel-Pfeil.
+zuerst, Stationen ohne „Bahnhof“, der weggelassene Tafel-Pfeil. Am selben
+Tag kam die Zeitzeile eines WL-Hinweises mit mehreren Tagen dazu („Am 24.
+und 31. Dezember“: an jedem Tag „[Heute]“, dazwischen der nächste Tag;
+`docs/architecture-teil-16.md`, §22).
 
 **Die Regel.** Jede Entscheidung zu Feed-Texten, die in
 `changelog/<JJJJ-MM-TT>.md` steht (Wortwahl, Zeitzeile, Titel, Kürzung,
