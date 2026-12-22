@@ -430,14 +430,9 @@ Tests: `tests/test_wl_consequence_first.py`.
 WL schreibt Straßennamen gelegentlich mit einem halbierten Doppelbuchstaben:
 „Grillgase“ (KI-Wächter, Issue #2226), seit August 2026 auch „Patrizigase“
 (35 Stände des WL-Caches), „Lannestraße“ (für Lannesstraße) und „Lichtensterngase“.
-`src/feed_build/wl_name_typos.py` bildet aus den Namen des
-Stationsverzeichnisses und der WL-Haltestellen jede Form mit einem
-halbierten Doppelbuchstaben und setzt sie in Titel und Text auf den
-Verzeichnisnamen zurück (`cache_filters`). Eine kurze Form, die selbst ein
-Straßenname des Verzeichnisses ist, bleibt stehen. Nur Namen mit
-Straßenendung („-gasse“, „-straße“, „-platz“ …) und mindestens acht
-Zeichen zählen, damit kein gewöhnliches Wort getroffen wird.
-Tests: `tests/test_wl_name_typos.py`.
+Titel und Text nennen eine solche Straße wie das Stationsverzeichnis. Seit
+22.12.2026 ist das ein Fall der allgemeineren Regel für jeden
+Haltestellennamen mit einem Tippfehler (§21, `src/feed_build/wl_name_typos.py`).
 
 ## 18. Englisch: „Linie X benützen“ und „Züge der Linien X halten“ (seit 2026-12-03)
 
@@ -557,3 +552,58 @@ nach „Nußdorfzwischen …“ ab); „D: Demonstration“ (15.12., zwei Ständ
 Haltestellenbereich Thaliastraße, Koppstraße.“ statt „Thaliastraße >,
 Koppstraße.“. Tests: `tests/test_wl_html_breaks.py`,
 `tests/test_wl_arrow_before_mark.py`.
+
+## 21. Haltestellenname mit einem Tippfehler (seit 2026-12-22)
+
+WL tippt die Texte seiner Anzeigetafeln von Hand. Am 19.12.2026 las der Feed
+„63A: Schadhafter PKW“ mit „Betrieb ab Hans-Mandl-Berufschule.“, englisch
+„Service from Hans Mandl Vocational School.“ (KI-Wächter, Issue #2266). Die
+Haltestelle heißt Hans-Mandl-Berufsschule. Der Namensschutz vor der
+Übersetzung kennt die Namen des Verzeichnisses, nicht ihre Tippfehler: Das
+Modell übersetzte den Namen Wort für Wort, und der deutsche Feed zeigte den
+Fehler.
+
+**Die Regel** (`src/feed_build/wl_name_typos.py`, für Titel und Text in
+`_post_filter_wl`, vor allen anderen Schritten) nimmt die Schreibweise und
+die Linien jeder Haltestelle aus dem Stationsverzeichnis
+(`data/stations.json`). Es zählt jeder WL-Haltestellenname ab acht
+Buchstaben, mit und ohne S/U, und jedes Straßenwort darin („Enkplatz,
+Grillgasse“ gibt auch „Grillgasse“). Steht ein Wort des Namens mit genau
+einem Tippfehler im Text und jedes andere richtig, bekommt es die
+Schreibweise des Verzeichnisses:
+
+- **auf jeder Linie**, wenn von zwei gleichen Buchstaben einer fehlt
+  („Grillgase“), ein Buchstabe doppelt getippt ist („Scchwarzenbergplatz“)
+  oder der zweite Buchstabe noch groß ist („FIckeysstraße“);
+- **nur, wenn eine Linie der Meldung dort hält**, wenn ein anderer Buchstabe
+  fehlt („Julis-Raab-Platz“ beim 1er) oder zwei Nachbarn vertauscht sind
+  („Kalrsplatz“ beim 66A).
+
+Die Linie entscheidet im zweiten Fall, weil Wien Straßen hat, die genau so
+weit neben einer Haltestelle liegen: Schickgasse (92A) und Haltestelle
+Schlickgasse (D), Zeidlergasse und Haltestelle Ziedlergasse (58A), fünf
+weitere. Ein falscher und ein zusätzlicher Buchstabe bleiben, wie WL sie
+schreibt, denn „Dennweg“ ist nicht der Rennweg, die Lainzer nicht die Linzer
+Straße und „Station“ nicht „Stadion“. Unberührt bleiben auch jedes Wort, das
+selbst im Verzeichnis steht (Bischofgasse beim 17A, Bischoffgasse beim 63A),
+ein längerer Name („Innozenz-Lang-Gasse“ ist nicht die Lange Gasse), ein Wort
+mit zwei möglichen Namen („Stiegegasse“ beim 57A: Stiegengasse oder
+Stiegergasse), HTML-Tags und Webadressen.
+
+Gegenprobe an den 7043 Straßennamen des Straßengraphen der Stadt Wien
+(data.gv.at, Stand 22.12.2026): Ohne Linie ändert die Regel keinen, mit allen
+Linien zugleich nur die sieben genannten. Keine der sieben liegt näher als
+300 m an einer Haltestelle einer Linie, die beim Namensvetter hält.
+
+Nachgespielt: In 9310 verschiedenen WL-Meldungen seit 15.05.2026 (jeder Stand
+des WL-Caches) setzt die Regel 55 verschiedene verschriebene Wörter zurück,
+alle richtig; die Regel vom 03.12. (§17) fand neun davon. Durch die echte
+Kette (`build_feed.main()`) über 312 Feed-Stände (alle seit 19.12.2026, davor
+so viele, dass jeder geänderte Text vorkommt) ändern sich 35, immer nur am
+Namen. Einmal rücken dadurch zwei Meldungen zusammen: Am 06.06.2026 standen
+„1: Falschparker“ und „O: Falschparker“ (WL: „Hinttere Zollamtsstraße“)
+nebeneinander, jetzt steht „1/O: Falschparker“ mit „Betrieb ab Hintere
+Zollamtsstraße.“ Englisch mit dem echten Modell: „Service from
+Hans-Mandl-Berufsschule.“ Die Übersetzungs-Epoche bleibt, weil der berichtigte
+deutsche Text ohnehin neu übersetzt wird.
+Tests: `tests/test_wl_name_typos.py`.

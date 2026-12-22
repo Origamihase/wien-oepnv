@@ -148,11 +148,13 @@ def _post_filter_wl(items: list[Any]) -> list[Any]:
         title = item.get("title")
         if isinstance(title, str) and title:
             # WL's typing slips go first, in title and text: a stray accent
-            # ("ha´lten") and a street that lost a double letter ("Grillgase",
-            # ``wl_name_typos``); a directory
-            # station "Bahnhof X" reads as the timetable names it, "X"
-            # (``wl_station_names``, operator decision 2026-12-08).
-            cleaned = plain_station_names(repair_wl_typos(re.sub(r"\s+", " ", title).strip()))
+            # ("ha´lten") and a stop's name with one slip ("Grillgase",
+            # ``wl_name_typos``; some slips count only for a stop of the
+            # item's own lines); a directory station "Bahnhof X" reads as
+            # the timetable names it, "X" (``wl_station_names``, operator
+            # decision 2026-12-08).
+            cleaned = re.sub(r"\s+", " ", title).strip()
+            cleaned = plain_station_names(repair_wl_typos(cleaned, _extract_prefix_lines(cleaned)[1]))
             # Rebuild a stacked or non-canonical line prefix (e.g.
             # ``40: 40+41: Betrieb ab Gersthof`` →
             # ``40/41: Betrieb ab Gersthof``). Only touches items where
@@ -200,7 +202,9 @@ def _post_filter_wl(items: list[Any]) -> list[Any]:
             # since 23.11.2026): every step below expects "Linie 44: …".
             stripped = _tidy_wl_dangling_location(
                 _strip_wl_description_line_prefix(
-                    _collapse_repeated_wl_line_segments(repair_wl_spacing(plain_station_names(repair_wl_typos(desc))))
+                    _collapse_repeated_wl_line_segments(
+                        repair_wl_spacing(plain_station_names(repair_wl_typos(desc, prefix_lines)))
+                    )
                 )
             )
             # Störung descriptions repeat the line code without the colon
