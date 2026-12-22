@@ -64,6 +64,7 @@ Diagramm dieselbe Information zusätzlich als Fließtext darunter.
 - [18. Englisch: „Linie X benützen“ und „Züge der Linien X halten“ (seit 2026-12-03)](architecture-teil-16.md#18-englisch-linie-x-benützen-und-züge-der-linien-x-halten-seit-2026-12-03)
 - [19. Englisch: Kürzel ohne Punkt, Namen in anderer Schreibweise, Akzent im Wort (seit 2026-12-16)](architecture-teil-16.md#19-englisch-kürzel-ohne-punkt-namen-in-anderer-schreibweise-akzent-im-wort-seit-2026-12-16)
 - [20. WL-Zeilenumbruch als Wortgrenze, Tafel-Pfeil vor Klammer oder Satzzeichen (seit 2026-12-16)](architecture-teil-16.md#20-wl-zeilenumbruch-als-wortgrenze-tafel-pfeil-vor-klammer-oder-satzzeichen-seit-2026-12-16)
+- [21. Haltestellenname mit einem Tippfehler (seit 2026-12-22)](architecture-teil-16.md#21-haltestellenname-mit-einem-tippfehler-seit-2026-12-22)
 
 ---
 

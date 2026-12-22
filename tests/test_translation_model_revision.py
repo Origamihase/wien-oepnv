@@ -3,8 +3,9 @@
 ``transformers`` 4.49 to 5.8.1 wrote a repo's ``custom_generate/generate.py``
 into the cache on every ``from_pretrained``, before the ``trust_remote_code``
 check (CVE-2026-80047). The feed loads one model, ``Helsinki-NLP/opus-mt-de-en``,
-pinned to the commit the load logged on 2026-10-01, so a later push to the repo
-cannot reach the build. Since 2026-11-01 the model is called directly
+pinned to a commit, so a later push to the repo cannot reach the build: up to
+2026-12-22 the one the load logged on 2026-10-01, since then its child with the
+same weights as ``model.safetensors``. Since 2026-11-01 the model is called directly
 (``_MarianTranslator``): ``transformers`` 5 removed the ``translation_de_to_en``
 pipeline task (Dependabot #2114).
 
@@ -12,7 +13,8 @@ Mutations checked against this file (each one caught, by the test named):
 
 * the revision is not logged → ``test_the_load_logs_the_revision``.
 * a missing commit crashes the load → ``test_a_model_without_a_commit_logs_unknown``.
-* the revision is not passed to tokenizer or model → ``test_the_model_is_pinned_to_a_commit``.
+* the revision is not passed to tokenizer or model, or the model may load a
+  pickle again → ``test_the_model_is_pinned_to_a_commit``.
 * ``max_length`` is dropped or special tokens are kept → ``test_the_translator_keeps_the_pipeline_shape``.
 * a failed load is not remembered → ``test_a_failed_load_keeps_its_error``.
 * the snapshot commit is not used (transformers 5 has no ``_commit_hash`` on
@@ -127,10 +129,11 @@ def test_the_model_is_pinned_to_a_commit(monkeypatch: pytest.MonkeyPatch) -> Non
     model = _Model(COMMIT)
     _fake_transformers(monkeypatch, model, _Tokenizer(), seen)
     build_feed._get_translation_pipeline()
-    for key in ("tokenizer", "model"):
-        name, kwargs = seen[key]
-        assert name == "Helsinki-NLP/opus-mt-de-en"
-        assert kwargs == {"revision": build_feed._TRANSLATION_MODEL_REVISION}
+    revision = {"revision": build_feed._TRANSLATION_MODEL_REVISION}
+    assert seen["tokenizer"] == ("Helsinki-NLP/opus-mt-de-en", revision)
+    # The weights come from ``model.safetensors``: torch 2.16.0 (2026-12-17)
+    # no longer reads the ``pytorch_model.bin`` of the commit pinned before.
+    assert seen["model"] == ("Helsinki-NLP/opus-mt-de-en", {**revision, "use_safetensors": True})
     assert model.evaluated
     assert re.fullmatch(r"[0-9a-f]{40}", build_feed._TRANSLATION_MODEL_REVISION)
 

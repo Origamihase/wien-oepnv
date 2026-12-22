@@ -255,7 +255,11 @@ gilt für alle Linien des Titels. Aus den Probeläufen des Abends dazu: Titel
 und Text einer Quelle zählen beide (die Maßnahme eines WL-Tickers steht im
 Titel), ein Wort, das genauso in der Quelle steht, ist ein Tippfehler des
 Betreibers, und die Liste ist keine Vorschrift, deren Verletzung ein Fund
-wäre.
+wäre. Am 22.12.2026 kam die Ausnahme davon dazu, der Haltestellenname mit
+genau einem Tippfehler, den der Feed wie das Stationsverzeichnis schreibt
+(`docs/architecture-teil-16.md`, §21), und mit ihr vier Formen seit dem
+03.12., die noch fehlten: die erste Tafelzeile als Titel, der Folge-Satz
+zuerst, Stationen ohne „Bahnhof“, der weggelassene Tafel-Pfeil.
 
 **Die Regel.** Jede Entscheidung zu Feed-Texten, die in
 `changelog/<JJJJ-MM-TT>.md` steht (Wortwahl, Zeitzeile, Titel, Kürzung,

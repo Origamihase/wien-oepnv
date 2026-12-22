@@ -44,11 +44,16 @@ _TRANSLATION_MODEL_NAME = "Helsinki-NLP/opus-mt-de-en"
 # ``transformers`` 4.49 to 5.8.1 wrote a repo's ``custom_generate/generate.py``
 # into the cache on every load, before the ``trust_remote_code`` check; 5.22.1
 # (since 2026-11-01) is fixed. The pin stays: a later push to the repo cannot
-# reach the build, and the translations stay the same. This is the commit the
-# update cycle of 2026-10-01 17:01 logged (``_model_revision``), so the
-# translations do not change and the translation cache keeps its epoch. To
-# move to a newer revision, change it here and bump the epoch below.
-_TRANSLATION_MODEL_REVISION = "1a922f3b32a8e809e17a47d4b32142d8105924e5"
+# reach the build, and the translations stay the same. Until 2026-12-22 it was
+# the repo's main commit ``1a922f3b``, whose weights are a ``pytorch_model.bin``
+# of 2020; torch 2.16.0 (2026-12-17) no longer reads that format, and the
+# workflows install the newest torch. This is its child by Hugging Face's
+# conversion bot (pull request 6 of the model repo), with the same weights as
+# ``model.safetensors``: all 259 tensors are equal bit for bit, every other
+# file is the same blob. So the translations do not change and the translation
+# cache keeps its epoch. To move to other weights, change it here and bump the
+# epoch below.
+_TRANSLATION_MODEL_REVISION = "6f6b23ef5ef8a586414ad9d2b7dda64ca5352935"
 # Where each build that needed the model records whether it loaded
 # (:func:`_record_translation_status`, read by the Health check, point
 # "Übersetzung"). Rides the Update run's commit like ``feed_watch.json``.
@@ -271,14 +276,18 @@ class _MarianTranslator:
 
 
 def _load_translator() -> Any:
-    """Load tokenizer and model at the pinned revision (see ``_MarianTranslator``)."""
+    """Load tokenizer and model at the pinned revision (see ``_MarianTranslator``).
+
+    ``use_safetensors``: the weights come from ``model.safetensors``, never from
+    a pickle (see ``_TRANSLATION_MODEL_REVISION``).
+    """
     from transformers import AutoModelForSeq2SeqLM, AutoTokenizer
 
     tokenizer = AutoTokenizer.from_pretrained(  # nosec B615 - pinned revision
         _TRANSLATION_MODEL_NAME, revision=_TRANSLATION_MODEL_REVISION
     )
     model = AutoModelForSeq2SeqLM.from_pretrained(  # nosec B615 - pinned revision
-        _TRANSLATION_MODEL_NAME, revision=_TRANSLATION_MODEL_REVISION
+        _TRANSLATION_MODEL_NAME, revision=_TRANSLATION_MODEL_REVISION, use_safetensors=True
     )
     model.eval()
     return _MarianTranslator(tokenizer, model, _loaded_commit())
