@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261222-0014-F01, I20261222-0015, I20261222-0016-F01, I20261222-0018, I20261222-0019, I20261222-0020-F01, I20261222-0013-F01, I20261222-0017"
+    "trafficInfoNameList": "I20261222-0014-F01, I20261222-0015, I20261222-0016-F01, I20261222-0018, I20261222-0020-F01, I20261222-0022, I20261222-0023, I20261222-0019, I20261222-0021-F01, I20261222-0021"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R3886-480, R293-474, R1454-149, R1455-149, R1456-149, R1453-149, R1452-149, R1447-149, R1446-149, R1448-149, R1449-149, R1474-149, R1476-149, R1475-149, R1473-149, R1472-149, R1471-149, R1445-149, R1477-149, R211-137, R209-137, R210-137, R207-137, R208-137, R215-137, R216-137, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R3886-480, R293-474, R210-137, R211-137, R209-137, R207-137, R208-137, R215-137, R216-137, R2198-131, R2193-131, R2196-131, R2195-131, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -24,53 +24,6 @@
    }
   ],
   "trafficInfos": [
-   {
-    "alertCause": "accident",
-    "alertCauseId": 77,
-    "attributes": {
-     "relatedLineTypes": {
-      "52": "ptTram"
-     }
-    },
-    "description": "Linie 52: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 52: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 52: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 52: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "52: Fremder Verkehrsunfall"
-      }
-     }
-    ],
-    "location": "Linzer Straße 304",
-    "name": "I20261222-0013-F01",
-    "owner": "WL",
-    "parentName": "I20261222-0013",
-    "priority": "1",
-    "reasonId": 13,
-    "reasonName": "Fremder Verkehrsunfall",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "52"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 152,
-      "lineName": "52",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "status": "resolved",
-    "time": {
-     "created": "2026-12-22T13:08:00.000+0100",
-     "end": "2026-12-22T14:09:00.000+0100",
-     "lastUpdate": "2026-12-22T14:09:00.000+0100",
-     "resume": "2026-12-22T14:09:00.000+0100",
-     "start": "2026-12-22T12:46:00.000+0100"
-    },
-    "title": "52: Fremder Verkehrsunfall"
-   },
    {
     "alertCause": "emergency medical services",
     "alertCauseId": 14,
@@ -214,52 +167,6 @@
     "title": "49: Rettungseinsatz"
    },
    {
-    "alertCause": "defective vehicle",
-    "alertCauseId": 53,
-    "attributes": {
-     "relatedLineTypes": {
-      "42": "ptTram"
-     }
-    },
-    "description": "Linie 42: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
-    "descriptionHTML": "<p><strong>Linie 42:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Schadhaftes Fahrzeug.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p><strong>Linie 42:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Schadhaftes Fahrzeug.</p>",
-       "descriptionPlain": "Linie 42: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
-       "title": "42: Schadhaftes Fahrzeug"
-      }
-     }
-    ],
-    "name": "I20261222-0017",
-    "owner": "WL",
-    "parentName": "I20261222-0017",
-    "priority": "1",
-    "reasonId": 20,
-    "reasonName": "Schadhaftes Fahrzeug",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "42"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 142,
-      "lineName": "42",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "status": "resolved",
-    "time": {
-     "created": "2026-12-22T13:33:00.000+0100",
-     "end": "2026-12-22T14:10:00.000+0100",
-     "lastUpdate": "2026-12-22T14:10:00.000+0100",
-     "resume": "2026-12-22T13:32:00.000+0100",
-     "start": "2026-12-22T13:32:00.000+0100"
-    },
-    "title": "42: Schadhaftes Fahrzeug"
-   },
-   {
     "alertCause": "vehicle on the line",
     "alertCauseId": 71,
     "attributes": {
@@ -347,10 +254,11 @@
       "vehicleType": "ptBusCity"
      }
     ],
-    "status": "active",
+    "status": "resolved",
     "time": {
      "created": "2026-12-22T13:50:00.000+0100",
-     "lastUpdate": "2026-12-22T13:53:00.000+0100",
+     "end": "2026-12-22T14:27:00.000+0100",
+     "lastUpdate": "2026-12-22T14:27:00.000+0100",
      "resume": "2026-12-22T13:49:00.000+0100",
      "start": "2026-12-22T13:49:00.000+0100"
     },
@@ -403,395 +311,197 @@
     "title": "37: Falschparker"
    },
    {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Rettungseinsatz\nBetrieb ab Breitensee",
-    "name": "R1445-149",
+    "alertCause": "police activity",
+    "alertCauseId": 3,
+    "attributes": {
+     "relatedLineTypes": {
+      "31": "ptTram"
+     }
+    },
+    "description": "Linie 31: Umleitung in Richtung Schottenring U zwischen Jägerstraße U und Gaußplatz über Jägerstraße. Voraussichtliche Dauer: 14:45 Uhr. Grund: Polizeieinsatz im Haltestellenbereich Gaußplatz.",
+    "descriptionHTML": "<p>Linie 31:<br>Umleitung in Richtung Schottenring U<br>zwischen Jägerstraße U und Gaußplatz<br>über Jägerstraße.</p><p>Voraussichtliche Dauer: 14:45 Uhr.</p><p>Grund: Polizeieinsatz im Haltestellenbereich Gaußplatz.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 31:<br>Umleitung in Richtung Schottenring U<br>zwischen Jägerstraße U und Gaußplatz<br>über Jägerstraße.</p><p>Voraussichtliche Dauer: 14:45 Uhr.</p><p>Grund: Polizeieinsatz im Haltestellenbereich Gaußplatz.</p>",
+       "descriptionPlain": "Linie 31: Umleitung in Richtung Schottenring U zwischen Jägerstraße U und Gaußplatz über Jägerstraße. Voraussichtliche Dauer: 14:45 Uhr. Grund: Polizeieinsatz im Haltestellenbereich Gaußplatz.",
+       "title": "31: Polizeieinsatz"
+      }
+     }
+    ],
+    "name": "I20261222-0021",
     "owner": "WL",
-    "parentName": "R1445-149",
+    "parentName": "I20261222-0021",
     "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
+    "reasonId": 47,
+    "reasonName": "Polizeieinsatz",
+    "refTrafficInfoCategoryId": 2,
     "relatedLines": [
-     "49"
+     "31"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 131,
+      "lineName": "31",
+      "vehicleType": "ptTram"
+     }
     ],
     "relatedStops": [
-     1445
+     2163
     ],
+    "status": "resolved",
     "time": {
-     "end": "2026-12-22T14:25:00.000+0100",
-     "start": "2026-12-22T13:26:32.000+0100"
+     "created": "2026-12-22T14:13:00.000+0100",
+     "end": "2026-12-22T14:29:00.000+0100",
+     "lastUpdate": "2026-12-22T14:29:00.000+0100",
+     "resume": "2026-12-22T14:29:00.000+0100",
+     "start": "2026-12-22T14:12:00.000+0100"
     },
-    "title": "Rettungseinsatz\nBetrieb ab Breitensee"
+    "title": "31: Polizeieinsatz"
    },
    {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Rettungseinsatz\nBetrieb ab Breitensee",
-    "name": "R1446-149",
+    "alertCause": "police activity",
+    "alertCauseId": 3,
+    "attributes": {
+     "relatedLineTypes": {
+      "31": "ptTram"
+     }
+    },
+    "description": "Linie 31: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 31: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 31: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 31: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "31: Polizeieinsatz"
+      }
+     }
+    ],
+    "name": "I20261222-0021-F01",
     "owner": "WL",
-    "parentName": "R1446-149",
+    "parentName": "I20261222-0021",
     "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
+    "reasonId": 47,
+    "reasonName": "Polizeieinsatz",
+    "refTrafficInfoCategoryId": 2,
     "relatedLines": [
-     "49"
+     "31"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 131,
+      "lineName": "31",
+      "vehicleType": "ptTram"
+     }
     ],
     "relatedStops": [
-     1446
+     2163
     ],
+    "status": "active",
     "time": {
-     "end": "2026-12-22T14:24:00.000+0100",
-     "start": "2026-12-22T13:24:32.000+0100"
+     "created": "2026-12-22T14:29:00.000+0100",
+     "lastUpdate": "2026-12-22T14:29:00.000+0100",
+     "resume": "2026-12-22T14:29:00.000+0100",
+     "start": "2026-12-22T14:12:00.000+0100"
     },
-    "title": "Rettungseinsatz\nBetrieb ab Breitensee"
+    "title": "31: Polizeieinsatz"
    },
    {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Rettungseinsatz\nBetrieb ab Breitensee",
-    "name": "R1447-149",
+    "alertCause": "defective vehicle",
+    "alertCauseId": 53,
+    "attributes": {
+     "relatedLineTypes": {
+      "U4": "ptMetro"
+     }
+    },
+    "description": "Linie U4: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
+    "descriptionHTML": "<p><strong>Linie U4:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Schadhaftes Fahrzeug.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p><strong>Linie U4:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Schadhaftes Fahrzeug.</p>",
+       "descriptionPlain": "Linie U4: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
+       "title": "U4: Verspätungen"
+      }
+     }
+    ],
+    "name": "I20261222-0022",
     "owner": "WL",
-    "parentName": "R1447-149",
+    "parentName": "I20261222-0022",
     "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
+    "reasonId": 20,
+    "reasonName": "Schadhaftes Fahrzeug",
+    "refTrafficInfoCategoryId": 2,
     "relatedLines": [
-     "49"
+     "U4"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 304,
+      "lineName": "U4",
+      "vehicleType": "ptMetro"
+     }
     ],
     "relatedStops": [
-     1447
+     4417
     ],
+    "status": "active",
     "time": {
-     "end": "2026-12-22T14:24:00.000+0100",
-     "start": "2026-12-22T13:24:32.000+0100"
+     "created": "2026-12-22T14:21:00.000+0100",
+     "lastUpdate": "2026-12-22T14:21:00.000+0100",
+     "resume": "2026-12-22T14:21:00.000+0100",
+     "start": "2026-12-22T14:21:00.000+0100"
     },
-    "title": "Rettungseinsatz\nBetrieb ab Breitensee"
+    "title": "U4: Verspätungen"
    },
    {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Rettungseinsatz\nBetrieb ab Breitensee",
-    "name": "R1448-149",
+    "alertCause": "defective vehicle",
+    "alertCauseId": 53,
+    "attributes": {
+     "relatedLineTypes": {
+      "U3": "ptMetro"
+     }
+    },
+    "description": "Linie U3: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
+    "descriptionHTML": "<p><strong>Linie U3:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Schadhaftes Fahrzeug.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p><strong>Linie U3:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Schadhaftes Fahrzeug.</p>",
+       "descriptionPlain": "Linie U3: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
+       "title": "U3: Verspätungen"
+      }
+     }
+    ],
+    "name": "I20261222-0023",
     "owner": "WL",
-    "parentName": "R1448-149",
+    "parentName": "I20261222-0023",
     "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
+    "reasonId": 20,
+    "reasonName": "Schadhaftes Fahrzeug",
+    "refTrafficInfoCategoryId": 2,
     "relatedLines": [
-     "49"
+     "U3"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 303,
+      "lineName": "U3",
+      "vehicleType": "ptMetro"
+     }
     ],
     "relatedStops": [
-     1448
+     4913
     ],
+    "status": "active",
     "time": {
-     "end": "2026-12-22T14:24:00.000+0100",
-     "start": "2026-12-22T13:24:32.000+0100"
+     "created": "2026-12-22T14:22:00.000+0100",
+     "lastUpdate": "2026-12-22T14:22:00.000+0100",
+     "resume": "2026-12-22T14:22:00.000+0100",
+     "start": "2026-12-22T14:22:00.000+0100"
     },
-    "title": "Rettungseinsatz\nBetrieb ab Breitensee"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Rettungseinsatz\nBetrieb ab Breitensee",
-    "name": "R1449-149",
-    "owner": "WL",
-    "parentName": "R1449-149",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "49"
-    ],
-    "relatedStops": [
-     1449
-    ],
-    "time": {
-     "end": "2026-12-22T14:24:00.000+0100",
-     "start": "2026-12-22T13:24:32.000+0100"
-    },
-    "title": "Rettungseinsatz\nBetrieb ab Breitensee"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Rettungseinsatz\nEInstieg vor S-Bahn-Gebäude in der Schleife",
-    "name": "R1452-149",
-    "owner": "WL",
-    "parentName": "R1452-149",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "49"
-    ],
-    "relatedStops": [
-     1452
-    ],
-    "time": {
-     "end": "2026-12-22T14:24:00.000+0100",
-     "start": "2026-12-22T13:14:31.000+0100"
-    },
-    "title": "Rettungseinsatz\nEInstieg vor S-Bahn-Gebäude in der Schleife"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
-    "name": "R1453-149",
-    "owner": "WL",
-    "parentName": "R1453-149",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "49"
-    ],
-    "relatedStops": [
-     1453
-    ],
-    "time": {
-     "end": "2026-12-22T14:14:00.000+0100",
-     "start": "2026-12-22T13:14:31.000+0100"
-    },
-    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
-    "name": "R1454-149",
-    "owner": "WL",
-    "parentName": "R1454-149",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "49"
-    ],
-    "relatedStops": [
-     1454
-    ],
-    "time": {
-     "end": "2026-12-22T14:14:00.000+0100",
-     "start": "2026-12-22T13:14:31.000+0100"
-    },
-    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
-    "name": "R1455-149",
-    "owner": "WL",
-    "parentName": "R1455-149",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "49"
-    ],
-    "relatedStops": [
-     1455
-    ],
-    "time": {
-     "end": "2026-12-22T14:14:00.000+0100",
-     "start": "2026-12-22T13:14:31.000+0100"
-    },
-    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
-    "name": "R1456-149",
-    "owner": "WL",
-    "parentName": "R1456-149",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "49"
-    ],
-    "relatedStops": [
-     1456
-    ],
-    "time": {
-     "end": "2026-12-22T14:14:00.000+0100",
-     "start": "2026-12-22T13:14:31.000+0100"
-    },
-    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Rettungseinsatz\nBetrieb ab Urban-Loritz-Platz",
-    "name": "R1471-149",
-    "owner": "WL",
-    "parentName": "R1471-149",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "49"
-    ],
-    "relatedStops": [
-     1471
-    ],
-    "time": {
-     "end": "2026-12-22T14:25:00.000+0100",
-     "start": "2026-12-22T13:26:02.000+0100"
-    },
-    "title": "Rettungseinsatz\nBetrieb ab Urban-Loritz-Platz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Rettungseinsatz\nBetrieb ab Urban-Loritz-Platz",
-    "name": "R1472-149",
-    "owner": "WL",
-    "parentName": "R1472-149",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "49"
-    ],
-    "relatedStops": [
-     1472
-    ],
-    "time": {
-     "end": "2026-12-22T14:25:00.000+0100",
-     "start": "2026-12-22T13:26:02.000+0100"
-    },
-    "title": "Rettungseinsatz\nBetrieb ab Urban-Loritz-Platz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Rettungseinsatz\nBetrieb ab Urban-Loritz-Platz",
-    "name": "R1473-149",
-    "owner": "WL",
-    "parentName": "R1473-149",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "49"
-    ],
-    "relatedStops": [
-     1473
-    ],
-    "time": {
-     "end": "2026-12-22T14:25:00.000+0100",
-     "start": "2026-12-22T13:26:02.000+0100"
-    },
-    "title": "Rettungseinsatz\nBetrieb ab Urban-Loritz-Platz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Rettungseinsatz\nBetrieb ab Urban-Loritz-Platz",
-    "name": "R1474-149",
-    "owner": "WL",
-    "parentName": "R1474-149",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "49"
-    ],
-    "relatedStops": [
-     1474
-    ],
-    "time": {
-     "end": "2026-12-22T14:25:00.000+0100",
-     "start": "2026-12-22T13:26:02.000+0100"
-    },
-    "title": "Rettungseinsatz\nBetrieb ab Urban-Loritz-Platz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Rettungseinsatz\nBetrieb ab Urban-Loritz-Platz",
-    "name": "R1475-149",
-    "owner": "WL",
-    "parentName": "R1475-149",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "49"
-    ],
-    "relatedStops": [
-     1475
-    ],
-    "time": {
-     "end": "2026-12-22T14:25:00.000+0100",
-     "start": "2026-12-22T13:26:02.000+0100"
-    },
-    "title": "Rettungseinsatz\nBetrieb ab Urban-Loritz-Platz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Rettungseinsatz\nBetrieb ab Urban-Loritz-Platz",
-    "name": "R1476-149",
-    "owner": "WL",
-    "parentName": "R1476-149",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "49"
-    ],
-    "relatedStops": [
-     1476
-    ],
-    "time": {
-     "end": "2026-12-22T14:25:00.000+0100",
-     "start": "2026-12-22T13:26:02.000+0100"
-    },
-    "title": "Rettungseinsatz\nBetrieb ab Urban-Loritz-Platz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Rettungseinsatz\nEinstieg bei der Parkanlage (Urban-Loritz-Platz)",
-    "name": "R1477-149",
-    "owner": "WL",
-    "parentName": "R1477-149",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "49"
-    ],
-    "relatedStops": [
-     1477
-    ],
-    "time": {
-     "end": "2026-12-22T14:26:00.000+0100",
-     "start": "2026-12-22T13:27:02.000+0100"
-    },
-    "title": "Rettungseinsatz\nEinstieg bei der Parkanlage (Urban-Loritz-Platz)"
+    "title": "U3: Verspätungen"
    },
    {
     "alertCause": "undefined alert cause",
@@ -953,6 +663,98 @@
      "start": "2026-12-22T13:57:05.000+0100"
     },
     "title": "Fahrtbehinderung\nFalschparker"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Polizeieinsatz\nEinsiteg bei Linie 12",
+    "name": "R2193-131",
+    "owner": "WL",
+    "parentName": "R2193-131",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "31"
+    ],
+    "relatedStops": [
+     2193
+    ],
+    "time": {
+     "end": "2026-12-22T15:14:00.000+0100",
+     "start": "2026-12-22T14:14:37.000+0100"
+    },
+    "title": "Polizeieinsatz\nEinsiteg bei Linie 12"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Polizeieinsatz\nBetrieb ab Gaußplatz",
+    "name": "R2195-131",
+    "owner": "WL",
+    "parentName": "R2195-131",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "31"
+    ],
+    "relatedStops": [
+     2195
+    ],
+    "time": {
+     "end": "2026-12-22T15:14:00.000+0100",
+     "start": "2026-12-22T14:15:07.000+0100"
+    },
+    "title": "Polizeieinsatz\nBetrieb ab Gaußplatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Polizeieinsatz\nBetrieb ab Gaußplatz",
+    "name": "R2196-131",
+    "owner": "WL",
+    "parentName": "R2196-131",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "31"
+    ],
+    "relatedStops": [
+     2196
+    ],
+    "time": {
+     "end": "2026-12-22T15:14:00.000+0100",
+     "start": "2026-12-22T14:15:07.000+0100"
+    },
+    "title": "Polizeieinsatz\nBetrieb ab Gaußplatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Polizeieinsatz",
+    "name": "R2198-131",
+    "owner": "WL",
+    "parentName": "R2198-131",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "31"
+    ],
+    "relatedStops": [
+     2198
+    ],
+    "time": {
+     "end": "2026-12-22T15:11:00.000+0100",
+     "start": "2026-12-22T14:12:37.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
    },
    {
     "alertCause": "undefined alert cause",
