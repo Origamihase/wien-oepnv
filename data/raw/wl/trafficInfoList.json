@@ -6,7 +6,7 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261222-0003-F01, I20261222-0004"
+    "trafficInfoNameList": "I20261222-0003-F01, I20261222-0005"
    },
    {
     "id": 3,
@@ -71,49 +71,49 @@
     "title": "U6: Schadhaftes Fahrzeug"
    },
    {
-    "alertCause": "miscellaneous",
-    "alertCauseId": 137,
+    "alertCause": "defective vehicle",
+    "alertCauseId": 53,
     "attributes": {
      "relatedLineTypes": {
-      "U2": "ptMetro"
+      "U4": "ptMetro"
      }
     },
-    "description": "Linie U2: Unregelmäßige Intervalle in beiden Richtungen. Grund: Betriebsstörung.",
-    "descriptionHTML": "<p><strong>Linie U2:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Betriebsstörung.</p>",
+    "description": "Linie U4: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
+    "descriptionHTML": "<p><strong>Linie U4:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Schadhaftes Fahrzeug.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p><strong>Linie U2:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Betriebsstörung.</p>",
-       "descriptionPlain": "Linie U2: Unregelmäßige Intervalle in beiden Richtungen. Grund: Betriebsstörung.",
-       "title": "U2: Betriebsstörung"
+       "descriptionHtml": "<p><strong>Linie U4:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Schadhaftes Fahrzeug.</p>",
+       "descriptionPlain": "Linie U4: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
+       "title": "U4: Schadhaftes Fahrzeug"
       }
      }
     ],
-    "name": "I20261222-0004",
+    "name": "I20261222-0005",
     "owner": "WL",
-    "parentName": "I20261222-0004",
+    "parentName": "I20261222-0005",
     "priority": "1",
-    "reasonId": 14,
-    "reasonName": "Betriebsstörung",
+    "reasonId": 20,
+    "reasonName": "Schadhaftes Fahrzeug",
     "refTrafficInfoCategoryId": 2,
     "relatedLines": [
-     "U2"
+     "U4"
     ],
     "relatedLinesDetails": [
      {
-      "lineId": 302,
-      "lineName": "U2",
+      "lineId": 304,
+      "lineName": "U4",
       "vehicleType": "ptMetro"
      }
     ],
     "status": "active",
     "time": {
-     "created": "2026-12-22T06:17:00.000+0100",
-     "lastUpdate": "2026-12-22T06:17:00.000+0100",
-     "resume": "2026-12-22T06:16:00.000+0100",
-     "start": "2026-12-22T06:16:00.000+0100"
+     "created": "2026-12-22T06:59:00.000+0100",
+     "lastUpdate": "2026-12-22T06:59:00.000+0100",
+     "resume": "2026-12-22T06:59:00.000+0100",
+     "start": "2026-12-22T06:59:00.000+0100"
     },
-    "title": "U2: Betriebsstörung"
+    "title": "U4: Schadhaftes Fahrzeug"
    },
    {
     "alertCause": "undefined alert cause",
