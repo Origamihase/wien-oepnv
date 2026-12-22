@@ -6,7 +6,7 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261222-0016-F01, I20261222-0022, I20261222-0023, I20261222-0024-F01, I20261222-0025, I20261222-0026"
+    "trafficInfoNameList": "I20261222-0022, I20261222-0023, I20261222-0024-F01, I20261222-0025, I20261222-0026-F01"
    },
    {
     "id": 3,
@@ -24,54 +24,6 @@
    }
   ],
   "trafficInfos": [
-   {
-    "alertCause": "emergency medical services",
-    "alertCauseId": 14,
-    "attributes": {
-     "relatedLineTypes": {
-      "49": "ptTram"
-     }
-    },
-    "description": "Linie 49: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 49: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 49: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 49: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "49: Rettungseinsatz"
-      }
-     }
-    ],
-    "name": "I20261222-0016-F01",
-    "owner": "WL",
-    "parentName": "I20261222-0016",
-    "priority": "1",
-    "reasonId": 9,
-    "reasonName": "Rettungseinsatz",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "49"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 149,
-      "lineName": "49",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "relatedStops": [
-     1452
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-22T13:30:00.000+0100",
-     "lastUpdate": "2026-12-22T13:30:00.000+0100",
-     "resume": "2026-12-22T13:30:00.000+0100",
-     "start": "2026-12-22T13:12:00.000+0100"
-    },
-    "title": "49: Rettungseinsatz"
-   },
    {
     "alertCause": "defective vehicle",
     "alertCauseId": 53,
@@ -267,19 +219,19 @@
       "U6": "ptMetro"
      }
     },
-    "description": "Die Linie U6 fährt derzeit zwischen den Stationen Alser Straße und Josefstädter Straße in beiden Richtungen über Gleis 1 und fährt daher unregelmäßig. Voraussichtliche Dauer: 16:00 Uhr. Grund: Rettungseinsatz im Bereich Alser Straße.",
-    "descriptionHTML": "<p>Die Linie U6 fährt derzeit zwischen den Stationen Alser Straße und Josefstädter Straße in beiden Richtungen über Gleis 1 und fährt daher unregelmäßig.</p><p>Voraussichtliche Dauer: 16:00 Uhr.</p><p>Grund: Rettungseinsatz im Bereich Alser Straße.</p>",
+    "description": "Linie U6: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie U6: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p>Die Linie U6 fährt derzeit zwischen den Stationen Alser Straße und Josefstädter Straße in beiden Richtungen über Gleis 1 und fährt daher unregelmäßig.</p><p>Voraussichtliche Dauer: 16:00 Uhr.</p><p>Grund: Rettungseinsatz im Bereich Alser Straße.</p>",
-       "descriptionPlain": "Die Linie U6 fährt derzeit zwischen den Stationen Alser Straße und Josefstädter Straße in beiden Richtungen über Gleis 1 und fährt daher unregelmäßig. Voraussichtliche Dauer: 16:00 Uhr. Grund: Rettungseinsatz im Bereich Alser Straße.",
+       "descriptionHtml": "<p>Linie U6: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie U6: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
        "title": "U6: Rettungseinsatz"
       }
      }
     ],
     "location": "Alser Straße",
-    "name": "I20261222-0026",
+    "name": "I20261222-0026-F01",
     "owner": "WL",
     "parentName": "I20261222-0026",
     "priority": "1",
@@ -298,8 +250,9 @@
     ],
     "status": "active",
     "time": {
-     "created": "2026-12-22T15:26:00.000+0100",
-     "lastUpdate": "2026-12-22T15:29:00.000+0100",
+     "created": "2026-12-22T15:48:00.000+0100",
+     "lastUpdate": "2026-12-22T15:48:00.000+0100",
+     "resume": "2026-12-22T15:48:00.000+0100",
      "start": "2026-12-22T15:25:00.000+0100"
     },
     "title": "U6: Rettungseinsatz"
