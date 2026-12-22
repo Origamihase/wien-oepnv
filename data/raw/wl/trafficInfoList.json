@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261222-0046"
+    "trafficInfoNameList": "I20261222-0047, I20261222-0046"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R3886-480, R293-474, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R1401-448, R1402-448, R1403-448, R1431-448, R1432-448, R1375-448, R3886-480, R293-474, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -60,13 +60,198 @@
       "vehicleType": "ptTram"
      }
     ],
-    "status": "active",
+    "status": "resolved",
     "time": {
      "created": "2026-12-22T23:26:00.000+0100",
-     "lastUpdate": "2026-12-22T23:26:00.000+0100",
+     "end": "2026-12-23T00:00:00.000+0100",
+     "lastUpdate": "2026-12-23T00:00:00.000+0100",
+     "resume": "2026-12-23T00:00:00.000+0100",
      "start": "2026-12-22T23:25:00.000+0100"
     },
     "title": "18: Betriebsstörung"
+   },
+   {
+    "alertCause": "accident",
+    "alertCauseId": 77,
+    "attributes": {
+     "relatedLineTypes": {
+      "48A": "ptBusCity"
+     }
+    },
+    "description": "Linie 48A: Betrieb nur zwischen Klinik Penzing und Burggasse, Stadthalle U. Voraussichtliche Dauer: 00:00 Uhr. Grund: Fremder Verkehrsunfall im Bereich Neustiftgasse # Kaiserstraße.",
+    "descriptionHTML": "<p>Linie 48A:<br>Betrieb nur zwischen Klinik Penzing und Burggasse, Stadthalle U.</p><p>Voraussichtliche Dauer: 00:00 Uhr.</p><p>Grund: Fremder Verkehrsunfall im Bereich Neustiftgasse # Kaiserstraße.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 48A:<br>Betrieb nur zwischen Klinik Penzing und Burggasse, Stadthalle U.</p><p>Voraussichtliche Dauer: 00:00 Uhr.</p><p>Grund: Fremder Verkehrsunfall im Bereich Neustiftgasse # Kaiserstraße.</p>",
+       "descriptionPlain": "Linie 48A: Betrieb nur zwischen Klinik Penzing und Burggasse, Stadthalle U. Voraussichtliche Dauer: 00:00 Uhr. Grund: Fremder Verkehrsunfall im Bereich Neustiftgasse # Kaiserstraße.",
+       "title": "48A: Fremder Verkehrsunfall"
+      }
+     }
+    ],
+    "location": "Neustiftgasse / Kaiserstraße",
+    "name": "I20261222-0047",
+    "owner": "WL",
+    "parentName": "I20261222-0047",
+    "priority": "1",
+    "reasonId": 13,
+    "reasonName": "Fremder Verkehrsunfall",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "48A"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 448,
+      "lineName": "48A",
+      "vehicleType": "ptBusCity"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-22T23:42:00.000+0100",
+     "lastUpdate": "2026-12-22T23:44:00.000+0100",
+     "start": "2026-12-22T23:41:00.000+0100"
+    },
+    "title": "48A: Fremder Verkehrsunfall"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fremdunfall\nBetrieb ab Thaliastraße U, Koppstraße",
+    "name": "R1375-448",
+    "owner": "WL",
+    "parentName": "R1375-448",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "48A"
+    ],
+    "relatedStops": [
+     1375
+    ],
+    "time": {
+     "end": "2026-12-23T00:43:00.000+0100",
+     "start": "2026-12-23T00:00:04.000+0100"
+    },
+    "title": "Fremdunfall\nBetrieb ab Thaliastraße U, Koppstraße"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fremdunfall\nBetrieb ab Thaliastraße U, Koppstraße",
+    "name": "R1401-448",
+    "owner": "WL",
+    "parentName": "R1401-448",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "48A"
+    ],
+    "relatedStops": [
+     1401
+    ],
+    "time": {
+     "end": "2026-12-23T00:43:00.000+0100",
+     "start": "2026-12-23T00:00:04.000+0100"
+    },
+    "title": "Fremdunfall\nBetrieb ab Thaliastraße U, Koppstraße"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fremdunfall\nBetrieb ab Thaliastraße U, Koppstraße",
+    "name": "R1402-448",
+    "owner": "WL",
+    "parentName": "R1402-448",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "48A"
+    ],
+    "relatedStops": [
+     1402
+    ],
+    "time": {
+     "end": "2026-12-23T00:43:00.000+0100",
+     "start": "2026-12-23T00:00:04.000+0100"
+    },
+    "title": "Fremdunfall\nBetrieb ab Thaliastraße U, Koppstraße"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fremdunfall\nBetrieb ab Thaliastraße U, Koppstraße",
+    "name": "R1403-448",
+    "owner": "WL",
+    "parentName": "R1403-448",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "48A"
+    ],
+    "relatedStops": [
+     1403
+    ],
+    "time": {
+     "end": "2026-12-23T00:43:00.000+0100",
+     "start": "2026-12-23T00:00:04.000+0100"
+    },
+    "title": "Fremdunfall\nBetrieb ab Thaliastraße U, Koppstraße"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nFremder Verkehrsunfall",
+    "name": "R1431-448",
+    "owner": "WL",
+    "parentName": "R1431-448",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "48A"
+    ],
+    "relatedStops": [
+     1431
+    ],
+    "time": {
+     "end": "2026-12-23T00:43:00.000+0100",
+     "start": "2026-12-23T00:00:04.000+0100"
+    },
+    "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nFremder Verkehrsunfall",
+    "name": "R1432-448",
+    "owner": "WL",
+    "parentName": "R1432-448",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "48A"
+    ],
+    "relatedStops": [
+     1432
+    ],
+    "time": {
+     "end": "2026-12-23T00:43:00.000+0100",
+     "start": "2026-12-23T00:00:04.000+0100"
+    },
+    "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
    },
    {
     "alertCause": "undefined alert cause",
@@ -86,8 +271,8 @@
      293
     ],
     "time": {
-     "end": "2026-12-22T23:59:59.000+0100",
-     "start": "2026-12-19T00:00:28.000+0100"
+     "end": "2026-12-23T23:59:59.000+0100",
+     "start": "2026-12-23T00:00:09.000+0100"
     },
     "title": "Bauarbeiten\nEinstieg Leberstraße vor S-Bahn-Gebäude"
    },
@@ -109,8 +294,8 @@
      3886
     ],
     "time": {
-     "end": "2026-12-22T23:59:59.000+0100",
-     "start": "2026-12-18T00:00:20.000+0100"
+     "end": "2026-12-23T23:59:59.000+0100",
+     "start": "2026-12-23T00:00:06.000+0100"
     },
     "title": "Bauarbeiten\nBetrieb ab Vivariumstraße 2"
    },
