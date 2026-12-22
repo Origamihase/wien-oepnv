@@ -170,7 +170,7 @@ Nennt eine Meldung gar keinen Tag (eine ungeplante Störung „derzeit“ oder
 „bis voraussichtlich 09:00 Uhr“), zählt jeder Tag zwischen Beginn und Ende
 der Meldung. Nennt sie Tage in einer Form, die das Lesen nicht kennt („in der
 Nacht von 14.02. auf 15.02.2026“), ist sie geplant und zählt nur, wenn sie
-sperrt (`_names_measure_day`). Die
+sperrt (`_measure_days_named`). Die
 Kategorie allein trägt das nicht: WL schickt geplante Tafel-Meldungen
 („26E: Gleisbauarbeiten“, „S80: ÖBB-Ersatzbus“) als „Störung“, und im Nachbau
 von 312 Feed-Ständen seit 15.10. wären sie in 308 nach vorn gerückt. Anlass:

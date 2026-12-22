@@ -68,7 +68,7 @@ period: an unplanned disruption ("derzeit", "bis voraussichtlich 09:00
 Uhr"). A text that names days in a form the reader does not take ("in der
 Nacht von 14.02. auf 15.02.2026", "von 20.10.2026 auf 21.10.2026") is a
 planned measure and counts on every day only when it closes the line
-(:func:`_names_measure_day`, independent check 2026-11-11).
+(:func:`_measure_days_named`, independent check 2026-11-11).
 
 A closure that runs day after day for more than four weeks leads the
 notices only in its first week (operator decision 2026-11-12, card "Soll die
@@ -340,11 +340,6 @@ def _measure_days_named(sentence: str) -> set[str]:
     return {match.group(0) for match in _SHORT_DATE_RE.finditer(text) if not _UNTIL_BEFORE_RE.search(text[:match.start()])}
 
 
-def _names_measure_day(sentence: str) -> bool:
-    """Whether an ÖBB sentence names a day of its measure (:func:`_measure_days_named`)."""
-    return bool(_measure_days_named(sentence))
-
-
 def _closure_run(days: dict[date, time | None], today: date) -> tuple[date, date]:
     """First and last day of the unbroken run of closure days around *today*."""
     first = last = today
@@ -416,7 +411,7 @@ def _oebb_closure_frame(
     14.02. auf 15.02.2026", "von 20.10.2026 auf 21.10.2026") is planned: it
     counts on every day only when it closes the line, and a diversion or
     changed times without a readable day rank like the other notices
-    (:func:`_names_measure_day`, independent check 2026-11-11).
+    (:func:`_measure_days_named`, independent check 2026-11-11).
 
     Such a text gives the item's own period, first and last Vienna day,
     as one run of closure days: "von 07.09.2026 bis Ende Oktober 2027 keine
