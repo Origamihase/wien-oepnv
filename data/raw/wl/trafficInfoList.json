@@ -6,7 +6,7 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261222-0003"
+    "trafficInfoNameList": "I20261222-0003-F01, I20261222-0004"
    },
    {
     "id": 3,
@@ -32,19 +32,19 @@
       "U6": "ptMetro"
      }
     },
-    "description": "Die Linie U6 fährt derzeit zwischen den Stationen Dresdner Straße und Handelskai in beiden Richtungen über Gleis 1 und fährt daher unregelmäßig. Voraussichtliche Dauer: 06:30 Uhr. Grund: Schadhaftes Fahrzeug im Bereich Dresdner Straße.",
-    "descriptionHTML": "<p>Die Linie U6 fährt derzeit zwischen den Stationen Dresdner Straße und Handelskai in beiden Richtungen über Gleis 1 und fährt daher unregelmäßig.</p><p>Voraussichtliche Dauer: 06:30 Uhr.</p><p>Grund: Schadhaftes Fahrzeug im Bereich Dresdner Straße.</p>",
+    "description": "Linie U6: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie U6: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p>Die Linie U6 fährt derzeit zwischen den Stationen Dresdner Straße und Handelskai in beiden Richtungen über Gleis 1 und fährt daher unregelmäßig.</p><p>Voraussichtliche Dauer: 06:30 Uhr.</p><p>Grund: Schadhaftes Fahrzeug im Bereich Dresdner Straße.</p>",
-       "descriptionPlain": "Die Linie U6 fährt derzeit zwischen den Stationen Dresdner Straße und Handelskai in beiden Richtungen über Gleis 1 und fährt daher unregelmäßig. Voraussichtliche Dauer: 06:30 Uhr. Grund: Schadhaftes Fahrzeug im Bereich Dresdner Straße.",
+       "descriptionHtml": "<p>Linie U6: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie U6: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
        "title": "U6: Schadhaftes Fahrzeug"
       }
      }
     ],
     "location": "Dresdner Straße",
-    "name": "I20261222-0003",
+    "name": "I20261222-0003-F01",
     "owner": "WL",
     "parentName": "I20261222-0003",
     "priority": "1",
@@ -63,11 +63,57 @@
     ],
     "status": "active",
     "time": {
-     "created": "2026-12-22T05:46:00.000+0100",
-     "lastUpdate": "2026-12-22T05:50:00.000+0100",
+     "created": "2026-12-22T06:10:00.000+0100",
+     "lastUpdate": "2026-12-22T06:10:00.000+0100",
+     "resume": "2026-12-22T06:10:00.000+0100",
      "start": "2026-12-22T05:45:00.000+0100"
     },
     "title": "U6: Schadhaftes Fahrzeug"
+   },
+   {
+    "alertCause": "miscellaneous",
+    "alertCauseId": 137,
+    "attributes": {
+     "relatedLineTypes": {
+      "U2": "ptMetro"
+     }
+    },
+    "description": "Linie U2: Unregelmäßige Intervalle in beiden Richtungen. Grund: Betriebsstörung.",
+    "descriptionHTML": "<p><strong>Linie U2:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Betriebsstörung.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p><strong>Linie U2:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Betriebsstörung.</p>",
+       "descriptionPlain": "Linie U2: Unregelmäßige Intervalle in beiden Richtungen. Grund: Betriebsstörung.",
+       "title": "U2: Betriebsstörung"
+      }
+     }
+    ],
+    "name": "I20261222-0004",
+    "owner": "WL",
+    "parentName": "I20261222-0004",
+    "priority": "1",
+    "reasonId": 14,
+    "reasonName": "Betriebsstörung",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "U2"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 302,
+      "lineName": "U2",
+      "vehicleType": "ptMetro"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-22T06:17:00.000+0100",
+     "lastUpdate": "2026-12-22T06:17:00.000+0100",
+     "resume": "2026-12-22T06:16:00.000+0100",
+     "start": "2026-12-22T06:16:00.000+0100"
+    },
+    "title": "U2: Betriebsstörung"
    },
    {
     "alertCause": "undefined alert cause",
