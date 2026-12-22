@@ -320,12 +320,25 @@ Modell-Revision (`_model_revision`). Anlass war CVE-2026-80047:
 `transformers` 4.49 bis 5.8.1 schreibt bei jedem `from_pretrained` eine
 `custom_generate/generate.py` aus dem Modell-Repository in den Cache, bevor
 `trust_remote_code` geprüft wird. Mit `transformers` 5.22.1 ist das behoben;
-`pip-audit` läuft seit 2026-11-01 ohne Ausnahmeliste. Der Feed lädt das
-Modell weiter fest in der Revision, die der Update-Zyklus am 2026-10-01 um
-17:01 geloggt hat (`_TRANSLATION_MODEL_REVISION`). Ein späterer Push in das
-Repository erreicht den Build nicht, die Übersetzungen bleiben gleich. Wer
-auf eine neuere Revision wechselt, ändert die Konstante und erhöht die
-Epoche.
+`pip-audit` läuft seit 2026-11-01 ohne Ausnahmeliste. Der Feed
+lädt das Modell weiter in einer festen Revision
+(`_TRANSLATION_MODEL_REVISION`). Ein späterer Push in das Repository erreicht
+den Build nicht, die Übersetzungen bleiben gleich. Wer auf andere Gewichte
+wechselt, ändert die Konstante und erhöht die Epoche.
+
+Seit 2026-12-22 ist das der Commit `6f6b23ef` statt `1a922f3b`, der Revision,
+die der Update-Zyklus am 2026-10-01 um 17:01 geloggt hatte. Deren Gewichte
+liegen für PyTorch nur in einer `pytorch_model.bin` von 2020. Das liest torch
+seit 2.16.0 (17.12.2026) nicht mehr, und die Workflows installieren immer das
+neueste torch: `build-feed.yml` bei jedem Lauf, `update-cycle.yml` beim
+nächsten Neuaufbau seines venv. Der EN-Feed wäre dann auf Deutsch
+zurückgefallen. `6f6b23ef` ist der direkte Nachfolger von Hugging Faces
+Konvertierungsbot (Pull Request 6 des Modell-Repositorys) und enthält
+dieselben Gewichte als `model.safetensors`; `use_safetensors=True` lässt kein
+anderes Format mehr zu. Alle 259 Tensoren sind bitgleich, jede andere Datei
+ist dieselbe, und 700 Feed-Texte seit 20.11. lauten mit torch 2.15.0 und
+`1a922f3b` Zeichen für Zeichen wie mit torch 2.16.0 und `6f6b23ef`. Deshalb
+bleibt die Epoche.
 
 `torch` steht **absichtlich nicht** in `requirements.txt` — es ist ein
 mehrere hundert MB schweres Backend, das nur der EN-Pfad braucht. Alle
