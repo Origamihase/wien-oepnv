@@ -257,7 +257,11 @@ __all__ = [
 #       ``station_name_pattern``). Cached under 36: "between the stations
 #       Kaisermühle V.I.C.", "service from Franz Josefs station"; the source
 #       digests are unchanged, so only a bump evicts them.
-_TRANSLATION_CACHE_EPOCH = 37
+#  38 — a compound whose second half is a glossary term is two words in
+#       English ("ÖBB-Bauarbeiten" → "ÖBB construction works",
+#       ``_COMPOUND_HYPHEN_RE``). Cached under 37: "80A: ÖBB-construction
+#       works"; the source digest is unchanged, so only a bump evicts it.
+_TRANSLATION_CACHE_EPOCH = 38
 
 
 # Fields whose correct English translation IS the German source, verified by

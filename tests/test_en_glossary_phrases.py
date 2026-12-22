@@ -14,7 +14,9 @@ Mutations checked against this file (each one caught, by the test named):
 
 * the "bis voraussichtlich" entry is removed → ``test_bis_voraussichtlich_is_one_phrase``.
 * the record normalisation is removed → ``test_the_record_says_until_approx``.
-* the "ÖBB-Ersatzbus" entries are removed → ``test_the_obb_replacement_bus_has_no_hyphen``.
+* the "ÖBB-Ersatzbus" entries are removed → ``test_the_obb_replacement_bus_has_no_hyphen``
+  (until 2026-12-22: every glossary term behind a hyphen is a word of its own now,
+  ``tests/test_en_compound_hyphen_2026_12.py``).
 * the all-clear phrases move to the base glossary → ``test_the_all_clear_phrases_are_obb_only``.
 * the capitaliser is not applied when rendering →
   ``test_a_cached_value_ships_with_the_capital``.
