@@ -3,20 +3,6 @@
  "description": "Display-board tickers (stoerungkurz) of Wiener-Linien incidents WL marked resolved. src/providers/wl_resolved.py drops them while WL still sends them; key = name|start|title. owners: name|start of each ticker -> the incident its start dates, the ticker's title then and, for a ticker rewritten for a newer incident, that incident's begin (rewritten_starts).",
  "tickers": [
   {
-   "key": "R1375-146|2026-12-22T21:12:18.000+0100|Fahrtbehinderung\nwegen Polizeieinsatz",
-   "name": "R1375-146",
-   "title": "Fahrtbehinderung\nwegen Polizeieinsatz",
-   "end": "2026-12-22T22:11:00.000+0100",
-   "incident": "I20261222-0045"
-  },
-  {
-   "key": "R1376-146|2026-12-22T21:12:18.000+0100|Fahrtbehinderung\nwegen Polizeieinsatz",
-   "name": "R1376-146",
-   "title": "Fahrtbehinderung\nwegen Polizeieinsatz",
-   "end": "2026-12-22T22:11:00.000+0100",
-   "incident": "I20261222-0045"
-  },
-  {
    "key": "R1377-146|2026-12-22T21:17:18.000+0100|Fahrtbehinderung\nwegen Polizeieinsatz",
    "name": "R1377-146",
    "title": "Fahrtbehinderung\nwegen Polizeieinsatz",
@@ -80,108 +66,10 @@
    "incident": "I20261222-0045"
   },
   {
-   "key": "R1387-146|2026-12-22T21:00:47.000+0100|Fahrtbehinderung\nwegen Polizeieinsatz",
-   "name": "R1387-146",
-   "title": "Fahrtbehinderung\nwegen Polizeieinsatz",
-   "end": "2026-12-22T22:00:00.000+0100",
-   "incident": "I20261222-0045"
-  },
-  {
-   "key": "R1388-146|2026-12-22T21:00:47.000+0100|Fahrtbehinderung\nwegen Polizeieinsatz",
-   "name": "R1388-146",
-   "title": "Fahrtbehinderung\nwegen Polizeieinsatz",
-   "end": "2026-12-22T22:00:00.000+0100",
-   "incident": "I20261222-0045"
-  },
-  {
-   "key": "R1389-146|2026-12-22T21:00:47.000+0100|Fahrtbehinderung\nwegen Polizeieinsatz",
-   "name": "R1389-146",
-   "title": "Fahrtbehinderung\nwegen Polizeieinsatz",
-   "end": "2026-12-22T22:00:00.000+0100",
-   "incident": "I20261222-0045"
-  },
-  {
-   "key": "R1390-146|2026-12-22T21:00:47.000+0100|Fahrtbehinderung\nwegen Polizeieinsatz",
-   "name": "R1390-146",
-   "title": "Fahrtbehinderung\nwegen Polizeieinsatz",
-   "end": "2026-12-22T22:00:00.000+0100",
-   "incident": "I20261222-0045"
-  },
-  {
-   "key": "R1391-146|2026-12-22T21:00:47.000+0100|Fahrtbehinderung\nwegen Polizeieinsatz",
-   "name": "R1391-146",
-   "title": "Fahrtbehinderung\nwegen Polizeieinsatz",
-   "end": "2026-12-22T22:00:00.000+0100",
-   "incident": "I20261222-0045"
-  },
-  {
-   "key": "R1392-146|2026-12-22T21:00:47.000+0100|Fahrtbehinderung\nwegen Polizeieinsatz",
-   "name": "R1392-146",
-   "title": "Fahrtbehinderung\nwegen Polizeieinsatz",
-   "end": "2026-12-22T22:00:00.000+0100",
-   "incident": "I20261222-0045"
-  },
-  {
-   "key": "R1393-146|2026-12-22T21:03:17.000+0100|Fahrtbehinderung\nwegen Polizeieinsatz",
-   "name": "R1393-146",
-   "title": "Fahrtbehinderung\nwegen Polizeieinsatz",
-   "end": "2026-12-22T22:02:00.000+0100",
-   "incident": "I20261222-0045"
-  },
-  {
-   "key": "R1394-146|2026-12-22T21:08:47.000+0100|Fahrtbehinderung\nwegen Polizeieinsatz",
-   "name": "R1394-146",
-   "title": "Fahrtbehinderung\nwegen Polizeieinsatz",
-   "end": "2026-12-22T22:08:00.000+0100",
-   "incident": "I20261222-0045"
-  },
-  {
-   "key": "R3468-110|2026-12-22T21:08:20.000+0100|Fahrtbehinderung\nwegen Polizeieinsatz",
-   "name": "R3468-110",
-   "title": "Fahrtbehinderung\nwegen Polizeieinsatz",
-   "end": "2026-12-22T22:07:00.000+0100",
-   "incident": "I20261222-0045"
-  },
-  {
-   "key": "R561-110|2026-12-22T21:08:18.000+0100|Fahrtbehinderung\nwegen Polizeieinsatz",
-   "name": "R561-110",
-   "title": "Fahrtbehinderung\nwegen Polizeieinsatz",
-   "end": "2026-12-22T22:07:00.000+0100",
-   "incident": "I20261222-0045"
-  },
-  {
-   "key": "R562-110|2026-12-22T21:09:18.000+0100|Fahrtbehinderung\nwegen Polizeieinsatz",
-   "name": "R562-110",
-   "title": "Fahrtbehinderung\nwegen Polizeieinsatz",
-   "end": "2026-12-22T22:08:00.000+0100",
-   "incident": "I20261222-0045"
-  },
-  {
-   "key": "R563-110|2026-12-22T21:12:18.000+0100|Fahrtbehinderung\nwegen Polizeieinsatz",
-   "name": "R563-110",
-   "title": "Fahrtbehinderung\nwegen Polizeieinsatz",
-   "end": "2026-12-22T22:11:00.000+0100",
-   "incident": "I20261222-0045"
-  },
-  {
-   "key": "R564-110|2026-12-22T21:12:18.000+0100|Fahrtbehinderung\nwegen Polizeieinsatz",
-   "name": "R564-110",
-   "title": "Fahrtbehinderung\nwegen Polizeieinsatz",
-   "end": "2026-12-22T22:11:00.000+0100",
-   "incident": "I20261222-0045"
-  },
-  {
    "key": "R564-146|2026-12-22T21:27:20.000+0100|Fahrtbehinderung\nwegen Polizeieinsatz",
    "name": "R564-146",
    "title": "Fahrtbehinderung\nwegen Polizeieinsatz",
    "end": "2026-12-22T22:26:00.000+0100",
-   "incident": "I20261222-0045"
-  },
-  {
-   "key": "R565-110|2026-12-22T21:12:18.000+0100|Fahrtbehinderung\nwegen Polizeieinsatz",
-   "name": "R565-110",
-   "title": "Fahrtbehinderung\nwegen Polizeieinsatz",
-   "end": "2026-12-22T22:11:00.000+0100",
    "incident": "I20261222-0045"
   },
   {
@@ -204,70 +92,9 @@
    "title": "Fahrtbehinderung\nwegen Polizeieinsatz",
    "end": "2026-12-22T22:26:00.000+0100",
    "incident": "I20261222-0045"
-  },
-  {
-   "key": "R584-110|2026-12-22T21:15:19.000+0100|Fahrtbehinderung\nwegen Polizeieinsatz",
-   "name": "R584-110",
-   "title": "Fahrtbehinderung\nwegen Polizeieinsatz",
-   "end": "2026-12-22T22:14:00.000+0100",
-   "incident": "I20261222-0045"
-  },
-  {
-   "key": "R585-110|2026-12-22T21:03:48.000+0100|Fahrtbehinderung\nwegen Polizeieinsatz",
-   "name": "R585-110",
-   "title": "Fahrtbehinderung\nwegen Polizeieinsatz",
-   "end": "2026-12-22T22:03:00.000+0100",
-   "incident": "I20261222-0045"
-  },
-  {
-   "key": "R585-146|2026-12-22T21:00:47.000+0100|Fahrtbehinderung\nwegen Polizeieinsatz",
-   "name": "R585-146",
-   "title": "Fahrtbehinderung\nwegen Polizeieinsatz",
-   "end": "2026-12-22T22:00:00.000+0100",
-   "incident": "I20261222-0045"
-  },
-  {
-   "key": "R586-110|2026-12-22T21:03:48.000+0100|Fahrtbehinderung\nwegen Polizeieinsatz",
-   "name": "R586-110",
-   "title": "Fahrtbehinderung\nwegen Polizeieinsatz",
-   "end": "2026-12-22T22:03:00.000+0100",
-   "incident": "I20261222-0045"
-  },
-  {
-   "key": "R586-146|2026-12-22T21:00:47.000+0100|Fahrtbehinderung\nwegen Polizeieinsatz",
-   "name": "R586-146",
-   "title": "Fahrtbehinderung\nwegen Polizeieinsatz",
-   "end": "2026-12-22T22:00:00.000+0100",
-   "incident": "I20261222-0045"
-  },
-  {
-   "key": "R587-110|2026-12-22T21:03:48.000+0100|Fahrtbehinderung\nwegen Polizeieinsatz",
-   "name": "R587-110",
-   "title": "Fahrtbehinderung\nwegen Polizeieinsatz",
-   "end": "2026-12-22T22:03:00.000+0100",
-   "incident": "I20261222-0045"
-  },
-  {
-   "key": "R588-110|2026-12-22T21:03:48.000+0100|Fahrtbehinderung\nwegen Polizeieinsatz",
-   "name": "R588-110",
-   "title": "Fahrtbehinderung\nwegen Polizeieinsatz",
-   "end": "2026-12-22T22:03:00.000+0100",
-   "incident": "I20261222-0045"
   }
  ],
  "owners": {
-  "R1375-146|2026-12-22T21:12:18.000+0100": {
-   "incident": "I20261222-0045",
-   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
-  },
-  "R1375-448|2026-12-22T21:07:47.000+0100": {
-   "incident": "I20261222-0044",
-   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
-  },
-  "R1376-146|2026-12-22T21:12:18.000+0100": {
-   "incident": "I20261222-0045",
-   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
-  },
   "R1377-146|2026-12-22T21:17:18.000+0100": {
    "incident": "I20261222-0045",
    "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
@@ -304,75 +131,7 @@
    "incident": "I20261222-0045",
    "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
   },
-  "R1387-146|2026-12-22T21:00:47.000+0100": {
-   "incident": "I20261222-0045",
-   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
-  },
-  "R1388-146|2026-12-22T21:00:47.000+0100": {
-   "incident": "I20261222-0045",
-   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
-  },
-  "R1389-146|2026-12-22T21:00:47.000+0100": {
-   "incident": "I20261222-0045",
-   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
-  },
-  "R1390-146|2026-12-22T21:00:47.000+0100": {
-   "incident": "I20261222-0045",
-   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
-  },
-  "R1391-146|2026-12-22T21:00:47.000+0100": {
-   "incident": "I20261222-0045",
-   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
-  },
-  "R1392-146|2026-12-22T21:00:47.000+0100": {
-   "incident": "I20261222-0045",
-   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
-  },
-  "R1393-146|2026-12-22T21:03:17.000+0100": {
-   "incident": "I20261222-0045",
-   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
-  },
-  "R1394-146|2026-12-22T21:08:47.000+0100": {
-   "incident": "I20261222-0045",
-   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
-  },
-  "R1401-448|2026-12-22T21:07:47.000+0100": {
-   "incident": "I20261222-0044",
-   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
-  },
-  "R1406-448|2026-12-22T21:14:17.000+0100": {
-   "incident": "I20261222-0044",
-   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
-  },
-  "R1408-448|2026-12-22T21:15:47.000+0100": {
-   "incident": "I20261222-0044",
-   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
-  },
   "R1411-448|2026-12-22T21:22:18.000+0100": {
-   "incident": "I20261222-0044",
-   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
-  },
-  "R1426-448|2026-12-22T21:00:16.000+0100": {
-   "incident": "I20261222-0044",
-   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
-  },
-  "R1428-448|2026-12-22T21:00:16.000+0100": {
-   "incident": "I20261222-0044",
-   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
-  },
-  "R1429-448|2026-12-22T21:00:16.000+0100": {
-   "incident": "I20261222-0044",
-   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
-  },
-  "R1430-448|2026-12-22T21:00:16.000+0100": {
-   "incident": "I20261222-0044",
-   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
-  },
-  "R1431-448|2026-12-22T21:00:16.000+0100": {
-   "incident": "I20261222-0044",
-   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
-  },
-  "R1432-448|2026-12-22T21:00:16.000+0100": {
    "incident": "I20261222-0044",
    "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
   },
@@ -380,39 +139,7 @@
    "incident": "I20261222-0044",
    "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
   },
-  "R1528-448|2026-12-22T20:59:49.000+0100": {
-   "incident": "I20261222-0044",
-   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
-  },
-  "R1530-448|2026-12-22T20:59:49.000+0100": {
-   "incident": "I20261222-0044",
-   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
-  },
-  "R3468-110|2026-12-22T21:08:20.000+0100": {
-   "incident": "I20261222-0045",
-   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
-  },
-  "R561-110|2026-12-22T21:08:18.000+0100": {
-   "incident": "I20261222-0045",
-   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
-  },
-  "R562-110|2026-12-22T21:09:18.000+0100": {
-   "incident": "I20261222-0045",
-   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
-  },
-  "R563-110|2026-12-22T21:12:18.000+0100": {
-   "incident": "I20261222-0045",
-   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
-  },
-  "R564-110|2026-12-22T21:12:18.000+0100": {
-   "incident": "I20261222-0045",
-   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
-  },
   "R564-146|2026-12-22T21:27:20.000+0100": {
-   "incident": "I20261222-0045",
-   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
-  },
-  "R565-110|2026-12-22T21:12:18.000+0100": {
    "incident": "I20261222-0045",
    "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
   },
@@ -426,42 +153,6 @@
   },
   "R571-110|2026-12-22T21:26:50.000+0100": {
    "incident": "I20261222-0045",
-   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
-  },
-  "R584-110|2026-12-22T21:15:19.000+0100": {
-   "incident": "I20261222-0045",
-   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
-  },
-  "R585-110|2026-12-22T21:03:48.000+0100": {
-   "incident": "I20261222-0045",
-   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
-  },
-  "R585-146|2026-12-22T21:00:47.000+0100": {
-   "incident": "I20261222-0045",
-   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
-  },
-  "R585-448|2026-12-22T21:00:17.000+0100": {
-   "incident": "I20261222-0044",
-   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
-  },
-  "R586-110|2026-12-22T21:03:48.000+0100": {
-   "incident": "I20261222-0045",
-   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
-  },
-  "R586-146|2026-12-22T21:00:47.000+0100": {
-   "incident": "I20261222-0045",
-   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
-  },
-  "R587-110|2026-12-22T21:03:48.000+0100": {
-   "incident": "I20261222-0045",
-   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
-  },
-  "R588-110|2026-12-22T21:03:48.000+0100": {
-   "incident": "I20261222-0045",
-   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
-  },
-  "R897-448|2026-12-22T21:00:15.000+0100": {
-   "incident": "I20261222-0044",
    "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
   }
  }
