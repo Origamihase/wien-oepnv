@@ -1,12 +1,12 @@
 {
  "version": 1,
  "description": "Feed-Wächter (scripts/feed_watch.py): the rules the last Update run broke, with the state the next run needs. A finding is a note; the feed is never changed. See docs/reference/feed_watch.md.",
- "updated": "2026-12-22T06:01:22.393930+00:00",
- "built": "2026-12-22T07:01:11+01:00",
+ "updated": "2026-12-22T06:30:55.215008+00:00",
+ "built": "2026-12-22T07:30:47+01:00",
  "findings": [],
  "rules": {},
  "previous_feed": {
-  "built": "2026-12-22T07:01:11+01:00",
+  "built": "2026-12-22T07:30:47+01:00",
   "items": [
    {
     "title": "U4: Schadhaftes Fahrzeug",
@@ -52,26 +52,6 @@
  },
  "seit_zu_frueh": [],
  "samples": [
-  {
-   "t": "2026-12-15T06:30:45.501683+00:00",
-   "raw": {
-    "wl-stoerungen": 11,
-    "wl-hinweise": 86,
-    "oebb": 122,
-    "baustellen-linien": 37,
-    "baustellen-punkte": 9
-   },
-   "discarded": {
-    "wl": 28,
-    "oebb": 103,
-    "baustellen": 42
-   },
-   "cache": {
-    "baustellen": 2,
-    "oebb": 9,
-    "wl": 48
-   }
-  },
   {
    "t": "2026-12-15T07:00:53.901291+00:00",
    "raw": {
@@ -6771,17 +6751,39 @@
     "oebb": 9,
     "wl": 38
    }
+  },
+  {
+   "t": "2026-12-22T06:30:55.215008+00:00",
+   "raw": {
+    "wl-stoerungen": 9,
+    "wl-hinweise": 43,
+    "oebb": 137,
+    "baustellen-linien": 30,
+    "baustellen-punkte": 8
+   },
+   "discarded": {
+    "wl": 11,
+    "oebb": 116,
+    "baustellen": 34
+   },
+   "cache": {
+    "baustellen": 2,
+    "oebb": 9,
+    "wl": 38
+   }
   }
  ],
  "fetch": {
   "wl": {
-   "last_ok": "2026-12-22T06:01:22.393930+00:00"
+   "last_ok": "2026-12-22T06:30:55.215008+00:00"
   },
   "oebb": {
-   "last_ok": "2026-12-22T06:01:22.393930+00:00"
+   "last_ok": "2026-12-22T06:01:22.393930+00:00",
+   "last_exit": 1,
+   "failing_since": "2026-12-22T06:30:55.215008+00:00"
   },
   "baustellen": {
-   "last_ok": "2026-12-22T06:01:22.393930+00:00"
+   "last_ok": "2026-12-22T06:30:55.215008+00:00"
   }
  }
 }
