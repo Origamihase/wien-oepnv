@@ -2,6 +2,13 @@
  "data": {
   "trafficInfoCategories": [
    {
+    "id": 2,
+    "name": "stoerunglang",
+    "refTrafficInfoCategoryGroupId": 1,
+    "title": "Störung Lang",
+    "trafficInfoNameList": "I20261222-0003"
+   },
+   {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
@@ -17,6 +24,51 @@
    }
   ],
   "trafficInfos": [
+   {
+    "alertCause": "defective vehicle",
+    "alertCauseId": 53,
+    "attributes": {
+     "relatedLineTypes": {
+      "U6": "ptMetro"
+     }
+    },
+    "description": "Die Linie U6 fährt derzeit zwischen den Stationen Dresdner Straße und Handelskai in beiden Richtungen über Gleis 1 und fährt daher unregelmäßig. Voraussichtliche Dauer: 06:30 Uhr. Grund: Schadhaftes Fahrzeug im Bereich Dresdner Straße.",
+    "descriptionHTML": "<p>Die Linie U6 fährt derzeit zwischen den Stationen Dresdner Straße und Handelskai in beiden Richtungen über Gleis 1 und fährt daher unregelmäßig.</p><p>Voraussichtliche Dauer: 06:30 Uhr.</p><p>Grund: Schadhaftes Fahrzeug im Bereich Dresdner Straße.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Die Linie U6 fährt derzeit zwischen den Stationen Dresdner Straße und Handelskai in beiden Richtungen über Gleis 1 und fährt daher unregelmäßig.</p><p>Voraussichtliche Dauer: 06:30 Uhr.</p><p>Grund: Schadhaftes Fahrzeug im Bereich Dresdner Straße.</p>",
+       "descriptionPlain": "Die Linie U6 fährt derzeit zwischen den Stationen Dresdner Straße und Handelskai in beiden Richtungen über Gleis 1 und fährt daher unregelmäßig. Voraussichtliche Dauer: 06:30 Uhr. Grund: Schadhaftes Fahrzeug im Bereich Dresdner Straße.",
+       "title": "U6: Schadhaftes Fahrzeug"
+      }
+     }
+    ],
+    "location": "Dresdner Straße",
+    "name": "I20261222-0003",
+    "owner": "WL",
+    "parentName": "I20261222-0003",
+    "priority": "1",
+    "reasonId": 20,
+    "reasonName": "Schadhaftes Fahrzeug",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "U6"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 306,
+      "lineName": "U6",
+      "vehicleType": "ptMetro"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-22T05:46:00.000+0100",
+     "lastUpdate": "2026-12-22T05:50:00.000+0100",
+     "start": "2026-12-22T05:45:00.000+0100"
+    },
+    "title": "U6: Schadhaftes Fahrzeug"
+   },
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
