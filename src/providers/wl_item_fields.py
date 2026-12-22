@@ -17,6 +17,8 @@ from ..utils.logging import sanitize_log_arg
 from ..utils.vienna_clock import plausible_moment, vienna_wall_clock
 from ..feed import config as feed_config
 
+from .wl_named_days import shown_period
+from .wl_period import named_days_from_description
 from .wl_plausibility import (
     note_corrections,
     plausible_end,
@@ -204,6 +206,26 @@ def _effective_start(
     effective, corrections = plausible_start(title_raw, desc_raw, start, end, now)
     note_corrections(title_raw, corrections)
     return effective
+
+
+def _shown_period(
+    desc_raw: str,
+    real_start: datetime | None,
+    end: datetime | None,
+    published: datetime | None,
+    now: datetime,
+) -> tuple[datetime | None, datetime | None]:
+    """``starts_at`` and ``ends_at`` of a WL notice: the run of its named days that holds today or comes next.
+
+    A notice that names separate days ("Am 24. und 31. Dezember 2026")
+    applies on each of them (operator decision 2026-12-22, "Jeder genannte
+    Tag für sich"); between them it is announced for the next one. Every
+    other notice keeps *real_start* and *end*. See
+    :func:`wl_named_days.shown_period`; the year of a day without one
+    resolves against the publication *published*, as the start's does.
+    """
+    named = named_days_from_description(desc_raw, reference_date=published or now)
+    return shown_period(named, real_start, end, now)
 
 
 def _intervals_overlap(

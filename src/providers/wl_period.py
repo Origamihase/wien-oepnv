@@ -8,6 +8,7 @@ import re
 from datetime import date, datetime, timedelta, UTC
 from ..utils.vienna_clock import VIENNA_TZ as _VIENNA_TZ, plausible_moment
 
+from .wl_named_days import NamedDays, read_named_days
 from .wl_news_kind import lead_text
 from .wl_title_dates import _MONTHS_DE, _expand_two_digit_year, _resolve_missing_year
 
@@ -18,6 +19,9 @@ from .wl_title_dates import _MONTHS_DE, _expand_two_digit_year, _resolve_missing
 # start ("Ab Samstag, 12. September 2026, Betriebsbeginn …", "Von 08.
 # September 2026 bis Ende Oktober 2026"). A network change heads its date
 # "Zeitpunkt:" ("Ab 07. September 2026", 9A; 2026-11-07, ``wl_news_kind``).
+# Several days of one month written with the month once ("Am 24. und 31.
+# Dezember 2026", "vom 24. bis 26. Dezember") begin with the first of them
+# (``wl_named_days``, operator decision 2026-12-22).
 _PERIOD_HEADING_RE = re.compile(r"Zeit(?:raum|punkt)\s*:", re.IGNORECASE)
 # A stop relocation or closure names its period under "Dauer:" instead
 # ("Haltestelle: Fultonstraße / Von: … / Nach: … / Dauer: Ab 05. Oktober
@@ -43,12 +47,6 @@ def is_stop_notice(description: str) -> bool:
     return STOP_NOTICE_LEAD_RE.match(lead_text(description)) is not None
 
 
-_PERIOD_DATE_RE = re.compile(
-    r"\b(\d{1,2})\.\s*(?:(\d{1,2})\.(\d{4}|\d{2})?|("
-    + "|".join(re.escape(m) for m in _MONTHS_DE)
-    + r")\b(?:\s+(\d{4}))?)",
-    re.IGNORECASE | re.UNICODE,
-)
 # How far behind the heading the start may stand; beyond it the text has
 # moved on to the measures and their own dates.
 _PERIOD_WINDOW = 120
@@ -71,25 +69,30 @@ def extract_start_from_description(
     """The start date in the "Zeitraum:" section of a WL notice, or ``None``.
 
     Midnight Europe/Vienna, like :func:`extract_date_from_title`; a missing
-    year resolves the same way. ``None`` without the heading, without a
-    date right behind it, or for a year outside ``PLAUSIBLE_YEARS``.
+    year resolves the same way. The first named day of a list or range
+    ("Am 24. und 31. Dezember 2026", see :func:`named_days_from_description`).
+    ``None`` without the heading, without a date right behind it, or for a
+    year outside ``PLAUSIBLE_YEARS``.
+    """
+    named = named_days_from_description(description, reference_date)
+    if named is None:
+        return None
+    first = named.first
+    return plausible_moment(datetime(first.year, first.month, first.day, tzinfo=_VIENNA_TZ))
+
+
+def named_days_from_description(
+    description: str, reference_date: datetime | None = None
+) -> NamedDays | None:
+    """The days the "Zeitraum:" section of a WL notice names (``wl_named_days``), or ``None``.
+
+    Read within :data:`_PERIOD_WINDOW` behind the heading; a missing year
+    resolves against *reference_date* (default: now).
     """
     period = _period_text(description)
-    match = _PERIOD_DATE_RE.search(period[:_PERIOD_WINDOW]) if period else None
-    if match is None:
+    if not period:
         return None
-    day_str, month_num, year_num, month_word, year_word = match.groups()
-    day = int(day_str)
-    month = int(month_num) if month_num else _MONTHS_DE[month_word.lower()]
-    year = _expand_two_digit_year(year_num) if month_num else (int(year_word) if year_word else None)
-    if year is None:
-        year = _resolve_missing_year(month, day, reference_date or datetime.now(UTC))
-        if year is None:
-            return None
-    try:
-        return plausible_moment(datetime(year, month, day, tzinfo=_VIENNA_TZ))
-    except ValueError:
-        return None
+    return read_named_days(period[:_PERIOD_WINDOW], reference_date or datetime.now(UTC))
 
 
 # The end in the same section: "bis voraussichtlich Ende Oktober 2026",
@@ -269,4 +272,5 @@ __all__ = [
     "extract_end_from_description",
     "extract_start_from_description",
     "is_stop_notice",
+    "named_days_from_description",
 ]

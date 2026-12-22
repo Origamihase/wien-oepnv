@@ -65,6 +65,7 @@ Diagramm dieselbe Information zusätzlich als Fließtext darunter.
 - [19. Englisch: Kürzel ohne Punkt, Namen in anderer Schreibweise, Akzent im Wort (seit 2026-12-16)](architecture-teil-16.md#19-englisch-kürzel-ohne-punkt-namen-in-anderer-schreibweise-akzent-im-wort-seit-2026-12-16)
 - [20. WL-Zeilenumbruch als Wortgrenze, Tafel-Pfeil vor Klammer oder Satzzeichen (seit 2026-12-16)](architecture-teil-16.md#20-wl-zeilenumbruch-als-wortgrenze-tafel-pfeil-vor-klammer-oder-satzzeichen-seit-2026-12-16)
 - [21. Haltestellenname mit einem Tippfehler (seit 2026-12-22)](architecture-teil-16.md#21-haltestellenname-mit-einem-tippfehler-seit-2026-12-22)
+- [22. WL-Hinweis mit mehreren Tagen: jeder Tag für sich (seit 2026-12-22)](architecture-teil-16.md#22-wl-hinweis-mit-mehreren-tagen-jeder-tag-für-sich-seit-2026-12-22)
 
 ---
 
