@@ -1,24 +1,16 @@
 {
  "version": 1,
  "description": "Feed-Wächter (scripts/feed_watch.py): the rules the last Update run broke, with the state the next run needs. A finding is a note; the feed is never changed. See docs/reference/feed_watch.md.",
- "updated": "2026-12-22T21:15:29.145322+00:00",
- "built": "2026-12-22T22:15:13+01:00",
+ "updated": "2026-12-22T21:30:57.786261+00:00",
+ "built": "2026-12-22T22:30:46+01:00",
  "findings": [],
  "rules": {},
  "previous_feed": {
-  "built": "2026-12-22T22:15:13+01:00",
+  "built": "2026-12-22T22:30:46+01:00",
   "items": [
    {
-    "title": "10/46: Polizeieinsatz",
+    "title": "46: Polizeieinsatz",
     "time_line": "Seit 21:03"
-   },
-   {
-    "title": "48A: Polizeieinsatz",
-    "time_line": "Seit 20:59"
-   },
-   {
-    "title": "60: Verkehrsunfall",
-    "time_line": "Seit 19:45"
    },
    {
     "title": "U6: Neue Donau Bahnsteigsanierung",
@@ -47,31 +39,19 @@
    {
     "title": "1A/3A: Schwertgasse",
     "time_line": "Seit 09.10."
+   },
+   {
+    "title": "N31: Stammersdorf ersatzlos aufgelassen",
+    "time_line": "Seit 30.09."
+   },
+   {
+    "title": "72A: Kraftwerk Simmering",
+    "time_line": "Seit 22.09."
    }
   ]
  },
  "seit_zu_frueh": [],
  "samples": [
-  {
-   "t": "2026-12-15T21:30:54.235794+00:00",
-   "raw": {
-    "wl-stoerungen": 7,
-    "wl-hinweise": 80,
-    "oebb": 123,
-    "baustellen-linien": 36,
-    "baustellen-punkte": 9
-   },
-   "discarded": {
-    "wl": 29,
-    "oebb": 104,
-    "baustellen": 41
-   },
-   "cache": {
-    "baustellen": 2,
-    "oebb": 9,
-    "wl": 43
-   }
-  },
   {
    "t": "2026-12-15T22:00:59.899499+00:00",
    "raw": {
@@ -6771,17 +6751,37 @@
     "oebb": 11,
     "wl": 40
    }
+  },
+  {
+   "t": "2026-12-22T21:30:57.786261+00:00",
+   "raw": {
+    "wl-stoerungen": 11,
+    "wl-hinweise": 42,
+    "oebb": 135,
+    "baustellen-linien": 30,
+    "baustellen-punkte": 7
+   },
+   "discarded": {
+    "wl": 13,
+    "oebb": 112,
+    "baustellen": 33
+   },
+   "cache": {
+    "baustellen": 2,
+    "oebb": 11,
+    "wl": 37
+   }
   }
  ],
  "fetch": {
   "wl": {
-   "last_ok": "2026-12-22T21:15:29.145322+00:00"
+   "last_ok": "2026-12-22T21:30:57.786261+00:00"
   },
   "oebb": {
-   "last_ok": "2026-12-22T21:15:29.145322+00:00"
+   "last_ok": "2026-12-22T21:30:57.786261+00:00"
   },
   "baustellen": {
-   "last_ok": "2026-12-22T21:15:29.145322+00:00"
+   "last_ok": "2026-12-22T21:30:57.786261+00:00"
   }
  }
 }
