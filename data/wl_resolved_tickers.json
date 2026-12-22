@@ -3,41 +3,37 @@
  "description": "Display-board tickers (stoerungkurz) of Wiener-Linien incidents WL marked resolved. src/providers/wl_resolved.py drops them while WL still sends them; key = name|start|title. owners: name|start of each ticker -> the incident its start dates, the ticker's title then and, for a ticker rewritten for a newer incident, that incident's begin (rewritten_starts).",
  "tickers": [],
  "owners": {
-  "R177-140|2026-12-22T11:32:50.000+0100": {
-   "incident": "I20261222-0010",
-   "title": "Falschparker\nBetrieb ab Gersthof"
+  "R1465-152|2026-12-22T12:49:58.000+0100": {
+   "incident": "I20261222-0013",
+   "title": "Fremdunfall\nBetrieb ab Linzer Straße"
   },
-  "R177-141|2026-12-22T11:37:21.000+0100": {
-   "incident": "I20261222-0010",
-   "title": "Falschparker\nBetrieb ab Gersthof"
+  "R1539-152|2026-12-22T13:00:31.000+0100": {
+   "incident": "I20261222-0013",
+   "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
   },
-  "R189-140|2026-12-22T11:36:21.000+0100": {
-   "incident": "I20261222-0010",
-   "title": "Falschparker\nEinstieg bei Linie 42"
+  "R1542-152|2026-12-22T13:00:31.000+0100": {
+   "incident": "I20261222-0013",
+   "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
   },
-  "R189-141|2026-12-22T11:36:51.000+0100": {
-   "incident": "I20261222-0010",
-   "title": "Falschparker\nEinstieg bei Linie 42"
+  "R1553-152|2026-12-22T12:53:00.000+0100": {
+   "incident": "I20261222-0013",
+   "title": "Fremdunfall\nBetrieb ab Linzer Straße"
   },
-  "R190-140|2026-12-22T11:32:50.000+0100": {
-   "incident": "I20261222-0010",
-   "title": "Falschparker\nBetrieb ab Gersthof"
+  "R1556-152|2026-12-22T12:53:00.000+0100": {
+   "incident": "I20261222-0013",
+   "title": "Fremdunfall\nBetrieb ab Linzer Straße"
   },
-  "R190-141|2026-12-22T11:37:21.000+0100": {
-   "incident": "I20261222-0010",
-   "title": "Falschparker\nBetrieb ab Gersthof"
+  "R693-413|2026-12-22T12:51:56.000+0100": {
+   "incident": "I20261222-0014",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
   },
-  "R192-140|2026-12-22T11:32:50.000+0100": {
-   "incident": "I20261222-0010",
-   "title": "Falschparker\nBetrieb ab Gersthof"
+  "R695-413|2026-12-22T12:51:56.000+0100": {
+   "incident": "I20261222-0014",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
   },
-  "R192-141|2026-12-22T11:37:21.000+0100": {
-   "incident": "I20261222-0010",
-   "title": "Falschparker\nBetrieb ab Gersthof"
-  },
-  "R193-141|2026-12-22T11:37:51.000+0100": {
-   "incident": "I20261222-0010",
-   "title": "Falschparker\nEinstieg gegenüber"
+  "R697-413|2026-12-22T12:51:56.000+0100": {
+   "incident": "I20261222-0014",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
   }
  }
 }

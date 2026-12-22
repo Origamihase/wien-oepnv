@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261222-0011, I20261222-0006-F01, I20261222-0009"
+    "trafficInfoNameList": "I20261222-0011, I20261222-0012-F01, I20261222-0014, I20261222-0013, I20261222-0009"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R3886-480, R293-474, R190-140, R192-140, R177-140, R189-140, R189-141, R177-141, R190-141, R192-141, R193-141, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R3886-480, R293-474, R1465-152, R693-413, R695-413, R697-413, R1556-152, R1553-152, R1539-152, R1542-152, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -24,52 +24,6 @@
    }
   ],
   "trafficInfos": [
-   {
-    "alertCause": "emergency medical services",
-    "alertCauseId": 14,
-    "attributes": {
-     "relatedLineTypes": {
-      "U6": "ptMetro"
-     }
-    },
-    "description": "Linie U6: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie U6: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie U6: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie U6: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "U6: Rettungseinsatz"
-      }
-     }
-    ],
-    "location": "Burggasse-Stadthalle",
-    "name": "I20261222-0006-F01",
-    "owner": "WL",
-    "parentName": "I20261222-0006",
-    "priority": "1",
-    "reasonId": 9,
-    "reasonName": "Rettungseinsatz",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "U6"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 306,
-      "lineName": "U6",
-      "vehicleType": "ptMetro"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-22T09:01:00.000+0100",
-     "lastUpdate": "2026-12-22T09:01:00.000+0100",
-     "resume": "2026-12-22T09:01:00.000+0100",
-     "start": "2026-12-22T08:58:00.000+0100"
-    },
-    "title": "U6: Rettungseinsatz"
-   },
    {
     "alertCause": "heavy traffic",
     "alertCauseId": 60,
@@ -161,211 +115,257 @@
     "title": "94A: Rettungseinsatz"
    },
    {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Falschparker\nBetrieb ab Gersthof",
-    "name": "R177-140",
+    "alertCause": "emergency medical services",
+    "alertCauseId": 14,
+    "attributes": {
+     "relatedLineTypes": {
+      "U1": "ptMetro"
+     }
+    },
+    "description": "Linie U1: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie U1: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie U1: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie U1: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "U1: Rettungseinsatz"
+      }
+     }
+    ],
+    "name": "I20261222-0012-F01",
     "owner": "WL",
-    "parentName": "R177-140",
+    "parentName": "I20261222-0012",
     "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
+    "reasonId": 9,
+    "reasonName": "Rettungseinsatz",
+    "refTrafficInfoCategoryId": 2,
     "relatedLines": [
-     "40"
+     "U1"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 301,
+      "lineName": "U1",
+      "vehicleType": "ptMetro"
+     }
     ],
     "relatedStops": [
-     177
+     4117
     ],
+    "status": "active",
     "time": {
-     "end": "2026-12-22T12:35:00.000+0100",
-     "start": "2026-12-22T11:32:50.000+0100"
+     "created": "2026-12-22T12:43:00.000+0100",
+     "lastUpdate": "2026-12-22T12:43:00.000+0100",
+     "resume": "2026-12-22T12:43:00.000+0100",
+     "start": "2026-12-22T12:41:00.000+0100"
     },
-    "title": "Falschparker\nBetrieb ab Gersthof"
+    "title": "U1: Rettungseinsatz"
+   },
+   {
+    "alertCause": "accident",
+    "alertCauseId": 77,
+    "attributes": {
+     "relatedLineTypes": {
+      "52": "ptTram"
+     }
+    },
+    "description": "Linie 52: Betrieb nur zwischen Westbahnhof S U und Reinlgasse. Weiterfahrt über die Linie 10 bis Joachimsthalerplatz. Ersatz: Linie 49. Voraussichtliche Dauer: 13:15 Uhr. Grund: Fremder Verkehrsunfall im Bereich Linzer Straße 304.",
+    "descriptionHTML": "<p>Linie 52:<br>Betrieb nur zwischen Westbahnhof S U und Reinlgasse.<br>Weiterfahrt über die Linie 10 bis Joachimsthalerplatz.</p><p>Ersatz: Linie 49.</p><p>Voraussichtliche Dauer: 13:15 Uhr.</p><p>Grund: Fremder Verkehrsunfall im Bereich Linzer Straße 304.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 52:<br>Betrieb nur zwischen Westbahnhof S U und Reinlgasse.<br>Weiterfahrt über die Linie 10 bis Joachimsthalerplatz.</p><p>Ersatz: Linie 49.</p><p>Voraussichtliche Dauer: 13:15 Uhr.</p><p>Grund: Fremder Verkehrsunfall im Bereich Linzer Straße 304.</p>",
+       "descriptionPlain": "Linie 52: Betrieb nur zwischen Westbahnhof S U und Reinlgasse. Weiterfahrt über die Linie 10 bis Joachimsthalerplatz. Ersatz: Linie 49. Voraussichtliche Dauer: 13:15 Uhr. Grund: Fremder Verkehrsunfall im Bereich Linzer Straße 304.",
+       "title": "52: Fremder Verkehrsunfall"
+      }
+     }
+    ],
+    "location": "Linzer Straße 304",
+    "name": "I20261222-0013",
+    "owner": "WL",
+    "parentName": "I20261222-0013",
+    "priority": "1",
+    "reasonId": 13,
+    "reasonName": "Fremder Verkehrsunfall",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "52"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 152,
+      "lineName": "52",
+      "vehicleType": "ptTram"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-22T12:46:00.000+0100",
+     "lastUpdate": "2026-12-22T12:52:00.000+0100",
+     "start": "2026-12-22T12:46:00.000+0100"
+    },
+    "title": "52: Fremder Verkehrsunfall"
+   },
+   {
+    "alertCause": "emergency medical services",
+    "alertCauseId": 14,
+    "attributes": {
+     "relatedLineTypes": {
+      "13A": "ptBusCity"
+     }
+    },
+    "description": "Linie 13A: Fahrtbehinderung in Richtung Alser Straße, Skodagasse. Voraussichtliche Dauer: 13:15 Uhr. Grund: Rettungseinsatz im Bereich Kolschitzkygasse 7.",
+    "descriptionHTML": "<p>Linie 13A:<br>Fahrtbehinderung in Richtung Alser Straße, Skodagasse.</p><p>Voraussichtliche Dauer: 13:15 Uhr.</p><p>Grund: Rettungseinsatz im Bereich Kolschitzkygasse 7.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 13A:<br>Fahrtbehinderung in Richtung Alser Straße, Skodagasse.</p><p>Voraussichtliche Dauer: 13:15 Uhr.</p><p>Grund: Rettungseinsatz im Bereich Kolschitzkygasse 7.</p>",
+       "descriptionPlain": "Linie 13A: Fahrtbehinderung in Richtung Alser Straße, Skodagasse. Voraussichtliche Dauer: 13:15 Uhr. Grund: Rettungseinsatz im Bereich Kolschitzkygasse 7.",
+       "title": "13A: Rettungseinsatz"
+      }
+     }
+    ],
+    "location": "Kolschitzkygasse 7",
+    "name": "I20261222-0014",
+    "owner": "WL",
+    "parentName": "I20261222-0014",
+    "priority": "1",
+    "reasonId": 9,
+    "reasonName": "Rettungseinsatz",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "13A"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 413,
+      "lineName": "13A",
+      "vehicleType": "ptBusCity"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-22T12:50:00.000+0100",
+     "lastUpdate": "2026-12-22T12:50:00.000+0100",
+     "start": "2026-12-22T12:49:00.000+0100"
+    },
+    "title": "13A: Rettungseinsatz"
    },
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Falschparker\nBetrieb ab Gersthof",
-    "name": "R177-141",
+    "description": "Fremdunfall\nBetrieb ab Linzer Straße",
+    "name": "R1465-152",
     "owner": "WL",
-    "parentName": "R177-141",
+    "parentName": "R1465-152",
     "priority": "1",
     "reasonId": 0,
     "reasonName": "undefined",
     "refTrafficInfoCategoryId": 3,
     "relatedLines": [
-     "41"
+     "52"
     ],
     "relatedStops": [
-     177
+     1465
     ],
     "time": {
-     "end": "2026-12-22T12:36:00.000+0100",
-     "start": "2026-12-22T11:37:21.000+0100"
+     "end": "2026-12-22T13:52:00.000+0100",
+     "start": "2026-12-22T12:49:58.000+0100"
     },
-    "title": "Falschparker\nBetrieb ab Gersthof"
+    "title": "Fremdunfall\nBetrieb ab Linzer Straße"
    },
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Falschparker\nEinstieg bei Linie 42",
-    "name": "R189-140",
+    "description": "Fahrtbehinderung\nFremder Verkehrsunfall",
+    "name": "R1539-152",
     "owner": "WL",
-    "parentName": "R189-140",
+    "parentName": "R1539-152",
     "priority": "1",
     "reasonId": 0,
     "reasonName": "undefined",
     "refTrafficInfoCategoryId": 3,
     "relatedLines": [
-     "40"
+     "52"
     ],
     "relatedStops": [
-     189
+     1539
     ],
     "time": {
-     "end": "2026-12-22T12:35:00.000+0100",
-     "start": "2026-12-22T11:36:21.000+0100"
+     "end": "2026-12-22T13:59:00.000+0100",
+     "start": "2026-12-22T13:00:31.000+0100"
     },
-    "title": "Falschparker\nEinstieg bei Linie 42"
+    "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
    },
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Falschparker\nEinstieg bei Linie 42",
-    "name": "R189-141",
+    "description": "Fahrtbehinderung\nFremder Verkehrsunfall",
+    "name": "R1542-152",
     "owner": "WL",
-    "parentName": "R189-141",
+    "parentName": "R1542-152",
     "priority": "1",
     "reasonId": 0,
     "reasonName": "undefined",
     "refTrafficInfoCategoryId": 3,
     "relatedLines": [
-     "41"
+     "52"
     ],
     "relatedStops": [
-     189
+     1542
     ],
     "time": {
-     "end": "2026-12-22T12:36:00.000+0100",
-     "start": "2026-12-22T11:36:51.000+0100"
+     "end": "2026-12-22T13:59:00.000+0100",
+     "start": "2026-12-22T13:00:31.000+0100"
     },
-    "title": "Falschparker\nEinstieg bei Linie 42"
+    "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
    },
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Falschparker\nBetrieb ab Gersthof",
-    "name": "R190-140",
+    "description": "Fremdunfall\nBetrieb ab Linzer Straße",
+    "name": "R1553-152",
     "owner": "WL",
-    "parentName": "R190-140",
+    "parentName": "R1553-152",
     "priority": "1",
     "reasonId": 0,
     "reasonName": "undefined",
     "refTrafficInfoCategoryId": 3,
     "relatedLines": [
-     "40"
+     "52"
     ],
     "relatedStops": [
-     190
+     1553
     ],
     "time": {
-     "end": "2026-12-22T12:35:00.000+0100",
-     "start": "2026-12-22T11:32:50.000+0100"
+     "end": "2026-12-22T13:52:00.000+0100",
+     "start": "2026-12-22T12:53:00.000+0100"
     },
-    "title": "Falschparker\nBetrieb ab Gersthof"
+    "title": "Fremdunfall\nBetrieb ab Linzer Straße"
    },
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Falschparker\nBetrieb ab Gersthof",
-    "name": "R190-141",
+    "description": "Fremdunfall\nBetrieb ab Linzer Straße",
+    "name": "R1556-152",
     "owner": "WL",
-    "parentName": "R190-141",
+    "parentName": "R1556-152",
     "priority": "1",
     "reasonId": 0,
     "reasonName": "undefined",
     "refTrafficInfoCategoryId": 3,
     "relatedLines": [
-     "41"
+     "52"
     ],
     "relatedStops": [
-     190
+     1556
     ],
     "time": {
-     "end": "2026-12-22T12:36:00.000+0100",
-     "start": "2026-12-22T11:37:21.000+0100"
+     "end": "2026-12-22T13:52:00.000+0100",
+     "start": "2026-12-22T12:53:00.000+0100"
     },
-    "title": "Falschparker\nBetrieb ab Gersthof"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Falschparker\nBetrieb ab Gersthof",
-    "name": "R192-140",
-    "owner": "WL",
-    "parentName": "R192-140",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "40"
-    ],
-    "relatedStops": [
-     192
-    ],
-    "time": {
-     "end": "2026-12-22T12:35:00.000+0100",
-     "start": "2026-12-22T11:32:50.000+0100"
-    },
-    "title": "Falschparker\nBetrieb ab Gersthof"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Falschparker\nBetrieb ab Gersthof",
-    "name": "R192-141",
-    "owner": "WL",
-    "parentName": "R192-141",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "41"
-    ],
-    "relatedStops": [
-     192
-    ],
-    "time": {
-     "end": "2026-12-22T12:36:00.000+0100",
-     "start": "2026-12-22T11:37:21.000+0100"
-    },
-    "title": "Falschparker\nBetrieb ab Gersthof"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Falschparker\nEinstieg gegenüber",
-    "name": "R193-141",
-    "owner": "WL",
-    "parentName": "R193-141",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "41"
-    ],
-    "relatedStops": [
-     193
-    ],
-    "time": {
-     "end": "2026-12-22T12:37:00.000+0100",
-     "start": "2026-12-22T11:37:51.000+0100"
-    },
-    "title": "Falschparker\nEinstieg gegenüber"
+    "title": "Fremdunfall\nBetrieb ab Linzer Straße"
    },
    {
     "alertCause": "undefined alert cause",
@@ -412,6 +412,75 @@
      "start": "2026-12-18T00:00:20.000+0100"
     },
     "title": "Bauarbeiten\nBetrieb ab Vivariumstraße 2"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
+    "name": "R693-413",
+    "owner": "WL",
+    "parentName": "R693-413",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "13A"
+    ],
+    "relatedStops": [
+     693
+    ],
+    "time": {
+     "end": "2026-12-22T13:51:00.000+0100",
+     "start": "2026-12-22T12:51:56.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
+    "name": "R695-413",
+    "owner": "WL",
+    "parentName": "R695-413",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "13A"
+    ],
+    "relatedStops": [
+     695
+    ],
+    "time": {
+     "end": "2026-12-22T13:51:00.000+0100",
+     "start": "2026-12-22T12:51:56.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
+    "name": "R697-413",
+    "owner": "WL",
+    "parentName": "R697-413",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "13A"
+    ],
+    "relatedStops": [
+     697
+    ],
+    "time": {
+     "end": "2026-12-22T13:51:00.000+0100",
+     "start": "2026-12-22T12:51:56.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
    },
    {
     "alertCause": "undefined alert cause",
