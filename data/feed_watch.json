@@ -1,12 +1,12 @@
 {
  "version": 1,
  "description": "Feed-Wächter (scripts/feed_watch.py): the rules the last Update run broke, with the state the next run needs. A finding is a note; the feed is never changed. See docs/reference/feed_watch.md.",
- "updated": "2026-12-22T07:01:00.907340+00:00",
- "built": "2026-12-22T08:00:55+01:00",
+ "updated": "2026-12-22T07:30:52.023449+00:00",
+ "built": "2026-12-22T08:30:44+01:00",
  "findings": [],
  "rules": {},
  "previous_feed": {
-  "built": "2026-12-22T08:00:55+01:00",
+  "built": "2026-12-22T08:30:44+01:00",
   "items": [
    {
     "title": "U6: Schadhaftes Fahrzeug",
@@ -6771,17 +6771,37 @@
     "oebb": 9,
     "wl": 37
    }
+  },
+  {
+   "t": "2026-12-22T07:30:52.023449+00:00",
+   "raw": {
+    "wl-stoerungen": 8,
+    "wl-hinweise": 44,
+    "oebb": 138,
+    "baustellen-linien": 30,
+    "baustellen-punkte": 8
+   },
+   "discarded": {
+    "wl": 11,
+    "oebb": 117,
+    "baustellen": 34
+   },
+   "cache": {
+    "baustellen": 2,
+    "oebb": 9,
+    "wl": 37
+   }
   }
  ],
  "fetch": {
   "wl": {
-   "last_ok": "2026-12-22T07:01:00.907340+00:00"
+   "last_ok": "2026-12-22T07:30:52.023449+00:00"
   },
   "oebb": {
-   "last_ok": "2026-12-22T07:01:00.907340+00:00"
+   "last_ok": "2026-12-22T07:30:52.023449+00:00"
   },
   "baustellen": {
-   "last_ok": "2026-12-22T07:01:00.907340+00:00"
+   "last_ok": "2026-12-22T07:30:52.023449+00:00"
   }
  }
 }
