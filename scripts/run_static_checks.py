@@ -16,6 +16,14 @@ from pathlib import Path
 
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
 
+# Advisories the audit passes over: no fixed version exists, and the feed does
+# not run the code concerned. An entry goes once a fixed version is out.
+# CVE-2026-137940 (GHSA-rr9w-vmjp-9cg9, published 2026-12-22): a crafted image
+# crashes ``ImageMath`` in Pillow up to 13.0.0. Pillow is a development tool
+# here (``requirements-dev.txt``, the project's own images), no workflow that
+# writes the feed installs it, and no script uses ``ImageMath``.
+_AUDIT_EXCEPTIONS = ("CVE-2026-137940",)
+
 
 def _run(command: list[str]) -> int:
     """Execute *command* inside the project root and stream the output."""
@@ -90,15 +98,17 @@ def main() -> int:
     # global toolchain packages (like ``pip`` itself) over which we have no
     # direct control in the CI runner.
     #
-    # No ``--ignore-vuln`` allowlist any more: up to 2026-11-01 it carried 14
-    # advisory IDs of the ``transformers`` 4.x line (planted-model RCE family,
-    # CVE-2026-1839, CVE-2026-80047, …). Since the move to ``transformers`` 5
-    # (direct Marian call, ``src.feed_build.translator._MarianTranslator``) OSV lists
-    # none for the installed version, so every advisory fails the check again.
+    # Every advisory fails the check except those in ``_AUDIT_EXCEPTIONS``.
+    # Up to 2026-11-01 the list carried 14 advisory IDs of the
+    # ``transformers`` 4.x line (planted-model RCE family, CVE-2026-1839,
+    # CVE-2026-80047, …). Since the move to ``transformers`` 5 (direct Marian
+    # call, ``src.feed_build.translator._MarianTranslator``) OSV lists none
+    # for the installed version.
     pip_audit_cmd = [
         "pip-audit",
         "-r", "requirements.txt",
         "-r", "requirements-dev.txt",
+        *(part for advisory in _AUDIT_EXCEPTIONS for part in ("--ignore-vuln", advisory)),
     ]
     exit_codes.append(_run(pip_audit_cmd))
 

@@ -176,3 +176,20 @@ def test_run_static_checks_reports_signal_kill_as_failure(monkeypatch: pytest.Mo
     # Simulate mypy OOM-killed (-9) while ruff/bandit/scan/i18n/pip-audit pass.
     monkeypatch.setattr(rsc, "_run", lambda command: -9 if "mypy" in command else 0)
     assert rsc.main() == 1
+
+
+def test_run_static_checks_passes_over_only_the_named_advisories(monkeypatch: pytest.MonkeyPatch) -> None:
+    import scripts.run_static_checks as rsc
+
+    commands: list[list[str]] = []
+
+    def record(command: list[str]) -> int:
+        commands.append(command)
+        return 0
+
+    monkeypatch.setattr(sys, "argv", ["run_static_checks"])
+    monkeypatch.setattr(rsc, "_run", record)
+    assert rsc.main() == 0
+    audit = next(command for command in commands if command[0] == "pip-audit")
+    assert audit[1:5] == ["-r", "requirements.txt", "-r", "requirements-dev.txt"]
+    assert audit[5:] == [part for advisory in rsc._AUDIT_EXCEPTIONS for part in ("--ignore-vuln", advisory)]

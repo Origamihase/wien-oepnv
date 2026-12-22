@@ -320,7 +320,7 @@ Modell-Revision (`_model_revision`). Anlass war CVE-2026-80047:
 `transformers` 4.49 bis 5.8.1 schreibt bei jedem `from_pretrained` eine
 `custom_generate/generate.py` aus dem Modell-Repository in den Cache, bevor
 `trust_remote_code` geprüft wird. Mit `transformers` 5.22.1 ist das behoben;
-`pip-audit` läuft seit 2026-11-01 ohne Ausnahmeliste. Der Feed
+`pip-audit` läuft seit 2026-11-01 ohne Ausnahme für `transformers`. Der Feed
 lädt das Modell weiter in einer festen Revision
 (`_TRANSLATION_MODEL_REVISION`). Ein späterer Push in das Repository erreicht
 den Build nicht, die Übersetzungen bleiben gleich. Wer auf andere Gewichte
