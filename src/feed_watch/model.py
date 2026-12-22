@@ -70,7 +70,16 @@ REOPEN_WINDOW = timedelta(hours=24)
 SAMPLE_WINDOW = timedelta(days=7)
 MAX_SAMPLES = 400
 MIN_REFERENCE_SAMPLES = 24
+# A source has dropped when its count falls below half of its level in the
+# quiet hours, the count that at most one run in ten stays below (operator
+# decision 2026-12-22). Until then it was half of the median. The WL
+# disruptions vary several-fold within a day, so when their level fell for
+# good on 2026-12-12 (quiet hours from 26 to 8, the track works on lines 25,
+# 26 and 27 had ended), quiet hours broke the rule until the median had
+# followed: the issue opened 26 times in ten days (#2261). Not the minimum:
+# a single low answer would blind the rule for a week.
 SOURCE_DROP_FACTOR = 0.5
+SOURCE_QUIET_SHARE = 0.1
 SOURCE_DROP_MIN_REFERENCE = 10
 DISCARD_SHARE_JUMP = 0.25
 EMPTY_CACHE_MIN_REFERENCE = 5
@@ -203,7 +212,7 @@ RULES: dict[str, Rule] = {
             "Quelle liefert deutlich weniger",
             "Quelle",
             "Die Rohantwort eines Anbieters hat weniger als die Hälfte der Meldungen, die sie "
-            "in den letzten sieben Tagen üblicherweise hatte.",
+            "in den letzten sieben Tagen selbst in schwachen Stunden hatte.",
         ),
         Rule(
             "quelle-ohne-antwort",
