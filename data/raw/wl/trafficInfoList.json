@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261222-0022, I20261222-0023, I20261222-0026-F01, I20261222-0027, I20261222-0028, I20261222-0029, I20261222-0030, I20261222-0031"
+    "trafficInfoNameList": "I20261222-0022, I20261222-0023, I20261222-0026-F01, I20261222-0027, I20261222-0028, I20261222-0029, I20261222-0030, I20261222-0033, I20261222-0032-F01, I20261222-0031"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R3886-480, R293-474, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R3886-480, R293-474, R699-414, R771-414, R773-414, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -351,17 +351,19 @@
     "alertCauseId": 60,
     "attributes": {
      "relatedLineTypes": {
+      "1A": "ptBusCity",
+      "2A": "ptBusCity",
       "3A": "ptBusCity"
      }
     },
-    "description": "Linie 3A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsüberlastung.",
-    "descriptionHTML": "<p>Linie 3A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Verkehrsüberlastung.</p>",
+    "description": "Linie 1A: Unregelmäßige Intervalle in beiden Richtungen. Linie 2A: Unregelmäßige Intervalle in beiden Richtungen. Linie 3A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsüberlastung.",
+    "descriptionHTML": "<p>Linie 1A:<br>Unregelmäßige Intervalle in beiden Richtungen.<br>Linie 2A:<br>Unregelmäßige Intervalle in beiden Richtungen.<br>Linie 3A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Verkehrsüberlastung.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p>Linie 3A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Verkehrsüberlastung.</p>",
-       "descriptionPlain": "Linie 3A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsüberlastung.",
-       "title": "3A: Verkehrsüberlastung"
+       "descriptionHtml": "<p>Linie 1A:<br>Unregelmäßige Intervalle in beiden Richtungen.<br>Linie 2A:<br>Unregelmäßige Intervalle in beiden Richtungen.<br>Linie 3A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Verkehrsüberlastung.</p>",
+       "descriptionPlain": "Linie 1A: Unregelmäßige Intervalle in beiden Richtungen. Linie 2A: Unregelmäßige Intervalle in beiden Richtungen. Linie 3A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsüberlastung.",
+       "title": "3A, 1A, 2A: Verkehrsüberlastung"
       }
      }
     ],
@@ -373,9 +375,21 @@
     "reasonName": "Verkehrsüberlastung",
     "refTrafficInfoCategoryId": 2,
     "relatedLines": [
+     "1A",
+     "2A",
      "3A"
     ],
     "relatedLinesDetails": [
+     {
+      "lineId": 401,
+      "lineName": "1A",
+      "vehicleType": "ptBusCity"
+     },
+     {
+      "lineId": 402,
+      "lineName": "2A",
+      "vehicleType": "ptBusCity"
+     },
      {
       "lineId": 403,
       "lineName": "3A",
@@ -385,11 +399,102 @@
     "status": "active",
     "time": {
      "created": "2026-12-22T16:16:00.000+0100",
-     "lastUpdate": "2026-12-22T16:16:00.000+0100",
+     "lastUpdate": "2026-12-22T16:53:00.000+0100",
      "resume": "2026-12-22T16:15:00.000+0100",
      "start": "2026-12-22T16:15:00.000+0100"
     },
-    "title": "3A: Verkehrsüberlastung"
+    "title": "3A, 1A, 2A: Verkehrsüberlastung"
+   },
+   {
+    "alertCause": "police activity",
+    "alertCauseId": 3,
+    "attributes": {
+     "relatedLineTypes": {
+      "14A": "ptBusCity"
+     }
+    },
+    "description": "Linie 14A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 14A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 14A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 14A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "14A: Polizeieinsatz"
+      }
+     }
+    ],
+    "location": "Stolberggasse",
+    "name": "I20261222-0032-F01",
+    "owner": "WL",
+    "parentName": "I20261222-0032",
+    "priority": "1",
+    "reasonId": 47,
+    "reasonName": "Polizeieinsatz",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "14A"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 414,
+      "lineName": "14A",
+      "vehicleType": "ptBusCity"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-22T16:54:00.000+0100",
+     "lastUpdate": "2026-12-22T16:54:00.000+0100",
+     "resume": "2026-12-22T16:54:00.000+0100",
+     "start": "2026-12-22T16:47:00.000+0100"
+    },
+    "title": "14A: Polizeieinsatz"
+   },
+   {
+    "alertCause": "heavy traffic",
+    "alertCauseId": 60,
+    "attributes": {
+     "relatedLineTypes": {
+      "62A": "ptBusCity"
+     }
+    },
+    "description": "Linie 62A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsüberlastung.",
+    "descriptionHTML": "<p>Linie 62A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Verkehrsüberlastung.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 62A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Verkehrsüberlastung.</p>",
+       "descriptionPlain": "Linie 62A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsüberlastung.",
+       "title": "62A: Verkehrsüberlastung"
+      }
+     }
+    ],
+    "name": "I20261222-0033",
+    "owner": "WL",
+    "parentName": "I20261222-0033",
+    "priority": "1",
+    "reasonId": 46,
+    "reasonName": "Verkehrsüberlastung",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "62A"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 462,
+      "lineName": "62A",
+      "vehicleType": "ptBusCity"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-22T16:52:00.000+0100",
+     "lastUpdate": "2026-12-22T16:52:00.000+0100",
+     "resume": "2026-12-22T16:52:00.000+0100",
+     "start": "2026-12-22T16:52:00.000+0100"
+    },
+    "title": "62A: Verkehrsüberlastung"
    },
    {
     "alertCause": "undefined alert cause",
@@ -436,6 +541,75 @@
      "start": "2026-12-18T00:00:20.000+0100"
     },
     "title": "Bauarbeiten\nBetrieb ab Vivariumstraße 2"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Polizeieinsatz",
+    "name": "R699-414",
+    "owner": "WL",
+    "parentName": "R699-414",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "14A"
+    ],
+    "relatedStops": [
+     699
+    ],
+    "time": {
+     "end": "2026-12-22T17:47:00.000+0100",
+     "start": "2026-12-22T16:47:50.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Polizeieinsatz",
+    "name": "R771-414",
+    "owner": "WL",
+    "parentName": "R771-414",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "14A"
+    ],
+    "relatedStops": [
+     771
+    ],
+    "time": {
+     "end": "2026-12-22T17:47:00.000+0100",
+     "start": "2026-12-22T16:47:50.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Polizeieinsatz",
+    "name": "R773-414",
+    "owner": "WL",
+    "parentName": "R773-414",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "14A"
+    ],
+    "relatedStops": [
+     773
+    ],
+    "time": {
+     "end": "2026-12-22T17:47:00.000+0100",
+     "start": "2026-12-22T16:47:50.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
    },
    {
     "alertCause": "undefined alert cause",
