@@ -13,7 +13,7 @@
     "name": "aufzugsservice",
     "refPoiCategoryGroupId": -1,
     "title": "Aufzugsservice",
-    "trafficInfoNameList": "ftazW_1018634, ftazW_576, ftazW_1017126"
+    "trafficInfoNameList": "ftazW_1017126"
    }
   ],
   "poiCategoryGroups": [
@@ -2370,84 +2370,6 @@
      "start": "2026-12-23T01:15:00.000+0100"
     },
     "title": "Matzleinsdorfer Platz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "attributes": {
-     "ausBis": "23.12.2026 00:45",
-     "ausVon": "22.12.2026 20:45",
-     "location": "1 Bahnsteig Richtung Prater Hauptallee, 6 Bahnsteig Richtung Burggasse - Ausgang Matzleinsdorfer Platz",
-     "rbls": [
-      426
-     ],
-     "reason": "",
-     "relatedLines": [
-      "6",
-      "1"
-     ],
-     "station": "Matzleinsdorfer Platz",
-     "status": "geplante Wartung",
-     "towards": "6 Geiereckstraße, 1 Prater Hauptallee"
-    },
-    "description": "1 Bahnsteig Richtung Prater Hauptallee, 6 Bahnsteig Richtung Burggasse - Ausgang Matzleinsdorfer Platz",
-    "elevatorId": "MP 04",
-    "name": "ftazW_1018634",
-    "parentName": "ftazW_1018634",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refPoiCategoryId": -1,
-    "relatedLines": [
-     "6",
-     "1"
-    ],
-    "relatedStops": [
-     426
-    ],
-    "time": {
-     "end": "2026-12-23T00:45:00.000+0100",
-     "start": "2026-12-22T20:45:00.000+0100"
-    },
-    "title": "Matzleinsdorfer Platz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "attributes": {
-     "ausBis": "23.12.2026 00:45",
-     "ausVon": "22.12.2026 20:45",
-     "location": "U4 beide Fahrtrichtungen - Passage",
-     "rbls": [
-      4401,
-      4436
-     ],
-     "reason": "",
-     "relatedLines": [
-      "U4"
-     ],
-     "station": "Hütteldorf",
-     "status": "geplante Wartung",
-     "towards": "U4 beide Richtungen"
-    },
-    "description": "U4 beide Fahrtrichtungen - Passage",
-    "elevatorId": "HF 01",
-    "name": "ftazW_576",
-    "parentName": "ftazW_576",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refPoiCategoryId": -1,
-    "relatedLines": [
-     "U4"
-    ],
-    "relatedStops": [
-     4401,
-     4436
-    ],
-    "time": {
-     "end": "2026-12-23T00:45:00.000+0100",
-     "start": "2026-12-22T20:45:00.000+0100"
-    },
-    "title": "Hütteldorf"
    }
   ]
  },

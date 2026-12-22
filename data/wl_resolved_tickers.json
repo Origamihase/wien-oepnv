@@ -3,41 +3,45 @@
  "description": "Display-board tickers (stoerungkurz) of Wiener-Linien incidents WL marked resolved. src/providers/wl_resolved.py drops them while WL still sends them; key = name|start|title. owners: name|start of each ticker -> the incident its start dates, the ticker's title then and, for a ticker rewritten for a newer incident, that incident's begin (rewritten_starts).",
  "tickers": [],
  "owners": {
-  "R1629-160|2026-12-22T19:47:42.000+0100": {
-   "incident": "I20261222-0043",
-   "title": "Fahrtbehinderung\nVerkehrsunfall"
+  "R1426-448|2026-12-22T21:00:16.000+0100": {
+   "incident": "I20261222-0044",
+   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
   },
-  "R1630-160|2026-12-22T19:47:42.000+0100": {
-   "incident": "I20261222-0043",
-   "title": "Fahrtbehinderung\nVerkehrsunfall"
+  "R1428-448|2026-12-22T21:00:16.000+0100": {
+   "incident": "I20261222-0044",
+   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
   },
-  "R1631-160|2026-12-22T19:47:42.000+0100": {
-   "incident": "I20261222-0043",
-   "title": "Fahrtbehinderung\nVerkehrsunfall"
+  "R1429-448|2026-12-22T21:00:16.000+0100": {
+   "incident": "I20261222-0044",
+   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
   },
-  "R1632-160|2026-12-22T19:47:42.000+0100": {
-   "incident": "I20261222-0043",
-   "title": "Fahrtbehinderung\nVerkehrsunfall"
+  "R1430-448|2026-12-22T21:00:16.000+0100": {
+   "incident": "I20261222-0044",
+   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
   },
-  "R1633-160|2026-12-22T19:47:42.000+0100": {
-   "incident": "I20261222-0043",
-   "title": "Fahrtbehinderung\nVerkehrsunfall"
+  "R1431-448|2026-12-22T21:00:16.000+0100": {
+   "incident": "I20261222-0044",
+   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
   },
-  "R1634-160|2026-12-22T19:47:42.000+0100": {
-   "incident": "I20261222-0043",
-   "title": "Fahrtbehinderung\nVerkehrsunfall"
+  "R1432-448|2026-12-22T21:00:16.000+0100": {
+   "incident": "I20261222-0044",
+   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
   },
-  "R1635-160|2026-12-22T19:47:42.000+0100": {
-   "incident": "I20261222-0043",
-   "title": "Fahrtbehinderung\nVerkehrsunfall"
+  "R1528-448|2026-12-22T20:59:49.000+0100": {
+   "incident": "I20261222-0044",
+   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
   },
-  "R1636-160|2026-12-22T19:47:42.000+0100": {
-   "incident": "I20261222-0043",
-   "title": "Fahrtbehinderung\nVerkehrsunfall"
+  "R1530-448|2026-12-22T20:59:49.000+0100": {
+   "incident": "I20261222-0044",
+   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
   },
-  "R1637-160|2026-12-22T19:47:42.000+0100": {
-   "incident": "I20261222-0043",
-   "title": "Fahrtbehinderung\nVerkehrsunfall"
+  "R585-448|2026-12-22T21:00:17.000+0100": {
+   "incident": "I20261222-0044",
+   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+  },
+  "R897-448|2026-12-22T21:00:15.000+0100": {
+   "incident": "I20261222-0044",
+   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
   }
  }
 }
