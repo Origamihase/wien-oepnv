@@ -1,16 +1,16 @@
 {
  "version": 1,
  "description": "Feed-Wächter (scripts/feed_watch.py): the rules the last Update run broke, with the state the next run needs. A finding is a note; the feed is never changed. See docs/reference/feed_watch.md.",
- "updated": "2026-12-22T23:01:27.005852+00:00",
- "built": "2026-12-23T00:01:04+01:00",
+ "updated": "2026-12-22T23:39:23.685263+00:00",
+ "built": "2026-12-23T00:39:12+01:00",
  "findings": [],
  "rules": {},
  "previous_feed": {
-  "built": "2026-12-23T00:01:04+01:00",
+  "built": "2026-12-23T00:39:12+01:00",
   "items": [
    {
     "title": "48A: Fremder Verkehrsunfall",
-    "time_line": "Seit 22.12."
+    "time_line": "Seit 00:00"
    },
    {
     "title": "1A/2A/3A/27A/73A/87A/88A/96A/7B/61B/64B/71B/79B/95B: Netzänderung",
@@ -52,26 +52,6 @@
  },
  "seit_zu_frueh": [],
  "samples": [
-  {
-   "t": "2026-12-15T23:30:39.462496+00:00",
-   "raw": {
-    "wl-stoerungen": 7,
-    "wl-hinweise": 81,
-    "oebb": 122,
-    "baustellen-linien": 36,
-    "baustellen-punkte": 9
-   },
-   "discarded": {
-    "wl": 29,
-    "oebb": 103,
-    "baustellen": 41
-   },
-   "cache": {
-    "baustellen": 2,
-    "oebb": 9,
-    "wl": 42
-   }
-  },
   {
    "t": "2026-12-16T00:00:49.219572+00:00",
    "raw": {
@@ -6771,17 +6751,37 @@
     "oebb": 11,
     "wl": 39
    }
+  },
+  {
+   "t": "2026-12-22T23:39:23.685263+00:00",
+   "raw": {
+    "wl-stoerungen": 10,
+    "wl-hinweise": 42,
+    "oebb": 135,
+    "baustellen-linien": 28,
+    "baustellen-punkte": 7
+   },
+   "discarded": {
+    "wl": 11,
+    "oebb": 112,
+    "baustellen": 31
+   },
+   "cache": {
+    "baustellen": 2,
+    "oebb": 11,
+    "wl": 37
+   }
   }
  ],
  "fetch": {
   "wl": {
-   "last_ok": "2026-12-22T23:01:27.005852+00:00"
+   "last_ok": "2026-12-22T23:39:23.685263+00:00"
   },
   "oebb": {
-   "last_ok": "2026-12-22T23:01:27.005852+00:00"
+   "last_ok": "2026-12-22T23:39:23.685263+00:00"
   },
   "baustellen": {
-   "last_ok": "2026-12-22T23:01:27.005852+00:00"
+   "last_ok": "2026-12-22T23:39:23.685263+00:00"
   }
  }
 }
