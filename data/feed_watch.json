@@ -1,13 +1,25 @@
 {
  "version": 1,
  "description": "Feed-Wächter (scripts/feed_watch.py): the rules the last Update run broke, with the state the next run needs. A finding is a note; the feed is never changed. See docs/reference/feed_watch.md.",
- "updated": "2026-12-22T16:01:26.491742+00:00",
- "built": "2026-12-22T17:01:14+01:00",
+ "updated": "2026-12-22T16:31:01.419870+00:00",
+ "built": "2026-12-22T17:30:45+01:00",
  "findings": [],
  "rules": {},
  "previous_feed": {
-  "built": "2026-12-22T17:01:14+01:00",
+  "built": "2026-12-22T17:30:45+01:00",
   "items": [
+   {
+    "title": "1: Feuerwehreinsatz",
+    "time_line": "Seit 17:17"
+   },
+   {
+    "title": "46: Rettungseinsatz, Falschparker",
+    "time_line": "Seit 17:15"
+   },
+   {
+    "title": "O: Verkehrsüberlastung",
+    "time_line": "Seit 17:11"
+   },
    {
     "title": "62A: Verkehrsüberlastung",
     "time_line": "Seit 16:52"
@@ -35,43 +47,11 @@
    {
     "title": "S80: Wien Hütteldorf ↔ Wien Meidling",
     "time_line": "Bis 11.12.2027"
-   },
-   {
-    "title": "93A/96A/N91R: Haltestellenverlegung",
-    "time_line": "Bis 04.12.2027"
-   },
-   {
-    "title": "74A: Rabengasse",
-    "time_line": "Seit 16.11."
-   },
-   {
-    "title": "74A: Viehmarktgasse",
-    "time_line": "Seit 16.11."
    }
   ]
  },
  "seit_zu_frueh": [],
  "samples": [
-  {
-   "t": "2026-12-15T16:30:58.418193+00:00",
-   "raw": {
-    "wl-stoerungen": 25,
-    "wl-hinweise": 89,
-    "oebb": 121,
-    "baustellen-linien": 36,
-    "baustellen-punkte": 9
-   },
-   "discarded": {
-    "wl": 32,
-    "oebb": 102,
-    "baustellen": 41
-   },
-   "cache": {
-    "baustellen": 2,
-    "oebb": 9,
-    "wl": 53
-   }
-  },
   {
    "t": "2026-12-15T17:01:12.616845+00:00",
    "raw": {
@@ -6771,17 +6751,37 @@
     "oebb": 11,
     "wl": 46
    }
+  },
+  {
+   "t": "2026-12-22T16:31:01.419870+00:00",
+   "raw": {
+    "wl-stoerungen": 34,
+    "wl-hinweise": 44,
+    "oebb": 139,
+    "baustellen-linien": 30,
+    "baustellen-punkte": 8
+   },
+   "discarded": {
+    "wl": 11,
+    "oebb": 116,
+    "baustellen": 34
+   },
+   "cache": {
+    "baustellen": 2,
+    "oebb": 11,
+    "wl": 51
+   }
   }
  ],
  "fetch": {
   "wl": {
-   "last_ok": "2026-12-22T16:01:26.491742+00:00"
+   "last_ok": "2026-12-22T16:31:01.419870+00:00"
   },
   "oebb": {
-   "last_ok": "2026-12-22T16:01:26.491742+00:00"
+   "last_ok": "2026-12-22T16:31:01.419870+00:00"
   },
   "baustellen": {
-   "last_ok": "2026-12-22T16:01:26.491742+00:00"
+   "last_ok": "2026-12-22T16:31:01.419870+00:00"
   }
  }
 }
