@@ -6,7 +6,7 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261222-0006"
+    "trafficInfoNameList": "I20261222-0006-F01, I20261222-0007"
    },
    {
     "id": 3,
@@ -32,19 +32,19 @@
       "U6": "ptMetro"
      }
     },
-    "description": "Linie U6: Fahrtbehinderung in Richtung Floridsdorf. Voraussichtliche Dauer: 09:15 Uhr. Grund: Rettungseinsatz im Bereich Burggasse-Stadthalle.",
-    "descriptionHTML": "<p><strong>Linie U6:</strong><br>Fahrtbehinderung in Richtung Floridsdorf.<br></p><p>Voraussichtliche Dauer: 09:15 Uhr.</p><p>Grund: Rettungseinsatz im Bereich Burggasse-Stadthalle.</p>",
+    "description": "Linie U6: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie U6: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p><strong>Linie U6:</strong><br>Fahrtbehinderung in Richtung Floridsdorf.<br></p><p>Voraussichtliche Dauer: 09:15 Uhr.</p><p>Grund: Rettungseinsatz im Bereich Burggasse-Stadthalle.</p>",
-       "descriptionPlain": "Linie U6: Fahrtbehinderung in Richtung Floridsdorf. Voraussichtliche Dauer: 09:15 Uhr. Grund: Rettungseinsatz im Bereich Burggasse-Stadthalle.",
+       "descriptionHtml": "<p>Linie U6: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie U6: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
        "title": "U6: Rettungseinsatz"
       }
      }
     ],
     "location": "Burggasse-Stadthalle",
-    "name": "I20261222-0006",
+    "name": "I20261222-0006-F01",
     "owner": "WL",
     "parentName": "I20261222-0006",
     "priority": "1",
@@ -63,11 +63,57 @@
     ],
     "status": "active",
     "time": {
-     "created": "2026-12-22T08:58:00.000+0100",
-     "lastUpdate": "2026-12-22T08:58:00.000+0100",
+     "created": "2026-12-22T09:01:00.000+0100",
+     "lastUpdate": "2026-12-22T09:01:00.000+0100",
+     "resume": "2026-12-22T09:01:00.000+0100",
      "start": "2026-12-22T08:58:00.000+0100"
     },
     "title": "U6: Rettungseinsatz"
+   },
+   {
+    "alertCause": "heavy traffic",
+    "alertCauseId": 60,
+    "attributes": {
+     "relatedLineTypes": {
+      "12A": "ptBusCity"
+     }
+    },
+    "description": "Linie 12A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsüberlastung.",
+    "descriptionHTML": "<p>Linie 12A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Verkehrsüberlastung.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 12A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Verkehrsüberlastung.</p>",
+       "descriptionPlain": "Linie 12A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsüberlastung.",
+       "title": "12A: Verkehrsüberlastung"
+      }
+     }
+    ],
+    "name": "I20261222-0007",
+    "owner": "WL",
+    "parentName": "I20261222-0007",
+    "priority": "1",
+    "reasonId": 46,
+    "reasonName": "Verkehrsüberlastung",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "12A"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 412,
+      "lineName": "12A",
+      "vehicleType": "ptBusCity"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-22T09:03:00.000+0100",
+     "lastUpdate": "2026-12-22T09:03:00.000+0100",
+     "resume": "2026-12-22T09:03:00.000+0100",
+     "start": "2026-12-22T09:03:00.000+0100"
+    },
+    "title": "12A: Verkehrsüberlastung"
    },
    {
     "alertCause": "undefined alert cause",

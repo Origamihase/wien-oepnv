@@ -374,6 +374,22 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
+    "title": "12A: Verkehrsüberlastung",
+    "description": "Linie 12A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsüberlastung.",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "d22f8a5721cb328952fc07b28fc40f91ea591ee68bafe657d779bd5fbff1b8bc",
+    "pubDate": "2026-12-22T09:03:00+01:00",
+    "starts_at": "2026-12-22T09:03:00+01:00",
+    "ends_at": null,
+    "_identity": "wl|störung|L=12A|D=2026-12-22|TK=12a verkehrsüberlastung",
+    "_wl_ids": [
+      "I20261222-0007"
+    ],
+    "_incident_start": "2026-12-22T09:03:00+01:00"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
     "title": "18: Haltestelle Stadionbrücke im Rahmen des Straßenbahn-Neubaus der Linie 18 aufgelassen. Bitte auf nahegelegene Haltestellen ausweichen.",
     "description": "Haltestelle Stadionbrücke im Rahmen des Straßenbahn-Neubaus der Linie 18 aufgelassen. Bitte auf nahegelegene Haltestellen ausweichen.",
     "link": "https://www.wienerlinien.at/betriebsinfo",
@@ -411,7 +427,7 @@
     "source": "Wiener Linien",
     "category": "Störung",
     "title": "U6: Rettungseinsatz",
-    "description": "Linie U6: Fahrtbehinderung in Richtung Floridsdorf. Voraussichtliche Dauer: 09:15 Uhr. Grund: Rettungseinsatz im Bereich Burggasse-Stadthalle.",
+    "description": "Linie U6: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
     "link": "https://www.wienerlinien.at/betriebsinfo",
     "guid": "ba296464d8cb0a7de2d8309c1a5dc8baec7b8773af9e356f95f0836432e33306",
     "pubDate": "2026-12-22T08:58:00+01:00",
