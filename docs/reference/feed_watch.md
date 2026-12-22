@@ -109,7 +109,7 @@ am TV steht.
 | `textlaenge` | 2 | die Beschreibung ohne Zeitzeile länger als 180 Zeichen ist | Schnitt in EasySignage |
 | `hoeflichkeitssatz` | 2 | „Wir bitten um Entschuldigung“ im Text steht | #1993 |
 | `quelle-leer` | Quelle | der Cache eines Anbieters leer ist, obwohl er in den letzten sieben Tagen im Median mindestens fünf Meldungen hatte | — |
-| `quelle-einbruch` | Quelle | eine Rohantwort (`data/raw/`) weniger als die Hälfte ihres Medians der letzten sieben Tagen hat (Median mindestens 10) | — |
+| `quelle-einbruch` | Quelle | eine Rohantwort (`data/raw/`) weniger als halb so viele Meldungen hat wie in den schwachen Stunden der letzten sieben Tage, dem Wert, den höchstens jeder zehnte Lauf unterschreitet (`SOURCE_QUIET_SHARE`; Median mindestens 10; bis 22.12.2026 galt die Hälfte des Medians) | WL ab 12.12.2026 (#2261), siehe unten |
 | `quelle-ohne-antwort` | Quelle | WL, ÖBB oder Baustellen seit mindestens zwei Stunden keine brauchbare Antwort gaben (Exit-Code des Abrufs nicht 0, der Feed läuft mit der letzten guten Antwort) oder der Stammstrecken-Abruf bei der VAO seit mindestens zwei Stunden keinen Erfolg hatte (`cache/stammstrecke/poll_status.json`, `last_success`) | WL 21.10.2026, siehe unten |
 | `vao-version` | Quelle | der Stammstrecken-Monitor in den letzten 45 Minuten die VAO-Version gewechselt hat (`cache/stammstrecke/vao_version.json`, `previous` → `version`, automatische Wahl seit 29.10.2026); meldet so den Lauf des Wechsels und den nächsten | v1.13.0 → v1.12.0 am 28.10.2026 |
 | `verwurf-sprung` | Quelle | der Anteil der beim Abruf verworfenen Meldungen (`data/raw/*/verworfen.json`) um mehr als 25 Prozentpunkte von seinem Median der letzten sieben Tage abweicht | — |
@@ -303,6 +303,53 @@ Linie 25. In den sechs anderen Fällen behält eine angekündigte Maßnahme
 ihren Titel (Demonstration am 10.10. und 22.10., „1/2/71/D: Veranstaltung“
 am 25.10., „1/2/71/D: Nationalfeiertag“ zweimal am 26.10.) oder verliert nur
 den Zusatz „& Fahrtbehinderung Veranstaltung“ (Linie 18, 08.11.).
+
+### Rückprüfung `quelle-einbruch` (2026-12-22)
+
+Entscheidung des Betreibers (Michael, 2026-12-22, 13:44 Wiener Zeit, Karte
+„Soll der Feed-Wächter nur noch bei einem echten Einbruch einer Quelle ein
+Issue öffnen?“): „Ja, Schwelle umstellen“.
+
+Anlass: Das Issue #2261 („Quelle liefert deutlich weniger“) ging vom 12. bis
+21.12.2026 26-mal auf und wieder zu, obwohl keine Quelle ausfiel. In der
+Nacht auf den 12.12. endeten die Gleisbauarbeiten der Linien 25, 26 und 27;
+mit ihren Dauer-Anzeigen sank die Zahl der WL-Störungen auf Dauer, in den
+schwachen Stunden von 26 auf 8. Im Lauf eines Tages schwankt sie um ein
+Mehrfaches (am 11.12. zwischen 24 und 191). Die Regel verglich jeden Lauf mit
+der Hälfte des Medians der letzten sieben Tage und fand deshalb schwache
+Stunden zu niedrig, bis der Median nach gut einer Woche gefolgt war.
+
+Seither ist der Vergleichswert die schwache Stunde der Quelle selbst: der
+Wert, den höchstens jeder zehnte Lauf der letzten sieben Tage unterschreitet.
+Beide Fassungen liefen über die Zählungen aller 3 486 Update-Läufe vom
+11.10.2026 01:31 bis 22.12. 13:31 (Wiener Zeit; Proben aus der Git-Historie
+von `data/feed_watch.json`), samt dem Öffnen und Schließen der Issues:
+
+| Vergleichswert | Läufe mit Fund | Issue geht auf |
+| --- | --- | --- |
+| Median (bis 22.12.) | 140 | 27-mal, ab 12.12. 02:00 |
+| schwache Stunden | 28 | 2-mal, 12.12. 02:30 und 12.12. 23:30 |
+
+Alle Funde betreffen die WL-Störungen. Die vier anderen Zählungen (WL-Hinweise,
+ÖBB, Baustellen als Linien und Punkte) schwanken wenig; für sie war und ist
+die Regel still.
+
+Nachgestellte Ausfälle, in jedem fünften Lauf eingesetzt, anteilig gefunden:
+
+| Antwort der WL-Störungen | Median | schwache Stunden |
+| --- | --- | --- |
+| leer oder eine Meldung | 100 % | 100 % |
+| ein Zehntel der echten Zahl | 99 % | 97 % |
+| ein Viertel der echten Zahl | 94 % | 83 % |
+
+Bei den anderen Zählungen finden beide Fassungen diese drei Fälle gleich oft.
+Die Regel ist also bei einer Antwort, die tagsüber nur zum Teil ankommt,
+etwas weniger empfindlich. Bleibt eine Antwort ganz aus, meldet das
+`quelle-ohne-antwort`.
+
+Geprüft und verworfen: das Minimum der sieben Tage (eine einzige zu kleine
+Antwort machte die Regel eine Woche lang blind) und der Median derselben
+Tageszeit (35 Öffnungen, die ersten schon am 29.11.).
 
 ## Eine Regel ergänzen
 

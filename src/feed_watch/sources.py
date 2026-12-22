@@ -24,6 +24,7 @@ from src.feed_watch.model import (
     SOURCE_DROP_FACTOR,
     SOURCE_DROP_MIN_REFERENCE,
     SOURCE_LABELS,
+    SOURCE_QUIET_SHARE,
     SOURCE_STALE,
     VAO_VERSION_REPORT,
     Finding,
@@ -98,6 +99,11 @@ def _discard_share(sample: Mapping[str, Any], provider: str) -> float | None:
     return int(discarded[provider]) / total if total else None
 
 
+def _quiet_level(counts: Sequence[float]) -> float:
+    """The count of a source in its quiet hours: at most one run in ten stays below it."""
+    return sorted(counts)[int(SOURCE_QUIET_SHARE * (len(counts) - 1))]
+
+
 def check_sources(sample: SourceSample, history: Sequence[Mapping[str, Any]], now: datetime) -> list[Finding]:
     """Compare this run's counts with the samples of the last seven days."""
     reference = [
@@ -133,10 +139,10 @@ def check_sources(sample: SourceSample, history: Sequence[Mapping[str, Any]], no
         past = values("raw", name)
         if not past:
             continue
-        usual = statistics.median(past)
-        if usual >= SOURCE_DROP_MIN_REFERENCE and count < SOURCE_DROP_FACTOR * usual:
+        quiet = _quiet_level(past)
+        if statistics.median(past) >= SOURCE_DROP_MIN_REFERENCE and count < SOURCE_DROP_FACTOR * quiet:
             findings.append(
-                Finding("quelle-einbruch", name, f"{count} Meldungen, üblich {usual:.0f}")
+                Finding("quelle-einbruch", name, f"{count} Meldungen, in schwachen Stunden sonst {quiet:.0f}")
             )
     current = {"raw": sample.raw, "discarded": sample.discarded}
     for provider in _DISCARD_BASE:
