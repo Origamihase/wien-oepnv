@@ -6,7 +6,7 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261223-0029-F01, I20261223-0030, I20261223-0027, I20261223-0028-F01, I20261223-0026-F01, I20261223-0024"
+    "trafficInfoNameList": "I20261223-0029-F01, I20261223-0027, I20261223-0028-F01, I20261223-0030-F01, I20261223-0024"
    },
    {
     "id": 3,
@@ -70,53 +70,6 @@
     "title": "1A: Verkehrsüberlastung"
    },
    {
-    "alertCause": "vehicle on the line",
-    "alertCauseId": 71,
-    "attributes": {
-     "relatedLineTypes": {
-      "40": "ptTram"
-     }
-    },
-    "description": "Linie 40: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 40: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 40: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 40: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "40: Falschparker"
-      }
-     }
-    ],
-    "location": "Währinger Straße 138",
-    "name": "I20261223-0026-F01",
-    "owner": "WL",
-    "parentName": "I20261223-0026",
-    "priority": "1",
-    "reasonId": 25,
-    "reasonName": "Falschparker",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "40"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 140,
-      "lineName": "40",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "status": "resolved",
-    "time": {
-     "created": "2026-12-23T18:21:00.000+0100",
-     "end": "2026-12-23T19:27:00.000+0100",
-     "lastUpdate": "2026-12-23T19:27:00.000+0100",
-     "resume": "2026-12-23T19:27:00.000+0100",
-     "start": "2026-12-23T18:06:00.000+0100"
-    },
-    "title": "40: Falschparker"
-   },
-   {
     "alertCause": "defective vehicle",
     "alertCauseId": 53,
     "attributes": {
@@ -158,7 +111,8 @@
     "status": "active",
     "time": {
      "created": "2026-12-23T18:29:00.000+0100",
-     "lastUpdate": "2026-12-23T18:29:00.000+0100",
+     "end": "2026-12-23T20:35:00.000+0100",
+     "lastUpdate": "2026-12-23T19:53:00.000+0100",
      "resume": "2026-12-23T18:29:00.000+0100",
      "start": "2026-12-23T18:29:00.000+0100"
     },
@@ -266,18 +220,18 @@
       "U1": "ptMetro"
      }
     },
-    "description": "Linie U1: Fahrtbehinderung in Richtung Oberlaa U. Voraussichtliche Dauer: 19:40 Uhr. Grund: Schadhaftes Fahrzeug im Haltestellenbereich Troststraße.",
-    "descriptionHTML": "<p><strong>Linie U1:</strong><br>Fahrtbehinderung in Richtung Oberlaa U.<br></p><p>Voraussichtliche Dauer: 19:40 Uhr.</p><p>Grund: Schadhaftes Fahrzeug im Haltestellenbereich Troststraße.</p>",
+    "description": "Linie U1: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie U1: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p><strong>Linie U1:</strong><br>Fahrtbehinderung in Richtung Oberlaa U.<br></p><p>Voraussichtliche Dauer: 19:40 Uhr.</p><p>Grund: Schadhaftes Fahrzeug im Haltestellenbereich Troststraße.</p>",
-       "descriptionPlain": "Linie U1: Fahrtbehinderung in Richtung Oberlaa U. Voraussichtliche Dauer: 19:40 Uhr. Grund: Schadhaftes Fahrzeug im Haltestellenbereich Troststraße.",
+       "descriptionHtml": "<p>Linie U1: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie U1: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
        "title": "U1: Schadhaftes Fahrzeug"
       }
      }
     ],
-    "name": "I20261223-0030",
+    "name": "I20261223-0030-F01",
     "owner": "WL",
     "parentName": "I20261223-0030",
     "priority": "1",
@@ -299,8 +253,9 @@
     ],
     "status": "active",
     "time": {
-     "created": "2026-12-23T19:30:00.000+0100",
-     "lastUpdate": "2026-12-23T19:30:00.000+0100",
+     "created": "2026-12-23T19:31:00.000+0100",
+     "lastUpdate": "2026-12-23T19:31:00.000+0100",
+     "resume": "2026-12-23T19:31:00.000+0100",
      "start": "2026-12-23T19:29:00.000+0100"
     },
     "title": "U1: Schadhaftes Fahrzeug"
