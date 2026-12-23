@@ -3,7 +3,7 @@
 # installs with ``--require-hashes``; regenerate with
 # ``bash scripts/lock_requirements.sh`` after a change here.
 -r requirements.in
-mypy>=2.4,<2.5
+mypy>=2.5.0,<2.6
 # Type stubs for the runtime libraries that ship no types, so the mypy runs
 # (mypy-strict.yml, the pre-commit hook, `python -m src.cli checks`) see the
 # same types everywhere; until 2026-11-01 CI ran without them and a type error
