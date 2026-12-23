@@ -341,9 +341,9 @@ wechselt, ändert die Konstante und erhöht die Epoche.
 Seit 2026-12-22 ist das der Commit `6f6b23ef` statt `1a922f3b`, der Revision,
 die der Update-Zyklus am 2026-10-01 um 17:01 geloggt hatte. Deren Gewichte
 liegen für PyTorch nur in einer `pytorch_model.bin` von 2020. Das liest torch
-seit 2.16.0 (17.12.2026) nicht mehr, und die Workflows installieren immer das
-neueste torch: `build-feed.yml` bei jedem Lauf, `update-cycle.yml` beim
-nächsten Neuaufbau seines venv. Der EN-Feed wäre dann auf Deutsch
+seit 2.16.0 (17.12.2026) nicht mehr, und die Workflows installierten damals
+immer das neueste torch: `build-feed.yml` bei jedem Lauf, `update-cycle.yml`
+beim nächsten Neuaufbau seines venv. Der EN-Feed wäre dann auf Deutsch
 zurückgefallen. `6f6b23ef` ist der direkte Nachfolger von Hugging Faces
 Konvertierungsbot (Pull Request 6 des Modell-Repositorys) und enthält
 dieselben Gewichte als `model.safetensors`; `use_safetensors=True` lässt kein
@@ -353,17 +353,29 @@ ist dieselbe, und 700 Feed-Texte seit 20.11. lauten mit torch 2.15.0 und
 bleibt die Epoche.
 
 `torch` steht **absichtlich nicht** in `requirements.txt` — es ist ein
-mehrere hundert MB schweres Backend, das nur der EN-Pfad braucht. Alle
-drei feed-schreibenden Workflows installieren es deshalb getrennt und
-CPU-only, auf zwei verschiedenen Wegen:
+mehrere hundert MB schweres Backend, das nur der EN-Pfad braucht, und kommt
+als CPU-Ausgabe vom PyTorch-Index. Seit 2026-12-23 (Code-Audit 2026-12-22,
+Fund D; Betreiberentscheidung) steht es mit fester Version und Prüfsumme in
+einer eigenen Lock-Datei, `requirements-torch.txt` (`torch==2.16.0+cpu`,
+Index `https://download.pytorch.org/whl/cpu`). Alle drei feed-schreibenden
+Workflows installieren sie mit `pip install --require-hashes --no-deps -r
+requirements-torch.txt` vor `requirements.txt`, das die Abhängigkeiten von
+torch mit festhält, auf zwei verschiedenen Wegen:
 
 * `build-feed.yml` und `manual-full-refresh.yml` als eigener Schritt
   *Install PyTorch (CPU-only)*,
-* `update-cycle.yml` innerhalb des gecachten venv (`.venv/bin/pip install
-  torch --index-url https://download.pytorch.org/whl/cpu`) — der
-  Cache-Schlüssel dort bezieht die Workflow-Datei bewusst mit ein, weil ein
+* `update-cycle.yml` innerhalb des gecachten venv — der Cache-Schlüssel dort
+  bezieht beide Lock-Dateien und die Workflow-Datei bewusst mit ein, weil ein
   früherer Schlüssel die `torch`-Zeile nicht abdeckte und der EN-Feed nach
-  einem Cache-Treffer ohne Backend dastand.
+  einem Cache-Treffer ohne Backend dastand. Fehlt torch im venv trotzdem,
+  installiert `scripts/cycle/ensure_torch.sh` es aus derselben Datei nach.
+
+Bis 2026-12-23 nahm `build-feed.yml` bei jedem Lauf das neueste torch, und
+das venv von `update-cycle.yml` behielt das seines letzten Neuaufbaus; so
+erreichte torch 2.16.0 einen Build, ohne dass ein Pull Request es geprüft
+hatte. Eine neue Version kommt jetzt nur über einen Pull Request, in dem
+`lock-check.yml` das Modell mit ihr lädt und drei Feed-Sätze übersetzt
+([Entwicklung, Teil 4](development-teil-4.md), „Lock-Dateien“).
 
 Alle drei cachen zusätzlich den Hugging-Face-Hub, damit das Modell nicht bei
 jedem Lauf neu geladen wird. Ist die Pipeline nicht verfügbar, liefert

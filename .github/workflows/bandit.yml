@@ -58,11 +58,16 @@ jobs:
         with:
           python-version: '3.11'
           cache: 'pip'
+          cache-dependency-path: requirements-bandit.txt
 
+      # Bandit with its SARIF formatter from its own small lock file
+      # (requirements-bandit.txt, hash-checked by install-deps), so the scan
+      # does not install the whole project and no new release changes it
+      # unseen.
       - name: Install dependencies
-        run: |
-          python -m pip install --upgrade pip
-          pip install "bandit[sarif]>=1.9.4,<2.0"
+        uses: ./.github/actions/install-deps
+        with:
+          requirements: requirements-bandit.txt
 
       - name: Run Bandit Security Scan
         run: bandit -r src/ -f sarif -o bandit-results.sarif

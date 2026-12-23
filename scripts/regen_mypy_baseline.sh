@@ -22,7 +22,7 @@ cd "$REPO_ROOT"
 
 # Install what CI installs: mypy and the stubs from requirements-dev.txt,
 # with the same interpreter that runs mypy below.
-python3 -m pip install -q -r requirements-dev.txt
+python3 -m pip install -q --require-hashes -r requirements-dev.txt
 
 CURRENT="$(mktemp)"
 trap 'rm -f "$CURRENT"' EXIT

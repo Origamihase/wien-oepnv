@@ -19,8 +19,9 @@
 # actions/cache restore-keys widening, …), this step heals it
 # before the feed-build step runs and writes ``[Partially
 # translated]`` markers into ``docs/feed.en.xml``. The ``--index-url``
-# pin keeps the CPU-only wheel; without it pip would resolve
-# against PyPI default and pull the multi-GiB CUDA build.
+# pin (since 2026-12-23 in requirements-torch.txt) keeps the CPU-only
+# wheel; without it pip would resolve against PyPI default and pull
+# the multi-GiB CUDA build.
 #
 # Shell options: the step's ``shell: bash`` ran the code with ``-e`` and
 # ``-o pipefail``. ``bash <file>`` sets neither, so ``set -e`` comes first;
@@ -37,10 +38,12 @@ if python -c "import torch" 2>/dev/null; then
   exit 0
 fi
 # Genuinely missing: install the CPU-only wheel with a short
-# retry so an index blip doesn't fail the tick. The ``--index-url``
-# pin keeps the CPU wheel (else pip pulls the multi-GiB CUDA build).
+# retry so an index blip doesn't fail the tick. The lock file names the
+# version, its sha256 and the PyTorch CPU index (else pip pulls the
+# multi-GiB CUDA build); ``--no-deps`` because the venv already holds
+# torch's dependencies from requirements.txt (both locks since 2026-12-23).
 for attempt in 1 2 3; do
-  if pip install torch --index-url https://download.pytorch.org/whl/cpu; then
+  if pip install --require-hashes --no-deps -r requirements-torch.txt; then
     echo "torch installed on attempt ${attempt}/3."
     exit 0
   fi

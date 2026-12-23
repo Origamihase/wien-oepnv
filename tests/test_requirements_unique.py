@@ -9,6 +9,10 @@ turns the next such merge red on the PR.
 
 Mutation checked: a second ``hypothesis>=6.152.4`` line in
 ``requirements-dev.txt`` → ``test_no_package_is_listed_twice`` names it.
+
+Since 2026-12-23 the ranges stand in ``requirements*.in`` and the
+``requirements*.txt`` files are lock files written by pip-compile
+(``tests/test_lock_files.py``); the test reads both kinds.
 """
 
 from __future__ import annotations
@@ -19,7 +23,7 @@ from pathlib import Path
 import pytest
 
 ROOT = Path(__file__).resolve().parents[1]
-FILES = sorted(ROOT.glob("requirements*.txt"))
+FILES = sorted([*ROOT.glob("requirements*.in"), *ROOT.glob("requirements*.txt")])
 _NAME_RE = re.compile(r"^([A-Za-z0-9][A-Za-z0-9._-]*)")
 
 
@@ -44,7 +48,10 @@ def _entries(path: Path, seen_files: set[Path] | None = None) -> list[tuple[str,
 
 
 def test_the_files_exist() -> None:
-    assert {p.name for p in FILES} >= {"requirements.txt", "requirements-dev.txt"}
+    assert {p.name for p in FILES} >= {
+        "requirements.in", "requirements-dev.in", "requirements-bandit.in",
+        "requirements.txt", "requirements-dev.txt", "requirements-bandit.txt", "requirements-torch.txt",
+    }
 
 
 @pytest.mark.parametrize("path", FILES, ids=lambda p: p.name)

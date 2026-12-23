@@ -85,6 +85,12 @@ def _step_text(step: dict[str, object]) -> str:
     return "\n".join(parts)
 
 
+#: Since 2026-12-23 torch comes from its lock file (code audit 2026-12-22,
+#: finding D): version and sha256 of the CPU wheel and the PyTorch CPU index
+#: stand in requirements-torch.txt (its shape: tests/test_lock_files.py).
+_TORCH_INSTALL = "pip install --require-hashes --no-deps -r requirements-torch.txt"
+
+
 @pytest.mark.parametrize("workflow_name", _FEED_BUILD_WORKFLOWS)
 def test_feed_workflow_installs_torch_cpu_only(workflow_name: str) -> None:
     """Every feed-producing workflow must install the CPU-only PyTorch
@@ -94,17 +100,15 @@ def test_feed_workflow_installs_torch_cpu_only(workflow_name: str) -> None:
     marker."""
     workflow = _workflow_yaml(workflow_name)
     blob = "\n".join(_step_text(step) for step in _iter_steps(workflow))
-    assert "pytorch.org/whl/cpu" in blob, (
-        f"{workflow_name} does not install the CPU-only torch wheel; "
+    assert _TORCH_INSTALL in blob, (
+        f"{workflow_name} does not install the locked CPU-only torch wheel; "
         f"the EN feed will degrade to '[Partially translated]' for every "
         f"item produced by this workflow. Add a step that runs "
-        f"`pip install torch --index-url "
-        f"https://download.pytorch.org/whl/cpu`."
+        f"`{_TORCH_INSTALL}`."
     )
-    assert "torch" in blob.lower(), (
-        f"{workflow_name} mentions the PyTorch CPU index but the literal "
-        f"``torch`` package is missing from the install command."
-    )
+    lock = (REPO_ROOT / "requirements-torch.txt").read_text(encoding="utf-8").splitlines()
+    assert "--index-url https://download.pytorch.org/whl/cpu" in lock
+    assert any(line.startswith("torch==") and line.split()[0].endswith("+cpu") for line in lock)
 
 
 @pytest.mark.parametrize("workflow_name", _FEED_BUILD_WORKFLOWS)

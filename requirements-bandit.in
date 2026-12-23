@@ -1,0 +1,4 @@
+# The Bandit scan of ``bandit.yml`` (SARIF upload to code scanning). Its own
+# small lock, ``requirements-bandit.txt``, so the scan does not install the
+# whole project; the version follows requirements-dev.in.
+bandit[sarif]>=1.9.4,<2.0

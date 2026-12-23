@@ -49,7 +49,9 @@ STEP_SHELL: dict[str | None, list[str]] = {
     "bash": ["bash", "--noprofile", "--norc", "-eo", "pipefail", "-c"],
     None: ["bash", "-e", "-c"],
 }
-CPU_WHEEL = "pip install torch --index-url https://download.pytorch.org/whl/cpu"
+#: Since 2026-12-23 from its lock file: version, sha256 and the PyTorch CPU
+#: index stand in requirements-torch.txt (tests/test_lock_files.py).
+TORCH_INSTALL = "pip install --require-hashes --no-deps -r requirements-torch.txt"
 PART = " — cache refreshed, that part taken from its last good answer in data/raw/."
 STALE = " — last committed cache will be used by feed build."
 
@@ -244,15 +246,15 @@ def test_torch_in_the_venv_costs_no_install(tmp_path: Path) -> None:
     assert "torch already present" in result.stdout
 
 
-def test_missing_torch_is_installed_from_the_cpu_index_with_retries(tmp_path: Path) -> None:
+def test_missing_torch_is_installed_from_its_lock_with_retries(tmp_path: Path) -> None:
     result, calls = _torch(tmp_path, present=False, pip_codes=[1, 0])
     assert result.returncode == 0
-    assert calls == ["python -c import torch", CPU_WHEEL, "sleep 3", CPU_WHEEL]
+    assert calls == ["python -c import torch", TORCH_INSTALL, "sleep 3", TORCH_INSTALL]
     assert "torch installed on attempt 2/3." in result.stdout
 
 
 def test_torch_that_cannot_be_installed_only_warns(tmp_path: Path) -> None:
     result, calls = _torch(tmp_path, present=False, pip_codes=[1, 1, 1])
     assert result.returncode == 0  # the EN feed degrades for one tick; the cycle goes on
-    assert calls == ["python -c import torch", CPU_WHEEL, "sleep 3", CPU_WHEEL, "sleep 6", CPU_WHEEL, "sleep 9"]
+    assert calls == ["python -c import torch", TORCH_INSTALL, "sleep 3", TORCH_INSTALL, "sleep 6", TORCH_INSTALL, "sleep 9"]
     assert "::warning title=torch-install::torch still missing after 3 attempts" in result.stdout
