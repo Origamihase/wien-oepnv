@@ -2,5 +2,66 @@
  "version": 1,
  "description": "Display-board tickers (stoerungkurz) of Wiener-Linien incidents WL marked resolved. src/providers/wl_resolved.py drops them while WL still sends them; key = name|start|title. owners: name|start of each ticker -> the incident its start dates, the ticker's title then and, for a ticker rewritten for a newer incident, that incident's begin (rewritten_starts).",
  "tickers": [],
- "owners": {}
+ "owners": {
+  "R1930-111|2026-12-23T15:18:25.000+0100": {
+   "incident": "I20261223-0020",
+   "title": "Rettungseinsatz\nUmleitung ab Quellenplatz über Linien O und D"
+  },
+  "R1931-111|2026-12-23T15:18:25.000+0100": {
+   "incident": "I20261223-0020",
+   "title": "Rettungseinsatz\nUmleitung ab Quellenplatz über Linien O und D"
+  },
+  "R1932-111|2026-12-23T15:18:25.000+0100": {
+   "incident": "I20261223-0020",
+   "title": "Rettungseinsatz\nUmleitung ab Quellenplatz über Linien O und D"
+  },
+  "R1933-111|2026-12-23T15:18:25.000+0100": {
+   "incident": "I20261223-0020",
+   "title": "Rettungseinsatz\nUmleitung ab Quellenplatz über Linien O und D"
+  },
+  "R2259-111|2026-12-23T15:18:24.000+0100": {
+   "incident": "I20261223-0020",
+   "title": "Rettungseinsatz\nUmleitung ab Quellenplatz über Linien O und D"
+  },
+  "R2260-111|2026-12-23T15:18:24.000+0100": {
+   "incident": "I20261223-0020",
+   "title": "Rettungseinsatz\nUmleitung ab Quellenplatz über Linien O und D"
+  },
+  "R398-106|2026-12-23T15:17:56.000+0100": {
+   "incident": "I20261223-0020",
+   "title": "Rettungseinsatz\nBetrieb nur bis Reumannplatz"
+  },
+  "R399-106|2026-12-23T15:17:56.000+0100": {
+   "incident": "I20261223-0020",
+   "title": "Rettungseinsatz\nBetrieb nur bis Reumannplatz"
+  },
+  "R400-106|2026-12-23T15:17:56.000+0100": {
+   "incident": "I20261223-0020",
+   "title": "Rettungseinsatz\nBetrieb nur bis Reumannplatz"
+  },
+  "R401-106|2026-12-23T15:17:56.000+0100": {
+   "incident": "I20261223-0020",
+   "title": "Rettungseinsatz\nBetrieb nur bis Reumannplatz"
+  },
+  "R402-106|2026-12-23T15:17:56.000+0100": {
+   "incident": "I20261223-0020",
+   "title": "Rettungseinsatz\nBetrieb nur bis Reumannplatz"
+  },
+  "R403-106|2026-12-23T15:17:56.000+0100": {
+   "incident": "I20261223-0020",
+   "title": "Rettungseinsatz\nBetrieb nur bis Reumannplatz"
+  },
+  "R404-106|2026-12-23T15:17:56.000+0100": {
+   "incident": "I20261223-0020",
+   "title": "Rettungseinsatz\nBetrieb nur bis Reumannplatz"
+  },
+  "R404-111|2026-12-23T15:18:56.000+0100": {
+   "incident": "I20261223-0020",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  },
+  "R407-106|2026-12-23T15:17:56.000+0100": {
+   "incident": "I20261223-0020",
+   "title": "Rettungseinsatz\nBetrieb nur bis Reumannplatz"
+  }
+ }
 }
