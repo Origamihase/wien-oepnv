@@ -1,114 +1,52 @@
 name: DNS-Probe (einmalig)
 
-# Einmalige Messung auf dem Runner, wird nicht gemergt: Warum lehnt die
-# Adressprüfung api.github.com dort manchmal ab? Derselbe Ablauf wie im
-# Update-Lauf: Der Runner fragt den Namen beim Start, unser Code 40 s später.
+# Einmalige Messung auf dem Runner, wird nicht gemergt: Auf manchen Rechnern
+# antwortet die Namensauflösung für api.github.com mit 127.0.0.2. Was steht
+# dahinter, und mit welchem Zertifikat?
 on:
   push:
     branches: [claude/project-thread-z0s4tp]
     paths: ['.github/workflows/dns-probe.yml']
 
-permissions:
-  contents: read
+permissions: {}
 
 jobs:
   probe:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 4
     strategy:
       fail-fast: false
       matrix:
         n: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
     steps:
-      - name: Zustand beim Start
-        run: |
-          echo "T0=$(date +%s)" >> "$GITHUB_ENV"
-          echo "API-URL: $GITHUB_API_URL"; grep '^hosts' /etc/nsswitch.conf; grep -i github /etc/hosts || echo "kein GitHub-Eintrag in /etc/hosts"
-          sudo resolvectl show-cache --json=short > /tmp/start.json 2>/tmp/start.err || cat /tmp/start.err
-          python3 - <<'PY'
-          import json
-          raw = open("/tmp/start.json").read()
-          try: data = json.loads(raw)
-          except ValueError: data = [json.loads(l) for l in raw.splitlines() if l.strip()]
-          def walk(x):
-              if isinstance(x, dict):
-                  if "key" in x: yield x
-                  else:
-                      for v in x.values(): yield from walk(v)
-              elif isinstance(x, list):
-                  for v in x: yield from walk(v)
-          hits = [e for e in walk(data) if "github.com" in json.dumps(e.get("key"))]
-          print(f"SPEICHER beim Start: {len(hits)} Einträge zu github.com")
-          for e in hits: print("   ", json.dumps(e)[:600])
-          PY
-      - uses: actions/checkout@9c091bb21b7c1c1d1991bb908d89e4e9dddfe3e0 # v7.0.0
-        with:
-          persist-credentials: false
-      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
-        with:
-          python-version: '3.11'
       - name: Messung
         run: |
-          pip -q install dnspython==2.9.2
-          cat > /tmp/probe2.py <<'PY'
-          import importlib.util, json, os, socket, subprocess, sys, time
-          import dns.message, dns.query, dns.rcode, dns.resolver
-          spec = importlib.util.spec_from_file_location("http_safety", "src/utils/http_safety/__init__.py", submodule_search_locations=["src/utils/http_safety"])
-          sys.modules["http_safety"] = pkg = importlib.util.module_from_spec(spec); spec.loader.exec_module(pkg)
-          from http_safety.url_guard import validate_http_url
-          T0 = float(os.environ["T0"]); NAME = "api.github.com"; STUB, UP = "127.0.0.53", "168.63.129.16"
-          URL = f"https://{NAME}/repos/{os.environ['GITHUB_REPOSITORY']}/issues"
-          since = lambda: f"+{time.time() - T0:5.1f} s"
-          one = lambda m: " / ".join(l for l in m.to_text().splitlines() if l and not l.startswith("id "))[:900]
-          real, seen = dns.resolver.Resolver.resolve, []
-          def traced(self, name, typ, *a, **k):
-              t = time.perf_counter()
-              try:
-                  r = real(self, name, typ, *a, **k); seen.append(f"{typ}: {[x.to_text() for x in r]} in {(time.perf_counter() - t) * 1000:.0f} ms | {one(r.response)}"); return r
-              except Exception as e:
-                  kw = getattr(e, "kwargs", {}); m = kw.get("response") or next(iter((kw.get("responses") or {}).values()), None)
-                  if m is None: m = next((x[4] for x in kw.get("errors") or [] if x[4] is not None), None)
-                  seen.append(f"{typ}: {type(e).__name__} {str(e)[:300]} in {(time.perf_counter() - t) * 1000:.0f} ms | {one(m) if m else 'keine Nachricht'}"); raise
-          dns.resolver.Resolver.resolve = traced
-          def cache(label):
-              out = subprocess.run(["sudo", "resolvectl", "show-cache", "--json=short"], capture_output=True, text=True).stdout
-              i = 0; print(f"{since()} SPEICHER {label}:")
-              dec = json.JSONDecoder()
-              def walk(x):
-                  if isinstance(x, dict):
-                      if "key" in x: yield x
-                      else:
-                          for v in x.values(): yield from walk(v)
-                  elif isinstance(x, list):
-                      for v in x: yield from walk(v)
-              for line in out.splitlines():
-                  try: d = json.loads(line)
-                  except ValueError: continue
-                  for e in walk(d):
-                      if "github.com" in json.dumps(e): print("    ", json.dumps(e)[:500])
-          def raw(server, typ):
-              t = time.perf_counter()
-              try: m = dns.query.udp(dns.message.make_query(NAME, typ, use_edns=0), server, timeout=3); return f"{dns.rcode.to_text(m.rcode())} | {one(m)}"
-              except Exception as e: return f"{type(e).__name__} {e}"
-          def check(label):
-              seen.clear(); ok = validate_http_url(URL)
-              print(f"{since()} {label}: {'ok' if ok else 'ABGELEHNT'}", *(f"\n     {s}" for s in seen), flush=True)
-              return bool(ok)
-          def follow():
-              cache("nach der Ablehnung"); t = time.time()
-              print("     Stub AAAA", raw(STUB, "AAAA")); print("     direkt A", raw(UP, "A")); print("     direkt AAAA", raw(UP, "AAAA"), flush=True)
-              for at in (0.5, 1, 2, 3, 5, 8, 10.5, 12, 15, 20, 28, 40):
-                  time.sleep(max(0, at - (time.time() - t))); seen.clear(); ok = validate_http_url(URL)
-                  print(f"     nach {at:4} s: {'ok' if ok else 'ABGELEHNT'} {seen[0][:90] if seen else ''}", flush=True)
-              cache("am Ende")
-          while time.time() < T0 + 40: time.sleep(0.2)
-          bad = not check("wie im Update-Lauf")
-          if bad: follow()
-          for typ in ("A", "AAAA"): print(f"     direkt {typ}", raw(UP, typ))
-          subprocess.run(["sudo", "resolvectl", "flush-caches"], check=False)
-          print(since(), "Runner nachgeahmt:", sorted({a[4][0] for a in socket.getaddrinfo(NAME, 443, type=socket.SOCK_STREAM)}), flush=True); cache("danach")
-          time.sleep(40)
-          if not check("40 s nach dem nachgeahmten Runner"): bad = True; follow()
-          print("ERGEBNIS:", "Fehler gefangen" if bad else "kein Fehler")
+          set +e
+          look() { python3 - "$1" <<'PY'
+          import socket, sys
+          for n in sys.argv[1].split():
+              try: print(f"   {n}: {sorted({a[4][0] for a in socket.getaddrinfo(n, 443, socket.AF_INET, socket.SOCK_STREAM)})}")
+              except OSError as e: print(f"   {n}: {e}")
           PY
-          python /tmp/probe2.py
+          }
+          echo "ANFANG $(date +%T)"; look "api.github.com"
+          sleep 12; echo "NACH 12 s $(date +%T)"; look "api.github.com github.com codeload.github.com uploads.github.com raw.githubusercontent.com objects.githubusercontent.com ghcr.io pypi.org files.pythonhosted.org huggingface.co data.wien.gv.at www.wienerlinien.at fahrplan.oebb.at"
+          IP=$(python3 -c "import socket; print(socket.gethostbyname('api.github.com'))")
+          UP=$(python3 -c "
+          import random, socket, struct
+          q = struct.pack('>HHHHHH', random.randrange(65536), 256, 1, 0, 0, 0) + b''.join(bytes([len(p)]) + p.encode() for p in 'api.github.com'.split('.')) + b'\0' + struct.pack('>HH', 1, 1)
+          s = socket.socket(socket.AF_INET, socket.SOCK_DGRAM); s.settimeout(3); s.sendto(q, ('168.63.129.16', 53)); print('.'.join(map(str, s.recv(512)[-4:])))" 2>/dev/null || true)
+          case "$IP" in 127.*) echo "ERGEBNIS: umgeleitet auf $IP, direkt wäre $UP";; *) echo "ERGEBNIS: nicht umgeleitet ($IP)";; esac
+          echo "UMGEBUNG:"; env | grep -i "^[a-z_]*\(proxy\|ca_bundle\|ca_certs\|cert_file\|cert_dir\|api_url\)[a-z_]*=" || echo "   keine Proxy- oder CA-Variablen"
+          echo "LAUSCHER:"; sudo ss -ltnup | grep -E "127\.0\.0\.|:53 |:443 " | sed 's/  */ /g; s/^/   /'
+          echo "UMLENKREGELN:"; (sudo iptables-save -t nat; sudo nft list ruleset) 2>/dev/null | grep -iE "127\.0\.0|dport (53|443)|redirect|dnat" | sort -u | head -20 | sed 's/^/   /'
+          echo "RESOLVER:"; grep -v '^#' /etc/resolv.conf | sed 's/^/   /'; sudo ls -la /etc/systemd/resolved.conf.d /run/systemd/resolved.conf.d 2>/dev/null | sed 's/^/   /'
+          echo "EIGENE CA-DATEIEN:"; ls -la /usr/local/share/ca-certificates 2>/dev/null | tail -n +4 | sed 's/^/   /'
+          cert() { echo | timeout 10 openssl s_client -connect "$1:443" -servername api.github.com 2>/dev/null | openssl x509 -noout -subject -issuer -enddate -fingerprint -sha256 2>&1 | sed 's/^/   /'; }
+          web() { curl -sS -m 10 -o /tmp/b -D /tmp/h -w "   %{http_code} von %{remote_ip}, TLS-Prüfung %{ssl_verify_result}, %{time_total} s\n" "$@" 2>&1; head -c 80 /tmp/b | sed 's/^/   /'; echo; grep -iE '^(server|via|x-github-request-id|x-[a-z-]*(proxy|cache)[a-z-]*):' /tmp/h | cut -c1-140 | sed 's/^/   /'; rm -f /tmp/b /tmp/h; }
+          echo "ZERTIFIKAT über den Namen ($IP):"; cert "$IP"; echo "ANFRAGE über den Namen:"; web https://api.github.com/zen
+          if [ -n "$UP" ] && [ "$UP" != "$IP" ]; then echo "ZERTIFIKAT direkt ($UP):"; cert "$UP"; echo "ANFRAGE direkt:"; web --resolve "api.github.com:443:$UP" https://api.github.com/zen; fi
+          python3 -m venv /tmp/v && /tmp/v/bin/pip -q install requests && /tmp/v/bin/python -c "
+          import requests, certifi
+          r = requests.get('https://api.github.com/zen', timeout=10); print('PYTHON requests mit certifi:', r.status_code, certifi.where())" 2>&1 | tail -1
+          echo "DIENST:"; ps -eo pid,user,lstart,args | grep -iE "proxy|provjobd|hosted-compute|agent" | grep -v "grep\|kworker" | cut -c1-200 | head -12 | sed 's/^/   /'
