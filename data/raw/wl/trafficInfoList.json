@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261223-0014, I20261223-0016-F02, I20261223-0017, I20261223-0012-F01, I20261223-0010-F01, I20261223-0016-F01, I20261223-0018-F01, I20261223-0018, I20261223-0013"
+    "trafficInfoNameList": "I20261223-0016-F02, I20261223-0010-F01, I20261223-0017, I20261223-0012-F01, I20261223-0016-F01, I20261223-0019-F01"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R3886-480, R293-474, R2254-0, R1926-0, R1925-0, R340-170, R341-170, R343-170, R335-170, R337-170, R336-170, R339-170, R2645-170, R415-111, R416-111, R418-111, R420-111, R421-111, R3434-111, R423-111, R422-111, R2584-111, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R3886-480, R293-474, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -64,8 +64,8 @@
     "status": "active",
     "time": {
      "created": "2026-12-23T13:28:00.000+0100",
-     "lastUpdate": "2026-12-23T13:28:00.000+0100",
-     "resume": "2026-12-23T13:28:00.000+0100",
+     "end": "2026-12-23T15:12:00.000+0100",
+     "lastUpdate": "2026-12-23T14:38:00.000+0100",
      "start": "2026-12-23T12:20:00.000+0100"
     },
     "title": "14A: Feuerwehreinsatz"
@@ -117,96 +117,6 @@
      "start": "2026-12-23T12:49:00.000+0100"
     },
     "title": "U1: Polizeieinsatz"
-   },
-   {
-    "alertCause": "heavy traffic",
-    "alertCauseId": 60,
-    "attributes": {
-     "relatedLineTypes": {
-      "26A": "ptBusCity"
-     }
-    },
-    "description": "Linie 26A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsüberlastung.",
-    "descriptionHTML": "<p>Linie 26A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Verkehrsüberlastung.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 26A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Verkehrsüberlastung.</p>",
-       "descriptionPlain": "Linie 26A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsüberlastung.",
-       "title": "26A: Verkehrsüberlastung"
-      }
-     }
-    ],
-    "name": "I20261223-0013",
-    "owner": "WL",
-    "parentName": "I20261223-0013",
-    "priority": "1",
-    "reasonId": 46,
-    "reasonName": "Verkehrsüberlastung",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "26A"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 426,
-      "lineName": "26A",
-      "vehicleType": "ptBusCity"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-23T13:30:00.000+0100",
-     "lastUpdate": "2026-12-23T13:30:00.000+0100",
-     "resume": "2026-12-23T13:30:00.000+0100",
-     "start": "2026-12-23T13:30:00.000+0100"
-    },
-    "title": "26A: Verkehrsüberlastung"
-   },
-   {
-    "alertCause": "emergency medical services",
-    "alertCauseId": 14,
-    "attributes": {
-     "relatedLineTypes": {
-      "17A": "ptBusCity"
-     }
-    },
-    "description": "Linie 17A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Rettungseinsatz.",
-    "descriptionHTML": "<p>Linie 17A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Rettungseinsatz.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 17A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Rettungseinsatz.</p>",
-       "descriptionPlain": "Linie 17A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Rettungseinsatz.",
-       "title": "17A: Rettungseinsatz"
-      }
-     }
-    ],
-    "name": "I20261223-0014",
-    "owner": "WL",
-    "parentName": "I20261223-0014",
-    "priority": "1",
-    "reasonId": 9,
-    "reasonName": "Rettungseinsatz",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "17A"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 417,
-      "lineName": "17A",
-      "vehicleType": "ptBusCity"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-23T13:38:00.000+0100",
-     "lastUpdate": "2026-12-23T13:38:00.000+0100",
-     "resume": "2026-12-23T13:38:00.000+0100",
-     "start": "2026-12-23T13:38:00.000+0100"
-    },
-    "title": "17A: Rettungseinsatz"
    },
    {
     "alertCause": "emergency medical services",
@@ -312,13 +222,13 @@
       "7A": "ptBusCity"
      }
     },
-    "description": "Die Linie 7A wird in Richtung Reumannplatz U zwischen Belgradplatz und Herzgasse örtlich umgeleitet.Voraussichtliche Dauer: 15:00 Uhr.Grund: Rettungseinsatz im Bereich Inzersdorfer Straße 74.",
-    "descriptionHTML": "<p>Die Linie 7A wird in Richtung Reumannplatz U zwischen Belgradplatz und Herzgasse örtlich umgeleitet.</p><p>Voraussichtliche Dauer: 15:00 Uhr.</p><p>Grund: Rettungseinsatz im Bereich Inzersdorfer Straße 74.</p>",
+    "description": "Die Linie 7A wird in Richtung Reumannplatz U zwischen Belgradplatz und Herzgasse örtlich umgeleitet.Voraussichtliche Dauer: 15:30 Uhr.Grund: Rettungseinsatz im Bereich Inzersdorfer Straße 74.",
+    "descriptionHTML": "<p>Die Linie 7A wird in Richtung Reumannplatz U zwischen Belgradplatz und Herzgasse örtlich umgeleitet.</p><p>Voraussichtliche Dauer: 15:30 Uhr.</p><p>Grund: Rettungseinsatz im Bereich Inzersdorfer Straße 74.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p>Die Linie 7A wird in Richtung Reumannplatz U zwischen Belgradplatz und Herzgasse örtlich umgeleitet.</p><p>Voraussichtliche Dauer: 15:00 Uhr.</p><p>Grund: Rettungseinsatz im Bereich Inzersdorfer Straße 74.</p>",
-       "descriptionPlain": "Die Linie 7A wird in Richtung Reumannplatz U zwischen Belgradplatz und Herzgasse örtlich umgeleitet.Voraussichtliche Dauer: 15:00 Uhr.Grund: Rettungseinsatz im Bereich Inzersdorfer Straße 74.",
+       "descriptionHtml": "<p>Die Linie 7A wird in Richtung Reumannplatz U zwischen Belgradplatz und Herzgasse örtlich umgeleitet.</p><p>Voraussichtliche Dauer: 15:30 Uhr.</p><p>Grund: Rettungseinsatz im Bereich Inzersdorfer Straße 74.</p>",
+       "descriptionPlain": "Die Linie 7A wird in Richtung Reumannplatz U zwischen Belgradplatz und Herzgasse örtlich umgeleitet.Voraussichtliche Dauer: 15:30 Uhr.Grund: Rettungseinsatz im Bereich Inzersdorfer Straße 74.",
        "title": "7A: Rettungseinsatz"
       }
      }
@@ -344,63 +254,14 @@
     "status": "active",
     "time": {
      "created": "2026-12-23T14:22:00.000+0100",
-     "lastUpdate": "2026-12-23T14:23:00.000+0100",
+     "lastUpdate": "2026-12-23T14:54:00.000+0100",
      "start": "2026-12-23T14:20:00.000+0100"
     },
     "title": "7A: Rettungseinsatz"
    },
    {
-    "alertCause": "emergency medical services",
-    "alertCauseId": 14,
-    "attributes": {
-     "relatedLineTypes": {
-      "U6": "ptMetro"
-     }
-    },
-    "description": "Linie U6: Fahrtbehinderung in Richtung Floridsdorf. Voraussichtliche Dauer: 14:50 Uhr. Grund: Rettungseinsatz im Haltestellenbereich Währinger Straße - Volksoper.",
-    "descriptionHTML": "<p><strong>Linie U6:</strong><br>Fahrtbehinderung in Richtung Floridsdorf.<br></p><p>Voraussichtliche Dauer: 14:50 Uhr.</p><p>Grund: Rettungseinsatz im Haltestellenbereich Währinger Straße - Volksoper.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p><strong>Linie U6:</strong><br>Fahrtbehinderung in Richtung Floridsdorf.<br></p><p>Voraussichtliche Dauer: 14:50 Uhr.</p><p>Grund: Rettungseinsatz im Haltestellenbereich Währinger Straße - Volksoper.</p>",
-       "descriptionPlain": "Linie U6: Fahrtbehinderung in Richtung Floridsdorf. Voraussichtliche Dauer: 14:50 Uhr. Grund: Rettungseinsatz im Haltestellenbereich Währinger Straße - Volksoper.",
-       "title": "U6: Rettungseinsatz"
-      }
-     }
-    ],
-    "name": "I20261223-0018",
-    "owner": "WL",
-    "parentName": "I20261223-0018",
-    "priority": "1",
-    "reasonId": 9,
-    "reasonName": "Rettungseinsatz",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "U6"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 306,
-      "lineName": "U6",
-      "vehicleType": "ptMetro"
-     }
-    ],
-    "relatedStops": [
-     4625
-    ],
-    "status": "resolved",
-    "time": {
-     "created": "2026-12-23T14:24:00.000+0100",
-     "end": "2026-12-23T14:29:00.000+0100",
-     "lastUpdate": "2026-12-23T14:29:00.000+0100",
-     "resume": "2026-12-23T14:29:00.000+0100",
-     "start": "2026-12-23T14:23:00.000+0100"
-    },
-    "title": "U6: Rettungseinsatz"
-   },
-   {
-    "alertCause": "emergency medical services",
-    "alertCauseId": 14,
+    "alertCause": "defective vehicle",
+    "alertCauseId": 53,
     "attributes": {
      "relatedLineTypes": {
       "U6": "ptMetro"
@@ -413,16 +274,16 @@
       "de": {
        "descriptionHtml": "<p>Linie U6: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
        "descriptionPlain": "Linie U6: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "U6: Rettungseinsatz"
+       "title": "U6: Schadhaftes Fahrzeug"
       }
      }
     ],
-    "name": "I20261223-0018-F01",
+    "name": "I20261223-0019-F01",
     "owner": "WL",
-    "parentName": "I20261223-0018",
+    "parentName": "I20261223-0019",
     "priority": "1",
-    "reasonId": 9,
-    "reasonName": "Rettungseinsatz",
+    "reasonId": 20,
+    "reasonName": "Schadhaftes Fahrzeug",
     "refTrafficInfoCategoryId": 2,
     "relatedLines": [
      "U6"
@@ -439,118 +300,12 @@
     ],
     "status": "active",
     "time": {
-     "created": "2026-12-23T14:29:00.000+0100",
-     "lastUpdate": "2026-12-23T14:29:00.000+0100",
-     "resume": "2026-12-23T14:29:00.000+0100",
-     "start": "2026-12-23T14:23:00.000+0100"
+     "created": "2026-12-23T14:53:00.000+0100",
+     "lastUpdate": "2026-12-23T14:53:00.000+0100",
+     "resume": "2026-12-23T14:53:00.000+0100",
+     "start": "2026-12-23T14:31:00.000+0100"
     },
-    "title": "U6: Rettungseinsatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
-    "name": "R1925-0",
-    "owner": "WL",
-    "parentName": "R1925-0",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedStops": [
-     1925
-    ],
-    "time": {
-     "end": "2026-12-23T14:51:00.000+0100",
-     "start": "2026-12-23T13:51:46.000+0100"
-    },
-    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
-    "name": "R1926-0",
-    "owner": "WL",
-    "parentName": "R1926-0",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedStops": [
-     1926
-    ],
-    "time": {
-     "end": "2026-12-23T14:51:00.000+0100",
-     "start": "2026-12-23T13:51:46.000+0100"
-    },
-    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
-    "name": "R2254-0",
-    "owner": "WL",
-    "parentName": "R2254-0",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedStops": [
-     2254
-    ],
-    "time": {
-     "end": "2026-12-23T14:51:00.000+0100",
-     "start": "2026-12-23T13:51:45.000+0100"
-    },
-    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Rettungseinsatz\nBetrieb nur bis Bhf. Favoriten",
-    "name": "R2584-111",
-    "owner": "WL",
-    "parentName": "R2584-111",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "11"
-    ],
-    "relatedStops": [
-     2584
-    ],
-    "time": {
-     "end": "2026-12-23T14:52:00.000+0100",
-     "start": "2026-12-23T13:53:48.000+0100"
-    },
-    "title": "Rettungseinsatz\nBetrieb nur bis Bhf. Favoriten"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Rettungseinsatz\nBetrieb nur bis Quellenplatz / Reumannplatz",
-    "name": "R2645-170",
-    "owner": "WL",
-    "parentName": "R2645-170",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "O"
-    ],
-    "relatedStops": [
-     2645
-    ],
-    "time": {
-     "end": "2026-12-23T14:52:00.000+0100",
-     "start": "2026-12-23T13:52:48.000+0100"
-    },
-    "title": "Rettungseinsatz\nBetrieb nur bis Quellenplatz / Reumannplatz"
+    "title": "U6: Schadhaftes Fahrzeug"
    },
    {
     "alertCause": "undefined alert cause",
@@ -578,190 +333,6 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Rettungseinsatz\nBetrieb nur bis Quellenplatz / Reumannplatz",
-    "name": "R335-170",
-    "owner": "WL",
-    "parentName": "R335-170",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "O"
-    ],
-    "relatedStops": [
-     335
-    ],
-    "time": {
-     "end": "2026-12-23T14:52:00.000+0100",
-     "start": "2026-12-23T13:52:44.000+0100"
-    },
-    "title": "Rettungseinsatz\nBetrieb nur bis Quellenplatz / Reumannplatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Rettungseinsatz\nBetrieb nur bis Quellenplatz / Reumannplatz",
-    "name": "R336-170",
-    "owner": "WL",
-    "parentName": "R336-170",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "O"
-    ],
-    "relatedStops": [
-     336
-    ],
-    "time": {
-     "end": "2026-12-23T14:52:00.000+0100",
-     "start": "2026-12-23T13:52:44.000+0100"
-    },
-    "title": "Rettungseinsatz\nBetrieb nur bis Quellenplatz / Reumannplatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Rettungseinsatz\nBetrieb nur bis Quellenplatz / Reumannplatz",
-    "name": "R337-170",
-    "owner": "WL",
-    "parentName": "R337-170",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "O"
-    ],
-    "relatedStops": [
-     337
-    ],
-    "time": {
-     "end": "2026-12-23T14:52:00.000+0100",
-     "start": "2026-12-23T13:52:44.000+0100"
-    },
-    "title": "Rettungseinsatz\nBetrieb nur bis Quellenplatz / Reumannplatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Rettungseinsatz\nBetrieb nur bis Quellenplatz / Reumannplatz",
-    "name": "R339-170",
-    "owner": "WL",
-    "parentName": "R339-170",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "O"
-    ],
-    "relatedStops": [
-     339
-    ],
-    "time": {
-     "end": "2026-12-23T14:52:00.000+0100",
-     "start": "2026-12-23T13:52:44.000+0100"
-    },
-    "title": "Rettungseinsatz\nBetrieb nur bis Quellenplatz / Reumannplatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Rettungseinsatz\nBetrieb nur bis Quellenplatz / Reumannplatz",
-    "name": "R340-170",
-    "owner": "WL",
-    "parentName": "R340-170",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "O"
-    ],
-    "relatedStops": [
-     340
-    ],
-    "time": {
-     "end": "2026-12-23T14:52:00.000+0100",
-     "start": "2026-12-23T13:52:44.000+0100"
-    },
-    "title": "Rettungseinsatz\nBetrieb nur bis Quellenplatz / Reumannplatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Rettungseinsatz\nBetrieb nur bis Quellenplatz / Reumannplatz",
-    "name": "R341-170",
-    "owner": "WL",
-    "parentName": "R341-170",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "O"
-    ],
-    "relatedStops": [
-     341
-    ],
-    "time": {
-     "end": "2026-12-23T14:52:00.000+0100",
-     "start": "2026-12-23T13:52:44.000+0100"
-    },
-    "title": "Rettungseinsatz\nBetrieb nur bis Quellenplatz / Reumannplatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Rettungseinsatz\nBetrieb nur bis Quellenplatz / Reumannplatz",
-    "name": "R343-170",
-    "owner": "WL",
-    "parentName": "R343-170",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "O"
-    ],
-    "relatedStops": [
-     343
-    ],
-    "time": {
-     "end": "2026-12-23T14:52:00.000+0100",
-     "start": "2026-12-23T13:52:44.000+0100"
-    },
-    "title": "Rettungseinsatz\nBetrieb nur bis Quellenplatz / Reumannplatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Rettungseinsatz\nBetrieb nur bis Bhf. Favoriten",
-    "name": "R3434-111",
-    "owner": "WL",
-    "parentName": "R3434-111",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "11"
-    ],
-    "relatedStops": [
-     3434
-    ],
-    "time": {
-     "end": "2026-12-23T14:52:00.000+0100",
-     "start": "2026-12-23T13:53:47.000+0100"
-    },
-    "title": "Rettungseinsatz\nBetrieb nur bis Bhf. Favoriten"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
     "description": "Bauarbeiten\nBetrieb ab Vivariumstraße 2",
     "name": "R3886-480",
     "owner": "WL",
@@ -781,167 +352,6 @@
      "start": "2026-12-23T00:00:06.000+0100"
     },
     "title": "Bauarbeiten\nBetrieb ab Vivariumstraße 2"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Rettungseinsatz\nBetrieb nur bis Bhf. Favoriten",
-    "name": "R415-111",
-    "owner": "WL",
-    "parentName": "R415-111",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "11"
-    ],
-    "relatedStops": [
-     415
-    ],
-    "time": {
-     "end": "2026-12-23T14:52:00.000+0100",
-     "start": "2026-12-23T13:53:47.000+0100"
-    },
-    "title": "Rettungseinsatz\nBetrieb nur bis Bhf. Favoriten"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Rettungseinsatz\nBetrieb nur bis Bhf. Favoriten",
-    "name": "R416-111",
-    "owner": "WL",
-    "parentName": "R416-111",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "11"
-    ],
-    "relatedStops": [
-     416
-    ],
-    "time": {
-     "end": "2026-12-23T14:52:00.000+0100",
-     "start": "2026-12-23T13:53:47.000+0100"
-    },
-    "title": "Rettungseinsatz\nBetrieb nur bis Bhf. Favoriten"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Rettungseinsatz\nBetrieb nur bis Bhf. Favoriten",
-    "name": "R418-111",
-    "owner": "WL",
-    "parentName": "R418-111",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "11"
-    ],
-    "relatedStops": [
-     418
-    ],
-    "time": {
-     "end": "2026-12-23T14:52:00.000+0100",
-     "start": "2026-12-23T13:53:47.000+0100"
-    },
-    "title": "Rettungseinsatz\nBetrieb nur bis Bhf. Favoriten"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Rettungseinsatz\nBetrieb nur bis Bhf. Favoriten",
-    "name": "R420-111",
-    "owner": "WL",
-    "parentName": "R420-111",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "11"
-    ],
-    "relatedStops": [
-     420
-    ],
-    "time": {
-     "end": "2026-12-23T14:52:00.000+0100",
-     "start": "2026-12-23T13:53:47.000+0100"
-    },
-    "title": "Rettungseinsatz\nBetrieb nur bis Bhf. Favoriten"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Rettungseinsatz\nBetrieb nur bis Bhf. Favoriten",
-    "name": "R421-111",
-    "owner": "WL",
-    "parentName": "R421-111",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "11"
-    ],
-    "relatedStops": [
-     421
-    ],
-    "time": {
-     "end": "2026-12-23T14:52:00.000+0100",
-     "start": "2026-12-23T13:53:47.000+0100"
-    },
-    "title": "Rettungseinsatz\nBetrieb nur bis Bhf. Favoriten"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Rettungseinsatz\nBetrieb nur bis Bhf. Favoriten",
-    "name": "R422-111",
-    "owner": "WL",
-    "parentName": "R422-111",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "11"
-    ],
-    "relatedStops": [
-     422
-    ],
-    "time": {
-     "end": "2026-12-23T14:52:00.000+0100",
-     "start": "2026-12-23T13:53:47.000+0100"
-    },
-    "title": "Rettungseinsatz\nBetrieb nur bis Bhf. Favoriten"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Rettungseinsatz\nBetrieb nur bis Bhf. Favoriten",
-    "name": "R423-111",
-    "owner": "WL",
-    "parentName": "R423-111",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "11"
-    ],
-    "relatedStops": [
-     423
-    ],
-    "time": {
-     "end": "2026-12-23T14:52:00.000+0100",
-     "start": "2026-12-23T13:53:47.000+0100"
-    },
-    "title": "Rettungseinsatz\nBetrieb nur bis Bhf. Favoriten"
    },
    {
     "alertCause": "undefined alert cause",
