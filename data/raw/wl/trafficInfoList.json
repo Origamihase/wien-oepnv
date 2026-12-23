@@ -6,7 +6,7 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261223-0021-F01, I20261223-0023, I20261223-0012-F01, I20261223-0019-F01, I20261223-0017-F01"
+    "trafficInfoNameList": "I20261223-0021-F01, I20261223-0023, I20261223-0012-F01, I20261223-0025, I20261223-0019-F01, I20261223-0017-F01, I20261223-0024"
    },
    {
     "id": 3,
@@ -258,6 +258,97 @@
      "start": "2026-12-23T16:03:00.000+0100"
     },
     "title": "U4: Verspätungen"
+   },
+   {
+    "alertCause": "heavy traffic",
+    "alertCauseId": 60,
+    "attributes": {
+     "relatedLineTypes": {
+      "1A": "ptBusCity"
+     }
+    },
+    "description": "Linie 1A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsüberlastung.",
+    "descriptionHTML": "<p>Linie 1A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Verkehrsüberlastung.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 1A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Verkehrsüberlastung.</p>",
+       "descriptionPlain": "Linie 1A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsüberlastung.",
+       "title": "1A: Verkehrsüberlastung"
+      }
+     }
+    ],
+    "name": "I20261223-0024",
+    "owner": "WL",
+    "parentName": "I20261223-0024",
+    "priority": "1",
+    "reasonId": 46,
+    "reasonName": "Verkehrsüberlastung",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "1A"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 401,
+      "lineName": "1A",
+      "vehicleType": "ptBusCity"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-23T16:35:00.000+0100",
+     "lastUpdate": "2026-12-23T16:35:00.000+0100",
+     "resume": "2026-12-23T16:35:00.000+0100",
+     "start": "2026-12-23T16:35:00.000+0100"
+    },
+    "title": "1A: Verkehrsüberlastung"
+   },
+   {
+    "alertCause": "defective vehicle",
+    "alertCauseId": 53,
+    "attributes": {
+     "relatedLineTypes": {
+      "49": "ptTram"
+     }
+    },
+    "description": "Linie 49: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
+    "descriptionHTML": "<p><strong>Linie 49:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Schadhaftes Fahrzeug.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p><strong>Linie 49:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Schadhaftes Fahrzeug.</p>",
+       "descriptionPlain": "Linie 49: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
+       "title": "49: Schadhaftes Fahrzeug"
+      }
+     }
+    ],
+    "location": "Bellariastraße",
+    "name": "I20261223-0025",
+    "owner": "WL",
+    "parentName": "I20261223-0025",
+    "priority": "1",
+    "reasonId": 20,
+    "reasonName": "Schadhaftes Fahrzeug",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "49"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 149,
+      "lineName": "49",
+      "vehicleType": "ptTram"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-23T16:38:00.000+0100",
+     "lastUpdate": "2026-12-23T16:38:00.000+0100",
+     "resume": "2026-12-23T16:37:00.000+0100",
+     "start": "2026-12-23T16:37:00.000+0100"
+    },
+    "title": "49: Schadhaftes Fahrzeug"
    },
    {
     "alertCause": "undefined alert cause",

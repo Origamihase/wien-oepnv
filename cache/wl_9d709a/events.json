@@ -386,6 +386,38 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
+    "title": "1A: Verkehrsüberlastung",
+    "description": "Linie 1A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsüberlastung.",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "54bc809d85229c6a09e43a7de307b52c3b4983748375648087f4d7c0df6854ef",
+    "pubDate": "2026-12-23T16:35:00+01:00",
+    "starts_at": "2026-12-23T16:35:00+01:00",
+    "ends_at": null,
+    "_identity": "wl|störung|L=1A|D=2026-12-23|TK=1a verkehrsüberlastung",
+    "_wl_ids": [
+      "I20261223-0024"
+    ],
+    "_incident_start": "2026-12-23T16:35:00+01:00"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
+    "title": "49: Schadhaftes Fahrzeug",
+    "description": "Linie 49: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "271e840ffa1991d1a23721e9b9b2e1a23eca4d31471a299a49caff7447885f78",
+    "pubDate": "2026-12-23T16:37:00+01:00",
+    "starts_at": "2026-12-23T16:37:00+01:00",
+    "ends_at": null,
+    "_identity": "wl|störung|L=49|D=2026-12-23|TK=49 schadhaftes fahrzeug",
+    "_wl_ids": [
+      "I20261223-0025"
+    ],
+    "_incident_start": "2026-12-23T16:37:00+01:00"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
     "title": "74A: Einstieg Leberstraße vor S-Bahn-Gebäude",
     "description": "Bauarbeiten\nEinstieg Leberstraße vor S-Bahn-Gebäude",
     "link": "https://www.wienerlinien.at/betriebsinfo",
