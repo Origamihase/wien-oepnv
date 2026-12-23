@@ -423,6 +423,12 @@ Montag, den 23.11.2026 wird in der Zeit zwischen ca. 10:00 Uhr bis
 ca. 11:00 Uhr die Strauchgasse und Herrengasse, in 1010 Wien … [Bis Mo 23.11.]“. Die Sätze, an denen der Folge-Satz
 vorbeirückt, hängen an ihm und werden wie bisher an der Wortgrenze gekürzt;
 so bleibt die Uhrzeit der Übung sichtbar.
+Seit dem Code-Audit vom 22.12.2026 liest die Regel am Auszug selbst, ob die
+Folge zu sehen ist (`_shown_in_order`: der erste Satz, der zweite, wenn er
+folgen darf, Schnitt bei 180 Zeichen). Vorher zählte sie die Sätze davor bis
+zum Ende der Folge-Worte, und zwei Formen fielen durch: eine Folge im dritten
+Satz eines kurzen Hinweises und eine früh in einem zweiten Satz, der über 180
+Zeichen hinausläuft. In 11.750 WL-Texten seit 21.02.2026 kam keine vor.
 Tests: `tests/test_wl_consequence_first.py`.
 
 ## 17. Straßenname mit fehlendem Doppelbuchstaben (seit 2026-12-03)

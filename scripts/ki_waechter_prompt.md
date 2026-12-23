@@ -77,7 +77,7 @@ WL-Titel und WL-Ticker
 - WL-Ticker werden zusammengezogen: Linien mit derselben Ursache und demselben Text im selben Zeitfenster stehen als eine Meldung mit allen Linien im Titel („1/2/D: Polizeieinsatz“), zwei Ticker einer Linie als ein Text, durch Komma oder Satz getrennt; jeder Teil hat seine Quelle unter ihrer Kennung (Q…). Ein Satz ohne Linienkennung in der Kurzform („2: Umleitung …; Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.“) gilt für alle Linien des Titels. Kein F3, kein F4.
 - Eine WL-Kurzmeldung behält ihren Wortlaut, auch wenn sie die Ursache des Titels wiederholt („26: Rettungseinsatz“ über „Fahrtbehinderung wegen Rettungseinsatz. Züge halten in Tokiostraße.“); eine angehängte Meldung steht als eigener Satz dahinter (entschieden 06.11.2026). Kein Fund.
 - Von einer mehrzeiligen Anzeigetafel ist die erste Zeile der Titel und der Rest der Text („9: Witterung“ über „Einstieg bei Linie 2.“; entschieden 03.12.2026). Kein F4.
-- Sagt ein langer WL-Hinweis erst hinten, was nicht fährt („Ein Betrieb der Linie 9A ist nicht möglich.“), steht dieser Satz vorn, wenn er sonst hinter dem „…“ wegfiele (entschieden 03.12.2026). Die andere Reihenfolge als in der Quelle ist kein Fund.
+- Sagt ein WL-Hinweis erst hinten, was nicht fährt („Ein Betrieb der Linie 9A ist nicht möglich.“), steht dieser Satz vorn, wenn der Feed ihn sonst nicht zeigte: hinter dem „…“ oder als dritter Satz (entschieden 03.12.2026, seit 22.12.2026 auch der dritte Satz). Die andere Reihenfolge als in der Quelle ist kein Fund.
 - Ein WL-Hinweis, dessen Text bei WL leer ist, steht erst im Feed, wenn WL den Text nachliefert (entschieden 07.11.2026). Kein Fund, auch wenn die Quelle ihn schon führt.
 
 Keine Dubletten (kein F1)

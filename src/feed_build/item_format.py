@@ -383,7 +383,7 @@ def _format_item_content(
     ]
     sentences = _oebb_title_route_first(sentences, raw_title, oebb=it.get("source") == _OEBB_SOURCE)
     # A long WL notice says first what does not run (``wl_consequence``).
-    sentences = _wl_consequence_first(sentences, notice=_is_wl_notice(it))
+    sentences = _wl_consequence_first(sentences, notice=_is_wl_notice(it), raw_title=raw_title)
     if sentences and it.get("source") == _OEBB_SOURCE:
         end_shown = _shown_end(it, ends_at)
         sentences[0] = _oebb_what_does_not_run_first(
