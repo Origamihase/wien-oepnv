@@ -6,7 +6,7 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261223-0002, I20261223-0004, I20261223-0005-F01, I20261223-0005-F02, I20261223-0005"
+    "trafficInfoNameList": "I20261223-0002, I20261223-0004, I20261223-0005-F01, I20261223-0005-F02"
    },
    {
     "id": 3,
@@ -113,60 +113,6 @@
      "start": "2026-12-23T08:32:00.000+0100"
     },
     "title": "U4: Verspätungen"
-   },
-   {
-    "alertCause": "accident",
-    "alertCauseId": 77,
-    "attributes": {
-     "relatedLineTypes": {
-      "26": "ptTram",
-      "27": "ptTram"
-     }
-    },
-    "description": "Linie 26: Fahrtbehinderung in Richtung Hausfeldstraße U. Linie 27: Fahrtbehinderung in Richtung Aspern Nord S U. Voraussichtliche Dauer: 10:15 Uhr. Grund: Verkehrsunfall im Bereich Prager Straße 2.",
-    "descriptionHTML": "<p><strong>Linie 26:</strong><br>Fahrtbehinderung in Richtung Hausfeldstraße U.<br><strong>Linie 27:</strong><br>Fahrtbehinderung in Richtung Aspern Nord S U.<br></p><p>Voraussichtliche Dauer: 10:15 Uhr.</p><p>Grund: Verkehrsunfall im Bereich Prager Straße 2.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p><strong>Linie 26:</strong><br>Fahrtbehinderung in Richtung Hausfeldstraße U.<br><strong>Linie 27:</strong><br>Fahrtbehinderung in Richtung Aspern Nord S U.<br></p><p>Voraussichtliche Dauer: 10:15 Uhr.</p><p>Grund: Verkehrsunfall im Bereich Prager Straße 2.</p>",
-       "descriptionPlain": "Linie 26: Fahrtbehinderung in Richtung Hausfeldstraße U. Linie 27: Fahrtbehinderung in Richtung Aspern Nord S U. Voraussichtliche Dauer: 10:15 Uhr. Grund: Verkehrsunfall im Bereich Prager Straße 2.",
-       "title": "26, 27: Verkehrsunfall"
-      }
-     }
-    ],
-    "location": "Prager Straße 2",
-    "name": "I20261223-0005",
-    "owner": "WL",
-    "parentName": "I20261223-0005",
-    "priority": "1",
-    "reasonId": 12,
-    "reasonName": "Verkehrsunfall",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "26",
-     "27"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 126,
-      "lineName": "26",
-      "vehicleType": "ptTram"
-     },
-     {
-      "lineId": 127,
-      "lineName": "27",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "status": "resolved",
-    "time": {
-     "created": "2026-12-23T09:59:00.000+0100",
-     "end": "2026-12-23T10:04:00.000+0100",
-     "lastUpdate": "2026-12-23T10:04:00.000+0100",
-     "resume": "2026-12-23T10:04:00.000+0100",
-     "start": "2026-12-23T09:58:00.000+0100"
-    },
-    "title": "26, 27: Verkehrsunfall"
    },
    {
     "alertCause": "accident",
