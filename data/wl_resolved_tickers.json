@@ -3,44 +3,20 @@
  "description": "Display-board tickers (stoerungkurz) of Wiener-Linien incidents WL marked resolved. src/providers/wl_resolved.py drops them while WL still sends them; key = name|start|title. owners: name|start of each ticker -> the incident its start dates, the ticker's title then and, for a ticker rewritten for a newer incident, that incident's begin (rewritten_starts).",
  "tickers": [],
  "owners": {
-  "R146-140|2026-12-23T18:07:10.000+0100": {
-   "incident": "I20261223-0026",
+  "R764-414|2026-12-23T19:19:16.000+0100": {
+   "incident": "I20261223-0028",
    "title": "Fahrtbehinderung\nFalschparker"
   },
-  "R146-141|2026-12-23T18:06:40.000+0100": {
-   "incident": "I20261223-0026",
+  "R765-414|2026-12-23T19:19:16.000+0100": {
+   "incident": "I20261223-0028",
    "title": "Fahrtbehinderung\nFalschparker"
   },
-  "R147-140|2026-12-23T18:07:10.000+0100": {
-   "incident": "I20261223-0026",
+  "R766-414|2026-12-23T19:19:16.000+0100": {
+   "incident": "I20261223-0028",
    "title": "Fahrtbehinderung\nFalschparker"
   },
-  "R147-141|2026-12-23T18:06:40.000+0100": {
-   "incident": "I20261223-0026",
-   "title": "Fahrtbehinderung\nFalschparker"
-  },
-  "R148-140|2026-12-23T18:07:10.000+0100": {
-   "incident": "I20261223-0026",
-   "title": "Fahrtbehinderung\nFalschparker"
-  },
-  "R148-141|2026-12-23T18:06:40.000+0100": {
-   "incident": "I20261223-0026",
-   "title": "Fahrtbehinderung\nFalschparker"
-  },
-  "R149-140|2026-12-23T18:07:10.000+0100": {
-   "incident": "I20261223-0026",
-   "title": "Fahrtbehinderung\nFalschparker"
-  },
-  "R149-141|2026-12-23T18:06:40.000+0100": {
-   "incident": "I20261223-0026",
-   "title": "Fahrtbehinderung\nFalschparker"
-  },
-  "R187-140|2026-12-23T18:07:10.000+0100": {
-   "incident": "I20261223-0026",
-   "title": "Fahrtbehinderung\nFalschparker"
-  },
-  "R187-141|2026-12-23T18:06:40.000+0100": {
-   "incident": "I20261223-0026",
+  "R768-414|2026-12-23T19:19:16.000+0100": {
+   "incident": "I20261223-0028",
    "title": "Fahrtbehinderung\nFalschparker"
   }
  }
