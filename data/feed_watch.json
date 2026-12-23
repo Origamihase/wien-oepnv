@@ -1,12 +1,12 @@
 {
  "version": 1,
  "description": "Feed-Wächter (scripts/feed_watch.py): the rules the last Update run broke, with the state the next run needs. A finding is a note; the feed is never changed. See docs/reference/feed_watch.md.",
- "updated": "2026-12-23T16:07:57.424055+00:00",
- "built": "2026-12-23T17:07:43+01:00",
+ "updated": "2026-12-23T16:30:41.381136+00:00",
+ "built": "2026-12-23T17:30:35+01:00",
  "findings": [],
  "rules": {},
  "previous_feed": {
-  "built": "2026-12-23T17:07:43+01:00",
+  "built": "2026-12-23T17:30:35+01:00",
   "items": [
    {
     "title": "49: Schadhaftes Fahrzeug",
@@ -29,10 +29,6 @@
     "time_line": "Seit 14:31"
    },
    {
-    "title": "7A: Rettungseinsatz",
-    "time_line": "Seit 14:20"
-   },
-   {
     "title": "U1: Polizeieinsatz",
     "time_line": "Seit 12:49"
    },
@@ -47,6 +43,10 @@
    {
     "title": "S80: Wien Hütteldorf ↔ Wien Meidling",
     "time_line": "Bis 11.12.2027"
+   },
+   {
+    "title": "93A/96A/N91R: Haltestellenverlegung",
+    "time_line": "Bis 04.12.2027"
    }
   ]
  },
@@ -6791,17 +6791,37 @@
     "oebb": 11,
     "wl": 43
    }
+  },
+  {
+   "t": "2026-12-23T16:30:41.381136+00:00",
+   "raw": {
+    "wl-stoerungen": 13,
+    "wl-hinweise": 41,
+    "oebb": 138,
+    "baustellen-linien": 28,
+    "baustellen-punkte": 7
+   },
+   "discarded": {
+    "wl": 9,
+    "oebb": 114,
+    "baustellen": 31
+   },
+   "cache": {
+    "baustellen": 2,
+    "oebb": 11,
+    "wl": 42
+   }
   }
  ],
  "fetch": {
   "wl": {
-   "last_ok": "2026-12-23T16:07:57.424055+00:00"
+   "last_ok": "2026-12-23T16:30:41.381136+00:00"
   },
   "oebb": {
-   "last_ok": "2026-12-23T16:07:57.424055+00:00"
+   "last_ok": "2026-12-23T16:30:41.381136+00:00"
   },
   "baustellen": {
-   "last_ok": "2026-12-23T16:07:57.424055+00:00"
+   "last_ok": "2026-12-23T16:30:41.381136+00:00"
   }
  }
 }

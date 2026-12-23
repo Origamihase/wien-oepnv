@@ -6,7 +6,7 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261223-0021-F01, I20261223-0023, I20261223-0012-F01, I20261223-0025, I20261223-0019-F01, I20261223-0017-F01, I20261223-0024"
+    "trafficInfoNameList": "I20261223-0021-F01, I20261223-0023, I20261223-0012-F01, I20261223-0025, I20261223-0019-F01, I20261223-0024"
    },
    {
     "id": 3,
@@ -71,52 +71,6 @@
      "start": "2026-12-23T12:49:00.000+0100"
     },
     "title": "U1: Polizeieinsatz"
-   },
-   {
-    "alertCause": "emergency medical services",
-    "alertCauseId": 14,
-    "attributes": {
-     "relatedLineTypes": {
-      "7A": "ptBusCity"
-     }
-    },
-    "description": "Linie 7A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 7A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 7A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 7A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "7A: Rettungseinsatz"
-      }
-     }
-    ],
-    "location": "Inzersdorfer Straße 74",
-    "name": "I20261223-0017-F01",
-    "owner": "WL",
-    "parentName": "I20261223-0017",
-    "priority": "1",
-    "reasonId": 9,
-    "reasonName": "Rettungseinsatz",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "7A"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 407,
-      "lineName": "7A",
-      "vehicleType": "ptBusCity"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-23T15:09:00.000+0100",
-     "lastUpdate": "2026-12-23T15:09:00.000+0100",
-     "resume": "2026-12-23T15:09:00.000+0100",
-     "start": "2026-12-23T14:20:00.000+0100"
-    },
-    "title": "7A: Rettungseinsatz"
    },
    {
     "alertCause": "defective vehicle",
