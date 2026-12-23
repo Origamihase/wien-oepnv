@@ -1,44 +1,28 @@
 {
  "version": 1,
  "description": "Feed-Wächter (scripts/feed_watch.py): the rules the last Update run broke, with the state the next run needs. A finding is a note; the feed is never changed. See docs/reference/feed_watch.md.",
- "updated": "2026-12-23T15:03:45.926191+00:00",
- "built": "2026-12-23T16:03:32+01:00",
+ "updated": "2026-12-23T23:00:55.367949+00:00",
+ "built": "2026-12-24T00:00:43+01:00",
  "findings": [],
  "rules": {},
  "previous_feed": {
-  "built": "2026-12-23T16:03:32+01:00",
+  "built": "2026-12-24T00:00:43+01:00",
   "items": [
    {
-    "title": "25: Polizeieinsatz",
-    "time_line": "Seit 15:57"
+    "title": "37/38/40/41/42: Rettungseinsatz",
+    "time_line": "Seit 23.12."
+   },
+   {
+    "title": "74A: Polizeieinsatz",
+    "time_line": "Seit 23.12."
    },
    {
     "title": "U2: Schadhaftes Fahrzeug",
-    "time_line": "Seit 15:20"
-   },
-   {
-    "title": "6: Rettungseinsatz",
-    "time_line": "Seit 15:14"
-   },
-   {
-    "title": "11: Rettungseinsatz",
-    "time_line": "Seit 15:14"
-   },
-   {
-    "title": "U6: Schadhaftes Fahrzeug",
-    "time_line": "Seit 14:31"
-   },
-   {
-    "title": "7A: Rettungseinsatz",
-    "time_line": "Seit 14:20"
-   },
-   {
-    "title": "U1: Polizeieinsatz",
-    "time_line": "Seit 12:49"
+    "time_line": "Seit 23.12."
    },
    {
     "title": "1A/2A/3A/27A/73A/87A/88A/96A/7B/61B/64B/71B/79B/95B: Netzänderung",
-    "time_line": "Am Do 24.12."
+    "time_line": "Heute"
    },
    {
     "title": "U6: Neue Donau Bahnsteigsanierung",
@@ -47,331 +31,27 @@
    {
     "title": "S80: Wien Hütteldorf ↔ Wien Meidling",
     "time_line": "Bis 11.12.2027"
+   },
+   {
+    "title": "93A/96A/N91R: Haltestellenverlegung",
+    "time_line": "Bis 04.12.2027"
+   },
+   {
+    "title": "74A: Rabengasse",
+    "time_line": "Seit 16.11."
+   },
+   {
+    "title": "74A: Viehmarktgasse",
+    "time_line": "Seit 16.11."
+   },
+   {
+    "title": "80A: ÖBB-Bauarbeiten",
+    "time_line": "Seit 20.10."
    }
   ]
  },
  "seit_zu_frueh": [],
  "samples": [
-  {
-   "t": "2026-12-16T15:30:57.654301+00:00",
-   "raw": {
-    "wl-stoerungen": 33,
-    "wl-hinweise": 76,
-    "oebb": 132,
-    "baustellen-linien": 36,
-    "baustellen-punkte": 9
-   },
-   "discarded": {
-    "wl": 26,
-    "oebb": 111,
-    "baustellen": 41
-   },
-   "cache": {
-    "baustellen": 2,
-    "oebb": 9,
-    "wl": 53
-   }
-  },
-  {
-   "t": "2026-12-16T16:01:17.154164+00:00",
-   "raw": {
-    "wl-stoerungen": 31,
-    "wl-hinweise": 76,
-    "oebb": 132,
-    "baustellen-linien": 36,
-    "baustellen-punkte": 9
-   },
-   "discarded": {
-    "wl": 26,
-    "oebb": 111,
-    "baustellen": 41
-   },
-   "cache": {
-    "baustellen": 2,
-    "oebb": 9,
-    "wl": 54
-   }
-  },
-  {
-   "t": "2026-12-16T16:30:53.290760+00:00",
-   "raw": {
-    "wl-stoerungen": 31,
-    "wl-hinweise": 76,
-    "oebb": 132,
-    "baustellen-linien": 36,
-    "baustellen-punkte": 9
-   },
-   "discarded": {
-    "wl": 27,
-    "oebb": 111,
-    "baustellen": 41
-   },
-   "cache": {
-    "baustellen": 2,
-    "oebb": 9,
-    "wl": 54
-   }
-  },
-  {
-   "t": "2026-12-16T17:01:04.428759+00:00",
-   "raw": {
-    "wl-stoerungen": 39,
-    "wl-hinweise": 75,
-    "oebb": 132,
-    "baustellen-linien": 36,
-    "baustellen-punkte": 9
-   },
-   "discarded": {
-    "wl": 26,
-    "oebb": 111,
-    "baustellen": 41
-   },
-   "cache": {
-    "baustellen": 2,
-    "oebb": 9,
-    "wl": 54
-   }
-  },
-  {
-   "t": "2026-12-16T17:30:52.985015+00:00",
-   "raw": {
-    "wl-stoerungen": 39,
-    "wl-hinweise": 75,
-    "oebb": 132,
-    "baustellen-linien": 36,
-    "baustellen-punkte": 9
-   },
-   "discarded": {
-    "wl": 27,
-    "oebb": 111,
-    "baustellen": 41
-   },
-   "cache": {
-    "baustellen": 2,
-    "oebb": 9,
-    "wl": 53
-   }
-  },
-  {
-   "t": "2026-12-16T18:00:59.774431+00:00",
-   "raw": {
-    "wl-stoerungen": 17,
-    "wl-hinweise": 75,
-    "oebb": 132,
-    "baustellen-linien": 36,
-    "baustellen-punkte": 9
-   },
-   "discarded": {
-    "wl": 29,
-    "oebb": 111,
-    "baustellen": 41
-   },
-   "cache": {
-    "baustellen": 2,
-    "oebb": 9,
-    "wl": 49
-   }
-  },
-  {
-   "t": "2026-12-16T18:30:55.492352+00:00",
-   "raw": {
-    "wl-stoerungen": 12,
-    "wl-hinweise": 75,
-    "oebb": 132,
-    "baustellen-linien": 36,
-    "baustellen-punkte": 9
-   },
-   "discarded": {
-    "wl": 26,
-    "oebb": 111,
-    "baustellen": 41
-   },
-   "cache": {
-    "baustellen": 2,
-    "oebb": 9,
-    "wl": 47
-   }
-  },
-  {
-   "t": "2026-12-16T19:00:43.586933+00:00",
-   "raw": {
-    "wl-stoerungen": 16,
-    "wl-hinweise": 75,
-    "oebb": 132,
-    "baustellen-linien": 36,
-    "baustellen-punkte": 9
-   },
-   "discarded": {
-    "wl": 26,
-    "oebb": 111,
-    "baustellen": 41
-   },
-   "cache": {
-    "baustellen": 2,
-    "oebb": 9,
-    "wl": 45
-   }
-  },
-  {
-   "t": "2026-12-16T19:30:53.955727+00:00",
-   "raw": {
-    "wl-stoerungen": 17,
-    "wl-hinweise": 76,
-    "oebb": 132,
-    "baustellen-linien": 36,
-    "baustellen-punkte": 9
-   },
-   "discarded": {
-    "wl": 26,
-    "oebb": 111,
-    "baustellen": 41
-   },
-   "cache": {
-    "baustellen": 2,
-    "oebb": 9,
-    "wl": 45
-   }
-  },
-  {
-   "t": "2026-12-16T20:01:09.195628+00:00",
-   "raw": {
-    "wl-stoerungen": 13,
-    "wl-hinweise": 69,
-    "oebb": 133,
-    "baustellen-linien": 36,
-    "baustellen-punkte": 9
-   },
-   "discarded": {
-    "wl": 26,
-    "oebb": 112,
-    "baustellen": 41
-   },
-   "cache": {
-    "baustellen": 2,
-    "oebb": 9,
-    "wl": 44
-   }
-  },
-  {
-   "t": "2026-12-16T20:30:57.027140+00:00",
-   "raw": {
-    "wl-stoerungen": 10,
-    "wl-hinweise": 69,
-    "oebb": 133,
-    "baustellen-linien": 36,
-    "baustellen-punkte": 9
-   },
-   "discarded": {
-    "wl": 25,
-    "oebb": 112,
-    "baustellen": 41
-   },
-   "cache": {
-    "baustellen": 2,
-    "oebb": 9,
-    "wl": 45
-   }
-  },
-  {
-   "t": "2026-12-16T21:00:57.358272+00:00",
-   "raw": {
-    "wl-stoerungen": 17,
-    "wl-hinweise": 69,
-    "oebb": 134,
-    "baustellen-linien": 36,
-    "baustellen-punkte": 9
-   },
-   "discarded": {
-    "wl": 25,
-    "oebb": 113,
-    "baustellen": 41
-   },
-   "cache": {
-    "baustellen": 2,
-    "oebb": 9,
-    "wl": 47
-   }
-  },
-  {
-   "t": "2026-12-16T21:30:51.576460+00:00",
-   "raw": {
-    "wl-stoerungen": 16,
-    "wl-hinweise": 69,
-    "oebb": 135,
-    "baustellen-linien": 36,
-    "baustellen-punkte": 9
-   },
-   "discarded": {
-    "wl": 25,
-    "oebb": 114,
-    "baustellen": 41
-   },
-   "cache": {
-    "baustellen": 2,
-    "oebb": 9,
-    "wl": 47
-   }
-  },
-  {
-   "t": "2026-12-16T22:00:53.148045+00:00",
-   "raw": {
-    "wl-stoerungen": 7,
-    "wl-hinweise": 69,
-    "oebb": 134,
-    "baustellen-linien": 36,
-    "baustellen-punkte": 9
-   },
-   "discarded": {
-    "wl": 25,
-    "oebb": 113,
-    "baustellen": 41
-   },
-   "cache": {
-    "baustellen": 2,
-    "oebb": 9,
-    "wl": 42
-   }
-  },
-  {
-   "t": "2026-12-16T22:31:03.841253+00:00",
-   "raw": {
-    "wl-stoerungen": 7,
-    "wl-hinweise": 69,
-    "oebb": 135,
-    "baustellen-linien": 36,
-    "baustellen-punkte": 9
-   },
-   "discarded": {
-    "wl": 25,
-    "oebb": 114,
-    "baustellen": 41
-   },
-   "cache": {
-    "baustellen": 2,
-    "oebb": 9,
-    "wl": 42
-   }
-  },
-  {
-   "t": "2026-12-16T23:00:47.494561+00:00",
-   "raw": {
-    "wl-stoerungen": 7,
-    "wl-hinweise": 69,
-    "oebb": 135,
-    "baustellen-linien": 35,
-    "baustellen-punkte": 9
-   },
-   "discarded": {
-    "wl": 25,
-    "oebb": 114,
-    "baustellen": 40
-   },
-   "cache": {
-    "baustellen": 2,
-    "oebb": 9,
-    "wl": 42
-   }
-  },
   {
    "t": "2026-12-16T23:32:34.968350+00:00",
    "raw": {
@@ -6791,17 +6471,337 @@
     "oebb": 11,
     "wl": 45
    }
+  },
+  {
+   "t": "2026-12-23T15:34:59.349628+00:00",
+   "raw": {
+    "wl-stoerungen": 12,
+    "wl-hinweise": 41,
+    "oebb": 138,
+    "baustellen-linien": 28,
+    "baustellen-punkte": 7
+   },
+   "discarded": {
+    "wl": 9,
+    "oebb": 114,
+    "baustellen": 31
+   },
+   "cache": {
+    "baustellen": 2,
+    "oebb": 11,
+    "wl": 41
+   }
+  },
+  {
+   "t": "2026-12-23T16:07:57.424055+00:00",
+   "raw": {
+    "wl-stoerungen": 14,
+    "wl-hinweise": 41,
+    "oebb": 138,
+    "baustellen-linien": 28,
+    "baustellen-punkte": 7
+   },
+   "discarded": {
+    "wl": 9,
+    "oebb": 114,
+    "baustellen": 31
+   },
+   "cache": {
+    "baustellen": 2,
+    "oebb": 11,
+    "wl": 43
+   }
+  },
+  {
+   "t": "2026-12-23T16:30:41.381136+00:00",
+   "raw": {
+    "wl-stoerungen": 13,
+    "wl-hinweise": 41,
+    "oebb": 138,
+    "baustellen-linien": 28,
+    "baustellen-punkte": 7
+   },
+   "discarded": {
+    "wl": 9,
+    "oebb": 114,
+    "baustellen": 31
+   },
+   "cache": {
+    "baustellen": 2,
+    "oebb": 11,
+    "wl": 42
+   }
+  },
+  {
+   "t": "2026-12-23T17:00:48.020478+00:00",
+   "raw": {
+    "wl-stoerungen": 13,
+    "wl-hinweise": 41,
+    "oebb": 138,
+    "baustellen-linien": 28,
+    "baustellen-punkte": 7
+   },
+   "discarded": {
+    "wl": 9,
+    "oebb": 114,
+    "baustellen": 31
+   },
+   "cache": {
+    "baustellen": 2,
+    "oebb": 11,
+    "wl": 42
+   }
+  },
+  {
+   "t": "2026-12-23T17:30:54.604283+00:00",
+   "raw": {
+    "wl-stoerungen": 25,
+    "wl-hinweise": 41,
+    "oebb": 137,
+    "baustellen-linien": 28,
+    "baustellen-punkte": 7
+   },
+   "discarded": {
+    "wl": 9,
+    "oebb": 113,
+    "baustellen": 31
+   },
+   "cache": {
+    "baustellen": 2,
+    "oebb": 11,
+    "wl": 41
+   }
+  },
+  {
+   "t": "2026-12-23T18:01:01.882081+00:00",
+   "raw": {
+    "wl-stoerungen": 25,
+    "wl-hinweise": 41,
+    "oebb": 137,
+    "baustellen-linien": 28,
+    "baustellen-punkte": 7
+   },
+   "discarded": {
+    "wl": 9,
+    "oebb": 113,
+    "baustellen": 31
+   },
+   "cache": {
+    "baustellen": 2,
+    "oebb": 11,
+    "wl": 41
+   }
+  },
+  {
+   "t": "2026-12-23T18:31:10.763182+00:00",
+   "raw": {
+    "wl-stoerungen": 17,
+    "wl-hinweise": 41,
+    "oebb": 137,
+    "baustellen-linien": 28,
+    "baustellen-punkte": 7
+   },
+   "discarded": {
+    "wl": 10,
+    "oebb": 113,
+    "baustellen": 31
+   },
+   "cache": {
+    "baustellen": 2,
+    "oebb": 11,
+    "wl": 41
+   }
+  },
+  {
+   "t": "2026-12-23T19:01:02.252182+00:00",
+   "raw": {
+    "wl-stoerungen": 16,
+    "wl-hinweise": 41,
+    "oebb": 137,
+    "baustellen-linien": 28,
+    "baustellen-punkte": 7
+   },
+   "discarded": {
+    "wl": 9,
+    "oebb": 113,
+    "baustellen": 31
+   },
+   "cache": {
+    "baustellen": 2,
+    "oebb": 11,
+    "wl": 41
+   }
+  },
+  {
+   "t": "2026-12-23T19:30:59.790339+00:00",
+   "raw": {
+    "wl-stoerungen": 10,
+    "wl-hinweise": 41,
+    "oebb": 137,
+    "baustellen-linien": 28,
+    "baustellen-punkte": 7
+   },
+   "discarded": {
+    "wl": 9,
+    "oebb": 113,
+    "baustellen": 31
+   },
+   "cache": {
+    "baustellen": 2,
+    "oebb": 11,
+    "wl": 39
+   }
+  },
+  {
+   "t": "2026-12-23T20:01:12.241730+00:00",
+   "raw": {
+    "wl-stoerungen": 8,
+    "wl-hinweise": 41,
+    "oebb": 137,
+    "baustellen-linien": 28,
+    "baustellen-punkte": 7
+   },
+   "discarded": {
+    "wl": 9,
+    "oebb": 113,
+    "baustellen": 31
+   },
+   "cache": {
+    "baustellen": 2,
+    "oebb": 11,
+    "wl": 37
+   }
+  },
+  {
+   "t": "2026-12-23T20:30:58.114761+00:00",
+   "raw": {
+    "wl-stoerungen": 10,
+    "wl-hinweise": 41,
+    "oebb": 137,
+    "baustellen-linien": 28,
+    "baustellen-punkte": 7
+   },
+   "discarded": {
+    "wl": 9,
+    "oebb": 113,
+    "baustellen": 31
+   },
+   "cache": {
+    "baustellen": 2,
+    "oebb": 11,
+    "wl": 39
+   }
+  },
+  {
+   "t": "2026-12-23T21:00:54.218072+00:00",
+   "raw": {
+    "wl-stoerungen": 9,
+    "wl-hinweise": 41,
+    "oebb": 137,
+    "baustellen-linien": 28,
+    "baustellen-punkte": 7
+   },
+   "discarded": {
+    "wl": 9,
+    "oebb": 113,
+    "baustellen": 31
+   },
+   "cache": {
+    "baustellen": 2,
+    "oebb": 11,
+    "wl": 38
+   }
+  },
+  {
+   "t": "2026-12-23T21:31:10.149797+00:00",
+   "raw": {
+    "wl-stoerungen": 10,
+    "wl-hinweise": 41,
+    "oebb": 137,
+    "baustellen-linien": 28,
+    "baustellen-punkte": 7
+   },
+   "discarded": {
+    "wl": 9,
+    "oebb": 113,
+    "baustellen": 31
+   },
+   "cache": {
+    "baustellen": 2,
+    "oebb": 11,
+    "wl": 39
+   }
+  },
+  {
+   "t": "2026-12-23T22:01:00.172978+00:00",
+   "raw": {
+    "wl-stoerungen": 11,
+    "wl-hinweise": 41,
+    "oebb": 138,
+    "baustellen-linien": 28,
+    "baustellen-punkte": 7
+   },
+   "discarded": {
+    "wl": 10,
+    "oebb": 114,
+    "baustellen": 31
+   },
+   "cache": {
+    "baustellen": 2,
+    "oebb": 11,
+    "wl": 39
+   }
+  },
+  {
+   "t": "2026-12-23T22:31:06.923593+00:00",
+   "raw": {
+    "wl-stoerungen": 29,
+    "wl-hinweise": 41,
+    "oebb": 138,
+    "baustellen-linien": 28,
+    "baustellen-punkte": 7
+   },
+   "discarded": {
+    "wl": 9,
+    "oebb": 114,
+    "baustellen": 31
+   },
+   "cache": {
+    "baustellen": 2,
+    "oebb": 11,
+    "wl": 39
+   }
+  },
+  {
+   "t": "2026-12-23T23:00:55.367949+00:00",
+   "raw": {
+    "wl-stoerungen": 48,
+    "wl-hinweise": 41,
+    "oebb": 138,
+    "baustellen-linien": 27,
+    "baustellen-punkte": 7
+   },
+   "discarded": {
+    "wl": 9,
+    "oebb": 114,
+    "baustellen": 30
+   },
+   "cache": {
+    "baustellen": 2,
+    "oebb": 11,
+    "wl": 39
+   }
   }
  ],
  "fetch": {
   "wl": {
-   "last_ok": "2026-12-23T15:03:45.926191+00:00"
+   "last_ok": "2026-12-23T23:00:55.367949+00:00"
   },
   "oebb": {
-   "last_ok": "2026-12-23T15:03:45.926191+00:00"
+   "last_ok": "2026-12-23T23:00:55.367949+00:00"
   },
   "baustellen": {
-   "last_ok": "2026-12-23T15:03:45.926191+00:00"
+   "last_ok": "2026-12-23T23:00:55.367949+00:00"
   }
  }
 }
