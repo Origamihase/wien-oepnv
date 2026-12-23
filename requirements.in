@@ -6,7 +6,7 @@
 # "Lock-Dateien"). Dependabot raises the locked versions once a month in one
 # pull request, where the tests and ``lock-check.yml`` run them.
 requests>=2.34.2,<2.35
-python-dateutil>=3.0.0,<4
+python-dateutil>=4.0.0,<5
 defusedxml>=0.7.1,<1
 openpyxl>=3.1.5,<4
 dnspython>=2.9.2,<3
