@@ -1,118 +1,75 @@
 {
  "version": 1,
  "description": "Display-board tickers (stoerungkurz) of Wiener-Linien incidents WL marked resolved. src/providers/wl_resolved.py drops them while WL still sends them; key = name|start|title. owners: name|start of each ticker -> the incident its start dates, the ticker's title then and, for a ticker rewritten for a newer incident, that incident's begin (rewritten_starts).",
- "tickers": [
-  {
-   "key": "R1212-137|2026-12-23T12:45:09.000+0100|Gleisschaden\nBetrieb ab Glatzgasse",
-   "name": "R1212-137",
-   "title": "Gleisschaden\nBetrieb ab Glatzgasse",
-   "end": "2026-12-23T13:44:00.000+0100",
-   "incident": "I20261223-0011-F01"
-  },
-  {
-   "key": "R1213-137|2026-12-23T12:45:09.000+0100|Gleisschaden\nBetrieb ab Glatzgasse",
-   "name": "R1213-137",
-   "title": "Gleisschaden\nBetrieb ab Glatzgasse",
-   "end": "2026-12-23T13:44:00.000+0100",
-   "incident": "I20261223-0011-F01"
-  },
-  {
-   "key": "R188-137|2026-12-23T12:45:08.000+0100|Gleisschaden\nBetrieb ab Glatzgasse",
-   "name": "R188-137",
-   "title": "Gleisschaden\nBetrieb ab Glatzgasse",
-   "end": "2026-12-23T13:44:00.000+0100",
-   "incident": "I20261223-0011-F01"
-  },
-  {
-   "key": "R213-137|2026-12-23T12:45:08.000+0100|Gleisschaden\nBetrieb ab Glatzgasse",
-   "name": "R213-137",
-   "title": "Gleisschaden\nBetrieb ab Glatzgasse",
-   "end": "2026-12-23T13:44:00.000+0100",
-   "incident": "I20261223-0011-F01"
-  },
-  {
-   "key": "R214-137|2026-12-23T12:45:08.000+0100|Gleisschaden\nBetrieb ab Glatzgasse",
-   "name": "R214-137",
-   "title": "Gleisschaden\nBetrieb ab Glatzgasse",
-   "end": "2026-12-23T13:44:00.000+0100",
-   "incident": "I20261223-0011-F01"
-  },
-  {
-   "key": "R757-414|2026-12-23T12:42:37.000+0100|Feuerwereinsatz\nBetrieb ab Laxenburger Str./ Gudrunstraße",
-   "name": "R757-414",
-   "title": "Feuerwereinsatz\nBetrieb ab Laxenburger Str./ Gudrunstraße",
-   "end": "2026-12-23T13:41:00.000+0100",
-   "incident": "I20261223-0010"
-  },
-  {
-   "key": "R758-414|2026-12-23T12:42:37.000+0100|Feuerwereinsatz\nBetrieb ab Laxenburger Str./ Gudrunstraße",
-   "name": "R758-414",
-   "title": "Feuerwereinsatz\nBetrieb ab Laxenburger Str./ Gudrunstraße",
-   "end": "2026-12-23T13:41:00.000+0100",
-   "incident": "I20261223-0010"
-  },
-  {
-   "key": "R759-414|2026-12-23T12:19:35.000+0100|Feuerwereinsatz\nBetrieb ab Laxenburger Str./ Gudrunstraße",
-   "name": "R759-414",
-   "title": "Feuerwereinsatz\nBetrieb ab Laxenburger Str./ Gudrunstraße",
-   "end": "2026-12-23T13:41:00.000+0100",
-   "incident": "I20261223-0010"
-  },
-  {
-   "key": "R766-414|2026-12-23T12:19:35.000+0100|Feuerwehreinsatz\nBetrieb ab Spengergasse",
-   "name": "R766-414",
-   "title": "Feuerwehreinsatz\nBetrieb ab Spengergasse",
-   "end": "2026-12-23T13:43:00.000+0100",
-   "incident": "I20261223-0010"
-  },
-  {
-   "key": "R768-414|2026-12-23T12:50:08.000+0100|Feuerwehreinsatz\nBetrieb ab Spengergasse",
-   "name": "R768-414",
-   "title": "Feuerwehreinsatz\nBetrieb ab Spengergasse",
-   "end": "2026-12-23T13:43:00.000+0100",
-   "incident": "I20261223-0010"
-  }
- ],
+ "tickers": [],
  "owners": {
-  "R1212-137|2026-12-23T12:45:09.000+0100": {
-   "incident": "I20261223-0011",
-   "title": "Gleisschaden\nBetrieb ab Glatzgasse"
+  "R2584-111|2026-12-23T13:53:48.000+0100": {
+   "incident": "I20261223-0016",
+   "title": "Rettungseinsatz\nBetrieb nur bis Bhf. Favoriten"
   },
-  "R1213-137|2026-12-23T12:45:09.000+0100": {
-   "incident": "I20261223-0011",
-   "title": "Gleisschaden\nBetrieb ab Glatzgasse"
+  "R2645-170|2026-12-23T13:52:48.000+0100": {
+   "incident": "I20261223-0016",
+   "title": "Rettungseinsatz\nBetrieb nur bis Quellenplatz / Reumannplatz"
   },
-  "R188-137|2026-12-23T12:45:08.000+0100": {
-   "incident": "I20261223-0011",
-   "title": "Gleisschaden\nBetrieb ab Glatzgasse"
+  "R335-170|2026-12-23T13:52:44.000+0100": {
+   "incident": "I20261223-0016",
+   "title": "Rettungseinsatz\nBetrieb nur bis Quellenplatz / Reumannplatz"
   },
-  "R213-137|2026-12-23T12:45:08.000+0100": {
-   "incident": "I20261223-0011",
-   "title": "Gleisschaden\nBetrieb ab Glatzgasse"
+  "R336-170|2026-12-23T13:52:44.000+0100": {
+   "incident": "I20261223-0016",
+   "title": "Rettungseinsatz\nBetrieb nur bis Quellenplatz / Reumannplatz"
   },
-  "R214-137|2026-12-23T12:45:08.000+0100": {
-   "incident": "I20261223-0011",
-   "title": "Gleisschaden\nBetrieb ab Glatzgasse"
+  "R337-170|2026-12-23T13:52:44.000+0100": {
+   "incident": "I20261223-0016",
+   "title": "Rettungseinsatz\nBetrieb nur bis Quellenplatz / Reumannplatz"
   },
-  "R757-414|2026-12-23T12:42:37.000+0100": {
-   "incident": "I20261223-0010",
-   "title": "Feuerwereinsatz\nBetrieb ab Laxenburger Str./ Gudrunstraße"
+  "R339-170|2026-12-23T13:52:44.000+0100": {
+   "incident": "I20261223-0016",
+   "title": "Rettungseinsatz\nBetrieb nur bis Quellenplatz / Reumannplatz"
   },
-  "R758-414|2026-12-23T12:42:37.000+0100": {
-   "incident": "I20261223-0010",
-   "title": "Feuerwereinsatz\nBetrieb ab Laxenburger Str./ Gudrunstraße"
+  "R340-170|2026-12-23T13:52:44.000+0100": {
+   "incident": "I20261223-0016",
+   "title": "Rettungseinsatz\nBetrieb nur bis Quellenplatz / Reumannplatz"
   },
-  "R759-414|2026-12-23T12:19:35.000+0100": {
-   "incident": "I20261223-0010",
-   "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz"
+  "R341-170|2026-12-23T13:52:44.000+0100": {
+   "incident": "I20261223-0016",
+   "title": "Rettungseinsatz\nBetrieb nur bis Quellenplatz / Reumannplatz"
   },
-  "R766-414|2026-12-23T12:19:35.000+0100": {
-   "incident": "I20261223-0010",
-   "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz"
+  "R343-170|2026-12-23T13:52:44.000+0100": {
+   "incident": "I20261223-0016",
+   "title": "Rettungseinsatz\nBetrieb nur bis Quellenplatz / Reumannplatz"
   },
-  "R768-414|2026-12-23T12:50:08.000+0100": {
-   "incident": "I20261223-0010",
-   "title": "Feuerwehreinsatz\nBetrieb ab Spengergasse"
+  "R3434-111|2026-12-23T13:53:47.000+0100": {
+   "incident": "I20261223-0016",
+   "title": "Rettungseinsatz\nBetrieb nur bis Bhf. Favoriten"
+  },
+  "R415-111|2026-12-23T13:53:47.000+0100": {
+   "incident": "I20261223-0016",
+   "title": "Rettungseinsatz\nBetrieb nur bis Bhf. Favoriten"
+  },
+  "R416-111|2026-12-23T13:53:47.000+0100": {
+   "incident": "I20261223-0016",
+   "title": "Rettungseinsatz\nBetrieb nur bis Bhf. Favoriten"
+  },
+  "R418-111|2026-12-23T13:53:47.000+0100": {
+   "incident": "I20261223-0016",
+   "title": "Rettungseinsatz\nBetrieb nur bis Bhf. Favoriten"
+  },
+  "R420-111|2026-12-23T13:53:47.000+0100": {
+   "incident": "I20261223-0016",
+   "title": "Rettungseinsatz\nBetrieb nur bis Bhf. Favoriten"
+  },
+  "R421-111|2026-12-23T13:53:47.000+0100": {
+   "incident": "I20261223-0016",
+   "title": "Rettungseinsatz\nBetrieb nur bis Bhf. Favoriten"
+  },
+  "R422-111|2026-12-23T13:53:47.000+0100": {
+   "incident": "I20261223-0016",
+   "title": "Rettungseinsatz\nBetrieb nur bis Bhf. Favoriten"
+  },
+  "R423-111|2026-12-23T13:53:47.000+0100": {
+   "incident": "I20261223-0016",
+   "title": "Rettungseinsatz\nBetrieb nur bis Bhf. Favoriten"
   }
  }
 }

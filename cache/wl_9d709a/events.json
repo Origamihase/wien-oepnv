@@ -374,14 +374,18 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
-    "title": "13A: Feuerwehreinsatz Betrieb ab Spengergasse",
-    "description": "Feuerwehreinsatz\nBetrieb ab Spengergasse",
+    "title": "11/O: Rettungseinsatz",
+    "description": "Linie 11: Betrieb nur zwischen Kaiserebersdorf, Zinnergasse und Quellenplatz. Linie O: Betrieb nur zwischen Bruno-Marek-Allee und Quellenplatz. Weiterfahrt bis Reumannplatz U. Ersatz: Linien 7A, 15A, 65A, 66A. Voraussichtliche Dauer: 14:30 Uhr. Grund: Rettungseinsatz im Haltestellenbereich Arthaberplatz.",
     "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "11c860f3f02e4dd83a6557e082cdea5c1a1bc33e5b21562974041148aead9260",
-    "pubDate": "2026-12-23T12:44:37+01:00",
-    "starts_at": "2026-12-23T12:44:37+01:00",
-    "ends_at": "2026-12-23T13:43:00+01:00",
-    "_identity": "wl|störung|L=13A|D=2026-12-23|TK=feuerwehreinsatz"
+    "guid": "b24e53abd403bf48d2fb6a973bd2a44ecd2cd893126f7a84529b14df228c5cd1",
+    "pubDate": "2026-12-23T13:51:00+01:00",
+    "starts_at": "2026-12-23T13:51:00+01:00",
+    "ends_at": null,
+    "_identity": "wl|störung|L=11,O|D=2026-12-23|TK=rettungseinsatz",
+    "_wl_ids": [
+      "I20261223-0016"
+    ],
+    "_incident_start": "2026-12-23T13:51:00+01:00"
   },
   {
     "source": "Wiener Linien",
@@ -402,6 +406,22 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
+    "title": "17A: Rettungseinsatz",
+    "description": "Linie 17A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Rettungseinsatz.",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "c33e0268726f3c099001fd39f1a3ae248445339350a40fbdadbf46babaf4e386",
+    "pubDate": "2026-12-23T13:38:00+01:00",
+    "starts_at": "2026-12-23T13:38:00+01:00",
+    "ends_at": null,
+    "_identity": "wl|störung|L=17A|D=2026-12-23|TK=rettungseinsatz",
+    "_wl_ids": [
+      "I20261223-0014"
+    ],
+    "_incident_start": "2026-12-23T13:38:00+01:00"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
     "title": "18: Haltestelle Stadionbrücke im Rahmen des Straßenbahn-Neubaus der Linie 18 aufgelassen. Bitte auf nahegelegene Haltestellen ausweichen.",
     "description": "Haltestelle Stadionbrücke im Rahmen des Straßenbahn-Neubaus der Linie 18 aufgelassen. Bitte auf nahegelegene Haltestellen ausweichen.",
     "link": "https://www.wienerlinien.at/betriebsinfo",
@@ -410,6 +430,22 @@
     "starts_at": "2026-07-13T14:07:00+02:00",
     "ends_at": "2026-12-31T14:07:00+01:00",
     "_identity": "wl|störung|L=18|D=2026-07-13|TK=haltestelle stadionbrücke im rahmen des strassenbahn neubaus der linie 18 aufgelassen bitte auf nahegelegene haltestellen ausweichen"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
+    "title": "26A: Verkehrsüberlastung",
+    "description": "Linie 26A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsüberlastung.",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "ccb49ecd7b5e4fd97d1b9d1a06c7dac25eed876e72b21077b01136c445d90099",
+    "pubDate": "2026-12-23T13:30:00+01:00",
+    "starts_at": "2026-12-23T13:30:00+01:00",
+    "ends_at": null,
+    "_identity": "wl|störung|L=26A|D=2026-12-23|TK=26a verkehrsüberlastung",
+    "_wl_ids": [
+      "I20261223-0013"
+    ],
+    "_incident_start": "2026-12-23T13:30:00+01:00"
   },
   {
     "source": "Wiener Linien",
@@ -454,6 +490,22 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
+    "title": "U6: Polizeieinsatz",
+    "description": "Linie U6: Unregelmäßige Intervalle in beiden Richtungen. Grund: Polizeieinsatz.",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "2b04e3e4c6e529165b35d8767e8c3d7174a5f1193f3ad3e7d30bf4b0c7b6cfab",
+    "pubDate": "2026-12-23T13:45:00+01:00",
+    "starts_at": "2026-12-23T13:45:00+01:00",
+    "ends_at": null,
+    "_identity": "wl|störung|L=U6|D=2026-12-23|TK=polizeieinsatz",
+    "_wl_ids": [
+      "I20261223-0015"
+    ],
+    "_incident_start": "2026-12-23T13:45:00+01:00"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
     "title": "Haltestelle Parlament zur Beschleunigung der Straßenbahnlinien dauerhaft aufgelassen. Bitte auf nahegelegene Haltestellen ausweichen.",
     "description": "Haltestelle Parlament zur Beschleunigung der Straßenbahnlinien dauerhaft aufgelassen. Bitte auf nahegelegene Haltestellen ausweichen.",
     "link": "https://www.wienerlinien.at/betriebsinfo",
@@ -474,5 +526,17 @@
     "starts_at": "2026-09-14T04:00:00+02:00",
     "ends_at": "2026-12-31T23:59:00+01:00",
     "_identity": "wl|störung|L=|D=2026-09-14|TK=sperre"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
+    "title": "Fahrtbehinderung wegen Rettungseinsatz",
+    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "cd5d56c06243b3c30195b876976da1ea43f2a200816330c453a40b5fc37dc6bc",
+    "pubDate": "2026-12-23T13:51:45+01:00",
+    "starts_at": "2026-12-23T13:51:46+01:00",
+    "ends_at": "2026-12-23T14:51:00+01:00",
+    "_identity": "wl|störung|L=|D=2026-12-23|TK=rettungseinsatz"
   }
 ]

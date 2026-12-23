@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261223-0012-F01, I20261223-0010-F01, I20261223-0010"
+    "trafficInfoNameList": "I20261223-0014, I20261223-0016, I20261223-0012-F01, I20261223-0010-F01, I20261223-0015, I20261223-0013"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R3886-480, R293-474, R759-414, R766-414, R758-414, R757-414, R766-413, R768-413, R214-137, R188-137, R213-137, R1213-137, R1212-137, R768-414, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R3886-480, R293-474, R2254-0, R1925-0, R1926-0, R340-170, R341-170, R343-170, R336-170, R337-170, R335-170, R339-170, R2645-170, R423-111, R3434-111, R415-111, R416-111, R418-111, R420-111, R421-111, R422-111, R2584-111, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -24,53 +24,6 @@
    }
   ],
   "trafficInfos": [
-   {
-    "alertCause": "fire",
-    "alertCauseId": 5,
-    "attributes": {
-     "relatedLineTypes": {
-      "14A": "ptBusCity"
-     }
-    },
-    "description": "Die Linie 14A wird in beiden Richtungen zwischen Laxenburger Straße / Gudrunstraße und Matzleinsdorfer Platz S örtlich umgeleitet.Voraussichtliche Dauer: 14:00 Uhr.Grund: Feuerwehreinsatz im Bereich Gudrunstraße.",
-    "descriptionHTML": "<p>Die Linie 14A wird in beiden Richtungen zwischen Laxenburger Straße / Gudrunstraße und Matzleinsdorfer Platz S örtlich umgeleitet.</p><p>Voraussichtliche Dauer: 14:00 Uhr.</p><p>Grund: Feuerwehreinsatz im Bereich Gudrunstraße.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Die Linie 14A wird in beiden Richtungen zwischen Laxenburger Straße / Gudrunstraße und Matzleinsdorfer Platz S örtlich umgeleitet.</p><p>Voraussichtliche Dauer: 14:00 Uhr.</p><p>Grund: Feuerwehreinsatz im Bereich Gudrunstraße.</p>",
-       "descriptionPlain": "Die Linie 14A wird in beiden Richtungen zwischen Laxenburger Straße / Gudrunstraße und Matzleinsdorfer Platz S örtlich umgeleitet.Voraussichtliche Dauer: 14:00 Uhr.Grund: Feuerwehreinsatz im Bereich Gudrunstraße.",
-       "title": "14A: Feuerwehreinsatz"
-      }
-     }
-    ],
-    "location": "Gudrunstraße",
-    "name": "I20261223-0010",
-    "owner": "WL",
-    "parentName": "I20261223-0010",
-    "priority": "1",
-    "reasonId": 11,
-    "reasonName": "Feuerwehreinsatz",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "14A"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 414,
-      "lineName": "14A",
-      "vehicleType": "ptBusCity"
-     }
-    ],
-    "status": "resolved",
-    "time": {
-     "created": "2026-12-23T12:23:00.000+0100",
-     "end": "2026-12-23T13:28:00.000+0100",
-     "lastUpdate": "2026-12-23T13:28:00.000+0100",
-     "resume": "2026-12-23T13:28:00.000+0100",
-     "start": "2026-12-23T12:20:00.000+0100"
-    },
-    "title": "14A: Feuerwehreinsatz"
-   },
    {
     "alertCause": "fire",
     "alertCauseId": 5,
@@ -166,119 +119,299 @@
     "title": "U1: Polizeieinsatz"
    },
    {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Gleisschaden\nBetrieb ab Glatzgasse",
-    "name": "R1212-137",
+    "alertCause": "heavy traffic",
+    "alertCauseId": 60,
+    "attributes": {
+     "relatedLineTypes": {
+      "26A": "ptBusCity"
+     }
+    },
+    "description": "Linie 26A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsüberlastung.",
+    "descriptionHTML": "<p>Linie 26A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Verkehrsüberlastung.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 26A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Verkehrsüberlastung.</p>",
+       "descriptionPlain": "Linie 26A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsüberlastung.",
+       "title": "26A: Verkehrsüberlastung"
+      }
+     }
+    ],
+    "name": "I20261223-0013",
     "owner": "WL",
-    "parentName": "R1212-137",
+    "parentName": "I20261223-0013",
     "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
+    "reasonId": 46,
+    "reasonName": "Verkehrsüberlastung",
+    "refTrafficInfoCategoryId": 2,
     "relatedLines": [
-     "37"
+     "26A"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 426,
+      "lineName": "26A",
+      "vehicleType": "ptBusCity"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-23T13:30:00.000+0100",
+     "lastUpdate": "2026-12-23T13:30:00.000+0100",
+     "resume": "2026-12-23T13:30:00.000+0100",
+     "start": "2026-12-23T13:30:00.000+0100"
+    },
+    "title": "26A: Verkehrsüberlastung"
+   },
+   {
+    "alertCause": "emergency medical services",
+    "alertCauseId": 14,
+    "attributes": {
+     "relatedLineTypes": {
+      "17A": "ptBusCity"
+     }
+    },
+    "description": "Linie 17A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Rettungseinsatz.",
+    "descriptionHTML": "<p>Linie 17A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Rettungseinsatz.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 17A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Rettungseinsatz.</p>",
+       "descriptionPlain": "Linie 17A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Rettungseinsatz.",
+       "title": "17A: Rettungseinsatz"
+      }
+     }
+    ],
+    "name": "I20261223-0014",
+    "owner": "WL",
+    "parentName": "I20261223-0014",
+    "priority": "1",
+    "reasonId": 9,
+    "reasonName": "Rettungseinsatz",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "17A"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 417,
+      "lineName": "17A",
+      "vehicleType": "ptBusCity"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-23T13:38:00.000+0100",
+     "lastUpdate": "2026-12-23T13:38:00.000+0100",
+     "resume": "2026-12-23T13:38:00.000+0100",
+     "start": "2026-12-23T13:38:00.000+0100"
+    },
+    "title": "17A: Rettungseinsatz"
+   },
+   {
+    "alertCause": "police activity",
+    "alertCauseId": 3,
+    "attributes": {
+     "relatedLineTypes": {
+      "U6": "ptMetro"
+     }
+    },
+    "description": "Linie U6: Unregelmäßige Intervalle in beiden Richtungen. Grund: Polizeieinsatz.",
+    "descriptionHTML": "<p><strong>Linie U6:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Polizeieinsatz.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p><strong>Linie U6:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Polizeieinsatz.</p>",
+       "descriptionPlain": "Linie U6: Unregelmäßige Intervalle in beiden Richtungen. Grund: Polizeieinsatz.",
+       "title": "U6: Polizeieinsatz"
+      }
+     }
+    ],
+    "name": "I20261223-0015",
+    "owner": "WL",
+    "parentName": "I20261223-0015",
+    "priority": "1",
+    "reasonId": 47,
+    "reasonName": "Polizeieinsatz",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "U6"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 306,
+      "lineName": "U6",
+      "vehicleType": "ptMetro"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-23T13:46:00.000+0100",
+     "lastUpdate": "2026-12-23T13:46:00.000+0100",
+     "resume": "2026-12-23T13:45:00.000+0100",
+     "start": "2026-12-23T13:45:00.000+0100"
+    },
+    "title": "U6: Polizeieinsatz"
+   },
+   {
+    "alertCause": "emergency medical services",
+    "alertCauseId": 14,
+    "attributes": {
+     "relatedLineTypes": {
+      "11": "ptTram",
+      "O": "ptTram"
+     }
+    },
+    "description": "Linie 11: Betrieb nur zwischen Kaiserebersdorf, Zinnergasse und Quellenplatz. Linie O: Betrieb nur zwischen Bruno-Marek-Allee und Quellenplatz. Weiterfahrt bis Reumannplatz U. Ersatz: Linien 7A, 15A, 65A, 66A. Voraussichtliche Dauer: 14:30 Uhr. Grund: Rettungseinsatz im Haltestellenbereich Arthaberplatz.",
+    "descriptionHTML": "<p><strong>Linie 11:</strong><br>Betrieb nur zwischen Kaiserebersdorf, Zinnergasse und Quellenplatz.<br>Linie O:<br>Betrieb nur zwischen Bruno-Marek-Allee und Quellenplatz.<br>Weiterfahrt bis Reumannplatz U.</p><p>Ersatz: Linien 7A, 15A, 65A, 66A.</p><p>Voraussichtliche Dauer: 14:30 Uhr.</p><p>Grund: Rettungseinsatz im Haltestellenbereich Arthaberplatz.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p><strong>Linie 11:</strong><br>Betrieb nur zwischen Kaiserebersdorf, Zinnergasse und Quellenplatz.<br>Linie O:<br>Betrieb nur zwischen Bruno-Marek-Allee und Quellenplatz.<br>Weiterfahrt bis Reumannplatz U.</p><p>Ersatz: Linien 7A, 15A, 65A, 66A.</p><p>Voraussichtliche Dauer: 14:30 Uhr.</p><p>Grund: Rettungseinsatz im Haltestellenbereich Arthaberplatz.</p>",
+       "descriptionPlain": "Linie 11: Betrieb nur zwischen Kaiserebersdorf, Zinnergasse und Quellenplatz. Linie O: Betrieb nur zwischen Bruno-Marek-Allee und Quellenplatz. Weiterfahrt bis Reumannplatz U. Ersatz: Linien 7A, 15A, 65A, 66A. Voraussichtliche Dauer: 14:30 Uhr. Grund: Rettungseinsatz im Haltestellenbereich Arthaberplatz.",
+       "title": "11, O: Rettungseinsatz"
+      }
+     }
+    ],
+    "name": "I20261223-0016",
+    "owner": "WL",
+    "parentName": "I20261223-0016",
+    "priority": "1",
+    "reasonId": 9,
+    "reasonName": "Rettungseinsatz",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "11",
+     "O"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 111,
+      "lineName": "11",
+      "vehicleType": "ptTram"
+     },
+     {
+      "lineId": 170,
+      "lineName": "O",
+      "vehicleType": "ptTram"
+     }
     ],
     "relatedStops": [
-     1212
+     1932
     ],
+    "status": "active",
     "time": {
-     "end": "2026-12-23T13:44:00.000+0100",
-     "start": "2026-12-23T12:45:09.000+0100"
+     "created": "2026-12-23T13:53:00.000+0100",
+     "lastUpdate": "2026-12-23T13:53:00.000+0100",
+     "start": "2026-12-23T13:51:00.000+0100"
     },
-    "title": "Gleisschaden\nBetrieb ab Glatzgasse"
+    "title": "11, O: Rettungseinsatz"
    },
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Gleisschaden\nBetrieb ab Glatzgasse",
-    "name": "R1213-137",
+    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
+    "name": "R1925-0",
     "owner": "WL",
-    "parentName": "R1213-137",
+    "parentName": "R1925-0",
     "priority": "1",
     "reasonId": 0,
     "reasonName": "undefined",
     "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "37"
-    ],
     "relatedStops": [
-     1213
+     1925
     ],
     "time": {
-     "end": "2026-12-23T13:44:00.000+0100",
-     "start": "2026-12-23T12:45:09.000+0100"
+     "end": "2026-12-23T14:51:00.000+0100",
+     "start": "2026-12-23T13:51:46.000+0100"
     },
-    "title": "Gleisschaden\nBetrieb ab Glatzgasse"
+    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
    },
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Gleisschaden\nBetrieb ab Glatzgasse",
-    "name": "R188-137",
+    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
+    "name": "R1926-0",
     "owner": "WL",
-    "parentName": "R188-137",
+    "parentName": "R1926-0",
     "priority": "1",
     "reasonId": 0,
     "reasonName": "undefined",
     "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "37"
-    ],
     "relatedStops": [
-     188
+     1926
     ],
     "time": {
-     "end": "2026-12-23T13:44:00.000+0100",
-     "start": "2026-12-23T12:45:08.000+0100"
+     "end": "2026-12-23T14:51:00.000+0100",
+     "start": "2026-12-23T13:51:46.000+0100"
     },
-    "title": "Gleisschaden\nBetrieb ab Glatzgasse"
+    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
    },
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Gleisschaden\nBetrieb ab Glatzgasse",
-    "name": "R213-137",
+    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
+    "name": "R2254-0",
     "owner": "WL",
-    "parentName": "R213-137",
+    "parentName": "R2254-0",
     "priority": "1",
     "reasonId": 0,
     "reasonName": "undefined",
     "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "37"
-    ],
     "relatedStops": [
-     213
+     2254
     ],
     "time": {
-     "end": "2026-12-23T13:44:00.000+0100",
-     "start": "2026-12-23T12:45:08.000+0100"
+     "end": "2026-12-23T14:51:00.000+0100",
+     "start": "2026-12-23T13:51:45.000+0100"
     },
-    "title": "Gleisschaden\nBetrieb ab Glatzgasse"
+    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
    },
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Gleisschaden\nBetrieb ab Glatzgasse",
-    "name": "R214-137",
+    "description": "Rettungseinsatz\nBetrieb nur bis Bhf. Favoriten",
+    "name": "R2584-111",
     "owner": "WL",
-    "parentName": "R214-137",
+    "parentName": "R2584-111",
     "priority": "1",
     "reasonId": 0,
     "reasonName": "undefined",
     "refTrafficInfoCategoryId": 3,
     "relatedLines": [
-     "37"
+     "11"
     ],
     "relatedStops": [
-     214
+     2584
     ],
     "time": {
-     "end": "2026-12-23T13:44:00.000+0100",
-     "start": "2026-12-23T12:45:08.000+0100"
+     "end": "2026-12-23T14:52:00.000+0100",
+     "start": "2026-12-23T13:53:48.000+0100"
     },
-    "title": "Gleisschaden\nBetrieb ab Glatzgasse"
+    "title": "Rettungseinsatz\nBetrieb nur bis Bhf. Favoriten"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Rettungseinsatz\nBetrieb nur bis Quellenplatz / Reumannplatz",
+    "name": "R2645-170",
+    "owner": "WL",
+    "parentName": "R2645-170",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "O"
+    ],
+    "relatedStops": [
+     2645
+    ],
+    "time": {
+     "end": "2026-12-23T14:52:00.000+0100",
+     "start": "2026-12-23T13:52:48.000+0100"
+    },
+    "title": "Rettungseinsatz\nBetrieb nur bis Quellenplatz / Reumannplatz"
    },
    {
     "alertCause": "undefined alert cause",
@@ -306,6 +439,190 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
+    "description": "Rettungseinsatz\nBetrieb nur bis Quellenplatz / Reumannplatz",
+    "name": "R335-170",
+    "owner": "WL",
+    "parentName": "R335-170",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "O"
+    ],
+    "relatedStops": [
+     335
+    ],
+    "time": {
+     "end": "2026-12-23T14:52:00.000+0100",
+     "start": "2026-12-23T13:52:44.000+0100"
+    },
+    "title": "Rettungseinsatz\nBetrieb nur bis Quellenplatz / Reumannplatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Rettungseinsatz\nBetrieb nur bis Quellenplatz / Reumannplatz",
+    "name": "R336-170",
+    "owner": "WL",
+    "parentName": "R336-170",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "O"
+    ],
+    "relatedStops": [
+     336
+    ],
+    "time": {
+     "end": "2026-12-23T14:52:00.000+0100",
+     "start": "2026-12-23T13:52:44.000+0100"
+    },
+    "title": "Rettungseinsatz\nBetrieb nur bis Quellenplatz / Reumannplatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Rettungseinsatz\nBetrieb nur bis Quellenplatz / Reumannplatz",
+    "name": "R337-170",
+    "owner": "WL",
+    "parentName": "R337-170",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "O"
+    ],
+    "relatedStops": [
+     337
+    ],
+    "time": {
+     "end": "2026-12-23T14:52:00.000+0100",
+     "start": "2026-12-23T13:52:44.000+0100"
+    },
+    "title": "Rettungseinsatz\nBetrieb nur bis Quellenplatz / Reumannplatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Rettungseinsatz\nBetrieb nur bis Quellenplatz / Reumannplatz",
+    "name": "R339-170",
+    "owner": "WL",
+    "parentName": "R339-170",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "O"
+    ],
+    "relatedStops": [
+     339
+    ],
+    "time": {
+     "end": "2026-12-23T14:52:00.000+0100",
+     "start": "2026-12-23T13:52:44.000+0100"
+    },
+    "title": "Rettungseinsatz\nBetrieb nur bis Quellenplatz / Reumannplatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Rettungseinsatz\nBetrieb nur bis Quellenplatz / Reumannplatz",
+    "name": "R340-170",
+    "owner": "WL",
+    "parentName": "R340-170",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "O"
+    ],
+    "relatedStops": [
+     340
+    ],
+    "time": {
+     "end": "2026-12-23T14:52:00.000+0100",
+     "start": "2026-12-23T13:52:44.000+0100"
+    },
+    "title": "Rettungseinsatz\nBetrieb nur bis Quellenplatz / Reumannplatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Rettungseinsatz\nBetrieb nur bis Quellenplatz / Reumannplatz",
+    "name": "R341-170",
+    "owner": "WL",
+    "parentName": "R341-170",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "O"
+    ],
+    "relatedStops": [
+     341
+    ],
+    "time": {
+     "end": "2026-12-23T14:52:00.000+0100",
+     "start": "2026-12-23T13:52:44.000+0100"
+    },
+    "title": "Rettungseinsatz\nBetrieb nur bis Quellenplatz / Reumannplatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Rettungseinsatz\nBetrieb nur bis Quellenplatz / Reumannplatz",
+    "name": "R343-170",
+    "owner": "WL",
+    "parentName": "R343-170",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "O"
+    ],
+    "relatedStops": [
+     343
+    ],
+    "time": {
+     "end": "2026-12-23T14:52:00.000+0100",
+     "start": "2026-12-23T13:52:44.000+0100"
+    },
+    "title": "Rettungseinsatz\nBetrieb nur bis Quellenplatz / Reumannplatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Rettungseinsatz\nBetrieb nur bis Bhf. Favoriten",
+    "name": "R3434-111",
+    "owner": "WL",
+    "parentName": "R3434-111",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "11"
+    ],
+    "relatedStops": [
+     3434
+    ],
+    "time": {
+     "end": "2026-12-23T14:52:00.000+0100",
+     "start": "2026-12-23T13:53:47.000+0100"
+    },
+    "title": "Rettungseinsatz\nBetrieb nur bis Bhf. Favoriten"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
     "description": "Bauarbeiten\nBetrieb ab Vivariumstraße 2",
     "name": "R3886-480",
     "owner": "WL",
@@ -329,163 +646,163 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Feuerwereinsatz\nBetrieb ab Laxenburger Str./ Gudrunstraße",
-    "name": "R757-414",
+    "description": "Rettungseinsatz\nBetrieb nur bis Bhf. Favoriten",
+    "name": "R415-111",
     "owner": "WL",
-    "parentName": "R757-414",
+    "parentName": "R415-111",
     "priority": "1",
     "reasonId": 0,
     "reasonName": "undefined",
     "refTrafficInfoCategoryId": 3,
     "relatedLines": [
-     "14A"
+     "11"
     ],
     "relatedStops": [
-     757
+     415
     ],
     "time": {
-     "end": "2026-12-23T13:41:00.000+0100",
-     "start": "2026-12-23T12:42:37.000+0100"
+     "end": "2026-12-23T14:52:00.000+0100",
+     "start": "2026-12-23T13:53:47.000+0100"
     },
-    "title": "Feuerwereinsatz\nBetrieb ab Laxenburger Str./ Gudrunstraße"
+    "title": "Rettungseinsatz\nBetrieb nur bis Bhf. Favoriten"
    },
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Feuerwereinsatz\nBetrieb ab Laxenburger Str./ Gudrunstraße",
-    "name": "R758-414",
+    "description": "Rettungseinsatz\nBetrieb nur bis Bhf. Favoriten",
+    "name": "R416-111",
     "owner": "WL",
-    "parentName": "R758-414",
+    "parentName": "R416-111",
     "priority": "1",
     "reasonId": 0,
     "reasonName": "undefined",
     "refTrafficInfoCategoryId": 3,
     "relatedLines": [
-     "14A"
+     "11"
     ],
     "relatedStops": [
-     758
+     416
     ],
     "time": {
-     "end": "2026-12-23T13:41:00.000+0100",
-     "start": "2026-12-23T12:42:37.000+0100"
+     "end": "2026-12-23T14:52:00.000+0100",
+     "start": "2026-12-23T13:53:47.000+0100"
     },
-    "title": "Feuerwereinsatz\nBetrieb ab Laxenburger Str./ Gudrunstraße"
+    "title": "Rettungseinsatz\nBetrieb nur bis Bhf. Favoriten"
    },
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Feuerwereinsatz\nBetrieb ab Laxenburger Str./ Gudrunstraße",
-    "name": "R759-414",
+    "description": "Rettungseinsatz\nBetrieb nur bis Bhf. Favoriten",
+    "name": "R418-111",
     "owner": "WL",
-    "parentName": "R759-414",
+    "parentName": "R418-111",
     "priority": "1",
     "reasonId": 0,
     "reasonName": "undefined",
     "refTrafficInfoCategoryId": 3,
     "relatedLines": [
-     "14A"
+     "11"
     ],
     "relatedStops": [
-     759
+     418
     ],
     "time": {
-     "end": "2026-12-23T13:41:00.000+0100",
-     "start": "2026-12-23T12:19:35.000+0100"
+     "end": "2026-12-23T14:52:00.000+0100",
+     "start": "2026-12-23T13:53:47.000+0100"
     },
-    "title": "Feuerwereinsatz\nBetrieb ab Laxenburger Str./ Gudrunstraße"
+    "title": "Rettungseinsatz\nBetrieb nur bis Bhf. Favoriten"
    },
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Feuerwehreinsatz\nBetrieb ab Spengergasse",
-    "name": "R766-413",
+    "description": "Rettungseinsatz\nBetrieb nur bis Bhf. Favoriten",
+    "name": "R420-111",
     "owner": "WL",
-    "parentName": "R766-413",
+    "parentName": "R420-111",
     "priority": "1",
     "reasonId": 0,
     "reasonName": "undefined",
     "refTrafficInfoCategoryId": 3,
     "relatedLines": [
-     "13A"
+     "11"
     ],
     "relatedStops": [
-     766
+     420
     ],
     "time": {
-     "end": "2026-12-23T13:43:00.000+0100",
-     "start": "2026-12-23T12:44:37.000+0100"
+     "end": "2026-12-23T14:52:00.000+0100",
+     "start": "2026-12-23T13:53:47.000+0100"
     },
-    "title": "Feuerwehreinsatz\nBetrieb ab Spengergasse"
+    "title": "Rettungseinsatz\nBetrieb nur bis Bhf. Favoriten"
    },
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Feuerwehreinsatz\nBetrieb ab Spengergasse",
-    "name": "R766-414",
+    "description": "Rettungseinsatz\nBetrieb nur bis Bhf. Favoriten",
+    "name": "R421-111",
     "owner": "WL",
-    "parentName": "R766-414",
+    "parentName": "R421-111",
     "priority": "1",
     "reasonId": 0,
     "reasonName": "undefined",
     "refTrafficInfoCategoryId": 3,
     "relatedLines": [
-     "14A"
+     "11"
     ],
     "relatedStops": [
-     766
+     421
     ],
     "time": {
-     "end": "2026-12-23T13:43:00.000+0100",
-     "start": "2026-12-23T12:19:35.000+0100"
+     "end": "2026-12-23T14:52:00.000+0100",
+     "start": "2026-12-23T13:53:47.000+0100"
     },
-    "title": "Feuerwehreinsatz\nBetrieb ab Spengergasse"
+    "title": "Rettungseinsatz\nBetrieb nur bis Bhf. Favoriten"
    },
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Feuerwehreinsatz\nBetrieb ab Spengergasse",
-    "name": "R768-413",
+    "description": "Rettungseinsatz\nBetrieb nur bis Bhf. Favoriten",
+    "name": "R422-111",
     "owner": "WL",
-    "parentName": "R768-413",
+    "parentName": "R422-111",
     "priority": "1",
     "reasonId": 0,
     "reasonName": "undefined",
     "refTrafficInfoCategoryId": 3,
     "relatedLines": [
-     "13A"
+     "11"
     ],
     "relatedStops": [
-     768
+     422
     ],
     "time": {
-     "end": "2026-12-23T13:43:00.000+0100",
-     "start": "2026-12-23T12:44:37.000+0100"
+     "end": "2026-12-23T14:52:00.000+0100",
+     "start": "2026-12-23T13:53:47.000+0100"
     },
-    "title": "Feuerwehreinsatz\nBetrieb ab Spengergasse"
+    "title": "Rettungseinsatz\nBetrieb nur bis Bhf. Favoriten"
    },
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Feuerwehreinsatz\nBetrieb ab Spengergasse",
-    "name": "R768-414",
+    "description": "Rettungseinsatz\nBetrieb nur bis Bhf. Favoriten",
+    "name": "R423-111",
     "owner": "WL",
-    "parentName": "R768-414",
+    "parentName": "R423-111",
     "priority": "1",
     "reasonId": 0,
     "reasonName": "undefined",
     "refTrafficInfoCategoryId": 3,
     "relatedLines": [
-     "14A"
+     "11"
     ],
     "relatedStops": [
-     768
+     423
     ],
     "time": {
-     "end": "2026-12-23T13:43:00.000+0100",
-     "start": "2026-12-23T12:50:08.000+0100"
+     "end": "2026-12-23T14:52:00.000+0100",
+     "start": "2026-12-23T13:53:47.000+0100"
     },
-    "title": "Feuerwehreinsatz\nBetrieb ab Spengergasse"
+    "title": "Rettungseinsatz\nBetrieb nur bis Bhf. Favoriten"
    },
    {
     "alertCause": "undefined alert cause",
