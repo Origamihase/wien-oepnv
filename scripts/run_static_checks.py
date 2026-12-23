@@ -12,9 +12,14 @@ import argparse
 # from this internal helper. Inputs are static lists, never user-supplied.
 import subprocess  # nosec B404
 import sys
+import tempfile
 from pathlib import Path
 
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
+if str(PROJECT_ROOT) not in sys.path:
+    sys.path.insert(0, str(PROJECT_ROOT))
+
+from src.utils.files import read_capped_text  # noqa: E402
 
 # Advisories the audit passes over: no fixed version exists, and the feed does
 # not run the code concerned. An entry goes once a fixed version is out.
@@ -23,6 +28,34 @@ PROJECT_ROOT = Path(__file__).resolve().parents[1]
 # here (``requirements-dev.txt``, the project's own images), no workflow that
 # writes the feed installs it, and no script uses ``ImageMath``.
 _AUDIT_EXCEPTIONS = ("CVE-2026-137940",)
+
+# The lock files pip-audit reads as they are: fixed versions with hashes, so
+# ``--disable-pip`` audits exactly the pins, without resolving anything
+# (scripts/lock_requirements.sh, since 2026-12-23).
+_AUDIT_LOCK_FILES = ("requirements.txt", "requirements-dev.txt", "requirements-bandit.txt")
+# torch is locked apart, as the CPU wheel of the PyTorch index
+# (``torch==2.16.0+cpu``). PyPI knows no ``+cpu`` version, so pip-audit would
+# skip it ("Dependency not found on PyPI"); its advisories are those of the
+# public version, which ``_torch_public_requirement`` hands to a second run.
+_TORCH_LOCK_FILE = "requirements-torch.txt"
+#: The torch lock has about a kilobyte: one requirement with one hash.
+_TORCH_LOCK_MAX_BYTES = 64 * 1024
+
+
+def _torch_public_requirement(lock_file: Path) -> str | None:
+    """``torch==<version>`` without the local label, from *lock_file*.
+
+    ``None`` when the file is missing or pins no torch: the audit then fails,
+    because the feed workflows install torch from this file.
+    """
+    text = read_capped_text(lock_file, _TORCH_LOCK_MAX_BYTES, label="torch lock")
+    if text is None:
+        return None
+    for line in text.splitlines():
+        if line.startswith("torch=="):
+            version = line.removeprefix("torch==").split()[0].split("+", 1)[0]
+            return f"torch=={version}" if version else None
+    return None
 
 
 def _run(command: list[str]) -> int:
@@ -104,13 +137,25 @@ def main() -> int:
     # CVE-2026-80047, …). Since the move to ``transformers`` 5 (direct Marian
     # call, ``src.feed_build.translator._MarianTranslator``) OSV lists none
     # for the installed version.
-    pip_audit_cmd = [
-        "pip-audit",
-        "-r", "requirements.txt",
-        "-r", "requirements-dev.txt",
-        *(part for advisory in _AUDIT_EXCEPTIONS for part in ("--ignore-vuln", advisory)),
-    ]
-    exit_codes.append(_run(pip_audit_cmd))
+    #
+    # Since 2026-12-23 the files are lock files: every version is fixed, so
+    # an advisory turns the check red until the lock moves past it, also for
+    # a package that is only a dependency of a dependency.
+    ignore_args = [part for advisory in _AUDIT_EXCEPTIONS for part in ("--ignore-vuln", advisory)]
+    lock_args = [part for lock_file in _AUDIT_LOCK_FILES for part in ("-r", lock_file)]
+    exit_codes.append(_run(["pip-audit", "--disable-pip", *lock_args, *ignore_args]))
+
+    torch_requirement = _torch_public_requirement(PROJECT_ROOT / _TORCH_LOCK_FILE)
+    if torch_requirement is None:
+        print(f"pip-audit: {_TORCH_LOCK_FILE} fehlt oder nennt kein torch.", file=sys.stderr)
+        exit_codes.append(1)
+    else:
+        with tempfile.TemporaryDirectory() as scratch:
+            torch_file = Path(scratch) / "torch-public.txt"
+            torch_file.write_text(torch_requirement + "\n", encoding="utf-8")
+            exit_codes.append(
+                _run(["pip-audit", "--disable-pip", "--no-deps", "-r", str(torch_file), *ignore_args])
+            )
 
     # Fail if any check failed. ``max()`` is wrong here: a subprocess
     # killed by a signal (SIGKILL/SIGSEGV/OOM-killer) returns a *negative*

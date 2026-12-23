@@ -230,14 +230,18 @@ jobs:
       #
       # Cache key includes the resolved Python version (so a runner-
       # image bump from 3.11.10 → 3.11.11 invalidates correctly), a
-      # content hash of ``requirements.txt`` AND of
+      # content hash of the two lock files the venv is built from
+      # (``requirements.txt``, ``requirements-torch.txt``) AND of
       # ``install-deps/action.yml``. Any of these changing — adding
       # a dep, bumping a pinned version, modifying the install
       # procedure, the runner upgrading the base interpreter —
       # invalidates the cache so we never run with a venv that does
       # not match the current contract. NO ``restore-keys`` fallback:
       # a partial-match restore would land us on a stale venv that
-      # could shadow a pinned upgrade silently.
+      # could shadow a pinned upgrade silently. Since the lock files
+      # (2026-12-23) the venv holds exactly the versions every other
+      # feed workflow installs; before, it kept the torch of its last
+      # rebuild while ``build-feed.yml`` took the newest on every run.
       #
       # Security: actions/cache scopes caches per branch; a cache
       # written by a PR run cannot poison the ``main`` cache scope
@@ -264,7 +268,7 @@ jobs:
           # Not hashed: the files under ``scripts/cycle/``. The install stays
           # in the next step of this file; the torch backstop only repairs a
           # venv without torch. A change to them costs no reinstall.
-          key: venv-${{ runner.os }}-py${{ steps.setup_python.outputs.python-version }}-${{ hashFiles('requirements.txt', '.github/actions/install-deps/action.yml', '.github/workflows/update-cycle.yml') }}
+          key: venv-${{ runner.os }}-py${{ steps.setup_python.outputs.python-version }}-${{ hashFiles('requirements.txt', 'requirements-torch.txt', '.github/actions/install-deps/action.yml', '.github/workflows/update-cycle.yml') }}
 
       - name: Install dependencies (cache miss)
         if: steps.venv_cache.outputs.cache-hit != 'true'
@@ -285,11 +289,18 @@ jobs:
         # on 2026-05-21). Once the venv is cached the torch wheel sits
         # inside ``.venv/lib/…`` so the cache-hit path skips the
         # re-download (~750 MB saved per cycle tick).
+        #
+        # Both from lock files with ``--require-hashes`` (code audit
+        # 2026-12-22, finding D): torch from requirements-torch.txt (the
+        # CPU wheel of the PyTorch index, ``--no-deps``), everything else,
+        # torch's dependencies included, from requirements.txt.
+        # ``lock-check.yml`` installs the same way on every pull request
+        # that changes a lock file and loads the model with the result.
         run: |
           python -m venv .venv
           .venv/bin/python -m pip install "pip<27"
-          .venv/bin/pip install torch --index-url https://download.pytorch.org/whl/cpu
-          .venv/bin/pip install -r requirements.txt
+          .venv/bin/pip install --require-hashes --no-deps -r requirements-torch.txt
+          .venv/bin/pip install --require-hashes -r requirements.txt
 
       - name: Prepend venv to PATH
         # Persists across subsequent steps; ``$GITHUB_PATH`` is the

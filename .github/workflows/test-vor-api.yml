@@ -106,11 +106,13 @@ jobs:
         with:
           python-version: "3.11"
 
+      # The lock file of the tests, hash-checked like every install
+      # (install-deps: pip <27, ``--require-hashes``).
       - name: Install dependencies
         if: steps.secrets.outputs.have_secrets == 'true'
-        run: |
-          python -m pip install --upgrade pip
-          pip install -r requirements-dev.txt
+        uses: ./.github/actions/install-deps
+        with:
+          requirements: requirements-dev.txt
 
       # Audit A.1 gate: refuse to spend a VAO slot the committed counter says
       # we do not have. Reads data/vor_request_count.json from the checkout,

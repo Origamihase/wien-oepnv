@@ -80,11 +80,16 @@ Der Feed-Build folgt einem klaren Ablauf:
    ```bash
    python -m venv .venv
    source .venv/bin/activate
-   python -m pip install --upgrade pip
-   python -m pip install -r requirements.txt
+   python -m pip install "pip<27"
+   python -m pip install --require-hashes -r requirements.txt
    # Für lokale Entwicklung (Tests, mypy, ruff, bandit, pip-audit):
-   python -m pip install -r requirements-dev.txt
+   python -m pip install --require-hashes -r requirements-dev.txt
    ```
+   Das sind seit 2026-12-23 Lock-Dateien mit festen Versionen und Prüfsummen,
+   dieselben wie in der CI ([Teil 4](development-teil-4.md), „Lock-Dateien“).
+   Sie gelten für Linux x86_64 mit Python 3.11; auf einem anderen System kann
+   ein Paket fehlen, das nur dort gebraucht wird. Dann die Bereiche
+   installieren: `python -m pip install -r requirements-dev.in`.
 3. **Statische Analysen**: Die CI führt `ruff check` und `mypy` aus; lokal spiegelst du das Verhalten mit
    ```bash
    python -m src.cli checks

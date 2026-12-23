@@ -1,0 +1,40 @@
+# What the project needs, in ranges. The workflows do not install this file:
+# they install ``requirements.txt``, generated from it with fixed versions and
+# sha256 hashes, with ``--require-hashes`` (code audit 2026-12-22, finding D;
+# operator decision 2026-12-23). Change a range here, then regenerate the lock
+# files: ``bash scripts/lock_requirements.sh`` (docs/development-teil-4.md,
+# "Lock-Dateien"). Dependabot raises the locked versions once a month in one
+# pull request, where the tests and ``lock-check.yml`` run them.
+requests>=2.34.2,<2.35
+python-dateutil>=3.0.0,<4
+defusedxml>=0.7.1,<1
+openpyxl>=3.1.5,<4
+dnspython>=2.9.2,<3
+# XXE Mitigation applied
+# Translation engine (Helsinki-NLP/opus-mt-de-en, lazy-loaded in
+# src.build_feed._get_translation_pipeline and called directly through
+# ``_MarianTranslator``: transformers 5 removed the ``translation_de_to_en``
+# pipeline task, 2026-11-01).
+transformers>=5.22.1,<6
+sentencepiece>=0.2.3,<1
+# ``torch`` is not listed here: only the three workflows that build the feed
+# need it, as the CPU-only wheel from the PyTorch index. It is locked on its
+# own in ``requirements-torch.txt`` (Dependabot knows only PyPI and would
+# swap the CPU wheel for the CUDA build) and installed with ``--no-deps``
+# before ``requirements.txt``. Its dependencies stand here, with torch's own
+# floors (torch 2.16.0+cpu, Requires-Dist), so that they are locked and
+# raised with the rest; ``lock-check.yml`` runs ``pip check`` on the result.
+filelock
+fsspec>=0.8.5
+jinja2
+networkx>=2.5.1
+setuptools>=77.0.3
+sympy>=1.13.3
+typing-extensions>=4.15.0
+# pyhafas removed 2026-05-09: the released wheel on PyPI does not export
+# ``pyhafas.profile.OEBBProfile`` so the Stammstrecke monitor was migrated
+# to the VOR/VAO ReST API. The active producer since 2026-05-15 is
+# ``scripts/update_stammstrecke_hbf.py`` (``/departureBoard`` at Wien Hbf);
+# it reuses the shared infrastructure (pending-trip ledger, quota charger,
+# circuit breaker tuning) from the legacy ``scripts/update_stammstrecke_status.py``
+# via import.

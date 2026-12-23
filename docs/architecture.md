@@ -258,6 +258,16 @@ Code, Tests, Workflows, Doku, `CHANGELOG.md` und die archivierten Audits in
 die gezählten Endungen stehen in `SUFFIXES` in
 `src/utils/line_limit.py`. Gezählt wird wie mit `wc -l`.
 
+Seit 2026-12-23 sind außerdem die drei Lock-Dateien ausgenommen, die
+pip-compile schreibt (`requirements.txt`, `requirements-dev.txt`,
+`requirements-bandit.txt`; `GENERATED_LOCK_FILES`), mit 1.093 und 2.299
+Zeilen die längsten. Sie sind Programmausgabe wie die Feeds: Niemand
+bearbeitet oder teilt sie von Hand, `scripts/lock_requirements.sh` und
+Dependabot schreiben sie als Ganzes neu, je Paket ein Block mit allen
+Prüfsummen. Der Test prüft, dass jede mit dem Kopf von pip-compile beginnt.
+Ihre von Hand geschriebenen Quellen `requirements*.in` zählen ([Entwicklung,
+Teil 4](development-teil-4.md), „Lock-Dateien“).
+
 Am 2026-11-02 lagen 58 Dateien darüber, zusammen rund 93.000 Zeilen (die
 größte `src/build_feed.py` mit 13.725 Zeilen). Sie stehen in
 `tests/line_limit_altfaelle.txt` und werden in Etappen aufgeteilt, jede

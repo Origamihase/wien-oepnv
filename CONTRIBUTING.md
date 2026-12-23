@@ -21,10 +21,15 @@ Das Projekt benötigt **Python 3.11+**.
 
 3. **Abhängigkeiten installieren:**
    ```bash
-   python -m pip install --upgrade pip
-   python -m pip install -r requirements.txt
-   python -m pip install -r requirements-dev.txt
+   python -m pip install "pip<27"
+   python -m pip install --require-hashes -r requirements.txt
+   python -m pip install --require-hashes -r requirements-dev.txt
    ```
+   Beides sind Lock-Dateien mit festen Versionen und Prüfsummen für Linux
+   x86_64 mit Python 3.11, wie in der CI. Eine neue Abhängigkeit kommt in
+   `requirements.in` oder `requirements-dev.in`, danach
+   `bash scripts/lock_requirements.sh` (`docs/development-teil-4.md`,
+   „Lock-Dateien“).
 
 4. **Pre-Commit-Hooks aktivieren** (empfohlen):
    ```bash

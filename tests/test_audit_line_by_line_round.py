@@ -28,6 +28,8 @@ from pathlib import Path
 
 import pytest
 
+_ROOT = Path(__file__).resolve().parents[1]
+
 
 # ---------------------------------------------------------------------------
 # secret_scanner — _SENSITIVE_ASSIGN_RE must scan a hostile long line in linear
@@ -182,14 +184,45 @@ def test_run_static_checks_passes_over_only_the_named_advisories(monkeypatch: py
     import scripts.run_static_checks as rsc
 
     commands: list[list[str]] = []
+    audited_torch: list[str] = []
 
     def record(command: list[str]) -> int:
         commands.append(command)
+        if command[:3] == ["pip-audit", "--disable-pip", "--no-deps"]:
+            # The scratch file exists only while the command runs.
+            audited_torch.append(Path(command[4]).read_text(encoding="utf-8"))
         return 0
 
     monkeypatch.setattr(sys, "argv", ["run_static_checks"])
     monkeypatch.setattr(rsc, "_run", record)
     assert rsc.main() == 0
-    audit = next(command for command in commands if command[0] == "pip-audit")
-    assert audit[1:5] == ["-r", "requirements.txt", "-r", "requirements-dev.txt"]
-    assert audit[5:] == [part for advisory in rsc._AUDIT_EXCEPTIONS for part in ("--ignore-vuln", advisory)]
+    ignores = [part for advisory in rsc._AUDIT_EXCEPTIONS for part in ("--ignore-vuln", advisory)]
+    audits = [command for command in commands if command[0] == "pip-audit"]
+    # The lock files as they are (fixed versions with hashes, 2026-12-23) ...
+    assert audits[0] == [
+        "pip-audit", "--disable-pip",
+        "-r", "requirements.txt", "-r", "requirements-dev.txt", "-r", "requirements-bandit.txt",
+        *ignores,
+    ]
+    # ... and torch by its public version: PyPI knows no ``+cpu`` build.
+    assert audits[1][:4] == ["pip-audit", "--disable-pip", "--no-deps", "-r"]
+    assert audits[1][5:] == ignores
+    assert len(audits) == 2
+    torch_pin = next(
+        line for line in (_ROOT / "requirements-torch.txt").read_text(encoding="utf-8").splitlines()
+        if line.startswith("torch==")
+    )
+    public = torch_pin.split()[0].split("+", 1)[0]
+    assert audited_torch == [public + "\n"]
+    assert "+" not in public
+
+
+def test_run_static_checks_fails_without_the_torch_lock(monkeypatch: pytest.MonkeyPatch, tmp_path: Path) -> None:
+    import scripts.run_static_checks as rsc
+
+    monkeypatch.setattr(sys, "argv", ["run_static_checks"])
+    monkeypatch.setattr(rsc, "_run", lambda command: 0)
+    monkeypatch.setattr(rsc, "PROJECT_ROOT", tmp_path)
+    assert rsc.main() == 1
+    (tmp_path / "requirements-torch.txt").write_text("# no torch here\n", encoding="utf-8")
+    assert rsc.main() == 1

@@ -29,9 +29,14 @@ updates:
         patterns:
           - "github/codeql-action*"
 
-  # pip: aktualisiert Python-Dependencies (requirements.txt, requirements-dev.txt,
-  # pyproject.toml) im selben monatlichen Schedule wie github-actions.
-  # Sicherheitsupdates fließen separat über Dependabot Security Advisories.
+  # pip: hebt die Lock-Dateien an (requirements.txt, requirements-dev.txt,
+  # requirements-bandit.txt; erzeugt mit pip-compile aus den *.in daneben)
+  # im selben monatlichen Schedule wie github-actions. Seit 2026-12-23
+  # (Code-Audit 2026-12-22, Fund D) installieren alle Workflows nur noch
+  # diese festen Versionen mit Prüfsummen; eine neue Veröffentlichung kommt
+  # erst über diesen PR in einen Lauf, nachdem Tests und lock-check.yml sie
+  # geprüft haben. Sicherheitsupdates fließen separat über Dependabot
+  # Security Advisories.
   - package-ecosystem: "pip"
     directory: "/"
     schedule:
@@ -43,3 +48,25 @@ updates:
       prefix: "chore(deps)"
       include: "scope"
     open-pull-requests-limit: 5
+    # Auch die Pakete, die nur als Abhängigkeit in einer Lock-Datei stehen
+    # (urllib3, certifi, numpy, tokenizers …); sonst blieben sie stehen,
+    # bis eine Sicherheitsmeldung sie hebt.
+    allow:
+      - dependency-type: "all"
+    # Alle Minor- und Patch-Stände eines Monats in einem PR, eine neue
+    # Hauptversion für sich.
+    groups:
+      pip-monat:
+        patterns:
+          - "*"
+        update-types:
+          - "minor"
+          - "patch"
+    # torch kommt als CPU-Ausgabe vom PyTorch-Index (requirements-torch.txt).
+    # Dependabot kennt nur PyPI und würde sie gegen die CUDA-Ausgabe tauschen
+    # (Versionen ohne "+cpu", andere Prüfsummen); torch hebt
+    # scripts/lock_requirements.sh mit TORCH_VERSION.
+    exclude-paths:
+      - "requirements-torch.txt"
+    ignore:
+      - dependency-name: "torch"

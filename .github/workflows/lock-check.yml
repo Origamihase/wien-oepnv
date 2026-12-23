@@ -1,0 +1,101 @@
+name: Lock-Dateien prüfen
+
+# Prüft eine Änderung an den Lock-Dateien so, wie die Produktion installiert
+# (Code-Audit 2026-12-22, Fund D; Betreiberentscheidung 2026-12-23): ein
+# frisches venv wie in update-cycle.yml aus requirements-torch.txt und
+# requirements.txt, beide mit --require-hashes, dann ``pip check`` und das
+# Übersetzungsmodell, geladen und an drei Feed-Sätzen ausgeführt
+# (scripts/check_translation_model.py). Die Tests ersetzen das Modell durch
+# eine Attrappe und installieren torch gar nicht; ohne diesen Check fiele eine
+# Version, die das Modell nicht mehr lädt, erst im EN-Feed auf (torch 2.16.0
+# am 2026-12-17, transformers 5 am 2026-11-01). So wird Dependabots
+# monatlicher PR rot, bevor er main erreicht.
+#
+# Läuft nur, wenn sich eine Lock-Datei, ihre Quelle oder dieser
+# Installationsweg ändert; auf main nach dem Merge noch einmal.
+
+on:
+  pull_request:
+    paths:
+      - 'requirements*.txt'
+      - 'requirements*.in'
+      - '.github/actions/install-deps/action.yml'
+      - '.github/workflows/lock-check.yml'
+      - 'scripts/check_translation_model.py'
+      - 'scripts/cycle/ensure_torch.sh'
+      - 'src/feed_build/translator.py'
+  push:
+    branches: [main]
+    paths:
+      - 'requirements*.txt'
+      - 'requirements*.in'
+      - '.github/actions/install-deps/action.yml'
+      - '.github/workflows/lock-check.yml'
+      - 'scripts/check_translation_model.py'
+      - 'scripts/cycle/ensure_torch.sh'
+      - 'src/feed_build/translator.py'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: lock-check-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  production-install:
+    name: Installation wie in der Produktion, Modell lädt
+    runs-on: ubuntu-latest
+    # torch (~200 MB) und das Modell (~300 MB) kommen meist aus den Caches,
+    # ohne sie dauert der Lauf rund drei Minuten; 20 Minuten fangen einen
+    # hängenden Download ab.
+    timeout-minutes: 20
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@9c091bb21b7c1c1d1991bb908d89e4e9dddfe3e0 # v7.0.0
+        with:
+          persist-credentials: false
+
+      - name: Set up Python
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.11'
+          cache: 'pip'
+          cache-dependency-path: |
+            requirements.txt
+            requirements-torch.txt
+
+      # Derselbe Hugging-Face-Cache wie in den Feed-Workflows (Monatsschlüssel,
+      # Vormonat als Rückfall); ein PR liest den Cache von main.
+      - name: Resolve Hugging Face cache key
+        id: hf-cache-key
+        shell: bash
+        run: |
+          echo "month=$(date -u +'%Y-%m')" >> "$GITHUB_OUTPUT"
+
+      - name: Cache Hugging Face hub
+        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: ~/.cache/huggingface
+          key: huggingface-${{ runner.os }}-${{ steps.hf-cache-key.outputs.month }}
+          restore-keys: |
+            huggingface-${{ runner.os }}-
+
+      # Wortgleich mit dem Schritt "Install dependencies (cache miss)" in
+      # update-cycle.yml (tests/test_lock_files.py hält das fest).
+      - name: Install like update-cycle.yml
+        run: |
+          python -m venv .venv
+          .venv/bin/python -m pip install "pip<27"
+          .venv/bin/pip install --require-hashes --no-deps -r requirements-torch.txt
+          .venv/bin/pip install --require-hashes -r requirements.txt
+
+      # torch kommt ohne seine Abhängigkeiten; sie stehen in requirements.txt.
+      # pip check meldet, wenn dort eine fehlt oder nicht mehr passt.
+      - name: Check that every requirement is met
+        run: .venv/bin/pip check
+
+      - name: Load and run the translation model
+        run: .venv/bin/python scripts/check_translation_model.py
