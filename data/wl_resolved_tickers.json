@@ -3,81 +3,157 @@
  "description": "Display-board tickers (stoerungkurz) of Wiener-Linien incidents WL marked resolved. src/providers/wl_resolved.py drops them while WL still sends them; key = name|start|title. owners: name|start of each ticker -> the incident its start dates, the ticker's title then and, for a ticker rewritten for a newer incident, that incident's begin (rewritten_starts).",
  "tickers": [],
  "owners": {
-  "R253-474|2026-12-23T23:15:11.000+0100": {
-   "incident": "I20261223-0037",
-   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+  "R1214-138|2026-12-24T00:00:16.000+0100": {
+   "incident": "I20261223-0038",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
   },
-  "R254-474|2026-12-23T23:15:39.000+0100": {
-   "incident": "I20261223-0037",
-   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+  "R1215-138|2026-12-24T00:00:16.000+0100": {
+   "incident": "I20261223-0038",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
   },
-  "R259-474|2026-12-23T23:15:39.000+0100": {
-   "incident": "I20261223-0037",
-   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+  "R1216-138|2026-12-24T00:00:16.000+0100": {
+   "incident": "I20261223-0038",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
   },
-  "R266-474|2026-12-23T23:15:39.000+0100": {
-   "incident": "I20261223-0037",
-   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+  "R1217-138|2026-12-24T00:00:16.000+0100": {
+   "incident": "I20261223-0038",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
   },
-  "R267-474|2026-12-23T23:15:39.000+0100": {
-   "incident": "I20261223-0037",
-   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+  "R1218-138|2026-12-24T00:00:16.000+0100": {
+   "incident": "I20261223-0038",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
   },
-  "R268-474|2026-12-23T23:15:39.000+0100": {
-   "incident": "I20261223-0037",
-   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+  "R1310-141|2026-12-24T00:00:14.000+0100": {
+   "incident": "I20261223-0038",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
   },
-  "R281-474|2026-12-23T23:15:39.000+0100": {
-   "incident": "I20261223-0037",
-   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+  "R1311-141|2026-12-24T00:00:14.000+0100": {
+   "incident": "I20261223-0038",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
   },
-  "R283-474|2026-12-23T23:15:39.000+0100": {
-   "incident": "I20261223-0037",
-   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+  "R1336-142|2026-12-24T00:00:14.000+0100": {
+   "incident": "I20261223-0038",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
   },
-  "R286-474|2026-12-23T23:15:39.000+0100": {
-   "incident": "I20261223-0037",
-   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+  "R1338-142|2026-12-24T00:00:14.000+0100": {
+   "incident": "I20261223-0038",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
   },
-  "R287-474|2026-12-23T23:15:39.000+0100": {
-   "incident": "I20261223-0037",
-   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+  "R160-140|2026-12-24T00:00:15.000+0100": {
+   "incident": "I20261223-0038",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
   },
-  "R289-474|2026-12-23T23:15:39.000+0100": {
-   "incident": "I20261223-0037",
-   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+  "R177-140|2026-12-24T00:00:15.000+0100": {
+   "incident": "I20261223-0038",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
   },
-  "R290-474|2026-12-23T23:15:39.000+0100": {
-   "incident": "I20261223-0037",
-   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+  "R177-141|2026-12-24T00:00:15.000+0100": {
+   "incident": "I20261223-0038",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
   },
-  "R291-474|2026-12-23T23:15:39.000+0100": {
-   "incident": "I20261223-0037",
-   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+  "R188-137|2026-12-24T00:00:15.000+0100": {
+   "incident": "I20261223-0038",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
   },
-  "R292-474|2026-12-23T23:15:39.000+0100": {
-   "incident": "I20261223-0037",
-   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+  "R188-138|2026-12-24T00:00:15.000+0100": {
+   "incident": "I20261223-0038",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
   },
-  "R294-474|2026-12-23T23:15:39.000+0100": {
-   "incident": "I20261223-0037",
-   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+  "R188-140|2026-12-24T00:00:15.000+0100": {
+   "incident": "I20261223-0038",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
   },
-  "R296-474|2026-12-23T23:15:39.000+0100": {
-   "incident": "I20261223-0037",
-   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+  "R188-141|2026-12-24T00:00:15.000+0100": {
+   "incident": "I20261223-0038",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
   },
-  "R297-474|2026-12-23T23:15:39.000+0100": {
-   "incident": "I20261223-0037",
-   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+  "R188-142|2026-12-24T00:00:15.000+0100": {
+   "incident": "I20261223-0038",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
   },
-  "R298-474|2026-12-23T23:15:39.000+0100": {
-   "incident": "I20261223-0037",
-   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+  "R189-140|2026-12-24T00:00:15.000+0100": {
+   "incident": "I20261223-0038",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
   },
-  "R338-474|2026-12-23T23:15:39.000+0100": {
-   "incident": "I20261223-0037",
-   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+  "R189-141|2026-12-24T00:00:15.000+0100": {
+   "incident": "I20261223-0038",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  },
+  "R190-140|2026-12-24T00:00:15.000+0100": {
+   "incident": "I20261223-0038",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  },
+  "R190-141|2026-12-24T00:00:15.000+0100": {
+   "incident": "I20261223-0038",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  },
+  "R192-140|2026-12-24T00:00:15.000+0100": {
+   "incident": "I20261223-0038",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  },
+  "R192-141|2026-12-24T00:00:15.000+0100": {
+   "incident": "I20261223-0038",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  },
+  "R193-141|2026-12-24T00:00:15.000+0100": {
+   "incident": "I20261223-0038",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  },
+  "R196-137|2026-12-24T00:00:15.000+0100": {
+   "incident": "I20261223-0038",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  },
+  "R197-137|2026-12-24T00:00:15.000+0100": {
+   "incident": "I20261223-0038",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  },
+  "R198-137|2026-12-24T00:00:15.000+0100": {
+   "incident": "I20261223-0038",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  },
+  "R199-137|2026-12-24T00:00:15.000+0100": {
+   "incident": "I20261223-0038",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  },
+  "R213-137|2026-12-24T00:00:15.000+0100": {
+   "incident": "I20261223-0038",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  },
+  "R213-138|2026-12-24T00:00:15.000+0100": {
+   "incident": "I20261223-0038",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  },
+  "R214-137|2026-12-24T00:00:15.000+0100": {
+   "incident": "I20261223-0038",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  },
+  "R214-138|2026-12-24T00:00:15.000+0100": {
+   "incident": "I20261223-0038",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  },
+  "R215-137|2026-12-24T00:00:15.000+0100": {
+   "incident": "I20261223-0038",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  },
+  "R215-138|2026-12-24T00:00:15.000+0100": {
+   "incident": "I20261223-0038",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  },
+  "R216-137|2026-12-24T00:00:15.000+0100": {
+   "incident": "I20261223-0038",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  },
+  "R216-138|2026-12-24T00:00:15.000+0100": {
+   "incident": "I20261223-0038",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  },
+  "R2964-138|2026-12-24T00:00:18.000+0100": {
+   "incident": "I20261223-0038",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  },
+  "R521-140|2026-12-24T00:00:18.000+0100": {
+   "incident": "I20261223-0038",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
   }
  }
 }
