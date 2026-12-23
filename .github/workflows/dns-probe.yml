@@ -12,11 +12,11 @@ permissions: {}
 jobs:
   probe:
     runs-on: ubuntu-latest
-    timeout-minutes: 12
+    timeout-minutes: 6
     strategy:
       fail-fast: false
       matrix:
-        n: [1, 2, 3, 4, 5, 6, 7, 8]
+        n: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
     steps:
       - name: Umgebung
         run: |
@@ -59,18 +59,18 @@ jobs:
                   time.sleep(max(0, at - (time.perf_counter() - t0)))
                   s = ask(STUB); u = ask(UP[0]) if UP else None
                   print(f"   +{at:5} s Stub {s} | direkt {u}", flush=True)
-          n = bad = 0; end = time.time() + 150
-          while time.time() < end and bad < 6:
+          n = bad = 0; end = time.time() + 40
+          while time.time() < end and bad < 4:
               subprocess.run(["sudo", "resolvectl", "flush-caches"], check=False)
               ips, why = as_the_code(); n += 1; judge(ips)
               if not ips: bad += 1; kinds[why[0].split()[1] if why else "leer"] += 1; follow(f"kalt {n}", why)
               time.sleep(0.05)
           print(f"KALT: {n} Abfragen, {bad} ohne Adresse, Arten {dict(kinds)}", flush=True)
-          n2 = bad2 = 0; end = time.time() + 200
-          while time.time() < end and bad2 < 6:
+          n2 = bad2 = 0; end = time.time() + 75
+          while time.time() < end and bad2 < 3:
               ips, why = as_the_code(); n2 += 1; judge(ips)
               if not ips: bad2 += 1; kinds[why[0].split()[1] if why else "leer"] += 1; follow(f"natürlich {n2}", why)
-              time.sleep(1.0)
+              time.sleep(0.25)
           print(f"NATUERLICH: {n2} Abfragen, {bad2} ohne Adresse", flush=True)
           print("Adressen:", dict(seen), "| nicht global:", dict(unsafe), "| Arten:", dict(kinds))
           PY
