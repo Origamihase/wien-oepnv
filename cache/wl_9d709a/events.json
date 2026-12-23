@@ -386,14 +386,14 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
-    "title": "37/38/40/41/42: Rettungseinsatz",
-    "description": "Linie 37: Fahrtbehinderung in Richtung Hohe Warte. Linie 38: Fahrtbehinderung in Richtung Grinzing. Linie 40: Fahrtbehinderung in Richtung Gersthof, Herbeckstraße. Linie 41: Fahrtbehinderung in Richtung Pötzleinsdorf. Linie 42: Fahrtbehinderung in Richtung Antonigasse. Voraussichtliche Dauer: 00:10 Uhr. Grund: Rettungseinsatz.",
+    "title": "37: Fahrtbehinderung wegen Rettungseinsatz",
+    "description": "Linie 37: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
     "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "2f59026504589b9ac5fbc19ac3fedbed9537ed5b331e80e77ac0472243960876",
+    "guid": "b515046f8efc2938e32142bba4c3e0824f0ae216ac5103eef86cc71cf2d91c34",
     "pubDate": "2026-12-23T23:49:00+01:00",
-    "starts_at": "2026-12-23T23:49:00+01:00",
+    "starts_at": "2026-12-24T00:12:17+01:00",
     "ends_at": null,
-    "_identity": "wl|störung|L=37,38,40,41,42|D=2026-12-23|TK=rettungseinsatz",
+    "_identity": "wl|störung|L=37|D=2026-12-23|TK=rettungseinsatz",
     "_wl_ids": [
       "I20261223-0038"
     ],
@@ -402,18 +402,66 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
-    "title": "74A: Polizeieinsatz",
-    "description": "Linie 74A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "title": "38: Fahrtbehinderung wegen Rettungseinsatz",
+    "description": "Linie 38: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
     "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "d3f78298c0cf7e3adb13e441ed10aff7e1e8b83ad2eeba7885e3b92a6ad6bd69",
-    "pubDate": "2026-12-23T23:15:00+01:00",
-    "starts_at": "2026-12-23T23:15:00+01:00",
+    "guid": "a71fc169a65218e40e97e38cf1216a0530e03cb41823f0f6e351949dbeea8a98",
+    "pubDate": "2026-12-23T23:49:00+01:00",
+    "starts_at": "2026-12-24T00:12:17+01:00",
     "ends_at": null,
-    "_identity": "wl|störung|L=74A|D=2026-12-23|TK=polizeieinsatz",
+    "_identity": "wl|störung|L=38|D=2026-12-23|TK=rettungseinsatz",
     "_wl_ids": [
-      "I20261223-0037"
+      "I20261223-0038"
     ],
-    "_incident_start": "2026-12-23T23:15:00+01:00"
+    "_incident_start": "2026-12-23T23:49:00+01:00"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
+    "title": "40: Fahrtbehinderung wegen Rettungseinsatz",
+    "description": "Linie 40: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "5092aa3e16264a54729d619c0073938e9a20bc79adf99a5a51f89ef26c9055eb",
+    "pubDate": "2026-12-23T23:49:00+01:00",
+    "starts_at": "2026-12-24T00:12:47+01:00",
+    "ends_at": null,
+    "_identity": "wl|störung|L=40|D=2026-12-23|TK=rettungseinsatz",
+    "_wl_ids": [
+      "I20261223-0038"
+    ],
+    "_incident_start": "2026-12-23T23:49:00+01:00"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
+    "title": "41: Fahrtbehinderung wegen Rettungseinsatz",
+    "description": "Linie 41: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "1b9880e738badf2ab93ca803b6161595a319b82ea03cebf2c5ff834226e92cd8",
+    "pubDate": "2026-12-23T23:49:00+01:00",
+    "starts_at": "2026-12-24T00:11:47+01:00",
+    "ends_at": null,
+    "_identity": "wl|störung|L=41|D=2026-12-23|TK=rettungseinsatz",
+    "_wl_ids": [
+      "I20261223-0038"
+    ],
+    "_incident_start": "2026-12-23T23:49:00+01:00"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
+    "title": "42: Fahrtbehinderung wegen Rettungseinsatz",
+    "description": "Linie 42: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "9c6de3fb17063e07f39809d46daba7b1fb7a447006a112e8c1167551cbd51404",
+    "pubDate": "2026-12-23T23:49:00+01:00",
+    "starts_at": "2026-12-24T00:11:47+01:00",
+    "ends_at": null,
+    "_identity": "wl|störung|L=42|D=2026-12-23|TK=rettungseinsatz",
+    "_wl_ids": [
+      "I20261223-0038"
+    ],
+    "_incident_start": "2026-12-23T23:49:00+01:00"
   },
   {
     "source": "Wiener Linien",
