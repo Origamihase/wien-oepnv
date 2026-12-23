@@ -374,6 +374,22 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
+    "title": "11A: Rettungseinsatz",
+    "description": "Linie 11A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Rettungseinsatz.",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "42fd134123a418e9ad9efe9206b8aec78f4828e1289887cd32b9a179ab2ed7cd",
+    "pubDate": "2026-12-23T21:03:00+01:00",
+    "starts_at": "2026-12-23T21:03:00+01:00",
+    "ends_at": null,
+    "_identity": "wl|störung|L=11A|D=2026-12-23|TK=rettungseinsatz",
+    "_wl_ids": [
+      "I20261223-0033"
+    ],
+    "_incident_start": "2026-12-23T21:03:00+01:00"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
     "title": "18: Haltestelle Stadionbrücke im Rahmen des Straßenbahn-Neubaus der Linie 18 aufgelassen. Bitte auf nahegelegene Haltestellen ausweichen.",
     "description": "Haltestelle Stadionbrücke im Rahmen des Straßenbahn-Neubaus der Linie 18 aufgelassen. Bitte auf nahegelegene Haltestellen ausweichen.",
     "link": "https://www.wienerlinien.at/betriebsinfo",
@@ -410,13 +426,29 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
+    "title": "U2: Verspätungen",
+    "description": "Linie U2: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "1a8c5ac23197d9454e26b35fea58b6015cacd04ee11d468a3abaf8d3554000c1",
+    "pubDate": "2026-12-23T21:18:00+01:00",
+    "starts_at": "2026-12-23T21:18:00+01:00",
+    "ends_at": null,
+    "_identity": "wl|störung|L=U2|D=2026-12-23|TK=u2 verspätungen",
+    "_wl_ids": [
+      "I20261223-0034"
+    ],
+    "_incident_start": "2026-12-23T21:18:00+01:00"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
     "title": "U4: Polizeieinsatz",
     "description": "Linie U4: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
     "link": "https://www.wienerlinien.at/betriebsinfo",
     "guid": "630ddf51d327881cfbaf112e716d8ede7dac3c0eff48362dc57c1b4a0471a87a",
     "pubDate": "2026-12-23T20:09:00+01:00",
     "starts_at": "2026-12-23T20:09:00+01:00",
-    "ends_at": null,
+    "ends_at": "2026-12-23T21:45:00+01:00",
     "_identity": "wl|störung|L=U4|D=2026-12-23|TK=polizeieinsatz",
     "_wl_ids": [
       "I20261223-0031"

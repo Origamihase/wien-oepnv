@@ -6,7 +6,7 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261223-0031-F01"
+    "trafficInfoNameList": "I20261223-0031-F01, I20261223-0033, I20261223-0034"
    },
    {
     "id": 3,
@@ -66,11 +66,104 @@
     "status": "active",
     "time": {
      "created": "2026-12-23T20:13:00.000+0100",
-     "lastUpdate": "2026-12-23T20:13:00.000+0100",
-     "resume": "2026-12-23T20:13:00.000+0100",
+     "end": "2026-12-23T21:45:00.000+0100",
+     "lastUpdate": "2026-12-23T21:18:00.000+0100",
      "start": "2026-12-23T20:09:00.000+0100"
     },
     "title": "U4: Polizeieinsatz"
+   },
+   {
+    "alertCause": "emergency medical services",
+    "alertCauseId": 14,
+    "attributes": {
+     "relatedLineTypes": {
+      "11A": "ptBusCity"
+     }
+    },
+    "description": "Linie 11A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Rettungseinsatz.",
+    "descriptionHTML": "<p>Linie 11A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Rettungseinsatz.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 11A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Rettungseinsatz.</p>",
+       "descriptionPlain": "Linie 11A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Rettungseinsatz.",
+       "title": "11A: Rettungseinsatz"
+      }
+     }
+    ],
+    "name": "I20261223-0033",
+    "owner": "WL",
+    "parentName": "I20261223-0033",
+    "priority": "1",
+    "reasonId": 9,
+    "reasonName": "Rettungseinsatz",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "11A"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 411,
+      "lineName": "11A",
+      "vehicleType": "ptBusCity"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-23T21:04:00.000+0100",
+     "lastUpdate": "2026-12-23T21:04:00.000+0100",
+     "resume": "2026-12-23T21:03:00.000+0100",
+     "start": "2026-12-23T21:03:00.000+0100"
+    },
+    "title": "11A: Rettungseinsatz"
+   },
+   {
+    "alertCause": "defective vehicle",
+    "alertCauseId": 53,
+    "attributes": {
+     "relatedLineTypes": {
+      "U2": "ptMetro"
+     }
+    },
+    "description": "Linie U2: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
+    "descriptionHTML": "<p><strong>Linie U2:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Schadhaftes Fahrzeug.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p><strong>Linie U2:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Schadhaftes Fahrzeug.</p>",
+       "descriptionPlain": "Linie U2: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
+       "title": "U2: Verspätungen"
+      }
+     }
+    ],
+    "name": "I20261223-0034",
+    "owner": "WL",
+    "parentName": "I20261223-0034",
+    "priority": "1",
+    "reasonId": 20,
+    "reasonName": "Schadhaftes Fahrzeug",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "U2"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 302,
+      "lineName": "U2",
+      "vehicleType": "ptMetro"
+     }
+    ],
+    "relatedStops": [
+     4257
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-23T21:19:00.000+0100",
+     "lastUpdate": "2026-12-23T21:19:00.000+0100",
+     "resume": "2026-12-23T21:18:00.000+0100",
+     "start": "2026-12-23T21:18:00.000+0100"
+    },
+    "title": "U2: Verspätungen"
    },
    {
     "alertCause": "undefined alert cause",
