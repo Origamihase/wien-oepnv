@@ -6,7 +6,7 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261223-0027, I20261223-0031-F01, I20261223-0032"
+    "trafficInfoNameList": "I20261223-0031-F01"
    },
    {
     "id": 3,
@@ -24,55 +24,6 @@
    }
   ],
   "trafficInfos": [
-   {
-    "alertCause": "defective vehicle",
-    "alertCauseId": 53,
-    "attributes": {
-     "relatedLineTypes": {
-      "U2": "ptMetro"
-     }
-    },
-    "description": "Linie U2: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
-    "descriptionHTML": "<p><strong>Linie U2:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Schadhaftes Fahrzeug.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p><strong>Linie U2:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Schadhaftes Fahrzeug.</p>",
-       "descriptionPlain": "Linie U2: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
-       "title": "U2: Verspätungen"
-      }
-     }
-    ],
-    "name": "I20261223-0027",
-    "owner": "WL",
-    "parentName": "I20261223-0027",
-    "priority": "1",
-    "reasonId": 20,
-    "reasonName": "Schadhaftes Fahrzeug",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "U2"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 302,
-      "lineName": "U2",
-      "vehicleType": "ptMetro"
-     }
-    ],
-    "relatedStops": [
-     4277
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-23T18:29:00.000+0100",
-     "end": "2026-12-23T20:35:00.000+0100",
-     "lastUpdate": "2026-12-23T19:53:00.000+0100",
-     "resume": "2026-12-23T18:29:00.000+0100",
-     "start": "2026-12-23T18:29:00.000+0100"
-    },
-    "title": "U2: Verspätungen"
-   },
    {
     "alertCause": "police activity",
     "alertCauseId": 3,
@@ -120,50 +71,6 @@
      "start": "2026-12-23T20:09:00.000+0100"
     },
     "title": "U4: Polizeieinsatz"
-   },
-   {
-    "alertCause": "accident",
-    "alertCauseId": 77,
-    "attributes": {
-     "relatedLineTypes": {
-      "27B": "ptBusCity"
-     }
-    },
-    "description": "Linie 27B: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsunfall.",
-    "descriptionHTML": "<p>Linie 27B:<br>Unregelmäßige Intervalle in beiden Richtungen.</p><p>Grund: Verkehrsunfall.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 27B:<br>Unregelmäßige Intervalle in beiden Richtungen.</p><p>Grund: Verkehrsunfall.</p>",
-       "descriptionPlain": "Linie 27B: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsunfall.",
-       "title": "27B: Verkehrsunfall"
-      }
-     }
-    ],
-    "name": "I20261223-0032",
-    "owner": "WL",
-    "parentName": "I20261223-0032",
-    "priority": "1",
-    "reasonId": 12,
-    "reasonName": "Verkehrsunfall",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "27B"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 227,
-      "lineName": "27B",
-      "vehicleType": "ptBusCity"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-23T20:21:00.000+0100",
-     "lastUpdate": "2026-12-23T20:21:00.000+0100",
-     "start": "2026-12-23T20:20:00.000+0100"
-    },
-    "title": "27B: Verkehrsunfall"
    },
    {
     "alertCause": "undefined alert cause",
