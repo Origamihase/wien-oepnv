@@ -143,6 +143,18 @@ Zwei Sorten, bewusst unterscheidbar:
   `pretranslate` unter `src/feed_build/` importieren sie unter denselben
   Namen, die Funktionen, die sie anwenden, stehen seit 2026-11-03 in diesen
   Teilen (§1, „Eine Feed-Kette, ein Modul“).
+  Steht der Begriff hinter dem Bindestrich einer deutschen Zusammensetzung
+  („ÖBB-Bauarbeiten“, „S-Bahn-Sperre“, „U4-Ersatzverkehr“), ist er seit
+  2026-12-22 im Englischen ein eigenes Wort: „ÖBB construction works“
+  (`_COMPOUND_HYPHEN_RE`). Vorher blieb der Bindestrich stehen, weil nur der
+  Begriff ersetzt wird („80A: ÖBB-construction works“, im EN-Feed seit
+  20.10.). Die Regel greift beim Rückersetzen, also hinter dem Modell: Stand
+  das Leerzeichen schon davor, las das Modell den Namen als Prosa
+  („Westbahn-Sperre“ wurde „West Railway closure“). Eine Spanne behält ihren
+  Bindestrich: „Nr. 5-Nr. 7“, „Gleis 1-Gleis 2“, „20:00-Betriebsschluss“.
+  Dort endet das Englische hinter dem Strich nicht mit seinem Hauptwort
+  („No.“, „track 2“, „end of service“). Wo das Modell die zweite Hälfte
+  übersetzt, schreibt es selbst zwei Wörter („S80-Züge“ → „S80 trains“).
 
 Die Reihenfolge ist kein Zufall: **Glossar zuerst, Entitäten danach.** Nach
 dem Glossar-Durchlauf stehen dort `XGLO…`-Platzhalter, die der Entity-Masker

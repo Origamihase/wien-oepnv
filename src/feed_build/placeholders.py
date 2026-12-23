@@ -23,7 +23,8 @@ __all__ = [
     "_resolve_glossary", "_norm_metadata", "_placeholder_nonce", "_PLACEHOLDER_NONCE",
     "_ENTITY_PLACEHOLDER_FORMAT", "_ENTITY_PLACEHOLDER_RE", "_HYPHEN_PREFIX_RE", "_SLASH_PARTNER_AFTER_RE",
     "_SLASH_NAME_GOES_ON_RE", "_SLASH_NAME_CAME_BEFORE_RE", "_SLASH_PARTNER_BEFORE_RE", "_WIEN_NAME_RE",
-    "_GLOSSARY_PLACEHOLDER_FORMAT", "_UNMASK_PLACEHOLDER_RE", "_RESIDUAL_PLACEHOLDER_RE", "_MASK_WORD_CHAR_RE",
+    "_GLOSSARY_PLACEHOLDER_FORMAT", "_UNMASK_PLACEHOLDER_RE", "_COMPOUND_HYPHEN_RE", "_RESIDUAL_PLACEHOLDER_RE",
+    "_MASK_WORD_CHAR_RE",
     "_normalise_placeholder_debris", "_apply_domain_glossary", "_with_nonce", "_has_short_placeholder_shape",
     "_to_short_placeholders", "_from_short_placeholders", "_absorb_glued_x",
 ]
@@ -220,6 +221,17 @@ _GLOSSARY_PLACEHOLDER_FORMAT = "XGLO" + _PLACEHOLDER_NONCE + "X{index}X"
 # per call.
 _UNMASK_PLACEHOLDER_RE: re.Pattern[str] = re.compile(
     _ENTITY_PLACEHOLDER_RE.pattern + "|XGLO" + _PLACEHOLDER_NONCE + r"X\d+X"
+)
+
+# The hyphen of a German compound whose second half is a glossary term
+# ("ÖBB-Bauarbeiten", "S-Bahn-Sperre"). The term is replaced on its own, so
+# the hyphen stayed and glued the English to the abbreviation in front: "80A:
+# ÖBB-construction works" (WL, in the feed since 20.10.2026), "due to the ÖBB
+# S-Bahn-closure". English writes such a compound in two words, and where the
+# model translates the second half itself ("S80-Züge" → "S80 trains") it
+# does.
+_COMPOUND_HYPHEN_RE: re.Pattern[str] = re.compile(
+    r"(?<=\w)-(?P<term>XGLO" + _PLACEHOLDER_NONCE + r"X\d+X)"
 )
 
 # Nonce-AGNOSTIC detector for placeholders that survived the unmask step

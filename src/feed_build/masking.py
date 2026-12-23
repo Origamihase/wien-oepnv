@@ -18,9 +18,9 @@ from .entities import (
 )
 from .station_name_forms import _station_comma_forms, _station_written_out_forms, _wl_stop_names, station_name_pattern
 from .placeholders import (
-    _ENTITY_PLACEHOLDER_FORMAT, _ENTITY_PLACEHOLDER_RE, _HYPHEN_PREFIX_RE, _SLASH_NAME_CAME_BEFORE_RE,
-    _SLASH_NAME_GOES_ON_RE, _SLASH_PARTNER_AFTER_RE, _SLASH_PARTNER_BEFORE_RE, _UNMASK_PLACEHOLDER_RE,
-    _WIEN_NAME_RE, _absorb_glued_x, _normalise_placeholder_debris,
+    _COMPOUND_HYPHEN_RE, _ENTITY_PLACEHOLDER_FORMAT, _ENTITY_PLACEHOLDER_RE, _HYPHEN_PREFIX_RE,
+    _SLASH_NAME_CAME_BEFORE_RE, _SLASH_NAME_GOES_ON_RE, _SLASH_PARTNER_AFTER_RE, _SLASH_PARTNER_BEFORE_RE,
+    _UNMASK_PLACEHOLDER_RE, _WIEN_NAME_RE, _absorb_glued_x, _normalise_placeholder_debris,
 )
 
 __all__ = [
@@ -550,6 +550,11 @@ def _unmask_entities(text: str, mapping: dict[str, str]) -> str:
     only placeholders that still appear in ``text`` are restored, the
     rest are silently discarded so the output never carries a literal
     ``XENT3X`` / ``XGLO2X`` token to subscribers.
+
+    A glossary term behind the hyphen of a German compound becomes a word of
+    its own (:data:`_COMPOUND_HYPHEN_RE`). Here and not before the model: the
+    model keeps a name in front of the hyphen ("Westbahn-Sperre"), but reads
+    it as prose once a space follows ("West Railway closure").
     """
     if not mapping:
         return text
@@ -558,9 +563,17 @@ def _unmask_entities(text: str, mapping: dict[str, str]) -> str:
         placeholder = match.group(0)
         return mapping.get(placeholder, "")
 
+    def _open_compound(match: re.Match[str]) -> str:
+        # A range keeps its hyphen. The term behind it does not end in its
+        # noun: "No." ("Nr. 5-Nr. 7"), "track 2" ("Gleis 1-Gleis 2"), "end of
+        # service" ("20:00-Betriebsschluss").
+        english = mapping.get(match["term"], "")
+        if not english[-1:].isalpha() or " of " in english:
+            return match.group(0)
+        return f" {match['term']}"
+
     # Repair a doubled closing ``X`` before matching, or the valid prefix is
     # restored and the surplus character survives as part of the entity —
     # the ``14AX`` leak of 2026-09-18 (see _PLACEHOLDER_DEBRIS_RE).
-    return _UNMASK_PLACEHOLDER_RE.sub(
-        _restore, _normalise_placeholder_debris(text)
-    )
+    repaired = _COMPOUND_HYPHEN_RE.sub(_open_compound, _normalise_placeholder_debris(text))
+    return _UNMASK_PLACEHOLDER_RE.sub(_restore, repaired)
