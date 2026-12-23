@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261223-0008, I20261223-0007-F01"
+    "trafficInfoNameList": "I20261223-0008, I20261223-0009-F01, I20261223-0007-F01, I20261223-0010"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R3886-480, R293-474, R278-144, R276-144, R279-144, R277-144, R243-144, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R3886-480, R293-474, R276-144, R277-144, R279-144, R278-144, R243-144, R1031-288, R1045-288, R1044-288, R759-414, R766-414, R764-414, R765-414, R753-414, R682-414, R751-414, R668-414, R754-414, R666-414, R1542-152, R204-137, R207-137, R206-137, R201-137, R202-137, R203-137, R205-137, R1342-142, R493-142, R524-142, R3878-142, R3877-142, R148-142, R150-142, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -114,6 +114,419 @@
      "start": "2026-12-23T11:53:00.000+0100"
     },
     "title": "74A: Rettungseinsatz"
+   },
+   {
+    "alertCause": "vehicle on the line",
+    "alertCauseId": 71,
+    "attributes": {
+     "relatedLineTypes": {
+      "88B": "ptBusCity"
+     }
+    },
+    "description": "Linie 88B: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 88B: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 88B: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 88B: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "88B: Falschparker"
+      }
+     }
+    ],
+    "location": "Raphael-Donner-Allee",
+    "name": "I20261223-0009-F01",
+    "owner": "WL",
+    "parentName": "I20261223-0009",
+    "priority": "1",
+    "reasonId": 25,
+    "reasonName": "Falschparker",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "88B"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 288,
+      "lineName": "88B",
+      "vehicleType": "ptBusCity"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-23T12:16:00.000+0100",
+     "lastUpdate": "2026-12-23T12:16:00.000+0100",
+     "resume": "2026-12-23T12:16:00.000+0100",
+     "start": "2026-12-23T12:11:00.000+0100"
+    },
+    "title": "88B: Falschparker"
+   },
+   {
+    "alertCause": "fire",
+    "alertCauseId": 5,
+    "attributes": {
+     "relatedLineTypes": {
+      "14A": "ptBusCity"
+     }
+    },
+    "description": "Die Linie 14A wird in beiden Richtungen zwischen Laxenburger Straße / Gudrunstraße und Matzleinsdorfer Platz S über Margaretengürtel umgeleitet. Voraussichtliche Dauer: 13:00 Uhr. Grund: Feuerwehreinsatz im Bereich Gudrunstraße.",
+    "descriptionHTML": "<p>Die Linie 14A wird in beiden Richtungen zwischen Laxenburger Straße / Gudrunstraße und Matzleinsdorfer Platz S über Margaretengürtel umgeleitet.</p><p>Voraussichtliche Dauer: 13:00 Uhr.</p><p>Grund: Feuerwehreinsatz im Bereich Gudrunstraße.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Die Linie 14A wird in beiden Richtungen zwischen Laxenburger Straße / Gudrunstraße und Matzleinsdorfer Platz S über Margaretengürtel umgeleitet.</p><p>Voraussichtliche Dauer: 13:00 Uhr.</p><p>Grund: Feuerwehreinsatz im Bereich Gudrunstraße.</p>",
+       "descriptionPlain": "Die Linie 14A wird in beiden Richtungen zwischen Laxenburger Straße / Gudrunstraße und Matzleinsdorfer Platz S über Margaretengürtel umgeleitet. Voraussichtliche Dauer: 13:00 Uhr. Grund: Feuerwehreinsatz im Bereich Gudrunstraße.",
+       "title": "14A: Feuerwehreinsatz"
+      }
+     }
+    ],
+    "location": "Gudrunstraße",
+    "name": "I20261223-0010",
+    "owner": "WL",
+    "parentName": "I20261223-0010",
+    "priority": "1",
+    "reasonId": 11,
+    "reasonName": "Feuerwehreinsatz",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "14A"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 414,
+      "lineName": "14A",
+      "vehicleType": "ptBusCity"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-23T12:23:00.000+0100",
+     "lastUpdate": "2026-12-23T12:23:00.000+0100",
+     "start": "2026-12-23T12:20:00.000+0100"
+    },
+    "title": "14A: Feuerwehreinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nFalschparker",
+    "name": "R1031-288",
+    "owner": "WL",
+    "parentName": "R1031-288",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "88B"
+    ],
+    "relatedStops": [
+     1031
+    ],
+    "time": {
+     "end": "2026-12-23T13:13:00.000+0100",
+     "start": "2026-12-23T12:13:35.000+0100"
+    },
+    "title": "Fahrtbehinderung\nFalschparker"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nFalschparker",
+    "name": "R1044-288",
+    "owner": "WL",
+    "parentName": "R1044-288",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "88B"
+    ],
+    "relatedStops": [
+     1044
+    ],
+    "time": {
+     "end": "2026-12-23T13:13:00.000+0100",
+     "start": "2026-12-23T12:13:35.000+0100"
+    },
+    "title": "Fahrtbehinderung\nFalschparker"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nFalschparker",
+    "name": "R1045-288",
+    "owner": "WL",
+    "parentName": "R1045-288",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "88B"
+    ],
+    "relatedStops": [
+     1045
+    ],
+    "time": {
+     "end": "2026-12-23T13:13:00.000+0100",
+     "start": "2026-12-23T12:13:35.000+0100"
+    },
+    "title": "Fahrtbehinderung\nFalschparker"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Gleisschaden\nBetrieb nur bis Volksoper / Bhf. Gürtel",
+    "name": "R1342-142",
+    "owner": "WL",
+    "parentName": "R1342-142",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "42"
+    ],
+    "relatedStops": [
+     1342
+    ],
+    "time": {
+     "end": "2026-12-23T13:28:00.000+0100",
+     "start": "2026-12-23T12:29:36.000+0100"
+    },
+    "title": "Gleisschaden\nBetrieb nur bis Volksoper / Bhf. Gürtel"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nGleisschaden",
+    "name": "R148-142",
+    "owner": "WL",
+    "parentName": "R148-142",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "42"
+    ],
+    "relatedStops": [
+     148
+    ],
+    "time": {
+     "end": "2026-12-23T13:29:00.000+0100",
+     "start": "2026-12-23T12:30:06.000+0100"
+    },
+    "title": "Fahrtbehinderung\nGleisschaden"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nGleisschaden",
+    "name": "R150-142",
+    "owner": "WL",
+    "parentName": "R150-142",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "42"
+    ],
+    "relatedStops": [
+     150
+    ],
+    "time": {
+     "end": "2026-12-23T13:29:00.000+0100",
+     "start": "2026-12-23T12:30:06.000+0100"
+    },
+    "title": "Fahrtbehinderung\nGleisschaden"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Feuerwehreinsatz",
+    "name": "R1542-152",
+    "owner": "WL",
+    "parentName": "R1542-152",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "52"
+    ],
+    "relatedStops": [
+     1542
+    ],
+    "time": {
+     "end": "2026-12-23T13:26:00.000+0100",
+     "start": "2026-12-23T12:27:07.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Gleisschaden\nBetrieb nur bis Glatzgasse / Bhf. Gürtel",
+    "name": "R201-137",
+    "owner": "WL",
+    "parentName": "R201-137",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "37"
+    ],
+    "relatedStops": [
+     201
+    ],
+    "time": {
+     "end": "2026-12-23T13:27:00.000+0100",
+     "start": "2026-12-23T12:28:06.000+0100"
+    },
+    "title": "Gleisschaden\nBetrieb nur bis Glatzgasse / Bhf. Gürtel"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Gleisschaden\nBetrieb nur bis Glatzgasse / Bhf. Gürtel",
+    "name": "R202-137",
+    "owner": "WL",
+    "parentName": "R202-137",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "37"
+    ],
+    "relatedStops": [
+     202
+    ],
+    "time": {
+     "end": "2026-12-23T13:27:00.000+0100",
+     "start": "2026-12-23T12:28:06.000+0100"
+    },
+    "title": "Gleisschaden\nBetrieb nur bis Glatzgasse / Bhf. Gürtel"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Gleisschaden\nBetrieb nur bis Glatzgasse / Bhf. Gürtel",
+    "name": "R203-137",
+    "owner": "WL",
+    "parentName": "R203-137",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "37"
+    ],
+    "relatedStops": [
+     203
+    ],
+    "time": {
+     "end": "2026-12-23T13:27:00.000+0100",
+     "start": "2026-12-23T12:28:06.000+0100"
+    },
+    "title": "Gleisschaden\nBetrieb nur bis Glatzgasse / Bhf. Gürtel"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Gleisschaden\nBetrieb nur bis Glatzgasse / Bhf. Gürtel",
+    "name": "R204-137",
+    "owner": "WL",
+    "parentName": "R204-137",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "37"
+    ],
+    "relatedStops": [
+     204
+    ],
+    "time": {
+     "end": "2026-12-23T13:27:00.000+0100",
+     "start": "2026-12-23T12:28:06.000+0100"
+    },
+    "title": "Gleisschaden\nBetrieb nur bis Glatzgasse / Bhf. Gürtel"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Gleisschaden\nBetrieb nur bis Glatzgasse / Bhf. Gürtel",
+    "name": "R205-137",
+    "owner": "WL",
+    "parentName": "R205-137",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "37"
+    ],
+    "relatedStops": [
+     205
+    ],
+    "time": {
+     "end": "2026-12-23T13:27:00.000+0100",
+     "start": "2026-12-23T12:28:06.000+0100"
+    },
+    "title": "Gleisschaden\nBetrieb nur bis Glatzgasse / Bhf. Gürtel"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Gleisschaden\nBetrieb nur bis Glatzgasse / Bhf. Gürtel",
+    "name": "R206-137",
+    "owner": "WL",
+    "parentName": "R206-137",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "37"
+    ],
+    "relatedStops": [
+     206
+    ],
+    "time": {
+     "end": "2026-12-23T13:27:00.000+0100",
+     "start": "2026-12-23T12:28:06.000+0100"
+    },
+    "title": "Gleisschaden\nBetrieb nur bis Glatzgasse / Bhf. Gürtel"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Gleisschaden\nBetrieb nur bis Glatzgasse / Bhf. Gürtel",
+    "name": "R207-137",
+    "owner": "WL",
+    "parentName": "R207-137",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "37"
+    ],
+    "relatedStops": [
+     207
+    ],
+    "time": {
+     "end": "2026-12-23T13:27:00.000+0100",
+     "start": "2026-12-23T12:28:06.000+0100"
+    },
+    "title": "Gleisschaden\nBetrieb nur bis Glatzgasse / Bhf. Gürtel"
    },
    {
     "alertCause": "undefined alert cause",
@@ -256,6 +669,52 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
+    "description": "Gleisschaden\nBetrieb nur bis Volksoper / Bhf. Gürtel",
+    "name": "R3877-142",
+    "owner": "WL",
+    "parentName": "R3877-142",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "42"
+    ],
+    "relatedStops": [
+     3877
+    ],
+    "time": {
+     "end": "2026-12-23T13:28:00.000+0100",
+     "start": "2026-12-23T12:29:41.000+0100"
+    },
+    "title": "Gleisschaden\nBetrieb nur bis Volksoper / Bhf. Gürtel"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Gleisschaden\nBetrieb nur bis Volksoper / Bhf. Gürtel",
+    "name": "R3878-142",
+    "owner": "WL",
+    "parentName": "R3878-142",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "42"
+    ],
+    "relatedStops": [
+     3878
+    ],
+    "time": {
+     "end": "2026-12-23T13:28:00.000+0100",
+     "start": "2026-12-23T12:29:41.000+0100"
+    },
+    "title": "Gleisschaden\nBetrieb nur bis Volksoper / Bhf. Gürtel"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
     "description": "Bauarbeiten\nBetrieb ab Vivariumstraße 2",
     "name": "R3886-480",
     "owner": "WL",
@@ -275,6 +734,282 @@
      "start": "2026-12-23T00:00:06.000+0100"
     },
     "title": "Bauarbeiten\nBetrieb ab Vivariumstraße 2"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Gleisschaden\nBetrieb nur bis Volksoper / Bhf. Gürtel",
+    "name": "R493-142",
+    "owner": "WL",
+    "parentName": "R493-142",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "42"
+    ],
+    "relatedStops": [
+     493
+    ],
+    "time": {
+     "end": "2026-12-23T13:28:00.000+0100",
+     "start": "2026-12-23T12:29:39.000+0100"
+    },
+    "title": "Gleisschaden\nBetrieb nur bis Volksoper / Bhf. Gürtel"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Gleisschaden\nBetrieb nur bis Volksoper / Bhf. Gürtel",
+    "name": "R524-142",
+    "owner": "WL",
+    "parentName": "R524-142",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "42"
+    ],
+    "relatedStops": [
+     524
+    ],
+    "time": {
+     "end": "2026-12-23T13:28:00.000+0100",
+     "start": "2026-12-23T12:29:39.000+0100"
+    },
+    "title": "Gleisschaden\nBetrieb nur bis Volksoper / Bhf. Gürtel"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Feuerwehreinsatz\nUmleitung ab Matzleins.-Platz über Gürtel",
+    "name": "R666-414",
+    "owner": "WL",
+    "parentName": "R666-414",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "14A"
+    ],
+    "relatedStops": [
+     666
+    ],
+    "time": {
+     "end": "2026-12-23T13:24:00.000+0100",
+     "start": "2026-12-23T12:26:35.000+0100"
+    },
+    "title": "Feuerwehreinsatz\nUmleitung ab Matzleins.-Platz über Gürtel"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Feuerwehreinsatz\nUmleitung ab Matzleins.-Platz über Gürtel",
+    "name": "R668-414",
+    "owner": "WL",
+    "parentName": "R668-414",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "14A"
+    ],
+    "relatedStops": [
+     668
+    ],
+    "time": {
+     "end": "2026-12-23T13:24:00.000+0100",
+     "start": "2026-12-23T12:26:35.000+0100"
+    },
+    "title": "Feuerwehreinsatz\nUmleitung ab Matzleins.-Platz über Gürtel"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Feuerwehreinsatz\nUmleitung ab Matzleins.-Platz über Gürtel",
+    "name": "R682-414",
+    "owner": "WL",
+    "parentName": "R682-414",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "14A"
+    ],
+    "relatedStops": [
+     682
+    ],
+    "time": {
+     "end": "2026-12-23T13:24:00.000+0100",
+     "start": "2026-12-23T12:26:35.000+0100"
+    },
+    "title": "Feuerwehreinsatz\nUmleitung ab Matzleins.-Platz über Gürtel"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Feuerwehreinsatz\nUmleitung ab Matzleins.-Platz über Gürtel",
+    "name": "R751-414",
+    "owner": "WL",
+    "parentName": "R751-414",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "14A"
+    ],
+    "relatedStops": [
+     751
+    ],
+    "time": {
+     "end": "2026-12-23T13:24:00.000+0100",
+     "start": "2026-12-23T12:26:35.000+0100"
+    },
+    "title": "Feuerwehreinsatz\nUmleitung ab Matzleins.-Platz über Gürtel"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Feuerwehreinsatz\nUmleitung ab Matzleins.-Platz über Gürtel",
+    "name": "R753-414",
+    "owner": "WL",
+    "parentName": "R753-414",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "14A"
+    ],
+    "relatedStops": [
+     753
+    ],
+    "time": {
+     "end": "2026-12-23T13:24:00.000+0100",
+     "start": "2026-12-23T12:26:35.000+0100"
+    },
+    "title": "Feuerwehreinsatz\nUmleitung ab Matzleins.-Platz über Gürtel"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Feuerwehreinsatz\nUmleitung ab Matzleins.-Platz über Gürtel",
+    "name": "R754-414",
+    "owner": "WL",
+    "parentName": "R754-414",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "14A"
+    ],
+    "relatedStops": [
+     754
+    ],
+    "time": {
+     "end": "2026-12-23T13:24:00.000+0100",
+     "start": "2026-12-23T12:26:35.000+0100"
+    },
+    "title": "Feuerwehreinsatz\nUmleitung ab Matzleins.-Platz über Gürtel"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Feuerwehreinsatz",
+    "name": "R759-414",
+    "owner": "WL",
+    "parentName": "R759-414",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "14A"
+    ],
+    "relatedStops": [
+     759
+    ],
+    "time": {
+     "end": "2026-12-23T13:19:00.000+0100",
+     "start": "2026-12-23T12:19:35.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Feuerwehreinsatz\nUmleitung ab Laxenburger Straße über Landgutgasse",
+    "name": "R764-414",
+    "owner": "WL",
+    "parentName": "R764-414",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "14A"
+    ],
+    "relatedStops": [
+     764
+    ],
+    "time": {
+     "end": "2026-12-23T13:22:00.000+0100",
+     "start": "2026-12-23T12:24:05.000+0100"
+    },
+    "title": "Feuerwehreinsatz\nUmleitung ab Laxenburger Straße über Landgutgasse"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Feuerwehreinsatz\nUmleitung ab Laxenburger Straße über Landgutgasse",
+    "name": "R765-414",
+    "owner": "WL",
+    "parentName": "R765-414",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "14A"
+    ],
+    "relatedStops": [
+     765
+    ],
+    "time": {
+     "end": "2026-12-23T13:22:00.000+0100",
+     "start": "2026-12-23T12:24:05.000+0100"
+    },
+    "title": "Feuerwehreinsatz\nUmleitung ab Laxenburger Straße über Landgutgasse"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Feuerwehreinsatz",
+    "name": "R766-414",
+    "owner": "WL",
+    "parentName": "R766-414",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "14A"
+    ],
+    "relatedStops": [
+     766
+    ],
+    "time": {
+     "end": "2026-12-23T13:19:00.000+0100",
+     "start": "2026-12-23T12:19:35.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz"
    },
    {
     "alertCause": "undefined alert cause",

@@ -3,6 +3,18 @@
  "description": "Display-board tickers (stoerungkurz) of Wiener-Linien incidents WL marked resolved. src/providers/wl_resolved.py drops them while WL still sends them; key = name|start|title. owners: name|start of each ticker -> the incident its start dates, the ticker's title then and, for a ticker rewritten for a newer incident, that incident's begin (rewritten_starts).",
  "tickers": [],
  "owners": {
+  "R1031-288|2026-12-23T12:13:35.000+0100": {
+   "incident": "I20261223-0009",
+   "title": "Fahrtbehinderung\nFalschparker"
+  },
+  "R1044-288|2026-12-23T12:13:35.000+0100": {
+   "incident": "I20261223-0009",
+   "title": "Fahrtbehinderung\nFalschparker"
+  },
+  "R1045-288|2026-12-23T12:13:35.000+0100": {
+   "incident": "I20261223-0009",
+   "title": "Fahrtbehinderung\nFalschparker"
+  },
   "R243-144|2026-12-23T11:36:32.000+0100": {
    "incident": "I20261223-0007",
    "title": "Fahrtbehinderung\nVerkehrsunfall"
@@ -22,6 +34,46 @@
   "R279-144|2026-12-23T11:36:31.000+0100": {
    "incident": "I20261223-0007",
    "title": "Fahrtbehinderung\nVerkehrsunfall"
+  },
+  "R666-414|2026-12-23T12:26:35.000+0100": {
+   "incident": "I20261223-0010",
+   "title": "Feuerwehreinsatz\nUmleitung ab Matzleins.-Platz über Gürtel"
+  },
+  "R668-414|2026-12-23T12:26:35.000+0100": {
+   "incident": "I20261223-0010",
+   "title": "Feuerwehreinsatz\nUmleitung ab Matzleins.-Platz über Gürtel"
+  },
+  "R682-414|2026-12-23T12:26:35.000+0100": {
+   "incident": "I20261223-0010",
+   "title": "Feuerwehreinsatz\nUmleitung ab Matzleins.-Platz über Gürtel"
+  },
+  "R751-414|2026-12-23T12:26:35.000+0100": {
+   "incident": "I20261223-0010",
+   "title": "Feuerwehreinsatz\nUmleitung ab Matzleins.-Platz über Gürtel"
+  },
+  "R753-414|2026-12-23T12:26:35.000+0100": {
+   "incident": "I20261223-0010",
+   "title": "Feuerwehreinsatz\nUmleitung ab Matzleins.-Platz über Gürtel"
+  },
+  "R754-414|2026-12-23T12:26:35.000+0100": {
+   "incident": "I20261223-0010",
+   "title": "Feuerwehreinsatz\nUmleitung ab Matzleins.-Platz über Gürtel"
+  },
+  "R759-414|2026-12-23T12:19:35.000+0100": {
+   "incident": "I20261223-0010",
+   "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz"
+  },
+  "R764-414|2026-12-23T12:24:05.000+0100": {
+   "incident": "I20261223-0010",
+   "title": "Feuerwehreinsatz\nUmleitung ab Laxenburger Straße über Landgutgasse"
+  },
+  "R765-414|2026-12-23T12:24:05.000+0100": {
+   "incident": "I20261223-0010",
+   "title": "Feuerwehreinsatz\nUmleitung ab Laxenburger Straße über Landgutgasse"
+  },
+  "R766-414|2026-12-23T12:19:35.000+0100": {
+   "incident": "I20261223-0010",
+   "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz"
   }
  }
 }
