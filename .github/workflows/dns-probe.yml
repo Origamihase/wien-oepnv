@@ -1,0 +1,78 @@
+name: DNS-Probe (einmalig)
+
+# Einmalige Messung auf dem Runner, wird nicht gemergt: Warum liefert die
+# Namensauflösung von api.github.com dort manchmal keine Adresse, und wie lange?
+on:
+  push:
+    branches: [claude/project-thread-z0s4tp]
+    paths: ['.github/workflows/dns-probe.yml']
+
+permissions: {}
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    strategy:
+      fail-fast: false
+      matrix:
+        n: [1, 2, 3, 4, 5, 6, 7, 8]
+    steps:
+      - name: Umgebung
+        run: |
+          grep -v '^#' /etc/resolv.conf; echo ---; grep -v '^#' /run/systemd/resolve/resolv.conf || true
+          resolvectl --version | head -1; resolvectl status | head -30
+      - name: Messung
+        run: |
+          python3 -m venv /tmp/v && /tmp/v/bin/pip -q install dnspython==2.9.2
+          cat > /tmp/probe.py <<'PY'
+          import collections, ipaddress, subprocess, time
+          import dns.message, dns.query, dns.rcode, dns.resolver
+          NAME, STUB = "api.github.com", "127.0.0.53"
+          try: UP = [l.split()[1] for l in open("/run/systemd/resolve/resolv.conf") if l.startswith("nameserver")][:1]
+          except OSError: UP = []
+          def ask(server, typ="A"):
+              t = time.perf_counter()
+              try:
+                  r = dns.query.udp(dns.message.make_query(NAME, typ, use_edns=0), server, timeout=5)
+                  a = [x.to_text() for rr in r.answer for x in rr if rr.rdtype in (1, 28)]
+                  return dns.rcode.to_text(r.rcode()), a, [o.to_text() for o in r.options], round((time.perf_counter() - t) * 1000)
+              except Exception as e:
+                  return type(e).__name__, [], [str(e)[:80]], round((time.perf_counter() - t) * 1000)
+          def as_the_code():
+              """The lookup of src/utils/http_safety/ip_guard.py: addresses, and why there are none."""
+              res = dns.resolver.Resolver(); res.timeout = res.lifetime = 5.0
+              out, why = [], []
+              for typ in ("A", "AAAA"):
+                  try: out += [r.address for r in res.resolve(NAME, typ)]
+                  except Exception as e: why.append(f"{typ}: {type(e).__name__} {str(e)[:160]}")
+              return out, why
+          seen, unsafe, kinds = collections.Counter(), collections.Counter(), collections.Counter()
+          def judge(ips):
+              for ip in ips:
+                  seen[ip] += 1
+                  if not ipaddress.ip_address(ip).is_global: unsafe[ip] += 1
+          def follow(label, why):
+              print(f"{label}: keine Adresse | {why}", flush=True)
+              t0 = time.perf_counter()
+              for at in (0.05, 0.25, 0.5, 1, 2, 3, 5, 8, 10.5, 13):
+                  time.sleep(max(0, at - (time.perf_counter() - t0)))
+                  s = ask(STUB); u = ask(UP[0]) if UP else None
+                  print(f"   +{at:5} s Stub {s} | direkt {u}", flush=True)
+          n = bad = 0; end = time.time() + 150
+          while time.time() < end and bad < 6:
+              subprocess.run(["sudo", "resolvectl", "flush-caches"], check=False)
+              ips, why = as_the_code(); n += 1; judge(ips)
+              if not ips: bad += 1; kinds[why[0].split()[1] if why else "leer"] += 1; follow(f"kalt {n}", why)
+              time.sleep(0.05)
+          print(f"KALT: {n} Abfragen, {bad} ohne Adresse, Arten {dict(kinds)}", flush=True)
+          n2 = bad2 = 0; end = time.time() + 200
+          while time.time() < end and bad2 < 6:
+              ips, why = as_the_code(); n2 += 1; judge(ips)
+              if not ips: bad2 += 1; kinds[why[0].split()[1] if why else "leer"] += 1; follow(f"natürlich {n2}", why)
+              time.sleep(1.0)
+          print(f"NATUERLICH: {n2} Abfragen, {bad2} ohne Adresse", flush=True)
+          print("Adressen:", dict(seen), "| nicht global:", dict(unsafe), "| Arten:", dict(kinds))
+          PY
+          /tmp/v/bin/python /tmp/probe.py
+          resolvectl statistics || true
