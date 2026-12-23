@@ -7,13 +7,6 @@
     "refPoiCategoryGroupId": 61,
     "title": "Aktuelles",
     "trafficInfoNameList": "N20260209-0049, N20260209-3802, N20260209-4915, N20260211-5254, N20260210-5248, N20260223-5335, N20260224-5338, N20260513-5839, N20260610-5908, N20260610-5910, N20260610-5909, N20260623-5935, N20260625-5942, N20260702-5991, N20260817-6129, N20260820-6141, N20260821-6143, N20260831-6164, N20260831-6162, N20260831-6161, N20260918-6191, N20260923-6203, N20261006-6258, N20261007-6260, N20261105-0002, N20261111-0004, N20261111-0005, N20261123-0001, N20261130-0001, N20261204-0001, N20261202-0003, N20261202-0002, N20261211-0003, N20261211-0002, N20261202-0001, N20261209-0003, N20261211-0004, N20261201-0003, N20261113-0003, N20261218-0001, N20261222-0001"
-   },
-   {
-    "id": -1,
-    "name": "aufzugsservice",
-    "refPoiCategoryGroupId": -1,
-    "title": "Aufzugsservice",
-    "trafficInfoNameList": "ftazW_1017126"
    }
   ],
   "poiCategoryGroups": [
@@ -2327,49 +2320,6 @@
      "validFrom": "2026-12-22T08:19:00.000+0100"
     },
     "title": "1, 2, D, 71, 1A, 2A, 3A: Veranstaltung"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "attributes": {
-     "ausBis": "23.12.2026 05:15",
-     "ausVon": "23.12.2026 01:15",
-     "location": "Bahnsteig Linie 1, 18, 62, Badner Bahn - Ausgang Matzleinsdorfer Platz",
-     "rbls": [
-      400
-     ],
-     "reason": "",
-     "relatedLines": [
-      "18",
-      "62",
-      "1",
-      "LB"
-     ],
-     "station": "Matzleinsdorfer Platz",
-     "status": "geplante Wartung",
-     "towards": "WLB Oper, Karlsplatz U"
-    },
-    "description": "Bahnsteig Linie 1, 18, 62, Badner Bahn - Ausgang Matzleinsdorfer Platz",
-    "elevatorId": "MP 01",
-    "name": "ftazW_1017126",
-    "parentName": "ftazW_1017126",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refPoiCategoryId": -1,
-    "relatedLines": [
-     "18",
-     "62",
-     "1",
-     "LB"
-    ],
-    "relatedStops": [
-     400
-    ],
-    "time": {
-     "end": "2026-12-23T05:15:00.000+0100",
-     "start": "2026-12-23T01:15:00.000+0100"
-    },
-    "title": "Matzleinsdorfer Platz"
    }
   ]
  },
