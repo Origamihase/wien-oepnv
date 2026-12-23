@@ -43,6 +43,11 @@ class TimeoutHTTPAdapter(HTTPAdapter):
         # them as keywords.
         if timeout is None:
             timeout = self.timeout if self.timeout is not None else DEFAULT_TIMEOUT
+        # Security: no HTTPS without the certificate check. Behind GitHub's own
+        # proxy on a hosted runner (``is_runner_proxy``) nothing else proves
+        # who answers.
+        if not verify and (request.url or "").lower().startswith("https:"):
+            raise ValueError("Security: HTTPS without a certificate check is refused")
         # Security: the proxy ``requests`` is about to use, decided before a
         # byte leaves; an untrusted host fails closed (PROXY_TRUSTED_HOSTS).
         if request.url and select_proxy(request.url, proxies or {}) is not None:
