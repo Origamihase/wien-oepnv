@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261223-0005-F01, I20261223-0005-F02, I20261223-0006-F01"
+    "trafficInfoNameList": "I20261223-0008, I20261223-0007-F01"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R3886-480, R293-474, R268-474, R338-474, R281-474, R254-474, R296-474, R253-474, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R3886-480, R293-474, R278-144, R276-144, R279-144, R277-144, R243-144, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -29,119 +29,72 @@
     "alertCauseId": 77,
     "attributes": {
      "relatedLineTypes": {
-      "26": "ptTram"
+      "44": "ptTram"
      }
     },
-    "description": "Linie 26: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 26: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "description": "Linie 44: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 44: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p>Linie 26: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 26: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "26: Verkehrsunfall"
+       "descriptionHtml": "<p>Linie 44: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 44: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "44: Verkehrsunfall"
       }
      }
     ],
-    "location": "Prager Straße 2",
-    "name": "I20261223-0005-F01",
+    "location": "Ottakringer Straße / Bergsteiggasse",
+    "name": "I20261223-0007-F01",
     "owner": "WL",
-    "parentName": "I20261223-0005",
+    "parentName": "I20261223-0007",
     "priority": "1",
     "reasonId": 12,
     "reasonName": "Verkehrsunfall",
     "refTrafficInfoCategoryId": 2,
     "relatedLines": [
-     "26"
+     "44"
     ],
     "relatedLinesDetails": [
      {
-      "lineId": 126,
-      "lineName": "26",
+      "lineId": 144,
+      "lineName": "44",
       "vehicleType": "ptTram"
      }
     ],
     "status": "active",
     "time": {
-     "created": "2026-12-23T10:04:00.000+0100",
-     "lastUpdate": "2026-12-23T10:04:00.000+0100",
-     "resume": "2026-12-23T10:04:00.000+0100",
-     "start": "2026-12-23T09:58:00.000+0100"
+     "created": "2026-12-23T11:38:00.000+0100",
+     "lastUpdate": "2026-12-23T11:38:00.000+0100",
+     "resume": "2026-12-23T11:38:00.000+0100",
+     "start": "2026-12-23T11:33:00.000+0100"
     },
-    "title": "26: Verkehrsunfall"
+    "title": "44: Verkehrsunfall"
    },
    {
-    "alertCause": "accident",
-    "alertCauseId": 77,
-    "attributes": {
-     "relatedLineTypes": {
-      "27": "ptTram"
-     }
-    },
-    "description": "Linie 27: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 27: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 27: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 27: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "27: Verkehrsunfall"
-      }
-     }
-    ],
-    "location": "Prager Straße 2",
-    "name": "I20261223-0005-F02",
-    "owner": "WL",
-    "parentName": "I20261223-0005",
-    "priority": "1",
-    "reasonId": 12,
-    "reasonName": "Verkehrsunfall",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "27"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 127,
-      "lineName": "27",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-23T10:04:00.000+0100",
-     "lastUpdate": "2026-12-23T10:04:00.000+0100",
-     "resume": "2026-12-23T10:04:00.000+0100",
-     "start": "2026-12-23T09:58:00.000+0100"
-    },
-    "title": "27: Verkehrsunfall"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
+    "alertCause": "emergency medical services",
+    "alertCauseId": 14,
     "attributes": {
      "relatedLineTypes": {
       "74A": "ptBusCity"
      }
     },
-    "description": "Linie 74A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 74A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "description": "Linie 74A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Rettungseinsatz.",
+    "descriptionHTML": "<p>Linie 74A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Rettungseinsatz.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p>Linie 74A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 74A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "74A: Ampelstörung"
+       "descriptionHtml": "<p>Linie 74A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Rettungseinsatz.</p>",
+       "descriptionPlain": "Linie 74A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Rettungseinsatz.",
+       "title": "74A: Rettungseinsatz"
       }
      }
     ],
-    "location": "Landstraßer Hauptstraße / Vordere Zollamtsstraße",
-    "name": "I20261223-0006-F01",
+    "name": "I20261223-0008",
     "owner": "WL",
-    "parentName": "I20261223-0006",
+    "parentName": "I20261223-0008",
     "priority": "1",
-    "reasonId": 30,
-    "reasonName": "Ampelstörung",
+    "reasonId": 9,
+    "reasonName": "Rettungseinsatz",
     "refTrafficInfoCategoryId": 2,
     "relatedLines": [
      "74A"
@@ -155,33 +108,33 @@
     ],
     "status": "active",
     "time": {
-     "created": "2026-12-23T10:56:00.000+0100",
-     "lastUpdate": "2026-12-23T10:56:00.000+0100",
-     "resume": "2026-12-23T10:56:00.000+0100",
-     "start": "2026-12-23T10:51:00.000+0100"
+     "created": "2026-12-23T11:54:00.000+0100",
+     "lastUpdate": "2026-12-23T11:54:00.000+0100",
+     "resume": "2026-12-23T11:53:00.000+0100",
+     "start": "2026-12-23T11:53:00.000+0100"
     },
-    "title": "74A: Ampelstörung"
+    "title": "74A: Rettungseinsatz"
    },
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
     "description": "Fahrtbehinderung\nVerkehrsunfall",
-    "name": "R253-474",
+    "name": "R243-144",
     "owner": "WL",
-    "parentName": "R253-474",
+    "parentName": "R243-144",
     "priority": "1",
     "reasonId": 0,
     "reasonName": "undefined",
     "refTrafficInfoCategoryId": 3,
     "relatedLines": [
-     "74A"
+     "44"
     ],
     "relatedStops": [
-     253
+     243
     ],
     "time": {
-     "end": "2026-12-23T11:55:00.000+0100",
-     "start": "2026-12-23T10:55:28.000+0100"
+     "end": "2026-12-23T12:36:00.000+0100",
+     "start": "2026-12-23T11:36:32.000+0100"
     },
     "title": "Fahrtbehinderung\nVerkehrsunfall"
    },
@@ -189,68 +142,91 @@
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
     "description": "Fahrtbehinderung\nVerkehrsunfall",
-    "name": "R254-474",
+    "name": "R276-144",
     "owner": "WL",
-    "parentName": "R254-474",
+    "parentName": "R276-144",
     "priority": "1",
     "reasonId": 0,
     "reasonName": "undefined",
     "refTrafficInfoCategoryId": 3,
     "relatedLines": [
-     "74A"
+     "44"
     ],
     "relatedStops": [
-     254
+     276
     ],
     "time": {
-     "end": "2026-12-23T11:55:00.000+0100",
-     "start": "2026-12-23T10:55:27.000+0100"
+     "end": "2026-12-23T12:36:00.000+0100",
+     "start": "2026-12-23T11:36:31.000+0100"
     },
     "title": "Fahrtbehinderung\nVerkehrsunfall"
    },
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nAmpelstörung",
-    "name": "R268-474",
+    "description": "Fahrtbehinderung\nVerkehrsunfall",
+    "name": "R277-144",
     "owner": "WL",
-    "parentName": "R268-474",
+    "parentName": "R277-144",
     "priority": "1",
     "reasonId": 0,
     "reasonName": "undefined",
     "refTrafficInfoCategoryId": 3,
     "relatedLines": [
-     "74A"
+     "44"
     ],
     "relatedStops": [
-     268
+     277
     ],
     "time": {
-     "end": "2026-12-23T11:52:00.000+0100",
-     "start": "2026-12-23T10:53:26.000+0100"
+     "end": "2026-12-23T12:36:00.000+0100",
+     "start": "2026-12-23T11:36:31.000+0100"
     },
-    "title": "Fahrtbehinderung\nAmpelstörung"
+    "title": "Fahrtbehinderung\nVerkehrsunfall"
    },
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
     "description": "Fahrtbehinderung\nVerkehrsunfall",
-    "name": "R281-474",
+    "name": "R278-144",
     "owner": "WL",
-    "parentName": "R281-474",
+    "parentName": "R278-144",
     "priority": "1",
     "reasonId": 0,
     "reasonName": "undefined",
     "refTrafficInfoCategoryId": 3,
     "relatedLines": [
-     "74A"
+     "44"
     ],
     "relatedStops": [
-     281
+     278
     ],
     "time": {
-     "end": "2026-12-23T11:55:00.000+0100",
-     "start": "2026-12-23T10:55:27.000+0100"
+     "end": "2026-12-23T12:36:00.000+0100",
+     "start": "2026-12-23T11:36:31.000+0100"
+    },
+    "title": "Fahrtbehinderung\nVerkehrsunfall"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nVerkehrsunfall",
+    "name": "R279-144",
+    "owner": "WL",
+    "parentName": "R279-144",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "44"
+    ],
+    "relatedStops": [
+     279
+    ],
+    "time": {
+     "end": "2026-12-23T12:36:00.000+0100",
+     "start": "2026-12-23T11:36:31.000+0100"
     },
     "title": "Fahrtbehinderung\nVerkehrsunfall"
    },
@@ -276,52 +252,6 @@
      "start": "2026-12-23T00:00:09.000+0100"
     },
     "title": "Bauarbeiten\nEinstieg Leberstraße vor S-Bahn-Gebäude"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nVerkehrsunfall",
-    "name": "R296-474",
-    "owner": "WL",
-    "parentName": "R296-474",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "74A"
-    ],
-    "relatedStops": [
-     296
-    ],
-    "time": {
-     "end": "2026-12-23T11:55:00.000+0100",
-     "start": "2026-12-23T10:55:27.000+0100"
-    },
-    "title": "Fahrtbehinderung\nVerkehrsunfall"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nVerkehrsunfall",
-    "name": "R338-474",
-    "owner": "WL",
-    "parentName": "R338-474",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "74A"
-    ],
-    "relatedStops": [
-     338
-    ],
-    "time": {
-     "end": "2026-12-23T11:55:00.000+0100",
-     "start": "2026-12-23T10:55:27.000+0100"
-    },
-    "title": "Fahrtbehinderung\nVerkehrsunfall"
    },
    {
     "alertCause": "undefined alert cause",
