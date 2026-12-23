@@ -1,61 +1,69 @@
-name: DNS-Probe (einmalig)
-
-# Einmalige Messung auf dem Runner, wird nicht gemergt: Auf manchen Rechnern
-# antwortet die Namensauflösung für api.github.com mit 127.0.0.2. Was steht
-# dahinter, und mit welchem Zertifikat?
+name: Messung Adressprüfung (wird nicht gemergt)
 on:
   push:
     branches: [claude/project-thread-z0s4tp]
-    paths: ['.github/workflows/dns-probe.yml']
-
+    paths: [.github/workflows/dns-probe.yml]
 permissions:
   contents: read
-
+  actions: read
+  issues: read
 jobs:
   probe:
     runs-on: ubuntu-latest
-    timeout-minutes: 4
+    timeout-minutes: 6
     strategy:
       fail-fast: false
       matrix:
-        n: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+        n: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
     steps:
-      - name: Anfang
-        run: python3 -c "import socket; print('VOR DEN ACTIONS:', socket.gethostbyname('api.github.com'))"
+      - name: Umgeleitet?
+        id: ort
+        run: |
+          ip=$(python3 -c "import socket; print(socket.gethostbyname('api.github.com'))")
+          echo "api.github.com -> $ip"
+          case "$ip" in 127.*) echo "ja=1" >> "$GITHUB_OUTPUT";; esac
       - uses: actions/checkout@9c091bb21b7c1c1d1991bb908d89e4e9dddfe3e0 # v7.0.0
+        if: steps.ort.outputs.ja
         with:
           persist-credentials: false
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        if: steps.ort.outputs.ja
         with:
           python-version: '3.11'
-      - name: Messung
+      - name: Probe mit dem echten Code
+        if: steps.ort.outputs.ja
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
         run: |
-          set +e
-          look() { python3 - "$1" <<'PY'
-          import socket, sys
-          for n in sys.argv[1].split():
-              try: print(f"   {n}: {sorted({a[4][0] for a in socket.getaddrinfo(n, 443, socket.AF_INET, socket.SOCK_STREAM)})}")
-              except OSError as e: print(f"   {n}: {e}")
+          python -m pip install -q --disable-pip-version-check --require-hashes -r requirements.txt
+          echo "RUNNER_ENVIRONMENT=$RUNNER_ENVIRONMENT GITHUB_ACTIONS=$GITHUB_ACTIONS"
+          echo "== takt_fallback.py --close-issue (liest nur, kein Issue offen)"
+          python scripts/takt_fallback.py --close-issue; echo "Exit $?"
+          python - <<'PY'
+          import os
+          from src.takt_fallback import client_from_env
+          from src.health_check.github_runs import _github_api_json
+          from src.utils import http
+          real = http.verify_response_ip
+          def peer(response):
+              conn = getattr(response.raw, "_connection", None)
+              sock = getattr(conn, "sock", None)
+              print("   Gegenstelle:", sock.getpeername()[0] if sock else f"(geschlossen) {getattr(conn, '_pinned_ip', None)}",
+                    "| Vermittler:", response.headers.get("x-github-actions-proxy"))
+              real(response)
+          http.verify_response_ip = peer
+          client = client_from_env()
+          print("Issues mit ifttt-ausfall:", client.open_issues())
+          runs = client.update_runs()
+          print("Update-Läufe gelesen:", len(runs), "neuester", runs[0].number)
+          print("Health check, Workflows:", _github_api_json("/actions/workflows?per_page=1")["total_count"])
+          for value in ("self-hosted", None):
+              os.environ.pop("RUNNER_ENVIRONMENT", None)
+              if value:
+                  os.environ["RUNNER_ENVIRONMENT"] = value
+              try:
+                  client.open_issues()
+                  print("RUNNER_ENVIRONMENT", value, ": angenommen (FALSCH)")
+              except ValueError as exc:
+                  print("RUNNER_ENVIRONMENT", value, ": abgelehnt,", exc)
           PY
-          }
-          echo "ANFANG $(date +%T)"; look "api.github.com"
-          sleep 12; echo "NACH 12 s $(date +%T)"; look "api.github.com github.com codeload.github.com uploads.github.com raw.githubusercontent.com objects.githubusercontent.com ghcr.io pypi.org files.pythonhosted.org huggingface.co data.wien.gv.at www.wienerlinien.at fahrplan.oebb.at"
-          IP=$(python3 -c "import socket; print(socket.gethostbyname('api.github.com'))")
-          UP=$(python3 -c "
-          import random, socket, struct
-          q = struct.pack('>HHHHHH', random.randrange(65536), 256, 1, 0, 0, 0) + b''.join(bytes([len(p)]) + p.encode() for p in 'api.github.com'.split('.')) + b'\0' + struct.pack('>HH', 1, 1)
-          s = socket.socket(socket.AF_INET, socket.SOCK_DGRAM); s.settimeout(3); s.sendto(q, ('168.63.129.16', 53)); print('.'.join(map(str, s.recv(512)[-4:])))" 2>/dev/null || true)
-          case "$IP" in 127.*) echo "ERGEBNIS: umgeleitet auf $IP, direkt wäre $UP";; *) echo "ERGEBNIS: nicht umgeleitet ($IP)";; esac
-          echo "UMGEBUNG:"; env | grep -i "^[a-z_]*\(proxy\|ca_bundle\|ca_certs\|cert_file\|cert_dir\|api_url\)[a-z_]*=" || echo "   keine Proxy- oder CA-Variablen"
-          echo "LAUSCHER:"; sudo ss -ltnup | grep -E "127\.0\.0\.|:53 |:443 " | sed 's/  */ /g; s/^/   /'
-          echo "UMLENKREGELN:"; (sudo iptables-save -t nat; sudo nft list ruleset) 2>/dev/null | grep -iE "127\.0\.0|dport (53|443)|redirect|dnat" | sort -u | head -20 | sed 's/^/   /'
-          echo "RESOLVER:"; grep -v '^#' /etc/resolv.conf | sed 's/^/   /'; sudo ls -la /etc/systemd/resolved.conf.d /run/systemd/resolved.conf.d 2>/dev/null | sed 's/^/   /'
-          echo "EIGENE CA-DATEIEN:"; ls -la /usr/local/share/ca-certificates 2>/dev/null | tail -n +4 | sed 's/^/   /'
-          cert() { echo | timeout 10 openssl s_client -connect "$1:443" -servername api.github.com 2>/dev/null | openssl x509 -noout -subject -issuer -enddate -fingerprint -sha256 2>&1 | sed 's/^/   /'; }
-          web() { curl -sS -m 10 -o /tmp/b -D /tmp/h -w "   %{http_code} von %{remote_ip}, TLS-Prüfung %{ssl_verify_result}, %{time_total} s\n" "$@" 2>&1; head -c 80 /tmp/b | sed 's/^/   /'; echo; grep -iE '^(server|via|x-github-request-id|x-[a-z-]*(proxy|cache)[a-z-]*):' /tmp/h | cut -c1-140 | sed 's/^/   /'; rm -f /tmp/b /tmp/h; }
-          echo "ZERTIFIKAT über den Namen ($IP):"; cert "$IP"; echo "ANFRAGE über den Namen:"; web https://api.github.com/zen
-          if [ -n "$UP" ] && [ "$UP" != "$IP" ]; then echo "ZERTIFIKAT direkt ($UP):"; cert "$UP"; echo "ANFRAGE direkt:"; web --resolve "api.github.com:443:$UP" https://api.github.com/zen; fi
-          python3 -m venv /tmp/v && /tmp/v/bin/pip -q install requests && /tmp/v/bin/python -c "
-          import requests, certifi
-          r = requests.get('https://api.github.com/zen', timeout=10); print('PYTHON requests mit certifi:', r.status_code, certifi.where())" 2>&1 | tail -1
-          echo "DIENST:"; ps -eo pid,user,lstart,args | grep -iE "proxy|provjobd|hosted-compute|agent" | grep -v "grep\|kworker" | cut -c1-200 | head -12 | sed 's/^/   /'

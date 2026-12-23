@@ -7,13 +7,19 @@ import from ``src.utils.http``, which re-exports every name.
 from __future__ import annotations
 
 import ipaddress
+import logging
 import re
 import unicodedata
 from collections.abc import Container
 from urllib.parse import ParseResult, urlparse
 
+from ..logging import sanitize_log_arg
 from .ip_guard import _resolve_hostname_safe, is_ip_safe
 from .limits import MAX_URL_LENGTH
+from .peer import is_address_allowed
+
+# The logger keeps the name it had in ``src/utils/http.py``.
+log = logging.getLogger("src.utils.http")
 
 # Block control characters, ASCII whitespace, and structural URL-injection
 # characters in URLs.
@@ -415,7 +421,14 @@ def validate_http_url(
                 return None
 
             for _, _, _, _, sockaddr in addr_info:
-                if not is_ip_safe(sockaddr[0]):
+                if not is_address_allowed(candidate, sockaddr[0]):
+                    # The caller learns only that the URL is unsafe. Without
+                    # the address the GitHub API calls refused in December
+                    # 2026 could not be explained from any log.
+                    log.warning(
+                        "Security: URL refused, its host resolves to %s",
+                        sanitize_log_arg(str(sockaddr[0])),
+                    )
                     return None
 
         return candidate
