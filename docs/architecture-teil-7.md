@@ -71,6 +71,8 @@ flowchart TD
 | `read_response_safe` | Payload-Größen-Cap (MAX_PAYLOAD_SIZE = 10 MB) |
 | `_sanitize_exception_msg` | Sensible URLs lecken in Fehlertexte und Logs |
 | `PROXY_TRUSTED_HOSTS` (in `TimeoutHTTPAdapter.send` und `verify_response_ip`) | DNS-Rebinding hinter einem Proxy: Der Proxy löst den Hostnamen selbst auf, IP-Pinning und Peer-Prüfung greifen dann nicht |
+| `is_runner_proxy` (in `validate_http_url`, `_resolve_target_ip` und `verify_response_ip`) | SSRF und DNS-Rebinding auf einen lokalen Dienst über die Ausnahme für GitHubs eigenen Proxy auf den Runnern |
+| Zertifikatsprüfung in `TimeoutHTTPAdapter.send` | HTTPS ohne Zertifikatsprüfung: Ein fremder Dienst könnte sich als der Host ausgeben und das Token erhalten |
 
 Das 2026-05-07-Audit hat diese Angriffsfläche geschlossen.
 
@@ -94,12 +96,44 @@ diesem Fall still übersprungen. Jetzt gilt:
   entfernt). Ein Test gleicht sie mit den im Code konfigurierten Hosts ab,
   in beide Richtungen. Ein neuer Upstream muss dort eingetragen werden.
 - Die Produktions-Workflows setzen keinen Proxy. Betroffen sind
-  Entwicklungsrechner und Sandboxes. GitHub-Enterprise-Hosts aus
+  Entwicklungsrechner und Sandboxes, seit Dezember 2026 außerdem GitHubs
+  eigener Proxy (nächster Absatz). GitHub-Enterprise-Hosts aus
   `FEED_GITHUB_ENTERPRISE_HOSTS` stehen nicht auf der Liste und scheitern
   hinter einem Proxy.
 - `tests/conftest.py` entfernt die Proxy-Variablen des Rechners für jeden
   Test. So liefert die Suite auf den CI-Runnern und in einer Sandbox mit
   Proxy dasselbe Ergebnis; Tests, die einen Proxy brauchen, setzen ihn selbst.
+
+**GitHubs eigener Proxy auf den Runnern (seit 2026-12-24).** Seit Dezember 2026
+schickt GitHub auf einem wachsenden Teil seiner Rechner Anfragen an
+`api.github.com` über einen Proxy auf dem Rechner selbst. Keine Proxy-Variable
+nennt ihn: Der Namensserver des Rechners antwortet mit 127.0.0.2 statt mit
+GitHubs Adresse, und von dort kommt GitHubs eigenes Zertifikat zurück (gemessen
+am 23.12.2026). Die Umleitung besteht vom Start des Laufs an und blieb in jeder
+Messung unverändert, ein zweiter Versuch hilft also nicht. Die Adressprüfung
+wies 127.0.0.2 als interne Adresse ab (`unsafe GitHub API URL`): Am 23.12. traf
+es neun von 52 Update-Läufen beim Abgleich des Issues `ifttt-ausfall`, am 22.
+und 23.12. dreimal den Takt-Fallback. `is_runner_proxy`
+(`src/utils/http_safety/peer.py`) stellt ihn einem Proxy gleich, unter engeren
+Bedingungen. Alle müssen zutreffen:
+
+- Der Lauf ist auf einem Rechner, den GitHub selbst betreibt
+  (`RUNNER_ENVIRONMENT=github-hosted`).
+- Der Host steht in `PROXY_TRUSTED_HOSTS`.
+- Die Anfrage geht über HTTPS auf Port 443.
+- Die Adresse ist eine Loopback-Adresse. Private Netze, Link-Local (darunter der
+  Metadaten-Dienst der Cloud) und jede andere interne Adresse bleiben
+  abgewiesen.
+- Das Zertifikat wird geprüft. `TimeoutHTTPAdapter.send` lehnt HTTPS ohne diese
+  Prüfung ab, für jeden Host. Ein anderer Dienst auf dem Rechner kann das
+  Zertifikat des Hosts nicht vorweisen, und die Anfrage mit dem Token geht erst
+  nach dieser Prüfung hinaus.
+
+`validate_http_url`, `_resolve_target_ip` und `verify_response_ip` fragen
+dieselbe Funktion (`is_address_allowed`), damit gilt die Regel für alle
+GitHub-Clients des Projekts: Takt-Fallback, Feed-Wächter, KI-Wächter, Health
+check und Fehlerbericht. Weist `validate_http_url` eine Adresse ab, steht sie
+seither als Warnung im Protokoll.
 
 ---
 

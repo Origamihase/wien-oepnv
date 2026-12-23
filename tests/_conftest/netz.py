@@ -50,6 +50,9 @@ _PROXY_VARIABLES = (
     "https_proxy",
     "all_proxy",
     "no_proxy",
+    # GitHub's own proxy on a hosted runner has no variable of its own; the
+    # HTTP layer accepts it where this one says "github-hosted".
+    "RUNNER_ENVIRONMENT",
 )
 
 

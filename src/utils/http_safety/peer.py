@@ -8,6 +8,8 @@ from __future__ import annotations
 
 import ipaddress
 import logging
+import os
+from typing import Any
 from urllib.parse import urlparse
 
 import requests
@@ -26,7 +28,8 @@ log = logging.getLogger("src.utils.http")
 # therefore limited to the upstreams the project uses; any other host fails
 # closed (audit 2026-09-17, B.3). A literal, safe IP stays allowed: the proxy
 # connects to exactly that address (the pinned plain-HTTP path). Production
-# workflows set no proxy; this guards developer machines and sandboxes.
+# workflows set no proxy; this guards developer machines and sandboxes, and
+# GitHub's own proxy on a hosted runner (:func:`is_runner_proxy`).
 # A new upstream must be added here.
 PROXY_TRUSTED_HOSTS: frozenset[str] = frozenset({
     "api.github.com",  # src/feed/reporting.py
@@ -55,6 +58,41 @@ def _require_trusted_proxy_host(url: str) -> None:
         f"Security: {_sanitize_url_for_error(url)} is not a trusted host for "
         "requests through a proxy (DNS Rebinding protection)"
     )
+
+
+def is_runner_proxy(url: object, address: Any) -> bool:
+    """Whether *address* is the proxy GitHub itself runs on a hosted runner.
+
+    Since December 2026 a growing share of GitHub's runners sends requests to
+    ``api.github.com`` through a proxy on the machine: no proxy variable names
+    it, the machine's name server answers 127.0.0.2 instead of GitHub's
+    address, and GitHub's own certificate comes back from there (measured
+    2026-12-23). The address check refused it as an internal address, so the
+    Takt-Fallback failed three times on 2026-12-22/23.
+
+    Mitigates: SSRF and DNS rebinding to a local service by way of this
+    exception. The proxy falls under the rule for proxies, trusted hosts only
+    (:data:`PROXY_TRUSTED_HOSTS`), and on top of that only on a machine GitHub
+    hosts, only at a loopback address and only over HTTPS on its usual port.
+    Whatever else may listen there cannot pass for the host: the certificate
+    check, which ``TimeoutHTTPAdapter.send`` insists on, comes before the
+    request with its token.
+    """
+    if os.environ.get("RUNNER_ENVIRONMENT") != "github-hosted" or not isinstance(url, str):
+        return False
+    try:
+        parsed = urlparse(url)
+        port = 443 if parsed.port is None else parsed.port
+        loopback = ipaddress.ip_address(str(address).split("%")[0]).is_loopback
+    except ValueError:
+        return False
+    host = (parsed.hostname or "").rstrip(".")
+    return loopback and parsed.scheme == "https" and port == 443 and host in PROXY_TRUSTED_HOSTS
+
+
+def is_address_allowed(url: object, address: Any) -> bool:
+    """Whether a request to *url* may go to *address*: safe, or GitHub's own proxy."""
+    return is_ip_safe(address) or is_runner_proxy(url, address)
 
 
 def _proxy_for(url: str) -> str | None:
@@ -107,7 +145,7 @@ def verify_response_ip(response: requests.Response) -> None:
         if sock:
             peer_info = sock.getpeername()
             peer_ip = peer_info[0]
-            if not is_ip_safe(peer_ip):
+            if not is_address_allowed(request_url, peer_ip):
                 raise ValueError(
                     f"Connected to unsafe IP {peer_ip} (DNS Rebinding protection)"
                 )
@@ -115,7 +153,7 @@ def verify_response_ip(response: requests.Response) -> None:
             # Fallback 1: Was the connection forced via PinnedHTTPSAdapter?
             pinned_ip = getattr(conn, "_pinned_ip", None)
             if pinned_ip:
-                if not is_ip_safe(pinned_ip):
+                if not is_address_allowed(request_url, pinned_ip):
                     raise ValueError(f"Security: Pinned IP {pinned_ip} is unsafe (DNS Rebinding protection)")
                 return  # IP is safely verified
 
