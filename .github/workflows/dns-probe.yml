@@ -1,78 +1,114 @@
 name: DNS-Probe (einmalig)
 
-# Einmalige Messung auf dem Runner, wird nicht gemergt: Warum liefert die
-# Namensauflösung von api.github.com dort manchmal keine Adresse, und wie lange?
+# Einmalige Messung auf dem Runner, wird nicht gemergt: Warum lehnt die
+# Adressprüfung api.github.com dort manchmal ab? Derselbe Ablauf wie im
+# Update-Lauf: Der Runner fragt den Namen beim Start, unser Code 40 s später.
 on:
   push:
     branches: [claude/project-thread-z0s4tp]
     paths: ['.github/workflows/dns-probe.yml']
 
-permissions: {}
+permissions:
+  contents: read
 
 jobs:
   probe:
     runs-on: ubuntu-latest
-    timeout-minutes: 6
+    timeout-minutes: 5
     strategy:
       fail-fast: false
       matrix:
-        n: [1, 2, 3, 4, 5, 6]
+        n: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
     steps:
-      - name: Umgebung
+      - name: Zustand beim Start
         run: |
-          grep -v '^#' /etc/resolv.conf; echo ---; grep -v '^#' /run/systemd/resolve/resolv.conf || true
-          resolvectl --version | head -1; resolvectl status | head -30
+          echo "T0=$(date +%s)" >> "$GITHUB_ENV"
+          echo "API-URL: $GITHUB_API_URL"; grep '^hosts' /etc/nsswitch.conf; grep -i github /etc/hosts || echo "kein GitHub-Eintrag in /etc/hosts"
+          sudo resolvectl show-cache --json=short > /tmp/start.json 2>/tmp/start.err || cat /tmp/start.err
+          python3 - <<'PY'
+          import json
+          raw = open("/tmp/start.json").read()
+          try: data = json.loads(raw)
+          except ValueError: data = [json.loads(l) for l in raw.splitlines() if l.strip()]
+          def walk(x):
+              if isinstance(x, dict):
+                  if "key" in x: yield x
+                  else:
+                      for v in x.values(): yield from walk(v)
+              elif isinstance(x, list):
+                  for v in x: yield from walk(v)
+          hits = [e for e in walk(data) if "github.com" in json.dumps(e.get("key"))]
+          print(f"SPEICHER beim Start: {len(hits)} Einträge zu github.com")
+          for e in hits: print("   ", json.dumps(e)[:600])
+          PY
+      - uses: actions/checkout@9c091bb21b7c1c1d1991bb908d89e4e9dddfe3e0 # v7.0.0
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.11'
       - name: Messung
         run: |
-          python3 -m venv /tmp/v && /tmp/v/bin/pip -q install dnspython==2.9.2
-          cat > /tmp/probe.py <<'PY'
-          import collections, ipaddress, subprocess, time
+          pip -q install dnspython==2.9.2
+          cat > /tmp/probe2.py <<'PY'
+          import importlib.util, json, os, socket, subprocess, sys, time
           import dns.message, dns.query, dns.rcode, dns.resolver
-          NAME, STUB = "api.github.com", "127.0.0.53"
-          try: UP = [l.split()[1] for l in open("/run/systemd/resolve/resolv.conf") if l.startswith("nameserver")][:1]
-          except OSError: UP = []
-          def ask(server, typ="A"):
+          spec = importlib.util.spec_from_file_location("http_safety", "src/utils/http_safety/__init__.py", submodule_search_locations=["src/utils/http_safety"])
+          sys.modules["http_safety"] = pkg = importlib.util.module_from_spec(spec); spec.loader.exec_module(pkg)
+          from http_safety.url_guard import validate_http_url
+          T0 = float(os.environ["T0"]); NAME = "api.github.com"; STUB, UP = "127.0.0.53", "168.63.129.16"
+          URL = f"https://{NAME}/repos/{os.environ['GITHUB_REPOSITORY']}/issues"
+          since = lambda: f"+{time.time() - T0:5.1f} s"
+          one = lambda m: " / ".join(l for l in m.to_text().splitlines() if l and not l.startswith("id "))[:900]
+          real, seen = dns.resolver.Resolver.resolve, []
+          def traced(self, name, typ, *a, **k):
               t = time.perf_counter()
               try:
-                  r = dns.query.udp(dns.message.make_query(NAME, typ, use_edns=0), server, timeout=5)
-                  a = [x.to_text() for rr in r.answer for x in rr if rr.rdtype in (1, 28)]
-                  return dns.rcode.to_text(r.rcode()), a, [o.to_text() for o in r.options], round((time.perf_counter() - t) * 1000)
+                  r = real(self, name, typ, *a, **k); seen.append(f"{typ}: {[x.to_text() for x in r]} in {(time.perf_counter() - t) * 1000:.0f} ms | {one(r.response)}"); return r
               except Exception as e:
-                  return type(e).__name__, [], [str(e)[:80]], round((time.perf_counter() - t) * 1000)
-          def as_the_code():
-              """The lookup of src/utils/http_safety/ip_guard.py: addresses, and why there are none."""
-              res = dns.resolver.Resolver(); res.timeout = res.lifetime = 5.0
-              out, why = [], []
-              for typ in ("A", "AAAA"):
-                  try: out += [r.address for r in res.resolve(NAME, typ)]
-                  except Exception as e: why.append(f"{typ}: {type(e).__name__} {str(e)[:160]}")
-              return out, why
-          seen, unsafe, kinds = collections.Counter(), collections.Counter(), collections.Counter()
-          def judge(ips):
-              for ip in ips:
-                  seen[ip] += 1
-                  if not ipaddress.ip_address(ip).is_global: unsafe[ip] += 1
-          def follow(label, why):
-              print(f"{label}: keine Adresse | {why}", flush=True)
-              t0 = time.perf_counter()
-              for at in (0.05, 0.25, 0.5, 1, 2, 3, 5, 8, 10.5, 13):
-                  time.sleep(max(0, at - (time.perf_counter() - t0)))
-                  s = ask(STUB); u = ask(UP[0]) if UP else None
-                  print(f"   +{at:5} s Stub {s} | direkt {u}", flush=True)
-          n = bad = 0; end = time.time() + 40
-          while time.time() < end and bad < 4:
-              subprocess.run(["sudo", "resolvectl", "flush-caches"], check=False)
-              ips, why = as_the_code(); n += 1; judge(ips)
-              if not ips: bad += 1; kinds[why[0].split()[1] if why else "leer"] += 1; follow(f"kalt {n}", why)
-              time.sleep(0.05)
-          print(f"KALT: {n} Abfragen, {bad} ohne Adresse, Arten {dict(kinds)}", flush=True)
-          n2 = bad2 = 0; end = time.time() + 75
-          while time.time() < end and bad2 < 3:
-              ips, why = as_the_code(); n2 += 1; judge(ips)
-              if not ips: bad2 += 1; kinds[why[0].split()[1] if why else "leer"] += 1; follow(f"natürlich {n2}", why)
-              time.sleep(0.25)
-          print(f"NATUERLICH: {n2} Abfragen, {bad2} ohne Adresse", flush=True)
-          print("Adressen:", dict(seen), "| nicht global:", dict(unsafe), "| Arten:", dict(kinds))
+                  kw = getattr(e, "kwargs", {}); m = kw.get("response") or next(iter((kw.get("responses") or {}).values()), None)
+                  if m is None: m = next((x[4] for x in kw.get("errors") or [] if x[4] is not None), None)
+                  seen.append(f"{typ}: {type(e).__name__} {str(e)[:300]} in {(time.perf_counter() - t) * 1000:.0f} ms | {one(m) if m else 'keine Nachricht'}"); raise
+          dns.resolver.Resolver.resolve = traced
+          def cache(label):
+              out = subprocess.run(["sudo", "resolvectl", "show-cache", "--json=short"], capture_output=True, text=True).stdout
+              i = 0; print(f"{since()} SPEICHER {label}:")
+              dec = json.JSONDecoder()
+              def walk(x):
+                  if isinstance(x, dict):
+                      if "key" in x: yield x
+                      else:
+                          for v in x.values(): yield from walk(v)
+                  elif isinstance(x, list):
+                      for v in x: yield from walk(v)
+              for line in out.splitlines():
+                  try: d = json.loads(line)
+                  except ValueError: continue
+                  for e in walk(d):
+                      if "github.com" in json.dumps(e): print("    ", json.dumps(e)[:500])
+          def raw(server, typ):
+              t = time.perf_counter()
+              try: m = dns.query.udp(dns.message.make_query(NAME, typ, use_edns=0), server, timeout=3); return f"{dns.rcode.to_text(m.rcode())} | {one(m)}"
+              except Exception as e: return f"{type(e).__name__} {e}"
+          def check(label):
+              seen.clear(); ok = validate_http_url(URL)
+              print(f"{since()} {label}: {'ok' if ok else 'ABGELEHNT'}", *(f"\n     {s}" for s in seen), flush=True)
+              return bool(ok)
+          def follow():
+              cache("nach der Ablehnung"); t = time.time()
+              print("     Stub AAAA", raw(STUB, "AAAA")); print("     direkt A", raw(UP, "A")); print("     direkt AAAA", raw(UP, "AAAA"), flush=True)
+              for at in (0.5, 1, 2, 3, 5, 8, 10.5, 12, 15, 20, 28, 40):
+                  time.sleep(max(0, at - (time.time() - t))); seen.clear(); ok = validate_http_url(URL)
+                  print(f"     nach {at:4} s: {'ok' if ok else 'ABGELEHNT'} {seen[0][:90] if seen else ''}", flush=True)
+              cache("am Ende")
+          while time.time() < T0 + 40: time.sleep(0.2)
+          bad = not check("wie im Update-Lauf")
+          if bad: follow()
+          for typ in ("A", "AAAA"): print(f"     direkt {typ}", raw(UP, typ))
+          subprocess.run(["sudo", "resolvectl", "flush-caches"], check=False)
+          print(since(), "Runner nachgeahmt:", sorted({a[4][0] for a in socket.getaddrinfo(NAME, 443, type=socket.SOCK_STREAM)}), flush=True); cache("danach")
+          time.sleep(40)
+          if not check("40 s nach dem nachgeahmten Runner"): bad = True; follow()
+          print("ERGEBNIS:", "Fehler gefangen" if bad else "kein Fehler")
           PY
-          /tmp/v/bin/python /tmp/probe.py
-          resolvectl statistics || true
+          python /tmp/probe2.py
