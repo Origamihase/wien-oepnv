@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261223-0016-F02, I20261223-0021, I20261223-0012-F01, I20261223-0019-F01, I20261223-0017-F01, I20261223-0020"
+    "trafficInfoNameList": "I20261223-0020-F01, I20261223-0020-F02, I20261223-0021-F01, I20261223-0022-F01, I20261223-0022, I20261223-0012-F01, I20261223-0019-F01, I20261223-0017-F01"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R3886-480, R293-474, R406-0, R405-0, R401-106, R402-106, R403-106, R404-106, R407-106, R398-106, R399-106, R400-106, R2260-111, R2259-111, R1931-111, R1933-111, R1932-111, R1930-111, R404-111, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R3886-480, R293-474, R406-0, R405-0, R400-106, R401-106, R404-106, R403-106, R402-106, R407-106, R398-106, R399-106, R2260-111, R2259-111, R1933-111, R1932-111, R1931-111, R1930-111, R404-111, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -71,54 +71,6 @@
      "start": "2026-12-23T12:49:00.000+0100"
     },
     "title": "U1: Polizeieinsatz"
-   },
-   {
-    "alertCause": "emergency medical services",
-    "alertCauseId": 14,
-    "attributes": {
-     "relatedLineTypes": {
-      "O": "ptTram"
-     }
-    },
-    "description": "Linie O: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie O: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie O: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie O: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "O: Rettungseinsatz"
-      }
-     }
-    ],
-    "name": "I20261223-0016-F02",
-    "owner": "WL",
-    "parentName": "I20261223-0016",
-    "priority": "1",
-    "reasonId": 9,
-    "reasonName": "Rettungseinsatz",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "O"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 170,
-      "lineName": "O",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "relatedStops": [
-     1932
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-23T14:06:00.000+0100",
-     "lastUpdate": "2026-12-23T14:06:00.000+0100",
-     "resume": "2026-12-23T14:06:00.000+0100",
-     "start": "2026-12-23T13:51:00.000+0100"
-    },
-    "title": "O: Rettungseinsatz"
    },
    {
     "alertCause": "emergency medical services",
@@ -219,22 +171,21 @@
     "alertCauseId": 14,
     "attributes": {
      "relatedLineTypes": {
-      "11": "ptTram",
       "6": "ptTram"
      }
     },
-    "description": "Linie 6: Betrieb nur zwischen Burggasse, Stadthalle U und Reumannplatz U. Linie 11: Umleitung in Richtung Kaiserebersdorf, Zinnergasse zwischen Quellenplatz und Absberggasse über Hauptbahnhof S U. Voraussichtliche Dauer: 16:00 Uhr. Grund: Rettungseinsatz im Haltestellenbereich Gellertplatz.",
-    "descriptionHTML": "<p><strong>Linie 6:</strong><br>Betrieb nur zwischen Burggasse, Stadthalle U und Reumannplatz U.<br><strong>Linie 11:</strong><br>Umleitung in Richtung Kaiserebersdorf, Zinnergasse<br>zwischen Quellenplatz und Absberggasse <br>über Hauptbahnhof S U.</p><p>Voraussichtliche Dauer: 16:00 Uhr.</p><p>Grund: Rettungseinsatz im Haltestellenbereich Gellertplatz.</p>",
+    "description": "Linie 6: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 6: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p><strong>Linie 6:</strong><br>Betrieb nur zwischen Burggasse, Stadthalle U und Reumannplatz U.<br><strong>Linie 11:</strong><br>Umleitung in Richtung Kaiserebersdorf, Zinnergasse<br>zwischen Quellenplatz und Absberggasse <br>über Hauptbahnhof S U.</p><p>Voraussichtliche Dauer: 16:00 Uhr.</p><p>Grund: Rettungseinsatz im Haltestellenbereich Gellertplatz.</p>",
-       "descriptionPlain": "Linie 6: Betrieb nur zwischen Burggasse, Stadthalle U und Reumannplatz U. Linie 11: Umleitung in Richtung Kaiserebersdorf, Zinnergasse zwischen Quellenplatz und Absberggasse über Hauptbahnhof S U. Voraussichtliche Dauer: 16:00 Uhr. Grund: Rettungseinsatz im Haltestellenbereich Gellertplatz.",
-       "title": "6, 11: Rettungseinsatz"
+       "descriptionHtml": "<p>Linie 6: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 6: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "6: Rettungseinsatz"
       }
      }
     ],
-    "name": "I20261223-0020",
+    "name": "I20261223-0020-F01",
     "owner": "WL",
     "parentName": "I20261223-0020",
     "priority": "1",
@@ -242,15 +193,57 @@
     "reasonName": "Rettungseinsatz",
     "refTrafficInfoCategoryId": 2,
     "relatedLines": [
-     "6",
-     "11"
+     "6"
     ],
     "relatedLinesDetails": [
      {
       "lineId": 106,
       "lineName": "6",
       "vehicleType": "ptTram"
-     },
+     }
+    ],
+    "relatedStops": [
+     405
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-23T15:32:00.000+0100",
+     "lastUpdate": "2026-12-23T15:32:00.000+0100",
+     "resume": "2026-12-23T15:32:00.000+0100",
+     "start": "2026-12-23T15:14:00.000+0100"
+    },
+    "title": "6: Rettungseinsatz"
+   },
+   {
+    "alertCause": "emergency medical services",
+    "alertCauseId": 14,
+    "attributes": {
+     "relatedLineTypes": {
+      "11": "ptTram"
+     }
+    },
+    "description": "Linie 11: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 11: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 11: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 11: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "11: Rettungseinsatz"
+      }
+     }
+    ],
+    "name": "I20261223-0020-F02",
+    "owner": "WL",
+    "parentName": "I20261223-0020",
+    "priority": "1",
+    "reasonId": 9,
+    "reasonName": "Rettungseinsatz",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "11"
+    ],
+    "relatedLinesDetails": [
      {
       "lineId": 111,
       "lineName": "11",
@@ -262,11 +255,12 @@
     ],
     "status": "active",
     "time": {
-     "created": "2026-12-23T15:15:00.000+0100",
-     "lastUpdate": "2026-12-23T15:17:00.000+0100",
+     "created": "2026-12-23T15:32:00.000+0100",
+     "lastUpdate": "2026-12-23T15:32:00.000+0100",
+     "resume": "2026-12-23T15:32:00.000+0100",
      "start": "2026-12-23T15:14:00.000+0100"
     },
-    "title": "6, 11: Rettungseinsatz"
+    "title": "11: Rettungseinsatz"
    },
    {
     "alertCause": "defective vehicle",
@@ -276,18 +270,18 @@
       "U2": "ptMetro"
      }
     },
-    "description": "Linie U2: Fahrtbehinderung in Richtung Seestadt U. Voraussichtliche Dauer: 15:45 Uhr. Grund: Schadhaftes Fahrzeug im Haltestellenbereich Museumsquartier.",
-    "descriptionHTML": "<p><strong>Linie U2:</strong><br>Fahrtbehinderung in Richtung Seestadt U.<br></p><p>Voraussichtliche Dauer: 15:45 Uhr.</p><p>Grund: Schadhaftes Fahrzeug im Haltestellenbereich Museumsquartier.</p>",
+    "description": "Linie U2: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie U2: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p><strong>Linie U2:</strong><br>Fahrtbehinderung in Richtung Seestadt U.<br></p><p>Voraussichtliche Dauer: 15:45 Uhr.</p><p>Grund: Schadhaftes Fahrzeug im Haltestellenbereich Museumsquartier.</p>",
-       "descriptionPlain": "Linie U2: Fahrtbehinderung in Richtung Seestadt U. Voraussichtliche Dauer: 15:45 Uhr. Grund: Schadhaftes Fahrzeug im Haltestellenbereich Museumsquartier.",
+       "descriptionHtml": "<p>Linie U2: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie U2: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
        "title": "U2: Schadhaftes Fahrzeug"
       }
      }
     ],
-    "name": "I20261223-0021",
+    "name": "I20261223-0021-F01",
     "owner": "WL",
     "parentName": "I20261223-0021",
     "priority": "1",
@@ -309,11 +303,109 @@
     ],
     "status": "active",
     "time": {
-     "created": "2026-12-23T15:20:00.000+0100",
-     "lastUpdate": "2026-12-23T15:20:00.000+0100",
+     "created": "2026-12-23T15:55:00.000+0100",
+     "lastUpdate": "2026-12-23T15:55:00.000+0100",
+     "resume": "2026-12-23T15:55:00.000+0100",
      "start": "2026-12-23T15:20:00.000+0100"
     },
     "title": "U2: Schadhaftes Fahrzeug"
+   },
+   {
+    "alertCause": "police activity",
+    "alertCauseId": 3,
+    "attributes": {
+     "relatedLineTypes": {
+      "25": "ptTram"
+     }
+    },
+    "description": "Linie 25: Fahrtbehinderung in Richtung Floridsdorf S U. Voraussichtliche Dauer: 16:15 Uhr. Grund: Polizeieinsatz im Haltestellenbereich Oberdorfstraße.",
+    "descriptionHTML": "<p><strong>Linie 25:</strong><br>Fahrtbehinderung in Richtung Floridsdorf S U.</p><p>Voraussichtliche Dauer: 16:15 Uhr.</p><p>Grund: Polizeieinsatz im Haltestellenbereich Oberdorfstraße.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p><strong>Linie 25:</strong><br>Fahrtbehinderung in Richtung Floridsdorf S U.</p><p>Voraussichtliche Dauer: 16:15 Uhr.</p><p>Grund: Polizeieinsatz im Haltestellenbereich Oberdorfstraße.</p>",
+       "descriptionPlain": "Linie 25: Fahrtbehinderung in Richtung Floridsdorf S U. Voraussichtliche Dauer: 16:15 Uhr. Grund: Polizeieinsatz im Haltestellenbereich Oberdorfstraße.",
+       "title": "25: Polizeieinsatz"
+      }
+     }
+    ],
+    "name": "I20261223-0022",
+    "owner": "WL",
+    "parentName": "I20261223-0022",
+    "priority": "1",
+    "reasonId": 47,
+    "reasonName": "Polizeieinsatz",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "25"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 125,
+      "lineName": "25",
+      "vehicleType": "ptTram"
+     }
+    ],
+    "relatedStops": [
+     2595
+    ],
+    "status": "resolved",
+    "time": {
+     "created": "2026-12-23T15:58:00.000+0100",
+     "end": "2026-12-23T16:00:00.000+0100",
+     "lastUpdate": "2026-12-23T16:00:00.000+0100",
+     "resume": "2026-12-23T16:00:00.000+0100",
+     "start": "2026-12-23T15:57:00.000+0100"
+    },
+    "title": "25: Polizeieinsatz"
+   },
+   {
+    "alertCause": "police activity",
+    "alertCauseId": 3,
+    "attributes": {
+     "relatedLineTypes": {
+      "25": "ptTram"
+     }
+    },
+    "description": "Linie 25: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 25: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 25: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 25: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "25: Polizeieinsatz"
+      }
+     }
+    ],
+    "name": "I20261223-0022-F01",
+    "owner": "WL",
+    "parentName": "I20261223-0022",
+    "priority": "1",
+    "reasonId": 47,
+    "reasonName": "Polizeieinsatz",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "25"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 125,
+      "lineName": "25",
+      "vehicleType": "ptTram"
+     }
+    ],
+    "relatedStops": [
+     2595
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-23T16:00:00.000+0100",
+     "lastUpdate": "2026-12-23T16:00:00.000+0100",
+     "resume": "2026-12-23T16:00:00.000+0100",
+     "start": "2026-12-23T15:57:00.000+0100"
+    },
+    "title": "25: Polizeieinsatz"
    },
    {
     "alertCause": "undefined alert cause",
