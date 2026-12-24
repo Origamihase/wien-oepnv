@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261224-0013"
+    "trafficInfoNameList": "I20261224-0013-F01, I20261224-0013-F02, I20261224-0014"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R293-474, R3886-480, R1685-459, R1692-459, R1689-459, R1687-459, R773-414, R699-414, R771-414, R3607-118, R3609-118, R3608-118, R2422-118, R2620-118, R2750-118, R406-106, R405-106, R404-106, R420-106, R421-106, R418-106, R3434-106, R422-111, R421-111, R420-111, R423-111, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R293-474, R3886-480, R1687-459, R1692-459, R1689-459, R1685-459, R699-414, R773-414, R771-414, R3607-118, R2422-118, R3609-118, R3608-118, R2620-118, R2750-118, R404-106, R405-106, R406-106, R421-106, R420-106, R418-106, R3434-106, R420-111, R422-111, R421-111, R423-111, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -29,22 +29,21 @@
     "alertCauseId": 3,
     "attributes": {
      "relatedLineTypes": {
-      "11": "ptTram",
       "6": "ptTram"
      }
     },
-    "description": "Linie 6: Betrieb nur zwischen Burggasse, Stadthalle U und Reumannplatz U. Linie 11: Umleitung in Richtung Otto-Probst-Platz zwischen Absberggasse und Quellenplatz über Hauptbahnhof S U. Voraussichtliche Dauer: 14:20 Uhr. Grund: Polizeieinsatz im Haltestellenbereich Absberggasse.",
-    "descriptionHTML": "<p><strong>Linie 6:</strong><br>Betrieb nur zwischen Burggasse, Stadthalle U und Reumannplatz U.<br><strong>Linie 11:</strong><br>Umleitung in Richtung Otto-Probst-Platz<br>zwischen Absberggasse und Quellenplatz <br>über Hauptbahnhof S U.</p><p>Voraussichtliche Dauer: 14:20 Uhr.</p><p>Grund: Polizeieinsatz im Haltestellenbereich Absberggasse.</p>",
+    "description": "Linie 6: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 6: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p><strong>Linie 6:</strong><br>Betrieb nur zwischen Burggasse, Stadthalle U und Reumannplatz U.<br><strong>Linie 11:</strong><br>Umleitung in Richtung Otto-Probst-Platz<br>zwischen Absberggasse und Quellenplatz <br>über Hauptbahnhof S U.</p><p>Voraussichtliche Dauer: 14:20 Uhr.</p><p>Grund: Polizeieinsatz im Haltestellenbereich Absberggasse.</p>",
-       "descriptionPlain": "Linie 6: Betrieb nur zwischen Burggasse, Stadthalle U und Reumannplatz U. Linie 11: Umleitung in Richtung Otto-Probst-Platz zwischen Absberggasse und Quellenplatz über Hauptbahnhof S U. Voraussichtliche Dauer: 14:20 Uhr. Grund: Polizeieinsatz im Haltestellenbereich Absberggasse.",
-       "title": "6, 11: Polizeieinsatz"
+       "descriptionHtml": "<p>Linie 6: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 6: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "6: Polizeieinsatz"
       }
      }
     ],
-    "name": "I20261224-0013",
+    "name": "I20261224-0013-F01",
     "owner": "WL",
     "parentName": "I20261224-0013",
     "priority": "1",
@@ -52,15 +51,57 @@
     "reasonName": "Polizeieinsatz",
     "refTrafficInfoCategoryId": 2,
     "relatedLines": [
-     "6",
-     "11"
+     "6"
     ],
     "relatedLinesDetails": [
      {
       "lineId": 106,
       "lineName": "6",
       "vehicleType": "ptTram"
-     },
+     }
+    ],
+    "relatedStops": [
+     3435
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-24T14:03:00.000+0100",
+     "lastUpdate": "2026-12-24T14:03:00.000+0100",
+     "resume": "2026-12-24T14:03:00.000+0100",
+     "start": "2026-12-24T13:48:00.000+0100"
+    },
+    "title": "6: Polizeieinsatz"
+   },
+   {
+    "alertCause": "police activity",
+    "alertCauseId": 3,
+    "attributes": {
+     "relatedLineTypes": {
+      "11": "ptTram"
+     }
+    },
+    "description": "Linie 11: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 11: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 11: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 11: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "11: Polizeieinsatz"
+      }
+     }
+    ],
+    "name": "I20261224-0013-F02",
+    "owner": "WL",
+    "parentName": "I20261224-0013",
+    "priority": "1",
+    "reasonId": 47,
+    "reasonName": "Polizeieinsatz",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "11"
+    ],
+    "relatedLinesDetails": [
      {
       "lineId": 111,
       "lineName": "11",
@@ -72,11 +113,57 @@
     ],
     "status": "active",
     "time": {
-     "created": "2026-12-24T13:50:00.000+0100",
-     "lastUpdate": "2026-12-24T13:50:00.000+0100",
+     "created": "2026-12-24T14:03:00.000+0100",
+     "lastUpdate": "2026-12-24T14:03:00.000+0100",
+     "resume": "2026-12-24T14:03:00.000+0100",
      "start": "2026-12-24T13:48:00.000+0100"
     },
-    "title": "6, 11: Polizeieinsatz"
+    "title": "11: Polizeieinsatz"
+   },
+   {
+    "alertCause": "miscellaneous",
+    "alertCauseId": 137,
+    "attributes": {
+     "relatedLineTypes": {
+      "87A": "ptBusCity"
+     }
+    },
+    "description": "Linie 87A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Betriebsstörung.",
+    "descriptionHTML": "<p>Linie 87A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Betriebsstörung.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 87A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Betriebsstörung.</p>",
+       "descriptionPlain": "Linie 87A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Betriebsstörung.",
+       "title": "87A: Verspätungen"
+      }
+     }
+    ],
+    "name": "I20261224-0014",
+    "owner": "WL",
+    "parentName": "I20261224-0014",
+    "priority": "1",
+    "reasonId": 14,
+    "reasonName": "Betriebsstörung",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "87A"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 487,
+      "lineName": "87A",
+      "vehicleType": "ptBusCity"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-24T14:14:00.000+0100",
+     "lastUpdate": "2026-12-24T14:14:00.000+0100",
+     "resume": "2026-12-24T14:14:00.000+0100",
+     "start": "2026-12-24T14:14:00.000+0100"
+    },
+    "title": "87A: Verspätungen"
    },
    {
     "alertCause": "undefined alert cause",
