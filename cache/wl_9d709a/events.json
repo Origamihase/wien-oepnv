@@ -374,6 +374,22 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
+    "title": "11: Fahrtbehinderung wegen Rettungseinsatz",
+    "description": "Linie 11: Fahrtbehinderung in Richtung Kaiserebersdorf, Zinnergasse. Voraussichtliche Dauer: 11:50 Uhr. Grund: Rettungseinsatz im Haltestellenbereich Raxstraße.",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "b934a2c79c942a02a5f0f1159a74eb4ec7222a618ba1619eb08443e58128063e",
+    "pubDate": "2026-12-24T11:26:00+01:00",
+    "starts_at": "2026-12-24T11:29:42+01:00",
+    "ends_at": null,
+    "_identity": "wl|störung|L=11|D=2026-12-24|TK=rettungseinsatz",
+    "_wl_ids": [
+      "I20261224-0010"
+    ],
+    "_incident_start": "2026-12-24T11:26:00+01:00"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
     "title": "14A: Fahrtbehinderung Betriebsstörung",
     "description": "Fahrtbehinderung\nBetriebsstörung",
     "link": "https://www.wienerlinien.at/betriebsinfo",
@@ -410,18 +426,14 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
-    "title": "59A: Betriebsstörung",
-    "description": "Linie 59A: Fahrtbehinderung in Richtung Bahnhof Meidling S U. Voraussichtliche Dauer: 10:30 Uhr. Grund: Betriebsstörung im Bereich Bacherplatz.",
+    "title": "59A: Fahrtbehinderung Betriebsstörung",
+    "description": "Fahrtbehinderung\nBetriebsstörung",
     "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "a91916ebfae10495bfe26d851fd989dfb98e3b79121e747890d1c7c976694e3d",
-    "pubDate": "2026-12-24T10:16:00+01:00",
-    "starts_at": "2026-12-24T10:16:00+01:00",
-    "ends_at": null,
-    "_identity": "wl|störung|L=59A|D=2026-12-24|TK=59a betriebsstörung",
-    "_wl_ids": [
-      "I20261224-0008"
-    ],
-    "_incident_start": "2026-12-24T10:16:00+01:00"
+    "guid": "58049a1b9575e14e483eaa63cc80174f59177b23eba83c03556e41bf15231c8a",
+    "pubDate": "2026-12-24T10:18:04+01:00",
+    "starts_at": "2026-12-24T10:18:04+01:00",
+    "ends_at": "2026-12-24T14:45:00+01:00",
+    "_identity": "wl|störung|L=59A|D=2026-12-24|TK=fahrtbehinderung betriebsstörung"
   },
   {
     "source": "Wiener Linien",
@@ -446,6 +458,22 @@
     "starts_at": "2026-12-24T00:00:19+01:00",
     "ends_at": "2026-12-24T23:59:59+01:00",
     "_identity": "wl|störung|L=80A|D=2026-12-24|TK=betrieb ab vivariumstrasse 2"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
+    "title": "U4: Verspätungen",
+    "description": "Linie U4: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "a7bcf49e8001c8319678bcfc3f20e241a4596338715d04bba6d3c8f335b20d2f",
+    "pubDate": "2026-12-24T11:18:00+01:00",
+    "starts_at": "2026-12-24T11:18:00+01:00",
+    "ends_at": null,
+    "_identity": "wl|störung|L=U4|D=2026-12-24|TK=u4 verspätungen",
+    "_wl_ids": [
+      "I20261224-0009"
+    ],
+    "_incident_start": "2026-12-24T11:18:00+01:00"
   },
   {
     "source": "Wiener Linien",
