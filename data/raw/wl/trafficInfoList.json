@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261224-0010-F01, I20261224-0011-F01"
+    "trafficInfoNameList": "I20261224-0013"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R293-474, R3886-480, R1692-459, R1685-459, R1687-459, R1689-459, R771-414, R773-414, R699-414, R3608-118, R3609-118, R3607-118, R2422-118, R2750-118, R2620-118, R404-111, R405-111, R406-111, R408-111, R1930-111, R1932-111, R1933-111, R1931-111, R3435-111, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R293-474, R3886-480, R1685-459, R1692-459, R1689-459, R1687-459, R773-414, R699-414, R771-414, R3607-118, R3609-118, R3608-118, R2422-118, R2620-118, R2750-118, R406-106, R405-106, R404-106, R420-106, R421-106, R418-106, R3434-106, R422-111, R421-111, R420-111, R423-111, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -25,35 +25,42 @@
   ],
   "trafficInfos": [
    {
-    "alertCause": "emergency medical services",
-    "alertCauseId": 14,
+    "alertCause": "police activity",
+    "alertCauseId": 3,
     "attributes": {
      "relatedLineTypes": {
-      "11": "ptTram"
+      "11": "ptTram",
+      "6": "ptTram"
      }
     },
-    "description": "Linie 11: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 11: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "description": "Linie 6: Betrieb nur zwischen Burggasse, Stadthalle U und Reumannplatz U. Linie 11: Umleitung in Richtung Otto-Probst-Platz zwischen Absberggasse und Quellenplatz über Hauptbahnhof S U. Voraussichtliche Dauer: 14:20 Uhr. Grund: Polizeieinsatz im Haltestellenbereich Absberggasse.",
+    "descriptionHTML": "<p><strong>Linie 6:</strong><br>Betrieb nur zwischen Burggasse, Stadthalle U und Reumannplatz U.<br><strong>Linie 11:</strong><br>Umleitung in Richtung Otto-Probst-Platz<br>zwischen Absberggasse und Quellenplatz <br>über Hauptbahnhof S U.</p><p>Voraussichtliche Dauer: 14:20 Uhr.</p><p>Grund: Polizeieinsatz im Haltestellenbereich Absberggasse.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p>Linie 11: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 11: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "11: Rettungseinsatz"
+       "descriptionHtml": "<p><strong>Linie 6:</strong><br>Betrieb nur zwischen Burggasse, Stadthalle U und Reumannplatz U.<br><strong>Linie 11:</strong><br>Umleitung in Richtung Otto-Probst-Platz<br>zwischen Absberggasse und Quellenplatz <br>über Hauptbahnhof S U.</p><p>Voraussichtliche Dauer: 14:20 Uhr.</p><p>Grund: Polizeieinsatz im Haltestellenbereich Absberggasse.</p>",
+       "descriptionPlain": "Linie 6: Betrieb nur zwischen Burggasse, Stadthalle U und Reumannplatz U. Linie 11: Umleitung in Richtung Otto-Probst-Platz zwischen Absberggasse und Quellenplatz über Hauptbahnhof S U. Voraussichtliche Dauer: 14:20 Uhr. Grund: Polizeieinsatz im Haltestellenbereich Absberggasse.",
+       "title": "6, 11: Polizeieinsatz"
       }
      }
     ],
-    "name": "I20261224-0010-F01",
+    "name": "I20261224-0013",
     "owner": "WL",
-    "parentName": "I20261224-0010",
+    "parentName": "I20261224-0013",
     "priority": "1",
-    "reasonId": 9,
-    "reasonName": "Rettungseinsatz",
+    "reasonId": 47,
+    "reasonName": "Polizeieinsatz",
     "refTrafficInfoCategoryId": 2,
     "relatedLines": [
+     "6",
      "11"
     ],
     "relatedLinesDetails": [
+     {
+      "lineId": 106,
+      "lineName": "6",
+      "vehicleType": "ptTram"
+     },
      {
       "lineId": 111,
       "lineName": "11",
@@ -61,62 +68,15 @@
      }
     ],
     "relatedStops": [
-     2260
+     3435
     ],
     "status": "active",
     "time": {
-     "created": "2026-12-24T11:46:00.000+0100",
-     "lastUpdate": "2026-12-24T11:46:00.000+0100",
-     "resume": "2026-12-24T11:46:00.000+0100",
-     "start": "2026-12-24T11:26:00.000+0100"
+     "created": "2026-12-24T13:50:00.000+0100",
+     "lastUpdate": "2026-12-24T13:50:00.000+0100",
+     "start": "2026-12-24T13:48:00.000+0100"
     },
-    "title": "11: Rettungseinsatz"
-   },
-   {
-    "alertCause": "accident",
-    "alertCauseId": 77,
-    "attributes": {
-     "relatedLineTypes": {
-      "18": "ptTram"
-     }
-    },
-    "description": "Linie 18: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 18: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 18: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 18: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "18: Verkehrsunfall"
-      }
-     }
-    ],
-    "location": "Dr.-Natterer-Gasse",
-    "name": "I20261224-0011-F01",
-    "owner": "WL",
-    "parentName": "I20261224-0011",
-    "priority": "1",
-    "reasonId": 12,
-    "reasonName": "Verkehrsunfall",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "18"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 118,
-      "lineName": "18",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-24T12:22:00.000+0100",
-     "lastUpdate": "2026-12-24T12:22:00.000+0100",
-     "resume": "2026-12-24T12:22:00.000+0100",
-     "start": "2026-12-24T12:09:00.000+0100"
-    },
-    "title": "18: Verkehrsunfall"
+    "title": "6, 11: Polizeieinsatz"
    },
    {
     "alertCause": "undefined alert cause",
@@ -213,98 +173,6 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
-    "name": "R1930-111",
-    "owner": "WL",
-    "parentName": "R1930-111",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "11"
-    ],
-    "relatedStops": [
-     1930
-    ],
-    "time": {
-     "end": "2026-12-24T14:00:00.000+0100",
-     "start": "2026-12-24T11:29:41.000+0100"
-    },
-    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
-    "name": "R1931-111",
-    "owner": "WL",
-    "parentName": "R1931-111",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "11"
-    ],
-    "relatedStops": [
-     1931
-    ],
-    "time": {
-     "end": "2026-12-24T14:00:00.000+0100",
-     "start": "2026-12-24T11:29:41.000+0100"
-    },
-    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
-    "name": "R1932-111",
-    "owner": "WL",
-    "parentName": "R1932-111",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "11"
-    ],
-    "relatedStops": [
-     1932
-    ],
-    "time": {
-     "end": "2026-12-24T14:00:00.000+0100",
-     "start": "2026-12-24T11:29:41.000+0100"
-    },
-    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
-    "name": "R1933-111",
-    "owner": "WL",
-    "parentName": "R1933-111",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "11"
-    ],
-    "relatedStops": [
-     1933
-    ],
-    "time": {
-     "end": "2026-12-24T14:00:00.000+0100",
-     "start": "2026-12-24T11:29:41.000+0100"
-    },
-    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
     "description": "Fahrtbehinderung\nVerkehrsunfall",
     "name": "R2422-118",
     "owner": "WL",
@@ -397,25 +265,25 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
-    "name": "R3435-111",
+    "description": "Polizeieinsatz\nBetrieb ab Reumannplatz",
+    "name": "R3434-106",
     "owner": "WL",
-    "parentName": "R3435-111",
+    "parentName": "R3434-106",
     "priority": "1",
     "reasonId": 0,
     "reasonName": "undefined",
     "refTrafficInfoCategoryId": 3,
     "relatedLines": [
-     "11"
+     "6"
     ],
     "relatedStops": [
-     3435
+     3434
     ],
     "time": {
-     "end": "2026-12-24T14:00:00.000+0100",
-     "start": "2026-12-24T11:29:42.000+0100"
+     "end": "2026-12-24T14:50:00.000+0100",
+     "start": "2026-12-24T13:51:26.000+0100"
     },
-    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+    "title": "Polizeieinsatz\nBetrieb ab Reumannplatz"
    },
    {
     "alertCause": "undefined alert cause",
@@ -512,79 +380,125 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
-    "name": "R404-111",
+    "description": "Fahrtbehinderung\nwegen Polizeieinsatz",
+    "name": "R404-106",
     "owner": "WL",
-    "parentName": "R404-111",
+    "parentName": "R404-106",
     "priority": "1",
     "reasonId": 0,
     "reasonName": "undefined",
     "refTrafficInfoCategoryId": 3,
     "relatedLines": [
-     "11"
+     "6"
     ],
     "relatedStops": [
      404
     ],
     "time": {
-     "end": "2026-12-24T14:00:00.000+0100",
-     "start": "2026-12-24T11:29:39.000+0100"
+     "end": "2026-12-24T14:50:00.000+0100",
+     "start": "2026-12-24T13:50:54.000+0100"
     },
-    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+    "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
    },
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
-    "name": "R405-111",
+    "description": "Fahrtbehinderung\nwegen Polizeieinsatz",
+    "name": "R405-106",
     "owner": "WL",
-    "parentName": "R405-111",
+    "parentName": "R405-106",
     "priority": "1",
     "reasonId": 0,
     "reasonName": "undefined",
     "refTrafficInfoCategoryId": 3,
     "relatedLines": [
-     "11"
+     "6"
     ],
     "relatedStops": [
      405
     ],
     "time": {
-     "end": "2026-12-24T14:00:00.000+0100",
-     "start": "2026-12-24T11:29:39.000+0100"
+     "end": "2026-12-24T14:50:00.000+0100",
+     "start": "2026-12-24T13:50:54.000+0100"
     },
-    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+    "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
    },
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
-    "name": "R406-111",
+    "description": "Fahrtbehinderung\nwegen Polizeieinsatz",
+    "name": "R406-106",
     "owner": "WL",
-    "parentName": "R406-111",
+    "parentName": "R406-106",
     "priority": "1",
     "reasonId": 0,
     "reasonName": "undefined",
     "refTrafficInfoCategoryId": 3,
     "relatedLines": [
-     "11"
+     "6"
     ],
     "relatedStops": [
      406
     ],
     "time": {
-     "end": "2026-12-24T14:00:00.000+0100",
-     "start": "2026-12-24T11:29:39.000+0100"
+     "end": "2026-12-24T14:50:00.000+0100",
+     "start": "2026-12-24T13:50:54.000+0100"
     },
-    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+    "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
    },
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
-    "name": "R408-111",
+    "description": "Polizeieinsatz\nBetrieb ab Reumannplatz",
+    "name": "R418-106",
     "owner": "WL",
-    "parentName": "R408-111",
+    "parentName": "R418-106",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "6"
+    ],
+    "relatedStops": [
+     418
+    ],
+    "time": {
+     "end": "2026-12-24T14:50:00.000+0100",
+     "start": "2026-12-24T13:51:24.000+0100"
+    },
+    "title": "Polizeieinsatz\nBetrieb ab Reumannplatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Polizeieinsatz\nBetrieb ab Reumannplatz",
+    "name": "R420-106",
+    "owner": "WL",
+    "parentName": "R420-106",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "6"
+    ],
+    "relatedStops": [
+     420
+    ],
+    "time": {
+     "end": "2026-12-24T14:50:00.000+0100",
+     "start": "2026-12-24T13:51:24.000+0100"
+    },
+    "title": "Polizeieinsatz\nBetrieb ab Reumannplatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Polizeieinsatz\nBetrieb ab Quellenplatz",
+    "name": "R420-111",
+    "owner": "WL",
+    "parentName": "R420-111",
     "priority": "1",
     "reasonId": 0,
     "reasonName": "undefined",
@@ -593,13 +507,105 @@
      "11"
     ],
     "relatedStops": [
-     408
+     420
     ],
     "time": {
-     "end": "2026-12-24T14:00:00.000+0100",
-     "start": "2026-12-24T11:29:39.000+0100"
+     "end": "2026-12-24T14:51:00.000+0100",
+     "start": "2026-12-24T13:51:54.000+0100"
     },
-    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+    "title": "Polizeieinsatz\nBetrieb ab Quellenplatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Polizeieinsatz\nBetrieb ab Reumannplatz",
+    "name": "R421-106",
+    "owner": "WL",
+    "parentName": "R421-106",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "6"
+    ],
+    "relatedStops": [
+     421
+    ],
+    "time": {
+     "end": "2026-12-24T14:50:00.000+0100",
+     "start": "2026-12-24T13:51:24.000+0100"
+    },
+    "title": "Polizeieinsatz\nBetrieb ab Reumannplatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Polizeieinsatz\nBetrieb ab Quellenplatz",
+    "name": "R421-111",
+    "owner": "WL",
+    "parentName": "R421-111",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "11"
+    ],
+    "relatedStops": [
+     421
+    ],
+    "time": {
+     "end": "2026-12-24T14:51:00.000+0100",
+     "start": "2026-12-24T13:51:54.000+0100"
+    },
+    "title": "Polizeieinsatz\nBetrieb ab Quellenplatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Polizeieinsatz\nBetrieb ab Quellenplatz",
+    "name": "R422-111",
+    "owner": "WL",
+    "parentName": "R422-111",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "11"
+    ],
+    "relatedStops": [
+     422
+    ],
+    "time": {
+     "end": "2026-12-24T14:51:00.000+0100",
+     "start": "2026-12-24T13:51:54.000+0100"
+    },
+    "title": "Polizeieinsatz\nBetrieb ab Quellenplatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Polizeieinsatz\nZüge halten bei Linie O",
+    "name": "R423-111",
+    "owner": "WL",
+    "parentName": "R423-111",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "11"
+    ],
+    "relatedStops": [
+     423
+    ],
+    "time": {
+     "end": "2026-12-24T14:51:00.000+0100",
+     "start": "2026-12-24T13:52:25.000+0100"
+    },
+    "title": "Polizeieinsatz\nZüge halten bei Linie O"
    },
    {
     "alertCause": "undefined alert cause",
