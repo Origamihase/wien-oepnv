@@ -6,7 +6,7 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261224-0013-F01, I20261224-0013-F02, I20261224-0016-F01"
+    "trafficInfoNameList": "I20261224-0016-F01, I20261224-0013-F02"
    },
    {
     "id": 3,
@@ -24,54 +24,6 @@
    }
   ],
   "trafficInfos": [
-   {
-    "alertCause": "police activity",
-    "alertCauseId": 3,
-    "attributes": {
-     "relatedLineTypes": {
-      "6": "ptTram"
-     }
-    },
-    "description": "Linie 6: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 6: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 6: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 6: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "6: Polizeieinsatz"
-      }
-     }
-    ],
-    "name": "I20261224-0013-F01",
-    "owner": "WL",
-    "parentName": "I20261224-0013",
-    "priority": "1",
-    "reasonId": 47,
-    "reasonName": "Polizeieinsatz",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "6"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 106,
-      "lineName": "6",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "relatedStops": [
-     3435
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-24T14:03:00.000+0100",
-     "lastUpdate": "2026-12-24T14:03:00.000+0100",
-     "resume": "2026-12-24T14:03:00.000+0100",
-     "start": "2026-12-24T13:48:00.000+0100"
-    },
-    "title": "6: Polizeieinsatz"
-   },
    {
     "alertCause": "police activity",
     "alertCauseId": 3,
@@ -114,8 +66,8 @@
     "status": "active",
     "time": {
      "created": "2026-12-24T14:03:00.000+0100",
-     "lastUpdate": "2026-12-24T14:03:00.000+0100",
-     "resume": "2026-12-24T14:03:00.000+0100",
+     "end": "2026-12-24T15:39:00.000+0100",
+     "lastUpdate": "2026-12-24T15:04:00.000+0100",
      "start": "2026-12-24T13:48:00.000+0100"
     },
     "title": "11: Polizeieinsatz"
