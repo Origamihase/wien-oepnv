@@ -1,17 +1,13 @@
 {
  "version": 1,
  "description": "Feed-Wächter (scripts/feed_watch.py): the rules the last Update run broke, with the state the next run needs. A finding is a note; the feed is never changed. See docs/reference/feed_watch.md.",
- "updated": "2026-12-24T05:12:37.544289+00:00",
- "built": "2026-12-24T06:12:27+01:00",
+ "updated": "2026-12-24T05:39:41.893756+00:00",
+ "built": "2026-12-24T06:39:34+01:00",
  "findings": [],
  "rules": {},
  "previous_feed": {
-  "built": "2026-12-24T06:12:27+01:00",
+  "built": "2026-12-24T06:39:34+01:00",
   "items": [
-   {
-    "title": "U6: Betriebsstörung",
-    "time_line": "Seit 05:20"
-   },
    {
     "title": "1A/2A/3A/27A/73A/87A/88A/96A/7B/61B/64B/71B/79B/95B: Netzänderung",
     "time_line": "Heute"
@@ -47,31 +43,15 @@
    {
     "title": "N31: Stammersdorf ersatzlos aufgelassen",
     "time_line": "Seit 30.09."
+   },
+   {
+    "title": "72A: Kraftwerk Simmering",
+    "time_line": "Seit 22.09."
    }
   ]
  },
  "seit_zu_frueh": [],
  "samples": [
-  {
-   "t": "2026-12-17T05:31:14.264250+00:00",
-   "raw": {
-    "wl-stoerungen": 18,
-    "wl-hinweise": 62,
-    "oebb": 132,
-    "baustellen-linien": 35,
-    "baustellen-punkte": 9
-   },
-   "discarded": {
-    "wl": 21,
-    "oebb": 111,
-    "baustellen": 40
-   },
-   "cache": {
-    "baustellen": 2,
-    "oebb": 9,
-    "wl": 45
-   }
-  },
   {
    "t": "2026-12-17T06:01:00.057894+00:00",
    "raw": {
@@ -6791,17 +6771,39 @@
     "oebb": 11,
     "wl": 37
    }
+  },
+  {
+   "t": "2026-12-24T05:39:41.893756+00:00",
+   "raw": {
+    "wl-stoerungen": 7,
+    "wl-hinweise": 41,
+    "oebb": 138,
+    "baustellen-linien": 27,
+    "baustellen-punkte": 7
+   },
+   "discarded": {
+    "wl": 9,
+    "oebb": 114,
+    "baustellen": 30
+   },
+   "cache": {
+    "baustellen": 2,
+    "oebb": 11,
+    "wl": 36
+   }
   }
  ],
  "fetch": {
   "wl": {
-   "last_ok": "2026-12-24T05:12:37.544289+00:00"
+   "last_ok": "2026-12-24T05:39:41.893756+00:00"
   },
   "oebb": {
-   "last_ok": "2026-12-24T05:12:37.544289+00:00"
+   "last_ok": "2026-12-24T05:39:41.893756+00:00"
   },
   "baustellen": {
-   "last_ok": "2026-12-24T05:12:37.544289+00:00"
+   "last_ok": "2026-12-24T05:12:37.544289+00:00",
+   "last_exit": 1,
+   "failing_since": "2026-12-24T05:39:41.893756+00:00"
   }
  }
 }
