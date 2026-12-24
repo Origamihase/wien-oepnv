@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261224-0013-F01, I20261224-0013-F02, I20261224-0014"
+    "trafficInfoNameList": "I20261224-0013-F01, I20261224-0013-F02, I20261224-0016-F01"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R293-474, R3886-480, R1687-459, R1692-459, R1689-459, R1685-459, R699-414, R773-414, R771-414, R3607-118, R2422-118, R3609-118, R3608-118, R2620-118, R2750-118, R404-106, R405-106, R406-106, R421-106, R420-106, R418-106, R3434-106, R420-111, R422-111, R421-111, R423-111, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R293-474, R3886-480, R3608-118, R3609-118, R3607-118, R2422-118, R2750-118, R2620-118, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -121,141 +121,52 @@
     "title": "11: Polizeieinsatz"
    },
    {
-    "alertCause": "miscellaneous",
-    "alertCauseId": 137,
+    "alertCause": "police activity",
+    "alertCauseId": 3,
     "attributes": {
      "relatedLineTypes": {
-      "87A": "ptBusCity"
+      "U4": "ptMetro"
      }
     },
-    "description": "Linie 87A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Betriebsstörung.",
-    "descriptionHTML": "<p>Linie 87A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Betriebsstörung.</p>",
+    "description": "Linie U4: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie U4: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p>Linie 87A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Betriebsstörung.</p>",
-       "descriptionPlain": "Linie 87A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Betriebsstörung.",
-       "title": "87A: Verspätungen"
+       "descriptionHtml": "<p>Linie U4: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie U4: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "U4: Polizeieinsatz"
       }
      }
     ],
-    "name": "I20261224-0014",
+    "name": "I20261224-0016-F01",
     "owner": "WL",
-    "parentName": "I20261224-0014",
+    "parentName": "I20261224-0016",
     "priority": "1",
-    "reasonId": 14,
-    "reasonName": "Betriebsstörung",
+    "reasonId": 47,
+    "reasonName": "Polizeieinsatz",
     "refTrafficInfoCategoryId": 2,
     "relatedLines": [
-     "87A"
+     "U4"
     ],
     "relatedLinesDetails": [
      {
-      "lineId": 487,
-      "lineName": "87A",
-      "vehicleType": "ptBusCity"
+      "lineId": 304,
+      "lineName": "U4",
+      "vehicleType": "ptMetro"
      }
+    ],
+    "relatedStops": [
+     4421
     ],
     "status": "active",
     "time": {
-     "created": "2026-12-24T14:14:00.000+0100",
-     "lastUpdate": "2026-12-24T14:14:00.000+0100",
-     "resume": "2026-12-24T14:14:00.000+0100",
-     "start": "2026-12-24T14:14:00.000+0100"
+     "created": "2026-12-24T14:45:00.000+0100",
+     "lastUpdate": "2026-12-24T14:45:00.000+0100",
+     "resume": "2026-12-24T14:45:00.000+0100",
+     "start": "2026-12-24T14:38:00.000+0100"
     },
-    "title": "87A: Verspätungen"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nBetriebsstörung",
-    "name": "R1685-459",
-    "owner": "WL",
-    "parentName": "R1685-459",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "59A"
-    ],
-    "relatedStops": [
-     1685
-    ],
-    "time": {
-     "end": "2026-12-24T14:45:00.000+0100",
-     "start": "2026-12-24T10:18:04.000+0100"
-    },
-    "title": "Fahrtbehinderung\nBetriebsstörung"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nBetriebsstörung",
-    "name": "R1687-459",
-    "owner": "WL",
-    "parentName": "R1687-459",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "59A"
-    ],
-    "relatedStops": [
-     1687
-    ],
-    "time": {
-     "end": "2026-12-24T14:45:00.000+0100",
-     "start": "2026-12-24T10:18:04.000+0100"
-    },
-    "title": "Fahrtbehinderung\nBetriebsstörung"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nBetriebsstörung",
-    "name": "R1689-459",
-    "owner": "WL",
-    "parentName": "R1689-459",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "59A"
-    ],
-    "relatedStops": [
-     1689
-    ],
-    "time": {
-     "end": "2026-12-24T14:45:00.000+0100",
-     "start": "2026-12-24T10:18:04.000+0100"
-    },
-    "title": "Fahrtbehinderung\nBetriebsstörung"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nBetriebsstörung",
-    "name": "R1692-459",
-    "owner": "WL",
-    "parentName": "R1692-459",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "59A"
-    ],
-    "relatedStops": [
-     1692
-    ],
-    "time": {
-     "end": "2026-12-24T14:45:00.000+0100",
-     "start": "2026-12-24T10:18:04.000+0100"
-    },
-    "title": "Fahrtbehinderung\nBetriebsstörung"
+    "title": "U4: Polizeieinsatz"
    },
    {
     "alertCause": "undefined alert cause",
@@ -352,29 +263,6 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Polizeieinsatz\nBetrieb ab Reumannplatz",
-    "name": "R3434-106",
-    "owner": "WL",
-    "parentName": "R3434-106",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "6"
-    ],
-    "relatedStops": [
-     3434
-    ],
-    "time": {
-     "end": "2026-12-24T14:50:00.000+0100",
-     "start": "2026-12-24T13:51:26.000+0100"
-    },
-    "title": "Polizeieinsatz\nBetrieb ab Reumannplatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
     "description": "Fahrtbehinderung\nVerkehrsunfall",
     "name": "R3607-118",
     "owner": "WL",
@@ -463,305 +351,6 @@
      "start": "2026-12-24T00:00:19.000+0100"
     },
     "title": "Bauarbeiten\nBetrieb ab Vivariumstraße 2"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nwegen Polizeieinsatz",
-    "name": "R404-106",
-    "owner": "WL",
-    "parentName": "R404-106",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "6"
-    ],
-    "relatedStops": [
-     404
-    ],
-    "time": {
-     "end": "2026-12-24T14:50:00.000+0100",
-     "start": "2026-12-24T13:50:54.000+0100"
-    },
-    "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nwegen Polizeieinsatz",
-    "name": "R405-106",
-    "owner": "WL",
-    "parentName": "R405-106",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "6"
-    ],
-    "relatedStops": [
-     405
-    ],
-    "time": {
-     "end": "2026-12-24T14:50:00.000+0100",
-     "start": "2026-12-24T13:50:54.000+0100"
-    },
-    "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nwegen Polizeieinsatz",
-    "name": "R406-106",
-    "owner": "WL",
-    "parentName": "R406-106",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "6"
-    ],
-    "relatedStops": [
-     406
-    ],
-    "time": {
-     "end": "2026-12-24T14:50:00.000+0100",
-     "start": "2026-12-24T13:50:54.000+0100"
-    },
-    "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Polizeieinsatz\nBetrieb ab Reumannplatz",
-    "name": "R418-106",
-    "owner": "WL",
-    "parentName": "R418-106",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "6"
-    ],
-    "relatedStops": [
-     418
-    ],
-    "time": {
-     "end": "2026-12-24T14:50:00.000+0100",
-     "start": "2026-12-24T13:51:24.000+0100"
-    },
-    "title": "Polizeieinsatz\nBetrieb ab Reumannplatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Polizeieinsatz\nBetrieb ab Reumannplatz",
-    "name": "R420-106",
-    "owner": "WL",
-    "parentName": "R420-106",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "6"
-    ],
-    "relatedStops": [
-     420
-    ],
-    "time": {
-     "end": "2026-12-24T14:50:00.000+0100",
-     "start": "2026-12-24T13:51:24.000+0100"
-    },
-    "title": "Polizeieinsatz\nBetrieb ab Reumannplatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Polizeieinsatz\nBetrieb ab Quellenplatz",
-    "name": "R420-111",
-    "owner": "WL",
-    "parentName": "R420-111",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "11"
-    ],
-    "relatedStops": [
-     420
-    ],
-    "time": {
-     "end": "2026-12-24T14:51:00.000+0100",
-     "start": "2026-12-24T13:51:54.000+0100"
-    },
-    "title": "Polizeieinsatz\nBetrieb ab Quellenplatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Polizeieinsatz\nBetrieb ab Reumannplatz",
-    "name": "R421-106",
-    "owner": "WL",
-    "parentName": "R421-106",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "6"
-    ],
-    "relatedStops": [
-     421
-    ],
-    "time": {
-     "end": "2026-12-24T14:50:00.000+0100",
-     "start": "2026-12-24T13:51:24.000+0100"
-    },
-    "title": "Polizeieinsatz\nBetrieb ab Reumannplatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Polizeieinsatz\nBetrieb ab Quellenplatz",
-    "name": "R421-111",
-    "owner": "WL",
-    "parentName": "R421-111",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "11"
-    ],
-    "relatedStops": [
-     421
-    ],
-    "time": {
-     "end": "2026-12-24T14:51:00.000+0100",
-     "start": "2026-12-24T13:51:54.000+0100"
-    },
-    "title": "Polizeieinsatz\nBetrieb ab Quellenplatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Polizeieinsatz\nBetrieb ab Quellenplatz",
-    "name": "R422-111",
-    "owner": "WL",
-    "parentName": "R422-111",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "11"
-    ],
-    "relatedStops": [
-     422
-    ],
-    "time": {
-     "end": "2026-12-24T14:51:00.000+0100",
-     "start": "2026-12-24T13:51:54.000+0100"
-    },
-    "title": "Polizeieinsatz\nBetrieb ab Quellenplatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Polizeieinsatz\nZüge halten bei Linie O",
-    "name": "R423-111",
-    "owner": "WL",
-    "parentName": "R423-111",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "11"
-    ],
-    "relatedStops": [
-     423
-    ],
-    "time": {
-     "end": "2026-12-24T14:51:00.000+0100",
-     "start": "2026-12-24T13:52:25.000+0100"
-    },
-    "title": "Polizeieinsatz\nZüge halten bei Linie O"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nBetriebsstörung",
-    "name": "R699-414",
-    "owner": "WL",
-    "parentName": "R699-414",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "14A"
-    ],
-    "relatedStops": [
-     699
-    ],
-    "time": {
-     "end": "2026-12-24T14:45:00.000+0100",
-     "start": "2026-12-24T10:20:03.000+0100"
-    },
-    "title": "Fahrtbehinderung\nBetriebsstörung"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nBetriebsstörung",
-    "name": "R771-414",
-    "owner": "WL",
-    "parentName": "R771-414",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "14A"
-    ],
-    "relatedStops": [
-     771
-    ],
-    "time": {
-     "end": "2026-12-24T14:45:00.000+0100",
-     "start": "2026-12-24T10:20:03.000+0100"
-    },
-    "title": "Fahrtbehinderung\nBetriebsstörung"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nBetriebsstörung",
-    "name": "R773-414",
-    "owner": "WL",
-    "parentName": "R773-414",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "14A"
-    ],
-    "relatedStops": [
-     773
-    ],
-    "time": {
-     "end": "2026-12-24T14:45:00.000+0100",
-     "start": "2026-12-24T10:20:03.000+0100"
-    },
-    "title": "Fahrtbehinderung\nBetriebsstörung"
    },
    {
     "alertCause": "undefined alert cause",
