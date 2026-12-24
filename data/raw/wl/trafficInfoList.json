@@ -13,7 +13,7 @@
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R293-474, R3886-480, R2443-432, R1122-432, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R293-474, R3886-480, R2443-432, R1122-432, R3123-432, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -32,13 +32,13 @@
       "32A": "ptBusCity"
      }
     },
-    "description": "Linie 32A: Fahrtbehinderung in Richtung Bahnhof Strebersdorf S. Voraussichtliche Dauer: 23:00 Uhr. Grund: Rettungseinsatz im Bereich Kainachgasse.",
-    "descriptionHTML": "<p>Linie 32A:<br>Fahrtbehinderung in Richtung Bahnhof Strebersdorf S.</p><p>Voraussichtliche Dauer: 23:00 Uhr.</p><p>Grund: Rettungseinsatz im Bereich Kainachgasse.</p>",
+    "description": "Die Linie 32A wird in Richtung Bhf. Strebersdorf S zwischen Lafnitzgasse und Illgasse über Iselgasse umgeleitet. Voraussichtliche Dauer: 23:00 Uhr. Grund: Rettungseinsatz im Bereich Kainachgasse.",
+    "descriptionHTML": "<p>Die Linie 32A wird in Richtung Bhf. Strebersdorf S zwischen Lafnitzgasse und Illgasse über Iselgasse umgeleitet.</p><p>Voraussichtliche Dauer: 23:00 Uhr.</p><p>Grund: Rettungseinsatz im Bereich Kainachgasse.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p>Linie 32A:<br>Fahrtbehinderung in Richtung Bahnhof Strebersdorf S.</p><p>Voraussichtliche Dauer: 23:00 Uhr.</p><p>Grund: Rettungseinsatz im Bereich Kainachgasse.</p>",
-       "descriptionPlain": "Linie 32A: Fahrtbehinderung in Richtung Bahnhof Strebersdorf S. Voraussichtliche Dauer: 23:00 Uhr. Grund: Rettungseinsatz im Bereich Kainachgasse.",
+       "descriptionHtml": "<p>Die Linie 32A wird in Richtung Bhf. Strebersdorf S zwischen Lafnitzgasse und Illgasse über Iselgasse umgeleitet.</p><p>Voraussichtliche Dauer: 23:00 Uhr.</p><p>Grund: Rettungseinsatz im Bereich Kainachgasse.</p>",
+       "descriptionPlain": "Die Linie 32A wird in Richtung Bhf. Strebersdorf S zwischen Lafnitzgasse und Illgasse über Iselgasse umgeleitet. Voraussichtliche Dauer: 23:00 Uhr. Grund: Rettungseinsatz im Bereich Kainachgasse.",
        "title": "32A: Rettungseinsatz"
       }
      }
@@ -64,7 +64,7 @@
     "status": "active",
     "time": {
      "created": "2026-12-24T22:30:00.000+0100",
-     "lastUpdate": "2026-12-24T22:30:00.000+0100",
+     "lastUpdate": "2026-12-24T22:38:00.000+0100",
      "start": "2026-12-24T22:28:00.000+0100"
     },
     "title": "32A: Rettungseinsatz"
@@ -137,6 +137,29 @@
      "start": "2026-12-24T00:00:14.000+0100"
     },
     "title": "Bauarbeiten\nEinstieg Leberstraße vor S-Bahn-Gebäude"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
+    "name": "R3123-432",
+    "owner": "WL",
+    "parentName": "R3123-432",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "32A"
+    ],
+    "relatedStops": [
+     3123
+    ],
+    "time": {
+     "end": "2026-12-24T23:33:00.000+0100",
+     "start": "2026-12-24T22:33:47.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
    },
    {
     "alertCause": "undefined alert cause",
