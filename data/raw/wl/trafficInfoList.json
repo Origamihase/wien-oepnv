@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261224-0007-F01"
+    "trafficInfoNameList": "I20261224-0008"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R293-474, R3886-480, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R293-474, R3886-480, R1689-459, R1685-459, R1687-459, R1692-459, R773-414, R771-414, R699-414, R3609-118, R2422-118, R3607-118, R3608-118, R284-118, R2750-118, R2620-118, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -25,52 +25,233 @@
   ],
   "trafficInfos": [
    {
-    "alertCause": "emergency medical services",
-    "alertCauseId": 14,
+    "alertCause": "miscellaneous",
+    "alertCauseId": 137,
     "attributes": {
      "relatedLineTypes": {
-      "U6": "ptMetro"
+      "59A": "ptBusCity"
      }
     },
-    "description": "Linie U6: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie U6: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "description": "Linie 59A: Fahrtbehinderung in Richtung Bahnhof Meidling S U. Voraussichtliche Dauer: 10:30 Uhr. Grund: Betriebsstörung im Bereich Bacherplatz.",
+    "descriptionHTML": "<p>Linie 59A:<br>Fahrtbehinderung in Richtung Bahnhof Meidling S U.</p><p>Voraussichtliche Dauer: 10:30 Uhr.</p><p>Grund: Betriebsstörung im Bereich Bacherplatz.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p>Linie U6: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie U6: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "U6: Rettungseinsatz"
+       "descriptionHtml": "<p>Linie 59A:<br>Fahrtbehinderung in Richtung Bahnhof Meidling S U.</p><p>Voraussichtliche Dauer: 10:30 Uhr.</p><p>Grund: Betriebsstörung im Bereich Bacherplatz.</p>",
+       "descriptionPlain": "Linie 59A: Fahrtbehinderung in Richtung Bahnhof Meidling S U. Voraussichtliche Dauer: 10:30 Uhr. Grund: Betriebsstörung im Bereich Bacherplatz.",
+       "title": "59A: Betriebsstörung"
       }
      }
     ],
-    "name": "I20261224-0007-F01",
+    "location": "Bacherplatz",
+    "name": "I20261224-0008",
     "owner": "WL",
-    "parentName": "I20261224-0007",
+    "parentName": "I20261224-0008",
     "priority": "1",
-    "reasonId": 9,
-    "reasonName": "Rettungseinsatz",
+    "reasonId": 14,
+    "reasonName": "Betriebsstörung",
     "refTrafficInfoCategoryId": 2,
     "relatedLines": [
-     "U6"
+     "59A"
     ],
     "relatedLinesDetails": [
      {
-      "lineId": 306,
-      "lineName": "U6",
-      "vehicleType": "ptMetro"
+      "lineId": 459,
+      "lineName": "59A",
+      "vehicleType": "ptBusCity"
      }
-    ],
-    "relatedStops": [
-     4619
     ],
     "status": "active",
     "time": {
-     "created": "2026-12-24T09:23:00.000+0100",
-     "lastUpdate": "2026-12-24T09:23:00.000+0100",
-     "resume": "2026-12-24T09:23:00.000+0100",
-     "start": "2026-12-24T09:14:00.000+0100"
+     "created": "2026-12-24T10:17:00.000+0100",
+     "lastUpdate": "2026-12-24T10:17:00.000+0100",
+     "start": "2026-12-24T10:16:00.000+0100"
     },
-    "title": "U6: Rettungseinsatz"
+    "title": "59A: Betriebsstörung"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nBetriebsstörung",
+    "name": "R1685-459",
+    "owner": "WL",
+    "parentName": "R1685-459",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "59A"
+    ],
+    "relatedStops": [
+     1685
+    ],
+    "time": {
+     "end": "2026-12-24T14:45:00.000+0100",
+     "start": "2026-12-24T10:18:04.000+0100"
+    },
+    "title": "Fahrtbehinderung\nBetriebsstörung"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nBetriebsstörung",
+    "name": "R1687-459",
+    "owner": "WL",
+    "parentName": "R1687-459",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "59A"
+    ],
+    "relatedStops": [
+     1687
+    ],
+    "time": {
+     "end": "2026-12-24T14:45:00.000+0100",
+     "start": "2026-12-24T10:18:04.000+0100"
+    },
+    "title": "Fahrtbehinderung\nBetriebsstörung"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nBetriebsstörung",
+    "name": "R1689-459",
+    "owner": "WL",
+    "parentName": "R1689-459",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "59A"
+    ],
+    "relatedStops": [
+     1689
+    ],
+    "time": {
+     "end": "2026-12-24T14:45:00.000+0100",
+     "start": "2026-12-24T10:18:04.000+0100"
+    },
+    "title": "Fahrtbehinderung\nBetriebsstörung"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nBetriebsstörung",
+    "name": "R1692-459",
+    "owner": "WL",
+    "parentName": "R1692-459",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "59A"
+    ],
+    "relatedStops": [
+     1692
+    ],
+    "time": {
+     "end": "2026-12-24T14:45:00.000+0100",
+     "start": "2026-12-24T10:18:04.000+0100"
+    },
+    "title": "Fahrtbehinderung\nBetriebsstörung"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
+    "name": "R2422-118",
+    "owner": "WL",
+    "parentName": "R2422-118",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "18"
+    ],
+    "relatedStops": [
+     2422
+    ],
+    "time": {
+     "end": "2026-12-24T12:45:00.000+0100",
+     "start": "2026-12-24T10:20:35.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
+    "name": "R2620-118",
+    "owner": "WL",
+    "parentName": "R2620-118",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "18"
+    ],
+    "relatedStops": [
+     2620
+    ],
+    "time": {
+     "end": "2026-12-24T12:45:00.000+0100",
+     "start": "2026-12-24T10:21:04.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
+    "name": "R2750-118",
+    "owner": "WL",
+    "parentName": "R2750-118",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "18"
+    ],
+    "relatedStops": [
+     2750
+    ],
+    "time": {
+     "end": "2026-12-24T12:45:00.000+0100",
+     "start": "2026-12-24T10:21:04.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
+    "name": "R284-118",
+    "owner": "WL",
+    "parentName": "R284-118",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "18"
+    ],
+    "relatedStops": [
+     284
+    ],
+    "time": {
+     "end": "2026-12-24T12:45:00.000+0100",
+     "start": "2026-12-24T10:21:02.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
    },
    {
     "alertCause": "undefined alert cause",
@@ -98,6 +279,75 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
+    "name": "R3607-118",
+    "owner": "WL",
+    "parentName": "R3607-118",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "18"
+    ],
+    "relatedStops": [
+     3607
+    ],
+    "time": {
+     "end": "2026-12-24T12:45:00.000+0100",
+     "start": "2026-12-24T10:20:35.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
+    "name": "R3608-118",
+    "owner": "WL",
+    "parentName": "R3608-118",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "18"
+    ],
+    "relatedStops": [
+     3608
+    ],
+    "time": {
+     "end": "2026-12-24T12:45:00.000+0100",
+     "start": "2026-12-24T10:20:35.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
+    "name": "R3609-118",
+    "owner": "WL",
+    "parentName": "R3609-118",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "18"
+    ],
+    "relatedStops": [
+     3609
+    ],
+    "time": {
+     "end": "2026-12-24T12:45:00.000+0100",
+     "start": "2026-12-24T10:20:35.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
     "description": "Bauarbeiten\nBetrieb ab Vivariumstraße 2",
     "name": "R3886-480",
     "owner": "WL",
@@ -117,6 +367,75 @@
      "start": "2026-12-24T00:00:19.000+0100"
     },
     "title": "Bauarbeiten\nBetrieb ab Vivariumstraße 2"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nBetriebsstörung",
+    "name": "R699-414",
+    "owner": "WL",
+    "parentName": "R699-414",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "14A"
+    ],
+    "relatedStops": [
+     699
+    ],
+    "time": {
+     "end": "2026-12-24T14:45:00.000+0100",
+     "start": "2026-12-24T10:20:03.000+0100"
+    },
+    "title": "Fahrtbehinderung\nBetriebsstörung"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nBetriebsstörung",
+    "name": "R771-414",
+    "owner": "WL",
+    "parentName": "R771-414",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "14A"
+    ],
+    "relatedStops": [
+     771
+    ],
+    "time": {
+     "end": "2026-12-24T14:45:00.000+0100",
+     "start": "2026-12-24T10:20:03.000+0100"
+    },
+    "title": "Fahrtbehinderung\nBetriebsstörung"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nBetriebsstörung",
+    "name": "R773-414",
+    "owner": "WL",
+    "parentName": "R773-414",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "14A"
+    ],
+    "relatedStops": [
+     773
+    ],
+    "time": {
+     "end": "2026-12-24T14:45:00.000+0100",
+     "start": "2026-12-24T10:20:03.000+0100"
+    },
+    "title": "Fahrtbehinderung\nBetriebsstörung"
    },
    {
     "alertCause": "undefined alert cause",
