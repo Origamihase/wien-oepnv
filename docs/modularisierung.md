@@ -327,6 +327,7 @@ Tests):
 | `oebb_single_trains` | Seit 2026-11-11: ÖBB-Meldung über einzelne Züge, sie bleibt aus dem Feed |
 | `translation_epoch` | Epoche des Übersetzungs-Caches, Verbatim- und Digest-Marken |
 | `line_routes` | Seit 2026-11-10: feste englische Form für „über die Strecke der Linien 43 und 9“ („the route of lines 43 and 9“) vor dem Modelllauf |
+| `origin_en` | Seit 2026-12-24: „mit der U6 von Floridsdorf“ als „mit der U6 ab Floridsdorf“ vor dem Modelllauf, damit die Herkunft englisch „from“ heißt |
 | `translation_cache` | Prüfung eines gecachten EN-Textes, Sprach-Overlay (`_apply_lang_overlay`) |
 | `item_format` | Titel und Beschreibung eines Eintrags (`_format_item_content`) mit Helfern |
 | `rss` | RSS-Dokument: GeoRSS, ein `<item>` (`_emit_item`), Kanal-Metadaten und Lizenzzeilen, `_make_rss` |

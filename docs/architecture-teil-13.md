@@ -286,7 +286,8 @@ Nicht jeder Text gehört in ein NMT-Modell:
     nach“, „verlegt nach“, „im Bereich der/des“ (vorher „in the area of
     of“).
   * Namen bleiben Namen: Wiener Orte, die gewöhnliche Nomen sind („Ring“,
-    „Gürtel“, „Oper“, „Innere Stadt“, „Kurpark“, `_PLACE_NAME_ENTITIES`),
+    „Gürtel“, „Oper“, „Innere Stadt“, „Kurpark“, seit 24.12.2026
+    „Favoriten“, `_PLACE_NAME_ENTITIES`),
     Straßen mit Leerzeichen („Julius Raab Platz“, `_SPACED_STREET_NAME_RE`),
     Stationsnamen, deren Bindestrich zwischen zwei Leerzeichen steht
     („Burggasse - Stadthalle“ für „Burggasse-Stadthalle“, „Michelbeuern -
@@ -421,6 +422,24 @@ Nicht jeder Text gehört in ein NMT-Modell:
   der Titel „38B/39B: Allerheiligenverkehr 01.11.2026“ („All Saints'
   Worship“ → „All Saints service“); der Feed-Neubau vom 30.10. mit dem
   Übersetzungs-Cache ebenso, der deutsche Feed ist gleich.
+* **„U6 von Floridsdorf“ ist die Herkunft (seit 2026-12-24).** „von“ vor
+  einem Ort nennt die Herkunft oder den Besitzer. WLs „Sie erreichen die
+  Station Neue Donau mit der U6 von Floridsdorf.“ las das Modell als Besitz:
+  „… with the U6 of Floridsdorf.“ (KI-Wächter, Issue #2277), „Die Züge von
+  Floridsdorf“ als „Floridsdorf trains“, was englisch eher Züge nach
+  Floridsdorf sind. „ab“ hat nur die eine Bedeutung: In 200 Proben mit dem
+  echten Modell wurde „von“ 153-mal zu „from“, „ab“ jedes Mal. Hinter etwas,
+  das fährt (Linie, Zug, Bus, Bahn, Fahrt, Verkehr), schreibt
+  `_origin_as_ab` (`src/feed_build/origin_en.py`, aus
+  `_normalise_for_translation`) „von“ und „vom“ vor einem Namen, den der
+  Namensdurchgang kennt, als „ab“. Wo das Modell die Herkunft schon trifft,
+  bleibt der Satz: wenn er auch das Ziel nennt („von Floridsdorf bis
+  Handelskai“, „nach …“), „aus“ oder „kommend“ hinter dem Ort steht oder ein
+  Stationswort davor („von der Haltestelle Donaumarina U“). „Der Aufzug von
+  Floridsdorf“ gehört zur Station und bleibt auch. Nur Englisch; der deutsche
+  Feed behält WLs Wortlaut. Unter 23.301 Texten aller Quellen seit Mai ändert
+  die Regel die Modelleingabe von zehn.
+  Tests: `tests/test_en_waechter_2277.py`.
 * **Halte-Meldungen der WL.** Nach „Busse/Züge halten“ und „Ersatzbus hält“
   wählte das Modell die Präposition in jedem Lauf neu („Buses stop
   Salvatorianerplatz“, „Trains stop for lines 6 and 18“). Seit 2026-10-04

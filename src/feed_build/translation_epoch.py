@@ -261,7 +261,13 @@ __all__ = [
 #       English ("ÖBB-Bauarbeiten" → "ÖBB construction works",
 #       ``_COMPOUND_HYPHEN_RE``). Cached under 37: "80A: ÖBB-construction
 #       works"; the source digest is unchanged, so only a bump evicts it.
-_TRANSLATION_CACHE_EPOCH = 38
+#  39 — KI-Wächter issue #2277 (23.12.2026): the word behind "Bhf." and
+#       "Betriebsbahnhof" is the station's name, shielded with its noun
+#       (``_STATION_NOUN_NAME_RE``), and what runs "von" a place is written
+#       with "ab" for the model (``origin_en``). Cached under 38: "with the
+#       U6 of Floridsdorf", "Service only to Bhf. Favorites"; the source
+#       digests are unchanged, so only a bump evicts them.
+_TRANSLATION_CACHE_EPOCH = 39
 
 
 # Fields whose correct English translation IS the German source, verified by
