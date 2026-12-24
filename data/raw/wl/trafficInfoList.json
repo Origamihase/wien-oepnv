@@ -2,13 +2,6 @@
  "data": {
   "trafficInfoCategories": [
    {
-    "id": 2,
-    "name": "stoerunglang",
-    "refTrafficInfoCategoryGroupId": 1,
-    "title": "Störung Lang",
-    "trafficInfoNameList": "I20261224-0001"
-   },
-   {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
@@ -25,50 +18,27 @@
   ],
   "trafficInfos": [
    {
-    "alertCause": "defective vehicle",
-    "alertCauseId": 53,
-    "attributes": {
-     "relatedLineTypes": {
-      "N60": "ptBusNight"
-     }
-    },
-    "description": "Derzeit kommt es bei der Linie N60 in beiden Richtungen zu unterschiedlichen Intervallen. Grund: Schadhaftes Fahrzeug.",
-    "descriptionHTML": "<p>Derzeit kommt es bei der Linie N60 in beiden Richtungen zu unterschiedlichen Intervallen. <br><br>Grund: Schadhaftes Fahrzeug.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Derzeit kommt es bei der Linie N60 in beiden Richtungen zu unterschiedlichen Intervallen. <br><br>Grund: Schadhaftes Fahrzeug.</p>",
-       "descriptionPlain": "Derzeit kommt es bei der Linie N60 in beiden Richtungen zu unterschiedlichen Intervallen. Grund: Schadhaftes Fahrzeug.",
-       "title": "N60: Verspätungen"
-      }
-     }
-    ],
-    "name": "I20261224-0001",
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Bauarbeiten\nEinstieg Leberstraße vor S-Bahn-Gebäude",
+    "name": "R293-474",
     "owner": "WL",
-    "parentName": "I20261224-0001",
+    "parentName": "R293-474",
     "priority": "1",
-    "reasonId": 20,
-    "reasonName": "Schadhaftes Fahrzeug",
-    "refTrafficInfoCategoryId": 2,
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
     "relatedLines": [
-     "N60"
+     "74A"
     ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 560,
-      "lineName": "N60",
-      "vehicleType": "ptBusNight"
-     }
+    "relatedStops": [
+     293
     ],
-    "status": "active",
     "time": {
-     "created": "2026-12-24T01:14:00.000+0100",
-     "end": "2026-12-24T03:26:00.000+0100",
-     "lastUpdate": "2026-12-24T01:14:00.000+0100",
-     "resume": "2026-12-24T01:13:00.000+0100",
-     "start": "2026-12-24T01:13:00.000+0100"
+     "end": "2026-12-24T23:59:59.000+0100",
+     "start": "2026-12-24T00:00:14.000+0100"
     },
-    "title": "N60: Verspätungen"
+    "title": "Bauarbeiten\nEinstieg Leberstraße vor S-Bahn-Gebäude"
    },
    {
     "alertCause": "undefined alert cause",
@@ -92,6 +62,29 @@
      "start": "2026-12-24T00:00:14.000+0100"
     },
     "title": "Bauarbeiten\nEinstieg Leberstraße vor S-Bahn-Gebäude"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Bauarbeiten\nBetrieb ab Vivariumstraße 2",
+    "name": "R3886-480",
+    "owner": "WL",
+    "parentName": "R3886-480",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "80A"
+    ],
+    "relatedStops": [
+     3886
+    ],
+    "time": {
+     "end": "2026-12-24T23:59:59.000+0100",
+     "start": "2026-12-24T00:00:19.000+0100"
+    },
+    "title": "Bauarbeiten\nBetrieb ab Vivariumstraße 2"
    },
    {
     "alertCause": "undefined alert cause",
