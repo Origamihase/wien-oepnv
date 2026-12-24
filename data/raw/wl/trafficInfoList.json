@@ -6,7 +6,7 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261224-0002"
+    "trafficInfoNameList": "I20261224-0002-F01"
    },
    {
     "id": 3,
@@ -32,18 +32,18 @@
       "U6": "ptMetro"
      }
     },
-    "description": "Linie U6: Fahrtbehinderung in Richtung Floridsdorf. Voraussichtliche Dauer: 05:40 Uhr. Grund: Betriebsstörung.",
-    "descriptionHTML": "<p><strong>Linie U6:</strong><br>Fahrtbehinderung in Richtung Floridsdorf.<br></p><p>Voraussichtliche Dauer: 05:40 Uhr.</p><p>Grund: Betriebsstörung.</p>",
+    "description": "Linie U6: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie U6: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p><strong>Linie U6:</strong><br>Fahrtbehinderung in Richtung Floridsdorf.<br></p><p>Voraussichtliche Dauer: 05:40 Uhr.</p><p>Grund: Betriebsstörung.</p>",
-       "descriptionPlain": "Linie U6: Fahrtbehinderung in Richtung Floridsdorf. Voraussichtliche Dauer: 05:40 Uhr. Grund: Betriebsstörung.",
+       "descriptionHtml": "<p>Linie U6: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie U6: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
        "title": "U6: Betriebsstörung"
       }
      }
     ],
-    "name": "I20261224-0002",
+    "name": "I20261224-0002-F01",
     "owner": "WL",
     "parentName": "I20261224-0002",
     "priority": "1",
@@ -62,8 +62,9 @@
     ],
     "status": "active",
     "time": {
-     "created": "2026-12-24T05:21:00.000+0100",
-     "lastUpdate": "2026-12-24T05:21:00.000+0100",
+     "created": "2026-12-24T05:33:00.000+0100",
+     "lastUpdate": "2026-12-24T05:33:00.000+0100",
+     "resume": "2026-12-24T05:33:00.000+0100",
      "start": "2026-12-24T05:20:00.000+0100"
     },
     "title": "U6: Betriebsstörung"
