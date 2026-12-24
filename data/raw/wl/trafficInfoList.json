@@ -2,18 +2,11 @@
  "data": {
   "trafficInfoCategories": [
    {
-    "id": 2,
-    "name": "stoerunglang",
-    "refTrafficInfoCategoryGroupId": 1,
-    "title": "Störung Lang",
-    "trafficInfoNameList": "I20261224-0024-F01"
-   },
-   {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R293-474, R3886-480, R3123-432, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R293-474, R3886-480, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -24,53 +17,6 @@
    }
   ],
   "trafficInfos": [
-   {
-    "alertCause": "emergency medical services",
-    "alertCauseId": 14,
-    "attributes": {
-     "relatedLineTypes": {
-      "32A": "ptBusCity"
-     }
-    },
-    "description": "Linie 32A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 32A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 32A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 32A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "32A: Rettungseinsatz"
-      }
-     }
-    ],
-    "location": "Kainachgasse",
-    "name": "I20261224-0024-F01",
-    "owner": "WL",
-    "parentName": "I20261224-0024",
-    "priority": "1",
-    "reasonId": 9,
-    "reasonName": "Rettungseinsatz",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "32A"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 432,
-      "lineName": "32A",
-      "vehicleType": "ptBusCity"
-     }
-    ],
-    "status": "resolved",
-    "time": {
-     "created": "2026-12-24T23:04:00.000+0100",
-     "end": "2026-12-24T23:30:00.000+0100",
-     "lastUpdate": "2026-12-24T23:30:00.000+0100",
-     "resume": "2026-12-24T23:30:00.000+0100",
-     "start": "2026-12-24T22:28:00.000+0100"
-    },
-    "title": "32A: Rettungseinsatz"
-   },
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
@@ -89,33 +35,10 @@
      293
     ],
     "time": {
-     "end": "2026-12-24T23:59:59.000+0100",
-     "start": "2026-12-24T00:00:14.000+0100"
+     "end": "2026-12-25T23:59:59.000+0100",
+     "start": "2026-12-25T00:00:23.000+0100"
     },
     "title": "Bauarbeiten\nEinstieg Leberstraße vor S-Bahn-Gebäude"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
-    "name": "R3123-432",
-    "owner": "WL",
-    "parentName": "R3123-432",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "32A"
-    ],
-    "relatedStops": [
-     3123
-    ],
-    "time": {
-     "end": "2026-12-24T23:33:00.000+0100",
-     "start": "2026-12-24T22:33:47.000+0100"
-    },
-    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
    },
    {
     "alertCause": "undefined alert cause",
@@ -135,8 +58,8 @@
      3886
     ],
     "time": {
-     "end": "2026-12-24T23:59:59.000+0100",
-     "start": "2026-12-24T00:00:19.000+0100"
+     "end": "2026-12-25T23:59:59.000+0100",
+     "start": "2026-12-25T00:00:24.000+0100"
     },
     "title": "Bauarbeiten\nBetrieb ab Vivariumstraße 2"
    },
