@@ -2,13 +2,6 @@
  "data": {
   "trafficInfoCategories": [
    {
-    "id": 2,
-    "name": "stoerunglang",
-    "refTrafficInfoCategoryGroupId": 1,
-    "title": "Störung Lang",
-    "trafficInfoNameList": "I20261224-0021-F01"
-   },
-   {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
@@ -24,52 +17,6 @@
    }
   ],
   "trafficInfos": [
-   {
-    "alertCause": "accident",
-    "alertCauseId": 77,
-    "attributes": {
-     "relatedLineTypes": {
-      "26": "ptTram"
-     }
-    },
-    "description": "Linie 26: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 26: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 26: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 26: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "26: Verkehrsunfall"
-      }
-     }
-    ],
-    "location": "Prager Straße 125",
-    "name": "I20261224-0021-F01",
-    "owner": "WL",
-    "parentName": "I20261224-0021",
-    "priority": "1",
-    "reasonId": 12,
-    "reasonName": "Verkehrsunfall",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "26"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 126,
-      "lineName": "26",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-24T17:41:00.000+0100",
-     "end": "2026-12-24T19:26:00.000+0100",
-     "lastUpdate": "2026-12-24T18:37:00.000+0100",
-     "start": "2026-12-24T17:27:00.000+0100"
-    },
-    "title": "26: Verkehrsunfall"
-   },
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
