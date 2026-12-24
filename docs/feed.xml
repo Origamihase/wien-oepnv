@@ -8,21 +8,34 @@
     <atom:link rel="self" type="application/rss+xml" href="https://origamihase.github.io/wien-oepnv/feed.xml" />
     <language>de</language>
     <copyright>Inoffizielles Projekt ohne Verbindung zu Wiener Linien, ÖBB, Stadt Wien und VOR/VAO; maßgeblich sind die verlinkten Originalmeldungen. Code: MIT-Lizenz. Die Meldungstexte bleiben bei ihren Quellen und sind für den Feed gekürzt und bearbeitet: Wiener Linien und Stadt Wien – data.wien.gv.at (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/), ÖBB (© ÖBB, keine offene Lizenz). GeoRSS-Koordinaten: Datenquelle: ÖBB-Infrastruktur AG (https://infrastruktur.oebb.at/de/; GeoNetz, CC BY 3.0 AT, https://creativecommons.org/licenses/by/3.0/at/deed.de), Wiener Linien (OGD-Haltestellen) und Stadt Wien – data.wien.gv.at (CC BY 4.0). Stammstrecken-Daten: Grundlage ist der VAO-„Start“-Zugang der Verkehrsauskunft Österreich VAO GmbH. Details: https://github.com/Origamihase/wien-oepnv/blob/main/NOTICE.md</copyright>
-    <lastBuildDate>Thu, 24 Dec 2026 16:01:04 +0100</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 16:30:54 +0100</lastBuildDate>
     <ttl>15</ttl>
     <item>
-      <title><![CDATA[60: Betriebsstörung, Rettungseinsatz]]></title>
+      <title><![CDATA[49: Verkehrsunfall]]></title>
+      <link>https://www.wienerlinien.at/betriebsinfo</link>
+      <guid isPermaLink="false">404f3551d0efb1f503b6da3f9dea1315ba797797becc9ded87406bb28d1acc34</guid>
+      <pubDate>Thu, 24 Dec 2026 16:23:00 +0100</pubDate>
+      <source url="https://www.wienerlinien.at/betriebsinfo">Wiener Linien</source>
+      <enclosure url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" length="281823" type="image/jpeg" />
+      <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
+      <ext:first_seen>Thu, 24 Dec 2026 16:23:00 +0100</ext:first_seen>
+      <ext:starts_at>Thu, 24 Dec 2026 16:23:00 +0100</ext:starts_at>
+      <description>Fahrtbehinderung in Richtung Hütteldorf, Bujattigasse. Voraussichtlich bis 16:50 Uhr. Grund: Verkehrsunfall im Bereich Linzer Straße 422. [Seit 16:23]</description>
+      <content:encoded><![CDATA[Fahrtbehinderung in Richtung Hütteldorf, Bujattigasse. Voraussichtlich bis 16:50 Uhr. Grund: Verkehrsunfall im Bereich Linzer Straße 422.<br/>[Seit 16:23]]]></content:encoded>
+    </item>
+    <item>
+      <title><![CDATA[60: Rettungseinsatz]]></title>
       <link>https://www.wienerlinien.at/betriebsinfo</link>
       <guid isPermaLink="false">9d80935d31f6c6de12728c9eb04eb99b403f0a140cc62c94eb169c05161ef77e</guid>
-      <pubDate>Thu, 24 Dec 2026 15:50:38 +0100</pubDate>
+      <pubDate>Thu, 24 Dec 2026 15:50:08 +0100</pubDate>
       <source url="https://www.wienerlinien.at/betriebsinfo">Wiener Linien</source>
       <enclosure url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" length="281823" type="image/jpeg" />
       <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
       <ext:first_seen>Thu, 24 Dec 2026 16:01:04 +0100</ext:first_seen>
-      <ext:starts_at>Thu, 24 Dec 2026 15:50:38 +0100</ext:starts_at>
-      <ext:ends_at>Thu, 24 Dec 2026 16:49:00 +0100</ext:ends_at>
-      <description>Betriebsstörung: Betrieb ab Hofwiesengasse. Rettungseinsatz: Fahrtbehinderung. [Seit 15:50]</description>
-      <content:encoded><![CDATA[Betriebsstörung: Betrieb ab Hofwiesengasse. Rettungseinsatz: Fahrtbehinderung.<br/>[Seit 15:50]]]></content:encoded>
+      <ext:starts_at>Thu, 24 Dec 2026 16:21:00 +0100</ext:starts_at>
+      <ext:ends_at>Thu, 24 Dec 2026 17:47:00 +0100</ext:ends_at>
+      <description>Betrieb ab Hofwiesengasse. Unregelmäßige Intervalle in beiden Richtungen. [Seit 15:50]</description>
+      <content:encoded><![CDATA[Betrieb ab Hofwiesengasse. Unregelmäßige Intervalle in beiden Richtungen.<br/>[Seit 15:50]]]></content:encoded>
     </item>
     <item>
       <title><![CDATA[62: Rettungseinsatz]]></title>
@@ -34,21 +47,9 @@
       <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
       <ext:first_seen>Thu, 24 Dec 2026 15:40:00 +0100</ext:first_seen>
       <ext:starts_at>Thu, 24 Dec 2026 15:49:36 +0100</ext:starts_at>
-      <description>Betrieb ab Hofwiesengasse. Fahrtbehinderung in Richtung Lainz, Wolkersbergenstraße. Grund: Rettungseinsatz im Haltestellenbereich Speising, Hermesstraße. [Seit 15:40]</description>
-      <content:encoded><![CDATA[Betrieb ab Hofwiesengasse. Fahrtbehinderung in Richtung Lainz, Wolkersbergenstraße. Grund: Rettungseinsatz im Haltestellenbereich Speising, Hermesstraße.<br/>[Seit 15:40]]]></content:encoded>
-    </item>
-    <item>
-      <title><![CDATA[U4: Polizeieinsatz]]></title>
-      <link>https://www.wienerlinien.at/betriebsinfo</link>
-      <guid isPermaLink="false">630ddf51d327881cfbaf112e716d8ede7dac3c0eff48362dc57c1b4a0471a87a</guid>
-      <pubDate>Thu, 24 Dec 2026 14:38:00 +0100</pubDate>
-      <source url="https://www.wienerlinien.at/betriebsinfo">Wiener Linien</source>
-      <enclosure url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" length="281823" type="image/jpeg" />
-      <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
-      <ext:first_seen>Thu, 24 Dec 2026 14:38:00 +0100</ext:first_seen>
-      <ext:starts_at>Thu, 24 Dec 2026 14:38:00 +0100</ext:starts_at>
-      <description>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen. [Seit 14:38]</description>
-      <content:encoded><![CDATA[Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.<br/>[Seit 14:38]]]></content:encoded>
+      <ext:ends_at>Thu, 24 Dec 2026 16:49:00 +0100</ext:ends_at>
+      <description>Betrieb ab Hofwiesengasse. Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen. [Seit 15:40]</description>
+      <content:encoded><![CDATA[Betrieb ab Hofwiesengasse. Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.<br/>[Seit 15:40]]]></content:encoded>
     </item>
     <item>
       <title><![CDATA[1A/2A/3A/27A/73A/87A/88A/96A/7B/61B/64B/71B/79B/95B: Netzänderung]]></title>

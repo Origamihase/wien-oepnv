@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261224-0016-F01, I20261224-0017"
+    "trafficInfoNameList": "I20261224-0018, I20261224-0019, I20261224-0017-F01"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R293-474, R3886-480, R1735-162, R1737-162, R1616-162, R1738-162, R1615-160, R1616-160, R1617-160, R1618-160, R1619-160, R1620-160, R1606-160, R1629-160, R1630-160, R1631-160, R1632-160, R1633-160, R1607-160, R1625-160, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R293-474, R3886-480, R1735-162, R1737-162, R1616-162, R1738-162, R1617-160, R1618-160, R1619-160, R1620-160, R1616-160, R1606-160, R1615-160, R1629-160, R1607-160, R1625-160, R1630-160, R1631-160, R1632-160, R1633-160, R1466-149, R1465-149, R1462-149, R3376-149, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -25,54 +25,6 @@
   ],
   "trafficInfos": [
    {
-    "alertCause": "police activity",
-    "alertCauseId": 3,
-    "attributes": {
-     "relatedLineTypes": {
-      "U4": "ptMetro"
-     }
-    },
-    "description": "Linie U4: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie U4: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie U4: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie U4: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "U4: Polizeieinsatz"
-      }
-     }
-    ],
-    "name": "I20261224-0016-F01",
-    "owner": "WL",
-    "parentName": "I20261224-0016",
-    "priority": "1",
-    "reasonId": 47,
-    "reasonName": "Polizeieinsatz",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "U4"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 304,
-      "lineName": "U4",
-      "vehicleType": "ptMetro"
-     }
-    ],
-    "relatedStops": [
-     4421
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-24T14:45:00.000+0100",
-     "lastUpdate": "2026-12-24T14:45:00.000+0100",
-     "resume": "2026-12-24T14:45:00.000+0100",
-     "start": "2026-12-24T14:38:00.000+0100"
-    },
-    "title": "U4: Polizeieinsatz"
-   },
-   {
     "alertCause": "emergency medical services",
     "alertCauseId": 14,
     "attributes": {
@@ -80,18 +32,18 @@
       "62": "ptTram"
      }
     },
-    "description": "Linie 62: Fahrtbehinderung in Richtung Lainz, Wolkersbergenstraße. Voraussichtliche Dauer: 16:00 Uhr. Grund: Rettungseinsatz im Haltestellenbereich Speising, Hermesstraße.",
-    "descriptionHTML": "<p><strong>Linie 62:</strong><br>Fahrtbehinderung in Richtung Lainz, Wolkersbergenstraße.<br></p><p>Voraussichtliche Dauer: 16:00 Uhr.</p><p>Grund: Rettungseinsatz im Haltestellenbereich Speising, Hermesstraße.</p>",
+    "description": "Linie 62: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 62: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p><strong>Linie 62:</strong><br>Fahrtbehinderung in Richtung Lainz, Wolkersbergenstraße.<br></p><p>Voraussichtliche Dauer: 16:00 Uhr.</p><p>Grund: Rettungseinsatz im Haltestellenbereich Speising, Hermesstraße.</p>",
-       "descriptionPlain": "Linie 62: Fahrtbehinderung in Richtung Lainz, Wolkersbergenstraße. Voraussichtliche Dauer: 16:00 Uhr. Grund: Rettungseinsatz im Haltestellenbereich Speising, Hermesstraße.",
+       "descriptionHtml": "<p>Linie 62: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 62: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
        "title": "62: Rettungseinsatz"
       }
      }
     ],
-    "name": "I20261224-0017",
+    "name": "I20261224-0017-F01",
     "owner": "WL",
     "parentName": "I20261224-0017",
     "priority": "1",
@@ -113,11 +65,172 @@
     ],
     "status": "active",
     "time": {
-     "created": "2026-12-24T15:41:00.000+0100",
-     "lastUpdate": "2026-12-24T15:41:00.000+0100",
+     "created": "2026-12-24T16:01:00.000+0100",
+     "end": "2026-12-24T16:49:00.000+0100",
+     "lastUpdate": "2026-12-24T16:20:00.000+0100",
      "start": "2026-12-24T15:40:00.000+0100"
     },
     "title": "62: Rettungseinsatz"
+   },
+   {
+    "alertCause": "emergency medical services",
+    "alertCauseId": 14,
+    "attributes": {
+     "relatedLineTypes": {
+      "60": "ptTram"
+     }
+    },
+    "description": "Linie 60: Unregelmäßige Intervalle in beiden Richtungen. Grund: Rettungseinsatz.",
+    "descriptionHTML": "<p><strong>Linie 60:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Rettungseinsatz.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p><strong>Linie 60:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Rettungseinsatz.</p>",
+       "descriptionPlain": "Linie 60: Unregelmäßige Intervalle in beiden Richtungen. Grund: Rettungseinsatz.",
+       "title": "60: Rettungseinsatz"
+      }
+     }
+    ],
+    "name": "I20261224-0018",
+    "owner": "WL",
+    "parentName": "I20261224-0018",
+    "priority": "1",
+    "reasonId": 9,
+    "reasonName": "Rettungseinsatz",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "60"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 160,
+      "lineName": "60",
+      "vehicleType": "ptTram"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-24T16:21:00.000+0100",
+     "end": "2026-12-24T17:47:00.000+0100",
+     "lastUpdate": "2026-12-24T16:22:00.000+0100",
+     "resume": "2026-12-24T16:21:00.000+0100",
+     "start": "2026-12-24T16:21:00.000+0100"
+    },
+    "title": "60: Rettungseinsatz"
+   },
+   {
+    "alertCause": "accident",
+    "alertCauseId": 77,
+    "attributes": {
+     "relatedLineTypes": {
+      "49": "ptTram"
+     }
+    },
+    "description": "Linie 49: Fahrtbehinderung in Richtung Hütteldorf, Bujattigasse. Voraussichtliche Dauer: 16:50 Uhr. Grund: Verkehrsunfall im Bereich Linzer Straße 422.",
+    "descriptionHTML": "<p><strong>Linie 49:</strong><br>Fahrtbehinderung in Richtung Hütteldorf, Bujattigasse.<br></p><p>Voraussichtliche Dauer: 16:50 Uhr.</p><p>Grund: Verkehrsunfall im Bereich Linzer Straße 422.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p><strong>Linie 49:</strong><br>Fahrtbehinderung in Richtung Hütteldorf, Bujattigasse.<br></p><p>Voraussichtliche Dauer: 16:50 Uhr.</p><p>Grund: Verkehrsunfall im Bereich Linzer Straße 422.</p>",
+       "descriptionPlain": "Linie 49: Fahrtbehinderung in Richtung Hütteldorf, Bujattigasse. Voraussichtliche Dauer: 16:50 Uhr. Grund: Verkehrsunfall im Bereich Linzer Straße 422.",
+       "title": "49: Verkehrsunfall"
+      }
+     }
+    ],
+    "location": "Linzer Straße 422",
+    "name": "I20261224-0019",
+    "owner": "WL",
+    "parentName": "I20261224-0019",
+    "priority": "1",
+    "reasonId": 12,
+    "reasonName": "Verkehrsunfall",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "49"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 149,
+      "lineName": "49",
+      "vehicleType": "ptTram"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-24T16:24:00.000+0100",
+     "lastUpdate": "2026-12-24T16:24:00.000+0100",
+     "start": "2026-12-24T16:23:00.000+0100"
+    },
+    "title": "49: Verkehrsunfall"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nVerkehrsunfall",
+    "name": "R1462-149",
+    "owner": "WL",
+    "parentName": "R1462-149",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "49"
+    ],
+    "relatedStops": [
+     1462
+    ],
+    "time": {
+     "end": "2026-12-24T17:25:00.000+0100",
+     "start": "2026-12-24T16:26:07.000+0100"
+    },
+    "title": "Fahrtbehinderung\nVerkehrsunfall"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nVerkehrsunfall",
+    "name": "R1465-149",
+    "owner": "WL",
+    "parentName": "R1465-149",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "49"
+    ],
+    "relatedStops": [
+     1465
+    ],
+    "time": {
+     "end": "2026-12-24T17:25:00.000+0100",
+     "start": "2026-12-24T16:26:07.000+0100"
+    },
+    "title": "Fahrtbehinderung\nVerkehrsunfall"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nVerkehrsunfall",
+    "name": "R1466-149",
+    "owner": "WL",
+    "parentName": "R1466-149",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "49"
+    ],
+    "relatedStops": [
+     1466
+    ],
+    "time": {
+     "end": "2026-12-24T17:25:00.000+0100",
+     "start": "2026-12-24T16:26:07.000+0100"
+    },
+    "title": "Fahrtbehinderung\nVerkehrsunfall"
    },
    {
     "alertCause": "undefined alert cause",
@@ -555,6 +668,29 @@
      "start": "2026-12-24T00:00:14.000+0100"
     },
     "title": "Bauarbeiten\nEinstieg Leberstraße vor S-Bahn-Gebäude"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nVerkehrsunfall",
+    "name": "R3376-149",
+    "owner": "WL",
+    "parentName": "R3376-149",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "49"
+    ],
+    "relatedStops": [
+     3376
+    ],
+    "time": {
+     "end": "2026-12-24T17:25:00.000+0100",
+     "start": "2026-12-24T16:26:10.000+0100"
+    },
+    "title": "Fahrtbehinderung\nVerkehrsunfall"
    },
    {
     "alertCause": "undefined alert cause",
