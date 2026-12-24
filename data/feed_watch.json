@@ -1,12 +1,12 @@
 {
  "version": 1,
  "description": "Feed-Wächter (scripts/feed_watch.py): the rules the last Update run broke, with the state the next run needs. A finding is a note; the feed is never changed. See docs/reference/feed_watch.md.",
- "updated": "2026-12-24T01:31:36.105082+00:00",
- "built": "2026-12-24T02:31:29+01:00",
+ "updated": "2026-12-24T02:08:54.306610+00:00",
+ "built": "2026-12-24T03:08:48+01:00",
  "findings": [],
  "rules": {},
  "previous_feed": {
-  "built": "2026-12-24T02:31:29+01:00",
+  "built": "2026-12-24T03:08:48+01:00",
   "items": [
    {
     "title": "N60: Verspätungen",
@@ -52,26 +52,6 @@
  },
  "seit_zu_frueh": [],
  "samples": [
-  {
-   "t": "2026-12-17T02:00:51.899230+00:00",
-   "raw": {
-    "wl-stoerungen": 10,
-    "wl-hinweise": 61,
-    "oebb": 132,
-    "baustellen-linien": 35,
-    "baustellen-punkte": 9
-   },
-   "discarded": {
-    "wl": 19,
-    "oebb": 111,
-    "baustellen": 40
-   },
-   "cache": {
-    "baustellen": 2,
-    "oebb": 9,
-    "wl": 45
-   }
-  },
   {
    "t": "2026-12-17T02:30:54.276052+00:00",
    "raw": {
@@ -6791,19 +6771,37 @@
     "oebb": 11,
     "wl": 37
    }
+  },
+  {
+   "t": "2026-12-24T02:08:54.306610+00:00",
+   "raw": {
+    "wl-stoerungen": 8,
+    "wl-hinweise": 41,
+    "oebb": 137,
+    "baustellen-linien": 27,
+    "baustellen-punkte": 7
+   },
+   "discarded": {
+    "wl": 9,
+    "oebb": 113,
+    "baustellen": 30
+   },
+   "cache": {
+    "baustellen": 2,
+    "oebb": 11,
+    "wl": 37
+   }
   }
  ],
  "fetch": {
   "wl": {
-   "last_ok": "2026-12-24T01:31:36.105082+00:00"
+   "last_ok": "2026-12-24T02:08:54.306610+00:00"
   },
   "oebb": {
-   "last_ok": "2026-12-24T01:31:36.105082+00:00"
+   "last_ok": "2026-12-24T02:08:54.306610+00:00"
   },
   "baustellen": {
-   "last_ok": "2026-12-24T01:01:56.170337+00:00",
-   "last_exit": 3,
-   "failing_since": "2026-12-24T01:31:36.105082+00:00"
+   "last_ok": "2026-12-24T02:08:54.306610+00:00"
   }
  }
 }
