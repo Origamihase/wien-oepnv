@@ -2,11 +2,18 @@
  "data": {
   "trafficInfoCategories": [
    {
+    "id": 2,
+    "name": "stoerunglang",
+    "refTrafficInfoCategoryGroupId": 1,
+    "title": "Störung Lang",
+    "trafficInfoNameList": "I20261224-0024"
+   },
+   {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R293-474, R3886-480, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R293-474, R3886-480, R2443-432, R1122-432, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -17,6 +24,97 @@
    }
   ],
   "trafficInfos": [
+   {
+    "alertCause": "emergency medical services",
+    "alertCauseId": 14,
+    "attributes": {
+     "relatedLineTypes": {
+      "32A": "ptBusCity"
+     }
+    },
+    "description": "Linie 32A: Fahrtbehinderung in Richtung Bahnhof Strebersdorf S. Voraussichtliche Dauer: 23:00 Uhr. Grund: Rettungseinsatz im Bereich Kainachgasse.",
+    "descriptionHTML": "<p>Linie 32A:<br>Fahrtbehinderung in Richtung Bahnhof Strebersdorf S.</p><p>Voraussichtliche Dauer: 23:00 Uhr.</p><p>Grund: Rettungseinsatz im Bereich Kainachgasse.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 32A:<br>Fahrtbehinderung in Richtung Bahnhof Strebersdorf S.</p><p>Voraussichtliche Dauer: 23:00 Uhr.</p><p>Grund: Rettungseinsatz im Bereich Kainachgasse.</p>",
+       "descriptionPlain": "Linie 32A: Fahrtbehinderung in Richtung Bahnhof Strebersdorf S. Voraussichtliche Dauer: 23:00 Uhr. Grund: Rettungseinsatz im Bereich Kainachgasse.",
+       "title": "32A: Rettungseinsatz"
+      }
+     }
+    ],
+    "location": "Kainachgasse",
+    "name": "I20261224-0024",
+    "owner": "WL",
+    "parentName": "I20261224-0024",
+    "priority": "1",
+    "reasonId": 9,
+    "reasonName": "Rettungseinsatz",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "32A"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 432,
+      "lineName": "32A",
+      "vehicleType": "ptBusCity"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-24T22:30:00.000+0100",
+     "lastUpdate": "2026-12-24T22:30:00.000+0100",
+     "start": "2026-12-24T22:28:00.000+0100"
+    },
+    "title": "32A: Rettungseinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
+    "name": "R1122-432",
+    "owner": "WL",
+    "parentName": "R1122-432",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "32A"
+    ],
+    "relatedStops": [
+     1122
+    ],
+    "time": {
+     "end": "2026-12-24T23:28:00.000+0100",
+     "start": "2026-12-24T22:28:44.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
+    "name": "R2443-432",
+    "owner": "WL",
+    "parentName": "R2443-432",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "32A"
+    ],
+    "relatedStops": [
+     2443
+    ],
+    "time": {
+     "end": "2026-12-24T23:28:00.000+0100",
+     "start": "2026-12-24T22:28:17.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+   },
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
