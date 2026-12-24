@@ -2,6 +2,13 @@
  "data": {
   "trafficInfoCategories": [
    {
+    "id": 2,
+    "name": "stoerunglang",
+    "refTrafficInfoCategoryGroupId": 1,
+    "title": "Störung Lang",
+    "trafficInfoNameList": "I20261224-0003-F01, I20261224-0003"
+   },
+   {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
@@ -17,6 +24,103 @@
    }
   ],
   "trafficInfos": [
+   {
+    "alertCause": "miscellaneous",
+    "alertCauseId": 137,
+    "attributes": {
+     "relatedLineTypes": {
+      "U4": "ptMetro"
+     }
+    },
+    "description": "Linie U4: Fahrtbehinderung in Richtung Heiligenstadt. Voraussichtliche Dauer: 07:15 Uhr. Grund: Betriebsstörung im Haltestellenbereich Braunschweiggasse.",
+    "descriptionHTML": "<p><strong>Linie U4:</strong><br>Fahrtbehinderung in Richtung Heiligenstadt.<br></p><p>Voraussichtliche Dauer: 07:15 Uhr.</p><p>Grund: Betriebsstörung im Haltestellenbereich Braunschweiggasse.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p><strong>Linie U4:</strong><br>Fahrtbehinderung in Richtung Heiligenstadt.<br></p><p>Voraussichtliche Dauer: 07:15 Uhr.</p><p>Grund: Betriebsstörung im Haltestellenbereich Braunschweiggasse.</p>",
+       "descriptionPlain": "Linie U4: Fahrtbehinderung in Richtung Heiligenstadt. Voraussichtliche Dauer: 07:15 Uhr. Grund: Betriebsstörung im Haltestellenbereich Braunschweiggasse.",
+       "title": "U4: Betriebsstörung"
+      }
+     }
+    ],
+    "name": "I20261224-0003",
+    "owner": "WL",
+    "parentName": "I20261224-0003",
+    "priority": "1",
+    "reasonId": 14,
+    "reasonName": "Betriebsstörung",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "U4"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 304,
+      "lineName": "U4",
+      "vehicleType": "ptMetro"
+     }
+    ],
+    "relatedStops": [
+     4407
+    ],
+    "status": "resolved",
+    "time": {
+     "created": "2026-12-24T06:56:00.000+0100",
+     "end": "2026-12-24T06:59:00.000+0100",
+     "lastUpdate": "2026-12-24T06:59:00.000+0100",
+     "resume": "2026-12-24T06:59:00.000+0100",
+     "start": "2026-12-24T06:55:00.000+0100"
+    },
+    "title": "U4: Betriebsstörung"
+   },
+   {
+    "alertCause": "miscellaneous",
+    "alertCauseId": 137,
+    "attributes": {
+     "relatedLineTypes": {
+      "U4": "ptMetro"
+     }
+    },
+    "description": "Linie U4: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie U4: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie U4: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie U4: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "U4: Betriebsstörung"
+      }
+     }
+    ],
+    "name": "I20261224-0003-F01",
+    "owner": "WL",
+    "parentName": "I20261224-0003",
+    "priority": "1",
+    "reasonId": 14,
+    "reasonName": "Betriebsstörung",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "U4"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 304,
+      "lineName": "U4",
+      "vehicleType": "ptMetro"
+     }
+    ],
+    "relatedStops": [
+     4407
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-24T06:59:00.000+0100",
+     "lastUpdate": "2026-12-24T06:59:00.000+0100",
+     "resume": "2026-12-24T06:59:00.000+0100",
+     "start": "2026-12-24T06:55:00.000+0100"
+    },
+    "title": "U4: Betriebsstörung"
+   },
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
