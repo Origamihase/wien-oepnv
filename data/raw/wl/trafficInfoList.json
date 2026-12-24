@@ -6,7 +6,7 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261224-0005-F01, I20261224-0006"
+    "trafficInfoNameList": "I20261224-0007-F01"
    },
    {
     "id": 3,
@@ -25,100 +25,52 @@
   ],
   "trafficInfos": [
    {
-    "alertCause": "accident",
-    "alertCauseId": 77,
+    "alertCause": "emergency medical services",
+    "alertCauseId": 14,
     "attributes": {
      "relatedLineTypes": {
-      "52": "ptTram"
+      "U6": "ptMetro"
      }
     },
-    "description": "Linie 52: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 52: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "description": "Linie U6: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie U6: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p>Linie 52: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 52: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "52: Verkehrsunfall"
+       "descriptionHtml": "<p>Linie U6: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie U6: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "U6: Rettungseinsatz"
       }
      }
     ],
-    "name": "I20261224-0005-F01",
+    "name": "I20261224-0007-F01",
     "owner": "WL",
-    "parentName": "I20261224-0005",
+    "parentName": "I20261224-0007",
     "priority": "1",
-    "reasonId": 12,
-    "reasonName": "Verkehrsunfall",
+    "reasonId": 9,
+    "reasonName": "Rettungseinsatz",
     "refTrafficInfoCategoryId": 2,
     "relatedLines": [
-     "52"
+     "U6"
     ],
     "relatedLinesDetails": [
      {
-      "lineId": 152,
-      "lineName": "52",
-      "vehicleType": "ptTram"
+      "lineId": 306,
+      "lineName": "U6",
+      "vehicleType": "ptMetro"
      }
     ],
     "relatedStops": [
-     1544
+     4619
     ],
     "status": "active",
     "time": {
-     "created": "2026-12-24T07:58:00.000+0100",
-     "lastUpdate": "2026-12-24T07:58:00.000+0100",
-     "resume": "2026-12-24T07:58:00.000+0100",
-     "start": "2026-12-24T07:42:00.000+0100"
+     "created": "2026-12-24T09:23:00.000+0100",
+     "lastUpdate": "2026-12-24T09:23:00.000+0100",
+     "resume": "2026-12-24T09:23:00.000+0100",
+     "start": "2026-12-24T09:14:00.000+0100"
     },
-    "title": "52: Verkehrsunfall"
-   },
-   {
-    "alertCause": "accident",
-    "alertCauseId": 77,
-    "attributes": {
-     "relatedLineTypes": {
-      "64A": "ptBusCity"
-     }
-    },
-    "description": "Linie 64A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsunfall.",
-    "descriptionHTML": "<p>Linie 64A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Verkehrsunfall.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 64A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Verkehrsunfall.</p>",
-       "descriptionPlain": "Linie 64A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsunfall.",
-       "title": "64A: Verkehrsunfall"
-      }
-     }
-    ],
-    "name": "I20261224-0006",
-    "owner": "WL",
-    "parentName": "I20261224-0006",
-    "priority": "1",
-    "reasonId": 12,
-    "reasonName": "Verkehrsunfall",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "64A"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 464,
-      "lineName": "64A",
-      "vehicleType": "ptBusCity"
-     }
-    ],
-    "relatedStops": [
-     3912
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-24T08:20:00.000+0100",
-     "lastUpdate": "2026-12-24T08:20:00.000+0100",
-     "resume": "2026-12-24T08:19:00.000+0100",
-     "start": "2026-12-24T08:19:00.000+0100"
-    },
-    "title": "64A: Verkehrsunfall"
+    "title": "U6: Rettungseinsatz"
    },
    {
     "alertCause": "undefined alert cause",
