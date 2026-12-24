@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261224-0009, I20261224-0010"
+    "trafficInfoNameList": "I20261224-0009, I20261224-0010-F01"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R293-474, R3886-480, R1685-459, R1692-459, R1689-459, R1687-459, R771-414, R699-414, R773-414, R2422-118, R3608-118, R3609-118, R3607-118, R284-118, R2750-118, R2620-118, R405-111, R404-111, R408-111, R406-111, R1932-111, R1931-111, R1930-111, R1933-111, R3435-111, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R293-474, R3886-480, R1689-459, R1685-459, R1687-459, R1692-459, R699-414, R771-414, R773-414, R3608-118, R3607-118, R3609-118, R2422-118, R284-118, R2620-118, R2750-118, R405-111, R404-111, R406-111, R408-111, R1930-111, R1933-111, R1932-111, R1931-111, R3435-111, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -77,18 +77,18 @@
       "11": "ptTram"
      }
     },
-    "description": "Linie 11: Fahrtbehinderung in Richtung Kaiserebersdorf, Zinnergasse. Voraussichtliche Dauer: 11:50 Uhr. Grund: Rettungseinsatz im Haltestellenbereich Raxstraße.",
-    "descriptionHTML": "<p><strong>Linie 11:</strong><br>Fahrtbehinderung in Richtung Kaiserebersdorf, Zinnergasse.<br></p><p>Voraussichtliche Dauer: 11:50 Uhr.</p><p>Grund: Rettungseinsatz im Haltestellenbereich Raxstraße.</p>",
+    "description": "Linie 11: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 11: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p><strong>Linie 11:</strong><br>Fahrtbehinderung in Richtung Kaiserebersdorf, Zinnergasse.<br></p><p>Voraussichtliche Dauer: 11:50 Uhr.</p><p>Grund: Rettungseinsatz im Haltestellenbereich Raxstraße.</p>",
-       "descriptionPlain": "Linie 11: Fahrtbehinderung in Richtung Kaiserebersdorf, Zinnergasse. Voraussichtliche Dauer: 11:50 Uhr. Grund: Rettungseinsatz im Haltestellenbereich Raxstraße.",
+       "descriptionHtml": "<p>Linie 11: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 11: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
        "title": "11: Rettungseinsatz"
       }
      }
     ],
-    "name": "I20261224-0010",
+    "name": "I20261224-0010-F01",
     "owner": "WL",
     "parentName": "I20261224-0010",
     "priority": "1",
@@ -110,8 +110,9 @@
     ],
     "status": "active",
     "time": {
-     "created": "2026-12-24T11:29:00.000+0100",
-     "lastUpdate": "2026-12-24T11:29:00.000+0100",
+     "created": "2026-12-24T11:46:00.000+0100",
+     "lastUpdate": "2026-12-24T11:46:00.000+0100",
+     "resume": "2026-12-24T11:46:00.000+0100",
      "start": "2026-12-24T11:26:00.000+0100"
     },
     "title": "11: Rettungseinsatz"
