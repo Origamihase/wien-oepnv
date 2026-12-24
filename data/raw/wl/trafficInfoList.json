@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261224-0016-F01, I20261224-0013-F02"
+    "trafficInfoNameList": "I20261224-0016-F01, I20261224-0017"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R293-474, R3886-480, R3608-118, R3609-118, R3607-118, R2422-118, R2750-118, R2620-118, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R293-474, R3886-480, R1735-162, R1737-162, R1616-162, R1738-162, R1615-160, R1616-160, R1617-160, R1618-160, R1619-160, R1620-160, R1606-160, R1629-160, R1630-160, R1631-160, R1632-160, R1633-160, R1607-160, R1625-160, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -24,54 +24,6 @@
    }
   ],
   "trafficInfos": [
-   {
-    "alertCause": "police activity",
-    "alertCauseId": 3,
-    "attributes": {
-     "relatedLineTypes": {
-      "11": "ptTram"
-     }
-    },
-    "description": "Linie 11: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 11: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 11: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 11: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "11: Polizeieinsatz"
-      }
-     }
-    ],
-    "name": "I20261224-0013-F02",
-    "owner": "WL",
-    "parentName": "I20261224-0013",
-    "priority": "1",
-    "reasonId": 47,
-    "reasonName": "Polizeieinsatz",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "11"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 111,
-      "lineName": "11",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "relatedStops": [
-     3435
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-24T14:03:00.000+0100",
-     "end": "2026-12-24T15:39:00.000+0100",
-     "lastUpdate": "2026-12-24T15:04:00.000+0100",
-     "start": "2026-12-24T13:48:00.000+0100"
-    },
-    "title": "11: Polizeieinsatz"
-   },
    {
     "alertCause": "police activity",
     "alertCauseId": 3,
@@ -121,73 +73,465 @@
     "title": "U4: Polizeieinsatz"
    },
    {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nVerkehrsunfall",
-    "name": "R2422-118",
+    "alertCause": "emergency medical services",
+    "alertCauseId": 14,
+    "attributes": {
+     "relatedLineTypes": {
+      "62": "ptTram"
+     }
+    },
+    "description": "Linie 62: Fahrtbehinderung in Richtung Lainz, Wolkersbergenstraße. Voraussichtliche Dauer: 16:00 Uhr. Grund: Rettungseinsatz im Haltestellenbereich Speising, Hermesstraße.",
+    "descriptionHTML": "<p><strong>Linie 62:</strong><br>Fahrtbehinderung in Richtung Lainz, Wolkersbergenstraße.<br></p><p>Voraussichtliche Dauer: 16:00 Uhr.</p><p>Grund: Rettungseinsatz im Haltestellenbereich Speising, Hermesstraße.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p><strong>Linie 62:</strong><br>Fahrtbehinderung in Richtung Lainz, Wolkersbergenstraße.<br></p><p>Voraussichtliche Dauer: 16:00 Uhr.</p><p>Grund: Rettungseinsatz im Haltestellenbereich Speising, Hermesstraße.</p>",
+       "descriptionPlain": "Linie 62: Fahrtbehinderung in Richtung Lainz, Wolkersbergenstraße. Voraussichtliche Dauer: 16:00 Uhr. Grund: Rettungseinsatz im Haltestellenbereich Speising, Hermesstraße.",
+       "title": "62: Rettungseinsatz"
+      }
+     }
+    ],
+    "name": "I20261224-0017",
     "owner": "WL",
-    "parentName": "R2422-118",
+    "parentName": "I20261224-0017",
     "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
+    "reasonId": 9,
+    "reasonName": "Rettungseinsatz",
+    "refTrafficInfoCategoryId": 2,
     "relatedLines": [
-     "18"
+     "62"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 162,
+      "lineName": "62",
+      "vehicleType": "ptTram"
+     }
     ],
     "relatedStops": [
-     2422
+     1616
     ],
+    "status": "active",
     "time": {
-     "end": "2026-12-24T15:45:00.000+0100",
-     "start": "2026-12-24T10:20:35.000+0100"
+     "created": "2026-12-24T15:41:00.000+0100",
+     "lastUpdate": "2026-12-24T15:41:00.000+0100",
+     "start": "2026-12-24T15:40:00.000+0100"
     },
-    "title": "Fahrtbehinderung\nVerkehrsunfall"
+    "title": "62: Rettungseinsatz"
    },
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nVerkehrsunfall",
-    "name": "R2620-118",
+    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
+    "name": "R1606-160",
     "owner": "WL",
-    "parentName": "R2620-118",
+    "parentName": "R1606-160",
     "priority": "1",
     "reasonId": 0,
     "reasonName": "undefined",
     "refTrafficInfoCategoryId": 3,
     "relatedLines": [
-     "18"
+     "60"
     ],
     "relatedStops": [
-     2620
+     1606
     ],
     "time": {
-     "end": "2026-12-24T15:45:00.000+0100",
-     "start": "2026-12-24T10:21:04.000+0100"
+     "end": "2026-12-24T16:49:00.000+0100",
+     "start": "2026-12-24T15:50:08.000+0100"
     },
-    "title": "Fahrtbehinderung\nVerkehrsunfall"
+    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
    },
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nVerkehrsunfall",
-    "name": "R2750-118",
+    "description": "Betriebsstörung\nBetrieb ab Hofwiesengasse",
+    "name": "R1607-160",
     "owner": "WL",
-    "parentName": "R2750-118",
+    "parentName": "R1607-160",
     "priority": "1",
     "reasonId": 0,
     "reasonName": "undefined",
     "refTrafficInfoCategoryId": 3,
     "relatedLines": [
-     "18"
+     "60"
     ],
     "relatedStops": [
-     2750
+     1607
     ],
     "time": {
-     "end": "2026-12-24T15:45:00.000+0100",
-     "start": "2026-12-24T10:21:04.000+0100"
+     "end": "2026-12-24T16:49:00.000+0100",
+     "start": "2026-12-24T15:50:38.000+0100"
     },
-    "title": "Fahrtbehinderung\nVerkehrsunfall"
+    "title": "Betriebsstörung\nBetrieb ab Hofwiesengasse"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
+    "name": "R1615-160",
+    "owner": "WL",
+    "parentName": "R1615-160",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "60"
+    ],
+    "relatedStops": [
+     1615
+    ],
+    "time": {
+     "end": "2026-12-24T16:49:00.000+0100",
+     "start": "2026-12-24T15:50:08.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
+    "name": "R1616-160",
+    "owner": "WL",
+    "parentName": "R1616-160",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "60"
+    ],
+    "relatedStops": [
+     1616
+    ],
+    "time": {
+     "end": "2026-12-24T16:49:00.000+0100",
+     "start": "2026-12-24T15:50:08.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
+    "name": "R1616-162",
+    "owner": "WL",
+    "parentName": "R1616-162",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "62"
+    ],
+    "relatedStops": [
+     1616
+    ],
+    "time": {
+     "end": "2026-12-24T16:48:00.000+0100",
+     "start": "2026-12-24T15:49:08.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
+    "name": "R1617-160",
+    "owner": "WL",
+    "parentName": "R1617-160",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "60"
+    ],
+    "relatedStops": [
+     1617
+    ],
+    "time": {
+     "end": "2026-12-24T16:49:00.000+0100",
+     "start": "2026-12-24T15:50:08.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
+    "name": "R1618-160",
+    "owner": "WL",
+    "parentName": "R1618-160",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "60"
+    ],
+    "relatedStops": [
+     1618
+    ],
+    "time": {
+     "end": "2026-12-24T16:49:00.000+0100",
+     "start": "2026-12-24T15:50:08.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
+    "name": "R1619-160",
+    "owner": "WL",
+    "parentName": "R1619-160",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "60"
+    ],
+    "relatedStops": [
+     1619
+    ],
+    "time": {
+     "end": "2026-12-24T16:49:00.000+0100",
+     "start": "2026-12-24T15:50:08.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
+    "name": "R1620-160",
+    "owner": "WL",
+    "parentName": "R1620-160",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "60"
+    ],
+    "relatedStops": [
+     1620
+    ],
+    "time": {
+     "end": "2026-12-24T16:49:00.000+0100",
+     "start": "2026-12-24T15:50:08.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Betriebsstörung\nBetrieb ab Hofwiesengasse",
+    "name": "R1625-160",
+    "owner": "WL",
+    "parentName": "R1625-160",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "60"
+    ],
+    "relatedStops": [
+     1625
+    ],
+    "time": {
+     "end": "2026-12-24T16:49:00.000+0100",
+     "start": "2026-12-24T15:50:38.000+0100"
+    },
+    "title": "Betriebsstörung\nBetrieb ab Hofwiesengasse"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Betriebsstörung\nBetrieb ab Hofwiesengasse",
+    "name": "R1629-160",
+    "owner": "WL",
+    "parentName": "R1629-160",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "60"
+    ],
+    "relatedStops": [
+     1629
+    ],
+    "time": {
+     "end": "2026-12-24T16:49:00.000+0100",
+     "start": "2026-12-24T15:50:38.000+0100"
+    },
+    "title": "Betriebsstörung\nBetrieb ab Hofwiesengasse"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Betriebsstörung\nBetrieb ab Hofwiesengasse",
+    "name": "R1630-160",
+    "owner": "WL",
+    "parentName": "R1630-160",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "60"
+    ],
+    "relatedStops": [
+     1630
+    ],
+    "time": {
+     "end": "2026-12-24T16:49:00.000+0100",
+     "start": "2026-12-24T15:50:38.000+0100"
+    },
+    "title": "Betriebsstörung\nBetrieb ab Hofwiesengasse"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Betriebsstörung\nBetrieb ab Hofwiesengasse",
+    "name": "R1631-160",
+    "owner": "WL",
+    "parentName": "R1631-160",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "60"
+    ],
+    "relatedStops": [
+     1631
+    ],
+    "time": {
+     "end": "2026-12-24T16:49:00.000+0100",
+     "start": "2026-12-24T15:50:38.000+0100"
+    },
+    "title": "Betriebsstörung\nBetrieb ab Hofwiesengasse"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Betriebsstörung\nBetrieb ab Hofwiesengasse",
+    "name": "R1632-160",
+    "owner": "WL",
+    "parentName": "R1632-160",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "60"
+    ],
+    "relatedStops": [
+     1632
+    ],
+    "time": {
+     "end": "2026-12-24T16:49:00.000+0100",
+     "start": "2026-12-24T15:50:38.000+0100"
+    },
+    "title": "Betriebsstörung\nBetrieb ab Hofwiesengasse"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Betriebsstörung\nBetrieb ab Hofwiesengasse",
+    "name": "R1633-160",
+    "owner": "WL",
+    "parentName": "R1633-160",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "60"
+    ],
+    "relatedStops": [
+     1633
+    ],
+    "time": {
+     "end": "2026-12-24T16:49:00.000+0100",
+     "start": "2026-12-24T15:50:38.000+0100"
+    },
+    "title": "Betriebsstörung\nBetrieb ab Hofwiesengasse"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Rettungseinsatz\nBetrieb ab Hofwiesengasse",
+    "name": "R1735-162",
+    "owner": "WL",
+    "parentName": "R1735-162",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "62"
+    ],
+    "relatedStops": [
+     1735
+    ],
+    "time": {
+     "end": "2026-12-24T16:48:00.000+0100",
+     "start": "2026-12-24T15:41:05.000+0100"
+    },
+    "title": "Rettungseinsatz\nBetrieb ab Hofwiesengasse"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Rettungseinsatz\nBetrieb ab Hofwiesengasse",
+    "name": "R1737-162",
+    "owner": "WL",
+    "parentName": "R1737-162",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "62"
+    ],
+    "relatedStops": [
+     1737
+    ],
+    "time": {
+     "end": "2026-12-24T16:48:00.000+0100",
+     "start": "2026-12-24T15:41:05.000+0100"
+    },
+    "title": "Rettungseinsatz\nBetrieb ab Hofwiesengasse"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Rettungseinsatz\nBetrieb ab Hofwiesengasse",
+    "name": "R1738-162",
+    "owner": "WL",
+    "parentName": "R1738-162",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "62"
+    ],
+    "relatedStops": [
+     1738
+    ],
+    "time": {
+     "end": "2026-12-24T16:48:00.000+0100",
+     "start": "2026-12-24T15:49:36.000+0100"
+    },
+    "title": "Rettungseinsatz\nBetrieb ab Hofwiesengasse"
    },
    {
     "alertCause": "undefined alert cause",
@@ -211,75 +555,6 @@
      "start": "2026-12-24T00:00:14.000+0100"
     },
     "title": "Bauarbeiten\nEinstieg Leberstraße vor S-Bahn-Gebäude"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nVerkehrsunfall",
-    "name": "R3607-118",
-    "owner": "WL",
-    "parentName": "R3607-118",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "18"
-    ],
-    "relatedStops": [
-     3607
-    ],
-    "time": {
-     "end": "2026-12-24T15:45:00.000+0100",
-     "start": "2026-12-24T10:20:35.000+0100"
-    },
-    "title": "Fahrtbehinderung\nVerkehrsunfall"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nVerkehrsunfall",
-    "name": "R3608-118",
-    "owner": "WL",
-    "parentName": "R3608-118",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "18"
-    ],
-    "relatedStops": [
-     3608
-    ],
-    "time": {
-     "end": "2026-12-24T15:45:00.000+0100",
-     "start": "2026-12-24T10:20:35.000+0100"
-    },
-    "title": "Fahrtbehinderung\nVerkehrsunfall"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nVerkehrsunfall",
-    "name": "R3609-118",
-    "owner": "WL",
-    "parentName": "R3609-118",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "18"
-    ],
-    "relatedStops": [
-     3609
-    ],
-    "time": {
-     "end": "2026-12-24T15:45:00.000+0100",
-     "start": "2026-12-24T10:20:35.000+0100"
-    },
-    "title": "Fahrtbehinderung\nVerkehrsunfall"
    },
    {
     "alertCause": "undefined alert cause",

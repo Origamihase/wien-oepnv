@@ -2,7 +2,7 @@
   "archive_years": [],
   "ausfaelle": {
     "by_direction": {
-      "Meidling": 1163,
+      "Meidling": 1164,
       "Praterstern": 911
     },
     "by_hour": {
@@ -21,7 +21,7 @@
       "12": 72,
       "13": 76,
       "14": 83,
-      "15": 126,
+      "15": 127,
       "16": 97,
       "17": 118,
       "18": 113,
@@ -32,7 +32,7 @@
       "23": 88
     },
     "by_line": {
-      "CJX9": 476,
+      "CJX9": 477,
       "R3": 22,
       "R4": 1,
       "REX1": 156,
@@ -46,21 +46,21 @@
     },
     "by_weekday": {
       "Di": 316,
-      "Do": 354,
+      "Do": 355,
       "Fr": 410,
       "Mi": 343,
       "Mo": 306,
       "Sa": 165,
       "So": 180
     },
-    "total": 2074
+    "total": 2075
   },
-  "generated_at": "2026-12-24T15:30:44+01:00",
+  "generated_at": "2026-12-24T16:01:13+01:00",
   "schema_version": 1,
   "stammstrecke": {
     "avg_delay_minutes": 0.83,
     "by_direction": {
-      "Meidling": 9104,
+      "Meidling": 9105,
       "Praterstern": 3830
     },
     "by_hour_avg": {
@@ -102,19 +102,19 @@
       "corridor_silence_hours": 8.0,
       "directions": {
         "Meidling": {
-          "last_seen": "2026-12-24T15:17:00+01:00",
+          "last_seen": "2026-12-24T15:47:00+01:00",
           "peer_rows_since": 0,
           "rows_in_window": 1174
         },
         "Praterstern": {
           "last_seen": "2026-08-14T13:57:00+02:00",
-          "peer_rows_since": 5254,
+          "peer_rows_since": 5255,
           "rows_in_window": 0
         }
       },
       "peer_rows_required": 6,
       "poll": {
-        "last_success": "2026-12-24T15:30:34+01:00",
+        "last_success": "2026-12-24T16:01:02+01:00",
         "stale_hours": 3.0
       },
       "silence_hours": 1.0,
@@ -128,7 +128,7 @@
     "max_delay_minutes": 203.0,
     "threshold_exceedances": 166,
     "threshold_minutes": 9.0,
-    "total_observations": 12934
+    "total_observations": 12935
   },
   "stoerungen": {
     "by_hour": {
@@ -148,7 +148,7 @@
       "13": 468,
       "14": 477,
       "15": 491,
-      "16": 507,
+      "16": 509,
       "17": 441,
       "18": 464,
       "19": 365,
@@ -160,19 +160,19 @@
     "by_provider": {
       "Stadt Wien – Baustellen": 180,
       "VOR/VAO": 13,
-      "Wiener Linien": 6885,
+      "Wiener Linien": 6887,
       "ÖBB": 363
     },
     "by_weekday": {
       "Di": 1105,
-      "Do": 1241,
+      "Do": 1243,
       "Fr": 1218,
       "Mi": 1124,
       "Mo": 1002,
       "Sa": 956,
       "So": 795
     },
-    "total": 7441
+    "total": 7443
   },
   "year": 2026
 }
