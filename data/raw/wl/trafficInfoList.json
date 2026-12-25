@@ -6,7 +6,7 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261225-0004-F01, I20261225-0005"
+    "trafficInfoNameList": "I20261225-0005, I20261225-0006"
    },
    {
     "id": 3,
@@ -24,54 +24,6 @@
    }
   ],
   "trafficInfos": [
-   {
-    "alertCause": "emergency medical services",
-    "alertCauseId": 14,
-    "attributes": {
-     "relatedLineTypes": {
-      "U6": "ptMetro"
-     }
-    },
-    "description": "Linie U6: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie U6: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie U6: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie U6: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "U6: Rettungseinsatz"
-      }
-     }
-    ],
-    "name": "I20261225-0004-F01",
-    "owner": "WL",
-    "parentName": "I20261225-0004",
-    "priority": "1",
-    "reasonId": 9,
-    "reasonName": "Rettungseinsatz",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "U6"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 306,
-      "lineName": "U6",
-      "vehicleType": "ptMetro"
-     }
-    ],
-    "relatedStops": [
-     4639
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-25T11:46:00.000+0100",
-     "lastUpdate": "2026-12-25T11:46:00.000+0100",
-     "resume": "2026-12-25T11:46:00.000+0100",
-     "start": "2026-12-25T11:26:00.000+0100"
-    },
-    "title": "U6: Rettungseinsatz"
-   },
    {
     "alertCause": "defective vehicle",
     "alertCauseId": 53,
@@ -116,6 +68,54 @@
      "start": "2026-12-25T12:43:00.000+0100"
     },
     "title": "U4: Verspätungen"
+   },
+   {
+    "alertCause": "emergency medical services",
+    "alertCauseId": 14,
+    "attributes": {
+     "relatedLineTypes": {
+      "7A": "ptBusCity"
+     }
+    },
+    "description": "Linie 7A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Rettungseinsatz im Haltestellenbereich Reumannplatz U.",
+    "descriptionHTML": "<p>Linie 7A:<br>Unregelmäßige Intervalle in beiden Richtungen.</p><p>Grund: Rettungseinsatz im Haltestellenbereich Reumannplatz U.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 7A:<br>Unregelmäßige Intervalle in beiden Richtungen.</p><p>Grund: Rettungseinsatz im Haltestellenbereich Reumannplatz U.</p>",
+       "descriptionPlain": "Linie 7A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Rettungseinsatz im Haltestellenbereich Reumannplatz U.",
+       "title": "7A: Rettungseinsatz"
+      }
+     }
+    ],
+    "name": "I20261225-0006",
+    "owner": "WL",
+    "parentName": "I20261225-0006",
+    "priority": "1",
+    "reasonId": 9,
+    "reasonName": "Rettungseinsatz",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "7A"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 407,
+      "lineName": "7A",
+      "vehicleType": "ptBusCity"
+     }
+    ],
+    "relatedStops": [
+     2579
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-25T13:04:00.000+0100",
+     "lastUpdate": "2026-12-25T13:04:00.000+0100",
+     "resume": "2026-12-25T12:28:00.000+0100",
+     "start": "2026-12-25T12:28:00.000+0100"
+    },
+    "title": "7A: Rettungseinsatz"
    },
    {
     "alertCause": "undefined alert cause",
