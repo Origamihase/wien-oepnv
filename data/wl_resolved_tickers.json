@@ -2,5 +2,46 @@
  "version": 1,
  "description": "Display-board tickers (stoerungkurz) of Wiener-Linien incidents WL marked resolved. src/providers/wl_resolved.py drops them while WL still sends them; key = name|start|title. owners: name|start of each ticker -> the incident its start dates, the ticker's title then and, for a ticker rewritten for a newer incident, that incident's begin (rewritten_starts).",
  "tickers": [],
- "owners": {}
+ "owners": {
+  "R2159-131|2026-12-25T14:16:37.000+0100": {
+   "incident": "I20261225-0008",
+   "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
+  },
+  "R2169-131|2026-12-25T14:23:08.000+0100": {
+   "incident": "I20261225-0008",
+   "title": "Fremdunfall\nBetrieb ab Floridsdorf < >"
+  },
+  "R2171-131|2026-12-25T14:23:38.000+0100": {
+   "incident": "I20261225-0008",
+   "title": "Fremdunfall\nBetrieb ab Floridsdorf < >"
+  },
+  "R2189-131|2026-12-25T14:25:08.000+0100": {
+   "incident": "I20261225-0008",
+   "title": "Fremdunfall\nBetrieb ab Friedrich-Engels Platz"
+  },
+  "R2190-131|2026-12-25T14:25:08.000+0100": {
+   "incident": "I20261225-0008",
+   "title": "Fremdunfall\nBetrieb ab Friedrich-Engels Platz"
+  },
+  "R2193-131|2026-12-25T14:16:37.000+0100": {
+   "incident": "I20261225-0008",
+   "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
+  },
+  "R2195-131|2026-12-25T14:16:37.000+0100": {
+   "incident": "I20261225-0008",
+   "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
+  },
+  "R2196-131|2026-12-25T14:16:37.000+0100": {
+   "incident": "I20261225-0008",
+   "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
+  },
+  "R321-131|2026-12-25T14:16:35.000+0100": {
+   "incident": "I20261225-0008",
+   "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
+  },
+  "R322-131|2026-12-25T14:16:35.000+0100": {
+   "incident": "I20261225-0008",
+   "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
+  }
+ }
 }
