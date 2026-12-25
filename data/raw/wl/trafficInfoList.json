@@ -2,6 +2,13 @@
  "data": {
   "trafficInfoCategories": [
    {
+    "id": 2,
+    "name": "stoerunglang",
+    "refTrafficInfoCategoryGroupId": 1,
+    "title": "Störung Lang",
+    "trafficInfoNameList": "I20261225-0004"
+   },
+   {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
@@ -17,6 +24,53 @@
    }
   ],
   "trafficInfos": [
+   {
+    "alertCause": "emergency medical services",
+    "alertCauseId": 14,
+    "attributes": {
+     "relatedLineTypes": {
+      "U6": "ptMetro"
+     }
+    },
+    "description": "Die Linie U6 fährt derzeit zwischen den Stationen Am Schöpfwerk und Alterlaa in beiden Richtungen über Gleis 2 und fährt daher unregelmäßig. Voraussichtliche Dauer: 12:00 Uhr. Grund: Rettungseinsatz im Haltestellenbereich Am Schöpfwerk.",
+    "descriptionHTML": "<p>Die Linie U6 fährt derzeit zwischen den Stationen Am Schöpfwerk und Alterlaa in beiden Richtungen über Gleis 2 und fährt daher unregelmäßig.</p><p>Voraussichtliche Dauer: 12:00 Uhr.</p><p>Grund: Rettungseinsatz im Haltestellenbereich Am Schöpfwerk.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Die Linie U6 fährt derzeit zwischen den Stationen Am Schöpfwerk und Alterlaa in beiden Richtungen über Gleis 2 und fährt daher unregelmäßig.</p><p>Voraussichtliche Dauer: 12:00 Uhr.</p><p>Grund: Rettungseinsatz im Haltestellenbereich Am Schöpfwerk.</p>",
+       "descriptionPlain": "Die Linie U6 fährt derzeit zwischen den Stationen Am Schöpfwerk und Alterlaa in beiden Richtungen über Gleis 2 und fährt daher unregelmäßig. Voraussichtliche Dauer: 12:00 Uhr. Grund: Rettungseinsatz im Haltestellenbereich Am Schöpfwerk.",
+       "title": "U6: Rettungseinsatz"
+      }
+     }
+    ],
+    "name": "I20261225-0004",
+    "owner": "WL",
+    "parentName": "I20261225-0004",
+    "priority": "1",
+    "reasonId": 9,
+    "reasonName": "Rettungseinsatz",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "U6"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 306,
+      "lineName": "U6",
+      "vehicleType": "ptMetro"
+     }
+    ],
+    "relatedStops": [
+     4639
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-25T11:27:00.000+0100",
+     "lastUpdate": "2026-12-25T11:27:00.000+0100",
+     "start": "2026-12-25T11:26:00.000+0100"
+    },
+    "title": "U6: Rettungseinsatz"
+   },
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
