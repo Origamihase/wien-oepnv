@@ -2,6 +2,13 @@
  "data": {
   "trafficInfoCategories": [
    {
+    "id": 2,
+    "name": "stoerunglang",
+    "refTrafficInfoCategoryGroupId": 1,
+    "title": "Störung Lang",
+    "trafficInfoNameList": "I20261225-0001"
+   },
+   {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
@@ -17,6 +24,53 @@
    }
   ],
   "trafficInfos": [
+   {
+    "alertCause": "police activity",
+    "alertCauseId": 3,
+    "attributes": {
+     "relatedLineTypes": {
+      "U6": "ptMetro"
+     }
+    },
+    "description": "Die Linie U6 fährt derzeit zwischen den Stationen Längenfeldgasse und Niederhofstraße in beiden Richtungen über Gleis 2 und fährt daher unregelmäßig. Voraussichtliche Dauer: 01:55 Uhr. Grund: Polizeieinsatz im Haltestellenbereich Längenfeldgasse.",
+    "descriptionHTML": "<p>Die Linie U6 fährt derzeit zwischen den Stationen Längenfeldgasse und Niederhofstraße in beiden Richtungen über Gleis 2 und fährt daher unregelmäßig.</p><p>Voraussichtliche Dauer: 01:55 Uhr.</p><p>Grund: Polizeieinsatz im Haltestellenbereich Längenfeldgasse.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Die Linie U6 fährt derzeit zwischen den Stationen Längenfeldgasse und Niederhofstraße in beiden Richtungen über Gleis 2 und fährt daher unregelmäßig.</p><p>Voraussichtliche Dauer: 01:55 Uhr.</p><p>Grund: Polizeieinsatz im Haltestellenbereich Längenfeldgasse.</p>",
+       "descriptionPlain": "Die Linie U6 fährt derzeit zwischen den Stationen Längenfeldgasse und Niederhofstraße in beiden Richtungen über Gleis 2 und fährt daher unregelmäßig. Voraussichtliche Dauer: 01:55 Uhr. Grund: Polizeieinsatz im Haltestellenbereich Längenfeldgasse.",
+       "title": "U6: Polizeieinsatz"
+      }
+     }
+    ],
+    "name": "I20261225-0001",
+    "owner": "WL",
+    "parentName": "I20261225-0001",
+    "priority": "1",
+    "reasonId": 47,
+    "reasonName": "Polizeieinsatz",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "U6"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 306,
+      "lineName": "U6",
+      "vehicleType": "ptMetro"
+     }
+    ],
+    "relatedStops": [
+     4617
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-25T01:24:00.000+0100",
+     "lastUpdate": "2026-12-25T01:24:00.000+0100",
+     "start": "2026-12-25T01:22:00.000+0100"
+    },
+    "title": "U6: Polizeieinsatz"
+   },
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
