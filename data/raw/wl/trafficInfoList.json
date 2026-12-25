@@ -6,7 +6,7 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261225-0007-F02, I20261225-0008-F01, I20261225-0010-F01"
+    "trafficInfoNameList": "I20261225-0008-F01, I20261225-0010-F01, I20261225-0007-F02"
    },
    {
     "id": 3,
@@ -63,11 +63,12 @@
     "relatedStops": [
      3187
     ],
-    "status": "active",
+    "status": "resolved",
     "time": {
      "created": "2026-12-25T14:29:00.000+0100",
      "end": "2026-12-25T15:57:00.000+0100",
-     "lastUpdate": "2026-12-25T14:51:00.000+0100",
+     "lastUpdate": "2026-12-25T15:57:00.000+0100",
+     "resume": "2026-12-25T15:57:00.000+0100",
      "start": "2026-12-25T14:09:00.000+0100"
     },
     "title": "27: Schadhaftes Fahrzeug"
