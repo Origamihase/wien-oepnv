@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261225-0011, I20261225-0012"
+    "trafficInfoNameList": "I20261225-0011, I20261225-0012, I20261225-0013"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R293-474, R3886-480, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R293-474, R3886-480, R3604-118, R2420-118, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -120,6 +120,76 @@
     "title": "U6: Betriebsstörung"
    },
    {
+    "alertCause": "defective vehicle",
+    "alertCauseId": 53,
+    "attributes": {
+     "relatedLineTypes": {
+      "18": "ptTram"
+     }
+    },
+    "description": "Linie 18: Betrieb nur zwischen Burggasse, Stadthalle U und Ernst-Happel-Stadion. Voraussichtliche Dauer: 18:25 Uhr. Grund: Schadhaftes Fahrzeug im Haltestellenbereich Stadion U.",
+    "descriptionHTML": "<p><strong>Linie 18:</strong><br>Betrieb nur zwischen Burggasse, Stadthalle U und Ernst-Happel-Stadion.</p><p>Voraussichtliche Dauer: 18:25 Uhr.</p><p>Grund: Schadhaftes Fahrzeug im Haltestellenbereich Stadion U.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p><strong>Linie 18:</strong><br>Betrieb nur zwischen Burggasse, Stadthalle U und Ernst-Happel-Stadion.</p><p>Voraussichtliche Dauer: 18:25 Uhr.</p><p>Grund: Schadhaftes Fahrzeug im Haltestellenbereich Stadion U.</p>",
+       "descriptionPlain": "Linie 18: Betrieb nur zwischen Burggasse, Stadthalle U und Ernst-Happel-Stadion. Voraussichtliche Dauer: 18:25 Uhr. Grund: Schadhaftes Fahrzeug im Haltestellenbereich Stadion U.",
+       "title": "18: Schadhaftes Fahrzeug"
+      }
+     }
+    ],
+    "name": "I20261225-0013",
+    "owner": "WL",
+    "parentName": "I20261225-0013",
+    "priority": "1",
+    "reasonId": 20,
+    "reasonName": "Schadhaftes Fahrzeug",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "18"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 118,
+      "lineName": "18",
+      "vehicleType": "ptTram"
+     }
+    ],
+    "relatedStops": [
+     2420
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-25T18:00:00.000+0100",
+     "lastUpdate": "2026-12-25T18:00:00.000+0100",
+     "start": "2026-12-25T17:57:00.000+0100"
+    },
+    "title": "18: Schadhaftes Fahrzeug"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nSchadhafter Bus",
+    "name": "R2420-118",
+    "owner": "WL",
+    "parentName": "R2420-118",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "18"
+    ],
+    "relatedStops": [
+     2420
+    ],
+    "time": {
+     "end": "2026-12-25T18:58:00.000+0100",
+     "start": "2026-12-25T17:59:00.000+0100"
+    },
+    "title": "Fahrtbehinderung\nSchadhafter Bus"
+   },
+   {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
     "description": "Bauarbeiten\nEinstieg Leberstraße vor S-Bahn-Gebäude",
@@ -141,6 +211,29 @@
      "start": "2026-12-25T00:00:23.000+0100"
     },
     "title": "Bauarbeiten\nEinstieg Leberstraße vor S-Bahn-Gebäude"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nSchadhafter Bus",
+    "name": "R3604-118",
+    "owner": "WL",
+    "parentName": "R3604-118",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "18"
+    ],
+    "relatedStops": [
+     3604
+    ],
+    "time": {
+     "end": "2026-12-25T18:58:00.000+0100",
+     "start": "2026-12-25T17:59:00.000+0100"
+    },
+    "title": "Fahrtbehinderung\nSchadhafter Bus"
    },
    {
     "alertCause": "undefined alert cause",
