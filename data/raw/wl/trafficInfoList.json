@@ -2,13 +2,6 @@
  "data": {
   "trafficInfoCategories": [
    {
-    "id": 2,
-    "name": "stoerunglang",
-    "refTrafficInfoCategoryGroupId": 1,
-    "title": "Störung Lang",
-    "trafficInfoNameList": "I20261225-0017"
-   },
-   {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
@@ -24,51 +17,6 @@
    }
   ],
   "trafficInfos": [
-   {
-    "alertCause": "police activity",
-    "alertCauseId": 3,
-    "attributes": {
-     "relatedLineTypes": {
-      "24A": "ptBusCity"
-     }
-    },
-    "description": "Linie 24A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Polizeieinsatz.",
-    "descriptionHTML": "<p>Linie 24A:<br>Unregelmäßige Intervalle in beiden Richtungen.</p><p>Grund: Polizeieinsatz.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 24A:<br>Unregelmäßige Intervalle in beiden Richtungen.</p><p>Grund: Polizeieinsatz.</p>",
-       "descriptionPlain": "Linie 24A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Polizeieinsatz.",
-       "title": "24A: Polizeieinsatz"
-      }
-     }
-    ],
-    "name": "I20261225-0017",
-    "owner": "WL",
-    "parentName": "I20261225-0017",
-    "priority": "1",
-    "reasonId": 47,
-    "reasonName": "Polizeieinsatz",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "24A"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 424,
-      "lineName": "24A",
-      "vehicleType": "ptBusCity"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-25T21:01:00.000+0100",
-     "lastUpdate": "2026-12-25T21:01:00.000+0100",
-     "resume": "2026-12-25T20:59:00.000+0100",
-     "start": "2026-12-25T20:59:00.000+0100"
-    },
-    "title": "24A: Polizeieinsatz"
-   },
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
