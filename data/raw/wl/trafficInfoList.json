@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261225-0006, I20261225-0008, I20261225-0007-F01, I20261225-0007-F02, I20261225-0007, I20261225-0009"
+    "trafficInfoNameList": "I20261225-0007-F01, I20261225-0007-F02, I20261225-0008-F01, I20261225-0008, I20261225-0010"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R293-474, R3886-480, R3069-0, R885-0, R2345-0, R3187-0, R2376-0, R2377-0, R2378-0, R2379-0, R2380-0, R321-131, R322-131, R2159-131, R2193-131, R2195-131, R2196-131, R2169-131, R2171-131, R2177-0, R2175-0, R2176-0, R2173-0, R2190-131, R2189-131, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R293-474, R3886-480, R885-0, R3069-0, R2345-0, R3187-0, R2376-0, R2377-0, R2378-0, R2379-0, R2380-0, R321-131, R322-131, R2159-131, R2195-131, R2196-131, R2193-131, R2169-131, R2171-131, R2176-0, R2175-0, R2177-0, R2173-0, R2190-131, R2189-131, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -24,110 +24,6 @@
    }
   ],
   "trafficInfos": [
-   {
-    "alertCause": "emergency medical services",
-    "alertCauseId": 14,
-    "attributes": {
-     "relatedLineTypes": {
-      "7A": "ptBusCity"
-     }
-    },
-    "description": "Linie 7A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Rettungseinsatz im Haltestellenbereich Reumannplatz U.",
-    "descriptionHTML": "<p>Linie 7A:<br>Unregelmäßige Intervalle in beiden Richtungen.</p><p>Grund: Rettungseinsatz im Haltestellenbereich Reumannplatz U.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 7A:<br>Unregelmäßige Intervalle in beiden Richtungen.</p><p>Grund: Rettungseinsatz im Haltestellenbereich Reumannplatz U.</p>",
-       "descriptionPlain": "Linie 7A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Rettungseinsatz im Haltestellenbereich Reumannplatz U.",
-       "title": "7A: Rettungseinsatz"
-      }
-     }
-    ],
-    "name": "I20261225-0006",
-    "owner": "WL",
-    "parentName": "I20261225-0006",
-    "priority": "1",
-    "reasonId": 9,
-    "reasonName": "Rettungseinsatz",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "7A"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 407,
-      "lineName": "7A",
-      "vehicleType": "ptBusCity"
-     }
-    ],
-    "relatedStops": [
-     2579
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-25T13:04:00.000+0100",
-     "lastUpdate": "2026-12-25T13:04:00.000+0100",
-     "resume": "2026-12-25T12:28:00.000+0100",
-     "start": "2026-12-25T12:28:00.000+0100"
-    },
-    "title": "7A: Rettungseinsatz"
-   },
-   {
-    "alertCause": "defective vehicle",
-    "alertCauseId": 53,
-    "attributes": {
-     "relatedLineTypes": {
-      "26": "ptTram",
-      "27": "ptTram"
-     }
-    },
-    "description": "Linie 26: Fahrtbehinderung in Richtung Strebersdorf, Meriangasse. Linie 27: Fahrtbehinderung in Richtung Strebersdorf, Meriangasse. Voraussichtliche Dauer: 14:45 Uhr. Grund: Schadhaftes Fahrzeug im Haltestellenbereich Forstnergasse.",
-    "descriptionHTML": "<p><strong>Linie 26:</strong><br>Fahrtbehinderung in Richtung Strebersdorf, Meriangasse.<br><strong>Linie 27:</strong><br>Fahrtbehinderung in Richtung Strebersdorf, Meriangasse.<br></p><p>Voraussichtliche Dauer: 14:45 Uhr.</p><p>Grund: Schadhaftes Fahrzeug im Haltestellenbereich Forstnergasse.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p><strong>Linie 26:</strong><br>Fahrtbehinderung in Richtung Strebersdorf, Meriangasse.<br><strong>Linie 27:</strong><br>Fahrtbehinderung in Richtung Strebersdorf, Meriangasse.<br></p><p>Voraussichtliche Dauer: 14:45 Uhr.</p><p>Grund: Schadhaftes Fahrzeug im Haltestellenbereich Forstnergasse.</p>",
-       "descriptionPlain": "Linie 26: Fahrtbehinderung in Richtung Strebersdorf, Meriangasse. Linie 27: Fahrtbehinderung in Richtung Strebersdorf, Meriangasse. Voraussichtliche Dauer: 14:45 Uhr. Grund: Schadhaftes Fahrzeug im Haltestellenbereich Forstnergasse.",
-       "title": "26, 27: Schadhaftes Fahrzeug"
-      }
-     }
-    ],
-    "name": "I20261225-0007",
-    "owner": "WL",
-    "parentName": "I20261225-0007",
-    "priority": "1",
-    "reasonId": 20,
-    "reasonName": "Schadhaftes Fahrzeug",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "26",
-     "27"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 126,
-      "lineName": "26",
-      "vehicleType": "ptTram"
-     },
-     {
-      "lineId": 127,
-      "lineName": "27",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "relatedStops": [
-     3187
-    ],
-    "status": "resolved",
-    "time": {
-     "created": "2026-12-25T14:16:00.000+0100",
-     "end": "2026-12-25T14:29:00.000+0100",
-     "lastUpdate": "2026-12-25T14:29:00.000+0100",
-     "resume": "2026-12-25T14:29:00.000+0100",
-     "start": "2026-12-25T14:09:00.000+0100"
-    },
-    "title": "26, 27: Schadhaftes Fahrzeug"
-   },
    {
     "alertCause": "defective vehicle",
     "alertCauseId": 53,
@@ -170,8 +66,8 @@
     "status": "active",
     "time": {
      "created": "2026-12-25T14:29:00.000+0100",
-     "lastUpdate": "2026-12-25T14:29:00.000+0100",
-     "resume": "2026-12-25T14:29:00.000+0100",
+     "end": "2026-12-25T15:15:00.000+0100",
+     "lastUpdate": "2026-12-25T14:50:00.000+0100",
      "start": "2026-12-25T14:09:00.000+0100"
     },
     "title": "26: Schadhaftes Fahrzeug"
@@ -218,8 +114,8 @@
     "status": "active",
     "time": {
      "created": "2026-12-25T14:29:00.000+0100",
-     "lastUpdate": "2026-12-25T14:29:00.000+0100",
-     "resume": "2026-12-25T14:29:00.000+0100",
+     "end": "2026-12-25T15:57:00.000+0100",
+     "lastUpdate": "2026-12-25T14:51:00.000+0100",
      "start": "2026-12-25T14:09:00.000+0100"
     },
     "title": "27: Schadhaftes Fahrzeug"
@@ -263,10 +159,60 @@
     "relatedStops": [
      2170
     ],
-    "status": "active",
+    "status": "resolved",
     "time": {
      "created": "2026-12-25T14:17:00.000+0100",
-     "lastUpdate": "2026-12-25T14:19:00.000+0100",
+     "end": "2026-12-25T14:59:00.000+0100",
+     "lastUpdate": "2026-12-25T14:59:00.000+0100",
+     "resume": "2026-12-25T14:59:00.000+0100",
+     "start": "2026-12-25T14:16:00.000+0100"
+    },
+    "title": "31: Fremder Verkehrsunfall"
+   },
+   {
+    "alertCause": "accident",
+    "alertCauseId": 77,
+    "attributes": {
+     "relatedLineTypes": {
+      "31": "ptTram"
+     }
+    },
+    "description": "Linie 31: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 31: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 31: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 31: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "31: Fremder Verkehrsunfall"
+      }
+     }
+    ],
+    "name": "I20261225-0008-F01",
+    "owner": "WL",
+    "parentName": "I20261225-0008",
+    "priority": "1",
+    "reasonId": 13,
+    "reasonName": "Fremder Verkehrsunfall",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "31"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 131,
+      "lineName": "31",
+      "vehicleType": "ptTram"
+     }
+    ],
+    "relatedStops": [
+     2170
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-25T14:59:00.000+0100",
+     "lastUpdate": "2026-12-25T14:59:00.000+0100",
+     "resume": "2026-12-25T14:59:00.000+0100",
      "start": "2026-12-25T14:16:00.000+0100"
     },
     "title": "31: Fremder Verkehrsunfall"
@@ -279,20 +225,20 @@
       "U4": "ptMetro"
      }
     },
-    "description": "Linie U4: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
-    "descriptionHTML": "<p><strong>Linie U4:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Schadhaftes Fahrzeug.</p>",
+    "description": "Die Linie U4 fährt derzeit in der Station Schwedenplatz in beiden Richtungen über Gleis 1 und fährt daher unregelmäßig. Voraussichtliche Dauer: 15:30 Uhr. Grund: Schadhaftes Fahrzeug im Haltestellenbereich Schwedenplatz.",
+    "descriptionHTML": "<p>Die Linie U4 fährt derzeit in der Station Schwedenplatz in beiden Richtungen über Gleis 1 und fährt daher unregelmäßig.</p><p>Voraussichtliche Dauer: 15:30 Uhr.</p><p>Grund: Schadhaftes Fahrzeug im Haltestellenbereich Schwedenplatz.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p><strong>Linie U4:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Schadhaftes Fahrzeug.</p>",
-       "descriptionPlain": "Linie U4: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
-       "title": "U4: Verspätungen"
+       "descriptionHtml": "<p>Die Linie U4 fährt derzeit in der Station Schwedenplatz in beiden Richtungen über Gleis 1 und fährt daher unregelmäßig.</p><p>Voraussichtliche Dauer: 15:30 Uhr.</p><p>Grund: Schadhaftes Fahrzeug im Haltestellenbereich Schwedenplatz.</p>",
+       "descriptionPlain": "Die Linie U4 fährt derzeit in der Station Schwedenplatz in beiden Richtungen über Gleis 1 und fährt daher unregelmäßig. Voraussichtliche Dauer: 15:30 Uhr. Grund: Schadhaftes Fahrzeug im Haltestellenbereich Schwedenplatz.",
+       "title": "U4: Schadhaftes Fahrzeug"
       }
      }
     ],
-    "name": "I20261225-0009",
+    "name": "I20261225-0010",
     "owner": "WL",
-    "parentName": "I20261225-0009",
+    "parentName": "I20261225-0010",
     "priority": "1",
     "reasonId": 20,
     "reasonName": "Schadhaftes Fahrzeug",
@@ -307,15 +253,16 @@
       "vehicleType": "ptMetro"
      }
     ],
-    "status": "resolved",
+    "relatedStops": [
+     4427
+    ],
+    "status": "active",
     "time": {
-     "created": "2026-12-25T14:20:00.000+0100",
-     "end": "2026-12-25T14:30:00.000+0100",
-     "lastUpdate": "2026-12-25T14:30:00.000+0100",
-     "resume": "2026-12-25T14:20:00.000+0100",
-     "start": "2026-12-25T14:20:00.000+0100"
+     "created": "2026-12-25T14:31:00.000+0100",
+     "lastUpdate": "2026-12-25T15:00:00.000+0100",
+     "start": "2026-12-25T14:30:00.000+0100"
     },
-    "title": "U4: Verspätungen"
+    "title": "U4: Schadhaftes Fahrzeug"
    },
    {
     "alertCause": "undefined alert cause",

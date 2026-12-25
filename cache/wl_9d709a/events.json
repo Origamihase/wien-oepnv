@@ -392,7 +392,7 @@
     "guid": "59e208367d2d4abd51c67734b05d4470604d748bf4d8210aec89186b2434cefa",
     "pubDate": "2026-12-25T14:09:00+01:00",
     "starts_at": "2026-12-25T14:09:00+01:00",
-    "ends_at": null,
+    "ends_at": "2026-12-25T15:15:00+01:00",
     "_identity": "wl|störung|L=26|D=2026-12-25|TK=26 schadhaftes fahrzeug",
     "_wl_ids": [
       "I20261225-0007"
@@ -408,7 +408,7 @@
     "guid": "8de0171cb5a82c20b0963bf79e2f59c4da0c97e94c58a5fdab5ede435ad86aba",
     "pubDate": "2026-12-25T14:09:00+01:00",
     "starts_at": "2026-12-25T14:09:00+01:00",
-    "ends_at": null,
+    "ends_at": "2026-12-25T15:57:00+01:00",
     "_identity": "wl|störung|L=27|D=2026-12-25|TK=27 schadhaftes fahrzeug",
     "_wl_ids": [
       "I20261225-0007"
@@ -419,7 +419,7 @@
     "source": "Wiener Linien",
     "category": "Störung",
     "title": "31: Fremder Verkehrsunfall",
-    "description": "Linie 31: Kein Betrieb zwischen Floridsdorf S U und Friedrich-Engels-Platz. Voraussichtliche Dauer: 15:00 Uhr. Grund: Fremder Verkehrsunfall im Haltestellenbereich Hubertusdamm.",
+    "description": "Linie 31: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
     "link": "https://www.wienerlinien.at/betriebsinfo",
     "guid": "40f6f4cd05dd63a538173c07f6c2034f17bccfef1e67962b19f17e6e77e0ccfe",
     "pubDate": "2026-12-25T14:16:00+01:00",
@@ -430,42 +430,6 @@
       "I20261225-0008"
     ],
     "_incident_start": "2026-12-25T14:16:00+01:00"
-  },
-  {
-    "source": "Wiener Linien",
-    "category": "Störung",
-    "title": "31: Fahrtbehinderung Fremder Verkehrsunfall",
-    "description": "Fahrtbehinderung\nFremder Verkehrsunfall",
-    "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "1243efb4652b691b3d3aa5331b790bc812edbf2cf03fc428533ee3e7ece338e7",
-    "pubDate": "2026-12-25T14:16:35+01:00",
-    "starts_at": "2026-12-25T14:16:37+01:00",
-    "ends_at": "2026-12-25T15:15:00+01:00",
-    "_identity": "wl|störung|L=31|D=2026-12-25|TK=fahrtbehinderung fremder verkehrsunfall"
-  },
-  {
-    "source": "Wiener Linien",
-    "category": "Störung",
-    "title": "31: Fremdunfall Betrieb ab Floridsdorf",
-    "description": "Fremdunfall\nBetrieb ab Floridsdorf < >",
-    "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "33d8ecede983f3d00f33eb919f9df9473def53c4148c18b6542fc7873c6f83db",
-    "pubDate": "2026-12-25T14:23:08+01:00",
-    "starts_at": "2026-12-25T14:23:38+01:00",
-    "ends_at": "2026-12-25T15:22:00+01:00",
-    "_identity": "wl|störung|L=31|D=2026-12-25|TK=fremdunfall betrieb ab floridsdorf"
-  },
-  {
-    "source": "Wiener Linien",
-    "category": "Störung",
-    "title": "31: Fremdunfall Betrieb ab Friedrich-Engels Platz",
-    "description": "Fremdunfall\nBetrieb ab Friedrich-Engels Platz",
-    "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "c0233c57281e4f79c519cc4f38f4fa1091bde29c07d48f11dbe3969a2a0b01aa",
-    "pubDate": "2026-12-25T14:25:08+01:00",
-    "starts_at": "2026-12-25T14:25:08+01:00",
-    "ends_at": "2026-12-25T15:24:00+01:00",
-    "_identity": "wl|störung|L=31|D=2026-12-25|TK=fremdunfall betrieb ab friedrich engels platz"
   },
   {
     "source": "Wiener Linien",
@@ -482,22 +446,6 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
-    "title": "7A: Rettungseinsatz",
-    "description": "Linie 7A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Rettungseinsatz im Haltestellenbereich Reumannplatz U.",
-    "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "be8d2380781f3f47e357b9d6eb7d4a923aff0407f16a0b34798f79852945fd54",
-    "pubDate": "2026-12-25T12:28:00+01:00",
-    "starts_at": "2026-12-25T12:28:00+01:00",
-    "ends_at": null,
-    "_identity": "wl|störung|L=7A|D=2026-12-25|TK=rettungseinsatz",
-    "_wl_ids": [
-      "I20261225-0006"
-    ],
-    "_incident_start": "2026-12-25T12:28:00+01:00"
-  },
-  {
-    "source": "Wiener Linien",
-    "category": "Störung",
     "title": "80A: Betrieb ab Vivariumstraße 2",
     "description": "Bauarbeiten\nBetrieb ab Vivariumstraße 2",
     "link": "https://www.wienerlinien.at/betriebsinfo",
@@ -506,6 +454,22 @@
     "starts_at": "2026-12-25T00:00:24+01:00",
     "ends_at": "2026-12-25T23:59:59+01:00",
     "_identity": "wl|störung|L=80A|D=2026-12-25|TK=betrieb ab vivariumstrasse 2"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
+    "title": "U4: Schadhaftes Fahrzeug",
+    "description": "Die Linie U4 fährt derzeit in der Station Schwedenplatz in beiden Richtungen über Gleis 1 und fährt daher unregelmäßig. Voraussichtliche Dauer: 15:30 Uhr. Grund: Schadhaftes Fahrzeug im Haltestellenbereich Schwedenplatz.",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "5cd408f9640b7dfe2cf96f4adf196c7bf0b0ab497bc00d676505750e30ef6bf4",
+    "pubDate": "2026-12-25T14:30:00+01:00",
+    "starts_at": "2026-12-25T14:30:00+01:00",
+    "ends_at": null,
+    "_identity": "wl|störung|L=U4|D=2026-12-25|TK=u4 schadhaftes fahrzeug",
+    "_wl_ids": [
+      "I20261225-0010"
+    ],
+    "_incident_start": "2026-12-25T14:30:00+01:00"
   },
   {
     "source": "Wiener Linien",
