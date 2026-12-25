@@ -6,7 +6,7 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261225-0004"
+    "trafficInfoNameList": "I20261225-0004-F01"
    },
    {
     "id": 3,
@@ -32,18 +32,18 @@
       "U6": "ptMetro"
      }
     },
-    "description": "Die Linie U6 fährt derzeit zwischen den Stationen Am Schöpfwerk und Alterlaa in beiden Richtungen über Gleis 2 und fährt daher unregelmäßig. Voraussichtliche Dauer: 12:00 Uhr. Grund: Rettungseinsatz im Haltestellenbereich Am Schöpfwerk.",
-    "descriptionHTML": "<p>Die Linie U6 fährt derzeit zwischen den Stationen Am Schöpfwerk und Alterlaa in beiden Richtungen über Gleis 2 und fährt daher unregelmäßig.</p><p>Voraussichtliche Dauer: 12:00 Uhr.</p><p>Grund: Rettungseinsatz im Haltestellenbereich Am Schöpfwerk.</p>",
+    "description": "Linie U6: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie U6: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p>Die Linie U6 fährt derzeit zwischen den Stationen Am Schöpfwerk und Alterlaa in beiden Richtungen über Gleis 2 und fährt daher unregelmäßig.</p><p>Voraussichtliche Dauer: 12:00 Uhr.</p><p>Grund: Rettungseinsatz im Haltestellenbereich Am Schöpfwerk.</p>",
-       "descriptionPlain": "Die Linie U6 fährt derzeit zwischen den Stationen Am Schöpfwerk und Alterlaa in beiden Richtungen über Gleis 2 und fährt daher unregelmäßig. Voraussichtliche Dauer: 12:00 Uhr. Grund: Rettungseinsatz im Haltestellenbereich Am Schöpfwerk.",
+       "descriptionHtml": "<p>Linie U6: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie U6: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
        "title": "U6: Rettungseinsatz"
       }
      }
     ],
-    "name": "I20261225-0004",
+    "name": "I20261225-0004-F01",
     "owner": "WL",
     "parentName": "I20261225-0004",
     "priority": "1",
@@ -65,8 +65,9 @@
     ],
     "status": "active",
     "time": {
-     "created": "2026-12-25T11:27:00.000+0100",
-     "lastUpdate": "2026-12-25T11:27:00.000+0100",
+     "created": "2026-12-25T11:46:00.000+0100",
+     "lastUpdate": "2026-12-25T11:46:00.000+0100",
+     "resume": "2026-12-25T11:46:00.000+0100",
      "start": "2026-12-25T11:26:00.000+0100"
     },
     "title": "U6: Rettungseinsatz"
