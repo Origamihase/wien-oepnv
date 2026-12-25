@@ -6,7 +6,7 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261225-0010-F01, I20261225-0011"
+    "trafficInfoNameList": "I20261225-0011, I20261225-0012"
    },
    {
     "id": 3,
@@ -24,54 +24,6 @@
    }
   ],
   "trafficInfos": [
-   {
-    "alertCause": "defective vehicle",
-    "alertCauseId": 53,
-    "attributes": {
-     "relatedLineTypes": {
-      "U4": "ptMetro"
-     }
-    },
-    "description": "Linie U4: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie U4: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie U4: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie U4: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "U4: Schadhaftes Fahrzeug"
-      }
-     }
-    ],
-    "name": "I20261225-0010-F01",
-    "owner": "WL",
-    "parentName": "I20261225-0010",
-    "priority": "1",
-    "reasonId": 20,
-    "reasonName": "Schadhaftes Fahrzeug",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "U4"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 304,
-      "lineName": "U4",
-      "vehicleType": "ptMetro"
-     }
-    ],
-    "relatedStops": [
-     4427
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-25T15:16:00.000+0100",
-     "lastUpdate": "2026-12-25T15:16:00.000+0100",
-     "resume": "2026-12-25T15:16:00.000+0100",
-     "start": "2026-12-25T14:30:00.000+0100"
-    },
-    "title": "U4: Schadhaftes Fahrzeug"
-   },
    {
     "alertCause": "emergency medical services",
     "alertCauseId": 14,
@@ -119,6 +71,53 @@
      "start": "2026-12-25T16:02:00.000+0100"
     },
     "title": "66A: Rettungseinsatz"
+   },
+   {
+    "alertCause": "miscellaneous",
+    "alertCauseId": 137,
+    "attributes": {
+     "relatedLineTypes": {
+      "U6": "ptMetro"
+     }
+    },
+    "description": "Linie U6: Unregelmäßige Intervalle in beiden Richtungen. Grund: Betriebsstörung im Haltestellenbereich Thaliastraße.",
+    "descriptionHTML": "<p><strong>Linie U6:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br></p><p>Grund: Betriebsstörung im Haltestellenbereich Thaliastraße.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p><strong>Linie U6:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br></p><p>Grund: Betriebsstörung im Haltestellenbereich Thaliastraße.</p>",
+       "descriptionPlain": "Linie U6: Unregelmäßige Intervalle in beiden Richtungen. Grund: Betriebsstörung im Haltestellenbereich Thaliastraße.",
+       "title": "U6: Betriebsstörung"
+      }
+     }
+    ],
+    "name": "I20261225-0012",
+    "owner": "WL",
+    "parentName": "I20261225-0012",
+    "priority": "1",
+    "reasonId": 14,
+    "reasonName": "Betriebsstörung",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "U6"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 306,
+      "lineName": "U6",
+      "vehicleType": "ptMetro"
+     }
+    ],
+    "relatedStops": [
+     4621
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-25T17:23:00.000+0100",
+     "lastUpdate": "2026-12-25T17:23:00.000+0100",
+     "start": "2026-12-25T17:21:00.000+0100"
+    },
+    "title": "U6: Betriebsstörung"
    },
    {
     "alertCause": "undefined alert cause",
