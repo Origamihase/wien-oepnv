@@ -8,21 +8,8 @@
     <atom:link rel="self" type="application/rss+xml" href="https://origamihase.github.io/wien-oepnv/feed.xml" />
     <language>de</language>
     <copyright>Inoffizielles Projekt ohne Verbindung zu Wiener Linien, ÖBB, Stadt Wien und VOR/VAO; maßgeblich sind die verlinkten Originalmeldungen. Code: MIT-Lizenz. Die Meldungstexte bleiben bei ihren Quellen und sind für den Feed gekürzt und bearbeitet: Wiener Linien und Stadt Wien – data.wien.gv.at (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/), ÖBB (© ÖBB, keine offene Lizenz). GeoRSS-Koordinaten: Datenquelle: ÖBB-Infrastruktur AG (https://infrastruktur.oebb.at/de/; GeoNetz, CC BY 3.0 AT, https://creativecommons.org/licenses/by/3.0/at/deed.de), Wiener Linien (OGD-Haltestellen) und Stadt Wien – data.wien.gv.at (CC BY 4.0). Stammstrecken-Daten: Grundlage ist der VAO-„Start“-Zugang der Verkehrsauskunft Österreich VAO GmbH. Details: https://github.com/Origamihase/wien-oepnv/blob/main/NOTICE.md</copyright>
-    <lastBuildDate>Fri, 25 Dec 2026 02:00:47 +0100</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 02:30:38 +0100</lastBuildDate>
     <ttl>15</ttl>
-    <item>
-      <title><![CDATA[U6: Polizeieinsatz]]></title>
-      <link>https://www.wienerlinien.at/betriebsinfo</link>
-      <guid isPermaLink="false">2b04e3e4c6e529165b35d8767e8c3d7174a5f1193f3ad3e7d30bf4b0c7b6cfab</guid>
-      <pubDate>Fri, 25 Dec 2026 01:22:00 +0100</pubDate>
-      <source url="https://www.wienerlinien.at/betriebsinfo">Wiener Linien</source>
-      <enclosure url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" length="281823" type="image/jpeg" />
-      <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
-      <ext:first_seen>Fri, 25 Dec 2026 01:22:00 +0100</ext:first_seen>
-      <ext:starts_at>Fri, 25 Dec 2026 01:22:00 +0100</ext:starts_at>
-      <description>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen. [Seit 01:22]</description>
-      <content:encoded><![CDATA[Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.<br/>[Seit 01:22]]]></content:encoded>
-    </item>
     <item>
       <title><![CDATA[U6: Neue Donau Bahnsteigsanierung]]></title>
       <link>https://www.wienerlinien.at/betriebsinfo</link>
@@ -147,6 +134,20 @@
       <georss:point>48.183583 16.429908</georss:point>
       <description>1. Haidequerstraße 2 → 1. Haidequerstraße 510. Haltestellenverlegung der Linie 72A in Richtung Hasenleiten. Grund: Kabelarbeiten. [Seit 22.09.]</description>
       <content:encoded><![CDATA[1. Haidequerstraße 2 → 1. Haidequerstraße 510. Haltestellenverlegung der Linie 72A in Richtung Hasenleiten. Grund: Kabelarbeiten.<br/>[Seit 22.09.]]]></content:encoded>
+    </item>
+    <item>
+      <title><![CDATA[4A: Rasumofskygasse]]></title>
+      <link>https://www.wienerlinien.at/betriebsinfo</link>
+      <guid isPermaLink="false">758352da9a275a08c35e0ac339917edb5294738f80bc3b48cb3a315a38f43d8b</guid>
+      <pubDate>Fri, 21 Aug 2026 00:00:00 +0200</pubDate>
+      <source url="https://www.wienerlinien.at/betriebsinfo">Wiener Linien</source>
+      <enclosure url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" length="281823" type="image/jpeg" />
+      <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
+      <ext:first_seen>Fri, 04 Sep 2026 07:01:06 +0200</ext:first_seen>
+      <ext:starts_at>Thu, 27 Aug 2026 00:00:00 +0200</ext:starts_at>
+      <georss:point>48.205542 16.394362</georss:point>
+      <description>Marxergasse 35 → Marxergasse 37-39. Haltestellenverlegung der Linie 4A in Richtung Wittelsbachstraße. Grund: Grabungsarbeiten. [Seit 27.08.]</description>
+      <content:encoded><![CDATA[Marxergasse 35 → Marxergasse 37-39. Haltestellenverlegung der Linie 4A in Richtung Wittelsbachstraße. Grund: Grabungsarbeiten.<br/>[Seit 27.08.]]]></content:encoded>
     </item>
   </channel>
 </rss>
