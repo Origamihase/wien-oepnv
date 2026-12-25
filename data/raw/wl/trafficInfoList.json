@@ -6,7 +6,7 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261225-0008-F01, I20261225-0010-F01, I20261225-0007-F02"
+    "trafficInfoNameList": "I20261225-0010-F01, I20261225-0011"
    },
    {
     "id": 3,
@@ -24,103 +24,6 @@
    }
   ],
   "trafficInfos": [
-   {
-    "alertCause": "defective vehicle",
-    "alertCauseId": 53,
-    "attributes": {
-     "relatedLineTypes": {
-      "27": "ptTram"
-     }
-    },
-    "description": "Linie 27: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 27: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 27: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 27: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "27: Schadhaftes Fahrzeug"
-      }
-     }
-    ],
-    "name": "I20261225-0007-F02",
-    "owner": "WL",
-    "parentName": "I20261225-0007",
-    "priority": "1",
-    "reasonId": 20,
-    "reasonName": "Schadhaftes Fahrzeug",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "27"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 127,
-      "lineName": "27",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "relatedStops": [
-     3187
-    ],
-    "status": "resolved",
-    "time": {
-     "created": "2026-12-25T14:29:00.000+0100",
-     "end": "2026-12-25T15:57:00.000+0100",
-     "lastUpdate": "2026-12-25T15:57:00.000+0100",
-     "resume": "2026-12-25T15:57:00.000+0100",
-     "start": "2026-12-25T14:09:00.000+0100"
-    },
-    "title": "27: Schadhaftes Fahrzeug"
-   },
-   {
-    "alertCause": "accident",
-    "alertCauseId": 77,
-    "attributes": {
-     "relatedLineTypes": {
-      "31": "ptTram"
-     }
-    },
-    "description": "Linie 31: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 31: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 31: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 31: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "31: Fremder Verkehrsunfall"
-      }
-     }
-    ],
-    "name": "I20261225-0008-F01",
-    "owner": "WL",
-    "parentName": "I20261225-0008",
-    "priority": "1",
-    "reasonId": 13,
-    "reasonName": "Fremder Verkehrsunfall",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "31"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 131,
-      "lineName": "31",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "relatedStops": [
-     2170
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-25T14:59:00.000+0100",
-     "lastUpdate": "2026-12-25T14:59:00.000+0100",
-     "resume": "2026-12-25T14:59:00.000+0100",
-     "start": "2026-12-25T14:16:00.000+0100"
-    },
-    "title": "31: Fremder Verkehrsunfall"
-   },
    {
     "alertCause": "defective vehicle",
     "alertCauseId": 53,
@@ -168,6 +71,54 @@
      "start": "2026-12-25T14:30:00.000+0100"
     },
     "title": "U4: Schadhaftes Fahrzeug"
+   },
+   {
+    "alertCause": "emergency medical services",
+    "alertCauseId": 14,
+    "attributes": {
+     "relatedLineTypes": {
+      "66A": "ptBusCity"
+     }
+    },
+    "description": "Linie 66A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Rettungseinsatz im Haltestellenbereich Sterngasse.",
+    "descriptionHTML": "<p>Linie 66A:<br>Unregelmäßige Intervalle in beiden Richtungen.</p><p>Grund: Rettungseinsatz im Haltestellenbereich Sterngasse.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 66A:<br>Unregelmäßige Intervalle in beiden Richtungen.</p><p>Grund: Rettungseinsatz im Haltestellenbereich Sterngasse.</p>",
+       "descriptionPlain": "Linie 66A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Rettungseinsatz im Haltestellenbereich Sterngasse.",
+       "title": "66A: Rettungseinsatz"
+      }
+     }
+    ],
+    "name": "I20261225-0011",
+    "owner": "WL",
+    "parentName": "I20261225-0011",
+    "priority": "1",
+    "reasonId": 9,
+    "reasonName": "Rettungseinsatz",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "66A"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 466,
+      "lineName": "66A",
+      "vehicleType": "ptBusCity"
+     }
+    ],
+    "relatedStops": [
+     1927
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-25T16:02:00.000+0100",
+     "lastUpdate": "2026-12-25T16:02:00.000+0100",
+     "resume": "2026-12-25T16:02:00.000+0100",
+     "start": "2026-12-25T16:02:00.000+0100"
+    },
+    "title": "66A: Rettungseinsatz"
    },
    {
     "alertCause": "undefined alert cause",
