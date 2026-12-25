@@ -6,7 +6,7 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261225-0015-F01, I20261225-0016"
+    "trafficInfoNameList": "I20261225-0015-F01"
    },
    {
     "id": 3,
@@ -71,51 +71,6 @@
      "start": "2026-12-25T20:09:00.000+0100"
     },
     "title": "U4: Betriebsstörung"
-   },
-   {
-    "alertCause": "vandalism",
-    "alertCauseId": 16,
-    "attributes": {
-     "relatedLineTypes": {
-      "9": "ptTram"
-     }
-    },
-    "description": "Linie 9: Unregelmäßige Intervalle in beiden Richtungen. Grund: Fahrzeugausfall wegen Verunreinigung.",
-    "descriptionHTML": "<p><strong>Linie 9:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.</p><p>Grund: Fahrzeugausfall wegen Verunreinigung.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p><strong>Linie 9:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.</p><p>Grund: Fahrzeugausfall wegen Verunreinigung.</p>",
-       "descriptionPlain": "Linie 9: Unregelmäßige Intervalle in beiden Richtungen. Grund: Fahrzeugausfall wegen Verunreinigung.",
-       "title": "9: Fahrzeugausfall wegen Verunreinigung"
-      }
-     }
-    ],
-    "name": "I20261225-0016",
-    "owner": "WL",
-    "parentName": "I20261225-0016",
-    "priority": "1",
-    "reasonId": 36,
-    "reasonName": "Verunreinigung",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "9"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 109,
-      "lineName": "9",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-25T20:19:00.000+0100",
-     "end": "2026-12-25T20:45:00.000+0100",
-     "lastUpdate": "2026-12-25T20:25:00.000+0100",
-     "start": "2026-12-25T20:18:00.000+0100"
-    },
-    "title": "9: Fahrzeugausfall wegen Verunreinigung"
    },
    {
     "alertCause": "undefined alert cause",
