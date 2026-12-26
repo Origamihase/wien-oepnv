@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261226-0007-F01"
+    "trafficInfoNameList": "I20261226-0008"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R293-474, R3886-480, R552-109, R553-109, R554-109, R521-109, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R293-474, R3886-480, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -29,48 +29,45 @@
     "alertCauseId": 14,
     "attributes": {
      "relatedLineTypes": {
-      "U1": "ptMetro"
+      "31A": "ptBusCity"
      }
     },
-    "description": "Linie U1: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie U1: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "description": "Linie 31A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Rettungseinsatz.",
+    "descriptionHTML": "<p>Linie 31A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Rettungseinsatz.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p>Linie U1: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie U1: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "U1: Rettungseinsatz"
+       "descriptionHtml": "<p>Linie 31A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Rettungseinsatz.</p>",
+       "descriptionPlain": "Linie 31A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Rettungseinsatz.",
+       "title": "31A: Rettungseinsatz"
       }
      }
     ],
-    "name": "I20261226-0007-F01",
+    "name": "I20261226-0008",
     "owner": "WL",
-    "parentName": "I20261226-0007",
+    "parentName": "I20261226-0008",
     "priority": "1",
     "reasonId": 9,
     "reasonName": "Rettungseinsatz",
     "refTrafficInfoCategoryId": 2,
     "relatedLines": [
-     "U1"
+     "31A"
     ],
     "relatedLinesDetails": [
      {
-      "lineId": 301,
-      "lineName": "U1",
-      "vehicleType": "ptMetro"
+      "lineId": 431,
+      "lineName": "31A",
+      "vehicleType": "ptBusCity"
      }
-    ],
-    "relatedStops": [
-     4121
     ],
     "status": "active",
     "time": {
-     "created": "2026-12-26T08:48:00.000+0100",
-     "lastUpdate": "2026-12-26T08:48:00.000+0100",
-     "resume": "2026-12-26T08:48:00.000+0100",
-     "start": "2026-12-26T08:45:00.000+0100"
+     "created": "2026-12-26T09:05:00.000+0100",
+     "lastUpdate": "2026-12-26T09:05:00.000+0100",
+     "resume": "2026-12-26T09:05:00.000+0100",
+     "start": "2026-12-26T09:05:00.000+0100"
     },
-    "title": "U1: Rettungseinsatz"
+    "title": "31A: Rettungseinsatz"
    },
    {
     "alertCause": "undefined alert cause",
@@ -117,98 +114,6 @@
      "start": "2026-12-25T00:00:24.000+0100"
     },
     "title": "Bauarbeiten\nBetrieb ab Vivariumstraße 2"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nFalschparker",
-    "name": "R521-109",
-    "owner": "WL",
-    "parentName": "R521-109",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "9"
-    ],
-    "relatedStops": [
-     521
-    ],
-    "time": {
-     "end": "2026-12-26T09:27:00.000+0100",
-     "start": "2026-12-26T08:27:41.000+0100"
-    },
-    "title": "Fahrtbehinderung\nFalschparker"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nFalschparker",
-    "name": "R552-109",
-    "owner": "WL",
-    "parentName": "R552-109",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "9"
-    ],
-    "relatedStops": [
-     552
-    ],
-    "time": {
-     "end": "2026-12-26T09:27:00.000+0100",
-     "start": "2026-12-26T08:27:41.000+0100"
-    },
-    "title": "Fahrtbehinderung\nFalschparker"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nFalschparker",
-    "name": "R553-109",
-    "owner": "WL",
-    "parentName": "R553-109",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "9"
-    ],
-    "relatedStops": [
-     553
-    ],
-    "time": {
-     "end": "2026-12-26T09:27:00.000+0100",
-     "start": "2026-12-26T08:27:41.000+0100"
-    },
-    "title": "Fahrtbehinderung\nFalschparker"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nFalschparker",
-    "name": "R554-109",
-    "owner": "WL",
-    "parentName": "R554-109",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "9"
-    ],
-    "relatedStops": [
-     554
-    ],
-    "time": {
-     "end": "2026-12-26T09:27:00.000+0100",
-     "start": "2026-12-26T08:27:41.000+0100"
-    },
-    "title": "Fahrtbehinderung\nFalschparker"
    },
    {
     "alertCause": "undefined alert cause",
