@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261226-0025"
+    "trafficInfoNameList": "I20261226-0025-F01, I20261226-0025-F02, I20261226-0026, I20261226-0027"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R293-474, R3886-480, R1480-149, R1477-149, R1478-149, R1479-149, R1487-149, R3375-149, R1453-149, R1458-149, R1456-149, R1455-149, R1454-149, R1452-149, R1449-149, R1445-149, R1446-149, R1447-149, R1448-149, R1450-149, R408-111, R409-111, R405-111, R406-111, R2026-111, R2025-111, R2024-111, R2009-111, R2023-111, R2027-111, R406-106, R405-106, R422-111, R423-111, R421-111, R421-106, R422-106, R423-106, R424-106, R425-106, R427-106, R426-106, R428-106, R411-106, R1925-111, R1926-111, R2254-111, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R293-474, R3886-480, R1480-149, R1479-149, R1478-149, R1477-149, R1487-149, R3375-149, R1452-149, R1458-149, R1456-149, R1455-149, R1454-149, R1453-149, R1448-149, R1449-149, R1450-149, R1445-149, R1446-149, R1447-149, R409-111, R408-111, R406-111, R405-111, R2027-111, R2009-111, R2023-111, R2024-111, R2025-111, R2026-111, R405-106, R406-106, R428-106, R426-106, R425-106, R424-106, R423-106, R422-106, R411-106, R427-106, R421-106, R422-111, R421-111, R423-111, R1925-111, R1926-111, R2254-111, R3434-106, R420-106, R418-106, R404-106, R420-111, R404-111, R1933-111, R2377-126, R2378-126, R2376-126, R2737-126, R3186-126, R3187-126, R3185-126, R3184-126, R3183-126, R885-126, R3009-126, R3069-126, R3115-126, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -29,27 +29,126 @@
     "alertCauseId": 3,
     "attributes": {
      "relatedLineTypes": {
-      "11": "ptTram",
       "6": "ptTram"
      }
     },
-    "description": "Linie 6: Fahrtbehinderung in beiden Richtungen. Linie 11: Fahrtbehinderung in beiden Richtungen. Voraussichtliche Dauer: 20:50 Uhr. Grund: Polizeieinsatz im Haltestellenbereich Gellertplatz.",
-    "descriptionHTML": "<p><strong>Linie 6:</strong><br>Fahrtbehinderung in beiden Richtungen.<br><strong>Linie 11:</strong><br>Fahrtbehinderung in beiden Richtungen.<br></p><p>Voraussichtliche Dauer: 20:50 Uhr.</p><p>Grund: Polizeieinsatz im Haltestellenbereich Gellertplatz.</p>",
+    "description": "Linie 6: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 6: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p><strong>Linie 6:</strong><br>Fahrtbehinderung in beiden Richtungen.<br><strong>Linie 11:</strong><br>Fahrtbehinderung in beiden Richtungen.<br></p><p>Voraussichtliche Dauer: 20:50 Uhr.</p><p>Grund: Polizeieinsatz im Haltestellenbereich Gellertplatz.</p>",
-       "descriptionPlain": "Linie 6: Fahrtbehinderung in beiden Richtungen. Linie 11: Fahrtbehinderung in beiden Richtungen. Voraussichtliche Dauer: 20:50 Uhr. Grund: Polizeieinsatz im Haltestellenbereich Gellertplatz.",
-       "title": "6, 11: Polizeieinsatz"
+       "descriptionHtml": "<p>Linie 6: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 6: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "6: Polizeieinsatz"
       }
      }
     ],
-    "name": "I20261226-0025",
+    "name": "I20261226-0025-F01",
     "owner": "WL",
     "parentName": "I20261226-0025",
     "priority": "1",
     "reasonId": 47,
     "reasonName": "Polizeieinsatz",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "6"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 106,
+      "lineName": "6",
+      "vehicleType": "ptTram"
+     }
+    ],
+    "relatedStops": [
+     405
+    ],
+    "status": "resolved",
+    "time": {
+     "created": "2026-12-26T20:48:00.000+0100",
+     "end": "2026-12-26T20:57:00.000+0100",
+     "lastUpdate": "2026-12-26T20:57:00.000+0100",
+     "resume": "2026-12-26T20:57:00.000+0100",
+     "start": "2026-12-26T20:19:00.000+0100"
+    },
+    "title": "6: Polizeieinsatz"
+   },
+   {
+    "alertCause": "police activity",
+    "alertCauseId": 3,
+    "attributes": {
+     "relatedLineTypes": {
+      "11": "ptTram"
+     }
+    },
+    "description": "Linie 11: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 11: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 11: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 11: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "11: Polizeieinsatz"
+      }
+     }
+    ],
+    "name": "I20261226-0025-F02",
+    "owner": "WL",
+    "parentName": "I20261226-0025",
+    "priority": "1",
+    "reasonId": 47,
+    "reasonName": "Polizeieinsatz",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "11"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 111,
+      "lineName": "11",
+      "vehicleType": "ptTram"
+     }
+    ],
+    "relatedStops": [
+     405
+    ],
+    "status": "resolved",
+    "time": {
+     "created": "2026-12-26T20:48:00.000+0100",
+     "end": "2026-12-26T20:57:00.000+0100",
+     "lastUpdate": "2026-12-26T20:57:00.000+0100",
+     "resume": "2026-12-26T20:57:00.000+0100",
+     "start": "2026-12-26T20:19:00.000+0100"
+    },
+    "title": "11: Polizeieinsatz"
+   },
+   {
+    "alertCause": "accident",
+    "alertCauseId": 77,
+    "attributes": {
+     "relatedLineTypes": {
+      "11": "ptTram",
+      "6": "ptTram"
+     }
+    },
+    "description": "Linie 6: Betrieb nur zwischen Burggasse, Stadthalle U und Reumannplatz U. Linie 11: Umleitung in Richtung Otto-Probst-Platz zwischen Absberggasse und Quellenplatz über Hauptbahnhof S U. Voraussichtliche Dauer: 21:30 Uhr. Grund: Fremder Verkehrsunfall im Bereich Quellenstraße.",
+    "descriptionHTML": "<p><strong>Linie 6:</strong><br>Betrieb nur zwischen Burggasse, Stadthalle U und Reumannplatz U.<br><strong>Linie 11:</strong><br>Umleitung in Richtung Otto-Probst-Platz<br>zwischen Absberggasse und Quellenplatz <br>über Hauptbahnhof S U.</p><p>Voraussichtliche Dauer: 21:30 Uhr.</p><p>Grund: Fremder Verkehrsunfall im Bereich Quellenstraße.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p><strong>Linie 6:</strong><br>Betrieb nur zwischen Burggasse, Stadthalle U und Reumannplatz U.<br><strong>Linie 11:</strong><br>Umleitung in Richtung Otto-Probst-Platz<br>zwischen Absberggasse und Quellenplatz <br>über Hauptbahnhof S U.</p><p>Voraussichtliche Dauer: 21:30 Uhr.</p><p>Grund: Fremder Verkehrsunfall im Bereich Quellenstraße.</p>",
+       "descriptionPlain": "Linie 6: Betrieb nur zwischen Burggasse, Stadthalle U und Reumannplatz U. Linie 11: Umleitung in Richtung Otto-Probst-Platz zwischen Absberggasse und Quellenplatz über Hauptbahnhof S U. Voraussichtliche Dauer: 21:30 Uhr. Grund: Fremder Verkehrsunfall im Bereich Quellenstraße.",
+       "title": "6, 11: Fremder Verkehrsunfall"
+      }
+     }
+    ],
+    "location": "Quellenstraße",
+    "name": "I20261226-0026",
+    "owner": "WL",
+    "parentName": "I20261226-0026",
+    "priority": "1",
+    "reasonId": 13,
+    "reasonName": "Fremder Verkehrsunfall",
     "refTrafficInfoCategoryId": 2,
     "relatedLines": [
      "6",
@@ -67,16 +166,60 @@
       "vehicleType": "ptTram"
      }
     ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-26T20:59:00.000+0100",
+     "lastUpdate": "2026-12-26T20:59:00.000+0100",
+     "start": "2026-12-26T20:58:00.000+0100"
+    },
+    "title": "6, 11: Fremder Verkehrsunfall"
+   },
+   {
+    "alertCause": "defective vehicle",
+    "alertCauseId": 53,
+    "attributes": {
+     "relatedLineTypes": {
+      "26": "ptTram"
+     }
+    },
+    "description": "Linie 26: Fahrtbehinderung in Richtung Strebersdorf, Meriangasse. Voraussichtliche Dauer: 21:30 Uhr. Grund: Schadhaftes Fahrzeug im Haltestellenbereich Am Heidjöchl.",
+    "descriptionHTML": "<p><strong>Linie 26:</strong><br>Fahrtbehinderung in Richtung Strebersdorf, Meriangasse.</p><p>Voraussichtliche Dauer: 21:30 Uhr.</p><p>Grund: Schadhaftes Fahrzeug im Haltestellenbereich Am Heidjöchl.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p><strong>Linie 26:</strong><br>Fahrtbehinderung in Richtung Strebersdorf, Meriangasse.</p><p>Voraussichtliche Dauer: 21:30 Uhr.</p><p>Grund: Schadhaftes Fahrzeug im Haltestellenbereich Am Heidjöchl.</p>",
+       "descriptionPlain": "Linie 26: Fahrtbehinderung in Richtung Strebersdorf, Meriangasse. Voraussichtliche Dauer: 21:30 Uhr. Grund: Schadhaftes Fahrzeug im Haltestellenbereich Am Heidjöchl.",
+       "title": "26: Schadhaftes Fahrzeug"
+      }
+     }
+    ],
+    "name": "I20261226-0027",
+    "owner": "WL",
+    "parentName": "I20261226-0027",
+    "priority": "1",
+    "reasonId": 20,
+    "reasonName": "Schadhaftes Fahrzeug",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "26"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 126,
+      "lineName": "26",
+      "vehicleType": "ptTram"
+     }
+    ],
     "relatedStops": [
-     405
+     2737
     ],
     "status": "active",
     "time": {
-     "created": "2026-12-26T20:20:00.000+0100",
-     "lastUpdate": "2026-12-26T20:21:00.000+0100",
-     "start": "2026-12-26T20:19:00.000+0100"
+     "created": "2026-12-26T21:00:00.000+0100",
+     "lastUpdate": "2026-12-26T21:00:00.000+0100",
+     "start": "2026-12-26T20:59:00.000+0100"
     },
-    "title": "6, 11: Polizeieinsatz"
+    "title": "26: Schadhaftes Fahrzeug"
    },
    {
     "alertCause": "undefined alert cause",
@@ -518,6 +661,29 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
+    "description": "Polizeieinsatz\nBetrieb ab Absberggasse",
+    "name": "R1933-111",
+    "owner": "WL",
+    "parentName": "R1933-111",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "11"
+    ],
+    "relatedStops": [
+     1933
+    ],
+    "time": {
+     "end": "2026-12-26T23:00:00.000+0100",
+     "start": "2026-12-26T20:33:54.000+0100"
+    },
+    "title": "Polizeieinsatz\nBetrieb ab Absberggasse"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
     "description": "Fahrtbehinderung\nwegen Polizeieinsatz",
     "name": "R2009-111",
     "owner": "WL",
@@ -679,6 +845,98 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nSchadhafter Zug",
+    "name": "R2376-126",
+    "owner": "WL",
+    "parentName": "R2376-126",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "26"
+    ],
+    "relatedStops": [
+     2376
+    ],
+    "time": {
+     "end": "2026-12-26T22:45:00.000+0100",
+     "start": "2026-12-26T20:57:25.000+0100"
+    },
+    "title": "Fahrtbehinderung\nSchadhafter Zug"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nSchadhafter Zug",
+    "name": "R2377-126",
+    "owner": "WL",
+    "parentName": "R2377-126",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "26"
+    ],
+    "relatedStops": [
+     2377
+    ],
+    "time": {
+     "end": "2026-12-26T22:45:00.000+0100",
+     "start": "2026-12-26T20:57:25.000+0100"
+    },
+    "title": "Fahrtbehinderung\nSchadhafter Zug"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nSchadhafter Zug",
+    "name": "R2378-126",
+    "owner": "WL",
+    "parentName": "R2378-126",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "26"
+    ],
+    "relatedStops": [
+     2378
+    ],
+    "time": {
+     "end": "2026-12-26T22:45:00.000+0100",
+     "start": "2026-12-26T20:57:25.000+0100"
+    },
+    "title": "Fahrtbehinderung\nSchadhafter Zug"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nSchadhafter Zug",
+    "name": "R2737-126",
+    "owner": "WL",
+    "parentName": "R2737-126",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "26"
+    ],
+    "relatedStops": [
+     2737
+    ],
+    "time": {
+     "end": "2026-12-26T22:45:00.000+0100",
+     "start": "2026-12-26T20:57:26.000+0100"
+    },
+    "title": "Fahrtbehinderung\nSchadhafter Zug"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
     "description": "Bauarbeiten\nEinstieg Leberstraße vor S-Bahn-Gebäude",
     "name": "R293-474",
     "owner": "WL",
@@ -702,6 +960,190 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nSchadhafter Zug",
+    "name": "R3009-126",
+    "owner": "WL",
+    "parentName": "R3009-126",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "26"
+    ],
+    "relatedStops": [
+     3009
+    ],
+    "time": {
+     "end": "2026-12-26T22:45:00.000+0100",
+     "start": "2026-12-26T20:57:29.000+0100"
+    },
+    "title": "Fahrtbehinderung\nSchadhafter Zug"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nSchadhafter Zug",
+    "name": "R3069-126",
+    "owner": "WL",
+    "parentName": "R3069-126",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "26"
+    ],
+    "relatedStops": [
+     3069
+    ],
+    "time": {
+     "end": "2026-12-26T22:45:00.000+0100",
+     "start": "2026-12-26T20:57:29.000+0100"
+    },
+    "title": "Fahrtbehinderung\nSchadhafter Zug"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nSchadhafter Zug",
+    "name": "R3115-126",
+    "owner": "WL",
+    "parentName": "R3115-126",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "26"
+    ],
+    "relatedStops": [
+     3115
+    ],
+    "time": {
+     "end": "2026-12-26T22:45:00.000+0100",
+     "start": "2026-12-26T20:57:29.000+0100"
+    },
+    "title": "Fahrtbehinderung\nSchadhafter Zug"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nSchadhafter Zug",
+    "name": "R3183-126",
+    "owner": "WL",
+    "parentName": "R3183-126",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "26"
+    ],
+    "relatedStops": [
+     3183
+    ],
+    "time": {
+     "end": "2026-12-26T22:45:00.000+0100",
+     "start": "2026-12-26T20:57:27.000+0100"
+    },
+    "title": "Fahrtbehinderung\nSchadhafter Zug"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nSchadhafter Zug",
+    "name": "R3184-126",
+    "owner": "WL",
+    "parentName": "R3184-126",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "26"
+    ],
+    "relatedStops": [
+     3184
+    ],
+    "time": {
+     "end": "2026-12-26T22:45:00.000+0100",
+     "start": "2026-12-26T20:57:27.000+0100"
+    },
+    "title": "Fahrtbehinderung\nSchadhafter Zug"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nSchadhafter Zug",
+    "name": "R3185-126",
+    "owner": "WL",
+    "parentName": "R3185-126",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "26"
+    ],
+    "relatedStops": [
+     3185
+    ],
+    "time": {
+     "end": "2026-12-26T22:45:00.000+0100",
+     "start": "2026-12-26T20:57:27.000+0100"
+    },
+    "title": "Fahrtbehinderung\nSchadhafter Zug"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nSchadhafter Zug",
+    "name": "R3186-126",
+    "owner": "WL",
+    "parentName": "R3186-126",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "26"
+    ],
+    "relatedStops": [
+     3186
+    ],
+    "time": {
+     "end": "2026-12-26T22:45:00.000+0100",
+     "start": "2026-12-26T20:57:27.000+0100"
+    },
+    "title": "Fahrtbehinderung\nSchadhafter Zug"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nSchadhafter Zug",
+    "name": "R3187-126",
+    "owner": "WL",
+    "parentName": "R3187-126",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "26"
+    ],
+    "relatedStops": [
+     3187
+    ],
+    "time": {
+     "end": "2026-12-26T22:45:00.000+0100",
+     "start": "2026-12-26T20:57:27.000+0100"
+    },
+    "title": "Fahrtbehinderung\nSchadhafter Zug"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
     "description": "Fahrtbehinderung\nFremder Verkehrsunfall",
     "name": "R3375-149",
     "owner": "WL",
@@ -719,6 +1161,29 @@
     "time": {
      "end": "2026-12-26T23:00:00.000+0100",
      "start": "2026-12-26T18:13:43.000+0100"
+    },
+    "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nFremder Verkehrsunfall",
+    "name": "R3434-106",
+    "owner": "WL",
+    "parentName": "R3434-106",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "6"
+    ],
+    "relatedStops": [
+     3434
+    ],
+    "time": {
+     "end": "2026-12-26T22:30:00.000+0100",
+     "start": "2026-12-26T20:31:24.000+0100"
     },
     "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
    },
@@ -748,7 +1213,53 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nwegen Polizeieinsatz",
+    "description": "Fahrtbehinderung\nFremder Verkehrsunfall",
+    "name": "R404-106",
+    "owner": "WL",
+    "parentName": "R404-106",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "6"
+    ],
+    "relatedStops": [
+     404
+    ],
+    "time": {
+     "end": "2026-12-26T23:00:00.000+0100",
+     "start": "2026-12-26T20:31:53.000+0100"
+    },
+    "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Polizeieinsatz\nBetrieb ab Absberggasse",
+    "name": "R404-111",
+    "owner": "WL",
+    "parentName": "R404-111",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "11"
+    ],
+    "relatedStops": [
+     404
+    ],
+    "time": {
+     "end": "2026-12-26T23:00:00.000+0100",
+     "start": "2026-12-26T20:33:53.000+0100"
+    },
+    "title": "Polizeieinsatz\nBetrieb ab Absberggasse"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nFremder Verkehrsunfall",
     "name": "R405-106",
     "owner": "WL",
     "parentName": "R405-106",
@@ -766,12 +1277,12 @@
      "end": "2026-12-26T23:00:00.000+0100",
      "start": "2026-12-26T20:20:52.000+0100"
     },
-    "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+    "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
    },
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nwegen Polizeieinsatz",
+    "description": "Polizeieinsatz\nBetrieb ab Absberggasse",
     "name": "R405-111",
     "owner": "WL",
     "parentName": "R405-111",
@@ -786,15 +1297,15 @@
      405
     ],
     "time": {
-     "end": "2026-12-26T22:30:00.000+0100",
+     "end": "2026-12-26T23:00:00.000+0100",
      "start": "2026-12-26T20:20:22.000+0100"
     },
-    "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+    "title": "Polizeieinsatz\nBetrieb ab Absberggasse"
    },
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nwegen Polizeieinsatz",
+    "description": "Fahrtbehinderung\nFremder Verkehrsunfall",
     "name": "R406-106",
     "owner": "WL",
     "parentName": "R406-106",
@@ -812,12 +1323,12 @@
      "end": "2026-12-26T23:00:00.000+0100",
      "start": "2026-12-26T20:20:52.000+0100"
     },
-    "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+    "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
    },
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nwegen Polizeieinsatz",
+    "description": "Polizeieinsatz\nBetrieb ab Absberggasse",
     "name": "R406-111",
     "owner": "WL",
     "parentName": "R406-111",
@@ -832,10 +1343,10 @@
      406
     ],
     "time": {
-     "end": "2026-12-26T22:30:00.000+0100",
+     "end": "2026-12-26T23:00:00.000+0100",
      "start": "2026-12-26T20:20:22.000+0100"
     },
-    "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+    "title": "Polizeieinsatz\nBetrieb ab Absberggasse"
    },
    {
     "alertCause": "undefined alert cause",
@@ -909,7 +1420,76 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nwegen Polizeieinsatz",
+    "description": "Fahrtbehinderung\nFremder Verkehrsunfall",
+    "name": "R418-106",
+    "owner": "WL",
+    "parentName": "R418-106",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "6"
+    ],
+    "relatedStops": [
+     418
+    ],
+    "time": {
+     "end": "2026-12-26T22:30:00.000+0100",
+     "start": "2026-12-26T20:31:53.000+0100"
+    },
+    "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nFremder Verkehrsunfall",
+    "name": "R420-106",
+    "owner": "WL",
+    "parentName": "R420-106",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "6"
+    ],
+    "relatedStops": [
+     420
+    ],
+    "time": {
+     "end": "2026-12-26T22:30:00.000+0100",
+     "start": "2026-12-26T20:31:53.000+0100"
+    },
+    "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fremdunfall\nBetrieb ab Quellenplatz",
+    "name": "R420-111",
+    "owner": "WL",
+    "parentName": "R420-111",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "11"
+    ],
+    "relatedStops": [
+     420
+    ],
+    "time": {
+     "end": "2026-12-26T23:00:00.000+0100",
+     "start": "2026-12-26T20:32:53.000+0100"
+    },
+    "title": "Fremdunfall\nBetrieb ab Quellenplatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nFremder Verkehrsunfall",
     "name": "R421-106",
     "owner": "WL",
     "parentName": "R421-106",
@@ -924,15 +1504,15 @@
      421
     ],
     "time": {
-     "end": "2026-12-26T21:23:00.000+0100",
+     "end": "2026-12-26T22:30:00.000+0100",
      "start": "2026-12-26T20:23:22.000+0100"
     },
-    "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+    "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
    },
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nwegen Polizeieinsatz",
+    "description": "Fremdunfall\nBetrieb ab Quellenplatz",
     "name": "R421-111",
     "owner": "WL",
     "parentName": "R421-111",
@@ -947,10 +1527,10 @@
      421
     ],
     "time": {
-     "end": "2026-12-26T21:22:00.000+0100",
+     "end": "2026-12-26T23:00:00.000+0100",
      "start": "2026-12-26T20:23:22.000+0100"
     },
-    "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+    "title": "Fremdunfall\nBetrieb ab Quellenplatz"
    },
    {
     "alertCause": "undefined alert cause",
@@ -978,7 +1558,7 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nwegen Polizeieinsatz",
+    "description": "Fremdunfall\nBetrieb ab Quellenplatz",
     "name": "R422-111",
     "owner": "WL",
     "parentName": "R422-111",
@@ -993,10 +1573,10 @@
      422
     ],
     "time": {
-     "end": "2026-12-26T21:22:00.000+0100",
+     "end": "2026-12-26T23:00:00.000+0100",
      "start": "2026-12-26T20:23:22.000+0100"
     },
-    "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+    "title": "Fremdunfall\nBetrieb ab Quellenplatz"
    },
    {
     "alertCause": "undefined alert cause",
@@ -1024,7 +1604,7 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nwegen Polizeieinsatz",
+    "description": "Fremdunfall\nZüge halten bei Linie O",
     "name": "R423-111",
     "owner": "WL",
     "parentName": "R423-111",
@@ -1039,10 +1619,10 @@
      423
     ],
     "time": {
-     "end": "2026-12-26T21:22:00.000+0100",
+     "end": "2026-12-26T23:15:00.000+0100",
      "start": "2026-12-26T20:23:22.000+0100"
     },
-    "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+    "title": "Fremdunfall\nZüge halten bei Linie O"
    },
    {
     "alertCause": "undefined alert cause",
@@ -1158,6 +1738,29 @@
      "start": "2026-12-26T20:23:22.000+0100"
     },
     "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nSchadhafter Zug",
+    "name": "R885-126",
+    "owner": "WL",
+    "parentName": "R885-126",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "26"
+    ],
+    "relatedStops": [
+     885
+    ],
+    "time": {
+     "end": "2026-12-26T22:45:00.000+0100",
+     "start": "2026-12-26T20:57:27.000+0100"
+    },
+    "title": "Fahrtbehinderung\nSchadhafter Zug"
    },
    {
     "alertCause": "undefined alert cause",
