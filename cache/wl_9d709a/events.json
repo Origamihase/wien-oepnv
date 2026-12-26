@@ -386,6 +386,58 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
+    "title": "49: Verkehrsunfall",
+    "description": "Linie 49: Kein Betrieb zwischen Breitensee S und Urban-Loritz-Platz. Voraussichtliche Dauer: 19:00 Uhr. Grund: Verkehrsunfall im Bereich Hütteldorfer Straße.",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "404f3551d0efb1f503b6da3f9dea1315ba797797becc9ded87406bb28d1acc34",
+    "pubDate": "2026-12-26T18:10:00+01:00",
+    "starts_at": "2026-12-26T18:10:00+01:00",
+    "ends_at": null,
+    "_identity": "wl|störung|L=49|D=2026-12-26|TK=49 verkehrsunfall",
+    "_wl_ids": [
+      "I20261226-0022"
+    ],
+    "_incident_start": "2026-12-26T18:10:00+01:00"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
+    "title": "49: Fahrtbehinderung Fremder Verkehrsunfall",
+    "description": "Fahrtbehinderung\nFremder Verkehrsunfall",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "b50c613612251feea4193dabddf520d95d8fd1c6547b45a685160134aa7d7138",
+    "pubDate": "2026-12-26T18:11:38+01:00",
+    "starts_at": "2026-12-26T18:14:08+01:00",
+    "ends_at": "2026-12-26T23:00:00+01:00",
+    "_identity": "wl|störung|L=49|D=2026-12-26|TK=fahrtbehinderung fremder verkehrsunfall"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
+    "title": "49: Fremdunfall Betrieb ab Breitensee",
+    "description": "Fremdunfall\nBetrieb ab Breitensee",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "0e8c336d29cc7ec1a9b2b9be72650c49e16ca9edaa21cc46a1075b83de4450e5",
+    "pubDate": "2026-12-26T18:28:40+01:00",
+    "starts_at": "2026-12-26T18:28:40+01:00",
+    "ends_at": "2026-12-26T22:00:00+01:00",
+    "_identity": "wl|störung|L=49|D=2026-12-26|TK=fremdunfall betrieb ab breitensee"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
+    "title": "49: Fremdunfall Betrieb ab Urban-Loritz-Platz",
+    "description": "Fremdunfall\nBetrieb ab Urban-Loritz-Platz",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "61aafb82f18cc07fb5521d84d3b1ba9f7ed93d8876fcabdda0a0311906ab2d86",
+    "pubDate": "2026-12-26T18:11:38+01:00",
+    "starts_at": "2026-12-26T18:28:40+01:00",
+    "ends_at": "2026-12-26T20:30:00+01:00",
+    "_identity": "wl|störung|L=49|D=2026-12-26|TK=fremdunfall betrieb ab urban loritz platz"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
     "title": "69A: Polizeieinsatz",
     "description": "Linie 69A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Polizeieinsatz.",
     "link": "https://www.wienerlinien.at/betriebsinfo",
