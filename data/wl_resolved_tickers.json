@@ -3,20 +3,6 @@
  "description": "Display-board tickers (stoerungkurz) of Wiener-Linien incidents WL marked resolved. src/providers/wl_resolved.py drops them while WL still sends them; key = name|start|title. owners: name|start of each ticker -> the incident its start dates, the ticker's title then and, for a ticker rewritten for a newer incident, that incident's begin (rewritten_starts).",
  "tickers": [
   {
-   "key": "R1925-111|2026-12-26T20:23:23.000+0100|Fahrtbehinderung\nwegen Polizeieinsatz",
-   "name": "R1925-111",
-   "title": "Fahrtbehinderung\nwegen Polizeieinsatz",
-   "end": "2026-12-26T21:22:00.000+0100",
-   "incident": "I20261226-0025-F02"
-  },
-  {
-   "key": "R1926-111|2026-12-26T20:23:23.000+0100|Fahrtbehinderung\nwegen Polizeieinsatz",
-   "name": "R1926-111",
-   "title": "Fahrtbehinderung\nwegen Polizeieinsatz",
-   "end": "2026-12-26T21:22:00.000+0100",
-   "incident": "I20261226-0025-F02"
-  },
-  {
    "key": "R1933-111|2026-12-26T20:33:54.000+0100|Polizeieinsatz\nBetrieb ab Absberggasse",
    "name": "R1933-111",
    "title": "Polizeieinsatz\nBetrieb ab Absberggasse",
@@ -63,13 +49,6 @@
    "name": "R2027-111",
    "title": "Fahrtbehinderung\nwegen Polizeieinsatz",
    "end": "2026-12-26T22:30:00.000+0100",
-   "incident": "I20261226-0025-F02"
-  },
-  {
-   "key": "R2254-111|2026-12-26T20:23:24.000+0100|Fahrtbehinderung\nwegen Polizeieinsatz",
-   "name": "R2254-111",
-   "title": "Fahrtbehinderung\nwegen Polizeieinsatz",
-   "end": "2026-12-26T21:22:00.000+0100",
    "incident": "I20261226-0025-F02"
   },
   {
@@ -136,13 +115,6 @@
    "incident": "I20261226-0025-F02"
   },
   {
-   "key": "R411-106|2026-12-26T20:23:22.000+0100|Fahrtbehinderung\nwegen Polizeieinsatz",
-   "name": "R411-106",
-   "title": "Fahrtbehinderung\nwegen Polizeieinsatz",
-   "end": "2026-12-26T21:23:00.000+0100",
-   "incident": "I20261226-0025-F01"
-  },
-  {
    "key": "R418-106|2026-12-26T20:31:53.000+0100|Fahrtbehinderung\nFremder Verkehrsunfall",
    "name": "R418-106",
    "title": "Fahrtbehinderung\nFremder Verkehrsunfall",
@@ -178,13 +150,6 @@
    "incident": "I20261226-0025-F02"
   },
   {
-   "key": "R422-106|2026-12-26T20:23:22.000+0100|Fahrtbehinderung\nwegen Polizeieinsatz",
-   "name": "R422-106",
-   "title": "Fahrtbehinderung\nwegen Polizeieinsatz",
-   "end": "2026-12-26T21:23:00.000+0100",
-   "incident": "I20261226-0025-F01"
-  },
-  {
    "key": "R422-111|2026-12-26T20:23:22.000+0100|Fremdunfall\nBetrieb ab Quellenplatz",
    "name": "R422-111",
    "title": "Fremdunfall\nBetrieb ab Quellenplatz",
@@ -192,53 +157,11 @@
    "incident": "I20261226-0025-F02"
   },
   {
-   "key": "R423-106|2026-12-26T20:23:22.000+0100|Fahrtbehinderung\nwegen Polizeieinsatz",
-   "name": "R423-106",
-   "title": "Fahrtbehinderung\nwegen Polizeieinsatz",
-   "end": "2026-12-26T21:23:00.000+0100",
-   "incident": "I20261226-0025-F01"
-  },
-  {
    "key": "R423-111|2026-12-26T20:23:22.000+0100|Fremdunfall\nZüge halten bei Linie O",
    "name": "R423-111",
    "title": "Fremdunfall\nZüge halten bei Linie O",
    "end": "2026-12-26T23:15:00.000+0100",
    "incident": "I20261226-0025-F02"
-  },
-  {
-   "key": "R424-106|2026-12-26T20:23:22.000+0100|Fahrtbehinderung\nwegen Polizeieinsatz",
-   "name": "R424-106",
-   "title": "Fahrtbehinderung\nwegen Polizeieinsatz",
-   "end": "2026-12-26T21:23:00.000+0100",
-   "incident": "I20261226-0025-F01"
-  },
-  {
-   "key": "R425-106|2026-12-26T20:23:22.000+0100|Fahrtbehinderung\nwegen Polizeieinsatz",
-   "name": "R425-106",
-   "title": "Fahrtbehinderung\nwegen Polizeieinsatz",
-   "end": "2026-12-26T21:23:00.000+0100",
-   "incident": "I20261226-0025-F01"
-  },
-  {
-   "key": "R426-106|2026-12-26T20:23:22.000+0100|Fahrtbehinderung\nwegen Polizeieinsatz",
-   "name": "R426-106",
-   "title": "Fahrtbehinderung\nwegen Polizeieinsatz",
-   "end": "2026-12-26T21:23:00.000+0100",
-   "incident": "I20261226-0025-F01"
-  },
-  {
-   "key": "R427-106|2026-12-26T20:23:22.000+0100|Fahrtbehinderung\nwegen Polizeieinsatz",
-   "name": "R427-106",
-   "title": "Fahrtbehinderung\nwegen Polizeieinsatz",
-   "end": "2026-12-26T21:23:00.000+0100",
-   "incident": "I20261226-0025-F01"
-  },
-  {
-   "key": "R428-106|2026-12-26T20:23:22.000+0100|Fahrtbehinderung\nwegen Polizeieinsatz",
-   "name": "R428-106",
-   "title": "Fahrtbehinderung\nwegen Polizeieinsatz",
-   "end": "2026-12-26T21:23:00.000+0100",
-   "incident": "I20261226-0025-F01"
   }
  ],
  "owners": {
@@ -310,16 +233,6 @@
    "incident": "I20261226-0022",
    "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
   },
-  "R1925-111|2026-12-26T20:23:23.000+0100": {
-   "incident": "I20261226-0026",
-   "title": "Fahrtbehinderung\nwegen Polizeieinsatz",
-   "begin": "2026-12-26T20:58:00+01:00"
-  },
-  "R1926-111|2026-12-26T20:23:23.000+0100": {
-   "incident": "I20261226-0026",
-   "title": "Fahrtbehinderung\nwegen Polizeieinsatz",
-   "begin": "2026-12-26T20:58:00+01:00"
-  },
   "R1933-111|2026-12-26T20:33:54.000+0100": {
    "incident": "I20261226-0026",
    "title": "Polizeieinsatz\nBetrieb ab Absberggasse",
@@ -351,11 +264,6 @@
    "begin": "2026-12-26T20:58:00+01:00"
   },
   "R2027-111|2026-12-26T20:20:23.000+0100": {
-   "incident": "I20261226-0026",
-   "title": "Fahrtbehinderung\nwegen Polizeieinsatz",
-   "begin": "2026-12-26T20:58:00+01:00"
-  },
-  "R2254-111|2026-12-26T20:23:24.000+0100": {
    "incident": "I20261226-0026",
    "title": "Fahrtbehinderung\nwegen Polizeieinsatz",
    "begin": "2026-12-26T20:58:00+01:00"
@@ -457,11 +365,6 @@
    "title": "Fahrtbehinderung\nwegen Polizeieinsatz",
    "begin": "2026-12-26T20:58:00+01:00"
   },
-  "R411-106|2026-12-26T20:23:22.000+0100": {
-   "incident": "I20261226-0026",
-   "title": "Fahrtbehinderung\nwegen Polizeieinsatz",
-   "begin": "2026-12-26T20:58:00+01:00"
-  },
   "R418-106|2026-12-26T20:31:53.000+0100": {
    "incident": "I20261226-0026",
    "title": "Fahrtbehinderung\nFremder Verkehrsunfall",
@@ -487,49 +390,14 @@
    "title": "Fremdunfall\nBetrieb ab Quellenplatz",
    "begin": "2026-12-26T20:58:00+01:00"
   },
-  "R422-106|2026-12-26T20:23:22.000+0100": {
-   "incident": "I20261226-0026",
-   "title": "Fahrtbehinderung\nwegen Polizeieinsatz",
-   "begin": "2026-12-26T20:58:00+01:00"
-  },
   "R422-111|2026-12-26T20:23:22.000+0100": {
    "incident": "I20261226-0026",
    "title": "Fremdunfall\nBetrieb ab Quellenplatz",
    "begin": "2026-12-26T20:58:00+01:00"
   },
-  "R423-106|2026-12-26T20:23:22.000+0100": {
-   "incident": "I20261226-0026",
-   "title": "Fahrtbehinderung\nwegen Polizeieinsatz",
-   "begin": "2026-12-26T20:58:00+01:00"
-  },
   "R423-111|2026-12-26T20:23:22.000+0100": {
    "incident": "I20261226-0026",
    "title": "Fremdunfall\nZüge halten bei Linie O",
-   "begin": "2026-12-26T20:58:00+01:00"
-  },
-  "R424-106|2026-12-26T20:23:22.000+0100": {
-   "incident": "I20261226-0026",
-   "title": "Fahrtbehinderung\nwegen Polizeieinsatz",
-   "begin": "2026-12-26T20:58:00+01:00"
-  },
-  "R425-106|2026-12-26T20:23:22.000+0100": {
-   "incident": "I20261226-0026",
-   "title": "Fahrtbehinderung\nwegen Polizeieinsatz",
-   "begin": "2026-12-26T20:58:00+01:00"
-  },
-  "R426-106|2026-12-26T20:23:22.000+0100": {
-   "incident": "I20261226-0026",
-   "title": "Fahrtbehinderung\nwegen Polizeieinsatz",
-   "begin": "2026-12-26T20:58:00+01:00"
-  },
-  "R427-106|2026-12-26T20:23:22.000+0100": {
-   "incident": "I20261226-0026",
-   "title": "Fahrtbehinderung\nwegen Polizeieinsatz",
-   "begin": "2026-12-26T20:58:00+01:00"
-  },
-  "R428-106|2026-12-26T20:23:22.000+0100": {
-   "incident": "I20261226-0026",
-   "title": "Fahrtbehinderung\nwegen Polizeieinsatz",
    "begin": "2026-12-26T20:58:00+01:00"
   },
   "R885-126|2026-12-26T20:57:27.000+0100": {
