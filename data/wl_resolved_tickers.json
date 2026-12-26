@@ -1,7 +1,78 @@
 {
  "version": 1,
  "description": "Display-board tickers (stoerungkurz) of Wiener-Linien incidents WL marked resolved. src/providers/wl_resolved.py drops them while WL still sends them; key = name|start|title. owners: name|start of each ticker -> the incident its start dates, the ticker's title then and, for a ticker rewritten for a newer incident, that incident's begin (rewritten_starts).",
- "tickers": [],
+ "tickers": [
+  {
+   "key": "R400-106|2026-12-26T15:55:56.000+0100|Fremdunfall\nUmleitung über 18+O",
+   "name": "R400-106",
+   "title": "Fremdunfall\nUmleitung über 18+O",
+   "end": "2026-12-26T16:55:00.000+0100",
+   "incident": "I20261226-0018"
+  },
+  {
+   "key": "R401-106|2026-12-26T15:55:26.000+0100|Fremdunfall\nBetrieb ab Quellenplatz",
+   "name": "R401-106",
+   "title": "Fremdunfall\nBetrieb ab Quellenplatz",
+   "end": "2026-12-26T16:54:00.000+0100",
+   "incident": "I20261226-0018"
+  },
+  {
+   "key": "R402-106|2026-12-26T15:55:26.000+0100|Fremdunfall\nBetrieb ab Quellenplatz",
+   "name": "R402-106",
+   "title": "Fremdunfall\nBetrieb ab Quellenplatz",
+   "end": "2026-12-26T16:54:00.000+0100",
+   "incident": "I20261226-0018"
+  },
+  {
+   "key": "R403-106|2026-12-26T16:03:56.000+0100|Fremdunfall\nZüge halten bei Linie O",
+   "name": "R403-106",
+   "title": "Fremdunfall\nZüge halten bei Linie O",
+   "end": "2026-12-26T17:03:00.000+0100",
+   "incident": "I20261226-0018"
+  },
+  {
+   "key": "R407-106|2026-12-26T15:55:26.000+0100|Fremdunfall\nBetrieb ab Quellenplatz",
+   "name": "R407-106",
+   "title": "Fremdunfall\nBetrieb ab Quellenplatz",
+   "end": "2026-12-26T16:54:00.000+0100",
+   "incident": "I20261226-0018"
+  },
+  {
+   "key": "R411-106|2026-12-26T15:54:56.000+0100|Fremdunfall\nBetrieb ab Matzleinsdorfer Platz",
+   "name": "R411-106",
+   "title": "Fremdunfall\nBetrieb ab Matzleinsdorfer Platz",
+   "end": "2026-12-26T16:53:00.000+0100",
+   "incident": "I20261226-0018"
+  },
+  {
+   "key": "R423-106|2026-12-26T15:56:56.000+0100|Fremdunfall\nUmleitung über O+18",
+   "name": "R423-106",
+   "title": "Fremdunfall\nUmleitung über O+18",
+   "end": "2026-12-26T16:55:00.000+0100",
+   "incident": "I20261226-0018"
+  },
+  {
+   "key": "R424-106|2026-12-26T15:54:56.000+0100|Fremdunfall\nBetrieb ab Matzleinsdorfer Platz",
+   "name": "R424-106",
+   "title": "Fremdunfall\nBetrieb ab Matzleinsdorfer Platz",
+   "end": "2026-12-26T16:53:00.000+0100",
+   "incident": "I20261226-0018"
+  },
+  {
+   "key": "R425-106|2026-12-26T15:54:56.000+0100|Fremdunfall\nBetrieb ab Matzleinsdorfer Platz",
+   "name": "R425-106",
+   "title": "Fremdunfall\nBetrieb ab Matzleinsdorfer Platz",
+   "end": "2026-12-26T16:53:00.000+0100",
+   "incident": "I20261226-0018"
+  },
+  {
+   "key": "R426-106|2026-12-26T16:03:26.000+0100|Fremdunfall\nZüge halten bei Linie 18",
+   "name": "R426-106",
+   "title": "Fremdunfall\nZüge halten bei Linie 18",
+   "end": "2026-12-26T17:02:00.000+0100",
+   "incident": "I20261226-0018"
+  }
+ ],
  "owners": {
   "R400-106|2026-12-26T15:55:56.000+0100": {
    "incident": "I20261226-0018",
@@ -14,6 +85,10 @@
   "R402-106|2026-12-26T15:55:26.000+0100": {
    "incident": "I20261226-0018",
    "title": "Fremdunfall\nBetrieb ab Quellenplatz"
+  },
+  "R403-106|2026-12-26T16:03:56.000+0100": {
+   "incident": "I20261226-0018",
+   "title": "Fremdunfall\nZüge halten bei Linie O"
   },
   "R407-106|2026-12-26T15:55:26.000+0100": {
    "incident": "I20261226-0018",
@@ -34,6 +109,10 @@
   "R425-106|2026-12-26T15:54:56.000+0100": {
    "incident": "I20261226-0018",
    "title": "Fremdunfall\nBetrieb ab Matzleinsdorfer Platz"
+  },
+  "R426-106|2026-12-26T16:03:26.000+0100": {
+   "incident": "I20261226-0018",
+   "title": "Fremdunfall\nZüge halten bei Linie 18"
   }
  }
 }

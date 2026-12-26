@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261226-0018, I20261226-0016-F01"
+    "trafficInfoNameList": "I20261226-0019, I20261226-0018-F01, I20261226-0018"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R293-474, R3886-480, R424-106, R425-106, R411-106, R402-106, R407-106, R401-106, R400-106, R423-106, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R293-474, R3886-480, R424-106, R425-106, R411-106, R407-106, R401-106, R402-106, R400-106, R423-106, R426-106, R403-106, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -25,55 +25,6 @@
   ],
   "trafficInfos": [
    {
-    "alertCause": "defective vehicle",
-    "alertCauseId": 53,
-    "attributes": {
-     "relatedLineTypes": {
-      "5": "ptTram"
-     }
-    },
-    "description": "Linie 5: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 5: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 5: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 5: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "5: Schadhaftes Fahrzeug"
-      }
-     }
-    ],
-    "name": "I20261226-0016-F01",
-    "owner": "WL",
-    "parentName": "I20261226-0016",
-    "priority": "1",
-    "reasonId": 20,
-    "reasonName": "Schadhaftes Fahrzeug",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "5"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 105,
-      "lineName": "5",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "relatedStops": [
-     349
-    ],
-    "status": "resolved",
-    "time": {
-     "created": "2026-12-26T14:45:00.000+0100",
-     "end": "2026-12-26T15:58:00.000+0100",
-     "lastUpdate": "2026-12-26T15:58:00.000+0100",
-     "resume": "2026-12-26T15:58:00.000+0100",
-     "start": "2026-12-26T14:29:00.000+0100"
-    },
-    "title": "5: Schadhaftes Fahrzeug"
-   },
-   {
     "alertCause": "accident",
     "alertCauseId": 77,
     "attributes": {
@@ -81,13 +32,13 @@
       "6": "ptTram"
      }
     },
-    "description": "Linie 6: Umleitung in beiden Richtungen zwischen Quellenplatz und Matzleinsdorfer Platz S über Hauptbahnhof S U. Voraussichtliche Dauer: 16:20 Uhr. Grund: Verkehrsunfall im Bereich Quellenstraße.",
-    "descriptionHTML": "<p><strong>Linie 6:</strong><br>Umleitung in beiden Richtungen<br>zwischen Quellenplatz und Matzleinsdorfer Platz S<br>über Hauptbahnhof S U.</p><p>Voraussichtliche Dauer: 16:20 Uhr.</p><p>Grund: Verkehrsunfall im Bereich Quellenstraße.</p>",
+    "description": "Linie 6: Umleitung in beiden Richtungen zwischen Quellenplatz und Matzleinsdorfer Platz S über Hauptbahnhof S U. Voraussichtliche Dauer: 17:00 Uhr. Grund: Verkehrsunfall im Bereich Quellenstraße.",
+    "descriptionHTML": "<p><strong>Linie 6:</strong><br>Umleitung in beiden Richtungen<br>zwischen Quellenplatz und Matzleinsdorfer Platz S<br>über Hauptbahnhof S U.</p><p>Voraussichtliche Dauer: 17:00 Uhr.</p><p>Grund: Verkehrsunfall im Bereich Quellenstraße.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p><strong>Linie 6:</strong><br>Umleitung in beiden Richtungen<br>zwischen Quellenplatz und Matzleinsdorfer Platz S<br>über Hauptbahnhof S U.</p><p>Voraussichtliche Dauer: 16:20 Uhr.</p><p>Grund: Verkehrsunfall im Bereich Quellenstraße.</p>",
-       "descriptionPlain": "Linie 6: Umleitung in beiden Richtungen zwischen Quellenplatz und Matzleinsdorfer Platz S über Hauptbahnhof S U. Voraussichtliche Dauer: 16:20 Uhr. Grund: Verkehrsunfall im Bereich Quellenstraße.",
+       "descriptionHtml": "<p><strong>Linie 6:</strong><br>Umleitung in beiden Richtungen<br>zwischen Quellenplatz und Matzleinsdorfer Platz S<br>über Hauptbahnhof S U.</p><p>Voraussichtliche Dauer: 17:00 Uhr.</p><p>Grund: Verkehrsunfall im Bereich Quellenstraße.</p>",
+       "descriptionPlain": "Linie 6: Umleitung in beiden Richtungen zwischen Quellenplatz und Matzleinsdorfer Platz S über Hauptbahnhof S U. Voraussichtliche Dauer: 17:00 Uhr. Grund: Verkehrsunfall im Bereich Quellenstraße.",
        "title": "6: Verkehrsunfall"
       }
      }
@@ -110,13 +61,106 @@
       "vehicleType": "ptTram"
      }
     ],
-    "status": "active",
+    "status": "resolved",
     "time": {
      "created": "2026-12-26T15:53:00.000+0100",
-     "lastUpdate": "2026-12-26T15:53:00.000+0100",
+     "end": "2026-12-26T16:28:00.000+0100",
+     "lastUpdate": "2026-12-26T16:28:00.000+0100",
+     "resume": "2026-12-26T16:28:00.000+0100",
      "start": "2026-12-26T15:51:00.000+0100"
     },
     "title": "6: Verkehrsunfall"
+   },
+   {
+    "alertCause": "accident",
+    "alertCauseId": 77,
+    "attributes": {
+     "relatedLineTypes": {
+      "6": "ptTram"
+     }
+    },
+    "description": "Linie 6: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 6: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 6: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 6: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "6: Verkehrsunfall"
+      }
+     }
+    ],
+    "location": "Quellenstraße",
+    "name": "I20261226-0018-F01",
+    "owner": "WL",
+    "parentName": "I20261226-0018",
+    "priority": "1",
+    "reasonId": 12,
+    "reasonName": "Verkehrsunfall",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "6"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 106,
+      "lineName": "6",
+      "vehicleType": "ptTram"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-26T16:28:00.000+0100",
+     "lastUpdate": "2026-12-26T16:28:00.000+0100",
+     "resume": "2026-12-26T16:28:00.000+0100",
+     "start": "2026-12-26T15:51:00.000+0100"
+    },
+    "title": "6: Verkehrsunfall"
+   },
+   {
+    "alertCause": "miscellaneous",
+    "alertCauseId": 137,
+    "attributes": {
+     "relatedLineTypes": {
+      "U6": "ptMetro"
+     }
+    },
+    "description": "Linie U6: Unregelmäßige Intervalle in beiden Richtungen. Grund: Betriebsstörung.",
+    "descriptionHTML": "<p><strong>Linie U6:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Betriebsstörung.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p><strong>Linie U6:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Betriebsstörung.</p>",
+       "descriptionPlain": "Linie U6: Unregelmäßige Intervalle in beiden Richtungen. Grund: Betriebsstörung.",
+       "title": "U6: Verspätungen"
+      }
+     }
+    ],
+    "name": "I20261226-0019",
+    "owner": "WL",
+    "parentName": "I20261226-0019",
+    "priority": "1",
+    "reasonId": 14,
+    "reasonName": "Betriebsstörung",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "U6"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 306,
+      "lineName": "U6",
+      "vehicleType": "ptMetro"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-26T16:17:00.000+0100",
+     "lastUpdate": "2026-12-26T16:17:00.000+0100",
+     "resume": "2026-12-26T16:17:00.000+0100",
+     "start": "2026-12-26T16:17:00.000+0100"
+    },
+    "title": "U6: Verspätungen"
    },
    {
     "alertCause": "undefined alert cause",
@@ -236,6 +280,29 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
+    "description": "Fremdunfall\nZüge halten bei Linie O",
+    "name": "R403-106",
+    "owner": "WL",
+    "parentName": "R403-106",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "6"
+    ],
+    "relatedStops": [
+     403
+    ],
+    "time": {
+     "end": "2026-12-26T17:03:00.000+0100",
+     "start": "2026-12-26T16:03:56.000+0100"
+    },
+    "title": "Fremdunfall\nZüge halten bei Linie O"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
     "description": "Fremdunfall\nBetrieb ab Quellenplatz",
     "name": "R407-106",
     "owner": "WL",
@@ -347,6 +414,29 @@
      "start": "2026-12-26T15:54:56.000+0100"
     },
     "title": "Fremdunfall\nBetrieb ab Matzleinsdorfer Platz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fremdunfall\nZüge halten bei Linie 18",
+    "name": "R426-106",
+    "owner": "WL",
+    "parentName": "R426-106",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "6"
+    ],
+    "relatedStops": [
+     426
+    ],
+    "time": {
+     "end": "2026-12-26T17:02:00.000+0100",
+     "start": "2026-12-26T16:03:26.000+0100"
+    },
+    "title": "Fremdunfall\nZüge halten bei Linie 18"
    },
    {
     "alertCause": "undefined alert cause",
