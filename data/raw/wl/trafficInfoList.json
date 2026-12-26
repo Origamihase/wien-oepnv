@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261226-0020, I20261226-0021, I20261226-0022"
+    "trafficInfoNameList": "I20261226-0022-F01, I20261226-0023"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R293-474, R3886-480, R1472-149, R1474-149, R1475-149, R1473-149, R1476-149, R1478-149, R1477-149, R1479-149, R1480-149, R1487-149, R3375-149, R1458-149, R1452-149, R1453-149, R1454-149, R1455-149, R1456-149, R1471-149, R1447-149, R1445-149, R1449-149, R1450-149, R1446-149, R1448-149, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R293-474, R3886-480, R1472-149, R1473-149, R1474-149, R1475-149, R1476-149, R1487-149, R1480-149, R1479-149, R1478-149, R1477-149, R3375-149, R1452-149, R1458-149, R1456-149, R1455-149, R1454-149, R1453-149, R1471-149, R1450-149, R1445-149, R1446-149, R1447-149, R1448-149, R1449-149, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -25,96 +25,6 @@
   ],
   "trafficInfos": [
    {
-    "alertCause": "defective vehicle",
-    "alertCauseId": 53,
-    "attributes": {
-     "relatedLineTypes": {
-      "7A": "ptBusCity"
-     }
-    },
-    "description": "Linie 7A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
-    "descriptionHTML": "<p>Linie 7A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Schadhaftes Fahrzeug.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 7A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Schadhaftes Fahrzeug.</p>",
-       "descriptionPlain": "Linie 7A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
-       "title": "7A: Verspätungen"
-      }
-     }
-    ],
-    "name": "I20261226-0020",
-    "owner": "WL",
-    "parentName": "I20261226-0020",
-    "priority": "1",
-    "reasonId": 20,
-    "reasonName": "Schadhaftes Fahrzeug",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "7A"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 407,
-      "lineName": "7A",
-      "vehicleType": "ptBusCity"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-26T16:32:00.000+0100",
-     "lastUpdate": "2026-12-26T16:32:00.000+0100",
-     "resume": "2026-12-26T16:32:00.000+0100",
-     "start": "2026-12-26T16:32:00.000+0100"
-    },
-    "title": "7A: Verspätungen"
-   },
-   {
-    "alertCause": "police activity",
-    "alertCauseId": 3,
-    "attributes": {
-     "relatedLineTypes": {
-      "69A": "ptBusCity"
-     }
-    },
-    "description": "Linie 69A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Polizeieinsatz.",
-    "descriptionHTML": "<p>Linie 69A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Polizeieinsatz.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 69A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Polizeieinsatz.</p>",
-       "descriptionPlain": "Linie 69A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Polizeieinsatz.",
-       "title": "69A: Polizeieinsatz"
-      }
-     }
-    ],
-    "name": "I20261226-0021",
-    "owner": "WL",
-    "parentName": "I20261226-0021",
-    "priority": "1",
-    "reasonId": 47,
-    "reasonName": "Polizeieinsatz",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "69A"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 469,
-      "lineName": "69A",
-      "vehicleType": "ptBusCity"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-26T17:31:00.000+0100",
-     "lastUpdate": "2026-12-26T17:31:00.000+0100",
-     "resume": "2026-12-26T17:31:00.000+0100",
-     "start": "2026-12-26T17:31:00.000+0100"
-    },
-    "title": "69A: Polizeieinsatz"
-   },
-   {
     "alertCause": "accident",
     "alertCauseId": 77,
     "attributes": {
@@ -122,19 +32,19 @@
       "49": "ptTram"
      }
     },
-    "description": "Linie 49: Kein Betrieb zwischen Breitensee S und Urban-Loritz-Platz. Voraussichtliche Dauer: 19:00 Uhr. Grund: Verkehrsunfall im Bereich Hütteldorfer Straße.",
-    "descriptionHTML": "<p>Linie 49:<br>Kein Betrieb zwischen Breitensee S und Urban-Loritz-Platz.</p><p>Voraussichtliche Dauer: 19:00 Uhr.</p><p>Grund: Verkehrsunfall im Bereich Hütteldorfer Straße.</p>",
+    "description": "Linie 49: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 49: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p>Linie 49:<br>Kein Betrieb zwischen Breitensee S und Urban-Loritz-Platz.</p><p>Voraussichtliche Dauer: 19:00 Uhr.</p><p>Grund: Verkehrsunfall im Bereich Hütteldorfer Straße.</p>",
-       "descriptionPlain": "Linie 49: Kein Betrieb zwischen Breitensee S und Urban-Loritz-Platz. Voraussichtliche Dauer: 19:00 Uhr. Grund: Verkehrsunfall im Bereich Hütteldorfer Straße.",
+       "descriptionHtml": "<p>Linie 49: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 49: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
        "title": "49: Verkehrsunfall"
       }
      }
     ],
     "location": "Hütteldorfer Straße",
-    "name": "I20261226-0022",
+    "name": "I20261226-0022-F01",
     "owner": "WL",
     "parentName": "I20261226-0022",
     "priority": "1",
@@ -153,11 +63,57 @@
     ],
     "status": "active",
     "time": {
-     "created": "2026-12-26T18:11:00.000+0100",
-     "lastUpdate": "2026-12-26T18:27:00.000+0100",
+     "created": "2026-12-26T18:39:00.000+0100",
+     "lastUpdate": "2026-12-26T18:39:00.000+0100",
+     "resume": "2026-12-26T18:39:00.000+0100",
      "start": "2026-12-26T18:10:00.000+0100"
     },
     "title": "49: Verkehrsunfall"
+   },
+   {
+    "alertCause": "defective vehicle",
+    "alertCauseId": 53,
+    "attributes": {
+     "relatedLineTypes": {
+      "U1": "ptMetro"
+     }
+    },
+    "description": "Linie U1: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
+    "descriptionHTML": "<p><strong>Linie U1:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Schadhaftes Fahrzeug.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p><strong>Linie U1:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Schadhaftes Fahrzeug.</p>",
+       "descriptionPlain": "Linie U1: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
+       "title": "U1: Verspätungen"
+      }
+     }
+    ],
+    "name": "I20261226-0023",
+    "owner": "WL",
+    "parentName": "I20261226-0023",
+    "priority": "1",
+    "reasonId": 20,
+    "reasonName": "Schadhaftes Fahrzeug",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "U1"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 301,
+      "lineName": "U1",
+      "vehicleType": "ptMetro"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-26T18:42:00.000+0100",
+     "lastUpdate": "2026-12-26T18:42:00.000+0100",
+     "resume": "2026-12-26T18:42:00.000+0100",
+     "start": "2026-12-26T18:42:00.000+0100"
+    },
+    "title": "U1: Verspätungen"
    },
    {
     "alertCause": "undefined alert cause",
