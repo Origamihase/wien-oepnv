@@ -1,13 +1,17 @@
 {
  "version": 1,
  "description": "Feed-Wächter (scripts/feed_watch.py): the rules the last Update run broke, with the state the next run needs. A finding is a note; the feed is never changed. See docs/reference/feed_watch.md.",
- "updated": "2026-12-26T15:31:26.645048+00:00",
- "built": "2026-12-26T16:31:12+01:00",
+ "updated": "2026-12-26T16:01:08.554700+00:00",
+ "built": "2026-12-26T17:00:51+01:00",
  "findings": [],
  "rules": {},
  "previous_feed": {
-  "built": "2026-12-26T16:31:12+01:00",
+  "built": "2026-12-26T17:00:51+01:00",
   "items": [
+   {
+    "title": "7A: Verspätungen",
+    "time_line": "Seit 16:32"
+   },
    {
     "title": "U6: Verspätungen",
     "time_line": "Seit 16:17"
@@ -43,35 +47,11 @@
    {
     "title": "1A/3A: Schwertgasse",
     "time_line": "Seit 09.10."
-   },
-   {
-    "title": "N31: Stammersdorf ersatzlos aufgelassen",
-    "time_line": "Seit 30.09."
    }
   ]
  },
  "seit_zu_frueh": [],
  "samples": [
-  {
-   "t": "2026-12-19T16:00:48.370575+00:00",
-   "raw": {
-    "wl-stoerungen": 22,
-    "wl-hinweise": 53,
-    "oebb": 126,
-    "baustellen-linien": 30,
-    "baustellen-punkte": 7
-   },
-   "discarded": {
-    "wl": 15,
-    "oebb": 105,
-    "baustellen": 33
-   },
-   "cache": {
-    "baustellen": 2,
-    "oebb": 9,
-    "wl": 47
-   }
-  },
   {
    "t": "2026-12-19T16:30:43.456420+00:00",
    "raw": {
@@ -6791,19 +6771,37 @@
     "oebb": 11,
     "wl": 38
    }
+  },
+  {
+   "t": "2026-12-26T16:01:08.554700+00:00",
+   "raw": {
+    "wl-stoerungen": 12,
+    "wl-hinweise": 40,
+    "oebb": 140,
+    "baustellen-linien": 27,
+    "baustellen-punkte": 7
+   },
+   "discarded": {
+    "wl": 10,
+    "oebb": 116,
+    "baustellen": 30
+   },
+   "cache": {
+    "baustellen": 2,
+    "oebb": 11,
+    "wl": 39
+   }
   }
  ],
  "fetch": {
   "wl": {
-   "last_ok": "2026-12-26T15:31:26.645048+00:00"
+   "last_ok": "2026-12-26T16:01:08.554700+00:00"
   },
   "oebb": {
-   "last_ok": "2026-12-26T15:31:26.645048+00:00"
+   "last_ok": "2026-12-26T16:01:08.554700+00:00"
   },
   "baustellen": {
-   "last_ok": "2026-12-26T15:00:51.454867+00:00",
-   "last_exit": 3,
-   "failing_since": "2026-12-26T15:31:26.645048+00:00"
+   "last_ok": "2026-12-26T16:01:08.554700+00:00"
   }
  }
 }
