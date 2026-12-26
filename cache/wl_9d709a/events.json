@@ -386,30 +386,54 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
-    "title": "5: Schadhaftes Fahrzeug",
-    "description": "Linie 5: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "title": "6: Verkehrsunfall",
+    "description": "Linie 6: Umleitung in beiden Richtungen zwischen Quellenplatz und Matzleinsdorfer Platz S über Hauptbahnhof S U. Voraussichtliche Dauer: 16:20 Uhr. Grund: Verkehrsunfall im Bereich Quellenstraße.",
     "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "e51951a503565e36ead67df34b39b4610182b9b9dcc9afc61af74e08f8698c87",
-    "pubDate": "2026-12-26T14:29:00+01:00",
-    "starts_at": "2026-12-26T14:29:00+01:00",
-    "ends_at": "2026-12-26T15:58:00+01:00",
-    "_identity": "wl|störung|L=5|D=2026-12-26|TK=5 schadhaftes fahrzeug",
+    "guid": "0db792f9373b33394ac9cbd54fe89c56f58770700c324d59539bd75f7e841cff",
+    "pubDate": "2026-12-26T15:51:00+01:00",
+    "starts_at": "2026-12-26T15:51:00+01:00",
+    "ends_at": null,
+    "_identity": "wl|störung|L=6|D=2026-12-26|TK=6 verkehrsunfall",
     "_wl_ids": [
-      "I20261226-0016"
+      "I20261226-0018"
     ],
-    "_incident_start": "2026-12-26T14:29:00+01:00"
+    "_incident_start": "2026-12-26T15:51:00+01:00"
   },
   {
     "source": "Wiener Linien",
     "category": "Störung",
-    "title": "5: Fahrtbehinderung Schadhafter Zug",
-    "description": "Fahrtbehinderung\nSchadhafter Zug",
+    "title": "6: Fremdunfall Betrieb ab Matzleinsdorfer Platz",
+    "description": "Fremdunfall\nBetrieb ab Matzleinsdorfer Platz",
     "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "3ae90c0c64b5c7d1855f6d65b70c2fac58c3368abd559cb27a64de60c6b7a7c5",
-    "pubDate": "2026-12-26T14:36:17+01:00",
-    "starts_at": "2026-12-26T14:42:48+01:00",
-    "ends_at": "2026-12-26T15:42:00+01:00",
-    "_identity": "wl|störung|L=5|D=2026-12-26|TK=fahrtbehinderung schadhafter zug"
+    "guid": "69d9f3fb80ab935f7996170a133e33ff45922c70b2ec21954092add9781e2d7a",
+    "pubDate": "2026-12-26T15:54:56+01:00",
+    "starts_at": "2026-12-26T15:54:56+01:00",
+    "ends_at": "2026-12-26T16:53:00+01:00",
+    "_identity": "wl|störung|L=6|D=2026-12-26|TK=fremdunfall betrieb ab matzleinsdorfer platz"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
+    "title": "6: Fremdunfall Betrieb ab Quellenplatz",
+    "description": "Fremdunfall\nBetrieb ab Quellenplatz",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "849d05bc5997cd34cdddf958effb2bc47b5001e8c8e3a00bc6b95eb1e4b86e62",
+    "pubDate": "2026-12-26T15:55:26+01:00",
+    "starts_at": "2026-12-26T15:55:26+01:00",
+    "ends_at": "2026-12-26T16:54:00+01:00",
+    "_identity": "wl|störung|L=6|D=2026-12-26|TK=fremdunfall betrieb ab quellenplatz"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
+    "title": "6: Fremdunfall Umleitung über 18+O",
+    "description": "Fremdunfall\nUmleitung über 18+O",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "ddfa904cfc2ce8c19b1dd67283667d1d174ce0e24cc6d51c25b850b50f782c9d",
+    "pubDate": "2026-12-26T15:55:56+01:00",
+    "starts_at": "2026-12-26T15:56:56+01:00",
+    "ends_at": "2026-12-26T16:55:00+01:00",
+    "_identity": "wl|störung|L=6|D=2026-12-26|TK=umleitung"
   },
   {
     "source": "Wiener Linien",

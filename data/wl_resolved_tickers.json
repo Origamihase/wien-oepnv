@@ -3,33 +3,37 @@
  "description": "Display-board tickers (stoerungkurz) of Wiener-Linien incidents WL marked resolved. src/providers/wl_resolved.py drops them while WL still sends them; key = name|start|title. owners: name|start of each ticker -> the incident its start dates, the ticker's title then and, for a ticker rewritten for a newer incident, that incident's begin (rewritten_starts).",
  "tickers": [],
  "owners": {
-  "R272-105|2026-12-26T14:42:48.000+0100": {
-   "incident": "I20261226-0016",
-   "title": "Fahrtbehinderung\nSchadhafter Zug"
+  "R400-106|2026-12-26T15:55:56.000+0100": {
+   "incident": "I20261226-0018",
+   "title": "Fremdunfall\nUmleitung über 18+O"
   },
-  "R356-105|2026-12-26T14:36:17.000+0100": {
-   "incident": "I20261226-0016",
-   "title": "Fahrtbehinderung\nSchadhafter Zug"
+  "R401-106|2026-12-26T15:55:26.000+0100": {
+   "incident": "I20261226-0018",
+   "title": "Fremdunfall\nBetrieb ab Quellenplatz"
   },
-  "R357-105|2026-12-26T14:36:17.000+0100": {
-   "incident": "I20261226-0016",
-   "title": "Fahrtbehinderung\nSchadhafter Zug"
+  "R402-106|2026-12-26T15:55:26.000+0100": {
+   "incident": "I20261226-0018",
+   "title": "Fremdunfall\nBetrieb ab Quellenplatz"
   },
-  "R360-105|2026-12-26T14:42:48.000+0100": {
-   "incident": "I20261226-0016",
-   "title": "Fahrtbehinderung\nSchadhafter Zug"
+  "R407-106|2026-12-26T15:55:26.000+0100": {
+   "incident": "I20261226-0018",
+   "title": "Fremdunfall\nBetrieb ab Quellenplatz"
   },
-  "R361-105|2026-12-26T14:42:48.000+0100": {
-   "incident": "I20261226-0016",
-   "title": "Fahrtbehinderung\nSchadhafter Zug"
+  "R411-106|2026-12-26T15:54:56.000+0100": {
+   "incident": "I20261226-0018",
+   "title": "Fremdunfall\nBetrieb ab Matzleinsdorfer Platz"
   },
-  "R362-105|2026-12-26T14:42:48.000+0100": {
-   "incident": "I20261226-0016",
-   "title": "Fahrtbehinderung\nSchadhafter Zug"
+  "R423-106|2026-12-26T15:56:56.000+0100": {
+   "incident": "I20261226-0018",
+   "title": "Fremdunfall\nUmleitung über O+18"
   },
-  "R366-105|2026-12-26T14:42:48.000+0100": {
-   "incident": "I20261226-0016",
-   "title": "Fahrtbehinderung\nSchadhafter Zug"
+  "R424-106|2026-12-26T15:54:56.000+0100": {
+   "incident": "I20261226-0018",
+   "title": "Fremdunfall\nBetrieb ab Matzleinsdorfer Platz"
+  },
+  "R425-106|2026-12-26T15:54:56.000+0100": {
+   "incident": "I20261226-0018",
+   "title": "Fremdunfall\nBetrieb ab Matzleinsdorfer Platz"
   }
  }
 }

@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261226-0016-F01"
+    "trafficInfoNameList": "I20261226-0018, I20261226-0016-F01"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R293-474, R3886-480, R356-105, R357-105, R361-105, R362-105, R366-105, R360-105, R272-105, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R293-474, R3886-480, R424-106, R425-106, R411-106, R402-106, R407-106, R401-106, R400-106, R423-106, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -63,37 +63,60 @@
     "relatedStops": [
      349
     ],
-    "status": "active",
+    "status": "resolved",
     "time": {
      "created": "2026-12-26T14:45:00.000+0100",
      "end": "2026-12-26T15:58:00.000+0100",
-     "lastUpdate": "2026-12-26T15:17:00.000+0100",
+     "lastUpdate": "2026-12-26T15:58:00.000+0100",
+     "resume": "2026-12-26T15:58:00.000+0100",
      "start": "2026-12-26T14:29:00.000+0100"
     },
     "title": "5: Schadhaftes Fahrzeug"
    },
    {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nSchadhafter Zug",
-    "name": "R272-105",
-    "owner": "WL",
-    "parentName": "R272-105",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "5"
-    ],
-    "relatedStops": [
-     272
-    ],
-    "time": {
-     "end": "2026-12-26T15:42:00.000+0100",
-     "start": "2026-12-26T14:42:48.000+0100"
+    "alertCause": "accident",
+    "alertCauseId": 77,
+    "attributes": {
+     "relatedLineTypes": {
+      "6": "ptTram"
+     }
     },
-    "title": "Fahrtbehinderung\nSchadhafter Zug"
+    "description": "Linie 6: Umleitung in beiden Richtungen zwischen Quellenplatz und Matzleinsdorfer Platz S über Hauptbahnhof S U. Voraussichtliche Dauer: 16:20 Uhr. Grund: Verkehrsunfall im Bereich Quellenstraße.",
+    "descriptionHTML": "<p><strong>Linie 6:</strong><br>Umleitung in beiden Richtungen<br>zwischen Quellenplatz und Matzleinsdorfer Platz S<br>über Hauptbahnhof S U.</p><p>Voraussichtliche Dauer: 16:20 Uhr.</p><p>Grund: Verkehrsunfall im Bereich Quellenstraße.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p><strong>Linie 6:</strong><br>Umleitung in beiden Richtungen<br>zwischen Quellenplatz und Matzleinsdorfer Platz S<br>über Hauptbahnhof S U.</p><p>Voraussichtliche Dauer: 16:20 Uhr.</p><p>Grund: Verkehrsunfall im Bereich Quellenstraße.</p>",
+       "descriptionPlain": "Linie 6: Umleitung in beiden Richtungen zwischen Quellenplatz und Matzleinsdorfer Platz S über Hauptbahnhof S U. Voraussichtliche Dauer: 16:20 Uhr. Grund: Verkehrsunfall im Bereich Quellenstraße.",
+       "title": "6: Verkehrsunfall"
+      }
+     }
+    ],
+    "location": "Quellenstraße",
+    "name": "I20261226-0018",
+    "owner": "WL",
+    "parentName": "I20261226-0018",
+    "priority": "1",
+    "reasonId": 12,
+    "reasonName": "Verkehrsunfall",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "6"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 106,
+      "lineName": "6",
+      "vehicleType": "ptTram"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-26T15:53:00.000+0100",
+     "lastUpdate": "2026-12-26T15:53:00.000+0100",
+     "start": "2026-12-26T15:51:00.000+0100"
+    },
+    "title": "6: Verkehrsunfall"
    },
    {
     "alertCause": "undefined alert cause",
@@ -121,144 +144,6 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nSchadhafter Zug",
-    "name": "R356-105",
-    "owner": "WL",
-    "parentName": "R356-105",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "5"
-    ],
-    "relatedStops": [
-     356
-    ],
-    "time": {
-     "end": "2026-12-26T15:35:00.000+0100",
-     "start": "2026-12-26T14:36:17.000+0100"
-    },
-    "title": "Fahrtbehinderung\nSchadhafter Zug"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nSchadhafter Zug",
-    "name": "R357-105",
-    "owner": "WL",
-    "parentName": "R357-105",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "5"
-    ],
-    "relatedStops": [
-     357
-    ],
-    "time": {
-     "end": "2026-12-26T15:35:00.000+0100",
-     "start": "2026-12-26T14:36:17.000+0100"
-    },
-    "title": "Fahrtbehinderung\nSchadhafter Zug"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nSchadhafter Zug",
-    "name": "R360-105",
-    "owner": "WL",
-    "parentName": "R360-105",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "5"
-    ],
-    "relatedStops": [
-     360
-    ],
-    "time": {
-     "end": "2026-12-26T15:42:00.000+0100",
-     "start": "2026-12-26T14:42:48.000+0100"
-    },
-    "title": "Fahrtbehinderung\nSchadhafter Zug"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nSchadhafter Zug",
-    "name": "R361-105",
-    "owner": "WL",
-    "parentName": "R361-105",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "5"
-    ],
-    "relatedStops": [
-     361
-    ],
-    "time": {
-     "end": "2026-12-26T15:42:00.000+0100",
-     "start": "2026-12-26T14:42:48.000+0100"
-    },
-    "title": "Fahrtbehinderung\nSchadhafter Zug"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nSchadhafter Zug",
-    "name": "R362-105",
-    "owner": "WL",
-    "parentName": "R362-105",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "5"
-    ],
-    "relatedStops": [
-     362
-    ],
-    "time": {
-     "end": "2026-12-26T15:42:00.000+0100",
-     "start": "2026-12-26T14:42:48.000+0100"
-    },
-    "title": "Fahrtbehinderung\nSchadhafter Zug"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nSchadhafter Zug",
-    "name": "R366-105",
-    "owner": "WL",
-    "parentName": "R366-105",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "5"
-    ],
-    "relatedStops": [
-     366
-    ],
-    "time": {
-     "end": "2026-12-26T15:42:00.000+0100",
-     "start": "2026-12-26T14:42:48.000+0100"
-    },
-    "title": "Fahrtbehinderung\nSchadhafter Zug"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
     "description": "Bauarbeiten\nBetrieb ab Vivariumstraße 2",
     "name": "R3886-480",
     "owner": "WL",
@@ -278,6 +163,190 @@
      "start": "2026-12-25T00:00:24.000+0100"
     },
     "title": "Bauarbeiten\nBetrieb ab Vivariumstraße 2"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fremdunfall\nUmleitung über 18+O",
+    "name": "R400-106",
+    "owner": "WL",
+    "parentName": "R400-106",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "6"
+    ],
+    "relatedStops": [
+     400
+    ],
+    "time": {
+     "end": "2026-12-26T16:55:00.000+0100",
+     "start": "2026-12-26T15:55:56.000+0100"
+    },
+    "title": "Fremdunfall\nUmleitung über 18+O"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fremdunfall\nBetrieb ab Quellenplatz",
+    "name": "R401-106",
+    "owner": "WL",
+    "parentName": "R401-106",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "6"
+    ],
+    "relatedStops": [
+     401
+    ],
+    "time": {
+     "end": "2026-12-26T16:54:00.000+0100",
+     "start": "2026-12-26T15:55:26.000+0100"
+    },
+    "title": "Fremdunfall\nBetrieb ab Quellenplatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fremdunfall\nBetrieb ab Quellenplatz",
+    "name": "R402-106",
+    "owner": "WL",
+    "parentName": "R402-106",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "6"
+    ],
+    "relatedStops": [
+     402
+    ],
+    "time": {
+     "end": "2026-12-26T16:54:00.000+0100",
+     "start": "2026-12-26T15:55:26.000+0100"
+    },
+    "title": "Fremdunfall\nBetrieb ab Quellenplatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fremdunfall\nBetrieb ab Quellenplatz",
+    "name": "R407-106",
+    "owner": "WL",
+    "parentName": "R407-106",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "6"
+    ],
+    "relatedStops": [
+     407
+    ],
+    "time": {
+     "end": "2026-12-26T16:54:00.000+0100",
+     "start": "2026-12-26T15:55:26.000+0100"
+    },
+    "title": "Fremdunfall\nBetrieb ab Quellenplatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fremdunfall\nBetrieb ab Matzleinsdorfer Platz",
+    "name": "R411-106",
+    "owner": "WL",
+    "parentName": "R411-106",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "6"
+    ],
+    "relatedStops": [
+     411
+    ],
+    "time": {
+     "end": "2026-12-26T16:53:00.000+0100",
+     "start": "2026-12-26T15:54:56.000+0100"
+    },
+    "title": "Fremdunfall\nBetrieb ab Matzleinsdorfer Platz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fremdunfall\nUmleitung über O+18",
+    "name": "R423-106",
+    "owner": "WL",
+    "parentName": "R423-106",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "6"
+    ],
+    "relatedStops": [
+     423
+    ],
+    "time": {
+     "end": "2026-12-26T16:55:00.000+0100",
+     "start": "2026-12-26T15:56:56.000+0100"
+    },
+    "title": "Fremdunfall\nUmleitung über O+18"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fremdunfall\nBetrieb ab Matzleinsdorfer Platz",
+    "name": "R424-106",
+    "owner": "WL",
+    "parentName": "R424-106",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "6"
+    ],
+    "relatedStops": [
+     424
+    ],
+    "time": {
+     "end": "2026-12-26T16:53:00.000+0100",
+     "start": "2026-12-26T15:54:56.000+0100"
+    },
+    "title": "Fremdunfall\nBetrieb ab Matzleinsdorfer Platz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fremdunfall\nBetrieb ab Matzleinsdorfer Platz",
+    "name": "R425-106",
+    "owner": "WL",
+    "parentName": "R425-106",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "6"
+    ],
+    "relatedStops": [
+     425
+    ],
+    "time": {
+     "end": "2026-12-26T16:53:00.000+0100",
+     "start": "2026-12-26T15:54:56.000+0100"
+    },
+    "title": "Fremdunfall\nBetrieb ab Matzleinsdorfer Platz"
    },
    {
     "alertCause": "undefined alert cause",
