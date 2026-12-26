@@ -6,7 +6,7 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261226-0005, I20261226-0005-F01"
+    "trafficInfoNameList": "I20261226-0007-F01"
    },
    {
     "id": 3,
@@ -25,97 +25,52 @@
   ],
   "trafficInfos": [
    {
-    "alertCause": "vehicle on the line",
-    "alertCauseId": 71,
+    "alertCause": "emergency medical services",
+    "alertCauseId": 14,
     "attributes": {
      "relatedLineTypes": {
-      "9": "ptTram"
+      "U1": "ptMetro"
      }
     },
-    "description": "Linie 9: Fahrtbehinderung in Richtung Gersthof S. Voraussichtliche Dauer: 08:50 Uhr. Grund: Falschparker im Bereich Hormayrgasse 23.",
-    "descriptionHTML": "<p><strong>Linie 9:</strong><br>Fahrtbehinderung in Richtung Gersthof S.</p><p>Voraussichtliche Dauer: 08:50 Uhr.</p><p>Grund: Falschparker im Bereich Hormayrgasse 23.</p>",
+    "description": "Linie U1: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie U1: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p><strong>Linie 9:</strong><br>Fahrtbehinderung in Richtung Gersthof S.</p><p>Voraussichtliche Dauer: 08:50 Uhr.</p><p>Grund: Falschparker im Bereich Hormayrgasse 23.</p>",
-       "descriptionPlain": "Linie 9: Fahrtbehinderung in Richtung Gersthof S. Voraussichtliche Dauer: 08:50 Uhr. Grund: Falschparker im Bereich Hormayrgasse 23.",
-       "title": "9: Falschparker"
+       "descriptionHtml": "<p>Linie U1: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie U1: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "U1: Rettungseinsatz"
       }
      }
     ],
-    "location": "Hormayrgasse 23",
-    "name": "I20261226-0005",
+    "name": "I20261226-0007-F01",
     "owner": "WL",
-    "parentName": "I20261226-0005",
+    "parentName": "I20261226-0007",
     "priority": "1",
-    "reasonId": 25,
-    "reasonName": "Falschparker",
+    "reasonId": 9,
+    "reasonName": "Rettungseinsatz",
     "refTrafficInfoCategoryId": 2,
     "relatedLines": [
-     "9"
+     "U1"
     ],
     "relatedLinesDetails": [
      {
-      "lineId": 109,
-      "lineName": "9",
-      "vehicleType": "ptTram"
+      "lineId": 301,
+      "lineName": "U1",
+      "vehicleType": "ptMetro"
      }
     ],
-    "status": "resolved",
-    "time": {
-     "created": "2026-12-26T08:27:00.000+0100",
-     "end": "2026-12-26T08:28:00.000+0100",
-     "lastUpdate": "2026-12-26T08:28:00.000+0100",
-     "resume": "2026-12-26T08:28:00.000+0100",
-     "start": "2026-12-26T08:26:00.000+0100"
-    },
-    "title": "9: Falschparker"
-   },
-   {
-    "alertCause": "vehicle on the line",
-    "alertCauseId": 71,
-    "attributes": {
-     "relatedLineTypes": {
-      "9": "ptTram"
-     }
-    },
-    "description": "Linie 9: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 9: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 9: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 9: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "9: Falschparker"
-      }
-     }
-    ],
-    "location": "Hormayrgasse 23",
-    "name": "I20261226-0005-F01",
-    "owner": "WL",
-    "parentName": "I20261226-0005",
-    "priority": "1",
-    "reasonId": 25,
-    "reasonName": "Falschparker",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "9"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 109,
-      "lineName": "9",
-      "vehicleType": "ptTram"
-     }
+    "relatedStops": [
+     4121
     ],
     "status": "active",
     "time": {
-     "created": "2026-12-26T08:28:00.000+0100",
-     "end": "2026-12-26T08:35:00.000+0100",
-     "lastUpdate": "2026-12-26T08:29:00.000+0100",
-     "start": "2026-12-26T08:26:00.000+0100"
+     "created": "2026-12-26T08:48:00.000+0100",
+     "lastUpdate": "2026-12-26T08:48:00.000+0100",
+     "resume": "2026-12-26T08:48:00.000+0100",
+     "start": "2026-12-26T08:45:00.000+0100"
     },
-    "title": "9: Falschparker"
+    "title": "U1: Rettungseinsatz"
    },
    {
     "alertCause": "undefined alert cause",
