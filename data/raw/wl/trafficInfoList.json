@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261226-0016-F01, I20261226-0017"
+    "trafficInfoNameList": "I20261226-0016-F01"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R293-474, R3886-480, R349-105, R350-105, R351-105, R352-105, R353-105, R354-105, R355-105, R211-105, R357-105, R356-105, R361-105, R362-105, R366-105, R272-105, R360-105, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R293-474, R3886-480, R356-105, R357-105, R361-105, R362-105, R366-105, R360-105, R272-105, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -66,80 +66,11 @@
     "status": "active",
     "time": {
      "created": "2026-12-26T14:45:00.000+0100",
-     "lastUpdate": "2026-12-26T14:45:00.000+0100",
-     "resume": "2026-12-26T14:45:00.000+0100",
+     "end": "2026-12-26T15:58:00.000+0100",
+     "lastUpdate": "2026-12-26T15:17:00.000+0100",
      "start": "2026-12-26T14:29:00.000+0100"
     },
     "title": "5: Schadhaftes Fahrzeug"
-   },
-   {
-    "alertCause": "miscellaneous",
-    "alertCauseId": 137,
-    "attributes": {
-     "relatedLineTypes": {
-      "O": "ptTram"
-     }
-    },
-    "description": "Linie O: Unregelmäßige Intervalle in beiden Richtungen. Grund: Betriebsstörung.",
-    "descriptionHTML": "<p><strong>Linie O:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Betriebsstörung.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p><strong>Linie O:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Betriebsstörung.</p>",
-       "descriptionPlain": "Linie O: Unregelmäßige Intervalle in beiden Richtungen. Grund: Betriebsstörung.",
-       "title": "O: Verspätungen"
-      }
-     }
-    ],
-    "name": "I20261226-0017",
-    "owner": "WL",
-    "parentName": "I20261226-0017",
-    "priority": "1",
-    "reasonId": 14,
-    "reasonName": "Betriebsstörung",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "O"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 170,
-      "lineName": "O",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-26T14:43:00.000+0100",
-     "end": "2026-12-26T15:10:00.000+0100",
-     "lastUpdate": "2026-12-26T14:46:00.000+0100",
-     "resume": "2026-12-26T14:43:00.000+0100",
-     "start": "2026-12-26T14:43:00.000+0100"
-    },
-    "title": "O: Verspätungen"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nSchadhafter Zug",
-    "name": "R211-105",
-    "owner": "WL",
-    "parentName": "R211-105",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "5"
-    ],
-    "relatedStops": [
-     211
-    ],
-    "time": {
-     "end": "2026-12-26T15:30:00.000+0100",
-     "start": "2026-12-26T14:31:18.000+0100"
-    },
-    "title": "Fahrtbehinderung\nSchadhafter Zug"
    },
    {
     "alertCause": "undefined alert cause",
@@ -186,167 +117,6 @@
      "start": "2026-12-25T00:00:23.000+0100"
     },
     "title": "Bauarbeiten\nEinstieg Leberstraße vor S-Bahn-Gebäude"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nSchadhafter Zug",
-    "name": "R349-105",
-    "owner": "WL",
-    "parentName": "R349-105",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "5"
-    ],
-    "relatedStops": [
-     349
-    ],
-    "time": {
-     "end": "2026-12-26T15:30:00.000+0100",
-     "start": "2026-12-26T14:31:17.000+0100"
-    },
-    "title": "Fahrtbehinderung\nSchadhafter Zug"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nSchadhafter Zug",
-    "name": "R350-105",
-    "owner": "WL",
-    "parentName": "R350-105",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "5"
-    ],
-    "relatedStops": [
-     350
-    ],
-    "time": {
-     "end": "2026-12-26T15:30:00.000+0100",
-     "start": "2026-12-26T14:31:17.000+0100"
-    },
-    "title": "Fahrtbehinderung\nSchadhafter Zug"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nSchadhafter Zug",
-    "name": "R351-105",
-    "owner": "WL",
-    "parentName": "R351-105",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "5"
-    ],
-    "relatedStops": [
-     351
-    ],
-    "time": {
-     "end": "2026-12-26T15:30:00.000+0100",
-     "start": "2026-12-26T14:31:17.000+0100"
-    },
-    "title": "Fahrtbehinderung\nSchadhafter Zug"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nSchadhafter Zug",
-    "name": "R352-105",
-    "owner": "WL",
-    "parentName": "R352-105",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "5"
-    ],
-    "relatedStops": [
-     352
-    ],
-    "time": {
-     "end": "2026-12-26T15:30:00.000+0100",
-     "start": "2026-12-26T14:31:17.000+0100"
-    },
-    "title": "Fahrtbehinderung\nSchadhafter Zug"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nSchadhafter Zug",
-    "name": "R353-105",
-    "owner": "WL",
-    "parentName": "R353-105",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "5"
-    ],
-    "relatedStops": [
-     353
-    ],
-    "time": {
-     "end": "2026-12-26T15:30:00.000+0100",
-     "start": "2026-12-26T14:31:17.000+0100"
-    },
-    "title": "Fahrtbehinderung\nSchadhafter Zug"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nSchadhafter Zug",
-    "name": "R354-105",
-    "owner": "WL",
-    "parentName": "R354-105",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "5"
-    ],
-    "relatedStops": [
-     354
-    ],
-    "time": {
-     "end": "2026-12-26T15:30:00.000+0100",
-     "start": "2026-12-26T14:31:17.000+0100"
-    },
-    "title": "Fahrtbehinderung\nSchadhafter Zug"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nSchadhafter Zug",
-    "name": "R355-105",
-    "owner": "WL",
-    "parentName": "R355-105",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "5"
-    ],
-    "relatedStops": [
-     355
-    ],
-    "time": {
-     "end": "2026-12-26T15:30:00.000+0100",
-     "start": "2026-12-26T14:31:17.000+0100"
-    },
-    "title": "Fahrtbehinderung\nSchadhafter Zug"
    },
    {
     "alertCause": "undefined alert cause",
