@@ -6,7 +6,7 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261226-0010, I20261226-0011, I20261226-0012"
+    "trafficInfoNameList": "I20261226-0012, I20261226-0011-F01, I20261226-0014-F01, I20261226-0014"
    },
    {
     "id": 3,
@@ -25,51 +25,6 @@
   ],
   "trafficInfos": [
    {
-    "alertCause": "defective vehicle",
-    "alertCauseId": 53,
-    "attributes": {
-     "relatedLineTypes": {
-      "U3": "ptMetro"
-     }
-    },
-    "description": "Linie U3: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
-    "descriptionHTML": "<p><strong>Linie U3:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Schadhaftes Fahrzeug.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p><strong>Linie U3:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Schadhaftes Fahrzeug.</p>",
-       "descriptionPlain": "Linie U3: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
-       "title": "U3: Verspätungen"
-      }
-     }
-    ],
-    "name": "I20261226-0010",
-    "owner": "WL",
-    "parentName": "I20261226-0010",
-    "priority": "1",
-    "reasonId": 20,
-    "reasonName": "Schadhaftes Fahrzeug",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "U3"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 303,
-      "lineName": "U3",
-      "vehicleType": "ptMetro"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-26T09:51:00.000+0100",
-     "lastUpdate": "2026-12-26T09:51:00.000+0100",
-     "resume": "2026-12-26T09:51:00.000+0100",
-     "start": "2026-12-26T09:51:00.000+0100"
-    },
-    "title": "U3: Verspätungen"
-   },
-   {
     "alertCause": "emergency medical services",
     "alertCauseId": 14,
     "attributes": {
@@ -77,18 +32,18 @@
       "31": "ptTram"
      }
     },
-    "description": "Linie 31: Umleitung in Richtung Schottenring U zwischen Jägerstraße U und Gaußplatz über Jägerstraße. Voraussichtliche Dauer: 10:35 Uhr. Grund: Rettungseinsatz im Haltestellenbereich Gaußplatz.",
-    "descriptionHTML": "<p>Linie 31:<br>Umleitung in Richtung Schottenring U<br>zwischen Jägerstraße U und Gaußplatz<br>über Jägerstraße.</p><p>Voraussichtliche Dauer: 10:35 Uhr.</p><p>Grund: Rettungseinsatz im Haltestellenbereich Gaußplatz.</p>",
+    "description": "Linie 31: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 31: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p>Linie 31:<br>Umleitung in Richtung Schottenring U<br>zwischen Jägerstraße U und Gaußplatz<br>über Jägerstraße.</p><p>Voraussichtliche Dauer: 10:35 Uhr.</p><p>Grund: Rettungseinsatz im Haltestellenbereich Gaußplatz.</p>",
-       "descriptionPlain": "Linie 31: Umleitung in Richtung Schottenring U zwischen Jägerstraße U und Gaußplatz über Jägerstraße. Voraussichtliche Dauer: 10:35 Uhr. Grund: Rettungseinsatz im Haltestellenbereich Gaußplatz.",
+       "descriptionHtml": "<p>Linie 31: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 31: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
        "title": "31: Rettungseinsatz"
       }
      }
     ],
-    "name": "I20261226-0011",
+    "name": "I20261226-0011-F01",
     "owner": "WL",
     "parentName": "I20261226-0011",
     "priority": "1",
@@ -110,8 +65,9 @@
     ],
     "status": "active",
     "time": {
-     "created": "2026-12-26T10:06:00.000+0100",
-     "lastUpdate": "2026-12-26T10:13:00.000+0100",
+     "created": "2026-12-26T10:39:00.000+0100",
+     "end": "2026-12-26T11:15:00.000+0100",
+     "lastUpdate": "2026-12-26T10:56:00.000+0100",
      "start": "2026-12-26T10:05:00.000+0100"
     },
     "title": "31: Rettungseinsatz"
@@ -160,6 +116,97 @@
      "start": "2026-12-26T10:29:00.000+0100"
     },
     "title": "12: Verspätungen"
+   },
+   {
+    "alertCause": "emergency medical services",
+    "alertCauseId": 14,
+    "attributes": {
+     "relatedLineTypes": {
+      "U1": "ptMetro"
+     }
+    },
+    "description": "Die Linie U1 fährt derzeit zwischen den Stationen Donauinsel und Kaisermühlen-VIC in beiden Richtungen über Gleis 2 und fährt daher unregelmäßig. Voraussichtliche Dauer: 11:15 Uhr. Grund: Rettungseinsatz.",
+    "descriptionHTML": "<p>Die Linie U1 fährt derzeit zwischen den Stationen Donauinsel und Kaisermühlen-VIC in beiden Richtungen über Gleis 2 und fährt daher unregelmäßig.</p><p>Voraussichtliche Dauer: 11:15 Uhr.</p><p>Grund: Rettungseinsatz.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Die Linie U1 fährt derzeit zwischen den Stationen Donauinsel und Kaisermühlen-VIC in beiden Richtungen über Gleis 2 und fährt daher unregelmäßig.</p><p>Voraussichtliche Dauer: 11:15 Uhr.</p><p>Grund: Rettungseinsatz.</p>",
+       "descriptionPlain": "Die Linie U1 fährt derzeit zwischen den Stationen Donauinsel und Kaisermühlen-VIC in beiden Richtungen über Gleis 2 und fährt daher unregelmäßig. Voraussichtliche Dauer: 11:15 Uhr. Grund: Rettungseinsatz.",
+       "title": "U1: Rettungseinsatz"
+      }
+     }
+    ],
+    "name": "I20261226-0014",
+    "owner": "WL",
+    "parentName": "I20261226-0014",
+    "priority": "1",
+    "reasonId": 9,
+    "reasonName": "Rettungseinsatz",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "U1"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 301,
+      "lineName": "U1",
+      "vehicleType": "ptMetro"
+     }
+    ],
+    "status": "resolved",
+    "time": {
+     "created": "2026-12-26T10:42:00.000+0100",
+     "end": "2026-12-26T10:57:00.000+0100",
+     "lastUpdate": "2026-12-26T10:57:00.000+0100",
+     "resume": "2026-12-26T10:57:00.000+0100",
+     "start": "2026-12-26T10:41:00.000+0100"
+    },
+    "title": "U1: Rettungseinsatz"
+   },
+   {
+    "alertCause": "emergency medical services",
+    "alertCauseId": 14,
+    "attributes": {
+     "relatedLineTypes": {
+      "U1": "ptMetro"
+     }
+    },
+    "description": "Linie U1: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie U1: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie U1: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie U1: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "U1: Rettungseinsatz"
+      }
+     }
+    ],
+    "name": "I20261226-0014-F01",
+    "owner": "WL",
+    "parentName": "I20261226-0014",
+    "priority": "1",
+    "reasonId": 9,
+    "reasonName": "Rettungseinsatz",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "U1"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 301,
+      "lineName": "U1",
+      "vehicleType": "ptMetro"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-26T10:57:00.000+0100",
+     "lastUpdate": "2026-12-26T10:57:00.000+0100",
+     "resume": "2026-12-26T10:57:00.000+0100",
+     "start": "2026-12-26T10:41:00.000+0100"
+    },
+    "title": "U1: Rettungseinsatz"
    },
    {
     "alertCause": "undefined alert cause",
