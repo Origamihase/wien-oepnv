@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261226-0026, I20261226-0027-F01, I20261226-0028, I20261226-0029"
+    "trafficInfoNameList": "I20261226-0027-F01, I20261226-0029, I20261226-0026-F01, I20261226-0026-F02"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R293-474, R3886-480, R1477-149, R1487-149, R1480-149, R1479-149, R1478-149, R3375-149, R1454-149, R1453-149, R1452-149, R1458-149, R1456-149, R1455-149, R1445-149, R1447-149, R1448-149, R1449-149, R1450-149, R1446-149, R409-111, R408-111, R406-111, R405-111, R2025-111, R2026-111, R2027-111, R2023-111, R2024-111, R2009-111, R405-106, R406-106, R421-106, R422-111, R421-111, R423-111, R3434-106, R420-106, R418-106, R404-106, R420-111, R404-111, R1933-111, R2377-126, R2376-126, R2378-126, R2737-126, R3186-126, R3183-126, R885-126, R3184-126, R3185-126, R3187-126, R3115-126, R3069-126, R3009-126, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R293-474, R3886-480, R1477-149, R1478-149, R1479-149, R1480-149, R1487-149, R3375-149, R1452-149, R1458-149, R1456-149, R1455-149, R1454-149, R1453-149, R409-111, R408-111, R405-111, R406-111, R2025-111, R2009-111, R2023-111, R2024-111, R2026-111, R2027-111, R405-106, R406-106, R421-106, R421-111, R422-111, R423-111, R3434-106, R418-106, R420-106, R404-106, R420-111, R404-111, R1933-111, R2376-126, R2378-126, R2377-126, R2737-126, R3184-126, R3183-126, R3185-126, R885-126, R3186-126, R3187-126, R3009-126, R3115-126, R3069-126, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -29,23 +29,22 @@
     "alertCauseId": 77,
     "attributes": {
      "relatedLineTypes": {
-      "11": "ptTram",
       "6": "ptTram"
      }
     },
-    "description": "Linie 6: Betrieb nur zwischen Burggasse, Stadthalle U und Reumannplatz U. Linie 11: Umleitung in Richtung Otto-Probst-Platz zwischen Absberggasse und Quellenplatz über Hauptbahnhof S U. Voraussichtliche Dauer: 21:30 Uhr. Grund: Fremder Verkehrsunfall im Bereich Quellenstraße.",
-    "descriptionHTML": "<p><strong>Linie 6:</strong><br>Betrieb nur zwischen Burggasse, Stadthalle U und Reumannplatz U.<br><strong>Linie 11:</strong><br>Umleitung in Richtung Otto-Probst-Platz<br>zwischen Absberggasse und Quellenplatz <br>über Hauptbahnhof S U.</p><p>Voraussichtliche Dauer: 21:30 Uhr.</p><p>Grund: Fremder Verkehrsunfall im Bereich Quellenstraße.</p>",
+    "description": "Linie 6: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 6: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p><strong>Linie 6:</strong><br>Betrieb nur zwischen Burggasse, Stadthalle U und Reumannplatz U.<br><strong>Linie 11:</strong><br>Umleitung in Richtung Otto-Probst-Platz<br>zwischen Absberggasse und Quellenplatz <br>über Hauptbahnhof S U.</p><p>Voraussichtliche Dauer: 21:30 Uhr.</p><p>Grund: Fremder Verkehrsunfall im Bereich Quellenstraße.</p>",
-       "descriptionPlain": "Linie 6: Betrieb nur zwischen Burggasse, Stadthalle U und Reumannplatz U. Linie 11: Umleitung in Richtung Otto-Probst-Platz zwischen Absberggasse und Quellenplatz über Hauptbahnhof S U. Voraussichtliche Dauer: 21:30 Uhr. Grund: Fremder Verkehrsunfall im Bereich Quellenstraße.",
-       "title": "6, 11: Fremder Verkehrsunfall"
+       "descriptionHtml": "<p>Linie 6: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 6: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "6: Fremder Verkehrsunfall"
       }
      }
     ],
     "location": "Quellenstraße",
-    "name": "I20261226-0026",
+    "name": "I20261226-0026-F01",
     "owner": "WL",
     "parentName": "I20261226-0026",
     "priority": "1",
@@ -53,15 +52,55 @@
     "reasonName": "Fremder Verkehrsunfall",
     "refTrafficInfoCategoryId": 2,
     "relatedLines": [
-     "6",
-     "11"
+     "6"
     ],
     "relatedLinesDetails": [
      {
       "lineId": 106,
       "lineName": "6",
       "vehicleType": "ptTram"
-     },
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-26T21:47:00.000+0100",
+     "lastUpdate": "2026-12-26T21:47:00.000+0100",
+     "resume": "2026-12-26T21:47:00.000+0100",
+     "start": "2026-12-26T20:58:00.000+0100"
+    },
+    "title": "6: Fremder Verkehrsunfall"
+   },
+   {
+    "alertCause": "accident",
+    "alertCauseId": 77,
+    "attributes": {
+     "relatedLineTypes": {
+      "11": "ptTram"
+     }
+    },
+    "description": "Linie 11: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 11: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 11: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 11: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "11: Fremder Verkehrsunfall"
+      }
+     }
+    ],
+    "location": "Quellenstraße",
+    "name": "I20261226-0026-F02",
+    "owner": "WL",
+    "parentName": "I20261226-0026",
+    "priority": "1",
+    "reasonId": 13,
+    "reasonName": "Fremder Verkehrsunfall",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "11"
+    ],
+    "relatedLinesDetails": [
      {
       "lineId": 111,
       "lineName": "11",
@@ -70,11 +109,12 @@
     ],
     "status": "active",
     "time": {
-     "created": "2026-12-26T20:59:00.000+0100",
-     "lastUpdate": "2026-12-26T20:59:00.000+0100",
+     "created": "2026-12-26T21:47:00.000+0100",
+     "lastUpdate": "2026-12-26T21:47:00.000+0100",
+     "resume": "2026-12-26T21:47:00.000+0100",
      "start": "2026-12-26T20:58:00.000+0100"
     },
-    "title": "6, 11: Fremder Verkehrsunfall"
+    "title": "11: Fremder Verkehrsunfall"
    },
    {
     "alertCause": "defective vehicle",
@@ -125,52 +165,6 @@
     "title": "26: Schadhaftes Fahrzeug"
    },
    {
-    "alertCause": "miscellaneous",
-    "alertCauseId": 137,
-    "attributes": {
-     "relatedLineTypes": {
-      "U3": "ptMetro"
-     }
-    },
-    "description": "Linie U3: Unregelmäßige Intervalle in beiden Richtungen. Grund: Betriebsstörung.",
-    "descriptionHTML": "<p><strong>Linie U3:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Betriebsstörung.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p><strong>Linie U3:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Betriebsstörung.</p>",
-       "descriptionPlain": "Linie U3: Unregelmäßige Intervalle in beiden Richtungen. Grund: Betriebsstörung.",
-       "title": "U3: Verspätungen"
-      }
-     }
-    ],
-    "name": "I20261226-0028",
-    "owner": "WL",
-    "parentName": "I20261226-0028",
-    "priority": "1",
-    "reasonId": 14,
-    "reasonName": "Betriebsstörung",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "U3"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 303,
-      "lineName": "U3",
-      "vehicleType": "ptMetro"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-26T21:15:00.000+0100",
-     "end": "2026-12-26T21:45:00.000+0100",
-     "lastUpdate": "2026-12-26T21:16:00.000+0100",
-     "resume": "2026-12-26T21:15:00.000+0100",
-     "start": "2026-12-26T21:15:00.000+0100"
-    },
-    "title": "U3: Verspätungen"
-   },
-   {
     "alertCause": "police activity",
     "alertCauseId": 3,
     "attributes": {
@@ -214,144 +208,6 @@
      "start": "2026-12-26T21:23:00.000+0100"
     },
     "title": "69A: Polizeieinsatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fremdunfall\nBetrieb ab Breitensee",
-    "name": "R1445-149",
-    "owner": "WL",
-    "parentName": "R1445-149",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "49"
-    ],
-    "relatedStops": [
-     1445
-    ],
-    "time": {
-     "end": "2026-12-26T22:00:00.000+0100",
-     "start": "2026-12-26T18:28:40.000+0100"
-    },
-    "title": "Fremdunfall\nBetrieb ab Breitensee"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fremdunfall\nBetrieb ab Breitensee",
-    "name": "R1446-149",
-    "owner": "WL",
-    "parentName": "R1446-149",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "49"
-    ],
-    "relatedStops": [
-     1446
-    ],
-    "time": {
-     "end": "2026-12-26T22:00:00.000+0100",
-     "start": "2026-12-26T18:28:40.000+0100"
-    },
-    "title": "Fremdunfall\nBetrieb ab Breitensee"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fremdunfall\nBetrieb ab Breitensee",
-    "name": "R1447-149",
-    "owner": "WL",
-    "parentName": "R1447-149",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "49"
-    ],
-    "relatedStops": [
-     1447
-    ],
-    "time": {
-     "end": "2026-12-26T22:00:00.000+0100",
-     "start": "2026-12-26T18:28:40.000+0100"
-    },
-    "title": "Fremdunfall\nBetrieb ab Breitensee"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fremdunfall\nBetrieb ab Breitensee",
-    "name": "R1448-149",
-    "owner": "WL",
-    "parentName": "R1448-149",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "49"
-    ],
-    "relatedStops": [
-     1448
-    ],
-    "time": {
-     "end": "2026-12-26T22:00:00.000+0100",
-     "start": "2026-12-26T18:28:40.000+0100"
-    },
-    "title": "Fremdunfall\nBetrieb ab Breitensee"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fremdunfall\nBetrieb ab Breitensee",
-    "name": "R1449-149",
-    "owner": "WL",
-    "parentName": "R1449-149",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "49"
-    ],
-    "relatedStops": [
-     1449
-    ],
-    "time": {
-     "end": "2026-12-26T22:00:00.000+0100",
-     "start": "2026-12-26T18:28:40.000+0100"
-    },
-    "title": "Fremdunfall\nBetrieb ab Breitensee"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fremdunfall\nBetrieb ab Breitensee",
-    "name": "R1450-149",
-    "owner": "WL",
-    "parentName": "R1450-149",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "49"
-    ],
-    "relatedStops": [
-     1450
-    ],
-    "time": {
-     "end": "2026-12-26T22:00:00.000+0100",
-     "start": "2026-12-26T18:28:40.000+0100"
-    },
-    "title": "Fremdunfall\nBetrieb ab Breitensee"
    },
    {
     "alertCause": "undefined alert cause",
