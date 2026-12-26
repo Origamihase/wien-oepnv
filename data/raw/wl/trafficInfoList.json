@@ -13,7 +13,7 @@
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R293-474, R3886-480, R426-106, R403-106, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R293-474, R3886-480, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -205,52 +205,6 @@
      "start": "2026-12-25T00:00:24.000+0100"
     },
     "title": "Bauarbeiten\nBetrieb ab Vivariumstraße 2"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fremdunfall\nZüge halten bei Linie O",
-    "name": "R403-106",
-    "owner": "WL",
-    "parentName": "R403-106",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "6"
-    ],
-    "relatedStops": [
-     403
-    ],
-    "time": {
-     "end": "2026-12-26T17:03:00.000+0100",
-     "start": "2026-12-26T16:03:56.000+0100"
-    },
-    "title": "Fremdunfall\nZüge halten bei Linie O"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fremdunfall\nZüge halten bei Linie 18",
-    "name": "R426-106",
-    "owner": "WL",
-    "parentName": "R426-106",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "6"
-    ],
-    "relatedStops": [
-     426
-    ],
-    "time": {
-     "end": "2026-12-26T17:02:00.000+0100",
-     "start": "2026-12-26T16:03:26.000+0100"
-    },
-    "title": "Fremdunfall\nZüge halten bei Linie 18"
    },
    {
     "alertCause": "undefined alert cause",

@@ -1,30 +1,6 @@
 {
  "version": 1,
  "description": "Display-board tickers (stoerungkurz) of Wiener-Linien incidents WL marked resolved. src/providers/wl_resolved.py drops them while WL still sends them; key = name|start|title. owners: name|start of each ticker -> the incident its start dates, the ticker's title then and, for a ticker rewritten for a newer incident, that incident's begin (rewritten_starts).",
- "tickers": [
-  {
-   "key": "R403-106|2026-12-26T16:03:56.000+0100|Fremdunfall\nZüge halten bei Linie O",
-   "name": "R403-106",
-   "title": "Fremdunfall\nZüge halten bei Linie O",
-   "end": "2026-12-26T17:03:00.000+0100",
-   "incident": "I20261226-0018"
-  },
-  {
-   "key": "R426-106|2026-12-26T16:03:26.000+0100|Fremdunfall\nZüge halten bei Linie 18",
-   "name": "R426-106",
-   "title": "Fremdunfall\nZüge halten bei Linie 18",
-   "end": "2026-12-26T17:02:00.000+0100",
-   "incident": "I20261226-0018"
-  }
- ],
- "owners": {
-  "R403-106|2026-12-26T16:03:56.000+0100": {
-   "incident": "I20261226-0018",
-   "title": "Fremdunfall\nZüge halten bei Linie O"
-  },
-  "R426-106|2026-12-26T16:03:26.000+0100": {
-   "incident": "I20261226-0018",
-   "title": "Fremdunfall\nZüge halten bei Linie 18"
-  }
- }
+ "tickers": [],
+ "owners": {}
 }
