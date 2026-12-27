@@ -392,7 +392,7 @@
     "guid": "2797d59462910f71456b76916229f0a7dc623a8edebf6f4ac24269030a87606e",
     "pubDate": "2026-12-25T00:00:23+01:00",
     "starts_at": "2026-12-25T00:00:23+01:00",
-    "ends_at": "2026-12-27T23:59:59+01:00",
+    "ends_at": "2026-12-28T23:59:59+01:00",
     "_identity": "wl|störung|L=74A|D=2026-12-25|TK=einstieg leberstrasse vor s bahn gebäude"
   },
   {
@@ -404,8 +404,24 @@
     "guid": "ea6dc6157351e6aa6eb8ae0f07011aa7c794ec979aee036f3e93c7c998c73346",
     "pubDate": "2026-12-25T00:00:24+01:00",
     "starts_at": "2026-12-25T00:00:24+01:00",
-    "ends_at": "2026-12-27T23:59:59+01:00",
+    "ends_at": "2026-12-28T23:59:59+01:00",
     "_identity": "wl|störung|L=80A|D=2026-12-25|TK=betrieb ab vivariumstrasse 2"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
+    "title": "U6: Betriebsstörung",
+    "description": "Linie U6: Unregelmäßige Intervalle in beiden Richtungen. Grund: Betriebsstörung.",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "8436d7c372e35f229b7350ebb6a7860314ebdfa557555003150b65e6c0800f22",
+    "pubDate": "2026-12-27T23:49:00+01:00",
+    "starts_at": "2026-12-27T23:49:00+01:00",
+    "ends_at": "2026-12-28T01:00:00+01:00",
+    "_identity": "wl|störung|L=U6|D=2026-12-27|TK=u6 betriebsstörung",
+    "_wl_ids": [
+      "I20261227-0030"
+    ],
+    "_incident_start": "2026-12-27T23:49:00+01:00"
   },
   {
     "source": "Wiener Linien",
