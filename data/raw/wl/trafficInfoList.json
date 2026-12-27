@@ -2,18 +2,11 @@
  "data": {
   "trafficInfoCategories": [
    {
-    "id": 2,
-    "name": "stoerunglang",
-    "refTrafficInfoCategoryGroupId": 1,
-    "title": "Störung Lang",
-    "trafficInfoNameList": "I20261227-0009-F02"
-   },
-   {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R293-474, R3886-480, R1685-463, R1762-463, R1608-463, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R293-474, R3886-480, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -24,121 +17,6 @@
    }
   ],
   "trafficInfos": [
-   {
-    "alertCause": "accident",
-    "alertCauseId": 77,
-    "attributes": {
-     "relatedLineTypes": {
-      "10A": "ptBusCity"
-     }
-    },
-    "description": "Linie 10A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 10A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 10A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 10A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "10A: Fremder Verkehrsunfall"
-      }
-     }
-    ],
-    "location": "Niederhofstraße / Meidlinger Hauptstraße",
-    "name": "I20261227-0009-F02",
-    "owner": "WL",
-    "parentName": "I20261227-0009",
-    "priority": "1",
-    "reasonId": 13,
-    "reasonName": "Fremder Verkehrsunfall",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "10A"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 410,
-      "lineName": "10A",
-      "vehicleType": "ptBusCity"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-27T07:56:00.000+0100",
-     "end": "2026-12-27T08:43:00.000+0100",
-     "lastUpdate": "2026-12-27T08:23:00.000+0100",
-     "start": "2026-12-27T07:29:00.000+0100"
-    },
-    "title": "10A: Fremder Verkehrsunfall"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fremdunfall\nÖrtliche Umleitung bis Meidling Hauptstraße U",
-    "name": "R1608-463",
-    "owner": "WL",
-    "parentName": "R1608-463",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "63A"
-    ],
-    "relatedStops": [
-     1608
-    ],
-    "time": {
-     "end": "2026-12-27T08:34:00.000+0100",
-     "start": "2026-12-27T07:36:17.000+0100"
-    },
-    "title": "Fremdunfall\nÖrtliche Umleitung bis Meidling Hauptstraße U"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fremdunfall\nÖrtliche Umleitung bis Meidling Hauptstraße U",
-    "name": "R1685-463",
-    "owner": "WL",
-    "parentName": "R1685-463",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "63A"
-    ],
-    "relatedStops": [
-     1685
-    ],
-    "time": {
-     "end": "2026-12-27T08:34:00.000+0100",
-     "start": "2026-12-27T07:36:16.000+0100"
-    },
-    "title": "Fremdunfall\nÖrtliche Umleitung bis Meidling Hauptstraße U"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fremdunfall\nÖrtliche Umleitung bis Meidling Hauptstraße U",
-    "name": "R1762-463",
-    "owner": "WL",
-    "parentName": "R1762-463",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "63A"
-    ],
-    "relatedStops": [
-     1762
-    ],
-    "time": {
-     "end": "2026-12-27T08:34:00.000+0100",
-     "start": "2026-12-27T07:36:16.000+0100"
-    },
-    "title": "Fremdunfall\nÖrtliche Umleitung bis Meidling Hauptstraße U"
-   },
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
