@@ -2,11 +2,18 @@
  "data": {
   "trafficInfoCategories": [
    {
+    "id": 2,
+    "name": "stoerunglang",
+    "refTrafficInfoCategoryGroupId": 1,
+    "title": "Störung Lang",
+    "trafficInfoNameList": "I20261227-0019"
+   },
+   {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R293-474, R3886-480, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R293-474, R3886-480, R574-160, R577-160, R1559-160, R1638-160, R1639-160, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -17,6 +24,122 @@
    }
   ],
   "trafficInfos": [
+   {
+    "alertCause": "police activity",
+    "alertCauseId": 3,
+    "attributes": {
+     "relatedLineTypes": {
+      "60": "ptTram"
+     }
+    },
+    "description": "Linie 60: Fahrtbehinderung in Richtung Westbahnhof S U. Voraussichtliche Dauer: 16:15 Uhr. Grund: Polizeieinsatz im Haltestellenbereich Gloriettegasse.",
+    "descriptionHTML": "<p><strong>Linie 60:</strong><br>Fahrtbehinderung in Richtung Westbahnhof S U.<br></p><p>Voraussichtliche Dauer: 16:15 Uhr.</p><p>Grund: Polizeieinsatz im Haltestellenbereich Gloriettegasse.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p><strong>Linie 60:</strong><br>Fahrtbehinderung in Richtung Westbahnhof S U.<br></p><p>Voraussichtliche Dauer: 16:15 Uhr.</p><p>Grund: Polizeieinsatz im Haltestellenbereich Gloriettegasse.</p>",
+       "descriptionPlain": "Linie 60: Fahrtbehinderung in Richtung Westbahnhof S U. Voraussichtliche Dauer: 16:15 Uhr. Grund: Polizeieinsatz im Haltestellenbereich Gloriettegasse.",
+       "title": "60: Polizeieinsatz"
+      }
+     }
+    ],
+    "name": "I20261227-0019",
+    "owner": "WL",
+    "parentName": "I20261227-0019",
+    "priority": "1",
+    "reasonId": 47,
+    "reasonName": "Polizeieinsatz",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "60"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 160,
+      "lineName": "60",
+      "vehicleType": "ptTram"
+     }
+    ],
+    "relatedStops": [
+     1611
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-27T15:51:00.000+0100",
+     "lastUpdate": "2026-12-27T15:51:00.000+0100",
+     "start": "2026-12-27T15:50:00.000+0100"
+    },
+    "title": "60: Polizeieinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Polizeieinsatz",
+    "name": "R1559-160",
+    "owner": "WL",
+    "parentName": "R1559-160",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "60"
+    ],
+    "relatedStops": [
+     1559
+    ],
+    "time": {
+     "end": "2026-12-27T16:52:00.000+0100",
+     "start": "2026-12-27T15:53:06.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Polizeieinsatz",
+    "name": "R1638-160",
+    "owner": "WL",
+    "parentName": "R1638-160",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "60"
+    ],
+    "relatedStops": [
+     1638
+    ],
+    "time": {
+     "end": "2026-12-27T16:52:00.000+0100",
+     "start": "2026-12-27T15:53:06.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Polizeieinsatz",
+    "name": "R1639-160",
+    "owner": "WL",
+    "parentName": "R1639-160",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "60"
+    ],
+    "relatedStops": [
+     1639
+    ],
+    "time": {
+     "end": "2026-12-27T16:52:00.000+0100",
+     "start": "2026-12-27T15:53:06.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+   },
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
@@ -62,6 +185,52 @@
      "start": "2026-12-25T00:00:24.000+0100"
     },
     "title": "Bauarbeiten\nBetrieb ab Vivariumstraße 2"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Polizeieinsatz",
+    "name": "R574-160",
+    "owner": "WL",
+    "parentName": "R574-160",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "60"
+    ],
+    "relatedStops": [
+     574
+    ],
+    "time": {
+     "end": "2026-12-27T16:52:00.000+0100",
+     "start": "2026-12-27T15:53:05.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Polizeieinsatz",
+    "name": "R577-160",
+    "owner": "WL",
+    "parentName": "R577-160",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "60"
+    ],
+    "relatedStops": [
+     577
+    ],
+    "time": {
+     "end": "2026-12-27T16:52:00.000+0100",
+     "start": "2026-12-27T15:53:05.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
    },
    {
     "alertCause": "undefined alert cause",
