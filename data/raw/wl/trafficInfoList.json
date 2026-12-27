@@ -6,7 +6,7 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261227-0003"
+    "trafficInfoNameList": "I20261227-0004, I20261227-0005"
    },
    {
     "id": 3,
@@ -25,30 +25,30 @@
   ],
   "trafficInfos": [
    {
-    "alertCause": "vandalism",
-    "alertCauseId": 16,
+    "alertCause": "defective vehicle",
+    "alertCauseId": 53,
     "attributes": {
      "relatedLineTypes": {
       "U3": "ptMetro"
      }
     },
-    "description": "Linie U3: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verunreinigung.",
-    "descriptionHTML": "<p><strong>Linie U3:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Verunreinigung.</p>",
+    "description": "Linie U3: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
+    "descriptionHTML": "<p><strong>Linie U3:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Schadhaftes Fahrzeug.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p><strong>Linie U3:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Verunreinigung.</p>",
-       "descriptionPlain": "Linie U3: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verunreinigung.",
-       "title": "U3: Fahrzeugausfall wegen Verunreinigung"
+       "descriptionHtml": "<p><strong>Linie U3:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Schadhaftes Fahrzeug.</p>",
+       "descriptionPlain": "Linie U3: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
+       "title": "U3: Verspätungen"
       }
      }
     ],
-    "name": "I20261227-0003",
+    "name": "I20261227-0004",
     "owner": "WL",
-    "parentName": "I20261227-0003",
+    "parentName": "I20261227-0004",
     "priority": "1",
-    "reasonId": 36,
-    "reasonName": "Verunreinigung",
+    "reasonId": 20,
+    "reasonName": "Schadhaftes Fahrzeug",
     "refTrafficInfoCategoryId": 2,
     "relatedLines": [
      "U3"
@@ -60,18 +60,59 @@
       "vehicleType": "ptMetro"
      }
     ],
-    "relatedStops": [
-     4937
-    ],
-    "status": "resolved",
+    "status": "active",
     "time": {
-     "created": "2026-12-27T04:20:00.000+0100",
-     "end": "2026-12-27T04:59:00.000+0100",
-     "lastUpdate": "2026-12-27T04:59:00.000+0100",
-     "resume": "2026-12-27T04:19:00.000+0100",
-     "start": "2026-12-27T04:19:00.000+0100"
+     "created": "2026-12-27T05:02:00.000+0100",
+     "lastUpdate": "2026-12-27T05:02:00.000+0100",
+     "resume": "2026-12-27T05:01:00.000+0100",
+     "start": "2026-12-27T05:01:00.000+0100"
     },
-    "title": "U3: Fahrzeugausfall wegen Verunreinigung"
+    "title": "U3: Verspätungen"
+   },
+   {
+    "alertCause": "miscellaneous",
+    "alertCauseId": 137,
+    "attributes": {
+     "relatedLineTypes": {
+      "U2": "ptMetro"
+     }
+    },
+    "description": "Linie U2: Unregelmäßige Intervalle in beiden Richtungen. Grund: Betriebsstörung.",
+    "descriptionHTML": "<p><strong>Linie U2:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Betriebsstörung.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p><strong>Linie U2:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Betriebsstörung.</p>",
+       "descriptionPlain": "Linie U2: Unregelmäßige Intervalle in beiden Richtungen. Grund: Betriebsstörung.",
+       "title": "U2: Betriebsstörung"
+      }
+     }
+    ],
+    "name": "I20261227-0005",
+    "owner": "WL",
+    "parentName": "I20261227-0005",
+    "priority": "1",
+    "reasonId": 14,
+    "reasonName": "Betriebsstörung",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "U2"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 302,
+      "lineName": "U2",
+      "vehicleType": "ptMetro"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-27T05:03:00.000+0100",
+     "lastUpdate": "2026-12-27T05:03:00.000+0100",
+     "resume": "2026-12-27T05:02:00.000+0100",
+     "start": "2026-12-27T05:02:00.000+0100"
+    },
+    "title": "U2: Betriebsstörung"
    },
    {
     "alertCause": "undefined alert cause",
