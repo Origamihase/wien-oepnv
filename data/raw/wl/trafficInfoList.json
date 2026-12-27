@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261227-0008-F01, I20261227-0007"
+    "trafficInfoNameList": "I20261227-0008-F01, I20261227-0009-F01, I20261227-0009-F02"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R293-474, R3886-480, R1766-463, R1768-463, R1769-463, R1770-463, R1771-463, R1772-463, R1773-463, R1774-463, R1775-463, R1776-463, R1767-463, R2633-463, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R293-474, R3886-480, R1767-463, R1768-463, R1769-463, R1770-463, R1771-463, R1772-463, R1774-463, R1775-463, R1776-463, R1773-463, R1766-463, R2633-463, R1762-463, R1685-463, R1608-463, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -24,52 +24,6 @@
    }
   ],
   "trafficInfos": [
-   {
-    "alertCause": "vandalism",
-    "alertCauseId": 16,
-    "attributes": {
-     "relatedLineTypes": {
-      "U2": "ptMetro"
-     }
-    },
-    "description": "Linie U2: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verunreinigung.",
-    "descriptionHTML": "<p><strong>Linie U2:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Verunreinigung.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p><strong>Linie U2:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Verunreinigung.</p>",
-       "descriptionPlain": "Linie U2: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verunreinigung.",
-       "title": "U2: Fahrzeugausfall wegen Verunreinigung"
-      }
-     }
-    ],
-    "name": "I20261227-0007",
-    "owner": "WL",
-    "parentName": "I20261227-0007",
-    "priority": "1",
-    "reasonId": 36,
-    "reasonName": "Verunreinigung",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "U2"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 302,
-      "lineName": "U2",
-      "vehicleType": "ptMetro"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-27T06:12:00.000+0100",
-     "end": "2026-12-27T07:45:00.000+0100",
-     "lastUpdate": "2026-12-27T07:21:00.000+0100",
-     "resume": "2026-12-27T06:11:00.000+0100",
-     "start": "2026-12-27T06:11:00.000+0100"
-    },
-    "title": "U2: Fahrzeugausfall wegen Verunreinigung"
-   },
    {
     "alertCause": "emergency medical services",
     "alertCauseId": 14,
@@ -117,6 +71,167 @@
      "start": "2026-12-27T07:13:00.000+0100"
     },
     "title": "U3: Rettungseinsatz"
+   },
+   {
+    "alertCause": "accident",
+    "alertCauseId": 77,
+    "attributes": {
+     "relatedLineTypes": {
+      "63A": "ptBusCity"
+     }
+    },
+    "description": "Linie 63A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 63A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 63A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 63A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "63A: Fremder Verkehrsunfall"
+      }
+     }
+    ],
+    "location": "Niederhofstraße / Meidlinger Hauptstraße",
+    "name": "I20261227-0009-F01",
+    "owner": "WL",
+    "parentName": "I20261227-0009",
+    "priority": "1",
+    "reasonId": 13,
+    "reasonName": "Fremder Verkehrsunfall",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "63A"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 463,
+      "lineName": "63A",
+      "vehicleType": "ptBusCity"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-27T07:56:00.000+0100",
+     "lastUpdate": "2026-12-27T07:56:00.000+0100",
+     "resume": "2026-12-27T07:56:00.000+0100",
+     "start": "2026-12-27T07:29:00.000+0100"
+    },
+    "title": "63A: Fremder Verkehrsunfall"
+   },
+   {
+    "alertCause": "accident",
+    "alertCauseId": 77,
+    "attributes": {
+     "relatedLineTypes": {
+      "10A": "ptBusCity"
+     }
+    },
+    "description": "Linie 10A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 10A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 10A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 10A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "10A: Fremder Verkehrsunfall"
+      }
+     }
+    ],
+    "location": "Niederhofstraße / Meidlinger Hauptstraße",
+    "name": "I20261227-0009-F02",
+    "owner": "WL",
+    "parentName": "I20261227-0009",
+    "priority": "1",
+    "reasonId": 13,
+    "reasonName": "Fremder Verkehrsunfall",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "10A"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 410,
+      "lineName": "10A",
+      "vehicleType": "ptBusCity"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-27T07:56:00.000+0100",
+     "lastUpdate": "2026-12-27T07:56:00.000+0100",
+     "resume": "2026-12-27T07:56:00.000+0100",
+     "start": "2026-12-27T07:29:00.000+0100"
+    },
+    "title": "10A: Fremder Verkehrsunfall"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fremdunfall\nÖrtliche Umleitung bis Meidling Hauptstraße U",
+    "name": "R1608-463",
+    "owner": "WL",
+    "parentName": "R1608-463",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "63A"
+    ],
+    "relatedStops": [
+     1608
+    ],
+    "time": {
+     "end": "2026-12-27T08:34:00.000+0100",
+     "start": "2026-12-27T07:36:17.000+0100"
+    },
+    "title": "Fremdunfall\nÖrtliche Umleitung bis Meidling Hauptstraße U"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fremdunfall\nÖrtliche Umleitung bis Meidling Hauptstraße U",
+    "name": "R1685-463",
+    "owner": "WL",
+    "parentName": "R1685-463",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "63A"
+    ],
+    "relatedStops": [
+     1685
+    ],
+    "time": {
+     "end": "2026-12-27T08:34:00.000+0100",
+     "start": "2026-12-27T07:36:16.000+0100"
+    },
+    "title": "Fremdunfall\nÖrtliche Umleitung bis Meidling Hauptstraße U"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fremdunfall\nÖrtliche Umleitung bis Meidling Hauptstraße U",
+    "name": "R1762-463",
+    "owner": "WL",
+    "parentName": "R1762-463",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "63A"
+    ],
+    "relatedStops": [
+     1762
+    ],
+    "time": {
+     "end": "2026-12-27T08:34:00.000+0100",
+     "start": "2026-12-27T07:36:16.000+0100"
+    },
+    "title": "Fremdunfall\nÖrtliche Umleitung bis Meidling Hauptstraße U"
    },
    {
     "alertCause": "undefined alert cause",
