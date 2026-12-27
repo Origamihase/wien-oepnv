@@ -6,7 +6,7 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261227-0024"
+    "trafficInfoNameList": "I20261227-0024-F01, I20261227-0024-F02"
    },
    {
     "id": 3,
@@ -29,22 +29,21 @@
     "alertCauseId": 53,
     "attributes": {
      "relatedLineTypes": {
-      "11": "ptTram",
-      "71": "ptTram"
+      "11": "ptTram"
      }
     },
-    "description": "Linie 11: Betrieb nur zwischen Otto-Probst-Platz und Zentralfriedhof, 3. Tor. Linie 71: Betrieb nur zwischen Schottenring U und Zentralfriedhof, 3. Tor. Ersatz: Linien 71A, 73A und 73B. Voraussichtliche Dauer: 18:00 Uhr. Grund: Schadhaftes Fahrzeug im Haltestellenbereich Zentralfriedhof 3.Tor.",
-    "descriptionHTML": "<p>Linie 11:<br>Betrieb nur zwischen Otto-Probst-Platz und Zentralfriedhof, 3. Tor.<br><strong>Linie 71:</strong><br>Betrieb nur zwischen Schottenring U und Zentralfriedhof, 3. Tor.</p><p>Ersatz: Linien 71A, 73A und 73B.</p><p>Voraussichtliche Dauer: 18:00 Uhr.</p><p>Grund: Schadhaftes Fahrzeug im Haltestellenbereich Zentralfriedhof 3.Tor.</p>",
+    "description": "Linie 11: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 11: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p>Linie 11:<br>Betrieb nur zwischen Otto-Probst-Platz und Zentralfriedhof, 3. Tor.<br><strong>Linie 71:</strong><br>Betrieb nur zwischen Schottenring U und Zentralfriedhof, 3. Tor.</p><p>Ersatz: Linien 71A, 73A und 73B.</p><p>Voraussichtliche Dauer: 18:00 Uhr.</p><p>Grund: Schadhaftes Fahrzeug im Haltestellenbereich Zentralfriedhof 3.Tor.</p>",
-       "descriptionPlain": "Linie 11: Betrieb nur zwischen Otto-Probst-Platz und Zentralfriedhof, 3. Tor. Linie 71: Betrieb nur zwischen Schottenring U und Zentralfriedhof, 3. Tor. Ersatz: Linien 71A, 73A und 73B. Voraussichtliche Dauer: 18:00 Uhr. Grund: Schadhaftes Fahrzeug im Haltestellenbereich Zentralfriedhof 3.Tor.",
-       "title": "11, 71: Schadhaftes Fahrzeug"
+       "descriptionHtml": "<p>Linie 11: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 11: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "11: Schadhaftes Fahrzeug"
       }
      }
     ],
-    "name": "I20261227-0024",
+    "name": "I20261227-0024-F01",
     "owner": "WL",
     "parentName": "I20261227-0024",
     "priority": "1",
@@ -52,15 +51,57 @@
     "reasonName": "Schadhaftes Fahrzeug",
     "refTrafficInfoCategoryId": 2,
     "relatedLines": [
-     "11",
-     "71"
+     "11"
     ],
     "relatedLinesDetails": [
      {
       "lineId": 111,
       "lineName": "11",
       "vehicleType": "ptTram"
-     },
+     }
+    ],
+    "relatedStops": [
+     4732
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-27T17:40:00.000+0100",
+     "lastUpdate": "2026-12-27T17:40:00.000+0100",
+     "resume": "2026-12-27T17:40:00.000+0100",
+     "start": "2026-12-27T17:19:00.000+0100"
+    },
+    "title": "11: Schadhaftes Fahrzeug"
+   },
+   {
+    "alertCause": "defective vehicle",
+    "alertCauseId": 53,
+    "attributes": {
+     "relatedLineTypes": {
+      "71": "ptTram"
+     }
+    },
+    "description": "Linie 71: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 71: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 71: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 71: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "71: Schadhaftes Fahrzeug"
+      }
+     }
+    ],
+    "name": "I20261227-0024-F02",
+    "owner": "WL",
+    "parentName": "I20261227-0024",
+    "priority": "1",
+    "reasonId": 20,
+    "reasonName": "Schadhaftes Fahrzeug",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "71"
+    ],
+    "relatedLinesDetails": [
      {
       "lineId": 171,
       "lineName": "71",
@@ -72,11 +113,12 @@
     ],
     "status": "active",
     "time": {
-     "created": "2026-12-27T17:24:00.000+0100",
-     "lastUpdate": "2026-12-27T17:24:00.000+0100",
+     "created": "2026-12-27T17:40:00.000+0100",
+     "lastUpdate": "2026-12-27T17:40:00.000+0100",
+     "resume": "2026-12-27T17:40:00.000+0100",
      "start": "2026-12-27T17:19:00.000+0100"
     },
-    "title": "11, 71: Schadhaftes Fahrzeug"
+    "title": "71: Schadhaftes Fahrzeug"
    },
    {
     "alertCause": "undefined alert cause",
