@@ -1,30 +1,34 @@
 {
  "version": 1,
  "description": "Feed-Wächter (scripts/feed_watch.py): the rules the last Update run broke, with the state the next run needs. A finding is a note; the feed is never changed. See docs/reference/feed_watch.md.",
- "updated": "2026-12-27T09:31:52.106860+00:00",
- "built": "2026-12-27T10:31:37+01:00",
+ "updated": "2026-12-27T10:02:20.551799+00:00",
+ "built": "2026-12-27T11:02:09+01:00",
  "findings": [
   {
    "rule": "quelle-ohne-antwort",
    "title": "Quelle ohne frische Antwort",
    "rank": "Quelle",
    "subject": "Baustellen (Stadt Wien)",
-   "text": "seit 8 h 00 min keine brauchbare Antwort (Abruf endet mit Exit 1); der Feed nutzt die letzte gute Antwort von 27.12. 02:31"
+   "text": "seit 8 h 31 min keine brauchbare Antwort (Abruf endet mit Exit 1); der Feed nutzt die letzte gute Antwort von 27.12. 02:31"
   }
  ],
  "rules": {
   "quelle-ohne-antwort": {
    "since": "2026-12-27T03:31:55.161677+00:00",
-   "last": "2026-12-27T09:31:52.106860+00:00",
+   "last": "2026-12-27T10:02:20.551799+00:00",
    "held_runs": 0,
    "issue": 2282
   }
  },
  "previous_feed": {
-  "built": "2026-12-27T10:31:37+01:00",
+  "built": "2026-12-27T11:02:09+01:00",
   "items": [
    {
-    "title": "18: Polizeieinsatz",
+    "title": "U4: Rettungseinsatz",
+    "time_line": "Seit 10:41"
+   },
+   {
+    "title": "18: Rettungseinsatz, Polizeieinsatz",
     "time_line": "Seit 10:28"
    },
    {
@@ -58,35 +62,11 @@
    {
     "title": "N31: Stammersdorf ersatzlos aufgelassen",
     "time_line": "Seit 30.09."
-   },
-   {
-    "title": "72A: Kraftwerk Simmering",
-    "time_line": "Seit 22.09."
    }
   ]
  },
  "seit_zu_frueh": [],
  "samples": [
-  {
-   "t": "2026-12-20T10:01:13.978445+00:00",
-   "raw": {
-    "wl-stoerungen": 9,
-    "wl-hinweise": 54,
-    "oebb": 126,
-    "baustellen-linien": 30,
-    "baustellen-punkte": 7
-   },
-   "discarded": {
-    "wl": 17,
-    "oebb": 105,
-    "baustellen": 33
-   },
-   "cache": {
-    "baustellen": 2,
-    "oebb": 9,
-    "wl": 38
-   }
-  },
   {
    "t": "2026-12-20T10:31:12.378348+00:00",
    "raw": {
@@ -6806,14 +6786,34 @@
     "oebb": 11,
     "wl": 38
    }
+  },
+  {
+   "t": "2026-12-27T10:02:20.551799+00:00",
+   "raw": {
+    "wl-stoerungen": 24,
+    "wl-hinweise": 40,
+    "oebb": 140,
+    "baustellen-linien": 27,
+    "baustellen-punkte": 7
+   },
+   "discarded": {
+    "wl": 8,
+    "oebb": 116,
+    "baustellen": 30
+   },
+   "cache": {
+    "baustellen": 2,
+    "oebb": 11,
+    "wl": 39
+   }
   }
  ],
  "fetch": {
   "wl": {
-   "last_ok": "2026-12-27T09:31:52.106860+00:00"
+   "last_ok": "2026-12-27T10:02:20.551799+00:00"
   },
   "oebb": {
-   "last_ok": "2026-12-27T09:31:52.106860+00:00"
+   "last_ok": "2026-12-27T10:02:20.551799+00:00"
   },
   "baustellen": {
    "last_ok": "2026-12-27T01:31:11.804290+00:00",
