@@ -48178,10 +48178,10 @@
       "wl_diva": "60201974",
       "wl_stops": [
         {
-          "stop_id": "1664",
+          "stop_id": "1734",
           "name": "Bhf. Atzgersdorf S, Knotzenbachgasse",
-          "latitude": 48.1469822,
-          "longitude": 16.2882786
+          "latitude": 48.1465469,
+          "longitude": 16.2875991
         }
       ],
       "aliases": [
@@ -48294,8 +48294,8 @@
         "Wien-Bhf.-Atzgersdorf-S,-Knotzenbachgasse-(WL) bf"
       ],
       "source": "wl",
-      "latitude": 48.146982,
-      "longitude": 16.288279,
+      "latitude": 48.146547,
+      "longitude": 16.287599,
       "wl_lines": [
         "60A",
         "66A"
@@ -60190,7 +60190,6 @@
         "2",
         "25",
         "26",
-        "26E",
         "27",
         "31",
         "N20"
@@ -93168,7 +93167,6 @@
         "2",
         "25",
         "26",
-        "26E",
         "27",
         "31",
         "N20"
@@ -127339,7 +127337,6 @@
         "2",
         "25",
         "26",
-        "26E",
         "27",
         "31",
         "N20"
@@ -140123,7 +140120,6 @@
         "2",
         "25",
         "26",
-        "26E",
         "27",
         "27A",
         "31",
@@ -142513,7 +142509,7 @@
           "longitude": 16.3389163
         },
         {
-          "stop_id": "3477",
+          "stop_id": "365",
           "name": "Josefstädter Straße U",
           "latitude": 48.2117911,
           "longitude": 16.339535
@@ -158172,10 +158168,10 @@
       "wl_diva": "60200694",
       "wl_stops": [
         {
-          "stop_id": "1734",
-          "name": "Bhf. Atzgersdorf S, Knotzenbachgasse",
-          "latitude": 48.1465469,
-          "longitude": 16.2875991
+          "stop_id": "1657",
+          "name": "Knotzenbachgasse",
+          "latitude": 48.14535,
+          "longitude": 16.2937002
         }
       ],
       "aliases": [
@@ -158216,7 +158212,6 @@
         "bf Wien-Knotzenbachgasse",
         "Bf Wien-Knotzenbachgasse-(WL)",
         "bf Wien-Knotzenbachgasse-(WL)",
-        "Bhf. Atzgersdorf S, Knotzenbachgasse",
         "Knotzenbachg.",
         "Knotzenbachg. (WL)",
         "Knotzenbachg. (WL) Bahnhof",
@@ -158289,11 +158284,11 @@
         "Wien-Knotzenbachgasse-(WL) bf"
       ],
       "source": "wl",
-      "latitude": 48.146547,
-      "longitude": 16.287599,
+      "latitude": 48.14535,
+      "longitude": 16.2937,
       "wl_lines": [
-        "60A",
-        "66A"
+        "66A",
+        "N66"
       ]
     },
     {
@@ -180116,8 +180111,8 @@
         "Wien-Lina-Loos-Platz-(WL) bf"
       ],
       "source": "wl",
-      "latitude": 48.228296,
-      "longitude": 16.478502,
+      "latitude": 48.228439,
+      "longitude": 16.478556,
       "wl_lines": [
         "U2"
       ]

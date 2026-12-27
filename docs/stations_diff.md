@@ -1,22 +1,21 @@
 # stations.json — Diff-Bericht
 
-_Erzeugt am: 2026-12-20T05:56:49+00:00_
+_Erzeugt am: 2026-12-27T06:54:05+00:00_
 
-**Stationen: 2240 → 2242 (Δ +2)**
+**Stationen: 2242 → 2242 (Δ +0)**
 
-## Hinzugefügt (2)
+## Hinzugefügt (0)
 
-- `diva:60201974` — Wien Bhf. Atzgersdorf S, Knotzenbachgasse \(WL\)
-- `diva:60201989` — Wien Wildgarten, Benyastraße \(WL\)
+_Keine._
 
 ## Entfernt (0)
 
 _Keine._
 
-## Umbenannt (1)
+## Umbenannt (0)
 
-- `diva:60201237`: "Wien Kirchengasse \(WL\)" → "Wien Siebensterngasse \(WL\)"
+_Keine._
 
 ## Koordinaten verschoben (≥ 100 m) (1)
 
-- `diva:60201947` — Wien Wildgartenallee \(WL\) (195 m)
+- `diva:60200694` — Wien Knotzenbachgasse \(WL\) (472 m)

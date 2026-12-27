@@ -374,14 +374,14 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
-    "title": "10A: Fremder Verkehrsunfall",
-    "description": "Linie 10A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "title": "10A/63A: Fremder Verkehrsunfall",
+    "description": "Linie 10A: Fahrtbehinderung in Richtung Bahnhof Heiligenstadt S U. Die Linie 63A wird in Richtung Am Rosenhügel zwischen Flurschützstraße und Meidling Hauptstraße U über Längenfeldgasse umgeleitet. Voraussichtliche Dauer: 08:20 Uhr. Grund: Fremder Verkehrsunfall im Bereich Niederhofstraße # Meidlinger Hauptstraße.",
     "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "69bf84ed2d92c43fb9999e573aa34981c804f4c13f0177a30ce634d9c2393458",
-    "pubDate": "2026-12-27T07:29:00+01:00",
+    "guid": "7741a2a3c5519441d8ccf21c2c4691cd9b8d0cda2b3f95289fea10789cf6a754",
+    "pubDate": "2026-12-27T07:28:16+01:00",
     "starts_at": "2026-12-27T07:29:00+01:00",
     "ends_at": null,
-    "_identity": "wl|störung|L=10A|D=2026-12-27|TK=10a fremder verkehrsunfall",
+    "_identity": "wl|störung|L=10A,63A|D=2026-12-27|TK=63a 10a fremder verkehrsunfall",
     "_wl_ids": [
       "I20261227-0009"
     ],
@@ -402,30 +402,14 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
-    "title": "63A: Fremder Verkehrsunfall",
-    "description": "Linie 63A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "title": "63A: Fremdunfall Örtliche Umleitung bis Meidling Hauptstraße U",
+    "description": "Fremdunfall\nÖrtliche Umleitung bis Meidling Hauptstraße U",
     "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "19cb7cf78cdea191157b3f15f3384b39078cb0b5092b83af3a329948fc5f19f4",
-    "pubDate": "2026-12-27T07:29:00+01:00",
-    "starts_at": "2026-12-27T07:29:00+01:00",
-    "ends_at": null,
-    "_identity": "wl|störung|L=63A|D=2026-12-27|TK=63a fremder verkehrsunfall",
-    "_wl_ids": [
-      "I20261227-0009"
-    ],
-    "_incident_start": "2026-12-27T07:29:00+01:00"
-  },
-  {
-    "source": "Wiener Linien",
-    "category": "Störung",
-    "title": "63A: Fahrtbehinderung Fremder Verkehrsunfall",
-    "description": "Fahrtbehinderung\nFremder Verkehrsunfall",
-    "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "dc6b3eceebb9ae88ad6cc47e8de90a1fb998d107eff566cf033373eba7cde150",
-    "pubDate": "2026-12-27T07:28:16+01:00",
-    "starts_at": "2026-12-27T07:28:17+01:00",
-    "ends_at": "2026-12-27T08:27:00+01:00",
-    "_identity": "wl|störung|L=63A|D=2026-12-27|TK=fahrtbehinderung fremder verkehrsunfall"
+    "guid": "2ff370b59ddc12af97af0bdf0f4536c422c1d701376ef23c15c9c692726e4ae3",
+    "pubDate": "2026-12-27T07:36:16+01:00",
+    "starts_at": "2026-12-27T07:36:17+01:00",
+    "ends_at": "2026-12-27T08:34:00+01:00",
+    "_identity": "wl|störung|L=63A|D=2026-12-27|TK=umleitung"
   },
   {
     "source": "Wiener Linien",
