@@ -49,9 +49,9 @@ Mehr Statistiken findest du hier:
 | Kennzahl | Wert |
 | -------- | ---- |
 | Beobachtungen (gesamt) | 2 |
-| Durchschnittliche Verspätung | 0.0 min |
-| Kritische Verspätungen (> 9 min) | 0 |
-| Letzte Aktualisierung | 2026-12-27 23:01 CET |
+| Durchschnittliche Verspätung | 10.0 min |
+| Kritische Verspätungen (> 9 min) | 1 |
+| Letzte Aktualisierung | 2026-12-27 23:31 CET |
 <!-- STATS:STAMMSTRECKE_LIVE:END -->
 
 <!-- STATS:STAMMSTRECKE:BEGIN -->
@@ -61,10 +61,10 @@ Mehr Statistiken findest du hier:
 
 | Kennzahl | Wert |
 | -------- | ---- |
-| Beobachtungen (gesamt) | 1.174 |
+| Beobachtungen (gesamt) | 1.175 |
 | Durchschnittliche Verspätung | 0.3 min |
-| Kritische Verspätungen (> 9 min) | 8 |
-| Letzte Aktualisierung | 2026-12-27 23:01 CET |
+| Kritische Verspätungen (> 9 min) | 9 |
+| Letzte Aktualisierung | 2026-12-27 23:31 CET |
 <!-- STATS:STAMMSTRECKE:END -->
 
 ### Ausfälle auf der S-Bahn-Stammstrecke
@@ -75,7 +75,7 @@ Mehr Statistiken findest du hier:
 | Kennzahl | Wert |
 | -------- | ---- |
 | Ausfälle (gesamt) | 0 |
-| Letzte Aktualisierung | 2026-12-27 23:01 CET |
+| Letzte Aktualisierung | 2026-12-27 23:31 CET |
 <!-- STATS:AUSFAELLE_LIVE:END -->
 
 <!-- STATS:AUSFAELLE:BEGIN -->
@@ -85,9 +85,9 @@ Mehr Statistiken findest du hier:
 
 | Kennzahl | Wert |
 | -------- | ---- |
-| Ausfälle (gesamt) | 79 |
-| Häufigste Linien | CJX9 (42), S1 (35), S2 (1) |
-| Letzte Aktualisierung | 2026-12-27 23:01 CET |
+| Ausfälle (gesamt) | 78 |
+| Häufigste Linien | CJX9 (42), S1 (34), S2 (1) |
+| Letzte Aktualisierung | 2026-12-27 23:31 CET |
 <!-- STATS:AUSFAELLE:END -->
 
 > **Hinweis:** Die zugrunde liegenden Roh-Ledger im CSV-Format liegen unter [`data/stats/`](data/stats/) (Zeitstempel in `Europe/Vienna`).
