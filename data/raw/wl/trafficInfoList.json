@@ -2,6 +2,13 @@
  "data": {
   "trafficInfoCategories": [
    {
+    "id": 2,
+    "name": "stoerunglang",
+    "refTrafficInfoCategoryGroupId": 1,
+    "title": "Störung Lang",
+    "trafficInfoNameList": "I20261227-0001"
+   },
+   {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
@@ -17,6 +24,51 @@
    }
   ],
   "trafficInfos": [
+   {
+    "alertCause": "vandalism",
+    "alertCauseId": 16,
+    "attributes": {
+     "relatedLineTypes": {
+      "N71": "ptBusNight"
+     }
+    },
+    "description": "Derzeit kommt es bei der Linie N71 in beiden Richtungen zu unterschiedlichen Intervallen. Grund: Verunreinigung.",
+    "descriptionHTML": "<p>Derzeit kommt es bei der Linie N71 in beiden Richtungen zu unterschiedlichen Intervallen. <br><br>Grund: Verunreinigung.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Derzeit kommt es bei der Linie N71 in beiden Richtungen zu unterschiedlichen Intervallen. <br><br>Grund: Verunreinigung.</p>",
+       "descriptionPlain": "Derzeit kommt es bei der Linie N71 in beiden Richtungen zu unterschiedlichen Intervallen. Grund: Verunreinigung.",
+       "title": "N71: Fahrzeugausfall wegen Verunreinigung"
+      }
+     }
+    ],
+    "name": "I20261227-0001",
+    "owner": "WL",
+    "parentName": "I20261227-0001",
+    "priority": "1",
+    "reasonId": 36,
+    "reasonName": "Verunreinigung",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "N71"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 571,
+      "lineName": "N71",
+      "vehicleType": "ptBusNight"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-27T02:29:00.000+0100",
+     "lastUpdate": "2026-12-27T02:29:00.000+0100",
+     "resume": "2026-12-27T02:27:00.000+0100",
+     "start": "2026-12-27T02:27:00.000+0100"
+    },
+    "title": "N71: Fahrzeugausfall wegen Verunreinigung"
+   },
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
