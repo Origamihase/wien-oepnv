@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261227-0010-F01, I20261227-0012"
+    "trafficInfoNameList": "I20261227-0012, I20261227-0010-F01, I20261227-0013-F01, I20261227-0013, I20261227-0014"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R293-474, R3886-480, R2422-118, R3605-118, R3606-118, R3607-118, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R293-474, R3886-480, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -63,11 +63,12 @@
     "relatedStops": [
      834
     ],
-    "status": "active",
+    "status": "resolved",
     "time": {
      "created": "2026-12-27T10:46:00.000+0100",
-     "lastUpdate": "2026-12-27T10:46:00.000+0100",
-     "resume": "2026-12-27T10:46:00.000+0100",
+     "end": "2026-12-27T11:58:00.000+0100",
+     "lastUpdate": "2026-12-27T11:58:00.000+0100",
+     "resume": "2026-12-27T11:58:00.000+0100",
      "start": "2026-12-27T10:28:00.000+0100"
     },
     "title": "18: Polizeieinsatz"
@@ -118,27 +119,146 @@
     "title": "7A: Polizeieinsatz"
    },
    {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
-    "name": "R2422-118",
+    "alertCause": "emergency medical services",
+    "alertCauseId": 14,
+    "attributes": {
+     "relatedLineTypes": {
+      "U6": "ptMetro"
+     }
+    },
+    "description": "Die Linie U6 fährt derzeit zwischen den Stationen Gumpendorfer Straße und Westbahnhof in beiden Richtungen über Gleis 2 und fährt daher unregelmäßig. Voraussichtliche Dauer: 12:10 Uhr. Grund: Rettungseinsatz im Haltestellenbereich Westbahnhof.",
+    "descriptionHTML": "<p>Die Linie U6 fährt derzeit zwischen den Stationen Gumpendorfer Straße und Westbahnhof in beiden Richtungen über Gleis 2 und fährt daher unregelmäßig.</p><p>Voraussichtliche Dauer: 12:10 Uhr.</p><p>Grund: Rettungseinsatz im Haltestellenbereich Westbahnhof.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Die Linie U6 fährt derzeit zwischen den Stationen Gumpendorfer Straße und Westbahnhof in beiden Richtungen über Gleis 2 und fährt daher unregelmäßig.</p><p>Voraussichtliche Dauer: 12:10 Uhr.</p><p>Grund: Rettungseinsatz im Haltestellenbereich Westbahnhof.</p>",
+       "descriptionPlain": "Die Linie U6 fährt derzeit zwischen den Stationen Gumpendorfer Straße und Westbahnhof in beiden Richtungen über Gleis 2 und fährt daher unregelmäßig. Voraussichtliche Dauer: 12:10 Uhr. Grund: Rettungseinsatz im Haltestellenbereich Westbahnhof.",
+       "title": "U6: Rettungseinsatz"
+      }
+     }
+    ],
+    "name": "I20261227-0013",
     "owner": "WL",
-    "parentName": "R2422-118",
+    "parentName": "I20261227-0013",
     "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
+    "reasonId": 9,
+    "reasonName": "Rettungseinsatz",
+    "refTrafficInfoCategoryId": 2,
     "relatedLines": [
-     "18"
+     "U6"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 306,
+      "lineName": "U6",
+      "vehicleType": "ptMetro"
+     }
     ],
     "relatedStops": [
-     2422
+     4619
     ],
+    "status": "resolved",
     "time": {
-     "end": "2026-12-27T11:42:00.000+0100",
-     "start": "2026-12-27T10:42:36.000+0100"
+     "created": "2026-12-27T11:42:00.000+0100",
+     "end": "2026-12-27T12:00:00.000+0100",
+     "lastUpdate": "2026-12-27T12:00:00.000+0100",
+     "resume": "2026-12-27T12:00:00.000+0100",
+     "start": "2026-12-27T11:40:00.000+0100"
     },
-    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+    "title": "U6: Rettungseinsatz"
+   },
+   {
+    "alertCause": "emergency medical services",
+    "alertCauseId": 14,
+    "attributes": {
+     "relatedLineTypes": {
+      "U6": "ptMetro"
+     }
+    },
+    "description": "Linie U6: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie U6: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie U6: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie U6: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "U6: Rettungseinsatz"
+      }
+     }
+    ],
+    "name": "I20261227-0013-F01",
+    "owner": "WL",
+    "parentName": "I20261227-0013",
+    "priority": "1",
+    "reasonId": 9,
+    "reasonName": "Rettungseinsatz",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "U6"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 306,
+      "lineName": "U6",
+      "vehicleType": "ptMetro"
+     }
+    ],
+    "relatedStops": [
+     4619
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-27T12:00:00.000+0100",
+     "lastUpdate": "2026-12-27T12:00:00.000+0100",
+     "resume": "2026-12-27T12:00:00.000+0100",
+     "start": "2026-12-27T11:40:00.000+0100"
+    },
+    "title": "U6: Rettungseinsatz"
+   },
+   {
+    "alertCause": "accident",
+    "alertCauseId": 77,
+    "attributes": {
+     "relatedLineTypes": {
+      "94A": "ptBusCity"
+     }
+    },
+    "description": "Linie 94A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsunfall.",
+    "descriptionHTML": "<p>Linie 94A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Verkehrsunfall.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 94A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Verkehrsunfall.</p>",
+       "descriptionPlain": "Linie 94A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsunfall.",
+       "title": "94A: Verkehrsunfall"
+      }
+     }
+    ],
+    "name": "I20261227-0014",
+    "owner": "WL",
+    "parentName": "I20261227-0014",
+    "priority": "1",
+    "reasonId": 12,
+    "reasonName": "Verkehrsunfall",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "94A"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 494,
+      "lineName": "94A",
+      "vehicleType": "ptBusCity"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-27T12:00:00.000+0100",
+     "lastUpdate": "2026-12-27T12:00:00.000+0100",
+     "resume": "2026-12-27T11:59:00.000+0100",
+     "start": "2026-12-27T11:59:00.000+0100"
+    },
+    "title": "94A: Verkehrsunfall"
    },
    {
     "alertCause": "undefined alert cause",
@@ -162,75 +282,6 @@
      "start": "2026-12-25T00:00:23.000+0100"
     },
     "title": "Bauarbeiten\nEinstieg Leberstraße vor S-Bahn-Gebäude"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
-    "name": "R3605-118",
-    "owner": "WL",
-    "parentName": "R3605-118",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "18"
-    ],
-    "relatedStops": [
-     3605
-    ],
-    "time": {
-     "end": "2026-12-27T11:42:00.000+0100",
-     "start": "2026-12-27T10:42:38.000+0100"
-    },
-    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
-    "name": "R3606-118",
-    "owner": "WL",
-    "parentName": "R3606-118",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "18"
-    ],
-    "relatedStops": [
-     3606
-    ],
-    "time": {
-     "end": "2026-12-27T11:42:00.000+0100",
-     "start": "2026-12-27T10:42:38.000+0100"
-    },
-    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
-    "name": "R3607-118",
-    "owner": "WL",
-    "parentName": "R3607-118",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "18"
-    ],
-    "relatedStops": [
-     3607
-    ],
-    "time": {
-     "end": "2026-12-27T11:42:00.000+0100",
-     "start": "2026-12-27T10:42:38.000+0100"
-    },
-    "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
    },
    {
     "alertCause": "undefined alert cause",
