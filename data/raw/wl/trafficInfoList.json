@@ -6,7 +6,7 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261227-0024-F01, I20261227-0024-F02"
+    "trafficInfoNameList": "I20261227-0025"
    },
    {
     "id": 3,
@@ -25,100 +25,51 @@
   ],
   "trafficInfos": [
    {
-    "alertCause": "defective vehicle",
-    "alertCauseId": 53,
+    "alertCause": "miscellaneous",
+    "alertCauseId": 137,
     "attributes": {
      "relatedLineTypes": {
-      "11": "ptTram"
+      "U4": "ptMetro"
      }
     },
-    "description": "Linie 11: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 11: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "description": "Linie U4: Fahrtbehinderung in Richtung Heiligenstadt. Voraussichtliche Dauer: 19:30 Uhr. Grund: Betriebsstörung im Haltestellenbereich Landstraße.",
+    "descriptionHTML": "<p><strong>Linie U4:</strong><br>Fahrtbehinderung in Richtung Heiligenstadt.<br></p><p>Voraussichtliche Dauer: 19:30 Uhr.</p><p>Grund: Betriebsstörung im Haltestellenbereich Landstraße.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p>Linie 11: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 11: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "11: Schadhaftes Fahrzeug"
+       "descriptionHtml": "<p><strong>Linie U4:</strong><br>Fahrtbehinderung in Richtung Heiligenstadt.<br></p><p>Voraussichtliche Dauer: 19:30 Uhr.</p><p>Grund: Betriebsstörung im Haltestellenbereich Landstraße.</p>",
+       "descriptionPlain": "Linie U4: Fahrtbehinderung in Richtung Heiligenstadt. Voraussichtliche Dauer: 19:30 Uhr. Grund: Betriebsstörung im Haltestellenbereich Landstraße.",
+       "title": "U4: Betriebsstörung"
       }
      }
     ],
-    "name": "I20261227-0024-F01",
+    "name": "I20261227-0025",
     "owner": "WL",
-    "parentName": "I20261227-0024",
+    "parentName": "I20261227-0025",
     "priority": "1",
-    "reasonId": 20,
-    "reasonName": "Schadhaftes Fahrzeug",
+    "reasonId": 14,
+    "reasonName": "Betriebsstörung",
     "refTrafficInfoCategoryId": 2,
     "relatedLines": [
-     "11"
+     "U4"
     ],
     "relatedLinesDetails": [
      {
-      "lineId": 111,
-      "lineName": "11",
-      "vehicleType": "ptTram"
+      "lineId": 304,
+      "lineName": "U4",
+      "vehicleType": "ptMetro"
      }
     ],
     "relatedStops": [
-     4732
+     4425
     ],
     "status": "active",
     "time": {
-     "created": "2026-12-27T17:40:00.000+0100",
-     "lastUpdate": "2026-12-27T17:40:00.000+0100",
-     "resume": "2026-12-27T17:40:00.000+0100",
-     "start": "2026-12-27T17:19:00.000+0100"
+     "created": "2026-12-27T18:58:00.000+0100",
+     "lastUpdate": "2026-12-27T18:58:00.000+0100",
+     "start": "2026-12-27T18:57:00.000+0100"
     },
-    "title": "11: Schadhaftes Fahrzeug"
-   },
-   {
-    "alertCause": "defective vehicle",
-    "alertCauseId": 53,
-    "attributes": {
-     "relatedLineTypes": {
-      "71": "ptTram"
-     }
-    },
-    "description": "Linie 71: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 71: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 71: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 71: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "71: Schadhaftes Fahrzeug"
-      }
-     }
-    ],
-    "name": "I20261227-0024-F02",
-    "owner": "WL",
-    "parentName": "I20261227-0024",
-    "priority": "1",
-    "reasonId": 20,
-    "reasonName": "Schadhaftes Fahrzeug",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "71"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 171,
-      "lineName": "71",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "relatedStops": [
-     4732
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-27T17:40:00.000+0100",
-     "lastUpdate": "2026-12-27T17:40:00.000+0100",
-     "resume": "2026-12-27T17:40:00.000+0100",
-     "start": "2026-12-27T17:19:00.000+0100"
-    },
-    "title": "71: Schadhaftes Fahrzeug"
+    "title": "U4: Betriebsstörung"
    },
    {
     "alertCause": "undefined alert cause",
