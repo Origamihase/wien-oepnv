@@ -6,7 +6,7 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261227-0001"
+    "trafficInfoNameList": "I20261227-0001, I20261227-0002"
    },
    {
     "id": 3,
@@ -68,6 +68,54 @@
      "start": "2026-12-27T02:27:00.000+0100"
     },
     "title": "N71: Fahrzeugausfall wegen Verunreinigung"
+   },
+   {
+    "alertCause": "vandalism",
+    "alertCauseId": 16,
+    "attributes": {
+     "relatedLineTypes": {
+      "U1": "ptMetro"
+     }
+    },
+    "description": "Linie U1: Unregelmäßige Intervalle in beiden Richtungen. Grund: Vandalismus.",
+    "descriptionHTML": "<p><strong>Linie U1:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Vandalismus.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p><strong>Linie U1:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Vandalismus.</p>",
+       "descriptionPlain": "Linie U1: Unregelmäßige Intervalle in beiden Richtungen. Grund: Vandalismus.",
+       "title": "U1: Fahrzeugausfall wegen Vandalismus"
+      }
+     }
+    ],
+    "name": "I20261227-0002",
+    "owner": "WL",
+    "parentName": "I20261227-0002",
+    "priority": "1",
+    "reasonId": 52,
+    "reasonName": "Vandalismus",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "U1"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 301,
+      "lineName": "U1",
+      "vehicleType": "ptMetro"
+     }
+    ],
+    "relatedStops": [
+     4127
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-27T02:45:00.000+0100",
+     "lastUpdate": "2026-12-27T02:45:00.000+0100",
+     "resume": "2026-12-27T02:44:00.000+0100",
+     "start": "2026-12-27T02:44:00.000+0100"
+    },
+    "title": "U1: Fahrzeugausfall wegen Vandalismus"
    },
    {
     "alertCause": "undefined alert cause",
