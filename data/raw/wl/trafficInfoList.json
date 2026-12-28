@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261228-0022-F01"
+    "trafficInfoNameList": "I20261228-0023-F01"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R293-474, R3886-480, R2910-401, R2915-401, R2904-401, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R293-474, R3886-480, R2910-401, R2915-401, R2904-401, R2964-138, R1213-138, R188-138, R213-138, R214-138, R215-138, R216-138, R1216-138, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -25,52 +25,212 @@
   ],
   "trafficInfos": [
    {
-    "alertCause": "police activity",
-    "alertCauseId": 3,
+    "alertCause": "demonstration",
+    "alertCauseId": 122,
     "attributes": {
      "relatedLineTypes": {
-      "1A": "ptBusCity"
+      "38": "ptTram"
      }
     },
-    "description": "Linie 1A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 1A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "description": "Linie 38: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 38: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p>Linie 1A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 1A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "1A: Polizeieinsatz"
+       "descriptionHtml": "<p>Linie 38: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 38: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "38: Demonstration"
       }
      }
     ],
-    "name": "I20261228-0022-F01",
+    "location": "Währinger Straße",
+    "name": "I20261228-0023-F01",
     "owner": "WL",
-    "parentName": "I20261228-0022",
+    "parentName": "I20261228-0023",
     "priority": "1",
-    "reasonId": 47,
-    "reasonName": "Polizeieinsatz",
+    "reasonId": 22,
+    "reasonName": "Demonstration",
     "refTrafficInfoCategoryId": 2,
     "relatedLines": [
-     "1A"
+     "38"
     ],
     "relatedLinesDetails": [
      {
-      "lineId": 401,
-      "lineName": "1A",
-      "vehicleType": "ptBusCity"
+      "lineId": 138,
+      "lineName": "38",
+      "vehicleType": "ptTram"
      }
     ],
-    "relatedStops": [
-     2910
-    ],
-    "status": "active",
+    "status": "resolved",
     "time": {
-     "created": "2026-12-28T18:51:00.000+0100",
-     "lastUpdate": "2026-12-28T18:51:00.000+0100",
-     "resume": "2026-12-28T18:51:00.000+0100",
-     "start": "2026-12-28T18:46:00.000+0100"
+     "created": "2026-12-28T19:19:00.000+0100",
+     "end": "2026-12-28T19:29:00.000+0100",
+     "lastUpdate": "2026-12-28T19:29:00.000+0100",
+     "resume": "2026-12-28T19:29:00.000+0100",
+     "start": "2026-12-28T19:17:00.000+0100"
     },
-    "title": "1A: Polizeieinsatz"
+    "title": "38: Demonstration"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Demonstration",
+    "name": "R1213-138",
+    "owner": "WL",
+    "parentName": "R1213-138",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "38"
+    ],
+    "relatedStops": [
+     1213
+    ],
+    "time": {
+     "end": "2026-12-28T20:16:00.000+0100",
+     "start": "2026-12-28T19:17:06.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Demonstration"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Demonstration",
+    "name": "R1216-138",
+    "owner": "WL",
+    "parentName": "R1216-138",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "38"
+    ],
+    "relatedStops": [
+     1216
+    ],
+    "time": {
+     "end": "2026-12-28T20:16:00.000+0100",
+     "start": "2026-12-28T19:17:06.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Demonstration"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Demonstration",
+    "name": "R188-138",
+    "owner": "WL",
+    "parentName": "R188-138",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "38"
+    ],
+    "relatedStops": [
+     188
+    ],
+    "time": {
+     "end": "2026-12-28T20:16:00.000+0100",
+     "start": "2026-12-28T19:17:06.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Demonstration"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Demonstration",
+    "name": "R213-138",
+    "owner": "WL",
+    "parentName": "R213-138",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "38"
+    ],
+    "relatedStops": [
+     213
+    ],
+    "time": {
+     "end": "2026-12-28T20:16:00.000+0100",
+     "start": "2026-12-28T19:17:06.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Demonstration"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Demonstration",
+    "name": "R214-138",
+    "owner": "WL",
+    "parentName": "R214-138",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "38"
+    ],
+    "relatedStops": [
+     214
+    ],
+    "time": {
+     "end": "2026-12-28T20:16:00.000+0100",
+     "start": "2026-12-28T19:17:06.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Demonstration"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Demonstration",
+    "name": "R215-138",
+    "owner": "WL",
+    "parentName": "R215-138",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "38"
+    ],
+    "relatedStops": [
+     215
+    ],
+    "time": {
+     "end": "2026-12-28T20:16:00.000+0100",
+     "start": "2026-12-28T19:17:06.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Demonstration"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Demonstration",
+    "name": "R216-138",
+    "owner": "WL",
+    "parentName": "R216-138",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "38"
+    ],
+    "relatedStops": [
+     216
+    ],
+    "time": {
+     "end": "2026-12-28T20:16:00.000+0100",
+     "start": "2026-12-28T19:17:06.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Demonstration"
    },
    {
     "alertCause": "undefined alert cause",
@@ -163,6 +323,29 @@
      "start": "2026-12-25T00:00:23.000+0100"
     },
     "title": "Bauarbeiten\nEinstieg Leberstraße vor S-Bahn-Gebäude"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Demonstration",
+    "name": "R2964-138",
+    "owner": "WL",
+    "parentName": "R2964-138",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "38"
+    ],
+    "relatedStops": [
+     2964
+    ],
+    "time": {
+     "end": "2026-12-28T20:16:00.000+0100",
+     "start": "2026-12-28T19:17:06.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Demonstration"
    },
    {
     "alertCause": "undefined alert cause",
