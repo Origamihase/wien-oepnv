@@ -386,6 +386,38 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
+    "title": "29A/29B: Feuerwehreinsatz",
+    "description": "Zwischen den Haltestellen Sebastian-Kohl-Gasse und Eipeldauer Straße werden die Linien 29A und 29B Örtlich umgeleitet. Voraussichtliche Dauer: 15:00 Uhr Grund dafür ist ein Feuerwehreinsatz.",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "73621ec542f3b2ff3122595fc6d96ac0fffe88d4a90f19190406a570222774f7",
+    "pubDate": "2026-12-28T14:01:00+01:00",
+    "starts_at": "2026-12-28T14:01:00+01:00",
+    "ends_at": null,
+    "_identity": "wl|störung|L=29A,29B|D=2026-12-28|TK=feuerwehreinsatz",
+    "_wl_ids": [
+      "I20261228-0011"
+    ],
+    "_incident_start": "2026-12-28T14:01:00+01:00"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
+    "title": "41: Rettungseinsatz",
+    "description": "Linie 41: Unregelmäßige Intervalle in Richtung Schottentor U. Grund: Rettungseinsatz.",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "1b9880e738badf2ab93ca803b6161595a319b82ea03cebf2c5ff834226e92cd8",
+    "pubDate": "2026-12-28T14:23:00+01:00",
+    "starts_at": "2026-12-28T14:23:00+01:00",
+    "ends_at": null,
+    "_identity": "wl|störung|L=41|D=2026-12-28|TK=rettungseinsatz",
+    "_wl_ids": [
+      "I20261228-0012"
+    ],
+    "_incident_start": "2026-12-28T14:23:00+01:00"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
     "title": "74A: Einstieg Leberstraße vor S-Bahn-Gebäude",
     "description": "Bauarbeiten\nEinstieg Leberstraße vor S-Bahn-Gebäude",
     "link": "https://www.wienerlinien.at/betriebsinfo",
@@ -422,6 +454,22 @@
       "I20261228-0009"
     ],
     "_incident_start": "2026-12-28T13:00:00+01:00"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
+    "title": "U2: Betriebsstörung",
+    "description": "Die Linie U2 fährt derzeit nicht zwischen Rathaus und Schottenring. Ersatz: Linien D, 1 und 71. Voraussichtliche Dauer: 14:40 Uhr. Grund: Betriebsstörung im Haltestellenbereich Volkstheater.",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "fa04221bd15b193d8657be6bfd7aa78af1d8f7ab3d7531c08dad9bdbffc87aa4",
+    "pubDate": "2026-12-28T14:16:00+01:00",
+    "starts_at": "2026-12-28T14:16:00+01:00",
+    "ends_at": null,
+    "_identity": "wl|störung|L=U2|D=2026-12-28|TK=u2 betriebsstörung",
+    "_wl_ids": [
+      "I20261228-0010"
+    ],
+    "_incident_start": "2026-12-28T14:16:00+01:00"
   },
   {
     "source": "Wiener Linien",

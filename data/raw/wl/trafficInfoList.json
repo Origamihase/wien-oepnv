@@ -6,7 +6,7 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261228-0009-F01"
+    "trafficInfoNameList": "I20261228-0009-F01, I20261228-0011, I20261228-0012, I20261228-0010"
    },
    {
     "id": 3,
@@ -68,6 +68,152 @@
      "start": "2026-12-28T13:00:00.000+0100"
     },
     "title": "U1: Polizeieinsatz"
+   },
+   {
+    "alertCause": "miscellaneous",
+    "alertCauseId": 137,
+    "attributes": {
+     "relatedLineTypes": {
+      "U2": "ptMetro"
+     }
+    },
+    "description": "Die Linie U2 fährt derzeit nicht zwischen Rathaus und Schottenring. Ersatz: Linien D, 1 und 71. Voraussichtliche Dauer: 14:40 Uhr. Grund: Betriebsstörung im Haltestellenbereich Volkstheater.",
+    "descriptionHTML": "<p>Die Linie U2 fährt derzeit nicht zwischen Rathaus und Schottenring.</p><p>Ersatz: Linien D, 1 und 71.</p><p>Voraussichtliche Dauer: 14:40 Uhr.</p><p>Grund: Betriebsstörung im Haltestellenbereich Volkstheater.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Die Linie U2 fährt derzeit nicht zwischen Rathaus und Schottenring.</p><p>Ersatz: Linien D, 1 und 71.</p><p>Voraussichtliche Dauer: 14:40 Uhr.</p><p>Grund: Betriebsstörung im Haltestellenbereich Volkstheater.</p>",
+       "descriptionPlain": "Die Linie U2 fährt derzeit nicht zwischen Rathaus und Schottenring. Ersatz: Linien D, 1 und 71. Voraussichtliche Dauer: 14:40 Uhr. Grund: Betriebsstörung im Haltestellenbereich Volkstheater.",
+       "title": "U2: Betriebsstörung"
+      }
+     }
+    ],
+    "name": "I20261228-0010",
+    "owner": "WL",
+    "parentName": "I20261228-0010",
+    "priority": "1",
+    "reasonId": 14,
+    "reasonName": "Betriebsstörung",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "U2"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 302,
+      "lineName": "U2",
+      "vehicleType": "ptMetro"
+     }
+    ],
+    "relatedStops": [
+     4209
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-28T14:17:00.000+0100",
+     "lastUpdate": "2026-12-28T14:29:00.000+0100",
+     "start": "2026-12-28T14:16:00.000+0100"
+    },
+    "title": "U2: Betriebsstörung"
+   },
+   {
+    "alertCause": "fire",
+    "alertCauseId": 5,
+    "attributes": {
+     "relatedLineTypes": {
+      "29A": "ptBusCity",
+      "29B": "ptBusCity"
+     }
+    },
+    "description": "Zwischen den Haltestellen Sebastian-Kohl-Gasse und Eipeldauer Straße werden die Linien 29A und 29B Örtlich umgeleitet.Voraussichtliche Dauer: 15:00 Uhr Grund dafür ist ein Feuerwehreinsatz.",
+    "descriptionHTML": "<p>Zwischen den Haltestellen Sebastian-Kohl-Gasse und Eipeldauer Straße werden die Linien 29A und 29B Örtlich umgeleitet.</p><p>Voraussichtliche Dauer: 15:00 Uhr </p><p>Grund dafür ist ein Feuerwehreinsatz.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Zwischen den Haltestellen Sebastian-Kohl-Gasse und Eipeldauer Straße werden die Linien 29A und 29B Örtlich umgeleitet.</p><p>Voraussichtliche Dauer: 15:00 Uhr </p><p>Grund dafür ist ein Feuerwehreinsatz.</p>",
+       "descriptionPlain": "Zwischen den Haltestellen Sebastian-Kohl-Gasse und Eipeldauer Straße werden die Linien 29A und 29B Örtlich umgeleitet.Voraussichtliche Dauer: 15:00 Uhr Grund dafür ist ein Feuerwehreinsatz.",
+       "title": "29B, 29A: Feuerwehreinsatz"
+      }
+     }
+    ],
+    "name": "I20261228-0011",
+    "owner": "WL",
+    "parentName": "I20261228-0011",
+    "priority": "1",
+    "reasonId": 11,
+    "reasonName": "Feuerwehreinsatz",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "29B",
+     "29A"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 229,
+      "lineName": "29B",
+      "vehicleType": "ptBusCity"
+     },
+     {
+      "lineId": 429,
+      "lineName": "29A",
+      "vehicleType": "ptBusCity"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-28T14:19:00.000+0100",
+     "lastUpdate": "2026-12-28T14:19:00.000+0100",
+     "start": "2026-12-28T14:01:00.000+0100"
+    },
+    "title": "29B, 29A: Feuerwehreinsatz"
+   },
+   {
+    "alertCause": "emergency medical services",
+    "alertCauseId": 14,
+    "attributes": {
+     "relatedLineTypes": {
+      "41": "ptTram"
+     }
+    },
+    "description": "Linie 41: Unregelmäßige Intervalle in Richtung Schottentor U. Grund: Rettungseinsatz.",
+    "descriptionHTML": "<p><strong>Linie 41:</strong><br>Unregelmäßige Intervalle in Richtung Schottentor U.<br> <br><br>Grund: Rettungseinsatz.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p><strong>Linie 41:</strong><br>Unregelmäßige Intervalle in Richtung Schottentor U.<br> <br><br>Grund: Rettungseinsatz.</p>",
+       "descriptionPlain": "Linie 41: Unregelmäßige Intervalle in Richtung Schottentor U. Grund: Rettungseinsatz.",
+       "title": "41: Rettungseinsatz"
+      }
+     }
+    ],
+    "name": "I20261228-0012",
+    "owner": "WL",
+    "parentName": "I20261228-0012",
+    "priority": "1",
+    "reasonId": 9,
+    "reasonName": "Rettungseinsatz",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "41"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 141,
+      "lineName": "41",
+      "vehicleType": "ptTram"
+     }
+    ],
+    "relatedStops": [
+     1313
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-28T14:23:00.000+0100",
+     "lastUpdate": "2026-12-28T14:23:00.000+0100",
+     "resume": "2026-12-28T14:23:00.000+0100",
+     "start": "2026-12-28T14:23:00.000+0100"
+    },
+    "title": "41: Rettungseinsatz"
    },
    {
     "alertCause": "undefined alert cause",
