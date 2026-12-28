@@ -6,7 +6,7 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261228-0001"
+    "trafficInfoNameList": "I20261228-0001, I20261228-0002"
    },
    {
     "id": 3,
@@ -68,6 +68,51 @@
      "start": "2026-12-28T05:44:00.000+0100"
     },
     "title": "U2: Verspätungen"
+   },
+   {
+    "alertCause": "defective vehicle",
+    "alertCauseId": 53,
+    "attributes": {
+     "relatedLineTypes": {
+      "71": "ptTram"
+     }
+    },
+    "description": "Linie 71: Unregelmäßige Intervalle in Richtung Schottenring U. Grund: Schadhaftes Fahrzeug.",
+    "descriptionHTML": "<p><strong>Linie 71:</strong><br>Unregelmäßige Intervalle in Richtung Schottenring U.<br> <br><br>Grund: Schadhaftes Fahrzeug.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p><strong>Linie 71:</strong><br>Unregelmäßige Intervalle in Richtung Schottenring U.<br> <br><br>Grund: Schadhaftes Fahrzeug.</p>",
+       "descriptionPlain": "Linie 71: Unregelmäßige Intervalle in Richtung Schottenring U. Grund: Schadhaftes Fahrzeug.",
+       "title": "71: Verspätungen"
+      }
+     }
+    ],
+    "name": "I20261228-0002",
+    "owner": "WL",
+    "parentName": "I20261228-0002",
+    "priority": "1",
+    "reasonId": 20,
+    "reasonName": "Schadhaftes Fahrzeug",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "71"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 171,
+      "lineName": "71",
+      "vehicleType": "ptTram"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-28T06:46:00.000+0100",
+     "lastUpdate": "2026-12-28T06:46:00.000+0100",
+     "resume": "2026-12-28T06:45:00.000+0100",
+     "start": "2026-12-28T06:45:00.000+0100"
+    },
+    "title": "71: Verspätungen"
    },
    {
     "alertCause": "undefined alert cause",
