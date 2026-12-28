@@ -1,63 +1,6 @@
 {
  "version": 1,
  "description": "Display-board tickers (stoerungkurz) of Wiener-Linien incidents WL marked resolved. src/providers/wl_resolved.py drops them while WL still sends them; key = name|start|title. owners: name|start of each ticker -> the incident its start dates, the ticker's title then and, for a ticker rewritten for a newer incident, that incident's begin (rewritten_starts).",
- "tickers": [
-  {
-   "key": "R1213-138|2026-12-28T19:17:06.000+0100|Fahrtbehinderung\nwegen Demonstration",
-   "name": "R1213-138",
-   "title": "Fahrtbehinderung\nwegen Demonstration",
-   "end": "2026-12-28T20:16:00.000+0100",
-   "incident": "I20261228-0023-F01"
-  },
-  {
-   "key": "R1216-138|2026-12-28T19:17:06.000+0100|Fahrtbehinderung\nwegen Demonstration",
-   "name": "R1216-138",
-   "title": "Fahrtbehinderung\nwegen Demonstration",
-   "end": "2026-12-28T20:16:00.000+0100",
-   "incident": "I20261228-0023-F01"
-  },
-  {
-   "key": "R188-138|2026-12-28T19:17:06.000+0100|Fahrtbehinderung\nwegen Demonstration",
-   "name": "R188-138",
-   "title": "Fahrtbehinderung\nwegen Demonstration",
-   "end": "2026-12-28T20:16:00.000+0100",
-   "incident": "I20261228-0023-F01"
-  },
-  {
-   "key": "R213-138|2026-12-28T19:17:06.000+0100|Fahrtbehinderung\nwegen Demonstration",
-   "name": "R213-138",
-   "title": "Fahrtbehinderung\nwegen Demonstration",
-   "end": "2026-12-28T20:16:00.000+0100",
-   "incident": "I20261228-0023-F01"
-  },
-  {
-   "key": "R214-138|2026-12-28T19:17:06.000+0100|Fahrtbehinderung\nwegen Demonstration",
-   "name": "R214-138",
-   "title": "Fahrtbehinderung\nwegen Demonstration",
-   "end": "2026-12-28T20:16:00.000+0100",
-   "incident": "I20261228-0023-F01"
-  },
-  {
-   "key": "R215-138|2026-12-28T19:17:06.000+0100|Fahrtbehinderung\nwegen Demonstration",
-   "name": "R215-138",
-   "title": "Fahrtbehinderung\nwegen Demonstration",
-   "end": "2026-12-28T20:16:00.000+0100",
-   "incident": "I20261228-0023-F01"
-  },
-  {
-   "key": "R216-138|2026-12-28T19:17:06.000+0100|Fahrtbehinderung\nwegen Demonstration",
-   "name": "R216-138",
-   "title": "Fahrtbehinderung\nwegen Demonstration",
-   "end": "2026-12-28T20:16:00.000+0100",
-   "incident": "I20261228-0023-F01"
-  },
-  {
-   "key": "R2964-138|2026-12-28T19:17:06.000+0100|Fahrtbehinderung\nwegen Demonstration",
-   "name": "R2964-138",
-   "title": "Fahrtbehinderung\nwegen Demonstration",
-   "end": "2026-12-28T20:16:00.000+0100",
-   "incident": "I20261228-0023-F01"
-  }
- ],
+ "tickers": [],
  "owners": {}
 }

@@ -1,17 +1,13 @@
 {
  "version": 1,
  "description": "Feed-Wächter (scripts/feed_watch.py): the rules the last Update run broke, with the state the next run needs. A finding is a note; the feed is never changed. See docs/reference/feed_watch.md.",
- "updated": "2026-12-28T19:01:07.746452+00:00",
- "built": "2026-12-28T20:00:56+01:00",
+ "updated": "2026-12-28T19:30:58.050904+00:00",
+ "built": "2026-12-28T20:30:50+01:00",
  "findings": [],
  "rules": {},
  "previous_feed": {
-  "built": "2026-12-28T20:00:56+01:00",
+  "built": "2026-12-28T20:30:50+01:00",
   "items": [
-   {
-    "title": "59A: Verkehrsunfall",
-    "time_line": "Seit 19:38"
-   },
    {
     "title": "63A: Rettungseinsatz",
     "time_line": "Seit 19:35"
@@ -47,51 +43,15 @@
    {
     "title": "N31: Stammersdorf ersatzlos aufgelassen",
     "time_line": "Seit 30.09."
+   },
+   {
+    "title": "72A: Kraftwerk Simmering",
+    "time_line": "Seit 22.09."
    }
   ]
  },
  "seit_zu_frueh": [],
  "samples": [
-  {
-   "t": "2026-12-21T19:01:16.513459+00:00",
-   "raw": {
-    "wl-stoerungen": 11,
-    "wl-hinweise": 48,
-    "oebb": 135,
-    "baustellen-linien": 30,
-    "baustellen-punkte": 7
-   },
-   "discarded": {
-    "wl": 15,
-    "oebb": 114,
-    "baustellen": 33
-   },
-   "cache": {
-    "baustellen": 2,
-    "oebb": 9,
-    "wl": 38
-   }
-  },
-  {
-   "t": "2026-12-21T19:30:47.346596+00:00",
-   "raw": {
-    "wl-stoerungen": 8,
-    "wl-hinweise": 48,
-    "oebb": 135,
-    "baustellen-linien": 30,
-    "baustellen-punkte": 7
-   },
-   "discarded": {
-    "wl": 14,
-    "oebb": 114,
-    "baustellen": 33
-   },
-   "cache": {
-    "baustellen": 2,
-    "oebb": 9,
-    "wl": 37
-   }
-  },
   {
    "t": "2026-12-21T20:01:03.386872+00:00",
    "raw": {
@@ -6811,19 +6771,37 @@
     "oebb": 12,
     "wl": 38
    }
+  },
+  {
+   "t": "2026-12-28T19:30:58.050904+00:00",
+   "raw": {
+    "wl-stoerungen": 8,
+    "wl-hinweise": 40,
+    "oebb": 140,
+    "baustellen-linien": 27,
+    "baustellen-punkte": 7
+   },
+   "discarded": {
+    "wl": 8,
+    "oebb": 116,
+    "baustellen": 30
+   },
+   "cache": {
+    "baustellen": 2,
+    "oebb": 11,
+    "wl": 37
+   }
   }
  ],
  "fetch": {
   "wl": {
-   "last_ok": "2026-12-28T19:01:07.746452+00:00"
+   "last_ok": "2026-12-28T19:30:58.050904+00:00"
   },
   "oebb": {
-   "last_ok": "2026-12-28T18:30:48.361872+00:00",
-   "last_exit": 1,
-   "failing_since": "2026-12-28T19:01:07.746452+00:00"
+   "last_ok": "2026-12-28T19:30:58.050904+00:00"
   },
   "baustellen": {
-   "last_ok": "2026-12-28T19:01:07.746452+00:00"
+   "last_ok": "2026-12-28T19:30:58.050904+00:00"
   }
  }
 }
