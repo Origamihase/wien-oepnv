@@ -1,6 +1,217 @@
 {
  "version": 1,
  "description": "Display-board tickers (stoerungkurz) of Wiener-Linien incidents WL marked resolved. src/providers/wl_resolved.py drops them while WL still sends them; key = name|start|title. owners: name|start of each ticker -> the incident its start dates, the ticker's title then and, for a ticker rewritten for a newer incident, that incident's begin (rewritten_starts).",
- "tickers": [],
- "owners": {}
+ "tickers": [
+  {
+   "key": "R2009-111|2026-12-28T09:09:35.000+0100|Schadhafter Bus\nBetrieb ab Fickeysstraße",
+   "name": "R2009-111",
+   "title": "Schadhafter Bus\nBetrieb ab Fickeysstraße",
+   "end": "2026-12-28T10:08:00.000+0100",
+   "incident": "I20261228-0005"
+  },
+  {
+   "key": "R2009-171|2026-12-28T09:07:05.000+0100|Schadhafter Zug\nBetrieb ab Fickeysstraße ",
+   "name": "R2009-171",
+   "title": "Schadhafter Zug\nBetrieb ab Fickeysstraße ",
+   "end": "2026-12-28T10:06:00.000+0100",
+   "incident": "I20261228-0005"
+  },
+  {
+   "key": "R2023-111|2026-12-28T09:09:35.000+0100|Schadhafter Bus\nBetrieb ab Fickeysstraße",
+   "name": "R2023-111",
+   "title": "Schadhafter Bus\nBetrieb ab Fickeysstraße",
+   "end": "2026-12-28T10:08:00.000+0100",
+   "incident": "I20261228-0005"
+  },
+  {
+   "key": "R2023-171|2026-12-28T09:07:05.000+0100|Schadhafter Zug\nBetrieb ab Fickeysstraße ",
+   "name": "R2023-171",
+   "title": "Schadhafter Zug\nBetrieb ab Fickeysstraße ",
+   "end": "2026-12-28T10:06:00.000+0100",
+   "incident": "I20261228-0005"
+  },
+  {
+   "key": "R2024-111|2026-12-28T09:09:35.000+0100|Schadhafter Bus\nBetrieb ab Fickeysstraße",
+   "name": "R2024-111",
+   "title": "Schadhafter Bus\nBetrieb ab Fickeysstraße",
+   "end": "2026-12-28T10:08:00.000+0100",
+   "incident": "I20261228-0005"
+  },
+  {
+   "key": "R2024-171|2026-12-28T09:07:05.000+0100|Schadhafter Zug\nBetrieb ab Fickeysstraße ",
+   "name": "R2024-171",
+   "title": "Schadhafter Zug\nBetrieb ab Fickeysstraße ",
+   "end": "2026-12-28T10:06:00.000+0100",
+   "incident": "I20261228-0005"
+  },
+  {
+   "key": "R2033-111|2026-12-28T09:01:35.000+0100|Schadhafter Zug\nBetrieb ab Enkplatz U , Grillgasse",
+   "name": "R2033-111",
+   "title": "Schadhafter Zug\nBetrieb ab Enkplatz U , Grillgasse",
+   "end": "2026-12-28T10:03:00.000+0100",
+   "incident": "I20261228-0005"
+  },
+  {
+   "key": "R2033-171|2026-12-28T09:08:06.000+0100|Schadhafter Bus\nBetrieb ab Enkplatz U",
+   "name": "R2033-171",
+   "title": "Schadhafter Bus\nBetrieb ab Enkplatz U",
+   "end": "2026-12-28T10:07:00.000+0100",
+   "incident": "I20261228-0005"
+  },
+  {
+   "key": "R2034-111|2026-12-28T09:01:35.000+0100|Schadhafter Zug\nBetrieb ab Enkplatz U , Grillgasse",
+   "name": "R2034-111",
+   "title": "Schadhafter Zug\nBetrieb ab Enkplatz U , Grillgasse",
+   "end": "2026-12-28T10:03:00.000+0100",
+   "incident": "I20261228-0005"
+  },
+  {
+   "key": "R2034-171|2026-12-28T09:08:06.000+0100|Schadhafter Bus\nBetrieb ab Enkplatz U",
+   "name": "R2034-171",
+   "title": "Schadhafter Bus\nBetrieb ab Enkplatz U",
+   "end": "2026-12-28T10:07:00.000+0100",
+   "incident": "I20261228-0005"
+  },
+  {
+   "key": "R2035-111|2026-12-28T09:01:35.000+0100|Schadhafter Zug\nBetrieb ab Enkplatz U , Grillgasse",
+   "name": "R2035-111",
+   "title": "Schadhafter Zug\nBetrieb ab Enkplatz U , Grillgasse",
+   "end": "2026-12-28T10:03:00.000+0100",
+   "incident": "I20261228-0005"
+  },
+  {
+   "key": "R2035-171|2026-12-28T09:08:06.000+0100|Schadhafter Bus\nBetrieb ab Enkplatz U",
+   "name": "R2035-171",
+   "title": "Schadhafter Bus\nBetrieb ab Enkplatz U",
+   "end": "2026-12-28T10:07:00.000+0100",
+   "incident": "I20261228-0005"
+  },
+  {
+   "key": "R2036-111|2026-12-28T09:01:35.000+0100|Schadhafter Zug\nZüge halten bei Linie 15A",
+   "name": "R2036-111",
+   "title": "Schadhafter Zug\nZüge halten bei Linie 15A",
+   "end": "2026-12-28T10:05:00.000+0100",
+   "incident": "I20261228-0005"
+  },
+  {
+   "key": "R2036-171|2026-12-28T09:08:36.000+0100|Schadhafter Zug\nZüge halten bei Linie 15A",
+   "name": "R2036-171",
+   "title": "Schadhafter Zug\nZüge halten bei Linie 15A",
+   "end": "2026-12-28T10:07:00.000+0100",
+   "incident": "I20261228-0005"
+  },
+  {
+   "key": "R2584-111|2026-12-28T09:01:36.000+0100|Fahrtbehinderung\nSchadhafter Zug",
+   "name": "R2584-111",
+   "title": "Fahrtbehinderung\nSchadhafter Zug",
+   "end": "2026-12-28T09:59:00.000+0100",
+   "incident": "I20261228-0005"
+  },
+  {
+   "key": "R3434-111|2026-12-28T09:01:36.000+0100|Fahrtbehinderung\nSchadhafter Zug",
+   "name": "R3434-111",
+   "title": "Fahrtbehinderung\nSchadhafter Zug",
+   "end": "2026-12-28T09:59:00.000+0100",
+   "incident": "I20261228-0005"
+  },
+  {
+   "key": "R415-111|2026-12-28T09:01:34.000+0100|Fahrtbehinderung\nSchadhafter Zug",
+   "name": "R415-111",
+   "title": "Fahrtbehinderung\nSchadhafter Zug",
+   "end": "2026-12-28T09:59:00.000+0100",
+   "incident": "I20261228-0005"
+  },
+  {
+   "key": "R416-111|2026-12-28T09:01:34.000+0100|Fahrtbehinderung\nSchadhafter Zug",
+   "name": "R416-111",
+   "title": "Fahrtbehinderung\nSchadhafter Zug",
+   "end": "2026-12-28T09:59:00.000+0100",
+   "incident": "I20261228-0005"
+  },
+  {
+   "key": "R418-111|2026-12-28T09:01:34.000+0100|Fahrtbehinderung\nSchadhafter Zug",
+   "name": "R418-111",
+   "title": "Fahrtbehinderung\nSchadhafter Zug",
+   "end": "2026-12-28T09:59:00.000+0100",
+   "incident": "I20261228-0005"
+  }
+ ],
+ "owners": {
+  "R2009-111|2026-12-28T09:09:35.000+0100": {
+   "incident": "I20261228-0005",
+   "title": "Schadhafter Bus\nBetrieb ab Fickeysstraße"
+  },
+  "R2009-171|2026-12-28T09:07:05.000+0100": {
+   "incident": "I20261228-0005",
+   "title": "Schadhafter Zug\nBetrieb ab Fickeysstraße "
+  },
+  "R2023-111|2026-12-28T09:09:35.000+0100": {
+   "incident": "I20261228-0005",
+   "title": "Schadhafter Bus\nBetrieb ab Fickeysstraße"
+  },
+  "R2023-171|2026-12-28T09:07:05.000+0100": {
+   "incident": "I20261228-0005",
+   "title": "Schadhafter Zug\nBetrieb ab Fickeysstraße "
+  },
+  "R2024-111|2026-12-28T09:09:35.000+0100": {
+   "incident": "I20261228-0005",
+   "title": "Schadhafter Bus\nBetrieb ab Fickeysstraße"
+  },
+  "R2024-171|2026-12-28T09:07:05.000+0100": {
+   "incident": "I20261228-0005",
+   "title": "Schadhafter Zug\nBetrieb ab Fickeysstraße "
+  },
+  "R2033-111|2026-12-28T09:01:35.000+0100": {
+   "incident": "I20261228-0005",
+   "title": "Schadhafter Zug\nBetrieb ab Enkplatz U , Grillgasse"
+  },
+  "R2033-171|2026-12-28T09:08:06.000+0100": {
+   "incident": "I20261228-0005",
+   "title": "Schadhafter Bus\nBetrieb ab Enkplatz U"
+  },
+  "R2034-111|2026-12-28T09:01:35.000+0100": {
+   "incident": "I20261228-0005",
+   "title": "Schadhafter Zug\nBetrieb ab Enkplatz U , Grillgasse"
+  },
+  "R2034-171|2026-12-28T09:08:06.000+0100": {
+   "incident": "I20261228-0005",
+   "title": "Schadhafter Bus\nBetrieb ab Enkplatz U"
+  },
+  "R2035-111|2026-12-28T09:01:35.000+0100": {
+   "incident": "I20261228-0005",
+   "title": "Schadhafter Zug\nBetrieb ab Enkplatz U , Grillgasse"
+  },
+  "R2035-171|2026-12-28T09:08:06.000+0100": {
+   "incident": "I20261228-0005",
+   "title": "Schadhafter Bus\nBetrieb ab Enkplatz U"
+  },
+  "R2036-111|2026-12-28T09:01:35.000+0100": {
+   "incident": "I20261228-0005",
+   "title": "Schadhafter Zug\nZüge halten bei Linie 15A"
+  },
+  "R2036-171|2026-12-28T09:08:36.000+0100": {
+   "incident": "I20261228-0005",
+   "title": "Schadhafter Zug\nZüge halten bei Linie 15A"
+  },
+  "R2584-111|2026-12-28T09:01:36.000+0100": {
+   "incident": "I20261228-0005",
+   "title": "Fahrtbehinderung\nSchadhafter Zug"
+  },
+  "R3434-111|2026-12-28T09:01:36.000+0100": {
+   "incident": "I20261228-0005",
+   "title": "Fahrtbehinderung\nSchadhafter Zug"
+  },
+  "R415-111|2026-12-28T09:01:34.000+0100": {
+   "incident": "I20261228-0005",
+   "title": "Fahrtbehinderung\nSchadhafter Zug"
+  },
+  "R416-111|2026-12-28T09:01:34.000+0100": {
+   "incident": "I20261228-0005",
+   "title": "Fahrtbehinderung\nSchadhafter Zug"
+  },
+  "R418-111|2026-12-28T09:01:34.000+0100": {
+   "incident": "I20261228-0005",
+   "title": "Fahrtbehinderung\nSchadhafter Zug"
+  }
+ }
 }
