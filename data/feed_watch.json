@@ -1,13 +1,17 @@
 {
  "version": 1,
  "description": "Feed-Wächter (scripts/feed_watch.py): the rules the last Update run broke, with the state the next run needs. A finding is a note; the feed is never changed. See docs/reference/feed_watch.md.",
- "updated": "2026-12-28T09:00:58.192502+00:00",
- "built": "2026-12-28T10:00:41+01:00",
+ "updated": "2026-12-28T09:30:46.600292+00:00",
+ "built": "2026-12-28T10:30:36+01:00",
  "findings": [],
  "rules": {},
  "previous_feed": {
-  "built": "2026-12-28T10:00:41+01:00",
+  "built": "2026-12-28T10:30:36+01:00",
   "items": [
+   {
+    "title": "49: Polizeieinsatz",
+    "time_line": "Seit 10:17"
+   },
    {
     "title": "15A: Betriebsstörung",
     "time_line": "Seit 09:45"
@@ -43,35 +47,11 @@
    {
     "title": "80A: ÖBB-Bauarbeiten",
     "time_line": "Seit 20.10."
-   },
-   {
-    "title": "1A/3A: Schwertgasse",
-    "time_line": "Seit 09.10."
    }
   ]
  },
  "seit_zu_frueh": [],
  "samples": [
-  {
-   "t": "2026-12-21T09:30:45.105256+00:00",
-   "raw": {
-    "wl-stoerungen": 15,
-    "wl-hinweise": 48,
-    "oebb": 135,
-    "baustellen-linien": 30,
-    "baustellen-punkte": 7
-   },
-   "discarded": {
-    "wl": 14,
-    "oebb": 113,
-    "baustellen": 33
-   },
-   "cache": {
-    "baustellen": 2,
-    "oebb": 10,
-    "wl": 39
-   }
-  },
   {
    "t": "2026-12-21T10:00:55.374887+00:00",
    "raw": {
@@ -6791,17 +6771,37 @@
     "oebb": 11,
     "wl": 40
    }
+  },
+  {
+   "t": "2026-12-28T09:30:46.600292+00:00",
+   "raw": {
+    "wl-stoerungen": 19,
+    "wl-hinweise": 40,
+    "oebb": 140,
+    "baustellen-linien": 27,
+    "baustellen-punkte": 7
+   },
+   "discarded": {
+    "wl": 8,
+    "oebb": 116,
+    "baustellen": 30
+   },
+   "cache": {
+    "baustellen": 2,
+    "oebb": 11,
+    "wl": 41
+   }
   }
  ],
  "fetch": {
   "wl": {
-   "last_ok": "2026-12-28T09:00:58.192502+00:00"
+   "last_ok": "2026-12-28T09:30:46.600292+00:00"
   },
   "oebb": {
-   "last_ok": "2026-12-28T09:00:58.192502+00:00"
+   "last_ok": "2026-12-28T09:30:46.600292+00:00"
   },
   "baustellen": {
-   "last_ok": "2026-12-28T09:00:58.192502+00:00"
+   "last_ok": "2026-12-28T09:30:46.600292+00:00"
   }
  }
 }

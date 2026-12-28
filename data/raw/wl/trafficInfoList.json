@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261228-0005-F01, I20261228-0005-F02, I20261228-0006, I20261228-0007"
+    "trafficInfoNameList": "I20261228-0006, I20261228-0007, I20261228-0005-F02, I20261228-0005-F01, I20261228-0008"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R293-474, R3886-480, R2034-111, R2033-111, R2035-111, R2036-111, R2023-171, R2024-171, R2009-171, R2034-171, R2035-171, R2033-171, R2036-171, R2023-111, R2009-111, R2024-111, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R293-474, R3886-480, R1466-149, R1467-149, R1465-149, R3376-149, R1470-149, R1469-149, R1468-149, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -66,8 +66,8 @@
     "status": "active",
     "time": {
      "created": "2026-12-28T09:29:00.000+0100",
-     "lastUpdate": "2026-12-28T09:29:00.000+0100",
-     "resume": "2026-12-28T09:29:00.000+0100",
+     "end": "2026-12-28T11:10:00.000+0100",
+     "lastUpdate": "2026-12-28T10:19:00.000+0100",
      "start": "2026-12-28T09:00:00.000+0100"
     },
     "title": "11: Schadhaftes Fahrzeug"
@@ -114,8 +114,8 @@
     "status": "active",
     "time": {
      "created": "2026-12-28T09:29:00.000+0100",
-     "lastUpdate": "2026-12-28T09:29:00.000+0100",
-     "resume": "2026-12-28T09:29:00.000+0100",
+     "end": "2026-12-28T11:10:00.000+0100",
+     "lastUpdate": "2026-12-28T10:19:00.000+0100",
      "start": "2026-12-28T09:00:00.000+0100"
     },
     "title": "71: Schadhaftes Fahrzeug"
@@ -211,326 +211,187 @@
     "title": "15A: Betriebsstörung"
    },
    {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Schadhafter Bus\nBetrieb ab Fickeysstraße",
-    "name": "R2009-111",
-    "owner": "WL",
-    "parentName": "R2009-111",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "11"
-    ],
-    "relatedStops": [
-     2009
-    ],
-    "time": {
-     "end": "2026-12-28T10:08:00.000+0100",
-     "start": "2026-12-28T09:09:35.000+0100"
+    "alertCause": "police activity",
+    "alertCauseId": 3,
+    "attributes": {
+     "relatedLineTypes": {
+      "49": "ptTram"
+     }
     },
-    "title": "Schadhafter Bus\nBetrieb ab Fickeysstraße"
+    "description": "Linie 49: Fahrtbehinderung in Richtung Parlament, U Volkstheater. Voraussichtliche Dauer: 10:45 Uhr. Grund: Polizeieinsatz im Bereich Linzer Straße 416.",
+    "descriptionHTML": "<p><strong>Linie 49:</strong><br>Fahrtbehinderung in Richtung Parlament, U Volkstheater.<br></p><p>Voraussichtliche Dauer: 10:45 Uhr.</p><p>Grund: Polizeieinsatz im Bereich Linzer Straße 416.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p><strong>Linie 49:</strong><br>Fahrtbehinderung in Richtung Parlament, U Volkstheater.<br></p><p>Voraussichtliche Dauer: 10:45 Uhr.</p><p>Grund: Polizeieinsatz im Bereich Linzer Straße 416.</p>",
+       "descriptionPlain": "Linie 49: Fahrtbehinderung in Richtung Parlament, U Volkstheater. Voraussichtliche Dauer: 10:45 Uhr. Grund: Polizeieinsatz im Bereich Linzer Straße 416.",
+       "title": "49: Polizeieinsatz"
+      }
+     }
+    ],
+    "location": "Linzer Straße 416",
+    "name": "I20261228-0008",
+    "owner": "WL",
+    "parentName": "I20261228-0008",
+    "priority": "1",
+    "reasonId": 47,
+    "reasonName": "Polizeieinsatz",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "49"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 149,
+      "lineName": "49",
+      "vehicleType": "ptTram"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-28T10:20:00.000+0100",
+     "lastUpdate": "2026-12-28T10:20:00.000+0100",
+     "start": "2026-12-28T10:17:00.000+0100"
+    },
+    "title": "49: Polizeieinsatz"
    },
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Schadhafter Zug\nBetrieb ab Fickeysstraße ",
-    "name": "R2009-171",
+    "description": "Fahrtbehinderung\nwegen Polizeieinsatz",
+    "name": "R1465-149",
     "owner": "WL",
-    "parentName": "R2009-171",
+    "parentName": "R1465-149",
     "priority": "1",
     "reasonId": 0,
     "reasonName": "undefined",
     "refTrafficInfoCategoryId": 3,
     "relatedLines": [
-     "71"
+     "49"
     ],
     "relatedStops": [
-     2009
+     1465
     ],
     "time": {
-     "end": "2026-12-28T10:06:00.000+0100",
-     "start": "2026-12-28T09:07:05.000+0100"
+     "end": "2026-12-28T11:20:00.000+0100",
+     "start": "2026-12-28T10:21:11.000+0100"
     },
-    "title": "Schadhafter Zug\nBetrieb ab Fickeysstraße "
+    "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
    },
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Schadhafter Bus\nBetrieb ab Fickeysstraße",
-    "name": "R2023-111",
+    "description": "Fahrtbehinderung\nwegen Polizeieinsatz",
+    "name": "R1466-149",
     "owner": "WL",
-    "parentName": "R2023-111",
+    "parentName": "R1466-149",
     "priority": "1",
     "reasonId": 0,
     "reasonName": "undefined",
     "refTrafficInfoCategoryId": 3,
     "relatedLines": [
-     "11"
+     "49"
     ],
     "relatedStops": [
-     2023
+     1466
     ],
     "time": {
-     "end": "2026-12-28T10:08:00.000+0100",
-     "start": "2026-12-28T09:09:35.000+0100"
+     "end": "2026-12-28T11:20:00.000+0100",
+     "start": "2026-12-28T10:21:11.000+0100"
     },
-    "title": "Schadhafter Bus\nBetrieb ab Fickeysstraße"
+    "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
    },
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Schadhafter Zug\nBetrieb ab Fickeysstraße ",
-    "name": "R2023-171",
+    "description": "Fahrtbehinderung\nwegen Polizeieinsatz",
+    "name": "R1467-149",
     "owner": "WL",
-    "parentName": "R2023-171",
+    "parentName": "R1467-149",
     "priority": "1",
     "reasonId": 0,
     "reasonName": "undefined",
     "refTrafficInfoCategoryId": 3,
     "relatedLines": [
-     "71"
+     "49"
     ],
     "relatedStops": [
-     2023
+     1467
     ],
     "time": {
-     "end": "2026-12-28T10:06:00.000+0100",
-     "start": "2026-12-28T09:07:05.000+0100"
+     "end": "2026-12-28T11:20:00.000+0100",
+     "start": "2026-12-28T10:21:11.000+0100"
     },
-    "title": "Schadhafter Zug\nBetrieb ab Fickeysstraße "
+    "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
    },
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Schadhafter Bus\nBetrieb ab Fickeysstraße",
-    "name": "R2024-111",
+    "description": "Fahrtbehinderung\nwegen Polizeieinsatz",
+    "name": "R1468-149",
     "owner": "WL",
-    "parentName": "R2024-111",
+    "parentName": "R1468-149",
     "priority": "1",
     "reasonId": 0,
     "reasonName": "undefined",
     "refTrafficInfoCategoryId": 3,
     "relatedLines": [
-     "11"
+     "49"
     ],
     "relatedStops": [
-     2024
+     1468
     ],
     "time": {
-     "end": "2026-12-28T10:08:00.000+0100",
-     "start": "2026-12-28T09:09:35.000+0100"
+     "end": "2026-12-28T11:25:00.000+0100",
+     "start": "2026-12-28T10:26:42.000+0100"
     },
-    "title": "Schadhafter Bus\nBetrieb ab Fickeysstraße"
+    "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
    },
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Schadhafter Zug\nBetrieb ab Fickeysstraße ",
-    "name": "R2024-171",
+    "description": "Fahrtbehinderung\nwegen Polizeieinsatz",
+    "name": "R1469-149",
     "owner": "WL",
-    "parentName": "R2024-171",
+    "parentName": "R1469-149",
     "priority": "1",
     "reasonId": 0,
     "reasonName": "undefined",
     "refTrafficInfoCategoryId": 3,
     "relatedLines": [
-     "71"
+     "49"
     ],
     "relatedStops": [
-     2024
+     1469
     ],
     "time": {
-     "end": "2026-12-28T10:06:00.000+0100",
-     "start": "2026-12-28T09:07:05.000+0100"
+     "end": "2026-12-28T11:25:00.000+0100",
+     "start": "2026-12-28T10:26:42.000+0100"
     },
-    "title": "Schadhafter Zug\nBetrieb ab Fickeysstraße "
+    "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
    },
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Schadhafter Zug\nBetrieb ab Enkplatz U , Grillgasse",
-    "name": "R2033-111",
+    "description": "Fahrtbehinderung\nwegen Polizeieinsatz",
+    "name": "R1470-149",
     "owner": "WL",
-    "parentName": "R2033-111",
+    "parentName": "R1470-149",
     "priority": "1",
     "reasonId": 0,
     "reasonName": "undefined",
     "refTrafficInfoCategoryId": 3,
     "relatedLines": [
-     "11"
+     "49"
     ],
     "relatedStops": [
-     2033
+     1470
     ],
     "time": {
-     "end": "2026-12-28T10:03:00.000+0100",
-     "start": "2026-12-28T09:01:35.000+0100"
+     "end": "2026-12-28T11:25:00.000+0100",
+     "start": "2026-12-28T10:26:42.000+0100"
     },
-    "title": "Schadhafter Zug\nBetrieb ab Enkplatz U , Grillgasse"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Schadhafter Bus\nBetrieb ab Enkplatz U",
-    "name": "R2033-171",
-    "owner": "WL",
-    "parentName": "R2033-171",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "71"
-    ],
-    "relatedStops": [
-     2033
-    ],
-    "time": {
-     "end": "2026-12-28T10:07:00.000+0100",
-     "start": "2026-12-28T09:08:06.000+0100"
-    },
-    "title": "Schadhafter Bus\nBetrieb ab Enkplatz U"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Schadhafter Zug\nBetrieb ab Enkplatz U , Grillgasse",
-    "name": "R2034-111",
-    "owner": "WL",
-    "parentName": "R2034-111",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "11"
-    ],
-    "relatedStops": [
-     2034
-    ],
-    "time": {
-     "end": "2026-12-28T10:03:00.000+0100",
-     "start": "2026-12-28T09:01:35.000+0100"
-    },
-    "title": "Schadhafter Zug\nBetrieb ab Enkplatz U , Grillgasse"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Schadhafter Bus\nBetrieb ab Enkplatz U",
-    "name": "R2034-171",
-    "owner": "WL",
-    "parentName": "R2034-171",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "71"
-    ],
-    "relatedStops": [
-     2034
-    ],
-    "time": {
-     "end": "2026-12-28T10:07:00.000+0100",
-     "start": "2026-12-28T09:08:06.000+0100"
-    },
-    "title": "Schadhafter Bus\nBetrieb ab Enkplatz U"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Schadhafter Zug\nBetrieb ab Enkplatz U , Grillgasse",
-    "name": "R2035-111",
-    "owner": "WL",
-    "parentName": "R2035-111",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "11"
-    ],
-    "relatedStops": [
-     2035
-    ],
-    "time": {
-     "end": "2026-12-28T10:03:00.000+0100",
-     "start": "2026-12-28T09:01:35.000+0100"
-    },
-    "title": "Schadhafter Zug\nBetrieb ab Enkplatz U , Grillgasse"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Schadhafter Bus\nBetrieb ab Enkplatz U",
-    "name": "R2035-171",
-    "owner": "WL",
-    "parentName": "R2035-171",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "71"
-    ],
-    "relatedStops": [
-     2035
-    ],
-    "time": {
-     "end": "2026-12-28T10:07:00.000+0100",
-     "start": "2026-12-28T09:08:06.000+0100"
-    },
-    "title": "Schadhafter Bus\nBetrieb ab Enkplatz U"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Schadhafter Zug\nZüge halten bei Linie 15A",
-    "name": "R2036-111",
-    "owner": "WL",
-    "parentName": "R2036-111",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "11"
-    ],
-    "relatedStops": [
-     2036
-    ],
-    "time": {
-     "end": "2026-12-28T10:05:00.000+0100",
-     "start": "2026-12-28T09:01:35.000+0100"
-    },
-    "title": "Schadhafter Zug\nZüge halten bei Linie 15A"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Schadhafter Zug\nZüge halten bei Linie 15A",
-    "name": "R2036-171",
-    "owner": "WL",
-    "parentName": "R2036-171",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "71"
-    ],
-    "relatedStops": [
-     2036
-    ],
-    "time": {
-     "end": "2026-12-28T10:07:00.000+0100",
-     "start": "2026-12-28T09:08:36.000+0100"
-    },
-    "title": "Schadhafter Zug\nZüge halten bei Linie 15A"
+    "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
    },
    {
     "alertCause": "undefined alert cause",
@@ -554,6 +415,29 @@
      "start": "2026-12-25T00:00:23.000+0100"
     },
     "title": "Bauarbeiten\nEinstieg Leberstraße vor S-Bahn-Gebäude"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Polizeieinsatz",
+    "name": "R3376-149",
+    "owner": "WL",
+    "parentName": "R3376-149",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "49"
+    ],
+    "relatedStops": [
+     3376
+    ],
+    "time": {
+     "end": "2026-12-28T11:20:00.000+0100",
+     "start": "2026-12-28T10:21:15.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
    },
    {
     "alertCause": "undefined alert cause",
