@@ -6,7 +6,7 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261228-0027"
+    "trafficInfoNameList": "I20261228-0028"
    },
    {
     "id": 3,
@@ -25,50 +25,49 @@
   ],
   "trafficInfos": [
    {
-    "alertCause": "emergency medical services",
-    "alertCauseId": 14,
+    "alertCause": "police activity",
+    "alertCauseId": 3,
     "attributes": {
      "relatedLineTypes": {
-      "69A": "ptBusCity"
+      "U3": "ptMetro"
      }
     },
-    "description": "Linie 69A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Rettungseinsatz.",
-    "descriptionHTML": "<p>Linie 69A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Rettungseinsatz.</p>",
+    "description": "Linie U3: Unregelmäßige Intervalle in beiden Richtungen. Grund: Polizeieinsatz.",
+    "descriptionHTML": "<p><strong>Linie U3:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Polizeieinsatz.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p>Linie 69A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Rettungseinsatz.</p>",
-       "descriptionPlain": "Linie 69A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Rettungseinsatz.",
-       "title": "69A: Rettungseinsatz"
+       "descriptionHtml": "<p><strong>Linie U3:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Polizeieinsatz.</p>",
+       "descriptionPlain": "Linie U3: Unregelmäßige Intervalle in beiden Richtungen. Grund: Polizeieinsatz.",
+       "title": "U3: Polizeieinsatz"
       }
      }
     ],
-    "name": "I20261228-0027",
+    "name": "I20261228-0028",
     "owner": "WL",
-    "parentName": "I20261228-0027",
+    "parentName": "I20261228-0028",
     "priority": "1",
-    "reasonId": 9,
-    "reasonName": "Rettungseinsatz",
+    "reasonId": 47,
+    "reasonName": "Polizeieinsatz",
     "refTrafficInfoCategoryId": 2,
     "relatedLines": [
-     "69A"
+     "U3"
     ],
     "relatedLinesDetails": [
      {
-      "lineId": 469,
-      "lineName": "69A",
-      "vehicleType": "ptBusCity"
+      "lineId": 303,
+      "lineName": "U3",
+      "vehicleType": "ptMetro"
      }
     ],
     "status": "active",
     "time": {
-     "created": "2026-12-28T21:54:00.000+0100",
-     "end": "2026-12-28T22:15:00.000+0100",
-     "lastUpdate": "2026-12-28T21:57:00.000+0100",
-     "resume": "2026-12-28T21:53:00.000+0100",
-     "start": "2026-12-28T21:53:00.000+0100"
+     "created": "2026-12-28T22:34:00.000+0100",
+     "lastUpdate": "2026-12-28T22:34:00.000+0100",
+     "resume": "2026-12-28T22:34:00.000+0100",
+     "start": "2026-12-28T22:34:00.000+0100"
     },
-    "title": "69A: Rettungseinsatz"
+    "title": "U3: Polizeieinsatz"
    },
    {
     "alertCause": "undefined alert cause",
