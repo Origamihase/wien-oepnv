@@ -3,16 +3,16 @@
  "description": "Display-board tickers (stoerungkurz) of Wiener-Linien incidents WL marked resolved. src/providers/wl_resolved.py drops them while WL still sends them; key = name|start|title. owners: name|start of each ticker -> the incident its start dates, the ticker's title then and, for a ticker rewritten for a newer incident, that incident's begin (rewritten_starts).",
  "tickers": [],
  "owners": {
-  "R2236-417|2026-12-28T17:50:28.000+0100": {
-   "incident": "I20261228-0019",
+  "R2904-401|2026-12-28T18:48:34.000+0100": {
+   "incident": "I20261228-0022",
    "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
   },
-  "R2900-417|2026-12-28T17:50:28.000+0100": {
-   "incident": "I20261228-0019",
+  "R2910-401|2026-12-28T18:47:33.000+0100": {
+   "incident": "I20261228-0022",
    "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
   },
-  "R2931-417|2026-12-28T17:50:28.000+0100": {
-   "incident": "I20261228-0019",
+  "R2915-401|2026-12-28T18:48:34.000+0100": {
+   "incident": "I20261228-0022",
    "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
   }
  }

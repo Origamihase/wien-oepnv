@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261228-0017-F01"
+    "trafficInfoNameList": "I20261228-0022-F01"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R293-474, R3886-480, R2900-417, R2931-417, R2236-417, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R293-474, R3886-480, R2910-401, R2915-401, R2904-401, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -25,74 +25,73 @@
   ],
   "trafficInfos": [
    {
-    "alertCause": "accident",
-    "alertCauseId": 77,
+    "alertCause": "police activity",
+    "alertCauseId": 3,
     "attributes": {
      "relatedLineTypes": {
-      "96A": "ptBusCity"
+      "1A": "ptBusCity"
      }
     },
-    "description": "Linie 96A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 96A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "description": "Linie 1A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 1A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p>Linie 96A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 96A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "96A: Verkehrsunfall"
+       "descriptionHtml": "<p>Linie 1A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 1A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "1A: Polizeieinsatz"
       }
      }
     ],
-    "name": "I20261228-0017-F01",
+    "name": "I20261228-0022-F01",
     "owner": "WL",
-    "parentName": "I20261228-0017",
+    "parentName": "I20261228-0022",
     "priority": "1",
-    "reasonId": 12,
-    "reasonName": "Verkehrsunfall",
+    "reasonId": 47,
+    "reasonName": "Polizeieinsatz",
     "refTrafficInfoCategoryId": 2,
     "relatedLines": [
-     "96A"
+     "1A"
     ],
     "relatedLinesDetails": [
      {
-      "lineId": 496,
-      "lineName": "96A",
+      "lineId": 401,
+      "lineName": "1A",
       "vehicleType": "ptBusCity"
      }
     ],
     "relatedStops": [
-     8103
+     2910
     ],
-    "status": "resolved",
+    "status": "active",
     "time": {
-     "created": "2026-12-28T18:25:00.000+0100",
-     "end": "2026-12-28T18:40:00.000+0100",
-     "lastUpdate": "2026-12-28T18:40:00.000+0100",
-     "resume": "2026-12-28T18:40:00.000+0100",
-     "start": "2026-12-28T17:26:00.000+0100"
+     "created": "2026-12-28T18:51:00.000+0100",
+     "lastUpdate": "2026-12-28T18:51:00.000+0100",
+     "resume": "2026-12-28T18:51:00.000+0100",
+     "start": "2026-12-28T18:46:00.000+0100"
     },
-    "title": "96A: Verkehrsunfall"
+    "title": "1A: Polizeieinsatz"
    },
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
     "description": "Fahrtbehinderung\nwegen Polizeieinsatz",
-    "name": "R2236-417",
+    "name": "R2904-401",
     "owner": "WL",
-    "parentName": "R2236-417",
+    "parentName": "R2904-401",
     "priority": "1",
     "reasonId": 0,
     "reasonName": "undefined",
     "refTrafficInfoCategoryId": 3,
     "relatedLines": [
-     "17A"
+     "1A"
     ],
     "relatedStops": [
-     2236
+     2904
     ],
     "time": {
-     "end": "2026-12-28T18:50:00.000+0100",
-     "start": "2026-12-28T17:50:28.000+0100"
+     "end": "2026-12-28T19:58:00.000+0100",
+     "start": "2026-12-28T18:48:34.000+0100"
     },
     "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
    },
@@ -100,22 +99,45 @@
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
     "description": "Fahrtbehinderung\nwegen Polizeieinsatz",
-    "name": "R2900-417",
+    "name": "R2910-401",
     "owner": "WL",
-    "parentName": "R2900-417",
+    "parentName": "R2910-401",
     "priority": "1",
     "reasonId": 0,
     "reasonName": "undefined",
     "refTrafficInfoCategoryId": 3,
     "relatedLines": [
-     "17A"
+     "1A"
     ],
     "relatedStops": [
-     2900
+     2910
     ],
     "time": {
-     "end": "2026-12-28T18:50:00.000+0100",
-     "start": "2026-12-28T17:50:28.000+0100"
+     "end": "2026-12-28T19:46:00.000+0100",
+     "start": "2026-12-28T18:47:33.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Polizeieinsatz",
+    "name": "R2915-401",
+    "owner": "WL",
+    "parentName": "R2915-401",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "1A"
+    ],
+    "relatedStops": [
+     2915
+    ],
+    "time": {
+     "end": "2026-12-28T19:52:00.000+0100",
+     "start": "2026-12-28T18:48:34.000+0100"
     },
     "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
    },
@@ -141,29 +163,6 @@
      "start": "2026-12-25T00:00:23.000+0100"
     },
     "title": "Bauarbeiten\nEinstieg Leberstraße vor S-Bahn-Gebäude"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nwegen Polizeieinsatz",
-    "name": "R2931-417",
-    "owner": "WL",
-    "parentName": "R2931-417",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "17A"
-    ],
-    "relatedStops": [
-     2931
-    ],
-    "time": {
-     "end": "2026-12-28T18:50:00.000+0100",
-     "start": "2026-12-28T17:50:28.000+0100"
-    },
-    "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
    },
    {
     "alertCause": "undefined alert cause",
