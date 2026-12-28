@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261228-0011, I20261228-0010, I20261228-0013, I20261228-0009-F01"
+    "trafficInfoNameList": "I20261228-0010, I20261228-0011-F01, I20261228-0011-F02, I20261228-0013-F01, I20261228-0013-F02, I20261228-0014"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R293-474, R3886-480, R387-112, R382-112, R383-112, R384-112, R385-112, R386-112, R2203-112, R382-105, R381-105, R384-105, R385-105, R386-105, R383-105, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R293-474, R3886-480, R385-112, R387-112, R386-112, R382-112, R383-112, R384-112, R2203-112, R386-105, R385-105, R383-105, R381-105, R382-105, R384-105, R458-112, R378-112, R379-112, R380-112, R381-112, R365-112, R250-112, R354-112, R356-112, R357-112, R358-112, R359-112, R272-112, R353-112, R355-112, R211-112, R211-105, R357-105, R272-105, R353-105, R354-105, R355-105, R356-105, R358-105, R359-105, R376-105, R378-105, R377-105, R380-105, R379-105, R250-105, R5943-0, R313-0, R345-0, R328-0, R1303-0, R1325-0, R1345-0, R1375-0, R269-0, R309-0, R311-0, R1401-0, R1440-0, R1482-0, R658-0, R1012-0, R1010-0, R1003-0, R1052-0, R1490-0, R1502-0, R1002-0, R1569-0, R659-0, R1024-0, R1011-0, R1021-0, R1019-0, R2408-0, R8535-0, R8507-0, R3851-0, R1212-0, R5403-0, R5568-0, R5569-0, R5573-0, R3748-0, R2404-0, R2418-0, R2420-0, R2422-0, R2424-0, R2426-0, R252-0, R603-0, R604-0, R605-0, R612-0, R613-0, R614-0, R7548-0, R8044-0, R8045-0, R8054-0, R8055-0, R2889-0, R2910-0, R2923-0, R2940-0, R2947-0, R5545-0, R2214-0, R2823-0, R5704-0, R5692-0, R5607-0, R2712-0, R7-0, R2729-0, R2714-0, R13-0, R15-0, R1678-0, R5062-0, R1680-0, R1710-0, R1756-0, R2100-0, R2160-0, R17-0, R18-0, R2-0, R20-0, R26-0, R5710-0, R2710-0, R5707-0, R2748-0, R2750-0, R2759-0, R2822-0, R29-0, R3-0, R31-0, R44-0, R46-0, R47-0, R49-0, R51-0, R3701-0, R8685-0, R2632-0, R2678-0, R2682-0, R2684-0, R2685-0, R2686-0, R3711-0, R2700-0, R2704-0, R8733-0, R8683-0, R2610-0, R3305-0, R8648-0, R2611-0, R8647-0, R2690-0, R2697-0, R2698-0, R5775-0, R5789-0, R5790-0, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -24,52 +24,6 @@
    }
   ],
   "trafficInfos": [
-   {
-    "alertCause": "police activity",
-    "alertCauseId": 3,
-    "attributes": {
-     "relatedLineTypes": {
-      "U1": "ptMetro"
-     }
-    },
-    "description": "Linie U1: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie U1: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie U1: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie U1: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "U1: Polizeieinsatz"
-      }
-     }
-    ],
-    "name": "I20261228-0009-F01",
-    "owner": "WL",
-    "parentName": "I20261228-0009",
-    "priority": "1",
-    "reasonId": 47,
-    "reasonName": "Polizeieinsatz",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "U1"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 301,
-      "lineName": "U1",
-      "vehicleType": "ptMetro"
-     }
-    ],
-    "status": "resolved",
-    "time": {
-     "created": "2026-12-28T13:05:00.000+0100",
-     "end": "2026-12-28T14:59:00.000+0100",
-     "lastUpdate": "2026-12-28T14:59:00.000+0100",
-     "resume": "2026-12-28T14:59:00.000+0100",
-     "start": "2026-12-28T13:00:00.000+0100"
-    },
-    "title": "U1: Polizeieinsatz"
-   },
    {
     "alertCause": "traffic management system failure",
     "alertCauseId": 41,
@@ -122,22 +76,21 @@
     "alertCauseId": 5,
     "attributes": {
      "relatedLineTypes": {
-      "29A": "ptBusCity",
       "29B": "ptBusCity"
      }
     },
-    "description": "Zwischen den Haltestellen Sebastian-Kohl-Gasse und Eipeldauer Straße werden die Linien 29A und 29B Örtlich umgeleitet.Voraussichtliche Dauer: 15:00 Uhr Grund dafür ist ein Feuerwehreinsatz.",
-    "descriptionHTML": "<p>Zwischen den Haltestellen Sebastian-Kohl-Gasse und Eipeldauer Straße werden die Linien 29A und 29B Örtlich umgeleitet.</p><p>Voraussichtliche Dauer: 15:00 Uhr </p><p>Grund dafür ist ein Feuerwehreinsatz.</p>",
+    "description": "Linie 29B: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 29B: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p>Zwischen den Haltestellen Sebastian-Kohl-Gasse und Eipeldauer Straße werden die Linien 29A und 29B Örtlich umgeleitet.</p><p>Voraussichtliche Dauer: 15:00 Uhr </p><p>Grund dafür ist ein Feuerwehreinsatz.</p>",
-       "descriptionPlain": "Zwischen den Haltestellen Sebastian-Kohl-Gasse und Eipeldauer Straße werden die Linien 29A und 29B Örtlich umgeleitet.Voraussichtliche Dauer: 15:00 Uhr Grund dafür ist ein Feuerwehreinsatz.",
-       "title": "29B, 29A: Feuerwehreinsatz"
+       "descriptionHtml": "<p>Linie 29B: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 29B: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "29B: Feuerwehreinsatz"
       }
      }
     ],
-    "name": "I20261228-0011",
+    "name": "I20261228-0011-F01",
     "owner": "WL",
     "parentName": "I20261228-0011",
     "priority": "1",
@@ -145,15 +98,54 @@
     "reasonName": "Feuerwehreinsatz",
     "refTrafficInfoCategoryId": 2,
     "relatedLines": [
-     "29B",
-     "29A"
+     "29B"
     ],
     "relatedLinesDetails": [
      {
       "lineId": 229,
       "lineName": "29B",
       "vehicleType": "ptBusCity"
-     },
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-28T15:07:00.000+0100",
+     "lastUpdate": "2026-12-28T15:07:00.000+0100",
+     "resume": "2026-12-28T15:07:00.000+0100",
+     "start": "2026-12-28T14:01:00.000+0100"
+    },
+    "title": "29B: Feuerwehreinsatz"
+   },
+   {
+    "alertCause": "fire",
+    "alertCauseId": 5,
+    "attributes": {
+     "relatedLineTypes": {
+      "29A": "ptBusCity"
+     }
+    },
+    "description": "Linie 29A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 29A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 29A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 29A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "29A: Feuerwehreinsatz"
+      }
+     }
+    ],
+    "name": "I20261228-0011-F02",
+    "owner": "WL",
+    "parentName": "I20261228-0011",
+    "priority": "1",
+    "reasonId": 11,
+    "reasonName": "Feuerwehreinsatz",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "29A"
+    ],
+    "relatedLinesDetails": [
      {
       "lineId": 429,
       "lineName": "29A",
@@ -162,34 +154,34 @@
     ],
     "status": "active",
     "time": {
-     "created": "2026-12-28T14:19:00.000+0100",
-     "lastUpdate": "2026-12-28T14:19:00.000+0100",
+     "created": "2026-12-28T15:07:00.000+0100",
+     "lastUpdate": "2026-12-28T15:07:00.000+0100",
+     "resume": "2026-12-28T15:07:00.000+0100",
      "start": "2026-12-28T14:01:00.000+0100"
     },
-    "title": "29B, 29A: Feuerwehreinsatz"
+    "title": "29A: Feuerwehreinsatz"
    },
    {
     "alertCause": "accident",
     "alertCauseId": 77,
     "attributes": {
      "relatedLineTypes": {
-      "12": "ptTram",
       "5": "ptTram"
      }
     },
-    "description": "Linie 5: Fahrtbehinderung in Richtung Praterstern S U. Linie 12: Fahrtbehinderung in Richtung Hillerstraße. Ersatz: Linien U4, U6. Voraussichtliche Dauer: 16:00 Uhr. Grund: Verkehrsunfall im Bereich Spitalgasse # Tendlergasse.",
-    "descriptionHTML": "<p><strong>Linie 5:</strong><br>Fahrtbehinderung in Richtung Praterstern S U.<br><br><strong>Linie 12:</strong><br>Fahrtbehinderung in Richtung Hillerstraße.</p><p>Ersatz: Linien U4, U6.</p><p>Voraussichtliche Dauer: 16:00 Uhr.</p><p>Grund: Verkehrsunfall im Bereich Spitalgasse # Tendlergasse.</p>",
+    "description": "Linie 5: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 5: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p><strong>Linie 5:</strong><br>Fahrtbehinderung in Richtung Praterstern S U.<br><br><strong>Linie 12:</strong><br>Fahrtbehinderung in Richtung Hillerstraße.</p><p>Ersatz: Linien U4, U6.</p><p>Voraussichtliche Dauer: 16:00 Uhr.</p><p>Grund: Verkehrsunfall im Bereich Spitalgasse # Tendlergasse.</p>",
-       "descriptionPlain": "Linie 5: Fahrtbehinderung in Richtung Praterstern S U. Linie 12: Fahrtbehinderung in Richtung Hillerstraße. Ersatz: Linien U4, U6. Voraussichtliche Dauer: 16:00 Uhr. Grund: Verkehrsunfall im Bereich Spitalgasse # Tendlergasse.",
-       "title": "5, 12: Verkehrsunfall"
+       "descriptionHtml": "<p>Linie 5: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 5: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "5: Verkehrsunfall"
       }
      }
     ],
     "location": "Spitalgasse / Tendlergasse",
-    "name": "I20261228-0013",
+    "name": "I20261228-0013-F01",
     "owner": "WL",
     "parentName": "I20261228-0013",
     "priority": "1",
@@ -197,15 +189,55 @@
     "reasonName": "Verkehrsunfall",
     "refTrafficInfoCategoryId": 2,
     "relatedLines": [
-     "5",
-     "12"
+     "5"
     ],
     "relatedLinesDetails": [
      {
       "lineId": 105,
       "lineName": "5",
       "vehicleType": "ptTram"
-     },
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-28T15:12:00.000+0100",
+     "lastUpdate": "2026-12-28T15:12:00.000+0100",
+     "resume": "2026-12-28T15:12:00.000+0100",
+     "start": "2026-12-28T14:49:00.000+0100"
+    },
+    "title": "5: Verkehrsunfall"
+   },
+   {
+    "alertCause": "accident",
+    "alertCauseId": 77,
+    "attributes": {
+     "relatedLineTypes": {
+      "12": "ptTram"
+     }
+    },
+    "description": "Linie 12: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 12: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 12: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 12: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "12: Verkehrsunfall"
+      }
+     }
+    ],
+    "location": "Spitalgasse / Tendlergasse",
+    "name": "I20261228-0013-F02",
+    "owner": "WL",
+    "parentName": "I20261228-0013",
+    "priority": "1",
+    "reasonId": 12,
+    "reasonName": "Verkehrsunfall",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "12"
+    ],
+    "relatedLinesDetails": [
      {
       "lineId": 112,
       "lineName": "12",
@@ -214,11 +246,743 @@
     ],
     "status": "active",
     "time": {
-     "created": "2026-12-28T14:54:00.000+0100",
-     "lastUpdate": "2026-12-28T14:54:00.000+0100",
+     "created": "2026-12-28T15:12:00.000+0100",
+     "lastUpdate": "2026-12-28T15:12:00.000+0100",
+     "resume": "2026-12-28T15:12:00.000+0100",
      "start": "2026-12-28T14:49:00.000+0100"
     },
-    "title": "5, 12: Verkehrsunfall"
+    "title": "12: Verkehrsunfall"
+   },
+   {
+    "alertCause": "defective vehicle",
+    "alertCauseId": 53,
+    "attributes": {
+     "relatedLineTypes": {
+      "U3": "ptMetro"
+     }
+    },
+    "description": "Linie U3: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
+    "descriptionHTML": "<p><strong>Linie U3:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Schadhaftes Fahrzeug.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p><strong>Linie U3:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Schadhaftes Fahrzeug.</p>",
+       "descriptionPlain": "Linie U3: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
+       "title": "U3: Verspätungen"
+      }
+     }
+    ],
+    "name": "I20261228-0014",
+    "owner": "WL",
+    "parentName": "I20261228-0014",
+    "priority": "1",
+    "reasonId": 20,
+    "reasonName": "Schadhaftes Fahrzeug",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "U3"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 303,
+      "lineName": "U3",
+      "vehicleType": "ptMetro"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-28T15:22:00.000+0100",
+     "lastUpdate": "2026-12-28T15:22:00.000+0100",
+     "resume": "2026-12-28T15:22:00.000+0100",
+     "start": "2026-12-28T15:22:00.000+0100"
+    },
+    "title": "U3: Verspätungen"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >",
+    "name": "R1002-0",
+    "owner": "WL",
+    "parentName": "R1002-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     1002
+    ],
+    "time": {
+     "end": "2026-12-28T18:00:00.000+0100",
+     "start": "2026-12-28T15:18:41.000+0100"
+    },
+    "title": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >",
+    "name": "R1003-0",
+    "owner": "WL",
+    "parentName": "R1003-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     1003
+    ],
+    "time": {
+     "end": "2026-12-28T18:00:00.000+0100",
+     "start": "2026-12-28T15:18:41.000+0100"
+    },
+    "title": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >",
+    "name": "R1010-0",
+    "owner": "WL",
+    "parentName": "R1010-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     1010
+    ],
+    "time": {
+     "end": "2026-12-28T18:00:00.000+0100",
+     "start": "2026-12-28T15:18:41.000+0100"
+    },
+    "title": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >",
+    "name": "R1011-0",
+    "owner": "WL",
+    "parentName": "R1011-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     1011
+    ],
+    "time": {
+     "end": "2026-12-28T18:00:00.000+0100",
+     "start": "2026-12-28T15:18:41.000+0100"
+    },
+    "title": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >",
+    "name": "R1012-0",
+    "owner": "WL",
+    "parentName": "R1012-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     1012
+    ],
+    "time": {
+     "end": "2026-12-28T18:00:00.000+0100",
+     "start": "2026-12-28T15:18:41.000+0100"
+    },
+    "title": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >",
+    "name": "R1019-0",
+    "owner": "WL",
+    "parentName": "R1019-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     1019
+    ],
+    "time": {
+     "end": "2026-12-28T18:00:00.000+0100",
+     "start": "2026-12-28T15:18:41.000+0100"
+    },
+    "title": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >",
+    "name": "R1021-0",
+    "owner": "WL",
+    "parentName": "R1021-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     1021
+    ],
+    "time": {
+     "end": "2026-12-28T18:00:00.000+0100",
+     "start": "2026-12-28T15:18:41.000+0100"
+    },
+    "title": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >",
+    "name": "R1024-0",
+    "owner": "WL",
+    "parentName": "R1024-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     1024
+    ],
+    "time": {
+     "end": "2026-12-28T18:00:00.000+0100",
+     "start": "2026-12-28T15:18:41.000+0100"
+    },
+    "title": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >",
+    "name": "R1052-0",
+    "owner": "WL",
+    "parentName": "R1052-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     1052
+    ],
+    "time": {
+     "end": "2026-12-28T18:00:00.000+0100",
+     "start": "2026-12-28T15:18:41.000+0100"
+    },
+    "title": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >",
+    "name": "R1212-0",
+    "owner": "WL",
+    "parentName": "R1212-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     1212
+    ],
+    "time": {
+     "end": "2026-12-28T18:00:00.000+0100",
+     "start": "2026-12-28T15:18:42.000+0100"
+    },
+    "title": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >",
+    "name": "R13-0",
+    "owner": "WL",
+    "parentName": "R13-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     13
+    ],
+    "time": {
+     "end": "2026-12-28T18:00:00.000+0100",
+     "start": "2026-12-28T15:18:43.000+0100"
+    },
+    "title": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >",
+    "name": "R1303-0",
+    "owner": "WL",
+    "parentName": "R1303-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     1303
+    ],
+    "time": {
+     "end": "2026-12-28T18:00:00.000+0100",
+     "start": "2026-12-28T15:18:40.000+0100"
+    },
+    "title": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >",
+    "name": "R1325-0",
+    "owner": "WL",
+    "parentName": "R1325-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     1325
+    ],
+    "time": {
+     "end": "2026-12-28T18:00:00.000+0100",
+     "start": "2026-12-28T15:18:40.000+0100"
+    },
+    "title": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >",
+    "name": "R1345-0",
+    "owner": "WL",
+    "parentName": "R1345-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     1345
+    ],
+    "time": {
+     "end": "2026-12-28T18:00:00.000+0100",
+     "start": "2026-12-28T15:18:40.000+0100"
+    },
+    "title": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >",
+    "name": "R1375-0",
+    "owner": "WL",
+    "parentName": "R1375-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     1375
+    ],
+    "time": {
+     "end": "2026-12-28T18:00:00.000+0100",
+     "start": "2026-12-28T15:18:40.000+0100"
+    },
+    "title": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >",
+    "name": "R1401-0",
+    "owner": "WL",
+    "parentName": "R1401-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     1401
+    ],
+    "time": {
+     "end": "2026-12-28T18:00:00.000+0100",
+     "start": "2026-12-28T15:18:41.000+0100"
+    },
+    "title": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >",
+    "name": "R1440-0",
+    "owner": "WL",
+    "parentName": "R1440-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     1440
+    ],
+    "time": {
+     "end": "2026-12-28T18:00:00.000+0100",
+     "start": "2026-12-28T15:18:41.000+0100"
+    },
+    "title": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >",
+    "name": "R1482-0",
+    "owner": "WL",
+    "parentName": "R1482-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     1482
+    ],
+    "time": {
+     "end": "2026-12-28T18:00:00.000+0100",
+     "start": "2026-12-28T15:18:41.000+0100"
+    },
+    "title": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >",
+    "name": "R1490-0",
+    "owner": "WL",
+    "parentName": "R1490-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     1490
+    ],
+    "time": {
+     "end": "2026-12-28T18:00:00.000+0100",
+     "start": "2026-12-28T15:18:41.000+0100"
+    },
+    "title": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >",
+    "name": "R15-0",
+    "owner": "WL",
+    "parentName": "R15-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     15
+    ],
+    "time": {
+     "end": "2026-12-28T18:00:00.000+0100",
+     "start": "2026-12-28T15:18:43.000+0100"
+    },
+    "title": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >",
+    "name": "R1502-0",
+    "owner": "WL",
+    "parentName": "R1502-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     1502
+    ],
+    "time": {
+     "end": "2026-12-28T18:00:00.000+0100",
+     "start": "2026-12-28T15:18:41.000+0100"
+    },
+    "title": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >",
+    "name": "R1569-0",
+    "owner": "WL",
+    "parentName": "R1569-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     1569
+    ],
+    "time": {
+     "end": "2026-12-28T18:00:00.000+0100",
+     "start": "2026-12-28T15:18:41.000+0100"
+    },
+    "title": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >",
+    "name": "R1678-0",
+    "owner": "WL",
+    "parentName": "R1678-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     1678
+    ],
+    "time": {
+     "end": "2026-12-28T18:00:00.000+0100",
+     "start": "2026-12-28T15:18:43.000+0100"
+    },
+    "title": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >",
+    "name": "R1680-0",
+    "owner": "WL",
+    "parentName": "R1680-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     1680
+    ],
+    "time": {
+     "end": "2026-12-28T18:00:00.000+0100",
+     "start": "2026-12-28T15:18:43.000+0100"
+    },
+    "title": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >",
+    "name": "R17-0",
+    "owner": "WL",
+    "parentName": "R17-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     17
+    ],
+    "time": {
+     "end": "2026-12-28T18:00:00.000+0100",
+     "start": "2026-12-28T15:18:43.000+0100"
+    },
+    "title": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >",
+    "name": "R1710-0",
+    "owner": "WL",
+    "parentName": "R1710-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     1710
+    ],
+    "time": {
+     "end": "2026-12-28T18:00:00.000+0100",
+     "start": "2026-12-28T15:18:43.000+0100"
+    },
+    "title": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >",
+    "name": "R1756-0",
+    "owner": "WL",
+    "parentName": "R1756-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     1756
+    ],
+    "time": {
+     "end": "2026-12-28T18:00:00.000+0100",
+     "start": "2026-12-28T15:18:43.000+0100"
+    },
+    "title": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >",
+    "name": "R18-0",
+    "owner": "WL",
+    "parentName": "R18-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     18
+    ],
+    "time": {
+     "end": "2026-12-28T18:00:00.000+0100",
+     "start": "2026-12-28T15:18:43.000+0100"
+    },
+    "title": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >",
+    "name": "R2-0",
+    "owner": "WL",
+    "parentName": "R2-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     2
+    ],
+    "time": {
+     "end": "2026-12-28T18:00:00.000+0100",
+     "start": "2026-12-28T15:18:43.000+0100"
+    },
+    "title": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >",
+    "name": "R20-0",
+    "owner": "WL",
+    "parentName": "R20-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     20
+    ],
+    "time": {
+     "end": "2026-12-28T18:00:00.000+0100",
+     "start": "2026-12-28T15:18:43.000+0100"
+    },
+    "title": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >",
+    "name": "R2100-0",
+    "owner": "WL",
+    "parentName": "R2100-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     2100
+    ],
+    "time": {
+     "end": "2026-12-28T18:00:00.000+0100",
+     "start": "2026-12-28T15:18:43.000+0100"
+    },
+    "title": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Verkehrsunfall\nBetrieb ab Lerchenfelder Straße",
+    "name": "R211-105",
+    "owner": "WL",
+    "parentName": "R211-105",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "5"
+    ],
+    "relatedStops": [
+     211
+    ],
+    "time": {
+     "end": "2026-12-28T16:05:00.000+0100",
+     "start": "2026-12-28T15:06:10.000+0100"
+    },
+    "title": "Verkehrsunfall\nBetrieb ab Lerchenfelder Straße"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nVerkehrsunfall",
+    "name": "R211-112",
+    "owner": "WL",
+    "parentName": "R211-112",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "12"
+    ],
+    "relatedStops": [
+     211
+    ],
+    "time": {
+     "end": "2026-12-28T16:04:00.000+0100",
+     "start": "2026-12-28T15:04:40.000+0100"
+    },
+    "title": "Fahrtbehinderung\nVerkehrsunfall"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >",
+    "name": "R2160-0",
+    "owner": "WL",
+    "parentName": "R2160-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     2160
+    ],
+    "time": {
+     "end": "2026-12-28T18:00:00.000+0100",
+     "start": "2026-12-28T15:18:43.000+0100"
+    },
+    "title": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >"
    },
    {
     "alertCause": "undefined alert cause",
@@ -246,6 +1010,838 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
+    "description": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >",
+    "name": "R2214-0",
+    "owner": "WL",
+    "parentName": "R2214-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     2214
+    ],
+    "time": {
+     "end": "2026-12-28T18:00:00.000+0100",
+     "start": "2026-12-28T15:18:42.000+0100"
+    },
+    "title": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >",
+    "name": "R2404-0",
+    "owner": "WL",
+    "parentName": "R2404-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     2404
+    ],
+    "time": {
+     "end": "2026-12-28T18:00:00.000+0100",
+     "start": "2026-12-28T15:18:42.000+0100"
+    },
+    "title": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >",
+    "name": "R2408-0",
+    "owner": "WL",
+    "parentName": "R2408-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     2408
+    ],
+    "time": {
+     "end": "2026-12-28T18:00:00.000+0100",
+     "start": "2026-12-28T15:18:42.000+0100"
+    },
+    "title": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >",
+    "name": "R2418-0",
+    "owner": "WL",
+    "parentName": "R2418-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     2418
+    ],
+    "time": {
+     "end": "2026-12-28T18:00:00.000+0100",
+     "start": "2026-12-28T15:18:42.000+0100"
+    },
+    "title": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >",
+    "name": "R2420-0",
+    "owner": "WL",
+    "parentName": "R2420-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     2420
+    ],
+    "time": {
+     "end": "2026-12-28T18:00:00.000+0100",
+     "start": "2026-12-28T15:18:42.000+0100"
+    },
+    "title": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >",
+    "name": "R2422-0",
+    "owner": "WL",
+    "parentName": "R2422-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     2422
+    ],
+    "time": {
+     "end": "2026-12-28T18:00:00.000+0100",
+     "start": "2026-12-28T15:18:42.000+0100"
+    },
+    "title": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >",
+    "name": "R2424-0",
+    "owner": "WL",
+    "parentName": "R2424-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     2424
+    ],
+    "time": {
+     "end": "2026-12-28T18:00:00.000+0100",
+     "start": "2026-12-28T15:18:42.000+0100"
+    },
+    "title": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >",
+    "name": "R2426-0",
+    "owner": "WL",
+    "parentName": "R2426-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     2426
+    ],
+    "time": {
+     "end": "2026-12-28T18:00:00.000+0100",
+     "start": "2026-12-28T15:18:42.000+0100"
+    },
+    "title": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Verkehrsunfall\nBetrieb ab Franz - Josefs - Bahnhof S",
+    "name": "R250-105",
+    "owner": "WL",
+    "parentName": "R250-105",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "5"
+    ],
+    "relatedStops": [
+     250
+    ],
+    "time": {
+     "end": "2026-12-28T16:07:00.000+0100",
+     "start": "2026-12-28T15:07:41.000+0100"
+    },
+    "title": "Verkehrsunfall\nBetrieb ab Franz - Josefs - Bahnhof S"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Verkehrsunfall\nBetrieb ab Franz- Josefs-Bahnhof S",
+    "name": "R250-112",
+    "owner": "WL",
+    "parentName": "R250-112",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "12"
+    ],
+    "relatedStops": [
+     250
+    ],
+    "time": {
+     "end": "2026-12-28T16:02:00.000+0100",
+     "start": "2026-12-28T15:03:40.000+0100"
+    },
+    "title": "Verkehrsunfall\nBetrieb ab Franz- Josefs-Bahnhof S"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >",
+    "name": "R252-0",
+    "owner": "WL",
+    "parentName": "R252-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     252
+    ],
+    "time": {
+     "end": "2026-12-28T18:00:00.000+0100",
+     "start": "2026-12-28T15:18:42.000+0100"
+    },
+    "title": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >",
+    "name": "R26-0",
+    "owner": "WL",
+    "parentName": "R26-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     26
+    ],
+    "time": {
+     "end": "2026-12-28T18:00:00.000+0100",
+     "start": "2026-12-28T15:18:43.000+0100"
+    },
+    "title": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >",
+    "name": "R2610-0",
+    "owner": "WL",
+    "parentName": "R2610-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     2610
+    ],
+    "time": {
+     "end": "2026-12-28T18:00:00.000+0100",
+     "start": "2026-12-28T15:18:44.000+0100"
+    },
+    "title": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >",
+    "name": "R2611-0",
+    "owner": "WL",
+    "parentName": "R2611-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     2611
+    ],
+    "time": {
+     "end": "2026-12-28T18:00:00.000+0100",
+     "start": "2026-12-28T15:18:44.000+0100"
+    },
+    "title": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >",
+    "name": "R2632-0",
+    "owner": "WL",
+    "parentName": "R2632-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     2632
+    ],
+    "time": {
+     "end": "2026-12-28T18:00:00.000+0100",
+     "start": "2026-12-28T15:18:44.000+0100"
+    },
+    "title": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >",
+    "name": "R2678-0",
+    "owner": "WL",
+    "parentName": "R2678-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     2678
+    ],
+    "time": {
+     "end": "2026-12-28T18:00:00.000+0100",
+     "start": "2026-12-28T15:18:44.000+0100"
+    },
+    "title": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >",
+    "name": "R2682-0",
+    "owner": "WL",
+    "parentName": "R2682-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     2682
+    ],
+    "time": {
+     "end": "2026-12-28T18:00:00.000+0100",
+     "start": "2026-12-28T15:18:44.000+0100"
+    },
+    "title": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >",
+    "name": "R2684-0",
+    "owner": "WL",
+    "parentName": "R2684-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     2684
+    ],
+    "time": {
+     "end": "2026-12-28T18:00:00.000+0100",
+     "start": "2026-12-28T15:18:44.000+0100"
+    },
+    "title": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >",
+    "name": "R2685-0",
+    "owner": "WL",
+    "parentName": "R2685-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     2685
+    ],
+    "time": {
+     "end": "2026-12-28T18:00:00.000+0100",
+     "start": "2026-12-28T15:18:44.000+0100"
+    },
+    "title": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >",
+    "name": "R2686-0",
+    "owner": "WL",
+    "parentName": "R2686-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     2686
+    ],
+    "time": {
+     "end": "2026-12-28T18:00:00.000+0100",
+     "start": "2026-12-28T15:18:44.000+0100"
+    },
+    "title": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >",
+    "name": "R269-0",
+    "owner": "WL",
+    "parentName": "R269-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     269
+    ],
+    "time": {
+     "end": "2026-12-28T18:00:00.000+0100",
+     "start": "2026-12-28T15:18:40.000+0100"
+    },
+    "title": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >",
+    "name": "R2690-0",
+    "owner": "WL",
+    "parentName": "R2690-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     2690
+    ],
+    "time": {
+     "end": "2026-12-28T18:00:00.000+0100",
+     "start": "2026-12-28T15:18:44.000+0100"
+    },
+    "title": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >",
+    "name": "R2697-0",
+    "owner": "WL",
+    "parentName": "R2697-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     2697
+    ],
+    "time": {
+     "end": "2026-12-28T18:00:00.000+0100",
+     "start": "2026-12-28T15:18:44.000+0100"
+    },
+    "title": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >",
+    "name": "R2698-0",
+    "owner": "WL",
+    "parentName": "R2698-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     2698
+    ],
+    "time": {
+     "end": "2026-12-28T18:00:00.000+0100",
+     "start": "2026-12-28T15:18:44.000+0100"
+    },
+    "title": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >",
+    "name": "R2700-0",
+    "owner": "WL",
+    "parentName": "R2700-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     2700
+    ],
+    "time": {
+     "end": "2026-12-28T18:00:00.000+0100",
+     "start": "2026-12-28T15:18:44.000+0100"
+    },
+    "title": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >",
+    "name": "R2704-0",
+    "owner": "WL",
+    "parentName": "R2704-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     2704
+    ],
+    "time": {
+     "end": "2026-12-28T18:00:00.000+0100",
+     "start": "2026-12-28T15:18:44.000+0100"
+    },
+    "title": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >",
+    "name": "R2710-0",
+    "owner": "WL",
+    "parentName": "R2710-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     2710
+    ],
+    "time": {
+     "end": "2026-12-28T18:00:00.000+0100",
+     "start": "2026-12-28T15:18:43.000+0100"
+    },
+    "title": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >",
+    "name": "R2712-0",
+    "owner": "WL",
+    "parentName": "R2712-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     2712
+    ],
+    "time": {
+     "end": "2026-12-28T18:00:00.000+0100",
+     "start": "2026-12-28T15:18:43.000+0100"
+    },
+    "title": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >",
+    "name": "R2714-0",
+    "owner": "WL",
+    "parentName": "R2714-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     2714
+    ],
+    "time": {
+     "end": "2026-12-28T18:00:00.000+0100",
+     "start": "2026-12-28T15:18:43.000+0100"
+    },
+    "title": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Verkehrsunfall\nBetrieb ab Lerchenfelder Straße",
+    "name": "R272-105",
+    "owner": "WL",
+    "parentName": "R272-105",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "5"
+    ],
+    "relatedStops": [
+     272
+    ],
+    "time": {
+     "end": "2026-12-28T16:05:00.000+0100",
+     "start": "2026-12-28T15:06:39.000+0100"
+    },
+    "title": "Verkehrsunfall\nBetrieb ab Lerchenfelder Straße"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nVerkehrsunfall",
+    "name": "R272-112",
+    "owner": "WL",
+    "parentName": "R272-112",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "12"
+    ],
+    "relatedStops": [
+     272
+    ],
+    "time": {
+     "end": "2026-12-28T16:04:00.000+0100",
+     "start": "2026-12-28T15:04:39.000+0100"
+    },
+    "title": "Fahrtbehinderung\nVerkehrsunfall"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >",
+    "name": "R2729-0",
+    "owner": "WL",
+    "parentName": "R2729-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     2729
+    ],
+    "time": {
+     "end": "2026-12-28T18:00:00.000+0100",
+     "start": "2026-12-28T15:18:43.000+0100"
+    },
+    "title": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >",
+    "name": "R2748-0",
+    "owner": "WL",
+    "parentName": "R2748-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     2748
+    ],
+    "time": {
+     "end": "2026-12-28T18:00:00.000+0100",
+     "start": "2026-12-28T15:18:43.000+0100"
+    },
+    "title": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >",
+    "name": "R2750-0",
+    "owner": "WL",
+    "parentName": "R2750-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     2750
+    ],
+    "time": {
+     "end": "2026-12-28T18:00:00.000+0100",
+     "start": "2026-12-28T15:18:43.000+0100"
+    },
+    "title": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >",
+    "name": "R2759-0",
+    "owner": "WL",
+    "parentName": "R2759-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     2759
+    ],
+    "time": {
+     "end": "2026-12-28T18:00:00.000+0100",
+     "start": "2026-12-28T15:18:43.000+0100"
+    },
+    "title": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >",
+    "name": "R2822-0",
+    "owner": "WL",
+    "parentName": "R2822-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     2822
+    ],
+    "time": {
+     "end": "2026-12-28T18:00:00.000+0100",
+     "start": "2026-12-28T15:18:43.000+0100"
+    },
+    "title": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >",
+    "name": "R2823-0",
+    "owner": "WL",
+    "parentName": "R2823-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     2823
+    ],
+    "time": {
+     "end": "2026-12-28T18:00:00.000+0100",
+     "start": "2026-12-28T15:18:43.000+0100"
+    },
+    "title": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >",
+    "name": "R2889-0",
+    "owner": "WL",
+    "parentName": "R2889-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     2889
+    ],
+    "time": {
+     "end": "2026-12-28T18:00:00.000+0100",
+     "start": "2026-12-28T15:18:42.000+0100"
+    },
+    "title": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >",
+    "name": "R29-0",
+    "owner": "WL",
+    "parentName": "R29-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     29
+    ],
+    "time": {
+     "end": "2026-12-28T18:00:00.000+0100",
+     "start": "2026-12-28T15:18:43.000+0100"
+    },
+    "title": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >",
+    "name": "R2910-0",
+    "owner": "WL",
+    "parentName": "R2910-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     2910
+    ],
+    "time": {
+     "end": "2026-12-28T18:00:00.000+0100",
+     "start": "2026-12-28T15:18:42.000+0100"
+    },
+    "title": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >",
+    "name": "R2923-0",
+    "owner": "WL",
+    "parentName": "R2923-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     2923
+    ],
+    "time": {
+     "end": "2026-12-28T18:00:00.000+0100",
+     "start": "2026-12-28T15:18:42.000+0100"
+    },
+    "title": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
     "description": "Bauarbeiten\nEinstieg Leberstraße vor S-Bahn-Gebäude",
     "name": "R293-474",
     "owner": "WL",
@@ -269,7 +1865,796 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
+    "description": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >",
+    "name": "R2940-0",
+    "owner": "WL",
+    "parentName": "R2940-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     2940
+    ],
+    "time": {
+     "end": "2026-12-28T18:00:00.000+0100",
+     "start": "2026-12-28T15:18:42.000+0100"
+    },
+    "title": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >",
+    "name": "R2947-0",
+    "owner": "WL",
+    "parentName": "R2947-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     2947
+    ],
+    "time": {
+     "end": "2026-12-28T18:00:00.000+0100",
+     "start": "2026-12-28T15:18:42.000+0100"
+    },
+    "title": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >",
+    "name": "R3-0",
+    "owner": "WL",
+    "parentName": "R3-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     3
+    ],
+    "time": {
+     "end": "2026-12-28T18:00:00.000+0100",
+     "start": "2026-12-28T15:18:43.000+0100"
+    },
+    "title": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >",
+    "name": "R309-0",
+    "owner": "WL",
+    "parentName": "R309-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     309
+    ],
+    "time": {
+     "end": "2026-12-28T18:00:00.000+0100",
+     "start": "2026-12-28T15:18:40.000+0100"
+    },
+    "title": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >",
+    "name": "R31-0",
+    "owner": "WL",
+    "parentName": "R31-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     31
+    ],
+    "time": {
+     "end": "2026-12-28T18:00:00.000+0100",
+     "start": "2026-12-28T15:18:43.000+0100"
+    },
+    "title": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >",
+    "name": "R311-0",
+    "owner": "WL",
+    "parentName": "R311-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     311
+    ],
+    "time": {
+     "end": "2026-12-28T18:00:00.000+0100",
+     "start": "2026-12-28T15:18:40.000+0100"
+    },
+    "title": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >",
+    "name": "R313-0",
+    "owner": "WL",
+    "parentName": "R313-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     313
+    ],
+    "time": {
+     "end": "2026-12-28T18:00:00.000+0100",
+     "start": "2026-12-28T15:18:40.000+0100"
+    },
+    "title": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >",
+    "name": "R328-0",
+    "owner": "WL",
+    "parentName": "R328-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     328
+    ],
+    "time": {
+     "end": "2026-12-28T18:00:00.000+0100",
+     "start": "2026-12-28T15:18:40.000+0100"
+    },
+    "title": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >",
+    "name": "R3305-0",
+    "owner": "WL",
+    "parentName": "R3305-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     3305
+    ],
+    "time": {
+     "end": "2026-12-28T18:00:00.000+0100",
+     "start": "2026-12-28T15:18:44.000+0100"
+    },
+    "title": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >",
+    "name": "R345-0",
+    "owner": "WL",
+    "parentName": "R345-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     345
+    ],
+    "time": {
+     "end": "2026-12-28T18:00:00.000+0100",
+     "start": "2026-12-28T15:18:40.000+0100"
+    },
+    "title": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Verkehrsunfall\nBetrieb ab Lerchenfelder Straße",
+    "name": "R353-105",
+    "owner": "WL",
+    "parentName": "R353-105",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "5"
+    ],
+    "relatedStops": [
+     353
+    ],
+    "time": {
+     "end": "2026-12-28T16:05:00.000+0100",
+     "start": "2026-12-28T15:06:39.000+0100"
+    },
+    "title": "Verkehrsunfall\nBetrieb ab Lerchenfelder Straße"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
     "description": "Fahrtbehinderung\nVerkehrsunfall",
+    "name": "R353-112",
+    "owner": "WL",
+    "parentName": "R353-112",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "12"
+    ],
+    "relatedStops": [
+     353
+    ],
+    "time": {
+     "end": "2026-12-28T16:04:00.000+0100",
+     "start": "2026-12-28T15:04:39.000+0100"
+    },
+    "title": "Fahrtbehinderung\nVerkehrsunfall"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Verkehrsunfall\nBetrieb ab Lerchenfelder Straße",
+    "name": "R354-105",
+    "owner": "WL",
+    "parentName": "R354-105",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "5"
+    ],
+    "relatedStops": [
+     354
+    ],
+    "time": {
+     "end": "2026-12-28T16:05:00.000+0100",
+     "start": "2026-12-28T15:06:39.000+0100"
+    },
+    "title": "Verkehrsunfall\nBetrieb ab Lerchenfelder Straße"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nVerkehrsunfall",
+    "name": "R354-112",
+    "owner": "WL",
+    "parentName": "R354-112",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "12"
+    ],
+    "relatedStops": [
+     354
+    ],
+    "time": {
+     "end": "2026-12-28T16:04:00.000+0100",
+     "start": "2026-12-28T15:04:39.000+0100"
+    },
+    "title": "Fahrtbehinderung\nVerkehrsunfall"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Verkehrsunfall\nBetrieb ab Lerchenfelder Straße",
+    "name": "R355-105",
+    "owner": "WL",
+    "parentName": "R355-105",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "5"
+    ],
+    "relatedStops": [
+     355
+    ],
+    "time": {
+     "end": "2026-12-28T16:05:00.000+0100",
+     "start": "2026-12-28T15:06:39.000+0100"
+    },
+    "title": "Verkehrsunfall\nBetrieb ab Lerchenfelder Straße"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nVerkehrsunfall",
+    "name": "R355-112",
+    "owner": "WL",
+    "parentName": "R355-112",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "12"
+    ],
+    "relatedStops": [
+     355
+    ],
+    "time": {
+     "end": "2026-12-28T16:04:00.000+0100",
+     "start": "2026-12-28T15:04:39.000+0100"
+    },
+    "title": "Fahrtbehinderung\nVerkehrsunfall"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Verkehrsunfall\nBetrieb ab Lerchenfelder Straße",
+    "name": "R356-105",
+    "owner": "WL",
+    "parentName": "R356-105",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "5"
+    ],
+    "relatedStops": [
+     356
+    ],
+    "time": {
+     "end": "2026-12-28T16:05:00.000+0100",
+     "start": "2026-12-28T15:06:39.000+0100"
+    },
+    "title": "Verkehrsunfall\nBetrieb ab Lerchenfelder Straße"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nVerkehrsunfall",
+    "name": "R356-112",
+    "owner": "WL",
+    "parentName": "R356-112",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "12"
+    ],
+    "relatedStops": [
+     356
+    ],
+    "time": {
+     "end": "2026-12-28T16:04:00.000+0100",
+     "start": "2026-12-28T15:04:39.000+0100"
+    },
+    "title": "Fahrtbehinderung\nVerkehrsunfall"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Verkehrsunfall\nBetrieb ab Lerchenfelder Straße",
+    "name": "R357-105",
+    "owner": "WL",
+    "parentName": "R357-105",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "5"
+    ],
+    "relatedStops": [
+     357
+    ],
+    "time": {
+     "end": "2026-12-28T16:05:00.000+0100",
+     "start": "2026-12-28T15:06:39.000+0100"
+    },
+    "title": "Verkehrsunfall\nBetrieb ab Lerchenfelder Straße"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nVerkehrsunfall",
+    "name": "R357-112",
+    "owner": "WL",
+    "parentName": "R357-112",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "12"
+    ],
+    "relatedStops": [
+     357
+    ],
+    "time": {
+     "end": "2026-12-28T16:04:00.000+0100",
+     "start": "2026-12-28T15:04:39.000+0100"
+    },
+    "title": "Fahrtbehinderung\nVerkehrsunfall"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Verkehrsunfall\nBetrieb ab Lerchenfelder Straße",
+    "name": "R358-105",
+    "owner": "WL",
+    "parentName": "R358-105",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "5"
+    ],
+    "relatedStops": [
+     358
+    ],
+    "time": {
+     "end": "2026-12-28T16:05:00.000+0100",
+     "start": "2026-12-28T15:06:39.000+0100"
+    },
+    "title": "Verkehrsunfall\nBetrieb ab Lerchenfelder Straße"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nVerkehrsunfall",
+    "name": "R358-112",
+    "owner": "WL",
+    "parentName": "R358-112",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "12"
+    ],
+    "relatedStops": [
+     358
+    ],
+    "time": {
+     "end": "2026-12-28T16:04:00.000+0100",
+     "start": "2026-12-28T15:04:39.000+0100"
+    },
+    "title": "Fahrtbehinderung\nVerkehrsunfall"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Verkehrsunfall\nBetrieb ab Lerchenfelder Straße",
+    "name": "R359-105",
+    "owner": "WL",
+    "parentName": "R359-105",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "5"
+    ],
+    "relatedStops": [
+     359
+    ],
+    "time": {
+     "end": "2026-12-28T16:05:00.000+0100",
+     "start": "2026-12-28T15:06:39.000+0100"
+    },
+    "title": "Verkehrsunfall\nBetrieb ab Lerchenfelder Straße"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nVerkehrsunfall",
+    "name": "R359-112",
+    "owner": "WL",
+    "parentName": "R359-112",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "12"
+    ],
+    "relatedStops": [
+     359
+    ],
+    "time": {
+     "end": "2026-12-28T16:04:00.000+0100",
+     "start": "2026-12-28T15:04:39.000+0100"
+    },
+    "title": "Fahrtbehinderung\nVerkehrsunfall"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Verkehrsunfall\nBetrieb ab Franz- Josefs-Bahnhof S",
+    "name": "R365-112",
+    "owner": "WL",
+    "parentName": "R365-112",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "12"
+    ],
+    "relatedStops": [
+     365
+    ],
+    "time": {
+     "end": "2026-12-28T16:02:00.000+0100",
+     "start": "2026-12-28T15:03:39.000+0100"
+    },
+    "title": "Verkehrsunfall\nBetrieb ab Franz- Josefs-Bahnhof S"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >",
+    "name": "R3701-0",
+    "owner": "WL",
+    "parentName": "R3701-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     3701
+    ],
+    "time": {
+     "end": "2026-12-28T18:00:00.000+0100",
+     "start": "2026-12-28T15:18:44.000+0100"
+    },
+    "title": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >",
+    "name": "R3711-0",
+    "owner": "WL",
+    "parentName": "R3711-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     3711
+    ],
+    "time": {
+     "end": "2026-12-28T18:00:00.000+0100",
+     "start": "2026-12-28T15:18:44.000+0100"
+    },
+    "title": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >",
+    "name": "R3748-0",
+    "owner": "WL",
+    "parentName": "R3748-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     3748
+    ],
+    "time": {
+     "end": "2026-12-28T18:00:00.000+0100",
+     "start": "2026-12-28T15:18:42.000+0100"
+    },
+    "title": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Verkehrsunfall\nBetrieb ab Franz - Josefs - Bahnhof S",
+    "name": "R376-105",
+    "owner": "WL",
+    "parentName": "R376-105",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "5"
+    ],
+    "relatedStops": [
+     376
+    ],
+    "time": {
+     "end": "2026-12-28T16:07:00.000+0100",
+     "start": "2026-12-28T15:07:39.000+0100"
+    },
+    "title": "Verkehrsunfall\nBetrieb ab Franz - Josefs - Bahnhof S"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Verkehrsunfall\nBetrieb ab Franz - Josefs - Bahnhof S",
+    "name": "R377-105",
+    "owner": "WL",
+    "parentName": "R377-105",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "5"
+    ],
+    "relatedStops": [
+     377
+    ],
+    "time": {
+     "end": "2026-12-28T16:07:00.000+0100",
+     "start": "2026-12-28T15:07:40.000+0100"
+    },
+    "title": "Verkehrsunfall\nBetrieb ab Franz - Josefs - Bahnhof S"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Verkehrsunfall\nBetrieb ab Franz - Josefs - Bahnhof S",
+    "name": "R378-105",
+    "owner": "WL",
+    "parentName": "R378-105",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "5"
+    ],
+    "relatedStops": [
+     378
+    ],
+    "time": {
+     "end": "2026-12-28T16:07:00.000+0100",
+     "start": "2026-12-28T15:07:40.000+0100"
+    },
+    "title": "Verkehrsunfall\nBetrieb ab Franz - Josefs - Bahnhof S"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Verkehrsunfall\nBetrieb ab Franz- Josefs-Bahnhof S",
+    "name": "R378-112",
+    "owner": "WL",
+    "parentName": "R378-112",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "12"
+    ],
+    "relatedStops": [
+     378
+    ],
+    "time": {
+     "end": "2026-12-28T16:02:00.000+0100",
+     "start": "2026-12-28T15:03:39.000+0100"
+    },
+    "title": "Verkehrsunfall\nBetrieb ab Franz- Josefs-Bahnhof S"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Verkehrsunfall\nBetrieb ab Franz - Josefs - Bahnhof S",
+    "name": "R379-105",
+    "owner": "WL",
+    "parentName": "R379-105",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "5"
+    ],
+    "relatedStops": [
+     379
+    ],
+    "time": {
+     "end": "2026-12-28T16:07:00.000+0100",
+     "start": "2026-12-28T15:07:40.000+0100"
+    },
+    "title": "Verkehrsunfall\nBetrieb ab Franz - Josefs - Bahnhof S"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Verkehrsunfall\nBetrieb ab Franz- Josefs-Bahnhof S",
+    "name": "R379-112",
+    "owner": "WL",
+    "parentName": "R379-112",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "12"
+    ],
+    "relatedStops": [
+     379
+    ],
+    "time": {
+     "end": "2026-12-28T16:02:00.000+0100",
+     "start": "2026-12-28T15:03:39.000+0100"
+    },
+    "title": "Verkehrsunfall\nBetrieb ab Franz- Josefs-Bahnhof S"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Verkehrsunfall\nBetrieb ab Franz - Josefs - Bahnhof S",
+    "name": "R380-105",
+    "owner": "WL",
+    "parentName": "R380-105",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "5"
+    ],
+    "relatedStops": [
+     380
+    ],
+    "time": {
+     "end": "2026-12-28T16:07:00.000+0100",
+     "start": "2026-12-28T15:07:40.000+0100"
+    },
+    "title": "Verkehrsunfall\nBetrieb ab Franz - Josefs - Bahnhof S"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Verkehrsunfall\nBetrieb ab Franz- Josefs-Bahnhof S",
+    "name": "R380-112",
+    "owner": "WL",
+    "parentName": "R380-112",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "12"
+    ],
+    "relatedStops": [
+     380
+    ],
+    "time": {
+     "end": "2026-12-28T16:02:00.000+0100",
+     "start": "2026-12-28T15:03:39.000+0100"
+    },
+    "title": "Verkehrsunfall\nBetrieb ab Franz- Josefs-Bahnhof S"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Verkehrsunfall\nBetrieb ab Franz - Josefs - Bahnhof S",
     "name": "R381-105",
     "owner": "WL",
     "parentName": "R381-105",
@@ -284,15 +2669,38 @@
      381
     ],
     "time": {
-     "end": "2026-12-28T15:57:00.000+0100",
+     "end": "2026-12-28T16:07:00.000+0100",
      "start": "2026-12-28T14:58:09.000+0100"
     },
-    "title": "Fahrtbehinderung\nVerkehrsunfall"
+    "title": "Verkehrsunfall\nBetrieb ab Franz - Josefs - Bahnhof S"
    },
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nVerkehrsunfall",
+    "description": "Verkehrsunfall\nBetrieb ab Franz- Josefs-Bahnhof S",
+    "name": "R381-112",
+    "owner": "WL",
+    "parentName": "R381-112",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "12"
+    ],
+    "relatedStops": [
+     381
+    ],
+    "time": {
+     "end": "2026-12-28T16:02:00.000+0100",
+     "start": "2026-12-28T15:03:39.000+0100"
+    },
+    "title": "Verkehrsunfall\nBetrieb ab Franz- Josefs-Bahnhof S"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Verkehrsunfall\nBetrieb ab Franz - Josefs - Bahnhof S",
     "name": "R382-105",
     "owner": "WL",
     "parentName": "R382-105",
@@ -307,15 +2715,15 @@
      382
     ],
     "time": {
-     "end": "2026-12-28T15:57:00.000+0100",
+     "end": "2026-12-28T16:07:00.000+0100",
      "start": "2026-12-28T14:58:09.000+0100"
     },
-    "title": "Fahrtbehinderung\nVerkehrsunfall"
+    "title": "Verkehrsunfall\nBetrieb ab Franz - Josefs - Bahnhof S"
    },
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nVerkehrsunfall",
+    "description": "Verkehrsunfall\nBetrieb ab Franz- Josefs-Bahnhof S",
     "name": "R382-112",
     "owner": "WL",
     "parentName": "R382-112",
@@ -330,15 +2738,15 @@
      382
     ],
     "time": {
-     "end": "2026-12-28T15:50:00.000+0100",
+     "end": "2026-12-28T16:02:00.000+0100",
      "start": "2026-12-28T14:51:08.000+0100"
     },
-    "title": "Fahrtbehinderung\nVerkehrsunfall"
+    "title": "Verkehrsunfall\nBetrieb ab Franz- Josefs-Bahnhof S"
    },
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nVerkehrsunfall",
+    "description": "Verkehrsunfall\nBetrieb ab Franz - Josefs - Bahnhof S",
     "name": "R383-105",
     "owner": "WL",
     "parentName": "R383-105",
@@ -353,15 +2761,15 @@
      383
     ],
     "time": {
-     "end": "2026-12-28T15:57:00.000+0100",
+     "end": "2026-12-28T16:07:00.000+0100",
      "start": "2026-12-28T14:58:09.000+0100"
     },
-    "title": "Fahrtbehinderung\nVerkehrsunfall"
+    "title": "Verkehrsunfall\nBetrieb ab Franz - Josefs - Bahnhof S"
    },
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nVerkehrsunfall",
+    "description": "Verkehrsunfall\nBetrieb ab Franz- Josefs-Bahnhof S",
     "name": "R383-112",
     "owner": "WL",
     "parentName": "R383-112",
@@ -376,15 +2784,15 @@
      383
     ],
     "time": {
-     "end": "2026-12-28T15:50:00.000+0100",
+     "end": "2026-12-28T16:02:00.000+0100",
      "start": "2026-12-28T14:51:08.000+0100"
     },
-    "title": "Fahrtbehinderung\nVerkehrsunfall"
+    "title": "Verkehrsunfall\nBetrieb ab Franz- Josefs-Bahnhof S"
    },
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nVerkehrsunfall",
+    "description": "Verkehrsunfall\nZüge halten bei Linie D",
     "name": "R384-105",
     "owner": "WL",
     "parentName": "R384-105",
@@ -399,15 +2807,15 @@
      384
     ],
     "time": {
-     "end": "2026-12-28T15:57:00.000+0100",
+     "end": "2026-12-28T16:07:00.000+0100",
      "start": "2026-12-28T14:58:09.000+0100"
     },
-    "title": "Fahrtbehinderung\nVerkehrsunfall"
+    "title": "Verkehrsunfall\nZüge halten bei Linie D"
    },
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nVerkehrsunfall",
+    "description": "Verkehrsunfall\nZüge halten bei Linie D",
     "name": "R384-112",
     "owner": "WL",
     "parentName": "R384-112",
@@ -422,10 +2830,10 @@
      384
     ],
     "time": {
-     "end": "2026-12-28T15:50:00.000+0100",
+     "end": "2026-12-28T16:03:00.000+0100",
      "start": "2026-12-28T14:51:08.000+0100"
     },
-    "title": "Fahrtbehinderung\nVerkehrsunfall"
+    "title": "Verkehrsunfall\nZüge halten bei Linie D"
    },
    {
     "alertCause": "undefined alert cause",
@@ -472,6 +2880,26 @@
      "start": "2026-12-28T14:51:08.000+0100"
     },
     "title": "Fahrtbehinderung\nVerkehrsunfall"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >",
+    "name": "R3851-0",
+    "owner": "WL",
+    "parentName": "R3851-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     3851
+    ],
+    "time": {
+     "end": "2026-12-28T18:00:00.000+0100",
+     "start": "2026-12-28T15:18:42.000+0100"
+    },
+    "title": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >"
    },
    {
     "alertCause": "undefined alert cause",
@@ -564,6 +2992,849 @@
      "start": "2026-12-25T00:00:24.000+0100"
     },
     "title": "Bauarbeiten\nBetrieb ab Vivariumstraße 2"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >",
+    "name": "R44-0",
+    "owner": "WL",
+    "parentName": "R44-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     44
+    ],
+    "time": {
+     "end": "2026-12-28T18:00:00.000+0100",
+     "start": "2026-12-28T15:18:43.000+0100"
+    },
+    "title": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Verkehrsunfall\nBetrieb ab Franz- Josefs-Bahnhof S",
+    "name": "R458-112",
+    "owner": "WL",
+    "parentName": "R458-112",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "12"
+    ],
+    "relatedStops": [
+     458
+    ],
+    "time": {
+     "end": "2026-12-28T16:02:00.000+0100",
+     "start": "2026-12-28T15:03:39.000+0100"
+    },
+    "title": "Verkehrsunfall\nBetrieb ab Franz- Josefs-Bahnhof S"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >",
+    "name": "R46-0",
+    "owner": "WL",
+    "parentName": "R46-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     46
+    ],
+    "time": {
+     "end": "2026-12-28T18:00:00.000+0100",
+     "start": "2026-12-28T15:18:43.000+0100"
+    },
+    "title": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >",
+    "name": "R47-0",
+    "owner": "WL",
+    "parentName": "R47-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     47
+    ],
+    "time": {
+     "end": "2026-12-28T18:00:00.000+0100",
+     "start": "2026-12-28T15:18:43.000+0100"
+    },
+    "title": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >",
+    "name": "R49-0",
+    "owner": "WL",
+    "parentName": "R49-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     49
+    ],
+    "time": {
+     "end": "2026-12-28T18:00:00.000+0100",
+     "start": "2026-12-28T15:18:43.000+0100"
+    },
+    "title": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >",
+    "name": "R5062-0",
+    "owner": "WL",
+    "parentName": "R5062-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     5062
+    ],
+    "time": {
+     "end": "2026-12-28T18:00:00.000+0100",
+     "start": "2026-12-28T15:18:43.000+0100"
+    },
+    "title": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >",
+    "name": "R51-0",
+    "owner": "WL",
+    "parentName": "R51-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     51
+    ],
+    "time": {
+     "end": "2026-12-28T18:00:00.000+0100",
+     "start": "2026-12-28T15:18:43.000+0100"
+    },
+    "title": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >",
+    "name": "R5403-0",
+    "owner": "WL",
+    "parentName": "R5403-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     5403
+    ],
+    "time": {
+     "end": "2026-12-28T18:00:00.000+0100",
+     "start": "2026-12-28T15:18:42.000+0100"
+    },
+    "title": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >",
+    "name": "R5545-0",
+    "owner": "WL",
+    "parentName": "R5545-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     5545
+    ],
+    "time": {
+     "end": "2026-12-28T18:00:00.000+0100",
+     "start": "2026-12-28T15:18:42.000+0100"
+    },
+    "title": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >",
+    "name": "R5568-0",
+    "owner": "WL",
+    "parentName": "R5568-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     5568
+    ],
+    "time": {
+     "end": "2026-12-28T18:00:00.000+0100",
+     "start": "2026-12-28T15:18:42.000+0100"
+    },
+    "title": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >",
+    "name": "R5569-0",
+    "owner": "WL",
+    "parentName": "R5569-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     5569
+    ],
+    "time": {
+     "end": "2026-12-28T18:00:00.000+0100",
+     "start": "2026-12-28T15:18:42.000+0100"
+    },
+    "title": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >",
+    "name": "R5573-0",
+    "owner": "WL",
+    "parentName": "R5573-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     5573
+    ],
+    "time": {
+     "end": "2026-12-28T18:00:00.000+0100",
+     "start": "2026-12-28T15:18:42.000+0100"
+    },
+    "title": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >",
+    "name": "R5607-0",
+    "owner": "WL",
+    "parentName": "R5607-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     5607
+    ],
+    "time": {
+     "end": "2026-12-28T18:00:00.000+0100",
+     "start": "2026-12-28T15:18:43.000+0100"
+    },
+    "title": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >",
+    "name": "R5692-0",
+    "owner": "WL",
+    "parentName": "R5692-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     5692
+    ],
+    "time": {
+     "end": "2026-12-28T18:00:00.000+0100",
+     "start": "2026-12-28T15:18:43.000+0100"
+    },
+    "title": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >",
+    "name": "R5704-0",
+    "owner": "WL",
+    "parentName": "R5704-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     5704
+    ],
+    "time": {
+     "end": "2026-12-28T18:00:00.000+0100",
+     "start": "2026-12-28T15:18:43.000+0100"
+    },
+    "title": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >",
+    "name": "R5707-0",
+    "owner": "WL",
+    "parentName": "R5707-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     5707
+    ],
+    "time": {
+     "end": "2026-12-28T18:00:00.000+0100",
+     "start": "2026-12-28T15:18:43.000+0100"
+    },
+    "title": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >",
+    "name": "R5710-0",
+    "owner": "WL",
+    "parentName": "R5710-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     5710
+    ],
+    "time": {
+     "end": "2026-12-28T18:00:00.000+0100",
+     "start": "2026-12-28T15:18:43.000+0100"
+    },
+    "title": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >",
+    "name": "R5775-0",
+    "owner": "WL",
+    "parentName": "R5775-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     5775
+    ],
+    "time": {
+     "end": "2026-12-28T18:00:00.000+0100",
+     "start": "2026-12-28T15:18:45.000+0100"
+    },
+    "title": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >",
+    "name": "R5789-0",
+    "owner": "WL",
+    "parentName": "R5789-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     5789
+    ],
+    "time": {
+     "end": "2026-12-28T18:00:00.000+0100",
+     "start": "2026-12-28T15:18:45.000+0100"
+    },
+    "title": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >",
+    "name": "R5790-0",
+    "owner": "WL",
+    "parentName": "R5790-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     5790
+    ],
+    "time": {
+     "end": "2026-12-28T18:00:00.000+0100",
+     "start": "2026-12-28T15:18:45.000+0100"
+    },
+    "title": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >",
+    "name": "R5943-0",
+    "owner": "WL",
+    "parentName": "R5943-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     5943
+    ],
+    "time": {
+     "end": "2026-12-28T18:00:00.000+0100",
+     "start": "2026-12-28T15:18:35.000+0100"
+    },
+    "title": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >",
+    "name": "R603-0",
+    "owner": "WL",
+    "parentName": "R603-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     603
+    ],
+    "time": {
+     "end": "2026-12-28T18:00:00.000+0100",
+     "start": "2026-12-28T15:18:42.000+0100"
+    },
+    "title": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >",
+    "name": "R604-0",
+    "owner": "WL",
+    "parentName": "R604-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     604
+    ],
+    "time": {
+     "end": "2026-12-28T18:00:00.000+0100",
+     "start": "2026-12-28T15:18:42.000+0100"
+    },
+    "title": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >",
+    "name": "R605-0",
+    "owner": "WL",
+    "parentName": "R605-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     605
+    ],
+    "time": {
+     "end": "2026-12-28T18:00:00.000+0100",
+     "start": "2026-12-28T15:18:42.000+0100"
+    },
+    "title": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >",
+    "name": "R612-0",
+    "owner": "WL",
+    "parentName": "R612-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     612
+    ],
+    "time": {
+     "end": "2026-12-28T18:00:00.000+0100",
+     "start": "2026-12-28T15:18:42.000+0100"
+    },
+    "title": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >",
+    "name": "R613-0",
+    "owner": "WL",
+    "parentName": "R613-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     613
+    ],
+    "time": {
+     "end": "2026-12-28T18:00:00.000+0100",
+     "start": "2026-12-28T15:18:42.000+0100"
+    },
+    "title": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >",
+    "name": "R614-0",
+    "owner": "WL",
+    "parentName": "R614-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     614
+    ],
+    "time": {
+     "end": "2026-12-28T18:00:00.000+0100",
+     "start": "2026-12-28T15:18:42.000+0100"
+    },
+    "title": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >",
+    "name": "R658-0",
+    "owner": "WL",
+    "parentName": "R658-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     658
+    ],
+    "time": {
+     "end": "2026-12-28T18:00:00.000+0100",
+     "start": "2026-12-28T15:18:41.000+0100"
+    },
+    "title": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >",
+    "name": "R659-0",
+    "owner": "WL",
+    "parentName": "R659-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     659
+    ],
+    "time": {
+     "end": "2026-12-28T18:00:00.000+0100",
+     "start": "2026-12-28T15:18:41.000+0100"
+    },
+    "title": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >",
+    "name": "R7-0",
+    "owner": "WL",
+    "parentName": "R7-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     7
+    ],
+    "time": {
+     "end": "2026-12-28T18:00:00.000+0100",
+     "start": "2026-12-28T15:18:43.000+0100"
+    },
+    "title": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >",
+    "name": "R7548-0",
+    "owner": "WL",
+    "parentName": "R7548-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     7548
+    ],
+    "time": {
+     "end": "2026-12-28T18:00:00.000+0100",
+     "start": "2026-12-28T15:18:42.000+0100"
+    },
+    "title": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >",
+    "name": "R8044-0",
+    "owner": "WL",
+    "parentName": "R8044-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     8044
+    ],
+    "time": {
+     "end": "2026-12-28T18:00:00.000+0100",
+     "start": "2026-12-28T15:18:42.000+0100"
+    },
+    "title": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >",
+    "name": "R8045-0",
+    "owner": "WL",
+    "parentName": "R8045-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     8045
+    ],
+    "time": {
+     "end": "2026-12-28T18:00:00.000+0100",
+     "start": "2026-12-28T15:18:42.000+0100"
+    },
+    "title": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >",
+    "name": "R8054-0",
+    "owner": "WL",
+    "parentName": "R8054-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     8054
+    ],
+    "time": {
+     "end": "2026-12-28T18:00:00.000+0100",
+     "start": "2026-12-28T15:18:42.000+0100"
+    },
+    "title": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >",
+    "name": "R8055-0",
+    "owner": "WL",
+    "parentName": "R8055-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     8055
+    ],
+    "time": {
+     "end": "2026-12-28T18:00:00.000+0100",
+     "start": "2026-12-28T15:18:42.000+0100"
+    },
+    "title": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >",
+    "name": "R8507-0",
+    "owner": "WL",
+    "parentName": "R8507-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     8507
+    ],
+    "time": {
+     "end": "2026-12-28T18:00:00.000+0100",
+     "start": "2026-12-28T15:18:42.000+0100"
+    },
+    "title": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >",
+    "name": "R8535-0",
+    "owner": "WL",
+    "parentName": "R8535-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     8535
+    ],
+    "time": {
+     "end": "2026-12-28T18:00:00.000+0100",
+     "start": "2026-12-28T15:18:42.000+0100"
+    },
+    "title": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >",
+    "name": "R8647-0",
+    "owner": "WL",
+    "parentName": "R8647-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     8647
+    ],
+    "time": {
+     "end": "2026-12-28T18:00:00.000+0100",
+     "start": "2026-12-28T15:18:44.000+0100"
+    },
+    "title": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >",
+    "name": "R8648-0",
+    "owner": "WL",
+    "parentName": "R8648-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     8648
+    ],
+    "time": {
+     "end": "2026-12-28T18:00:00.000+0100",
+     "start": "2026-12-28T15:18:44.000+0100"
+    },
+    "title": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >",
+    "name": "R8683-0",
+    "owner": "WL",
+    "parentName": "R8683-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     8683
+    ],
+    "time": {
+     "end": "2026-12-28T18:00:00.000+0100",
+     "start": "2026-12-28T15:18:44.000+0100"
+    },
+    "title": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >",
+    "name": "R8685-0",
+    "owner": "WL",
+    "parentName": "R8685-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     8685
+    ],
+    "time": {
+     "end": "2026-12-28T18:00:00.000+0100",
+     "start": "2026-12-28T15:18:44.000+0100"
+    },
+    "title": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >",
+    "name": "R8733-0",
+    "owner": "WL",
+    "parentName": "R8733-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     8733
+    ],
+    "time": {
+     "end": "2026-12-28T18:00:00.000+0100",
+     "start": "2026-12-28T15:18:44.000+0100"
+    },
+    "title": "**Störung U2**\nKein Betrieb zwischen Rathaus > und Schottenring >"
    },
    {
     "alertCause": "undefined alert cause",
