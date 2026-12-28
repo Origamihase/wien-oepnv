@@ -386,14 +386,34 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
-    "title": "1A: Fahrtbehinderung wegen Polizeieinsatz",
-    "description": "Fahrtbehinderung\nwegen Polizeieinsatz",
+    "title": "59A: Verkehrsunfall",
+    "description": "Linie 59A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsunfall.",
     "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "1728d250973f2515460b23b3c697922114d90ab90874f000d040c5e6b86cfa5e",
-    "pubDate": "2026-12-28T18:47:33+01:00",
-    "starts_at": "2026-12-28T18:48:34+01:00",
-    "ends_at": "2026-12-28T19:58:00+01:00",
-    "_identity": "wl|störung|L=1A|D=2026-12-28|TK=polizeieinsatz"
+    "guid": "c1ce89fc07a31460a53947346c1d250614e6661635d844985802869cc35c9214",
+    "pubDate": "2026-12-28T19:38:00+01:00",
+    "starts_at": "2026-12-28T19:38:00+01:00",
+    "ends_at": null,
+    "_identity": "wl|störung|L=59A|D=2026-12-28|TK=59a verkehrsunfall",
+    "_wl_ids": [
+      "I20261228-0025"
+    ],
+    "_incident_start": "2026-12-28T19:38:00+01:00"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
+    "title": "63A: Rettungseinsatz",
+    "description": "Linie 63A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Rettungseinsatz.",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "91d669c1fbe32bfc275e4e4defa8ceccd4bb34a47aefba98017f28a1c74921ba",
+    "pubDate": "2026-12-28T19:35:00+01:00",
+    "starts_at": "2026-12-28T19:35:00+01:00",
+    "ends_at": null,
+    "_identity": "wl|störung|L=63A|D=2026-12-28|TK=rettungseinsatz",
+    "_wl_ids": [
+      "I20261228-0024"
+    ],
+    "_incident_start": "2026-12-28T19:35:00+01:00"
   },
   {
     "source": "Wiener Linien",

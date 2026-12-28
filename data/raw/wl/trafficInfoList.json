@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261228-0023-F01"
+    "trafficInfoNameList": "I20261228-0024, I20261228-0025"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R293-474, R3886-480, R2910-401, R2915-401, R2904-401, R2964-138, R1213-138, R188-138, R213-138, R214-138, R215-138, R216-138, R1216-138, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R293-474, R3886-480, R2964-138, R188-138, R1213-138, R214-138, R215-138, R216-138, R213-138, R1216-138, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -25,51 +25,92 @@
   ],
   "trafficInfos": [
    {
-    "alertCause": "demonstration",
-    "alertCauseId": 122,
+    "alertCause": "emergency medical services",
+    "alertCauseId": 14,
     "attributes": {
      "relatedLineTypes": {
-      "38": "ptTram"
+      "63A": "ptBusCity"
      }
     },
-    "description": "Linie 38: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 38: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "description": "Linie 63A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Rettungseinsatz.",
+    "descriptionHTML": "<p>Linie 63A:<br>Unregelmäßige Intervalle in beiden Richtungen.</p><p>Grund: Rettungseinsatz.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p>Linie 38: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 38: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "38: Demonstration"
+       "descriptionHtml": "<p>Linie 63A:<br>Unregelmäßige Intervalle in beiden Richtungen.</p><p>Grund: Rettungseinsatz.</p>",
+       "descriptionPlain": "Linie 63A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Rettungseinsatz.",
+       "title": "63A: Rettungseinsatz"
       }
      }
     ],
-    "location": "Währinger Straße",
-    "name": "I20261228-0023-F01",
+    "name": "I20261228-0024",
     "owner": "WL",
-    "parentName": "I20261228-0023",
+    "parentName": "I20261228-0024",
     "priority": "1",
-    "reasonId": 22,
-    "reasonName": "Demonstration",
+    "reasonId": 9,
+    "reasonName": "Rettungseinsatz",
     "refTrafficInfoCategoryId": 2,
     "relatedLines": [
-     "38"
+     "63A"
     ],
     "relatedLinesDetails": [
      {
-      "lineId": 138,
-      "lineName": "38",
-      "vehicleType": "ptTram"
+      "lineId": 463,
+      "lineName": "63A",
+      "vehicleType": "ptBusCity"
      }
     ],
-    "status": "resolved",
+    "status": "active",
     "time": {
-     "created": "2026-12-28T19:19:00.000+0100",
-     "end": "2026-12-28T19:29:00.000+0100",
-     "lastUpdate": "2026-12-28T19:29:00.000+0100",
-     "resume": "2026-12-28T19:29:00.000+0100",
-     "start": "2026-12-28T19:17:00.000+0100"
+     "created": "2026-12-28T19:36:00.000+0100",
+     "lastUpdate": "2026-12-28T19:36:00.000+0100",
+     "start": "2026-12-28T19:35:00.000+0100"
     },
-    "title": "38: Demonstration"
+    "title": "63A: Rettungseinsatz"
+   },
+   {
+    "alertCause": "accident",
+    "alertCauseId": 77,
+    "attributes": {
+     "relatedLineTypes": {
+      "59A": "ptBusCity"
+     }
+    },
+    "description": "Linie 59A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsunfall.",
+    "descriptionHTML": "<p>Linie 59A:<br>Unregelmäßige Intervalle in beiden Richtungen.</p><p>Grund: Verkehrsunfall.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 59A:<br>Unregelmäßige Intervalle in beiden Richtungen.</p><p>Grund: Verkehrsunfall.</p>",
+       "descriptionPlain": "Linie 59A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsunfall.",
+       "title": "59A: Verkehrsunfall"
+      }
+     }
+    ],
+    "name": "I20261228-0025",
+    "owner": "WL",
+    "parentName": "I20261228-0025",
+    "priority": "1",
+    "reasonId": 12,
+    "reasonName": "Verkehrsunfall",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "59A"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 459,
+      "lineName": "59A",
+      "vehicleType": "ptBusCity"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-28T19:38:00.000+0100",
+     "lastUpdate": "2026-12-28T19:38:00.000+0100",
+     "start": "2026-12-28T19:38:00.000+0100"
+    },
+    "title": "59A: Verkehrsunfall"
    },
    {
     "alertCause": "undefined alert cause",
@@ -231,75 +272,6 @@
      "start": "2026-12-28T19:17:06.000+0100"
     },
     "title": "Fahrtbehinderung\nwegen Demonstration"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nwegen Polizeieinsatz",
-    "name": "R2904-401",
-    "owner": "WL",
-    "parentName": "R2904-401",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "1A"
-    ],
-    "relatedStops": [
-     2904
-    ],
-    "time": {
-     "end": "2026-12-28T19:58:00.000+0100",
-     "start": "2026-12-28T18:48:34.000+0100"
-    },
-    "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nwegen Polizeieinsatz",
-    "name": "R2910-401",
-    "owner": "WL",
-    "parentName": "R2910-401",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "1A"
-    ],
-    "relatedStops": [
-     2910
-    ],
-    "time": {
-     "end": "2026-12-28T19:46:00.000+0100",
-     "start": "2026-12-28T18:47:33.000+0100"
-    },
-    "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nwegen Polizeieinsatz",
-    "name": "R2915-401",
-    "owner": "WL",
-    "parentName": "R2915-401",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "1A"
-    ],
-    "relatedStops": [
-     2915
-    ],
-    "time": {
-     "end": "2026-12-28T19:52:00.000+0100",
-     "start": "2026-12-28T18:48:34.000+0100"
-    },
-    "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
    },
    {
     "alertCause": "undefined alert cause",
