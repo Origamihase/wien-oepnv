@@ -6,7 +6,7 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261228-0024"
+    "trafficInfoNameList": "I20261228-0024, I20261228-0026"
    },
    {
     "id": 3,
@@ -63,10 +63,59 @@
     "status": "active",
     "time": {
      "created": "2026-12-28T19:36:00.000+0100",
-     "lastUpdate": "2026-12-28T19:36:00.000+0100",
+     "end": "2026-12-28T21:04:00.000+0100",
+     "lastUpdate": "2026-12-28T20:38:00.000+0100",
      "start": "2026-12-28T19:35:00.000+0100"
     },
     "title": "63A: Rettungseinsatz"
+   },
+   {
+    "alertCause": "emergency medical services",
+    "alertCauseId": 14,
+    "attributes": {
+     "relatedLineTypes": {
+      "U3": "ptMetro"
+     }
+    },
+    "description": "Linie U3: Unregelmäßige Intervalle in beiden Richtungen. Grund: Rettungseinsatz.",
+    "descriptionHTML": "<p><strong>Linie U3:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Rettungseinsatz.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p><strong>Linie U3:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Rettungseinsatz.</p>",
+       "descriptionPlain": "Linie U3: Unregelmäßige Intervalle in beiden Richtungen. Grund: Rettungseinsatz.",
+       "title": "U3: Rettungseinsatz"
+      }
+     }
+    ],
+    "name": "I20261228-0026",
+    "owner": "WL",
+    "parentName": "I20261228-0026",
+    "priority": "1",
+    "reasonId": 9,
+    "reasonName": "Rettungseinsatz",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "U3"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 303,
+      "lineName": "U3",
+      "vehicleType": "ptMetro"
+     }
+    ],
+    "relatedStops": [
+     4935
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-28T20:52:00.000+0100",
+     "lastUpdate": "2026-12-28T20:52:00.000+0100",
+     "resume": "2026-12-28T20:50:00.000+0100",
+     "start": "2026-12-28T20:50:00.000+0100"
+    },
+    "title": "U3: Rettungseinsatz"
    },
    {
     "alertCause": "undefined alert cause",
