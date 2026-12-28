@@ -374,6 +374,22 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
+    "title": "5/12: Verkehrsunfall",
+    "description": "Linie 5: Fahrtbehinderung in Richtung Praterstern S U. Linie 12: Fahrtbehinderung in Richtung Hillerstraße. Ersatz: Linien U4, U6. Voraussichtliche Dauer: 16:00 Uhr. Grund: Verkehrsunfall im Bereich Spitalgasse # Tendlergasse.",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "ecb43b7286fcaae6b1cc5f9a87ce1ce8b4e61a8b15f64825ec5895c9be2ee5c4",
+    "pubDate": "2026-12-28T14:49:00+01:00",
+    "starts_at": "2026-12-28T14:49:00+01:00",
+    "ends_at": null,
+    "_identity": "wl|störung|L=12,5|D=2026-12-28|TK=5 12 verkehrsunfall",
+    "_wl_ids": [
+      "I20261228-0013"
+    ],
+    "_incident_start": "2026-12-28T14:49:00+01:00"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
     "title": "18: Haltestelle Stadionbrücke im Rahmen des Straßenbahn-Neubaus der Linie 18 aufgelassen. Bitte auf nahegelegene Haltestellen ausweichen.",
     "description": "Haltestelle Stadionbrücke im Rahmen des Straßenbahn-Neubaus der Linie 18 aufgelassen. Bitte auf nahegelegene Haltestellen ausweichen.",
     "link": "https://www.wienerlinien.at/betriebsinfo",
@@ -402,22 +418,6 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
-    "title": "41: Rettungseinsatz",
-    "description": "Linie 41: Unregelmäßige Intervalle in Richtung Schottentor U. Grund: Rettungseinsatz.",
-    "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "1b9880e738badf2ab93ca803b6161595a319b82ea03cebf2c5ff834226e92cd8",
-    "pubDate": "2026-12-28T14:23:00+01:00",
-    "starts_at": "2026-12-28T14:23:00+01:00",
-    "ends_at": null,
-    "_identity": "wl|störung|L=41|D=2026-12-28|TK=rettungseinsatz",
-    "_wl_ids": [
-      "I20261228-0012"
-    ],
-    "_incident_start": "2026-12-28T14:23:00+01:00"
-  },
-  {
-    "source": "Wiener Linien",
-    "category": "Störung",
     "title": "74A: Einstieg Leberstraße vor S-Bahn-Gebäude",
     "description": "Bauarbeiten\nEinstieg Leberstraße vor S-Bahn-Gebäude",
     "link": "https://www.wienerlinien.at/betriebsinfo",
@@ -442,30 +442,14 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
-    "title": "U1: Polizeieinsatz",
-    "description": "Linie U1: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "title": "U2: Stellwerksstörung",
+    "description": "Die Linie U2 fährt derzeit nicht zwischen Rathaus und Schottenring. Ersatz: Linien D, 1 und 71. Voraussichtliche Dauer: Nicht absehbar. Grund: Stellwerksstörung im Haltestellenbereich Volkstheater.",
     "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "2fd34130689e264be35e2fe5c2a3b881400e4330803f8a22ce905e991a01ca49",
-    "pubDate": "2026-12-28T13:00:00+01:00",
-    "starts_at": "2026-12-28T13:00:00+01:00",
-    "ends_at": null,
-    "_identity": "wl|störung|L=U1|D=2026-12-28|TK=polizeieinsatz",
-    "_wl_ids": [
-      "I20261228-0009"
-    ],
-    "_incident_start": "2026-12-28T13:00:00+01:00"
-  },
-  {
-    "source": "Wiener Linien",
-    "category": "Störung",
-    "title": "U2: Betriebsstörung",
-    "description": "Die Linie U2 fährt derzeit nicht zwischen Rathaus und Schottenring. Ersatz: Linien D, 1 und 71. Voraussichtliche Dauer: 14:40 Uhr. Grund: Betriebsstörung im Haltestellenbereich Volkstheater.",
-    "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "fa04221bd15b193d8657be6bfd7aa78af1d8f7ab3d7531c08dad9bdbffc87aa4",
+    "guid": "90e107028fc382cf0b2e14e1f1446439ca8d94640f7afb544603332293275dff",
     "pubDate": "2026-12-28T14:16:00+01:00",
     "starts_at": "2026-12-28T14:16:00+01:00",
     "ends_at": null,
-    "_identity": "wl|störung|L=U2|D=2026-12-28|TK=u2 betriebsstörung",
+    "_identity": "wl|störung|L=U2|D=2026-12-28|TK=u2 stellwerksstörung",
     "_wl_ids": [
       "I20261228-0010"
     ],

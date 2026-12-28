@@ -2,5 +2,58 @@
  "version": 1,
  "description": "Display-board tickers (stoerungkurz) of Wiener-Linien incidents WL marked resolved. src/providers/wl_resolved.py drops them while WL still sends them; key = name|start|title. owners: name|start of each ticker -> the incident its start dates, the ticker's title then and, for a ticker rewritten for a newer incident, that incident's begin (rewritten_starts).",
  "tickers": [],
- "owners": {}
+ "owners": {
+  "R2203-112|2026-12-28T14:51:09.000+0100": {
+   "incident": "I20261228-0013",
+   "title": "Fahrtbehinderung\nVerkehrsunfall"
+  },
+  "R381-105|2026-12-28T14:58:09.000+0100": {
+   "incident": "I20261228-0013",
+   "title": "Fahrtbehinderung\nVerkehrsunfall"
+  },
+  "R382-105|2026-12-28T14:58:09.000+0100": {
+   "incident": "I20261228-0013",
+   "title": "Fahrtbehinderung\nVerkehrsunfall"
+  },
+  "R382-112|2026-12-28T14:51:08.000+0100": {
+   "incident": "I20261228-0013",
+   "title": "Fahrtbehinderung\nVerkehrsunfall"
+  },
+  "R383-105|2026-12-28T14:58:09.000+0100": {
+   "incident": "I20261228-0013",
+   "title": "Fahrtbehinderung\nVerkehrsunfall"
+  },
+  "R383-112|2026-12-28T14:51:08.000+0100": {
+   "incident": "I20261228-0013",
+   "title": "Fahrtbehinderung\nVerkehrsunfall"
+  },
+  "R384-105|2026-12-28T14:58:09.000+0100": {
+   "incident": "I20261228-0013",
+   "title": "Fahrtbehinderung\nVerkehrsunfall"
+  },
+  "R384-112|2026-12-28T14:51:08.000+0100": {
+   "incident": "I20261228-0013",
+   "title": "Fahrtbehinderung\nVerkehrsunfall"
+  },
+  "R385-105|2026-12-28T14:58:09.000+0100": {
+   "incident": "I20261228-0013",
+   "title": "Fahrtbehinderung\nVerkehrsunfall"
+  },
+  "R385-112|2026-12-28T14:51:08.000+0100": {
+   "incident": "I20261228-0013",
+   "title": "Fahrtbehinderung\nVerkehrsunfall"
+  },
+  "R386-105|2026-12-28T14:58:09.000+0100": {
+   "incident": "I20261228-0013",
+   "title": "Fahrtbehinderung\nVerkehrsunfall"
+  },
+  "R386-112|2026-12-28T14:51:08.000+0100": {
+   "incident": "I20261228-0013",
+   "title": "Fahrtbehinderung\nVerkehrsunfall"
+  },
+  "R387-112|2026-12-28T14:51:08.000+0100": {
+   "incident": "I20261228-0013",
+   "title": "Fahrtbehinderung\nVerkehrsunfall"
+  }
+ }
 }
