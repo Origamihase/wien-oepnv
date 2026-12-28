@@ -1,24 +1,28 @@
 {
  "version": 1,
  "description": "Feed-Wächter (scripts/feed_watch.py): the rules the last Update run broke, with the state the next run needs. A finding is a note; the feed is never changed. See docs/reference/feed_watch.md.",
- "updated": "2026-12-28T16:33:14.654546+00:00",
- "built": "2026-12-28T17:33:01+01:00",
+ "updated": "2026-12-28T17:06:19.239769+00:00",
+ "built": "2026-12-28T18:06:06+01:00",
  "findings": [],
  "rules": {},
  "previous_feed": {
-  "built": "2026-12-28T17:33:01+01:00",
+  "built": "2026-12-28T18:06:06+01:00",
   "items": [
+   {
+    "title": "U4: Betriebsstörung",
+    "time_line": "Seit 18:04"
+   },
+   {
+    "title": "17A: Polizeieinsatz",
+    "time_line": "Seit 17:50"
+   },
    {
     "title": "96A: Verkehrsunfall",
     "time_line": "Seit 17:26"
    },
    {
-    "title": "37: Falschparker",
-    "time_line": "Seit 17:29"
-   },
-   {
-    "title": "U2: **Störung U2** Kein Betrieb zwischen Rathaus und Schottenring",
-    "time_line": "Seit 14:16"
+    "title": "U3: Verspätungen",
+    "time_line": "Seit 18:00"
    },
    {
     "title": "U6: Neue Donau Bahnsteigsanierung",
@@ -43,35 +47,11 @@
    {
     "title": "80A: ÖBB-Bauarbeiten",
     "time_line": "Seit 20.10."
-   },
-   {
-    "title": "1A/3A: Schwertgasse",
-    "time_line": "Seit 09.10."
    }
   ]
  },
  "seit_zu_frueh": [],
  "samples": [
-  {
-   "t": "2026-12-21T17:00:59.980424+00:00",
-   "raw": {
-    "wl-stoerungen": 19,
-    "wl-hinweise": 48,
-    "oebb": 135,
-    "baustellen-linien": 30,
-    "baustellen-punkte": 7
-   },
-   "discarded": {
-    "wl": 14,
-    "oebb": 114,
-    "baustellen": 33
-   },
-   "cache": {
-    "baustellen": 2,
-    "oebb": 9,
-    "wl": 48
-   }
-  },
   {
    "t": "2026-12-21T17:30:51.356421+00:00",
    "raw": {
@@ -6791,19 +6771,37 @@
     "oebb": 11,
     "wl": 39
    }
+  },
+  {
+   "t": "2026-12-28T17:06:19.239769+00:00",
+   "raw": {
+    "wl-stoerungen": 14,
+    "wl-hinweise": 40,
+    "oebb": 140,
+    "baustellen-linien": 27,
+    "baustellen-punkte": 7
+   },
+   "discarded": {
+    "wl": 8,
+    "oebb": 116,
+    "baustellen": 30
+   },
+   "cache": {
+    "baustellen": 2,
+    "oebb": 11,
+    "wl": 40
+   }
   }
  ],
  "fetch": {
   "wl": {
-   "last_ok": "2026-12-28T16:33:14.654546+00:00"
+   "last_ok": "2026-12-28T17:06:19.239769+00:00"
   },
   "oebb": {
-   "last_ok": "2026-12-28T16:33:14.654546+00:00"
+   "last_ok": "2026-12-28T17:06:19.239769+00:00"
   },
   "baustellen": {
-   "last_ok": "2026-12-28T16:11:15.140370+00:00",
-   "last_exit": 3,
-   "failing_since": "2026-12-28T16:33:14.654546+00:00"
+   "last_ok": "2026-12-28T17:06:19.239769+00:00"
   }
  }
 }
