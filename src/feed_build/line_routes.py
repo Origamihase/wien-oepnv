@@ -23,10 +23,11 @@ and the model gets one glossary placeholder for the noun phrase, article and
 line codes included: "die Strecke der Linien 43 und 9" becomes "the route of
 lines 43 and 9", "(Strecke Linien O und 18)" becomes "(route of lines O and
 18)"; the number of each German noun decides "route(s)" and "line(s)". The
-preposition in front stays with the model ("über" → "over", "via"), so the
-phrase keeps its place in the sentence: with "über die" inside the
-placeholder the model moved it in front of the verb ("line N46 via line 48A
-is redirected"). Without a line code after the noun nothing changes.
+preposition in front stays with the model, so the phrase keeps its place in
+the sentence: with "über die" inside the placeholder the model moved it in
+front of the verb ("line N46 via line 48A is redirected"). Where it writes
+"over", ``en_repairs._route_via`` makes it "via". Without a line code after
+the noun nothing changes.
 """
 
 from __future__ import annotations

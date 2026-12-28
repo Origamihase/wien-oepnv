@@ -301,7 +301,7 @@ Tests):
 | `translator` | Übersetzungsmodell: Laden, Status, Dienst-Komposita; Besitzer von `_TRANSLATION_STATE` |
 | `masking` | Maskierung von Entitäten (Haltestellen, Linien, Marken) vor dem Modelllauf |
 | `pretranslate` | Deutsche Normalisierung vor der Übersetzung, Label-Records ohne Modell |
-| `en_repairs` | Englische Nachreparaturen (Artikel, Großschreibung, Anführungszeichen) |
+| `en_repairs` | Englische Nachreparaturen (Artikel, „via“, Großschreibung, Anführungszeichen) |
 | `model_pass` | Modelllauf eines Textes und Prüfung auf Platzhalterreste |
 | `en_templates` | Nicht rekursive EN-Vorlagen für ÖBB- und WL-Sätze |
 | `translate_run` | Die Rekursion um `_translate_text_attempt` |

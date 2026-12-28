@@ -254,6 +254,28 @@ Nach dem Modelllauf wird nicht blind vertraut:
 * `_fix_glossary_articles` gleicht `a`/`an` an das Wort an, das das Glossar
   eingesetzt hat. Das Modell macht dabei nichts falsch: es sah den
   Platzhalter, nicht das Ergebnis.
+* **„über“ vor einem Weg heißt „via“ (seit 2026-12-28).** Für „Umleitung
+  über Linie 9“ schreibt das Modell mal „via“, mal „over“, je nach Text. „over“
+  heißt, dass etwas darüber liegt oder fährt. Von 309 verschiedenen Texten
+  mit einer solchen Stelle, die der EN-Feed seit Mai gezeigt hat, trugen 103
+  „over“ („diversion over lines 9 and 42“). `_route_via` macht daraus „via“,
+  wo der deutsche Text einen Weg nennt: Hinter „über“ steht ein geschützter
+  Name, eine Linie, eine Strecke oder ein Wort, das das Modell unverändert
+  übernommen hat („O“, „A23“, „Kai“), und dasselbe steht englisch hinter
+  „over“. Ein Wort, das es übersetzt hat, ist kein Name („über das
+  Wochenende“ → „over the weekend“). Das „over“ des Modells bleibt auch in
+  diesen Fällen:
+  * „über der …“ und „über … hinaus“;
+  * eine einzelne Zahl, denn sie kann eine Menge sein („über 20 Minuten“).
+    Bloße Liniennummern schreibt WL nur in Reihen („über 9 und 42“);
+  * vier Monate, der Advent und Halloween, die in beiden Sprachen gleich
+    heißen;
+  * eine Brücke („die Brücke über die Triester Straße“). Hinter einem Wort
+    der Strecke gehört ihr Name zum Weg („ab Marienbrücke über Linie 1“).
+
+  Gemessen am 28.12. mit dem echten Modell an 1.692 Antworten auf
+  gespeicherte Texte: 373 geändert, jede nennt einen Weg
+  (`tests/test_en_route_via.py`).
 * `_capitalise_sentence_start` hebt den ersten Buchstaben von Titelrumpf
   und Beschreibung an: Glossar-Substantive sind klein, weil sie auch
   mitten im Satz stehen; am Satzanfang liest sich das als Tippfehler.

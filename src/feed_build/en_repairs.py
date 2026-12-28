@@ -12,12 +12,12 @@ from ..feed.glossary import _GLOSSARY_BASE, _GLOSSARY_BY_CATEGORY, _GLOSSARY_BY_
 
 from .base import _LINE_PREFIX_RE
 from .entities import _STREET_SUFFIX_RE
-from .placeholders import _MASK_WORD_CHAR_RE
+from .placeholders import _MASK_WORD_CHAR_RE, _UNMASK_PLACEHOLDER_RE
 
 __all__ = [
     "_agreeing_article", "_ARTICLE_BEFORE_STREET_RE", "_street_names_nominative", "_drop_article_before_street",
     "_drop_article_before_line", "_fix_glossary_articles", "_entities_dropped_by_translation",
-    "_redirected_towards", "_cause_due_to", "_english_weekdays_capitalised", "_capitalise_title_body",
+    "_redirected_towards", "_route_via", "_cause_due_to", "_english_weekdays_capitalised", "_capitalise_title_body",
     "_capitalise_sentence_start", "_capitalise_glossary_after_stop", "_drop_unpaired_quote",
 ]
 
@@ -230,6 +230,82 @@ def _redirected_towards(masked_text: str, english: str) -> str:
     if "in Richtung" not in masked_text or "umgeleitet" not in masked_text:
         return english
     return _REDIRECTED_TO_RE.sub(r"\1 towards ", english)
+
+
+# "Umleitung über Linie 9" names the way a line takes, in English "via line 9".
+# The model writes "via" or "over" for it, from one input to the next: of the
+# 309 different texts with such a place that the EN feed published from May to
+# 2026-12-28, 103 read "over" ("diversion over lines 9 and 42"), which is what a
+# bridge does to a street. The German says which words name the way: behind
+# "über" stands a shielded name, line or route phrase, or a word the model kept
+# as it was ("O", "A23", "Kai"). A word it translated is no name ("über das
+# Wochenende" → "over the weekend"). The model's "over" stays where the German
+# says something else:
+#
+# * "über der Linie U4" is above it, "über Baumgarten hinaus" is beyond it;
+# * a number of its own may be an amount ("über 20 Minuten", "über 200m"). WL
+#   writes bare line numbers in a row only ("über 9 und 42", "über 18+71");
+# * a bridge passes over the street ("die Brücke der Linie U6 über die
+#   Heiligenstädter Straße"). The name of a bridge that ends a part of the
+#   route has a route word in front of it ("ab Marienbrücke über Linie 1",
+#   "Am Heumarkt # Große Ungarbrücke über …");
+# * four months, Advent and Halloween are the same word in both languages
+#   ("über den August").
+_WAY: str = rf"(?:{_UNMASK_PLACEHOLDER_RE.pattern}|[A-ZÄÖÜ\d][\w-]*)"
+_UEBER_WAY_RE: re.Pattern[str] = re.compile(
+    r"(?<!\w)[Üü]ber\s+(?:(?P<article>die|den|das|der|dem)\s+)?(?P<noun>Linien?\s*)?"
+    rf"(?P<way>{_WAY})"
+    rf"(?P<row>\s?(?:[+&,]|und\b)\s?(?:{_UNMASK_PLACEHOLDER_RE.pattern}|[A-Z\d]\d*(?!\w)))?"
+)
+_OVER_WAY_RE: re.Pattern[str] = re.compile(
+    rf"\b(?P<initial>[Oo])ver(?=\s+(?:the\s+)?(?:lines?\s*)?(?P<way>{_WAY}))"
+)
+_BEYOND_RE: re.Pattern[str] = re.compile(r"[^.;!?]*\bhinaus\b")
+_NUMBER_OR_DATE_RE: re.Pattern[str] = re.compile(r"[\d.:]+")
+_TIME_IN_BOTH_LANGUAGES: frozenset[str] = frozenset(
+    {"April", "August", "September", "November", "Advent", "Halloween"}
+)
+_CROSSING_RE: re.Pattern[str] = re.compile(r"(?:brücke|steg|überführung|übergang)$", re.IGNORECASE)
+_ROUTE_WORDS: frozenset[str] = frozenset(
+    {"ab", "bis", "von", "nach", "zwischen", "und", "oder", "from", "to", "at", "#", "/", "-", "–"}
+)
+
+
+def _follows_a_bridge(before: str, mapping: dict[str, str]) -> bool:
+    """Whether the "über" behind *before* says what a bridge passes over."""
+    words = before.split()
+    # A bridge the masker left alone, with up to three words behind it.
+    if any(_CROSSING_RE.search(word) for word in words[-4:]):
+        return True
+    if not words or not _CROSSING_RE.search(mapping.get(words[-1], "")):
+        return False
+    lead = words[-2] if len(words) > 1 else ""
+    return mapping.get(lead, lead).rpartition(" ")[2].lower() not in _ROUTE_WORDS
+
+
+def _route_via(masked_text: str, english: str, mapping: dict[str, str]) -> str:
+    """"diversion over line 9" → "diversion via line 9" for a German "über" that names the way."""
+    ways: set[str] = set()
+    others: set[str] = set()
+    for match in _UEBER_WAY_RE.finditer(masked_text):
+        way = match["way"]
+        number = way[0].isdigit() or _NUMBER_OR_DATE_RE.fullmatch(mapping.get(way, way))
+        amount = number and not (match["noun"] or match["row"])
+        elsewhere = (
+            match["article"] in ("der", "dem")
+            or way in _TIME_IN_BOTH_LANGUAGES
+            or _BEYOND_RE.match(masked_text, match.end())
+            or _follows_a_bridge(masked_text[: match.start()], mapping)
+        )
+        (others if amount or elsewhere else ways).add(way)
+    ways -= others
+
+    def _via(match: re.Match[str]) -> str:
+        if match["way"] not in ways:
+            return match[0]
+        return "Via" if match["initial"] == "O" else "via"
+
+    return _OVER_WAY_RE.sub(_via, english) if ways else english
 
 
 # A cause reads "Due to …" everywhere in the EN feed (operator decision
