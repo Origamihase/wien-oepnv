@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261228-0006, I20261228-0007, I20261228-0005-F02, I20261228-0005-F01, I20261228-0008"
+    "trafficInfoNameList": "I20261228-0007, I20261228-0008-F01"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R293-474, R3886-480, R1466-149, R1467-149, R1465-149, R3376-149, R1470-149, R1469-149, R1468-149, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R293-474, R3886-480, R1466-149, R1467-149, R1465-149, R3376-149, R1469-149, R1470-149, R1468-149, R1471-149, R1472-149, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -24,147 +24,6 @@
    }
   ],
   "trafficInfos": [
-   {
-    "alertCause": "defective vehicle",
-    "alertCauseId": 53,
-    "attributes": {
-     "relatedLineTypes": {
-      "11": "ptTram"
-     }
-    },
-    "description": "Linie 11: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 11: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 11: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 11: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "11: Schadhaftes Fahrzeug"
-      }
-     }
-    ],
-    "name": "I20261228-0005-F01",
-    "owner": "WL",
-    "parentName": "I20261228-0005",
-    "priority": "1",
-    "reasonId": 20,
-    "reasonName": "Schadhaftes Fahrzeug",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "11"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 111,
-      "lineName": "11",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "relatedStops": [
-     2025
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-28T09:29:00.000+0100",
-     "end": "2026-12-28T11:10:00.000+0100",
-     "lastUpdate": "2026-12-28T10:19:00.000+0100",
-     "start": "2026-12-28T09:00:00.000+0100"
-    },
-    "title": "11: Schadhaftes Fahrzeug"
-   },
-   {
-    "alertCause": "defective vehicle",
-    "alertCauseId": 53,
-    "attributes": {
-     "relatedLineTypes": {
-      "71": "ptTram"
-     }
-    },
-    "description": "Linie 71: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 71: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 71: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 71: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "71: Schadhaftes Fahrzeug"
-      }
-     }
-    ],
-    "name": "I20261228-0005-F02",
-    "owner": "WL",
-    "parentName": "I20261228-0005",
-    "priority": "1",
-    "reasonId": 20,
-    "reasonName": "Schadhaftes Fahrzeug",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "71"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 171,
-      "lineName": "71",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "relatedStops": [
-     2025
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-28T09:29:00.000+0100",
-     "end": "2026-12-28T11:10:00.000+0100",
-     "lastUpdate": "2026-12-28T10:19:00.000+0100",
-     "start": "2026-12-28T09:00:00.000+0100"
-    },
-    "title": "71: Schadhaftes Fahrzeug"
-   },
-   {
-    "alertCause": "defective vehicle",
-    "alertCauseId": 53,
-    "attributes": {
-     "relatedLineTypes": {
-      "U3": "ptMetro"
-     }
-    },
-    "description": "Linie U3: Unregelmäßige Intervalle in Richtung Ottakring. Grund: Schadhaftes Fahrzeug.",
-    "descriptionHTML": "<p><strong>Linie U3:</strong><br>Unregelmäßige Intervalle in Richtung Ottakring.<br> <br><br>Grund: Schadhaftes Fahrzeug.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p><strong>Linie U3:</strong><br>Unregelmäßige Intervalle in Richtung Ottakring.<br> <br><br>Grund: Schadhaftes Fahrzeug.</p>",
-       "descriptionPlain": "Linie U3: Unregelmäßige Intervalle in Richtung Ottakring. Grund: Schadhaftes Fahrzeug.",
-       "title": "U3: Verspätungen"
-      }
-     }
-    ],
-    "name": "I20261228-0006",
-    "owner": "WL",
-    "parentName": "I20261228-0006",
-    "priority": "1",
-    "reasonId": 20,
-    "reasonName": "Schadhaftes Fahrzeug",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "U3"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 303,
-      "lineName": "U3",
-      "vehicleType": "ptMetro"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-28T09:34:00.000+0100",
-     "lastUpdate": "2026-12-28T09:34:00.000+0100",
-     "resume": "2026-12-28T09:34:00.000+0100",
-     "start": "2026-12-28T09:34:00.000+0100"
-    },
-    "title": "U3: Verspätungen"
-   },
    {
     "alertCause": "miscellaneous",
     "alertCauseId": 137,
@@ -218,19 +77,19 @@
       "49": "ptTram"
      }
     },
-    "description": "Linie 49: Fahrtbehinderung in Richtung Parlament, U Volkstheater. Voraussichtliche Dauer: 10:45 Uhr. Grund: Polizeieinsatz im Bereich Linzer Straße 416.",
-    "descriptionHTML": "<p><strong>Linie 49:</strong><br>Fahrtbehinderung in Richtung Parlament, U Volkstheater.<br></p><p>Voraussichtliche Dauer: 10:45 Uhr.</p><p>Grund: Polizeieinsatz im Bereich Linzer Straße 416.</p>",
+    "description": "Linie 49: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 49: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p><strong>Linie 49:</strong><br>Fahrtbehinderung in Richtung Parlament, U Volkstheater.<br></p><p>Voraussichtliche Dauer: 10:45 Uhr.</p><p>Grund: Polizeieinsatz im Bereich Linzer Straße 416.</p>",
-       "descriptionPlain": "Linie 49: Fahrtbehinderung in Richtung Parlament, U Volkstheater. Voraussichtliche Dauer: 10:45 Uhr. Grund: Polizeieinsatz im Bereich Linzer Straße 416.",
+       "descriptionHtml": "<p>Linie 49: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 49: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
        "title": "49: Polizeieinsatz"
       }
      }
     ],
     "location": "Linzer Straße 416",
-    "name": "I20261228-0008",
+    "name": "I20261228-0008-F01",
     "owner": "WL",
     "parentName": "I20261228-0008",
     "priority": "1",
@@ -249,8 +108,9 @@
     ],
     "status": "active",
     "time": {
-     "created": "2026-12-28T10:20:00.000+0100",
-     "lastUpdate": "2026-12-28T10:20:00.000+0100",
+     "created": "2026-12-28T10:39:00.000+0100",
+     "lastUpdate": "2026-12-28T10:39:00.000+0100",
+     "resume": "2026-12-28T10:39:00.000+0100",
      "start": "2026-12-28T10:17:00.000+0100"
     },
     "title": "49: Polizeieinsatz"
@@ -390,6 +250,52 @@
     "time": {
      "end": "2026-12-28T11:25:00.000+0100",
      "start": "2026-12-28T10:26:42.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Polizeieinsatz",
+    "name": "R1471-149",
+    "owner": "WL",
+    "parentName": "R1471-149",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "49"
+    ],
+    "relatedStops": [
+     1471
+    ],
+    "time": {
+     "end": "2026-12-28T11:30:00.000+0100",
+     "start": "2026-12-28T10:31:43.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Polizeieinsatz",
+    "name": "R1472-149",
+    "owner": "WL",
+    "parentName": "R1472-149",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "49"
+    ],
+    "relatedStops": [
+     1472
+    ],
+    "time": {
+     "end": "2026-12-28T11:30:00.000+0100",
+     "start": "2026-12-28T10:31:43.000+0100"
     },
     "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
    },
