@@ -6,7 +6,7 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261228-0016-F01, I20261228-0013-F01, I20261228-0011-F02, I20261228-0010-F01, I20261228-0015-F01"
+    "trafficInfoNameList": "I20261228-0017, I20261228-0018, I20261228-0016-F01, I20261228-0015-F01"
    },
    {
     "id": 3,
@@ -24,146 +24,6 @@
    }
   ],
   "trafficInfos": [
-   {
-    "alertCause": "traffic management system failure",
-    "alertCauseId": 41,
-    "attributes": {
-     "relatedLineTypes": {
-      "U2": "ptMetro"
-     }
-    },
-    "description": "Linie U2: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie U2: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie U2: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie U2: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "U2: Stellwerksstörung"
-      }
-     }
-    ],
-    "name": "I20261228-0010-F01",
-    "owner": "WL",
-    "parentName": "I20261228-0010",
-    "priority": "1",
-    "reasonId": 32,
-    "reasonName": "Stellwerksstörung",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "U2"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 302,
-      "lineName": "U2",
-      "vehicleType": "ptMetro"
-     }
-    ],
-    "relatedStops": [
-     4209
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-28T15:32:00.000+0100",
-     "lastUpdate": "2026-12-28T15:32:00.000+0100",
-     "resume": "2026-12-28T15:32:00.000+0100",
-     "start": "2026-12-28T14:16:00.000+0100"
-    },
-    "title": "U2: Stellwerksstörung"
-   },
-   {
-    "alertCause": "fire",
-    "alertCauseId": 5,
-    "attributes": {
-     "relatedLineTypes": {
-      "29A": "ptBusCity"
-     }
-    },
-    "description": "Linie 29A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 29A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 29A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 29A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "29A: Feuerwehreinsatz"
-      }
-     }
-    ],
-    "name": "I20261228-0011-F02",
-    "owner": "WL",
-    "parentName": "I20261228-0011",
-    "priority": "1",
-    "reasonId": 11,
-    "reasonName": "Feuerwehreinsatz",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "29A"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 429,
-      "lineName": "29A",
-      "vehicleType": "ptBusCity"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-28T15:07:00.000+0100",
-     "lastUpdate": "2026-12-28T15:07:00.000+0100",
-     "resume": "2026-12-28T15:07:00.000+0100",
-     "start": "2026-12-28T14:01:00.000+0100"
-    },
-    "title": "29A: Feuerwehreinsatz"
-   },
-   {
-    "alertCause": "accident",
-    "alertCauseId": 77,
-    "attributes": {
-     "relatedLineTypes": {
-      "5": "ptTram"
-     }
-    },
-    "description": "Linie 5: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 5: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 5: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 5: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "5: Verkehrsunfall"
-      }
-     }
-    ],
-    "location": "Spitalgasse / Tendlergasse",
-    "name": "I20261228-0013-F01",
-    "owner": "WL",
-    "parentName": "I20261228-0013",
-    "priority": "1",
-    "reasonId": 12,
-    "reasonName": "Verkehrsunfall",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "5"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 105,
-      "lineName": "5",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "status": "resolved",
-    "time": {
-     "created": "2026-12-28T15:12:00.000+0100",
-     "end": "2026-12-28T17:10:00.000+0100",
-     "lastUpdate": "2026-12-28T17:10:00.000+0100",
-     "resume": "2026-12-28T17:10:00.000+0100",
-     "start": "2026-12-28T14:49:00.000+0100"
-    },
-    "title": "5: Verkehrsunfall"
-   },
    {
     "alertCause": "miscellaneous",
     "alertCauseId": 137,
@@ -203,11 +63,12 @@
     "relatedStops": [
      4105
     ],
-    "status": "active",
+    "status": "resolved",
     "time": {
      "created": "2026-12-28T16:49:00.000+0100",
-     "lastUpdate": "2026-12-28T16:49:00.000+0100",
-     "resume": "2026-12-28T16:49:00.000+0100",
+     "end": "2026-12-28T17:30:00.000+0100",
+     "lastUpdate": "2026-12-28T17:30:00.000+0100",
+     "resume": "2026-12-28T17:30:00.000+0100",
      "start": "2026-12-28T16:46:00.000+0100"
     },
     "title": "U1: Betriebsstörung"
@@ -251,14 +112,107 @@
     "relatedStops": [
      4926
     ],
-    "status": "active",
+    "status": "resolved",
     "time": {
      "created": "2026-12-28T16:57:00.000+0100",
-     "lastUpdate": "2026-12-28T16:57:00.000+0100",
-     "resume": "2026-12-28T16:57:00.000+0100",
+     "end": "2026-12-28T17:30:00.000+0100",
+     "lastUpdate": "2026-12-28T17:30:00.000+0100",
+     "resume": "2026-12-28T17:30:00.000+0100",
      "start": "2026-12-28T16:54:00.000+0100"
     },
     "title": "U3: Polizeieinsatz"
+   },
+   {
+    "alertCause": "accident",
+    "alertCauseId": 77,
+    "attributes": {
+     "relatedLineTypes": {
+      "96A": "ptBusCity"
+     }
+    },
+    "description": "Linie 96A: Fahrtbehinderung in beiden Richtungen. Voraussichtliche Dauer: 18:00 Uhr. Grund: Verkehrsunfall im Haltestellenbereich Hardeggasse U.",
+    "descriptionHTML": "<p>Linie 96A:<br>Fahrtbehinderung in beiden Richtungen.</p><p>Voraussichtliche Dauer: 18:00 Uhr.</p><p>Grund: Verkehrsunfall im Haltestellenbereich Hardeggasse U.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 96A:<br>Fahrtbehinderung in beiden Richtungen.</p><p>Voraussichtliche Dauer: 18:00 Uhr.</p><p>Grund: Verkehrsunfall im Haltestellenbereich Hardeggasse U.</p>",
+       "descriptionPlain": "Linie 96A: Fahrtbehinderung in beiden Richtungen. Voraussichtliche Dauer: 18:00 Uhr. Grund: Verkehrsunfall im Haltestellenbereich Hardeggasse U.",
+       "title": "96A: Verkehrsunfall"
+      }
+     }
+    ],
+    "name": "I20261228-0017",
+    "owner": "WL",
+    "parentName": "I20261228-0017",
+    "priority": "1",
+    "reasonId": 12,
+    "reasonName": "Verkehrsunfall",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "96A"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 496,
+      "lineName": "96A",
+      "vehicleType": "ptBusCity"
+     }
+    ],
+    "relatedStops": [
+     8103
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-28T17:27:00.000+0100",
+     "lastUpdate": "2026-12-28T17:27:00.000+0100",
+     "start": "2026-12-28T17:26:00.000+0100"
+    },
+    "title": "96A: Verkehrsunfall"
+   },
+   {
+    "alertCause": "vehicle on the line",
+    "alertCauseId": 71,
+    "attributes": {
+     "relatedLineTypes": {
+      "37": "ptTram"
+     }
+    },
+    "description": "Linie 37: Unregelmäßige Intervalle in beiden Richtungen. Grund: Falschparker.",
+    "descriptionHTML": "<p><strong>Linie 37:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Falschparker.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p><strong>Linie 37:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Falschparker.</p>",
+       "descriptionPlain": "Linie 37: Unregelmäßige Intervalle in beiden Richtungen. Grund: Falschparker.",
+       "title": "37: Falschparker"
+      }
+     }
+    ],
+    "name": "I20261228-0018",
+    "owner": "WL",
+    "parentName": "I20261228-0018",
+    "priority": "1",
+    "reasonId": 25,
+    "reasonName": "Falschparker",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "37"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 137,
+      "lineName": "37",
+      "vehicleType": "ptTram"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-28T17:29:00.000+0100",
+     "lastUpdate": "2026-12-28T17:29:00.000+0100",
+     "resume": "2026-12-28T17:29:00.000+0100",
+     "start": "2026-12-28T17:29:00.000+0100"
+    },
+    "title": "37: Falschparker"
    },
    {
     "alertCause": "undefined alert cause",

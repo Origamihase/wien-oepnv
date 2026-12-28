@@ -1,27 +1,23 @@
 {
  "version": 1,
  "description": "Feed-Wächter (scripts/feed_watch.py): the rules the last Update run broke, with the state the next run needs. A finding is a note; the feed is never changed. See docs/reference/feed_watch.md.",
- "updated": "2026-12-28T16:11:15.140370+00:00",
- "built": "2026-12-28T17:11:00+01:00",
+ "updated": "2026-12-28T16:33:14.654546+00:00",
+ "built": "2026-12-28T17:33:01+01:00",
  "findings": [],
  "rules": {},
  "previous_feed": {
-  "built": "2026-12-28T17:11:00+01:00",
+  "built": "2026-12-28T17:33:01+01:00",
   "items": [
    {
-    "title": "U3: Polizeieinsatz",
-    "time_line": "Seit 16:54"
+    "title": "96A: Verkehrsunfall",
+    "time_line": "Seit 17:26"
    },
    {
-    "title": "U1: Betriebsstörung",
-    "time_line": "Seit 16:46"
+    "title": "37: Falschparker",
+    "time_line": "Seit 17:29"
    },
    {
-    "title": "29A: Feuerwehreinsatz",
-    "time_line": "Seit 14:01"
-   },
-   {
-    "title": "U2: Stellwerksstörung",
+    "title": "U2: **Störung U2** Kein Betrieb zwischen Rathaus und Schottenring",
     "time_line": "Seit 14:16"
    },
    {
@@ -47,31 +43,15 @@
    {
     "title": "80A: ÖBB-Bauarbeiten",
     "time_line": "Seit 20.10."
+   },
+   {
+    "title": "1A/3A: Schwertgasse",
+    "time_line": "Seit 09.10."
    }
   ]
  },
  "seit_zu_frueh": [],
  "samples": [
-  {
-   "t": "2026-12-21T16:30:49.165955+00:00",
-   "raw": {
-    "wl-stoerungen": 53,
-    "wl-hinweise": 48,
-    "oebb": 135,
-    "baustellen-linien": 30,
-    "baustellen-punkte": 7
-   },
-   "discarded": {
-    "wl": 15,
-    "oebb": 114,
-    "baustellen": 33
-   },
-   "cache": {
-    "baustellen": 2,
-    "oebb": 9,
-    "wl": 52
-   }
-  },
   {
    "t": "2026-12-21T17:00:59.980424+00:00",
    "raw": {
@@ -6791,17 +6771,39 @@
     "oebb": 11,
     "wl": 41
    }
+  },
+  {
+   "t": "2026-12-28T16:33:14.654546+00:00",
+   "raw": {
+    "wl-stoerungen": 135,
+    "wl-hinweise": 40,
+    "oebb": 140,
+    "baustellen-linien": 27,
+    "baustellen-punkte": 7
+   },
+   "discarded": {
+    "wl": 10,
+    "oebb": 116,
+    "baustellen": 30
+   },
+   "cache": {
+    "baustellen": 2,
+    "oebb": 11,
+    "wl": 39
+   }
   }
  ],
  "fetch": {
   "wl": {
-   "last_ok": "2026-12-28T16:11:15.140370+00:00"
+   "last_ok": "2026-12-28T16:33:14.654546+00:00"
   },
   "oebb": {
-   "last_ok": "2026-12-28T16:11:15.140370+00:00"
+   "last_ok": "2026-12-28T16:33:14.654546+00:00"
   },
   "baustellen": {
-   "last_ok": "2026-12-28T16:11:15.140370+00:00"
+   "last_ok": "2026-12-28T16:11:15.140370+00:00",
+   "last_exit": 3,
+   "failing_since": "2026-12-28T16:33:14.654546+00:00"
   }
  }
 }
