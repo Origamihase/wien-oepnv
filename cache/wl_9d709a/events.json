@@ -390,6 +390,22 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
+    "title": "15A: Betriebsstörung",
+    "description": "Linie 15A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Betriebsstörung.",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "e257ecfc7e83c07954fc0929c0c99ed6bf72c242609b6573a5462b3ea2890c52",
+    "pubDate": "2026-12-28T09:45:00+01:00",
+    "starts_at": "2026-12-28T09:45:00+01:00",
+    "ends_at": null,
+    "_identity": "wl|störung|L=15A|D=2026-12-28|TK=15a betriebsstörung",
+    "_wl_ids": [
+      "I20261228-0007"
+    ],
+    "_incident_start": "2026-12-28T09:45:00+01:00"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
     "title": "18: Haltestelle Stadionbrücke im Rahmen des Straßenbahn-Neubaus der Linie 18 aufgelassen. Bitte auf nahegelegene Haltestellen ausweichen.",
     "description": "Haltestelle Stadionbrücke im Rahmen des Straßenbahn-Neubaus der Linie 18 aufgelassen. Bitte auf nahegelegene Haltestellen ausweichen.",
     "link": "https://www.wienerlinien.at/betriebsinfo",
@@ -398,18 +414,6 @@
     "starts_at": "2026-07-13T14:07:00+02:00",
     "ends_at": "2026-12-31T14:07:00+01:00",
     "_identity": "wl|störung|L=18|D=2026-07-13|TK=haltestelle stadionbrücke im rahmen des strassenbahn neubaus der linie 18 aufgelassen bitte auf nahegelegene haltestellen ausweichen"
-  },
-  {
-    "source": "Wiener Linien",
-    "category": "Störung",
-    "title": "1: Fahrtbehinderung Schadhafter Zug",
-    "description": "Fahrtbehinderung\nSchadhafter Zug",
-    "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "42136a8e71b4c2b5584fecbaf02e84bbc564028048d64f662ba7e51eec28927a",
-    "pubDate": "2026-12-28T09:00:34+01:00",
-    "starts_at": "2026-12-28T09:00:36+01:00",
-    "ends_at": "2026-12-28T09:59:00+01:00",
-    "_identity": "wl|störung|L=1|D=2026-12-28|TK=fahrtbehinderung schadhafter zug"
   },
   {
     "source": "Wiener Linien",
@@ -450,6 +454,22 @@
     "starts_at": "2026-12-25T00:00:24+01:00",
     "ends_at": "2026-12-28T23:59:59+01:00",
     "_identity": "wl|störung|L=80A|D=2026-12-25|TK=betrieb ab vivariumstrasse 2"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
+    "title": "U3: Verspätungen",
+    "description": "Linie U3: Unregelmäßige Intervalle in Richtung Ottakring. Grund: Schadhaftes Fahrzeug.",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "4ebe4fd6bb521a383e433389a9ca22167c52d8ae91c269c548b85e8733e8bc6c",
+    "pubDate": "2026-12-28T09:34:00+01:00",
+    "starts_at": "2026-12-28T09:34:00+01:00",
+    "ends_at": null,
+    "_identity": "wl|störung|L=U3|D=2026-12-28|TK=u3 verspätungen",
+    "_wl_ids": [
+      "I20261228-0006"
+    ],
+    "_incident_start": "2026-12-28T09:34:00+01:00"
   },
   {
     "source": "Wiener Linien",

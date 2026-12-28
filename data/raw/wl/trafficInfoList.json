@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261228-0005-F01, I20261228-0005-F02, I20261228-0005"
+    "trafficInfoNameList": "I20261228-0005-F01, I20261228-0005-F02, I20261228-0006, I20261228-0007"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R293-474, R3886-480, R416-101, R418-101, R415-101, R2033-101, R2034-101, R2035-101, R2036-101, R3434-101, R2584-101, R416-111, R418-111, R415-111, R2033-111, R2034-111, R2035-111, R2036-111, R3434-111, R2584-111, R2009-171, R2023-171, R2024-171, R2033-171, R2035-171, R2034-171, R2036-171, R2024-111, R2023-111, R2009-111, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R293-474, R3886-480, R2034-111, R2033-111, R2035-111, R2036-111, R2023-171, R2024-171, R2009-171, R2034-171, R2035-171, R2033-171, R2036-171, R2023-111, R2009-111, R2024-111, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -24,62 +24,6 @@
    }
   ],
   "trafficInfos": [
-   {
-    "alertCause": "defective vehicle",
-    "alertCauseId": 53,
-    "attributes": {
-     "relatedLineTypes": {
-      "11": "ptTram",
-      "71": "ptTram"
-     }
-    },
-    "description": "Linie 11: Kein Betrieb zwischen Fickeysstraße und Enkplatz U, Grillgasse. Linie 71: Kein Betrieb zwischen Fickeysstraße und Enkplatz U, Grillgasse. Ersatz: Linien 69A und 73A. Voraussichtliche Dauer: 10:00 Uhr. Grund: Schadhaftes Fahrzeug im Haltestellenbereich Fickeysstraße.",
-    "descriptionHTML": "<p>Linie 11:<br>Kein Betrieb zwischen Fickeysstraße und Enkplatz U, Grillgasse.<br><strong>Linie 71:</strong><br>Kein Betrieb zwischen Fickeysstraße und Enkplatz U, Grillgasse.</p><p>Ersatz: Linien 69A und 73A.</p><p>Voraussichtliche Dauer: 10:00 Uhr.</p><p>Grund: Schadhaftes Fahrzeug im Haltestellenbereich Fickeysstraße.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 11:<br>Kein Betrieb zwischen Fickeysstraße und Enkplatz U, Grillgasse.<br><strong>Linie 71:</strong><br>Kein Betrieb zwischen Fickeysstraße und Enkplatz U, Grillgasse.</p><p>Ersatz: Linien 69A und 73A.</p><p>Voraussichtliche Dauer: 10:00 Uhr.</p><p>Grund: Schadhaftes Fahrzeug im Haltestellenbereich Fickeysstraße.</p>",
-       "descriptionPlain": "Linie 11: Kein Betrieb zwischen Fickeysstraße und Enkplatz U, Grillgasse. Linie 71: Kein Betrieb zwischen Fickeysstraße und Enkplatz U, Grillgasse. Ersatz: Linien 69A und 73A. Voraussichtliche Dauer: 10:00 Uhr. Grund: Schadhaftes Fahrzeug im Haltestellenbereich Fickeysstraße.",
-       "title": "11, 71: Schadhaftes Fahrzeug"
-      }
-     }
-    ],
-    "name": "I20261228-0005",
-    "owner": "WL",
-    "parentName": "I20261228-0005",
-    "priority": "1",
-    "reasonId": 20,
-    "reasonName": "Schadhaftes Fahrzeug",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "11",
-     "71"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 111,
-      "lineName": "11",
-      "vehicleType": "ptTram"
-     },
-     {
-      "lineId": 171,
-      "lineName": "71",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "relatedStops": [
-     2025
-    ],
-    "status": "resolved",
-    "time": {
-     "created": "2026-12-28T09:03:00.000+0100",
-     "end": "2026-12-28T09:29:00.000+0100",
-     "lastUpdate": "2026-12-28T09:29:00.000+0100",
-     "resume": "2026-12-28T09:29:00.000+0100",
-     "start": "2026-12-28T09:00:00.000+0100"
-    },
-    "title": "11, 71: Schadhaftes Fahrzeug"
-   },
    {
     "alertCause": "defective vehicle",
     "alertCauseId": 53,
@@ -175,6 +119,96 @@
      "start": "2026-12-28T09:00:00.000+0100"
     },
     "title": "71: Schadhaftes Fahrzeug"
+   },
+   {
+    "alertCause": "defective vehicle",
+    "alertCauseId": 53,
+    "attributes": {
+     "relatedLineTypes": {
+      "U3": "ptMetro"
+     }
+    },
+    "description": "Linie U3: Unregelmäßige Intervalle in Richtung Ottakring. Grund: Schadhaftes Fahrzeug.",
+    "descriptionHTML": "<p><strong>Linie U3:</strong><br>Unregelmäßige Intervalle in Richtung Ottakring.<br> <br><br>Grund: Schadhaftes Fahrzeug.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p><strong>Linie U3:</strong><br>Unregelmäßige Intervalle in Richtung Ottakring.<br> <br><br>Grund: Schadhaftes Fahrzeug.</p>",
+       "descriptionPlain": "Linie U3: Unregelmäßige Intervalle in Richtung Ottakring. Grund: Schadhaftes Fahrzeug.",
+       "title": "U3: Verspätungen"
+      }
+     }
+    ],
+    "name": "I20261228-0006",
+    "owner": "WL",
+    "parentName": "I20261228-0006",
+    "priority": "1",
+    "reasonId": 20,
+    "reasonName": "Schadhaftes Fahrzeug",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "U3"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 303,
+      "lineName": "U3",
+      "vehicleType": "ptMetro"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-28T09:34:00.000+0100",
+     "lastUpdate": "2026-12-28T09:34:00.000+0100",
+     "resume": "2026-12-28T09:34:00.000+0100",
+     "start": "2026-12-28T09:34:00.000+0100"
+    },
+    "title": "U3: Verspätungen"
+   },
+   {
+    "alertCause": "miscellaneous",
+    "alertCauseId": 137,
+    "attributes": {
+     "relatedLineTypes": {
+      "15A": "ptBusCity"
+     }
+    },
+    "description": "Linie 15A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Betriebsstörung.",
+    "descriptionHTML": "<p>Linie 15A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Betriebsstörung.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 15A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Betriebsstörung.</p>",
+       "descriptionPlain": "Linie 15A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Betriebsstörung.",
+       "title": "15A: Betriebsstörung"
+      }
+     }
+    ],
+    "name": "I20261228-0007",
+    "owner": "WL",
+    "parentName": "I20261228-0007",
+    "priority": "1",
+    "reasonId": 14,
+    "reasonName": "Betriebsstörung",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "15A"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 415,
+      "lineName": "15A",
+      "vehicleType": "ptBusCity"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-28T09:45:00.000+0100",
+     "lastUpdate": "2026-12-28T09:45:00.000+0100",
+     "resume": "2026-12-28T09:45:00.000+0100",
+     "start": "2026-12-28T09:45:00.000+0100"
+    },
+    "title": "15A: Betriebsstörung"
    },
    {
     "alertCause": "undefined alert cause",
@@ -317,29 +351,6 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nSchadhafter Zug",
-    "name": "R2033-101",
-    "owner": "WL",
-    "parentName": "R2033-101",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "1"
-    ],
-    "relatedStops": [
-     2033
-    ],
-    "time": {
-     "end": "2026-12-28T09:59:00.000+0100",
-     "start": "2026-12-28T09:00:35.000+0100"
-    },
-    "title": "Fahrtbehinderung\nSchadhafter Zug"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
     "description": "Schadhafter Zug\nBetrieb ab Enkplatz U , Grillgasse",
     "name": "R2033-111",
     "owner": "WL",
@@ -382,29 +393,6 @@
      "start": "2026-12-28T09:08:06.000+0100"
     },
     "title": "Schadhafter Bus\nBetrieb ab Enkplatz U"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nSchadhafter Zug",
-    "name": "R2034-101",
-    "owner": "WL",
-    "parentName": "R2034-101",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "1"
-    ],
-    "relatedStops": [
-     2034
-    ],
-    "time": {
-     "end": "2026-12-28T09:59:00.000+0100",
-     "start": "2026-12-28T09:00:35.000+0100"
-    },
-    "title": "Fahrtbehinderung\nSchadhafter Zug"
    },
    {
     "alertCause": "undefined alert cause",
@@ -455,29 +443,6 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nSchadhafter Zug",
-    "name": "R2035-101",
-    "owner": "WL",
-    "parentName": "R2035-101",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "1"
-    ],
-    "relatedStops": [
-     2035
-    ],
-    "time": {
-     "end": "2026-12-28T09:59:00.000+0100",
-     "start": "2026-12-28T09:00:35.000+0100"
-    },
-    "title": "Fahrtbehinderung\nSchadhafter Zug"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
     "description": "Schadhafter Zug\nBetrieb ab Enkplatz U , Grillgasse",
     "name": "R2035-111",
     "owner": "WL",
@@ -520,29 +485,6 @@
      "start": "2026-12-28T09:08:06.000+0100"
     },
     "title": "Schadhafter Bus\nBetrieb ab Enkplatz U"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nSchadhafter Zug",
-    "name": "R2036-101",
-    "owner": "WL",
-    "parentName": "R2036-101",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "1"
-    ],
-    "relatedStops": [
-     2036
-    ],
-    "time": {
-     "end": "2026-12-28T09:59:00.000+0100",
-     "start": "2026-12-28T09:00:35.000+0100"
-    },
-    "title": "Fahrtbehinderung\nSchadhafter Zug"
    },
    {
     "alertCause": "undefined alert cause",
@@ -593,52 +535,6 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nSchadhafter Zug",
-    "name": "R2584-101",
-    "owner": "WL",
-    "parentName": "R2584-101",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "1"
-    ],
-    "relatedStops": [
-     2584
-    ],
-    "time": {
-     "end": "2026-12-28T09:59:00.000+0100",
-     "start": "2026-12-28T09:00:36.000+0100"
-    },
-    "title": "Fahrtbehinderung\nSchadhafter Zug"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nSchadhafter Zug",
-    "name": "R2584-111",
-    "owner": "WL",
-    "parentName": "R2584-111",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "11"
-    ],
-    "relatedStops": [
-     2584
-    ],
-    "time": {
-     "end": "2026-12-28T09:59:00.000+0100",
-     "start": "2026-12-28T09:01:36.000+0100"
-    },
-    "title": "Fahrtbehinderung\nSchadhafter Zug"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
     "description": "Bauarbeiten\nEinstieg Leberstraße vor S-Bahn-Gebäude",
     "name": "R293-474",
     "owner": "WL",
@@ -662,52 +558,6 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nSchadhafter Zug",
-    "name": "R3434-101",
-    "owner": "WL",
-    "parentName": "R3434-101",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "1"
-    ],
-    "relatedStops": [
-     3434
-    ],
-    "time": {
-     "end": "2026-12-28T09:59:00.000+0100",
-     "start": "2026-12-28T09:00:36.000+0100"
-    },
-    "title": "Fahrtbehinderung\nSchadhafter Zug"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nSchadhafter Zug",
-    "name": "R3434-111",
-    "owner": "WL",
-    "parentName": "R3434-111",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "11"
-    ],
-    "relatedStops": [
-     3434
-    ],
-    "time": {
-     "end": "2026-12-28T09:59:00.000+0100",
-     "start": "2026-12-28T09:01:36.000+0100"
-    },
-    "title": "Fahrtbehinderung\nSchadhafter Zug"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
     "description": "Bauarbeiten\nBetrieb ab Vivariumstraße 2",
     "name": "R3886-480",
     "owner": "WL",
@@ -727,144 +577,6 @@
      "start": "2026-12-25T00:00:24.000+0100"
     },
     "title": "Bauarbeiten\nBetrieb ab Vivariumstraße 2"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nSchadhafter Zug",
-    "name": "R415-101",
-    "owner": "WL",
-    "parentName": "R415-101",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "1"
-    ],
-    "relatedStops": [
-     415
-    ],
-    "time": {
-     "end": "2026-12-28T09:59:00.000+0100",
-     "start": "2026-12-28T09:00:34.000+0100"
-    },
-    "title": "Fahrtbehinderung\nSchadhafter Zug"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nSchadhafter Zug",
-    "name": "R415-111",
-    "owner": "WL",
-    "parentName": "R415-111",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "11"
-    ],
-    "relatedStops": [
-     415
-    ],
-    "time": {
-     "end": "2026-12-28T09:59:00.000+0100",
-     "start": "2026-12-28T09:01:34.000+0100"
-    },
-    "title": "Fahrtbehinderung\nSchadhafter Zug"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nSchadhafter Zug",
-    "name": "R416-101",
-    "owner": "WL",
-    "parentName": "R416-101",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "1"
-    ],
-    "relatedStops": [
-     416
-    ],
-    "time": {
-     "end": "2026-12-28T09:59:00.000+0100",
-     "start": "2026-12-28T09:00:34.000+0100"
-    },
-    "title": "Fahrtbehinderung\nSchadhafter Zug"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nSchadhafter Zug",
-    "name": "R416-111",
-    "owner": "WL",
-    "parentName": "R416-111",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "11"
-    ],
-    "relatedStops": [
-     416
-    ],
-    "time": {
-     "end": "2026-12-28T09:59:00.000+0100",
-     "start": "2026-12-28T09:01:34.000+0100"
-    },
-    "title": "Fahrtbehinderung\nSchadhafter Zug"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nSchadhafter Zug",
-    "name": "R418-101",
-    "owner": "WL",
-    "parentName": "R418-101",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "1"
-    ],
-    "relatedStops": [
-     418
-    ],
-    "time": {
-     "end": "2026-12-28T09:59:00.000+0100",
-     "start": "2026-12-28T09:00:34.000+0100"
-    },
-    "title": "Fahrtbehinderung\nSchadhafter Zug"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nSchadhafter Zug",
-    "name": "R418-111",
-    "owner": "WL",
-    "parentName": "R418-111",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "11"
-    ],
-    "relatedStops": [
-     418
-    ],
-    "time": {
-     "end": "2026-12-28T09:59:00.000+0100",
-     "start": "2026-12-28T09:01:34.000+0100"
-    },
-    "title": "Fahrtbehinderung\nSchadhafter Zug"
    },
    {
     "alertCause": "undefined alert cause",
