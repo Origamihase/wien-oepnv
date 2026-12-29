@@ -10,6 +10,7 @@ import re
 from typing import NamedTuple
 
 from .placeholders import _resolve_glossary
+from .pretranslate import _RECORD_MONTH_DE
 from .oebb_summary import (
     _OEBB_CANNOT_RUN_RE, _OEBB_DATE, _OEBB_DAYS_IN_WORDS, _OEBB_OTHER_VERB_RE, _OEBB_SOME_DAYS, _OEBB_TRAINS,
     _OEBB_TRAINS_RE,
@@ -21,7 +22,7 @@ __all__ = [
     "_oebb_station_en", "_CAUSE_EN_RE", "_oebb_slots_are_names", "_OebbCannotRun", "_oebb_cannot_run_parts",
     "_render_oebb_follow_up", "_WL_BECAUSE_RE", "_WL_THEREFORE_EN_RE", "_WL_MAIN_CLAUSE_SMALL_WORDS",
     "_WL_SENTENCE_SPLIT_RE", "_RELOCATION_CLOSED_LINE_RE", "_WL_IRREGULAR_INTERVALS_RE",
-    "_render_wl_irregular_intervals", "_WL_SERVICE_CHANGES_RE", "_WL_HEADED_BECAUSE_RE",
+    "_render_wl_irregular_intervals", "_WL_SERVICE_CHANGES_RE", "_WL_HEADED_BECAUSE_RE", "_WL_LASTS_UNTIL_RE",
 ]
 
 
@@ -409,10 +410,14 @@ _WL_MAIN_CLAUSE_SMALL_WORDS: frozenset[str] = frozenset({
 # opens an address ("1. Haidequerstraße 2 → 1. Haidequerstraße 510": at the
 # start or behind the arrow) or an abbreviation that WL's addresses carry
 # ("ggü. 40", "Bhf. Meidling"). A house number ends a sentence as usual
-# ("→ Perchtoldsdorfer Straße 2. Haltestellenverlegung …").
+# ("→ Perchtoldsdorfer Straße 2. Haltestellenverlegung …"), a day in front
+# of its month does not: cut there, "Wegen Bauarbeiten … wird die Linie 34A
+# bis 03. Juni 2026, etwa 17:00 Uhr umgeleitet." reached the model in two
+# halves and read "line 34A will be up to 03. June 2026, approximately 17:00
+# redirected." (EN feed, April to June 2026).
 _WL_SENTENCE_SPLIT_RE: re.Pattern[str] = re.compile(
     r"(?<!^\d\.)(?<!^\d\d\.)(?<!→ \d\.)(?<!→ \d\d\.)(?<!\bggü\.)(?<!\bNr\.)(?<!\bStr\.)(?<!\bBhf\.)(?<!\bca\.)"
-    r"(?<!\bbzw\.)(?<!\bprov\.)(?<!\bHst\.)(?<=[.!])\s+(?=[A-ZÄÖÜ])"
+    r"(?<!\bbzw\.)(?<!\bprov\.)(?<!\bHst\.)(?<=[.!])(?!(?<=\d\.)\s+" + _RECORD_MONTH_DE + r")\s+(?=[A-ZÄÖÜ])"
 )
 
 
@@ -425,6 +430,22 @@ _WL_SENTENCE_SPLIT_RE: re.Pattern[str] = re.compile(
 # 2026-10-25). Both headings now read "Towards".
 _RELOCATION_CLOSED_LINE_RE: re.Pattern[str] = re.compile(
     r"\S:\s+(?:ersatzlos\s+)?aufgelassen\.?$"
+)
+
+
+# WL's sentence for the expected end where it sends no "Voraussichtliche
+# Dauer:" label: "Die Störung dauert voraussichtlich bis 23:30 Uhr." (some 40
+# messages since May 2026), four times without its verb ("Dauer
+# voraussichtlich bis 22:30 Uhr."). The glossary puts "expected" in front of
+# the German "bis", and the model wrote "The disruption lasts from expected to
+# 23:30." The sentence has one meaning and is written out; its end is a value
+# of the label record ("bis 23:30 Uhr", "bis Ende August"). An end of any
+# other shape keeps the ordinary path.
+_WL_LASTS_UNTIL_RE: re.Pattern[str] = re.compile(
+    r"(?P<lead>Die Störung dauert|Dauer) voraussichtlich bis (?P<end>"
+    r"(?:(?:ca\.|circa|etwa) )?\d{1,2}(?::\d{2})? Uhr|Betriebsschluss"
+    r"|(?:\d{1,2}\. |Anfang |Mitte |Ende )" + _RECORD_MONTH_DE + r"(?: \d{4})?"
+    r"(?:,? (?:\d{1,2}(?::\d{2})? Uhr|Betriebsschluss))?) ?\."
 )
 
 
