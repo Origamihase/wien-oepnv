@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261229-0022, I20261229-0023-F01, I20261229-0024"
+    "trafficInfoNameList": "I20261229-0023-F01, I20261229-0024-F01, I20261229-0022"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R293-474, R3886-480, R423-111, R2254-111, R1925-111, R1926-111, R2244-111, R2258-111, R2259-111, R2260-111, R2231-111, R2232-111, R1932-111, R1930-111, R1931-111, R1933-111, R343-170, R1925-170, R1926-170, R299-170, R1930-170, R1931-170, R1932-170, R1933-170, R1342-142, R148-142, R524-142, R493-142, R150-142, R1212-142, R1213-142, R814-407, R721-407, R720-407, R1797-407, R780-407, R1837-407, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R293-474, R3886-480, R423-111, R2254-111, R1925-111, R1926-111, R2244-111, R2259-111, R2260-111, R2232-111, R2231-111, R2258-111, R1932-111, R1931-111, R1930-111, R1933-111, R343-170, R1926-170, R1925-170, R299-170, R1931-170, R1932-170, R1930-170, R1933-170, R814-407, R721-407, R1797-407, R720-407, R780-407, R1837-407, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -60,10 +60,11 @@
       "vehicleType": "ptTram"
      }
     ],
-    "status": "active",
+    "status": "resolved",
     "time": {
      "created": "2026-12-29T17:09:00.000+0100",
-     "lastUpdate": "2026-12-29T17:09:00.000+0100",
+     "end": "2026-12-29T18:00:00.000+0100",
+     "lastUpdate": "2026-12-29T18:00:00.000+0100",
      "resume": "2026-12-29T17:09:00.000+0100",
      "start": "2026-12-29T17:09:00.000+0100"
     },
@@ -125,19 +126,19 @@
       "7A": "ptBusCity"
      }
     },
-    "description": "Linie 7A: Fahrtbehinderung in Richtung Meidling Hauptstraße U. Voraussichtliche Dauer: 17:45 Uhr. Grund: Falschparker im Bereich Davidgasse 69.",
-    "descriptionHTML": "<p>Linie 7A:<br>Fahrtbehinderung in Richtung Meidling Hauptstraße U.</p><p>Voraussichtliche Dauer: 17:45 Uhr.</p><p>Grund: Falschparker im Bereich Davidgasse 69.</p>",
+    "description": "Linie 7A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 7A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p>Linie 7A:<br>Fahrtbehinderung in Richtung Meidling Hauptstraße U.</p><p>Voraussichtliche Dauer: 17:45 Uhr.</p><p>Grund: Falschparker im Bereich Davidgasse 69.</p>",
-       "descriptionPlain": "Linie 7A: Fahrtbehinderung in Richtung Meidling Hauptstraße U. Voraussichtliche Dauer: 17:45 Uhr. Grund: Falschparker im Bereich Davidgasse 69.",
+       "descriptionHtml": "<p>Linie 7A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 7A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
        "title": "7A: Falschparker"
       }
      }
     ],
     "location": "Davidgasse 69",
-    "name": "I20261229-0024",
+    "name": "I20261229-0024-F01",
     "owner": "WL",
     "parentName": "I20261229-0024",
     "priority": "1",
@@ -156,126 +157,12 @@
     ],
     "status": "active",
     "time": {
-     "created": "2026-12-29T17:20:00.000+0100",
-     "lastUpdate": "2026-12-29T17:20:00.000+0100",
+     "created": "2026-12-29T17:36:00.000+0100",
+     "lastUpdate": "2026-12-29T17:36:00.000+0100",
+     "resume": "2026-12-29T17:36:00.000+0100",
      "start": "2026-12-29T17:19:00.000+0100"
     },
     "title": "7A: Falschparker"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nFalschparker",
-    "name": "R1212-142",
-    "owner": "WL",
-    "parentName": "R1212-142",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "42"
-    ],
-    "relatedStops": [
-     1212
-    ],
-    "time": {
-     "end": "2026-12-29T17:49:00.000+0100",
-     "start": "2026-12-29T16:49:30.000+0100"
-    },
-    "title": "Fahrtbehinderung\nFalschparker"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nFalschparker",
-    "name": "R1213-142",
-    "owner": "WL",
-    "parentName": "R1213-142",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "42"
-    ],
-    "relatedStops": [
-     1213
-    ],
-    "time": {
-     "end": "2026-12-29T17:49:00.000+0100",
-     "start": "2026-12-29T16:49:30.000+0100"
-    },
-    "title": "Fahrtbehinderung\nFalschparker"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nFalschparker",
-    "name": "R1342-142",
-    "owner": "WL",
-    "parentName": "R1342-142",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "42"
-    ],
-    "relatedStops": [
-     1342
-    ],
-    "time": {
-     "end": "2026-12-29T17:41:00.000+0100",
-     "start": "2026-12-29T16:41:26.000+0100"
-    },
-    "title": "Fahrtbehinderung\nFalschparker"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nFalschparker",
-    "name": "R148-142",
-    "owner": "WL",
-    "parentName": "R148-142",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "42"
-    ],
-    "relatedStops": [
-     148
-    ],
-    "time": {
-     "end": "2026-12-29T17:41:00.000+0100",
-     "start": "2026-12-29T16:41:26.000+0100"
-    },
-    "title": "Fahrtbehinderung\nFalschparker"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nFalschparker",
-    "name": "R150-142",
-    "owner": "WL",
-    "parentName": "R150-142",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "42"
-    ],
-    "relatedStops": [
-     150
-    ],
-    "time": {
-     "end": "2026-12-29T17:49:00.000+0100",
-     "start": "2026-12-29T16:49:27.000+0100"
-    },
-    "title": "Fahrtbehinderung\nFalschparker"
    },
    {
     "alertCause": "undefined alert cause",
@@ -874,52 +761,6 @@
      "start": "2026-12-29T11:52:29.000+0100"
     },
     "title": "Fahrtbehinderung\nGleisschaden"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nFalschparker",
-    "name": "R493-142",
-    "owner": "WL",
-    "parentName": "R493-142",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "42"
-    ],
-    "relatedStops": [
-     493
-    ],
-    "time": {
-     "end": "2026-12-29T17:41:00.000+0100",
-     "start": "2026-12-29T16:41:28.000+0100"
-    },
-    "title": "Fahrtbehinderung\nFalschparker"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nFalschparker",
-    "name": "R524-142",
-    "owner": "WL",
-    "parentName": "R524-142",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "42"
-    ],
-    "relatedStops": [
-     524
-    ],
-    "time": {
-     "end": "2026-12-29T17:41:00.000+0100",
-     "start": "2026-12-29T16:41:28.000+0100"
-    },
-    "title": "Fahrtbehinderung\nFalschparker"
    },
    {
     "alertCause": "undefined alert cause",
