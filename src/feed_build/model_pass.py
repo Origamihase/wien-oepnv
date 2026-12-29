@@ -20,7 +20,8 @@ from .placeholders import (
 from .masking import _unmask_entities
 from .en_repairs import (
     _cause_due_to, _drop_article_before_line, _drop_article_before_street, _english_weekdays_capitalised,
-    _entities_dropped_by_translation, _fix_glossary_articles, _redirected_towards, _street_names_nominative,
+    _entities_dropped_by_translation, _fix_glossary_articles, _redirected_towards, _route_via,
+    _street_names_nominative,
 )
 
 __all__ = [
@@ -175,7 +176,9 @@ def _model_pass(
         _drop_article_before_street(
             _drop_article_before_line(
                 _fix_glossary_articles(
-                    _unmask_entities(translated, _street_names_nominative(mapping)),
+                    _unmask_entities(
+                        _route_via(masked_text, translated, mapping), _street_names_nominative(mapping)
+                    ),
                     mapping,
                 )
             )

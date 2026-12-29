@@ -115,6 +115,26 @@ Zwei Sorten, bewusst unterscheidbar:
   die offiziellen Namen aus dem Stationsverzeichnis“, Karten „Heiligenstadt
   (Fahrplandaten)“ und „Ja, für alle neun“. Betriebsbahnhöfe („Bahnhof
   Hernals“) und Straßen („Bahnhofstraße“) bleiben, wie WL sie schreibt.
+  Seit 24.12.2026 (KI-Wächter, Issue #2277: „Betrieb nur bis Bhf.
+  Favoriten“ → „Service only to Bhf. Favorites“) sind auch die
+  Betriebsbahnhöfe geschützt. Das Verzeichnis führt sie als „Betriebshof
+  Favoriten“, die Ticker schreiben „Bhf. Favoriten“ oder „Betriebsbahnhof
+  Hernals“ (02.12.: „operating station Hernals“), darum kannte kein
+  Durchgang diese Namen. Das Wort hinter „Bhf.“ und „Betriebsbahnhof“ ist
+  jetzt der Name der Station, wie das Wort hinter „Richtung“ der Name der
+  Richtung ist (`_STATION_NOUN_NAME_RE` neben `_DIRECTION_NAME_RE`, mit
+  derselben Liste von Wörtern, die keine Namen sind), und das Stationswort
+  gehört dazu (`_HYPHEN_PREFIX_RE`): Das Modell bekommt „Bhf. Favoriten“ als
+  einen Namen. In 23.301 Texten aller Quellen seit Mai steht hinter jedem
+  „Bhf.“ ein Name. Ein ausgeschriebenes „Bahnhof“ bleibt Fließtext und wird
+  übersetzt. Der Name dahinter ist geschützt, wenn ein Wort der Strecke
+  davor steht („bis“, „ab“, „nach“, „zum“, „zwischen“, „Richtung“ …):
+  „Weiterfahrt bis Bahnhof Rudolfsheim“ → „Continue to Rudolfsheim station“.
+  Sonst ist das nächste Wort oft kein Name: ÖBB stellt ihn voran („in
+  Tullnerfeld Bahnhof Zugfahrten“), und „am Bahnhof“ steht auch allein.
+  „Favoriten“ selbst ist als einziger der zehn Namen ein gewöhnliches Wort
+  und zählt darum überall als Ortsname („Verteilerkreis Favoriten“).
+  Tests: `tests/test_en_waechter_2277.py`.
   Seit dem KI-Wächter vom 08.11. auch WLs eigene zweiteilige
   Haltestellennamen (Ort und Haltestelle, `wl_stops` im Verzeichnis):
   „Laaer Berg, Kurpark Nordosteingang“, „Atzgersdorf, Friedhof“, „Liesing,
@@ -175,6 +195,13 @@ Nachkontrolle erkennt es als Nonce-Rest (siehe unten). Vorher kam etwa jede
 und Index eines Platzhalters, blieb eine nackte Zahl stehen, die keine Regel
 sah.
 
+Die Nummer `<n>` der Entitäten zählt je Text fortlaufend und wird nie zweimal
+vergeben (seit 2026-12-24). Vorher war sie die Größe der Zuordnung, und die
+schrumpft, wenn ein Vorwort in seinen Namen wandert („Wien Kunkegasse“ löst
+„Kunkegasse“ ab). Der nächste Name bekam dann eine vergebene Nummer, und der
+englische Text hätte ihn an beiden Stellen gezeigt. In 23.301 Texten seit Mai
+kam das nicht vor (`tests/test_entity_masking_properties.py`).
+
 **Das Modell sieht die Platzhalter ohne Nonce (seit 2026-10-06).** Der erste
 Durchlauf zeigt dem Modell `XENT3X` und `XGLO0X` (`_to_short_placeholders`),
 die Antwort wird vor jeder Prüfung auf die Nonce des Laufs zurückgesetzt
@@ -227,6 +254,28 @@ Nach dem Modelllauf wird nicht blind vertraut:
 * `_fix_glossary_articles` gleicht `a`/`an` an das Wort an, das das Glossar
   eingesetzt hat. Das Modell macht dabei nichts falsch: es sah den
   Platzhalter, nicht das Ergebnis.
+* **„über“ vor einem Weg heißt „via“ (seit 2026-12-28).** Für „Umleitung
+  über Linie 9“ schreibt das Modell mal „via“, mal „over“, je nach Text. „over“
+  heißt, dass etwas darüber liegt oder fährt. Von 309 verschiedenen Texten
+  mit einer solchen Stelle, die der EN-Feed seit Mai gezeigt hat, trugen 103
+  „over“ („diversion over lines 9 and 42“). `_route_via` macht daraus „via“,
+  wo der deutsche Text einen Weg nennt: Hinter „über“ steht ein geschützter
+  Name, eine Linie, eine Strecke oder ein Wort, das das Modell unverändert
+  übernommen hat („O“, „A23“, „Kai“), und dasselbe steht englisch hinter
+  „over“. Ein Wort, das es übersetzt hat, ist kein Name („über das
+  Wochenende“ → „over the weekend“). Das „over“ des Modells bleibt auch in
+  diesen Fällen:
+  * „über der …“ und „über … hinaus“;
+  * eine einzelne Zahl, denn sie kann eine Menge sein („über 20 Minuten“).
+    Bloße Liniennummern schreibt WL nur in Reihen („über 9 und 42“);
+  * vier Monate, der Advent und Halloween, die in beiden Sprachen gleich
+    heißen;
+  * eine Brücke („die Brücke über die Triester Straße“). Hinter einem Wort
+    der Strecke gehört ihr Name zum Weg („ab Marienbrücke über Linie 1“).
+
+  Gemessen am 28.12. mit dem echten Modell an 1.692 Antworten auf
+  gespeicherte Texte: 373 geändert, jede nennt einen Weg
+  (`tests/test_en_route_via.py`).
 * `_capitalise_sentence_start` hebt den ersten Buchstaben von Titelrumpf
   und Beschreibung an: Glossar-Substantive sind klein, weil sie auch
   mitten im Satz stehen; am Satzanfang liest sich das als Tippfehler.

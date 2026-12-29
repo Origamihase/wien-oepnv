@@ -12,8 +12,8 @@ from ..utils.name_letters import latin_names
 
 __all__ = [
     "_BRAND_ENTITIES", "_LINE_ENTITY_RE", "_TRAM_LETTER_LINE_RE", "_STREET_SUFFIX_RE", "_SPACED_STREET_NAME_RE",
-    "_PLACE_NAME_ENTITY_RE", "_PREPOSITION_NAME_RE", "_DIRECTION_NAME_RE", "_MAIN_STATION_RE", "_GATE_SUFFIX_RE",
-    "_DATE_ENTITY_RE",
+    "_PLACE_NAME_ENTITY_RE", "_PREPOSITION_NAME_RE", "_DIRECTION_NAME_RE", "_STATION_NOUN_NAME_RE", "_MAIN_STATION_RE",
+    "_GATE_SUFFIX_RE", "_DATE_ENTITY_RE",
 ]
 
 
@@ -291,13 +291,15 @@ _SPACED_STREET_NAME_RE: re.Pattern[str] = re.compile(latin_names(
 # U" → "ring, Volkstheater U", "Richtung Oper" → "in the direction of opera",
 # "im Bereich Innere Stadt" → "in the area of Inner City", "Kurpark,
 # Nordosteingang" → "spa park, northeast entrance", "Umleitung über Gürtel"
-# → "diversion over belt" (EN check 2026-10-08). A name stays a name in the
+# → "diversion over belt" (EN check 2026-10-08), "Bahnhof Favoriten" →
+# "station favorites" (KI-Wächter issue #2277). A name stays a name in the
 # EN feed, as on the stop sign. Case-sensitive: "Ring" and "Oper" as WL
 # writes them, never a lower-case word.
 _PLACE_NAME_ENTITIES: tuple[str, ...] = (
     "Kurpark, Nordosteingang",
     "Kurpark Nordosteingang",
     "Innere Stadt",
+    "Favoriten",
     "Kurpark",
     "Gürtel",
     "Oper",
@@ -333,11 +335,31 @@ _PREPOSITION_NAME_RE: re.Pattern[str] = re.compile(latin_names(
 # bare one-word name they miss went through the model, typos included
 # ("Richtung Stammersdrof" → "towards Stammersdrif"). The word right after
 # "Richtung" is shielded unless it is a compass direction or a generic noun
-# the model should translate ("Richtung Süden", "Richtung Zentrum").
-_DIRECTION_NAME_RE: re.Pattern[str] = re.compile(latin_names(
-    r"(?<=\bRichtung )(?!(?:Süden|Norden|Osten|Westen|Zentrum|Stadtzentrum|Stadtmitte"
+# the model should translate ("Richtung Süden", "Richtung Zentrum"), or a
+# station noun with its name still to come ("Richtung Bhf. Favoriten").
+_BARE_PLACE_NAME = (
+    r"(?!(?:Süden|Norden|Osten|Westen|Zentrum|Stadtzentrum|Stadtmitte"
     r"|Innenstadt|Stadtgrenze|Stadt|Wien|Haltestellen?|Linien?|Stationen?|Bahnhof"
-    r"|Endstelle)\b)[A-ZÄÖÜ][a-zäöüß][A-Za-zÄÖÜäöüß-]*(?![\w:-])"
+    r"|Bhf|Betriebsbahnhof|Endstelle|Richtung|Gleis)\b)"
+    r"[A-ZÄÖÜ][a-zäöüß][A-Za-zÄÖÜäöüß-]*(?![\w:-])"
+)
+_DIRECTION_NAME_RE: re.Pattern[str] = re.compile(latin_names(r"(?<=\bRichtung )" + _BARE_PLACE_NAME))
+
+# The word behind "Bhf." names the station, as the word behind "Richtung"
+# names the direction. WL's directory calls its depots "Betriebshof
+# Favoriten", its tickers "Bhf. Favoriten", so nothing shielded the name and
+# "Betrieb nur bis Bhf. Favoriten" (11, 23.12.2026) read "Service only to Bhf.
+# Favorites" (KI-Wächter issue #2277). In the 23,301 texts of all sources
+# since May 2026 every "Bhf." with a word behind it has a name there.
+# A written-out "Bahnhof" is a word of running text as well: ÖBB puts the
+# name in front of it ("in Tullnerfeld Bahnhof Zugfahrten"), and "am Bahnhof"
+# stands alone ("Wegen Bauarbeiten am Bahnhof Kurzführung"). Behind a word of
+# the route it needs its name ("Weiterfahrt bis Bahnhof Rudolfsheim"); the
+# glossary may have taken that word ("Betrieb ab").
+_STATION_NOUN_NAME_RE: re.Pattern[str] = re.compile(latin_names(
+    r"(?P<lead>(?<![\w-])(?:Bhf(?:\.\s?|\s)|Betriebsbahnhof\s"
+    r"|(?:bis|ab|nach|von|vom|zum|zwischen|und|über|Richtung|XGLO\w+) Bahnhof\s))"
+    r"(?P<name>(?!St\b)" + _BARE_PLACE_NAME + r")"
 ))
 
 # A main station as ÖBB writes it: ``Wien Hbf``, ``St.Pölten Hbf``,

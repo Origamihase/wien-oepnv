@@ -12,6 +12,7 @@ from collections.abc import Callable
 from ..feed.glossary import _FIELD_LABEL_EN
 
 from .masking import _station_base_forms
+from .origin_en import _origin_as_ab
 from .use_line_en import _use_line_as_referral, _vehicle_lines_first
 
 __all__ = [
@@ -330,6 +331,7 @@ def _normalise_for_translation(text: str) -> str:
     text = _ALTERNATIVE_LINES_AUS_RE.sub(r"\1", text)
     text = _USE_LINE_INSTEAD_RE.sub(r"Weichen Sie ersatzweise auf die Linie \1", text)
     text = _use_line_as_referral(text)
+    text = _origin_as_ab(text)
     for rule, rewrite in _STOP_NOT_SERVED_RULES:
         text = rule.sub(rewrite, text)
     text = _GLOSSED_MODAL_PARTICIPLE_RE.sub(_join_glossed_verb, text)

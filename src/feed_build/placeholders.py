@@ -155,9 +155,14 @@ _ENTITY_PLACEHOLDER_RE: re.Pattern[str] = re.compile("XENT" + _PLACEHOLDER_NONCE
 # joined by a hyphen stands in front: "Unter-Meidlinger Straße" (the street
 # pass took "Meidlinger Straße"), "Neu-Leopoldau", "Groß-Enzersdorfer Straße".
 # The model saw the prefix alone and wrote "Under-Meidlinger Straße" (WL 7B,
-# 29.10.2026). Glued to the name, the prefix belongs to it.
+# 29.10.2026). Glued to the name, the prefix belongs to it. So does WL's word
+# for a station in front of the name of one of its depots: "Bhf. Favoriten"
+# and "Betriebsbahnhof Hernals" ("operating station Hernals", 02.12.2026)
+# are names, as the directory's own "Bhf. Meidling" is.
+_HYPHEN_PREFIX = r"(?:[A-ZÄÖÜ][a-zäöüß]+-)"
 _HYPHEN_PREFIX_RE: re.Pattern[str] = re.compile(latin_names(
-    r"(?<![\w-])(?:[A-ZÄÖÜ][a-zäöüß]+-)+(?=" + _ENTITY_PLACEHOLDER_RE.pattern + r")"
+    r"(?<![\w-])(?:(?:Bhf(?:\.\s?|\s)|Betriebsbahnhof\s)" + _HYPHEN_PREFIX + r"*|" + _HYPHEN_PREFIX + r"+)"
+    r"(?=" + _ENTITY_PLACEHOLDER_RE.pattern + r")"
 ))
 
 # A stop WL names as a pair, "Parlament/Volkstheater", "Schmerlingplatz/

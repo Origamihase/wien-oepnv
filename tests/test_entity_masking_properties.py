@@ -26,7 +26,7 @@ Each PR shipped hand-curated tests. Hypothesis fills in the input-space
 gap: it samples adversarial combinations of entity types (brand +
 station + line + symbol) at random positions across the input, with
 overlapping spans, repeated surfaces, and pathological boundary
-conditions. The five properties pinned below describe the contract
+conditions. The properties pinned below describe the contract
 ``_mask_entities``/``_unmask_entities`` must satisfy under every input
 shape.
 """
@@ -77,6 +77,34 @@ def test_mask_unmask_round_trip_identity(text: str) -> None:
     masked, mapping = _mask_entities(text)
     restored = _unmask_entities(masked, mapping)
     assert restored == text
+
+
+# A name with the word some passes draw into it ("Wien", "Unter-", "Bhf."),
+# from so small a set that one text has it twice and next to a slash.
+_prefixed_names = st.builds(
+    "{}{}{}".format,
+    st.sampled_from(("", "Wien ", "Unter-", "Bhf. ", "Betriebsbahnhof ", "Richtung ")),
+    st.sampled_from(("Kunkegasse", "Rudolfsheim", "Abcdorf", "Kagran")),
+    st.sampled_from((", ", " und ", "/", ". ")),
+)
+
+
+@given(parts=st.lists(_prefixed_names, min_size=2, max_size=6))
+@settings(max_examples=300, deadline=None)
+@example(parts=["Wien Kunkegasse, ", "bis Wien Kunkegasse, ", "über Abcdorf/", "Kagran"])
+@example(parts=["Bhf. Rudolfsheim/", "Rudolfsheim"])
+def test_a_name_never_takes_the_place_of_another(parts: list[str]) -> None:
+    """A name drawn together with its prefix keeps its own placeholder.
+
+    Until 2026-12-24 the masker numbered by the size of the mapping, which
+    shrinks when a pass drops the bare name: the next name got a number that
+    was taken, and the first example came back as "Ab Abcdorf, bis Abcdorf,
+    über Abcdorf/Kagran". In the second one the placeholder of the bare name
+    already stands for the longer "Bhf. Rudolfsheim".
+    """
+    text = "Ab " + "".join(parts)
+    masked, mapping = _mask_entities(text)
+    assert _unmask_entities(masked, mapping) == text
 
 
 @given(text=_texts)

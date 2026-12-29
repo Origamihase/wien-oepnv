@@ -10,11 +10,13 @@ import re
 from collections import Counter
 from collections.abc import Callable
 from functools import lru_cache
+from itertools import count
 
 from ..utils.name_letters import latin_names
 from .entities import (
     _BRAND_ENTITIES, _DATE_ENTITY_RE, _DIRECTION_NAME_RE, _GATE_SUFFIX_RE, _LINE_ENTITY_RE, _MAIN_STATION_RE,
-    _PLACE_NAME_ENTITY_RE, _PREPOSITION_NAME_RE, _SPACED_STREET_NAME_RE, _STREET_SUFFIX_RE, _TRAM_LETTER_LINE_RE,
+    _PLACE_NAME_ENTITY_RE, _PREPOSITION_NAME_RE, _SPACED_STREET_NAME_RE, _STATION_NOUN_NAME_RE, _STREET_SUFFIX_RE,
+    _TRAM_LETTER_LINE_RE,
 )
 from .station_name_forms import _station_comma_forms, _station_written_out_forms, _wl_stop_names, station_name_pattern
 from .placeholders import (
@@ -369,12 +371,18 @@ def _mask_entities(text: str) -> tuple[str, dict[str, str]]:
 
     mapping: dict[str, str] = {}
     surface_to_placeholder: dict[str, str] = {}
+    # Never ``len(mapping)``: the absorbing passes at the end drop entries, and
+    # a number given twice put one name in the other's place ("ab Wien
+    # Kunkegasse, bis Wien Kunkegasse, über Mauer/Kagran" → "ab Mauer, …").
+    numbers = count()
 
     def _register(surface: str) -> str:
         cached = surface_to_placeholder.get(surface)
-        if cached is not None:
+        # Those passes also widen a name in place ("Bhf. X" for "X"), so a
+        # placeholder counts only while it still stands for *surface*.
+        if cached is not None and mapping.get(cached) == surface:
             return cached
-        placeholder = _ENTITY_PLACEHOLDER_FORMAT.format(index=len(mapping))
+        placeholder = _ENTITY_PLACEHOLDER_FORMAT.format(index=next(numbers))
         mapping[placeholder] = surface
         surface_to_placeholder[surface] = placeholder
         return placeholder
@@ -408,6 +416,9 @@ def _mask_entities(text: str) -> tuple[str, dict[str, str]]:
     # After the street pass, so "Währinger Gürtel" stays one name.
     working = _PLACE_NAME_ENTITY_RE.sub(_replace, working)
     working = _DIRECTION_NAME_RE.sub(_replace, working)
+    working = _STATION_NOUN_NAME_RE.sub(
+        lambda m: m.group("lead") + _register(m.group("name")), working
+    )
     working = _PRESERVED_SYMBOLS_RE.sub(_replace, working)
     # Last, so that the name behind "Wien" is already masked by whichever
     # pass knows it ("Wien Schedifkaplatz": the street pass).
@@ -462,7 +473,7 @@ def _absorb_hyphen_prefixes(
     mapping: dict[str, str],
     register: Callable[[str], str],
 ) -> str:
-    """Shield a hyphenated prefix together with the name it is glued to (``_HYPHEN_PREFIX_RE``).
+    """Shield a prefix ("Unter-", "Bhf. ") together with the name it belongs to (``_HYPHEN_PREFIX_RE``).
 
     Like :func:`_absorb_wien_into_names`: a placeholder the text uses only
     here takes the prefix into its own surface, one used elsewhere too stays
