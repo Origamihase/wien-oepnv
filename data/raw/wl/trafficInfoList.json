@@ -2,11 +2,18 @@
  "data": {
   "trafficInfoCategories": [
    {
+    "id": 2,
+    "name": "stoerunglang",
+    "refTrafficInfoCategoryGroupId": 1,
+    "title": "Störung Lang",
+    "trafficInfoNameList": "I20261229-0001"
+   },
+   {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R293-474, R3886-480, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R293-474, R3886-480, R1465-152, R1553-152, R1556-152, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -17,6 +24,122 @@
    }
   ],
   "trafficInfos": [
+   {
+    "alertCause": "police activity",
+    "alertCauseId": 3,
+    "attributes": {
+     "relatedLineTypes": {
+      "52": "ptTram"
+     }
+    },
+    "description": "Linie 52: Fahrtbehinderung in Richtung Westbahnhof S U. Ersatz: Linie 49. Voraussichtliche Dauer: 06:50 Uhr. Grund: Polizeieinsatz im Haltestellenbereich Baumgarten.",
+    "descriptionHTML": "<p><strong>Linie 52:</strong><br>Fahrtbehinderung in Richtung Westbahnhof S U.<br></p><p>Ersatz: Linie 49.</p><p>Voraussichtliche Dauer: 06:50 Uhr.</p><p>Grund: Polizeieinsatz im Haltestellenbereich Baumgarten.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p><strong>Linie 52:</strong><br>Fahrtbehinderung in Richtung Westbahnhof S U.<br></p><p>Ersatz: Linie 49.</p><p>Voraussichtliche Dauer: 06:50 Uhr.</p><p>Grund: Polizeieinsatz im Haltestellenbereich Baumgarten.</p>",
+       "descriptionPlain": "Linie 52: Fahrtbehinderung in Richtung Westbahnhof S U. Ersatz: Linie 49. Voraussichtliche Dauer: 06:50 Uhr. Grund: Polizeieinsatz im Haltestellenbereich Baumgarten.",
+       "title": "52: Polizeieinsatz"
+      }
+     }
+    ],
+    "name": "I20261229-0001",
+    "owner": "WL",
+    "parentName": "I20261229-0001",
+    "priority": "1",
+    "reasonId": 47,
+    "reasonName": "Polizeieinsatz",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "52"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 152,
+      "lineName": "52",
+      "vehicleType": "ptTram"
+     }
+    ],
+    "relatedStops": [
+     1545
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-29T06:29:00.000+0100",
+     "lastUpdate": "2026-12-29T06:29:00.000+0100",
+     "start": "2026-12-29T06:28:00.000+0100"
+    },
+    "title": "52: Polizeieinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Polizeieinsatz",
+    "name": "R1465-152",
+    "owner": "WL",
+    "parentName": "R1465-152",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "52"
+    ],
+    "relatedStops": [
+     1465
+    ],
+    "time": {
+     "end": "2026-12-29T07:32:00.000+0100",
+     "start": "2026-12-29T06:32:58.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Polizeieinsatz",
+    "name": "R1553-152",
+    "owner": "WL",
+    "parentName": "R1553-152",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "52"
+    ],
+    "relatedStops": [
+     1553
+    ],
+    "time": {
+     "end": "2026-12-29T07:32:00.000+0100",
+     "start": "2026-12-29T06:32:59.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Polizeieinsatz",
+    "name": "R1556-152",
+    "owner": "WL",
+    "parentName": "R1556-152",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "52"
+    ],
+    "relatedStops": [
+     1556
+    ],
+    "time": {
+     "end": "2026-12-29T07:32:00.000+0100",
+     "start": "2026-12-29T06:32:59.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+   },
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
