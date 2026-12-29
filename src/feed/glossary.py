@@ -25,6 +25,7 @@ from .glossary_phrases import _GLOSSARY_PHRASES
 # (code scanning counts an unlisted ``_name`` as unused).
 __all__ = [
     "_FIELD_LABEL_EN",
+    "_GLOSSARY_ADJECTIVES",
     "_GLOSSARY_BASE",
     "_GLOSSARY_BY_CATEGORY",
     "_GLOSSARY_BY_SOURCE",
@@ -285,6 +286,8 @@ _GLOSSARY_BASE: dict[str, str] = {
     # traffic accident", 2026-10-03 11:31, under epoch 19).
     "Fremder Verkehrsunfall": "third-party traffic accident",
     "Fremdem Verkehrsunfall": "third-party traffic accident",
+    "Fremden Verkehrsunfall": "third-party traffic accident",
+    "Fremden Verkehrsunfalls": "third-party traffic accident",
     "Falschparker": "illegally parked vehicle",
     "Verunreinigung": "contamination",
     "Wasserrohrgebrechen": "burst water pipe",
@@ -429,6 +432,29 @@ _GLOSSARY_BASE: dict[str, str] = {
     "Unregelmäßige Intervalle": "irregular intervals",
     # --- Phrases of the operators' texts (``glossary_phrases``) ----------
     **_GLOSSARY_PHRASES,
+}
+
+
+# The two adjectives of WL's causes that the model reads wrongly, on their
+# own: in front of a noun the base glossary does not pair them with
+# ("Schadhafter Signalanlage" read "Harmful signal system"), and where the
+# text is cut right behind them ("Grund: Schadhaftes …" read "Reason:
+# Harmful …", U4, 30.10.2026; "Grund: Fremder …", the beginning of "Fremder
+# Verkehrsunfall", "Reason: foreign …", 48A, 03.06.2026). "Fremder" that no
+# cut follows is a person ("Fremder im Gleis") and stays with the model.
+#
+# A table of its own because an adjective is no cause: ``wl_causes`` reads
+# the base glossary as the list of the causes WL's display may cut, and
+# "Schadhaftes" is the beginning of "Schadhaftes Fahrzeug" there.
+_GLOSSARY_ADJECTIVES: dict[str, str] = {
+    "Schadhafte": "defective",
+    "Schadhafter": "defective",
+    "Schadhaftes": "defective",
+    "Schadhaftem": "defective",
+    "Schadhaften": "defective",
+    "Fremder …": "third-party …",
+    "Fremdem …": "third-party …",
+    "Fremden …": "third-party …",
 }
 
 

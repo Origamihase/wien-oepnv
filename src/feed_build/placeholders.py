@@ -16,7 +16,7 @@ from collections import Counter
 from collections.abc import Callable
 from typing import Any
 
-from ..feed.glossary import _GLOSSARY_BASE, _GLOSSARY_BY_CATEGORY, _GLOSSARY_BY_SOURCE
+from ..feed.glossary import _GLOSSARY_ADJECTIVES, _GLOSSARY_BASE, _GLOSSARY_BY_CATEGORY, _GLOSSARY_BY_SOURCE
 from ..utils.name_letters import latin_names
 from .entities import _STREET_ATTRIBUTE
 
@@ -44,7 +44,7 @@ def _resolve_glossary(
 ) -> dict[str, str]:
     """Return the merged glossary for a given ``(source, category)``.
 
-    Layering order: base → source overlay → category overlay. Later
+    Layering order: adjectives → base → source overlay → category overlay. Later
     overlays override earlier entries with the same key. Unknown
     ``source`` / ``category`` values degrade silently to the base
     layer — a typo in the feed's source string MUST NOT abort the EN
@@ -56,7 +56,7 @@ def _resolve_glossary(
     callers MUST treat it as read-only (only ``.get()`` and ``.keys()``
     usages exist today).
     """
-    merged: dict[str, str] = dict(_GLOSSARY_BASE)
+    merged: dict[str, str] = {**_GLOSSARY_ADJECTIVES, **_GLOSSARY_BASE}
     if source:
         merged.update(_GLOSSARY_BY_SOURCE.get(source, {}))
     if category:

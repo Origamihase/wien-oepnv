@@ -174,9 +174,10 @@ Zwei Sorten, bewusst unterscheidbar:
   (`on 2709.2026`, 2026-09-24).
 * `XGLO<nonce>X<n>X` — **Glossar-Treffer**. Werden durch die *englische*
   Entsprechung ersetzt; die Auswahl ist nach `(source, category)` geschichtet
-  (`_GLOSSARY_BASE`, `_GLOSSARY_BY_SOURCE`, `_GLOSSARY_BY_CATEGORY`, aufgelöst
-  von `_resolve_glossary`), damit betreiberspezifisches Vokabular nur bei
-  Items dieses Betreibers greift. Die Tabellen (samt `_FIELD_LABEL_EN`)
+  (`_GLOSSARY_ADJECTIVES`, `_GLOSSARY_BASE`, `_GLOSSARY_BY_SOURCE`,
+  `_GLOSSARY_BY_CATEGORY`, aufgelöst von `_resolve_glossary`), damit
+  betreiberspezifisches Vokabular nur bei Items dieses Betreibers greift. Die
+  Tabellen (samt `_FIELD_LABEL_EN`)
   stehen seit 2026-10-15 als reine Daten in `src/feed/glossary.py`, WLs und
   ÖBBs ganze Wendungen seit 2026-12-29 in `src/feed/glossary_phrases.py`;
   `src/build_feed.py` und die Teile `placeholders`, `en_repairs` und
@@ -195,6 +196,19 @@ Zwei Sorten, bewusst unterscheidbar:
   Dort endet das Englische hinter dem Strich nicht mit seinem Hauptwort
   („No.“, „track 2“, „end of service“). Wo das Modell die zweite Hälfte
   übersetzt, schreibt es selbst zwei Wörter („S80-Züge“ → „S80 trains“).
+  Zwei Eigenschaftswörter der WL-Ursachen liest das Modell falsch, sobald
+  ihr Hauptwort fehlt oder nicht im Glossar steht: „Schadhaftes“ als
+  „Harmful“, „Fremder“ als „foreign“. Die Kürzung auf 180 Zeichen trennt sie
+  an der Wortgrenze vom Hauptwort („Grund: Schadhaftes …“, 13 Feedtexte
+  seit Mai). Seit 2026-12-29 stehen sie in einer eigenen Tabelle
+  (`_GLOSSARY_ADJECTIVES`): „schadhaft“ in jeder Endung vor jedem Hauptwort
+  „defective“, „Fremder …“ nur an der Kürzung „third-party …“, denn ohne sie
+  ist es eine Person („Fremder im Gleis“). Nicht im Grundglossar, weil
+  `wl_causes` daraus liest, welche Ursachen WLs Anzeige kürzen kann:
+  „Schadhaftes“ ist dort der Anfang von „Schadhaftes Fahrzeug“, keine zweite
+  Ursache. Der deutsche Text bleibt nach Wörtern gekürzt
+  (Betreiberentscheidung vom 05.11.2026). Epoche 42
+  (`tests/test_disruption_vocabulary.py`).
 
 Die Reihenfolge ist kein Zufall: **Glossar zuerst, Entitäten danach.** Nach
 dem Glossar-Durchlauf stehen dort `XGLO…`-Platzhalter, die der Entity-Masker
