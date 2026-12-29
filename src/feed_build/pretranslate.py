@@ -406,8 +406,9 @@ def _split_label_record(text: str) -> tuple[str, str]:
 # (ÖBB, WL's "Die Störung dauert voraussichtlich bis …") stays prose.
 _EXPECTED_UNTIL_RE: re.Pattern[str] = re.compile(r"(?<!\w)Voraussichtlich bis\s")
 # A full stop behind a letter before a capital: a sentence end that a date's
-# day ("19. September") is not.
-_LETTER_SENTENCE_END_RE: re.Pattern[str] = re.compile(r"(?<=[^\W\d])\.\s+[A-ZÄÖÜ]")
+# day ("19. September") is not. The reason WL writes as a sentence closes the
+# record as its "Grund: …" does (``_REASON_LABEL_RE``).
+_LETTER_SENTENCE_END_RE: re.Pattern[str] = re.compile(r"(?<=[^\W\d])\.\s+(?!Grund dafür\s)[A-ZÄÖÜ]")
 # A record that opens with it is rendered as "bis …" ("Until 14:10",
 # "Until approx. 22:00") and takes "Expected" in front, the English of the
 # German sentence. The glossary would render the adverb alone, as
@@ -624,8 +625,11 @@ def _gloss_record_values(text: str, label_placeholders: frozenset[str]) -> str:
 # rest of the record it is prose, and nothing deterministic renders a reason
 # the glossary does not know: 54 of 60 such reasons since July stayed partly
 # German in the EN feed ("Reason: Tiere im Gleis im Haltestellenbereich
-# Reumannplatz"). See ``_render_label_record``.
-_REASON_LABEL_RE: re.Pattern[str] = re.compile(r"(?<!\w)Grund:\s")
+# Reumannplatz"). See ``_render_label_record``. Since 28.12.2026 WL also
+# closes its template with a sentence, "Voraussichtliche Dauer: 13:45 Uhr
+# Grund dafür ist ein Polizeieinsatz." (60A, 29.12.2026: "Expected until
+# 13:45 Grund dafür ist ein police operation").
+_REASON_LABEL_RE: re.Pattern[str] = re.compile(r"(?<!\w)Grund(?::|\sdafür\s(?:ist|sind))\s")
 
 
 def _join_record(translated: str, record_en: str) -> str:

@@ -90,3 +90,51 @@ gleich, 57 mit gewollter Änderung, acht davon auch mit dem echten
 11.12.2026: „[Seit 14:32]“, der Beginn aus WLs ausführlicher Meldung, statt
 „[Seit 14:49]“ aus der Anzeige.
 Tests: `tests/test_wl_line_heading.py`.
+
+## 24. Fehlender Satzpunkt in einem WL-Text (seit 2026-12-29)
+
+Die Wiener Linien lassen zwischen zwei Teilen eines Textes gelegentlich den
+Punkt weg. Am 29.12.2026 schrieb die Linie 60A „… umgeleitet. Voraussichtliche
+Dauer: 13:45 Uhr Grund dafür ist ein Polizeieinsatz.“, und so stand es im Feed
+(KI-Wächter, Issue #2285): „Voraussichtlich bis 13:45 Uhr Grund dafür ist ein
+Polizeieinsatz.“, englisch „Expected until 13:45 Grund dafür ist ein police
+operation.“
+
+`close_wl_sentences` (`src/feed_build/wl_spacing.py`, im Schritt
+`_post_filter_wl` hinter den Abständen) setzt ihn wieder ein, wo der Text
+selbst zeigt, dass ein neuer Teil beginnt:
+
+- vor WLs Labels „Voraussichtliche Dauer:“, „Dauer:“, „Grund:“ und „Ersatz:“
+  („als Ersatz:“ ist kein Label) und vor „Grund dafür“,
+- vor „Die“, „Der“, „Das“ und einem Zeitwort vor „Sie“ („Weichen Sie“). Groß
+  schreibt das Deutsche diese Wörter nur am Satzanfang: „… nicht eingehalten
+  werden Die Störung dauert …“ (U6, 22.09.2026), „… und Landstraße Weichen Sie
+  ersatzweise …“ (2 und 74A, 10.10.2026),
+- hinter der Uhrzeit einer „Dauer:“, gleich, welches Großwort folgt.
+
+Unverändert bleiben eine Zeilenschaltung, ein Hinweis in HTML (dort trennen die
+Elemente) und der Titel: Der Titel einer Anzeige ist ihr Text in einer Zeile
+(„49: Schadhafter Zug Benützen Sie die Linie 52“) und bleibt mit ihm
+vergleichbar.
+
+Englisch: Ein Schluss „Grund dafür ist …“ gehört zum Label-Record davor wie
+„Grund: …“ (`_REASON_LABEL_RE`, [Teil 13](architecture-teil-13.md)): „Expected
+until 13:45. The reason for this is a police operation.“
+
+Beim Nachspielen fielen zwei englische Sätze auf, beide in `en_templates.py`:
+
+- WLs Satz „Die Störung dauert voraussichtlich bis 23:30 Uhr.“ (rund 40
+  Meldungen seit Mai) las sich „The disruption lasts from expected to 23:30.“
+  Er hat eine Bedeutung und wird ohne Modell geschrieben: „The disruption is
+  expected to last until 23:30.“ (`_WL_LASTS_UNTIL_RE`). Das gilt für eine
+  Uhrzeit, ein Datum, „Ende August“ und „Betriebsschluss“; jedes andere Ende
+  geht wie bisher durchs Modell.
+- Ein Datum teilt einen Satz nicht mehr. „Wegen Bauarbeiten … wird die Linie
+  34A bis 03. Juni 2026, etwa 17:00 Uhr umgeleitet.“ kam in zwei Hälften ins
+  Modell und las sich „line 34A will be up to 03. June 2026, approximately
+  17:00 redirected.“ (`_WL_SENTENCE_SPLIT_RE`).
+
+Der Name „Maurer Lange Gasse“ derselben Meldung steht in
+[Teil 14](architecture-teil-14.md), „Die Platzhalter“.
+Tests: `tests/test_wl_spacing.py`, `tests/test_en_waechter_2285.py`,
+`tests/test_wl_expected_end.py`.

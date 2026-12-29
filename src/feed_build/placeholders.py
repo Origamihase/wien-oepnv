@@ -18,6 +18,7 @@ from typing import Any
 
 from ..feed.glossary import _GLOSSARY_BASE, _GLOSSARY_BY_CATEGORY, _GLOSSARY_BY_SOURCE
 from ..utils.name_letters import latin_names
+from .entities import _STREET_ATTRIBUTE
 
 __all__ = [
     "_resolve_glossary", "_norm_metadata", "_placeholder_nonce", "_PLACEHOLDER_NONCE",
@@ -158,10 +159,14 @@ _ENTITY_PLACEHOLDER_RE: re.Pattern[str] = re.compile("XENT" + _PLACEHOLDER_NONCE
 # 29.10.2026). Glued to the name, the prefix belongs to it. So does WL's word
 # for a station in front of the name of one of its depots: "Bhf. Favoriten"
 # and "Betriebsbahnhof Hernals" ("operating station Hernals", 02.12.2026)
-# are names, as the directory's own "Bhf. Meidling" is.
+# are names, as the directory's own "Bhf. Meidling" is. So does an adjective
+# of a street's name (``word``), when the two together are a street, which
+# :func:`_absorb_hyphen_prefixes` asks: the directory has a stop "Pfarrgasse",
+# so of "Große Pfarrgasse" the model saw "Große" and wrote "Large Pfarrgasse".
 _HYPHEN_PREFIX = r"(?:[A-ZÄÖÜ][a-zäöüß]+-)"
 _HYPHEN_PREFIX_RE: re.Pattern[str] = re.compile(latin_names(
-    r"(?<![\w-])(?:(?:Bhf(?:\.\s?|\s)|Betriebsbahnhof\s)" + _HYPHEN_PREFIX + r"*|" + _HYPHEN_PREFIX + r"+)"
+    r"(?<![\w-])(?:(?:Bhf(?:\.\s?|\s)|Betriebsbahnhof\s)" + _HYPHEN_PREFIX + r"*|" + _HYPHEN_PREFIX + r"+"
+    r"|(?P<word>(?:" + _STREET_ATTRIBUTE + r")\s))"
     r"(?=" + _ENTITY_PLACEHOLDER_RE.pattern + r")"
 ))
 

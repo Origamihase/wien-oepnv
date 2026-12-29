@@ -149,6 +149,25 @@ Zwei Sorten, bewusst unterscheidbar:
   geschützte Teile ein Platzhalter werden; der echte Build des Stands vom
   08.11. 14:01 mit dem echten Modell ändert nur den 68A-Namen. Epoche 32
   (`tests/test_wl_stop_names_masking.py`).
+  Seit dem KI-Wächter vom 29.12. (Issue #2285) auch WLs einteilige
+  Haltestellennamen, in der Form, in der der Feed sie zeigt (ohne „S“ und
+  „U“). Das Verzeichnis führt die Haltestelle „Maurer Lange Gasse“ unter
+  „Wien Valentingasse (WL)“; geschützt war nur „Lange Gasse“, eine andere
+  Haltestelle, und der englische Feed las „redirected via the Lange Gasse and
+  Rodauner Straße masons“ (60A). Ebenso „Messe“ (vorher „fair“),
+  „Verbindungsbahn“ („connection line“) und die 38 WL-Haltestellen außerhalb
+  Wiens. Keine Namen in diesem Sinn sind ein Steig oder Tor mit Ziffer, zwei
+  Namen mit Schrägstrich und „Bahnhof X“, das übersetzbar bleibt
+  (Betreiberentscheidung 2026-10-16). Ein Adjektiv vor einem Straßennamen
+  gehört zu ihm, auch wenn das Verzeichnis den Rest als Haltestelle kennt
+  („Große Pfarrgasse“, vorher „Large Pfarrgasse“; „Alte Laaer Straße“). Vor
+  einem bloßen Straßenwort zählt es nur, wo die Schreibung einen Namen zeigt,
+  also großgeschrieben mitten im Satz oder mit Hausnummer: „im Bereich Breite
+  Gasse 12“ (vorher „Width alley 12“); „Große Straße gesperrt“ bleibt
+  übersetzbar (`_ADJECTIVE_STREET_RE`). Der englische Text setzt vor solche
+  Namen keinen Artikel. Gemessen an 23.554 gespeicherten Texten aller Quellen
+  und den 7.044 amtlichen Straßennamen Wiens. Epoche 41
+  (`tests/test_wl_stop_names_masking.py`, `tests/test_street_name_masking.py`).
   Werden nach dem Modelllauf **wortgleich** zurückgesetzt. Ein Datum wird
   **vor** den Linienkennungen maskiert: sonst wäre nur sein Tag ein
   Platzhalter, der am Punkt klebt, und das Modell verliert den Punkt

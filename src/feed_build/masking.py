@@ -14,11 +14,13 @@ from itertools import count
 
 from ..utils.name_letters import latin_names
 from .entities import (
-    _BRAND_ENTITIES, _DATE_ENTITY_RE, _DIRECTION_NAME_RE, _GATE_SUFFIX_RE, _LINE_ENTITY_RE, _MAIN_STATION_RE,
-    _PLACE_NAME_ENTITY_RE, _PREPOSITION_NAME_RE, _SPACED_STREET_NAME_RE, _STATION_NOUN_NAME_RE, _STREET_SUFFIX_RE,
-    _TRAM_LETTER_LINE_RE,
+    _ADJECTIVE_STREET_RE, _BRAND_ENTITIES, _DATE_ENTITY_RE, _DIRECTION_NAME_RE, _GATE_SUFFIX_RE, _LINE_ENTITY_RE,
+    _MAIN_STATION_RE, _PLACE_NAME_ENTITY_RE, _PREPOSITION_NAME_RE, _SPACED_STREET_NAME_RE, _STATION_NOUN_NAME_RE,
+    _STREET_SUFFIX_RE, _TRAM_LETTER_LINE_RE,
 )
-from .station_name_forms import _station_comma_forms, _station_written_out_forms, _wl_stop_names, station_name_pattern
+from .station_name_forms import (
+    _ALIAS_NOISE_RE, _station_comma_forms, _station_written_out_forms, _wl_stop_names, station_name_pattern,
+)
 from .placeholders import (
     _COMPOUND_HYPHEN_RE, _ENTITY_PLACEHOLDER_FORMAT, _ENTITY_PLACEHOLDER_RE, _HYPHEN_PREFIX_RE,
     _SLASH_NAME_CAME_BEFORE_RE, _SLASH_NAME_GOES_ON_RE, _SLASH_PARTNER_AFTER_RE, _SLASH_PARTNER_BEFORE_RE,
@@ -62,15 +64,6 @@ _PRESERVED_SYMBOLS_RE: re.Pattern[str] = re.compile(
     r"]"
 )
 
-
-# Aliases that look like a noise-prefixed station ("Bahnhof X", "Bf X",
-# "Station X", …) are skipped — those are spelling variants of the
-# canonical name, not user-facing short forms. The match is
-# case-insensitive and bounded by ``\b`` so the regex does not eat
-# fragments of legitimate words ("Bahnhofstraße" stays untouched).
-_ALIAS_NOISE_RE: re.Pattern[str] = re.compile(
-    r"(?i)\b(?:Bahnhof|Bahnst|Bahnhst|Bhf|Bf|Hbf|Station|Hp|hl\.?\s*st\.?)\b"
-)
 
 # Trailing data-source marker suffix on a canonical station name — the
 # ``(WL)`` in ``Wien Schloss Hetzendorf (WL)`` or the ``(VOR)`` /
@@ -178,7 +171,7 @@ def _station_entity_names() -> tuple[str, ...]:
     """Every meaningful station name from the project's station
     directory, longest first.
 
-    Three name forms per entry are emitted:
+    These name forms per entry are emitted:
 
       * The canonical ``name`` field (e.g. ``Wien Stephansplatz``,
         ``Wien Mitte-Landstraße``).
@@ -188,6 +181,9 @@ def _station_entity_names() -> tuple[str, ...]:
       * The written-out and the dotless form of a name WL abbreviates
         (``Bahnhof Meidling`` and ``Bhf Meidling`` for ``Bhf. Meidling``,
         :func:`_station_written_out_forms`).
+      * WL's own names of the entry's stops, in and outside Vienna
+        (``Maurer Lange Gasse`` of ``Wien Valentingasse (WL)``,
+        :func:`_wl_stop_names`).
       * Curated ``Wien X`` aliases from the entry's alias list — only
         for ``in_vienna`` entries, only when the alias looks like a
         user-facing short form (passes ``_ALIAS_CLEAN_RE`` and does
@@ -270,12 +266,13 @@ def _station_entity_names() -> tuple[str, ...]:
             ):
                 names.add(variant)
 
+        names |= _wl_stop_names(entry)
+
         # Curated ``Wien X`` aliases — restrict to Vienna entries so
         # the regex cannot accidentally protect a non-Vienna alias
         # that happens to start with ``Wien``.
         if not entry.get("in_vienna"):
             continue
-        names |= _wl_stop_names(entry)
         aliases = entry.get("aliases")
         if not isinstance(aliases, list):
             continue
@@ -394,6 +391,8 @@ def _mask_entities(text: str) -> tuple[str, dict[str, str]]:
     station_pattern = _station_entity_pattern()
     if station_pattern is not None:
         working = station_pattern.sub(_replace, working)
+    # Before the line pass, which would mask the house number it reads.
+    working = _ADJECTIVE_STREET_RE.sub(_replace, working)
     # The gate pass MUST precede the line pass: the bare ordinal in
     # ``4. Tor`` is itself a valid line-code shape, so ``_LINE_ENTITY_RE``
     # would mask the digit alone and leave the ``Tor`` noun exposed to
@@ -478,7 +477,8 @@ def _absorb_hyphen_prefixes(
     Like :func:`_absorb_wien_into_names`: a placeholder the text uses only
     here takes the prefix into its own surface, one used elsewhere too stays
     as it is there, and the whole name gets a new one. A line or a brand
-    ("U6", "ÖBB") is no name a prefix belongs to.
+    ("U6", "ÖBB") is no name a prefix belongs to, and an adjective in
+    front ("Große ") belongs only to a street's name.
     """
     counts = Counter(_ENTITY_PLACEHOLDER_RE.findall(working))
 
@@ -493,6 +493,8 @@ def _absorb_hyphen_prefixes(
         if not surface[:1].isupper() or surface in _BRAND_ENTITIES or _LINE_ENTITY_RE.fullmatch(surface):
             continue
         whole = match.group(0) + surface
+        if match["word"] and _STREET_SUFFIX_RE.fullmatch(whole) is None:
+            continue
         if counts[placeholder] == 1:
             mapping[placeholder] = whole
             out.append(working[position:match.start()] + placeholder)

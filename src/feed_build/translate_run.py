@@ -31,7 +31,7 @@ from .en_templates import (
     _CAUSE_EN_RE, _OEBB_NO_TRAINS_RE, _OEBB_RESTRICTION_FRONT_RE, _OEBB_RESTRICTION_RE, _OEBB_SENTENCE_SPLIT_RE,
     _OebbCannotRun, _oebb_cannot_run_middle_en,
     _RELOCATION_CLOSED_LINE_RE, _WL_BECAUSE_RE, _WL_HEADED_BECAUSE_RE, _WL_IRREGULAR_INTERVALS_RE,
-    _WL_MAIN_CLAUSE_SMALL_WORDS, _WL_SENTENCE_SPLIT_RE, _WL_SERVICE_CHANGES_RE, _WL_THEREFORE_EN_RE,
+    _WL_LASTS_UNTIL_RE, _WL_MAIN_CLAUSE_SMALL_WORDS, _WL_SENTENCE_SPLIT_RE, _WL_SERVICE_CHANGES_RE, _WL_THEREFORE_EN_RE,
     _oebb_cannot_run_parts, _oebb_slots_are_names, _oebb_station_en, _render_oebb_follow_up,
     _render_wl_irregular_intervals,
 )
@@ -331,12 +331,23 @@ def _render_wl_sentence(
     """
     if f" {_RELOCATION_ARROW} " in sentence or _RELOCATION_CLOSED_LINE_RE.search(sentence):
         return _render_record_table(sentence, source=source, category=category)
+    lasts_until = _WL_LASTS_UNTIL_RE.fullmatch(sentence)
+    if lasts_until is not None:
+        return _render_wl_lasts_until(lasts_until, source, category)
     intervals = _WL_IRREGULAR_INTERVALS_RE.fullmatch(sentence)
     if intervals is not None:
         rendered = _render_wl_irregular_intervals(intervals, source)
         if rendered:
             return rendered
     return _render_wl_because_sentence(sentence, ident, source, category)
+
+
+def _render_wl_lasts_until(match: re.Match[str], source: str | None, category: str | None) -> str:
+    """English for WL's "Die Störung dauert voraussichtlich bis …." (``_WL_LASTS_UNTIL_RE``)."""
+    until = _render_record_table(f"Voraussichtlich bis {match['end']}", source=source, category=category)
+    if match["lead"] == "Dauer":
+        return f"{until}."
+    return f"The disruption is expected to last {until.removeprefix('Expected ')}."
 
 
 def _render_wl_service_changes(

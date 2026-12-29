@@ -273,7 +273,14 @@ __all__ = [
 #       Disorder". Cached under 39: "The fault lasts …" for WL's "Die
 #       Störung dauert …"; the source digest is unchanged, so only a bump
 #       evicts it.
-_TRANSLATION_CACHE_EPOCH = 40
+#  41 — KI-Wächter issue #2285 (29.12.2026): every stop of WL's directory is
+#       shielded under its own name (``_wl_stop_names``), a street with an
+#       adjective in front whole ("Breite Gasse", ``_ADJECTIVE_STREET_RE``), and
+#       WL's "Die Störung dauert voraussichtlich bis …" is written out
+#       (``_WL_LASTS_UNTIL_RE``). Cached under 40: "redirected via the Lange
+#       Gasse and Rodauner Straße masons"; the source digest is unchanged, so
+#       only a bump evicts it.
+_TRANSLATION_CACHE_EPOCH = 41
 
 
 # Fields whose correct English translation IS the German source, verified by

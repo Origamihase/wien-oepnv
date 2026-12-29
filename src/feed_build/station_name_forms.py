@@ -11,9 +11,10 @@ import re
 from typing import Any
 
 from ..utils.name_letters import latin_names
+from ..utils.wl_stop_markers import without_stop_markers
 
 __all__ = [
-    "_station_comma_forms", "_STATION_ABBREVIATION_RE", "_station_written_out_forms",
+    "_station_comma_forms", "_ALIAS_NOISE_RE", "_STATION_ABBREVIATION_RE", "_station_written_out_forms",
     "_WL_STOP_NOISE_RE", "_HYPHEN_IN_NAME_RE", "_wl_stop_names", "station_name_pattern",
 ]
 
@@ -43,6 +44,16 @@ def _station_comma_forms(variants: set[str]) -> set[str]:
         if comma_form != variant:
             forms.add(comma_form)
     return forms
+
+
+# Aliases that look like a noise-prefixed station ("Bahnhof X", "Bf X",
+# "Station X", …) are skipped — those are spelling variants of the
+# canonical name, not user-facing short forms. The match is
+# case-insensitive and bounded by ``\b`` so the regex does not eat
+# fragments of legitimate words ("Bahnhofstraße" stays untouched).
+_ALIAS_NOISE_RE: re.Pattern[str] = re.compile(
+    r"(?i)\b(?:Bahnhof|Bahnst|Bahnhst|Bhf|Bf|Hbf|Station|Hp|hl\.?\s*st\.?)\b"
+)
 
 
 # WL's stop directory abbreviates "Bahnhof" ("Bhf. Meidling", "Bhf. Hütteldorf",
@@ -87,8 +98,22 @@ _WL_STOP_NOISE_RE: re.Pattern[str] = re.compile(r"\s*(?:\([^)]*\)|[←→]+)\s*"
 _HYPHEN_IN_NAME_RE: re.Pattern[str] = re.compile(r"(?<=[A-Za-zÄÖÜäöüß])-(?=[A-ZÄÖÜ])")
 
 
+# A stop with a name of one part is a name like the two-part ones, but the
+# directory often files it under another stop of the same place: "Maurer
+# Lange Gasse" under "Wien Valentingasse (WL)", "Messe" under "Wien
+# Messe-Prater (WL)". Of the first only "Lange Gasse" was shielded, a stop of
+# the 8th district, and the EN feed read "redirected via the Lange Gasse and
+# Rodauner Straße masons" (60A, KI-Wächter issue #2285, 29.12.2026); the
+# second read "no service between fair and Donaumarina". Left out: a name with
+# a digit is a platform ("Kagran U 26A", "Abstellplatz der Linie 74A") or a
+# gate, which has its own pass; a pair with a slash is two names, each
+# shielded on its own; and "Bahnhof X" stays running text (operator decision
+# 2026-10-16), as with the aliases.
+_NO_STOP_NAME_RE: re.Pattern[str] = re.compile(r"[\d/]")
+
+
 def _wl_stop_names(entry: dict[str, Any]) -> set[str]:
-    """WL's two-part stop names of *entry* and their short forms (see above)."""
+    """The names of *entry*'s stops as WL writes and as the feed shows them, and their short forms (see above)."""
     forms: set[str] = set()
     stops = entry.get("wl_stops")
     if not isinstance(stops, list):
@@ -97,23 +122,35 @@ def _wl_stop_names(entry: dict[str, Any]) -> set[str]:
         raw = stop.get("name") if isinstance(stop, dict) else None
         if not isinstance(raw, str):
             continue
-        name = " ".join(_WL_STOP_NOISE_RE.sub(" ", raw).split()).strip(" ,")
-        place, sep, rest = name.partition(", ")
-        if not sep or len(place) < 4 or not rest or "," in rest:
-            continue
-        forms.add(name)
-        # WL writes the same stop with a hyphen and with a space: the
-        # directory has "Küniglberg, ORF-Zentrum", the 8A notices of
-        # 16.-24.11.2026 "Küniglberg, ORF Zentrum", which read "ORF Centre"
-        # in English (KI-Wächter #2218, #2223).
-        spaced = _HYPHEN_IN_NAME_RE.sub(" ", rest)
-        if spaced != rest:
-            forms.add(f"{place}, {spaced}")
-        words = rest.split(" ")
-        for start in range(1, len(words)):
-            tail = " ".join(words[start:])
-            if len(tail) >= 6 and tail[0].isupper():
-                forms.add(f"{place}, {tail}")
+        written = " ".join(_WL_STOP_NOISE_RE.sub(" ", raw).split()).strip(" ,")
+        # The feed drops WL's "S" and "U" behind a stop, and the English
+        # text is made from the feed's.
+        shown = without_stop_markers(written)
+        if ", " in written:
+            forms |= _two_part_forms(written) | _two_part_forms(shown)
+        elif len(shown) >= 4 and not _NO_STOP_NAME_RE.search(shown) and not _ALIAS_NOISE_RE.search(shown):
+            forms.add(shown)
+    return forms
+
+
+def _two_part_forms(name: str) -> set[str]:
+    """The two-part *name* ("place, stop") and the forms WL's texts use for it (see above)."""
+    place, _, rest = name.partition(", ")
+    if len(place) < 4 or not rest or "," in rest:
+        return set()
+    forms = {name}
+    # WL writes the same stop with a hyphen and with a space: the
+    # directory has "Küniglberg, ORF-Zentrum", the 8A notices of
+    # 16.-24.11.2026 "Küniglberg, ORF Zentrum", which read "ORF Centre"
+    # in English (KI-Wächter #2218, #2223).
+    spaced = _HYPHEN_IN_NAME_RE.sub(" ", rest)
+    if spaced != rest:
+        forms.add(f"{place}, {spaced}")
+    words = rest.split(" ")
+    for start in range(1, len(words)):
+        tail = " ".join(words[start:])
+        if len(tail) >= 6 and tail[0].isupper():
+            forms.add(f"{place}, {tail}")
     return forms
 
 

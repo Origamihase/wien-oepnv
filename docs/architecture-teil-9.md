@@ -268,8 +268,10 @@ Ausgabe bleibt daher gleich.
 Die Wiener Linien hängen einer Haltestelle mit Umstieg zur S-Bahn oder
 U-Bahn ein einzelnes „S“, „U“ oder „S U“ an („Rennweg S“, „Schottentor U“,
 „Praterstern S U“, einmal davor: „Parlament, U Volkstheater“), und so
-stehen die Namen in ihren Meldungen. Der Feed zeigt den Ort ohne diesen
-Zusatz, im Titel und im Text, deutsch und englisch: „N71: Rennweg“,
+stehen die Namen in ihren Meldungen. Selten schreibt WL die zwei Buchstaben
+zusammen („Ottakring SU“: sieben Namen im Verzeichnis, fünf Meldungen von Mai
+bis Oktober 2026; erkannt seit 2026-12-29). Der Feed zeigt den Ort ohne
+diesen Zusatz, im Titel und im Text, deutsch und englisch: „N71: Rennweg“,
 „Fahrtbehinderung in Richtung Floridsdorf“, „zwischen Kagran und
 Praterstern“ (`without_stop_markers` in `src/utils/wl_stop_markers.py`).
 

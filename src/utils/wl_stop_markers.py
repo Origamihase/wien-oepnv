@@ -61,12 +61,16 @@ _WL_STOP_LISTS: tuple[tuple[Path, str], ...] = (
 )
 MAX_WL_STOP_LIST_FILE_BYTES = 10 * 1024 * 1024
 
-# A marker run: "S", "U" or "S U", each letter standing alone.
-_MARKER_RUN = r"(?:S|U)(?:\s+(?:S|U))*"
+# A marker run: "S", "U" or "S U", each letter standing alone, or the two
+# glued: the directory writes "Ottakring SU" beside "Ottakring S U", and so
+# did five messages from May to October 2026 ("Die Linie 46B fährt derzeit nur
+# zwischen Ottakring SU und Predigtstuhl.").
+_MARKER = r"(?:SU?|U)"
+_MARKER_RUN = rf"{_MARKER}(?:\s+{_MARKER})*"
 # A word of a name: letters, then letters, digits, dots and hyphens
 # ("Bhf.", "Kaisermühlen-VIC", "Franz-Josefs-Bahnhof").
 _WORD = r"[^\W\d_][\w.\-]*"
-_MARKER_TOKEN_RE = re.compile(r"^(?:S|U)$")
+_MARKER_TOKEN_RE = re.compile(rf"^{_MARKER}$")
 # A name splits into places at a comma, a bracket or a spaced dash
 # ("Liechtensteinstraße - Schottentor U", "Quartier Belvedere S (Expedit)").
 _NAME_SEGMENT_SPLIT_RE = re.compile(r",|\(|\)|\s[-–]\s")
