@@ -137,6 +137,11 @@ def test_shorter_sentence_keeps_the_reason_within_180() -> None:
         ),
         ("Kein Betrieb. Voraussichtlich bis 19. September, etwa 01:00 Uhr.",
          "Voraussichtlich bis 19. September, etwa 01:00 Uhr."),
+        # WL closes with its reason as a sentence (60A, 29.12.2026).
+        ("Die Linie 60A wird umgeleitet. Voraussichtlich bis 13:45 Uhr. Grund dafür ist ein Polizeieinsatz.",
+         "Voraussichtlich bis 13:45 Uhr. Grund dafür ist ein Polizeieinsatz."),
+        ("Kein Betrieb. Voraussichtlich bis Betriebsschluss. Grund dafür sind Bauarbeiten.",
+         "Voraussichtlich bis Betriebsschluss. Grund dafür sind Bauarbeiten."),
     ],
 )
 def test_en_record_starts_at_the_expected_end(text: str, record: str) -> None:
@@ -150,6 +155,8 @@ def test_en_record_starts_at_the_expected_end(text: str, record: str) -> None:
         "Voraussichtlich bis 14:10 Uhr. Weichen Sie ersatzweise auf die Linie 5 aus.",
         # Lower case is prose (ÖBB, WL's "Die Störung dauert voraussichtlich bis …").
         "Die Störung dauert voraussichtlich bis 23:30 Uhr.",
+        # The reason alone, without a record in front of it.
+        "Die Linie 60A wird umgeleitet. Grund dafür ist ein Polizeieinsatz.",
     ],
 )
 def test_en_prose_stays_prose(text: str) -> None:

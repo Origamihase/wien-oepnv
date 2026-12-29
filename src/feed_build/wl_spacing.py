@@ -38,6 +38,10 @@ the text, which has a line break there (``src/providers/wl_html_breaks.py``,
 since 16.12.2026). A text in HTML (a WL
 notice) gets only the last two, because a link can hold a full stop before
 a capital letter.
+
+WL also leaves the full stop out where the space is there ("… 13:45 Uhr
+Grund dafür ist ein Polizeieinsatz.", 60A, 29.12.2026, KI-Wächter issue
+#2285): :func:`close_wl_sentences` puts it back in the text of a message.
 """
 
 from __future__ import annotations
@@ -46,7 +50,7 @@ import re
 
 from .wl_measures import _WL_DESC_LINE_TOKEN
 
-__all__ = ["repair_wl_spacing"]
+__all__ = ["close_wl_sentences", "repair_wl_spacing"]
 
 _LINES = rf"(?:{_WL_DESC_LINE_TOKEN})(?:\s*[/+,]\s*(?:{_WL_DESC_LINE_TOKEN})){{0,20}}"
 
@@ -68,6 +72,24 @@ _GLUED_SENTENCE_RE = re.compile(r"(?:(?<=[a-zäöüß)])|(?<=\s[SU]))([.!?])(?=[
 # "Unregelmäßige Intervalle in beiden Richtungen Grund: Rettungseinsatz."
 # (I20261201-0034, 01.12.2026): a space, but no full stop before the label.
 _UNMARKED_LABEL_RE = re.compile(r"(?<=[a-zäöüß])\s+(?=(?:Voraussichtliche\s+Dauer|Grund)\s*:)")
+
+# The same slip in front of a whole sentence, or behind WL's "S"/"U" marker:
+# "… nicht eingehalten werden Die Störung dauert voraussichtlich …" (U6,
+# 22.09.2026), "… und Landstraße Weichen Sie ersatzweise …" (2/74A,
+# 10.10.2026), "… Quartier Belvedere S Voraussichtliche Dauer: …" (11,
+# 24.09.2026), "Voraussichtliche Dauer: 13:45 Uhr Grund dafür ist ein
+# Polizeieinsatz." (60A, 29.12.2026). What opens a new part inside a line is
+# one of WL's labels, "Grund dafür …", or a word German writes with a capital
+# only at the start of a sentence: an article, a verb in front of "Sie". And
+# the clock time of a "Dauer:" ends that part, whatever follows.
+_PART_OPENER = (
+    r"(?:Voraussichtliche\s+Dauer|(?<!oraussichtliche )Dauer|Grund|(?<!\b[Aa]ls )Ersatz)\s*:"
+    r"|(?:Grund\s+dafür|Die|Der|Das|[A-ZÄÖÜ][a-zäöüß]+en\s+Sie)\s"
+)
+_UNMARKED_PART_RE = re.compile(rf"(?<=[\w)])[^\S\n]+(?={_PART_OPENER})")
+_CLOSED_DURATION_RE = re.compile(
+    r"(?<=Dauer: )((?:ca\.\s?)?[^.:\n]{0,30}\b\d{1,2}(?:[:.]\d{2})?\s+Uhr)[^\S\n]+(?=[A-ZÄÖÜ])"
+)
 
 # "Linien U1, 80A.Voraussichtliche Dauer:", "Linie U6.Voraussichtliche":
 # after a line number or a station marker the full stop is found by the
@@ -130,3 +152,15 @@ def repair_wl_spacing(text: str) -> str:
     repaired = _GLUED_PART_RE.sub(r"\1 ", repaired)
     repaired = _DOUBLE_STOP_RE.sub(".", repaired)
     return _drop_english_segments(repaired)
+
+
+def close_wl_sentences(text: str) -> str:
+    """Put back the full stops WL leaves out between two parts of a text (``_PART_OPENER``).
+
+    For the text of a message, not for its title: a display title "49:
+    Schadhafter Zug Benützen Sie die Linie 52" is the two lines of its text
+    in one, and stays comparable with them.
+    """
+    if not text or "<" in text:
+        return text
+    return _UNMARKED_PART_RE.sub(". ", _CLOSED_DURATION_RE.sub(r"\1. ", text))

@@ -129,8 +129,9 @@ Nicht jeder Text gehört in ein NMT-Modell:
   „Betriebsschluß“ und „Betriebschluss“. Eine Hausnummernspanne beginnt
   nicht mehr an der Ziffer eines Label-Platzhalters („Duration:-19
   September“ wurde „Duration: Until 19 September“). Kleingeschriebenes
-  „voraussichtlich bis“ in Prosa (ÖBB, WLs „Die Störung dauert …“) bleibt
-  Prosa.
+  „voraussichtlich bis“ in Prosa (ÖBB) bleibt Prosa; WLs Satz „Die Störung
+  dauert voraussichtlich bis …“ ist seit 2026-12-29 eine feste Form ([Teil
+  17](architecture-teil-17.md), §24).
   Seit dem EN-Audit vom 2026-10-03 gehört ein „Voraussichtliche“ vor dem
   ersten Label zum Record („Expected duration:“; vorher blieb es als letztes
   Wort der Prosa stehen und wurde verschluckt oder einzeln übersetzt), und
@@ -139,6 +140,7 @@ Nicht jeder Text gehört in ein NMT-Modell:
   stop area of Broßmannplatz.“), sonst geht nur dieser kurze Satz durchs
   Modell. Vorher blieb jedes unbekannte Ursachenwort deutsch, weil der Record
   das Modell nie sah („Reason: Tiere im Gleis im Haltestellenbereich …“).
+  Seit 2026-12-29 zählt auch WLs Schluss als Satz dazu, „Grund dafür ist …“.
   Seit 2026-10-05 stehen „Von:“ und „Nach:“ einer Verlegung als
   „Donaufelder Straße 48 → Donaufelder Straße 40-42“ im deutschen Text
   (`_relocation_first`). Der Pfeil wird wie jeder Pfeil maskiert

@@ -5,7 +5,7 @@ from __future__ import annotations
 import pytest
 
 from src.feed_build.cache_filters import _post_filter_wl
-from src.feed_build.wl_spacing import repair_wl_spacing
+from src.feed_build.wl_spacing import close_wl_sentences, repair_wl_spacing
 
 
 @pytest.mark.parametrize(
@@ -89,3 +89,80 @@ def test_the_cache_filter_repairs_before_it_strips_the_prefix() -> None:
     }
     (out,) = _post_filter_wl([item])
     assert out["description"] == "Unregelmäßige Intervalle in Richtung Schottentor U. Grund: Falschparker."
+
+
+@pytest.mark.parametrize(
+    ("raw", "closed"),
+    [
+        # 60A, I20261229-0008, 29.12.2026 (KI-Wächter issue #2285).
+        (
+            "umgeleitet. Voraussichtliche Dauer: 13:45 Uhr Grund dafür ist ein Polizeieinsatz.",
+            "umgeleitet. Voraussichtliche Dauer: 13:45 Uhr. Grund dafür ist ein Polizeieinsatz.",
+        ),
+        # U6, 22.09.2026.
+        (
+            "kann wegen Bauarbeiten nicht eingehalten werden Die Störung dauert voraussichtlich bis 23:30 Uhr.",
+            "kann wegen Bauarbeiten nicht eingehalten werden. Die Störung dauert voraussichtlich bis 23:30 Uhr.",
+        ),
+        # 2/74A, 10.10.2026.
+        (
+            "fährt nur zwischen St. Marx und Landstraße Weichen Sie ersatzweise auf die U-Bahn-Linien aus.",
+            "fährt nur zwischen St. Marx und Landstraße. Weichen Sie ersatzweise auf die U-Bahn-Linien aus.",
+        ),
+        # 11, 24.09.2026: behind WL's marker.
+        (
+            "Fahrtbehinderung in Richtung Quartier Belvedere S Voraussichtliche Dauer: 08:30 Uhr.",
+            "Fahrtbehinderung in Richtung Quartier Belvedere S. Voraussichtliche Dauer: 08:30 Uhr.",
+        ),
+        ("Kein Betrieb (Unfall) Grund: Rettungseinsatz.", "Kein Betrieb (Unfall). Grund: Rettungseinsatz."),
+        ("Betrieb ab Augasse Ersatz: Linien D und 2.", "Betrieb ab Augasse. Ersatz: Linien D und 2."),
+        ("Umleitung ab Augasse Dauer: 10:15 Uhr.", "Umleitung ab Augasse. Dauer: 10:15 Uhr."),
+        ("Umleitung ab Augasse Grund dafür ist ein Unfall.", "Umleitung ab Augasse. Grund dafür ist ein Unfall."),
+        ("Kein Halt am Ring Der Bus fährt weiter.", "Kein Halt am Ring. Der Bus fährt weiter."),
+        ("Kein Halt am Ring Das gilt bis Montag.", "Kein Halt am Ring. Das gilt bis Montag."),
+        # The clock time of a duration ends its part, whatever follows.
+        (
+            "Voraussichtliche Dauer: ca. 10:15 Uhr Betrieb nur bis Augasse.",
+            "Voraussichtliche Dauer: ca. 10:15 Uhr. Betrieb nur bis Augasse.",
+        ),
+    ],
+)
+def test_a_missing_full_stop_comes_back(raw: str, closed: str) -> None:
+    assert close_wl_sentences(raw) == closed
+
+
+@pytest.mark.parametrize(
+    "text",
+    [
+        "Fahrtbehinderung. Voraussichtliche Dauer: 13:45 Uhr. Grund: Polizeieinsatz.",
+        "Dauer: 01. Dezember 2026, 16:30 Uhr, voraussichtlich bis Betriebsschluss.",
+        # A noun behind the clock time of running text is no new part.
+        "Ab 10:15 Uhr Betrieb nur bis Augasse.",
+        "Weiterfahrt als Ersatz: siehe Linie 5.",
+        "Dauer: 10:15 Uhr bis 12:00 Uhr.",
+        # In small letters both are the middle of a sentence.
+        "Bitte weichen Sie auf die Linie 5 aus.",
+        "Kein Betrieb, voraussichtliche Dauer: 10:15 Uhr.",
+        "Betrieb ab Hütteldorf, die Züge und der Bus halten, das Sie betrifft.",
+        # Two lines stay two lines.
+        "Schadhafter Zug\nDie Linie 49 fährt nur bis Ring.",
+        # A notice in HTML has its parts in elements.
+        "<p>Umleitung ab Augasse Grund: Bauarbeiten</p>",
+        "",
+    ],
+)
+def test_a_text_without_that_slip_stays(text: str) -> None:
+    assert close_wl_sentences(text) == text
+
+
+def test_the_cache_filter_closes_the_text_and_not_the_title() -> None:
+    # The display title is the two lines of its text in one and stays comparable with them.
+    item = {
+        "source": "Wiener Linien",
+        "category": "Störung",
+        "title": "49: Schadhafter Zug Benützen Sie die Linie 52",
+        "description": "Kein Betrieb ab Breitensee Benützen Sie die Linie 52.",
+    }
+    (out,) = _post_filter_wl([item])
+    assert out["title"] == "49: Schadhafter Zug Benützen Sie die Linie 52"
+    assert out["description"] == "Kein Betrieb ab Breitensee. Benützen Sie die Linie 52."

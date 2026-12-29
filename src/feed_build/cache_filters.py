@@ -21,7 +21,7 @@ from .wl_measures import (
 )
 from .wl_name_typos import repair_wl_typos
 from .wl_station_names import plain_station_names
-from .wl_spacing import repair_wl_spacing
+from .wl_spacing import close_wl_sentences, repair_wl_spacing
 
 __all__ = [
     "_attribute_obb_replacement_bus", "_post_filter_wl", "_post_filter_oebb", "_post_filter_baustellen",
@@ -208,7 +208,9 @@ def _post_filter_wl(items: list[Any]) -> list[Any]:
             stripped = _tidy_wl_dangling_location(
                 _strip_wl_description_line_prefix(
                     _collapse_repeated_wl_line_segments(
-                        repair_wl_spacing(plain_station_names(repair_wl_typos(desc, prefix_lines)))
+                        close_wl_sentences(
+                            repair_wl_spacing(plain_station_names(repair_wl_typos(desc, prefix_lines)))
+                        )
                     )
                 )
             )
