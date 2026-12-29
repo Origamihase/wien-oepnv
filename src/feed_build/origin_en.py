@@ -36,8 +36,9 @@ _RUNS = (
 _ORIGIN_RE: re.Pattern[str] = re.compile(
     rf"(?<![\w-])(?P<runs>{_RUNS}) vo[nm] (?P<article>(?:der|den|dem) )?(?=[^\W\d_a-z])"
 )
+# The point of "bzw." and "St." does not end the sentence.
 _ORIGIN_IS_CLEAR_RE: re.Pattern[str] = re.compile(
-    r"(?: [SU])* (?:aus|her)\b|(?:[^.;:!?]|(?<=bzw)\.|(?<=St)\.)*\b(?:bis|nach|kommend)\b"
+    r"(?: [SU])* (?:aus|her)\b|(?:[^.;:!?]|(?:bzw|St)\.)*\b(?:bis|nach|kommend)\b"
 )
 
 
