@@ -6,7 +6,7 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261229-0010-F01, I20261229-0010-F02, I20261229-0014-F01"
+    "trafficInfoNameList": "I20261229-0015, I20261229-0014-F01"
    },
    {
     "id": 3,
@@ -24,98 +24,6 @@
    }
   ],
   "trafficInfos": [
-   {
-    "alertCause": "roadway damage",
-    "alertCauseId": 67,
-    "attributes": {
-     "relatedLineTypes": {
-      "O": "ptTram"
-     }
-    },
-    "description": "Linie O: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie O: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie O: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie O: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "O: Gleisschaden"
-      }
-     }
-    ],
-    "name": "I20261229-0010-F01",
-    "owner": "WL",
-    "parentName": "I20261229-0010",
-    "priority": "1",
-    "reasonId": 28,
-    "reasonName": "Gleisschaden",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "O"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 170,
-      "lineName": "O",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "status": "resolved",
-    "time": {
-     "created": "2026-12-29T15:07:00.000+0100",
-     "end": "2026-12-29T15:32:00.000+0100",
-     "lastUpdate": "2026-12-29T15:32:00.000+0100",
-     "resume": "2026-12-29T15:32:00.000+0100",
-     "start": "2026-12-29T13:19:00.000+0100"
-    },
-    "title": "O: Gleisschaden"
-   },
-   {
-    "alertCause": "roadway damage",
-    "alertCauseId": 67,
-    "attributes": {
-     "relatedLineTypes": {
-      "11": "ptTram"
-     }
-    },
-    "description": "Linie 11: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 11: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 11: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 11: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "11: Gleisschaden"
-      }
-     }
-    ],
-    "name": "I20261229-0010-F02",
-    "owner": "WL",
-    "parentName": "I20261229-0010",
-    "priority": "1",
-    "reasonId": 28,
-    "reasonName": "Gleisschaden",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "11"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 111,
-      "lineName": "11",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "status": "resolved",
-    "time": {
-     "created": "2026-12-29T15:07:00.000+0100",
-     "end": "2026-12-29T15:32:00.000+0100",
-     "lastUpdate": "2026-12-29T15:32:00.000+0100",
-     "resume": "2026-12-29T15:32:00.000+0100",
-     "start": "2026-12-29T13:19:00.000+0100"
-    },
-    "title": "11: Gleisschaden"
-   },
    {
     "alertCause": "defective vehicle",
     "alertCauseId": 53,
@@ -161,6 +69,51 @@
      "start": "2026-12-29T14:22:00.000+0100"
     },
     "title": "U2: Schadhaftes Fahrzeug"
+   },
+   {
+    "alertCause": "defective vehicle",
+    "alertCauseId": 53,
+    "attributes": {
+     "relatedLineTypes": {
+      "10": "ptTram"
+     }
+    },
+    "description": "Linie 10: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
+    "descriptionHTML": "<p><strong>Linie 10:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Schadhaftes Fahrzeug.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p><strong>Linie 10:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Schadhaftes Fahrzeug.</p>",
+       "descriptionPlain": "Linie 10: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
+       "title": "10: Verspätungen"
+      }
+     }
+    ],
+    "name": "I20261229-0015",
+    "owner": "WL",
+    "parentName": "I20261229-0015",
+    "priority": "1",
+    "reasonId": 20,
+    "reasonName": "Schadhaftes Fahrzeug",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "10"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 110,
+      "lineName": "10",
+      "vehicleType": "ptTram"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-29T15:42:00.000+0100",
+     "lastUpdate": "2026-12-29T15:42:00.000+0100",
+     "resume": "2026-12-29T15:42:00.000+0100",
+     "start": "2026-12-29T15:42:00.000+0100"
+    },
+    "title": "10: Verspätungen"
    },
    {
     "alertCause": "undefined alert cause",
