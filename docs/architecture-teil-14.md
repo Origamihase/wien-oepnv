@@ -158,7 +158,8 @@ Zwei Sorten, bewusst unterscheidbar:
   (`_GLOSSARY_BASE`, `_GLOSSARY_BY_SOURCE`, `_GLOSSARY_BY_CATEGORY`, aufgelöst
   von `_resolve_glossary`), damit betreiberspezifisches Vokabular nur bei
   Items dieses Betreibers greift. Die Tabellen (samt `_FIELD_LABEL_EN`)
-  stehen seit 2026-10-15 als reine Daten in `src/feed/glossary.py`;
+  stehen seit 2026-10-15 als reine Daten in `src/feed/glossary.py`, WLs und
+  ÖBBs ganze Wendungen seit 2026-12-29 in `src/feed/glossary_phrases.py`;
   `src/build_feed.py` und die Teile `placeholders`, `en_repairs` und
   `pretranslate` unter `src/feed_build/` importieren sie unter denselben
   Namen, die Funktionen, die sie anwenden, stehen seit 2026-11-03 in diesen
