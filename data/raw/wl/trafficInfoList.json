@@ -6,7 +6,7 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261229-0003, I20261229-0002"
+    "trafficInfoNameList": "I20261229-0003"
    },
    {
     "id": 3,
@@ -24,53 +24,6 @@
    }
   ],
   "trafficInfos": [
-   {
-    "alertCause": "police activity",
-    "alertCauseId": 3,
-    "attributes": {
-     "relatedLineTypes": {
-      "44": "ptTram"
-     }
-    },
-    "description": "Linie 44: Unregelmäßige Intervalle in Richtung Ottakring, Maroltingergasse. Grund: Polizeieinsatz.",
-    "descriptionHTML": "<p><strong>Linie 44:</strong><br>Unregelmäßige Intervalle in Richtung Ottakring, Maroltingergasse.<br> <br><br>Grund: Polizeieinsatz.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p><strong>Linie 44:</strong><br>Unregelmäßige Intervalle in Richtung Ottakring, Maroltingergasse.<br> <br><br>Grund: Polizeieinsatz.</p>",
-       "descriptionPlain": "Linie 44: Unregelmäßige Intervalle in Richtung Ottakring, Maroltingergasse. Grund: Polizeieinsatz.",
-       "title": "44: Polizeieinsatz"
-      }
-     }
-    ],
-    "location": "Ottakringer Straße / Yppengasse",
-    "name": "I20261229-0002",
-    "owner": "WL",
-    "parentName": "I20261229-0002",
-    "priority": "1",
-    "reasonId": 47,
-    "reasonName": "Polizeieinsatz",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "44"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 144,
-      "lineName": "44",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "status": "resolved",
-    "time": {
-     "created": "2026-12-29T07:44:00.000+0100",
-     "end": "2026-12-29T07:57:00.000+0100",
-     "lastUpdate": "2026-12-29T07:57:00.000+0100",
-     "resume": "2026-12-29T07:43:00.000+0100",
-     "start": "2026-12-29T07:43:00.000+0100"
-    },
-    "title": "44: Polizeieinsatz"
-   },
    {
     "alertCause": "defective vehicle",
     "alertCauseId": 53,
@@ -114,10 +67,11 @@
       "vehicleType": "ptBusCity"
      }
     ],
-    "status": "active",
+    "status": "resolved",
     "time": {
      "created": "2026-12-29T07:45:00.000+0100",
-     "lastUpdate": "2026-12-29T07:45:00.000+0100",
+     "end": "2026-12-29T08:37:00.000+0100",
+     "lastUpdate": "2026-12-29T08:37:00.000+0100",
      "resume": "2026-12-29T07:44:00.000+0100",
      "start": "2026-12-29T07:44:00.000+0100"
     },
