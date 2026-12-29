@@ -20,8 +20,9 @@ from .base import _VIENNA_TZ, _parse_datetime, _to_utc, log
 from .time_line import _wl_incident_start
 from .title_words import _is_baustelle, _is_wl_notice, _is_wl_ticker, _rendered_title
 from .item_format import _format_item_content
+from .wl_causes import _cause_key
 from .wl_tickers import (
-    _cause_key, _group_span, _ticker_lines, _ticker_part, _ticker_prefix, _ticker_text, _without_cause,
+    _group_span, _ticker_lines, _ticker_part, _ticker_prefix, _ticker_text, _without_cause,
 )
 
 __all__ = [

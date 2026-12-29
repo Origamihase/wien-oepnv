@@ -23,10 +23,10 @@ from .base import _to_utc, log
 from .time_line import _scheduled_clock
 from .wl_measures import _SHORT_LINE_MARKER_RE, _short_measure, _text_names_line
 from .title_words import _HINDRANCE, _as_sentence, _is_wl_ticker, _rendered_title, _then_sentence
+from .wl_causes import _cause_key, _names_incident
 from .wl_tickers import (
-    _MAX_LISTED_WORDS, _group_cause, _cause_key, _chosen_cause, _distinct_messages, _group_span, _line_runs, _message_tokens,
+    _MAX_LISTED_WORDS, _group_cause, _chosen_cause, _distinct_messages, _group_span, _line_runs, _message_tokens,
     _run_incidents, _spans_meet, _telling_long_message, _ticker_groups, _ticker_line_tokens, _ticker_part,
-    _names_incident,
     _ticker_text, _ticker_time, _without_cause, _WL_STOCK_SENTENCE_RE,
 )
 from .wl_ticker_text import (

@@ -318,6 +318,7 @@ Tests):
 | `item_meta` | Reihenfolge im Feed und Daten eines Eintrags: Links, Quellen, Bilder, Zustand |
 | `filters` | Alter, Duplikate, Themenbudget, Testmeldungen, Zurückstellungen |
 | `wl_tickers` | WL-Ticker: Teile, Veröffentlichungsfenster, Gruppen, Ursachen, Linienfolgen |
+| `wl_causes` | Seit 2026-12-29, vorher in `wl_tickers`: was eine WL-Ursache sagt, Störung oder Maßnahme, WLs Synonyme und die gekürzten Wörter der Anzeige |
 | `wl_ticker_text` | Text eines zusammengeführten WL-Eintrags: Folgen, Vorfälle, Ursachen |
 | `wl_joins` | Zusammenlegen von WL-Einträgen, Einstieg `_merge_wl_ticker_clusters` |
 | `wl_notices` | WL-Hinweise: Baustellen-Zwillinge, Tafel-Meldungen zu Bauarbeiten, Hinweise hinter Störungen |

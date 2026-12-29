@@ -27,7 +27,7 @@ import pytest
 
 import src.build_feed as bf
 from src.feed.merge import deduplicate_fuzzy, member_guids
-from src.feed_build.wl_tickers import _cause_key
+from src.feed_build.wl_causes import _cause_key
 from src.feed_types import FeedItem
 
 pytestmark = pytest.mark.usefixtures("time_line_today")
