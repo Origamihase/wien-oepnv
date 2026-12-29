@@ -1,28 +1,28 @@
 {
  "version": 1,
  "description": "Feed-Wächter (scripts/feed_watch.py): the rules the last Update run broke, with the state the next run needs. A finding is a note; the feed is never changed. See docs/reference/feed_watch.md.",
- "updated": "2026-12-29T16:04:01.486354+00:00",
- "built": "2026-12-29T17:03:50+01:00",
+ "updated": "2026-12-29T16:37:15.103514+00:00",
+ "built": "2026-12-29T17:36:47+01:00",
  "findings": [],
  "rules": {},
  "previous_feed": {
-  "built": "2026-12-29T17:03:50+01:00",
+  "built": "2026-12-29T17:36:47+01:00",
   "items": [
+   {
+    "title": "7A: Falschparker",
+    "time_line": "Seit 17:19"
+   },
+   {
+    "title": "1: Falschparker",
+    "time_line": "Seit 17:09"
+   },
    {
     "title": "42: Falschparker",
     "time_line": "Seit 16:41"
    },
    {
-    "title": "U3: Polizeieinsatz",
-    "time_line": "Seit 16:13"
-   },
-   {
-    "title": "1/2/71/D: Verkehrsunfall",
-    "time_line": "Seit 16:07"
-   },
-   {
     "title": "U2: Schadhaftes Fahrzeug",
-    "time_line": "Seit 14:22"
+    "time_line": "Seit 17:15"
    },
    {
     "title": "11/O: Gleisschaden",
@@ -52,26 +52,6 @@
  },
  "seit_zu_frueh": [],
  "samples": [
-  {
-   "t": "2026-12-22T16:31:01.419870+00:00",
-   "raw": {
-    "wl-stoerungen": 34,
-    "wl-hinweise": 44,
-    "oebb": 139,
-    "baustellen-linien": 30,
-    "baustellen-punkte": 8
-   },
-   "discarded": {
-    "wl": 11,
-    "oebb": 116,
-    "baustellen": 34
-   },
-   "cache": {
-    "baustellen": 2,
-    "oebb": 11,
-    "wl": 51
-   }
-  },
   {
    "t": "2026-12-22T17:01:07.755694+00:00",
    "raw": {
@@ -6791,17 +6771,37 @@
     "oebb": 11,
     "wl": 50
    }
+  },
+  {
+   "t": "2026-12-29T16:37:15.103514+00:00",
+   "raw": {
+    "wl-stoerungen": 45,
+    "wl-hinweise": 42,
+    "oebb": 146,
+    "baustellen-linien": 27,
+    "baustellen-punkte": 7
+   },
+   "discarded": {
+    "wl": 8,
+    "oebb": 123,
+    "baustellen": 30
+   },
+   "cache": {
+    "baustellen": 2,
+    "oebb": 11,
+    "wl": 47
+   }
   }
  ],
  "fetch": {
   "wl": {
-   "last_ok": "2026-12-29T16:04:01.486354+00:00"
+   "last_ok": "2026-12-29T16:37:15.103514+00:00"
   },
   "oebb": {
-   "last_ok": "2026-12-29T16:04:01.486354+00:00"
+   "last_ok": "2026-12-29T16:37:15.103514+00:00"
   },
   "baustellen": {
-   "last_ok": "2026-12-29T16:04:01.486354+00:00"
+   "last_ok": "2026-12-29T16:37:15.103514+00:00"
   }
  }
 }
