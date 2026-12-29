@@ -3,6 +3,54 @@
  "description": "Display-board tickers (stoerungkurz) of Wiener-Linien incidents WL marked resolved. src/providers/wl_resolved.py drops them while WL still sends them; key = name|start|title. owners: name|start of each ticker -> the incident its start dates, the ticker's title then and, for a ticker rewritten for a newer incident, that incident's begin (rewritten_starts).",
  "tickers": [],
  "owners": {
+  "R1925-111|2026-12-29T11:52:31.000+0100": {
+   "incident": "I20261229-0007",
+   "title": "Fahrtbehinderung\nGleisschaden"
+  },
+  "R1925-170|2026-12-29T11:54:31.000+0100": {
+   "incident": "I20261229-0007",
+   "title": "Fahrtbehinderung\nGleisschaden"
+  },
+  "R1926-111|2026-12-29T11:52:31.000+0100": {
+   "incident": "I20261229-0007",
+   "title": "Fahrtbehinderung\nGleisschaden"
+  },
+  "R1926-170|2026-12-29T11:54:31.000+0100": {
+   "incident": "I20261229-0007",
+   "title": "Fahrtbehinderung\nGleisschaden"
+  },
+  "R1930-111|2026-12-29T11:53:01.000+0100": {
+   "incident": "I20261229-0007",
+   "title": "Gleisschaden\nBetrieb ab Quellenplatz"
+  },
+  "R1930-170|2026-12-29T11:55:01.000+0100": {
+   "incident": "I20261229-0007",
+   "title": "Gleisschaden\nBetrieb ab Quellenplatz"
+  },
+  "R1931-111|2026-12-29T11:53:01.000+0100": {
+   "incident": "I20261229-0007",
+   "title": "Gleisschaden\nBetrieb ab Quellenplatz"
+  },
+  "R1931-170|2026-12-29T11:55:01.000+0100": {
+   "incident": "I20261229-0007",
+   "title": "Gleisschaden\nBetrieb ab Quellenplatz"
+  },
+  "R1932-111|2026-12-29T11:53:01.000+0100": {
+   "incident": "I20261229-0007",
+   "title": "Gleisschaden\nBetrieb ab Quellenplatz"
+  },
+  "R1932-170|2026-12-29T11:55:01.000+0100": {
+   "incident": "I20261229-0007",
+   "title": "Gleisschaden\nBetrieb ab Quellenplatz"
+  },
+  "R1933-111|2026-12-29T11:53:31.000+0100": {
+   "incident": "I20261229-0007",
+   "title": "Gleisschaden\nZüge halten bei Li. 6 Ri. Geiereckstraße"
+  },
+  "R1933-170|2026-12-29T11:56:01.000+0100": {
+   "incident": "I20261229-0007",
+   "title": "Gleisschaden\nZüge halten bei Li. 6 Richtung Burggasse, Stadthalle U"
+  },
   "R201-137|2026-12-29T11:04:54.000+0100": {
    "incident": "I20261229-0006",
    "title": "Fahrtbehinderung\nFalschparker"
@@ -10,6 +58,46 @@
   "R203-137|2026-12-29T11:04:54.000+0100": {
    "incident": "I20261229-0006",
    "title": "Fahrtbehinderung\nFalschparker"
+  },
+  "R2231-111|2026-12-29T11:53:00.000+0100": {
+   "incident": "I20261229-0007",
+   "title": "Gleisschaden\nBetrieb ab Quellenplatz"
+  },
+  "R2232-111|2026-12-29T11:53:00.000+0100": {
+   "incident": "I20261229-0007",
+   "title": "Gleisschaden\nBetrieb ab Quellenplatz"
+  },
+  "R2244-111|2026-12-29T11:53:00.000+0100": {
+   "incident": "I20261229-0007",
+   "title": "Gleisschaden\nBetrieb ab Quellenplatz"
+  },
+  "R2254-111|2026-12-29T11:52:30.000+0100": {
+   "incident": "I20261229-0007",
+   "title": "Fahrtbehinderung\nGleisschaden"
+  },
+  "R2258-111|2026-12-29T11:53:00.000+0100": {
+   "incident": "I20261229-0007",
+   "title": "Gleisschaden\nBetrieb ab Quellenplatz"
+  },
+  "R2259-111|2026-12-29T11:53:00.000+0100": {
+   "incident": "I20261229-0007",
+   "title": "Gleisschaden\nBetrieb ab Quellenplatz"
+  },
+  "R2260-111|2026-12-29T11:53:00.000+0100": {
+   "incident": "I20261229-0007",
+   "title": "Gleisschaden\nBetrieb ab Quellenplatz"
+  },
+  "R299-170|2026-12-29T11:54:58.000+0100": {
+   "incident": "I20261229-0007",
+   "title": "Gleisschaden\nBetrieb ab Quellenplatz"
+  },
+  "R343-170|2026-12-29T11:54:28.000+0100": {
+   "incident": "I20261229-0007",
+   "title": "Fahrtbehinderung\nGleisschaden"
+  },
+  "R423-111|2026-12-29T11:52:29.000+0100": {
+   "incident": "I20261229-0007",
+   "title": "Fahrtbehinderung\nGleisschaden"
   }
  }
 }
