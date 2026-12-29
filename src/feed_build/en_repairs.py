@@ -8,7 +8,7 @@ from __future__ import annotations
 
 import re
 
-from ..feed.glossary import _GLOSSARY_BASE, _GLOSSARY_BY_CATEGORY, _GLOSSARY_BY_SOURCE
+from ..feed.glossary import _GLOSSARY_ADJECTIVES, _GLOSSARY_BASE, _GLOSSARY_BY_CATEGORY, _GLOSSARY_BY_SOURCE
 
 from .base import _LINE_PREFIX_RE
 from .entities import _STREET_ADJECTIVE_NAME, _STREET_SUFFIX_RE
@@ -416,7 +416,7 @@ def _capitalise_sentence_start(text: str) -> str:
 
 def _glossary_term_after_stop_pattern() -> re.Pattern[str]:
     """Every lower-case glossary value, right after a sentence end."""
-    values = set(_GLOSSARY_BASE.values())
+    values = {*_GLOSSARY_ADJECTIVES.values(), *_GLOSSARY_BASE.values()}
     for overlay in (*_GLOSSARY_BY_SOURCE.values(), *_GLOSSARY_BY_CATEGORY.values()):
         values.update(overlay.values())
     # Only the first letter changes, so the order of the terms is irrelevant;

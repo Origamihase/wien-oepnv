@@ -190,8 +190,9 @@ def test_every_glossary_value_is_safe_for_the_letter_rule() -> None:
         _GLOSSARY_BY_CATEGORY,
         _GLOSSARY_BY_SOURCE,
     )
+    from src.feed.glossary import _GLOSSARY_ADJECTIVES
 
-    values = set(_GLOSSARY_BASE.values())
+    values = {*_GLOSSARY_ADJECTIVES.values(), *_GLOSSARY_BASE.values()}
     for layer in (*_GLOSSARY_BY_SOURCE.values(), *_GLOSSARY_BY_CATEGORY.values()):
         values |= set(layer.values())
 

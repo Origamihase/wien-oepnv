@@ -280,7 +280,11 @@ __all__ = [
 #       (``_WL_LASTS_UNTIL_RE``). Cached under 40: "redirected via the Lange
 #       Gasse and Rodauner Straße masons"; the source digest is unchanged, so
 #       only a bump evicts it.
-_TRANSLATION_CACHE_EPOCH = 41
+#  42 — "schadhaft" in front of any noun and "Fremder …" at the cut are in the
+#       glossary (``_GLOSSARY_ADJECTIVES``). Cached under 41 in such a case:
+#       "Reason: Harmful …", "Reason: Foreigner …"; the source digest is
+#       unchanged, so only a bump evicts it.
+_TRANSLATION_CACHE_EPOCH = 42
 
 
 # Fields whose correct English translation IS the German source, verified by

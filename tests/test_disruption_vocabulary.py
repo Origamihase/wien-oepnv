@@ -45,10 +45,13 @@ import pytest
 from src import build_feed
 from src.build_feed import (
     _apply_domain_glossary,
+    _capitalise_glossary_after_stop,
     _fix_glossary_articles,
     _normalise_for_translation,
     _unmask_entities,
 )
+from src.feed.glossary import _GLOSSARY_ADJECTIVES, _GLOSSARY_BASE
+from src.feed_build.wl_causes import _cause_key
 
 
 def _glossed(text: str) -> str:
@@ -93,6 +96,70 @@ def test_both_inflections_resolve() -> None:
     """German case varies with the preposition, as the LKW entries show."""
     for term in ("Schadhafter Zug", "Schadhaftem Zug"):
         assert _glossed(term) == "defective train", term
+
+
+@pytest.mark.parametrize("ending", ["e", "er", "es", "em", "en"])
+def test_the_adjective_is_glossed_in_front_of_any_noun(ending: str) -> None:
+    """"Fahrtbehinderung Schadhafter Signalanlage" read "Harmful signal system"."""
+    assert _glossed(f"Schadhaft{ending} Signalanlage") == "defective Signalanlage"
+    assert _glossed(f"ein schadhaft{ending} Aufzug") == "ein defective Aufzug"
+
+
+@pytest.mark.parametrize(
+    ("german", "english", "was_published_as"),
+    [
+        # The 180-character cut right behind the adjective: U4, 30.10.2026,
+        # and 48A, 03.06.2026.
+        ("Voraussichtlich bis 07:50 Uhr. Grund: Schadhaftes …", "Reason: defective …", "Reason: Harmful …"),
+        ("Voraussichtliche Dauer: 13:20 Uhr. Grund: Fremder …", "Reason: third-party …", "Reason: foreign …"),
+        # Not published, what the model makes of them.
+        ("Fahrtbehinderung wegen fremdem …", "service obstruction due to third-party …", "due to foreign …"),
+        ("Fahrtbehinderung wegen fremden …", "service obstruction due to third-party …", "due to foreign …"),
+        # Uncut, WL's genitive of the same cause (cache, 2026).
+        (
+            "Fahrtbehinderung wegen fremden Verkehrsunfalls",
+            "service obstruction due to third-party traffic accident",
+            "due to foreign traffic accident",
+        ),
+        ("durch einen fremden Verkehrsunfall", "durch einen third-party traffic accident", "a strange traffic accident"),
+    ],
+)
+def test_a_cause_cut_behind_its_adjective(german: str, english: str, was_published_as: str) -> None:
+    out = _glossed(german)
+    assert out.endswith(english), f"{german!r} -> {out!r} (was: {was_published_as!r})"
+
+
+def test_a_stranger_is_no_third_party() -> None:
+    """Without the cut "Fremder" is a person, and the model reads it rightly."""
+    assert _glossed("Grund: Fremder im Gleis") == "Reason: Fremder im Gleis"
+    assert "third-party" not in _glossed("Fremde Personen im Gleisbereich")
+
+
+def test_the_adjective_opens_a_sentence_with_a_capital() -> None:
+    text = "Line 49 is being redirected. defective overhead line. Reason: third-party …"
+    assert _capitalise_glossary_after_stop(text) == (
+        "Line 49 is being redirected. Defective overhead line. Reason: third-party …"
+    )
+
+
+@pytest.mark.parametrize(
+    ("cause", "whole"),
+    [
+        ("Schadhaftes", "Schadhaftes Fahrzeug"),
+        ("Fremder", "Fremder Verkehrsunfall"),
+        ("Fremdem", "Fremder Verkehrsunfall"),
+        ("fremden Verkehrsunfalls", "Fremder Verkehrsunfall"),
+    ],
+)
+def test_an_adjective_is_no_cause_of_its_own(cause: str, whole: str) -> None:
+    """In the German title the cut cause and the genitive still count as the whole one.
+
+    ``wl_causes`` takes the base glossary for the list of WL's causes; with
+    the adjectives in it, "Schadhaftes" would stand beside "Schadhaftes
+    Fahrzeug" as a second cause.
+    """
+    assert _cause_key(cause) == _cause_key(whole)
+    assert _GLOSSARY_ADJECTIVES.keys().isdisjoint(_GLOSSARY_BASE)
 
 
 def test_the_bare_ramps_noun_is_left_to_the_model() -> None:
@@ -174,6 +241,8 @@ def test_translation_cache_epoch_was_bumped() -> None:
     Sticky-German guard nor the entity guard would ever evict it.
     """
     assert build_feed._TRANSLATION_CACHE_EPOCH >= 12
+    # "Reason: Harmful …" at the cut (``_GLOSSARY_ADJECTIVES``).
+    assert build_feed._TRANSLATION_CACHE_EPOCH >= 42
 
 
 @pytest.mark.parametrize(
