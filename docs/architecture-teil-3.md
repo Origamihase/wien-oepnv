@@ -45,9 +45,12 @@
       nicht für „Betrieb“); Nomen auf -ung und Partizip eines Verbs sind ein
       Wort (`_word_stem`, seit 2026-11-06: 66A las „… umgeleitet; Umleitung
       über Inzersdorfer Straße“). Verneinungen zählen nicht als Wort: „Kein
-      Betrieb“ ist neben „Derzeit ist ein Betrieb nicht möglich“ gesagt (1A am 22.09.).
-    - Eine vorangestellte Ursache („Gasrohrgebrechen Shuttlebus …“) und
-      WLs Tafel-Auszeichnung („\*\*Umleitung\*\*“) fallen weg.
+      Betrieb“ ist neben „Derzeit ist ein Betrieb nicht möglich“ gesagt (1A am
+      22.09.). „Kein Betrieb zwischen A und B“ ist es neben „fährt derzeit
+      nicht zwischen B und A“ (`_closure_said`, seit 2026-12-29, §23).
+    - Eine vorangestellte Ursache („Gasrohrgebrechen Shuttlebus …“) fällt weg.
+      WLs Tafel-Auszeichnung („\*\*Umleitung\*\*“) fehlt seit 2026-12-29 schon
+      beim Lesen des Caches (§23).
   - Gleiche Ursache heißt auch WLs Synonym (`_CAUSE_SYNONYMS`): Im selben
     Fenster schrieb WL seit September 14-mal „Schadhafter Zug“ neben
     „Schadhaftes Fahrzeug“, 9-mal „Fremdunfall“ oder „Verkehrsunfall“ neben

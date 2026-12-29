@@ -16,12 +16,11 @@ __all__ = ["_names_incident", "_cause_key"]
 
 
 # WL causes that name the measure, not a reason: "N71: Ersatzverkehr Busse
-# halten …", "31: Kein Betrieb …" (the parser reads "Kein"), "26E: Busse
-# halten Satzingerweg 41", "27: Linie 25 in Tokiostraße benützen", "40/41/42:
-# Derzeit kein Linienbetrieb", "12: Betrieb ab Franz-Josefs-Bahnhof" (a title
-# without a cause reads as one). Over the WL cache since July 2026 such
-# messages began on a full hour; they keep the clock rule
-# (:func:`time_line._scheduled_clock`).
+# halten …", "31: Kein Betrieb …", "26E: Busse halten Satzingerweg 41",
+# "27: Linie 25 in Tokiostraße benützen", "40/41/42: Derzeit kein
+# Linienbetrieb", "12: Betrieb ab Franz-Josefs-Bahnhof" (a title without a
+# cause reads as one). Over the WL cache since July 2026 such messages began
+# on a full hour; they keep the clock rule (:func:`time_line._scheduled_clock`).
 _MEASURE_CAUSE_RE = re.compile(
     r"^(?:ersatz(?:verkehr|bus)|(?:derzeit\s+)?kein|(?:busse|züge)\s+halten|linie\b.*\bbenützen"
     r"|betrieb\s+(?:ab|über|bis|nur|zwischen)|umleitung)\b",

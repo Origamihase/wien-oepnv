@@ -311,6 +311,8 @@ _GLOSSARY_BASE: dict[str, str] = {
     "Stromstörungen": "power failures",
     "Beschädigte Oberleitung": "damaged overhead line",
     "Störung an einem Bahnübergang": "level crossing fault",
+    # WL's display beside it (16A/17A/67A/67B, 06.07. and 14.07.2026).
+    "Störung am Bahnübergang": "level crossing fault",
     "Weichenschaden": "switch damage",
     "Gasrohrgebrechen": "burst gas pipe",
     "Fahrleitungsgebrechen": "overhead-line fault",
@@ -456,6 +458,12 @@ _GLOSSARY_BY_SOURCE: dict[str, dict[str, str]] = {
         # roadworks texts also write "Im Kreuzungsbereich werden …" without
         # streets.
         "im Kreuzungsbereich": "at the intersection of",
+        # The title over a display text of the U-Bahn ("U2: Störung" over
+        # "Kein Betrieb zwischen …", ``wl_line_heading``). Alone it read
+        # "Disorder", in a list "malfunction", as a label "Interference:" or
+        # "Interruption:" (feed of October to December 2026). WL only: ÖBB's
+        # "technische Störung am Zug" is a fault.
+        "Störung": "disruption",
     },
     # Long-distance + regional rail. Scope: disruption-core
     # vocabulary only — train-type names (so the EN feed can phrase

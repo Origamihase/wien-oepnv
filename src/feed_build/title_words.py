@@ -87,10 +87,14 @@ def _separate_reason_word(title_out: str) -> str:
 # "Umleitung …" 9, "Kein Betrieb" 5, "Betrieb nur" 4, "Busse halten" 2, …).
 # The cause in front: one to three words, capitalised, no digit — "Schadhafter
 # Zug", "Signalstörung", "PKW im Gleis", but not "Linien 25 und 26" or
-# "3A Netzänderung", where the digits show it is not a cause.
+# "3A Netzänderung", where the digits show it is not a cause. The "kein" of
+# "Kein Betrieb zwischen …" is no cause either: "31: Kein Betrieb zwischen
+# Stammersdorf und Friedrich-Engels-Platz" (July and August 2026, before
+# titles were split) read as "31: Kein" over "Betrieb zwischen …", the
+# opposite of what WL wrote (found on 29.12.2026, before it reached a feed).
 _CONSEQUENCE_START_RE = re.compile(
-    r"^(?P<cause>[A-ZÄÖÜ][^\d:–]*?)\s+(?P<fragment>(?:Kein Betrieb|Betrieb (?:ab|nur|über|zwischen|bis)"
-    r"|Züge halten|Busse halten|Umleitung)\b.*)$"
+    r"^(?P<cause>[A-ZÄÖÜ][^\d:–]*?)\s+(?P<fragment>(?:Kein Betrieb"
+    r"|(?<![Kk]ein\s)Betrieb (?:ab|nur|über|zwischen|bis)|Züge halten|Busse halten|Umleitung)\b.*)$"
 )
 _CONSEQUENCE_CAUSE_MAX_WORDS = 3
 

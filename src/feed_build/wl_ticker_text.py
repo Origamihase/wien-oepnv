@@ -20,13 +20,13 @@ from .time_line import _wl_incident_start
 from .title_words import _HINDRANCE, _as_sentence, _rendered_title, _then_sentence
 from .wl_causes import _cause_key
 from .wl_tickers import (
-    _WL_STOCK_SENTENCE_RE, _TickerPart, _chosen_cause, _distinct_messages, _message_tokens, _publication_key,
-    _shared_openings, _telling_long_message, _ticker_part, _ticker_prefix, _ticker_text, _twin_labels,
+    _WL_STOCK_SENTENCE_RE, _TickerPart, _chosen_cause, _distinct_messages, _known_incident, _message_tokens,
+    _publication_key, _shared_openings, _telling_long_message, _ticker_part, _ticker_prefix, _ticker_text, _twin_labels,
     _union_prefix, _without_cause,
 )
 
 __all__ = [
-    "_LONG_MESSAGE_TAIL_RE", "_RIDER_CONSEQUENCE_RE", "_said_already", "_incident_entry", "_incident_start",
+    "_LONG_MESSAGE_TAIL_RE", "_RIDER_CONSEQUENCE_RE", "_said_already", "_unsaid", "_incident_entry", "_incident_start",
     "_title_cause", "_combined_incidents",
 ]
 
@@ -77,7 +77,7 @@ def _merged_ticker(members: Sequence[FeedItem]) -> FeedItem:
         return merged
     union = _union_prefix(members)
     shown, labels = _twin_labels(members, union)
-    parts = [_ticker_part(member) for member in shown]
+    parts = _known_incident([_ticker_part(member) for member in shown])
     chosen = _chosen_cause(parts)
     lead_title = _rendered_title(lead)
     prefix = union or _ticker_prefix(lead_title)
@@ -190,6 +190,47 @@ def _said_already(message: str, said: frozenset[str]) -> bool:
     )
 
 
+# A display's "Kein Betrieb zwischen Rathaus und Schottenring" is WL's own
+# "Die Linie U2 fährt derzeit nicht zwischen Rathaus und Schottenring." once
+# more. On 2026-12-28 the text said the closed section twice, and "Ersatz:
+# Linien D, 1 und 71." fell behind the two sentences the feed shows; eleven
+# closures of the U-Bahn since June came with both. Whichever end comes
+# first, the section is the same. "Kein Betrieb ab Karlsplatz" stays beside
+# "nicht zwischen Karlsplatz und Oper", it says another one. All 84 WL texts
+# of a line that does not run have this wording.
+_NO_SERVICE_RE = re.compile(r"^(?:derzeit\s+)?kein\s+Betrieb\s+(?=\w)", re.IGNORECASE)
+_NOT_RUNNING_RE = re.compile(r"\b(?:fährt|fahren|verkehrt|verkehren)\b[^,;:]*\bnicht\s+(?=zwischen\b)", re.IGNORECASE)
+
+
+def _closure_said(message: str, text: str) -> bool:
+    """Whether *text* says "fährt … nicht zwischen" for the section *message* closes with "Kein Betrieb" (see above)."""
+    closed = _NO_SERVICE_RE.match(message)
+    if closed is None:
+        return False
+    section = {"zwischen" if word == "zw" else word for word in _message_tokens(message[closed.end():])}
+    return any(
+        section <= _message_tokens(sentence[closure.end():])
+        for sentence in _SENTENCE_SPLIT_RE.split(text)
+        if (closure := _NOT_RUNNING_RE.search(sentence))
+    )
+
+
+def _unsaid(candidates: Sequence[str], entry: FeedItem) -> list[str]:
+    """What of *candidates*, texts of display tickers, neither the title nor the text of *entry* says.
+
+    A bare "Fahrtbehinderung" adds nothing.
+    """
+    text = _ticker_text(entry)
+    title = _rendered_title(entry)
+    said = _message_tokens(f"{title} {text}")
+    return [
+        message for message in _distinct_messages(candidates, title)
+        if message.casefold() != _HINDRANCE.casefold()
+        and not _said_already(message, said)
+        and not _closure_said(message, text)
+    ]
+
+
 def _announced(part: _TickerPart, cause: str) -> str:
     """What a ticker says beyond the incident of *cause*: its consequence, or all of it for that cause or none.
 
@@ -217,18 +258,11 @@ def _with_consequences(entry: FeedItem, members: Sequence[FeedItem]) -> FeedItem
     26E …"). What tells a rider nothing to do comes last.
     """
     text = _ticker_text(entry)
-    said = _message_tokens(f"{_rendered_title(entry)} {text}")
     cause = _ticker_part(entry).cause
-    # The cause glued in front ("Gasrohrgebrechen Shuttlebus eingerichtet, …")
-    # and WL's display markup ("**Verspätung**") say nothing.
-    candidates = [
-        _without_cause(_announced(part, cause), cause.casefold()).replace("*", "").strip()
-        for part in map(_ticker_part, members)
-    ]
-    messages = [
-        m for m in _distinct_messages(candidates, _rendered_title(entry))
-        if m.casefold() != _HINDRANCE.casefold() and not _said_already(m, said)
-    ]
+    # The cause glued in front ("Gasrohrgebrechen Shuttlebus eingerichtet, …") says nothing.
+    messages = _unsaid(
+        [_without_cause(_announced(part, cause), cause.casefold()).strip() for part in map(_ticker_part, members)], entry
+    )
     if not messages:
         return entry
     rider = [without_full_stop(m) for m in _shared_openings(messages) if _RIDER_CONSEQUENCE_RE.search(m)]

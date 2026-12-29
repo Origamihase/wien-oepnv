@@ -676,3 +676,5 @@ Fassungen hinter dem Feld, weil eine Ankündigung erst am Vortag ihres Beginns
 vorn steht (`DEFAULT_UPCOMING_PREVIEW_DAYS`): jetzt ab 23.12. als „[Am Do
 24.12.]“ und ab 30.12. wieder, bisher erst ab 30.12.
 Tests: `tests/test_wl_named_days.py`.
+
+Weiter in [Teil 17](architecture-teil-17.md).

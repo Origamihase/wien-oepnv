@@ -27,7 +27,7 @@ __all__ = [
     "_WL_STOCK_SENTENCE_RE", "_ticker_prefix", "_ticker_text", "_ticker_part", "_message_tokens",
     "_distinct_messages", "_shared_openings", "_without_cause", "_ticker_time", "_ticker_lines",
     "_publication_key", "_ticker_groups", "_ticker_line_tokens", "_union_prefix", "_twin_labels",
-    "_telling_long_message", "_chosen_cause", "_group_span", "_spans_meet", "_MAX_LISTED_WORDS",
+    "_telling_long_message", "_known_incident", "_chosen_cause", "_group_span", "_spans_meet", "_MAX_LISTED_WORDS",
     "_line_runs", "_run_incidents", "_incident_cause",
 ]
 
@@ -386,6 +386,24 @@ def _telling_long_message(members: Sequence[FeedItem]) -> FeedItem | None:
     return None
 
 
+# WL's word for any disruption. As the first line of a display text ("Störung"
+# over "Kein Betrieb zwischen …", ``wl_line_heading``) it says that there is
+# an incident, not which one. Beside a message that names the incident it is
+# no second cause: "U2: Störung, Schadhaftes Fahrzeug" (11.12.2026) was one
+# broken train. Planned works are no incident, so beside them it stays a cause
+# of its own (operator decision 2026-11-03, an incident never joins them). The
+# WL glossary lists the word, which keeps ``_expanded_abbreviation`` from
+# reading it as a cut "Störung an einem Bahnübergang".
+_BARE_INCIDENT = "störung"
+
+
+def _known_incident(parts: Sequence[_TickerPart]) -> list[_TickerPart]:
+    """*parts*, a bare "Störung" without a cause where another part names the incident (see above)."""
+    if not any(_names_incident(part.cause) and part.cause.casefold() != _BARE_INCIDENT for part in parts):
+        return list(parts)
+    return [part._replace(cause="") if part.cause.casefold() == _BARE_INCIDENT else part for part in parts]
+
+
 def _chosen_cause(parts: Sequence[_TickerPart]) -> str:
     """The most frequent cause, the earliest on a tie; casefolded, "" for none."""
     counts: dict[str, int] = defaultdict(int)
@@ -446,7 +464,7 @@ def _group_cause(members: Sequence[FeedItem]) -> str:
     long_message = _telling_long_message(members)
     if long_message is not None:
         return _ticker_part(long_message).cause.casefold()
-    return _chosen_cause([_ticker_part(member) for member in members])
+    return _chosen_cause(_known_incident([_ticker_part(member) for member in members]))
 
 
 def _line_runs(items: Sequence[FeedItem], groups: Sequence[list[int]]) -> list[list[list[int]]]:
@@ -491,7 +509,9 @@ def _run_incidents(
     their incident (``wl_resolved.TICKER_LEAD``) share its group anyway
     (``WL_TICKER_CLUSTER_SECONDS``). One older than every incident belongs
     to none of them and comes back second (``_with_unowned``). Without any
-    incident, the groups without a cause are the one incident.
+    incident, the groups without a cause are the one incident. A group that
+    says only "Störung" (``_BARE_INCIDENT``) has no cause either where
+    another names the incident, and joins no planned works.
     """
     incidents: dict[str, list[list[int]]] = {}
     causeless: list[list[int]] = []
@@ -501,14 +521,16 @@ def _run_incidents(
             incidents.setdefault(cause, []).append(group)
         else:
             causeless.append(group)
+    named = [groups for cause, groups in incidents.items() if cause != _BARE_INCIDENT and _names_incident(cause)]
+    bare = incidents.pop(_BARE_INCIDENT, []) if named else []
     if not incidents:
         return ([causeless] if causeless else []), []
     alone: list[list[int]] = []
-    for group in causeless:
+    for group in [group for group in run if group in causeless or group in bare]:
         when = _publication_key(items, group[0])[0]
         begun = [
             groups
-            for groups in incidents.values()
+            for groups in (named if group in bare else incidents.values())
             if min(_publication_key(items, other[0])[0] for other in groups) <= when
         ]
         if not begun:

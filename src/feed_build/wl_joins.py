@@ -25,13 +25,13 @@ from .wl_measures import _SHORT_LINE_MARKER_RE, _short_measure, _text_names_line
 from .title_words import _HINDRANCE, _as_sentence, _is_wl_ticker, _rendered_title, _then_sentence
 from .wl_causes import _cause_key, _names_incident
 from .wl_tickers import (
-    _MAX_LISTED_WORDS, _group_cause, _chosen_cause, _distinct_messages, _group_span, _line_runs, _message_tokens,
+    _MAX_LISTED_WORDS, _group_cause, _chosen_cause, _group_span, _known_incident, _line_runs, _message_tokens,
     _run_incidents, _spans_meet, _telling_long_message, _ticker_groups, _ticker_line_tokens, _ticker_part,
     _ticker_text, _ticker_time, _without_cause, _WL_STOCK_SENTENCE_RE,
 )
 from .wl_ticker_text import (
     _LONG_MESSAGE_TAIL_RE, _RIDER_CONSEQUENCE_RE, _combined_incidents, _incident_entry, _incident_start,
-    _said_already, _title_cause,
+    _said_already, _title_cause, _unsaid,
 )
 
 __all__ = [
@@ -176,13 +176,8 @@ def _with_unowned(entry: FeedItem, members: Sequence[FeedItem]) -> FeedItem:
     GUID and begin.
     """
     text = _ticker_text(entry)
-    said = _message_tokens(f"{_rendered_title(entry)} {text}")
-    candidates = [(part.consequence or part.body).replace("*", "").strip() for part in map(_ticker_part, members)]
-    messages = [
-        without_full_stop(m)
-        for m in _distinct_messages(candidates, _rendered_title(entry))
-        if m.casefold() != _HINDRANCE.casefold() and not _said_already(m, said)
-    ]
+    announced = [(part.consequence or part.body).strip() for part in map(_ticker_part, members)]
+    messages = [without_full_stop(message) for message in _unsaid(announced, entry)]
     if not messages:
         return entry
     merged = cast(FeedItem, dict(entry))
@@ -242,7 +237,7 @@ def _split_by_cause(items: Sequence[FeedItem], groups: Sequence[list[int]]) -> l
     split: list[list[int]] = []
     for group in groups:
         members = [items[index] for index in group]
-        parts = [_ticker_part(member) for member in members]
+        parts = _known_incident([_ticker_part(member) for member in members])
         keys = {_cause_key(part.cause) for part in parts if part.cause}
         causes = list(dict.fromkeys(_window_cause(part.cause, keys) for part in parts if part.cause))
         long_message = _telling_long_message(members)
@@ -442,7 +437,7 @@ def _with_line_tickers(entry: FeedItem, tickers: Sequence[FeedItem]) -> FeedItem
             continue
         part = _ticker_part(ticker)
         message = without_full_stop(
-            _without_cause(part.consequence or part.extra or part.body, cause).replace("*", "").lstrip(" .")
+            _without_cause(part.consequence or part.extra or part.body, cause).lstrip(" .")
         )
         if not message or message.casefold() == _HINDRANCE.casefold() or _said_already(message, said):
             continue
