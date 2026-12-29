@@ -38,7 +38,8 @@ from .http_safety.url_guard import (
     _has_embedded_credentials, _rebuild_netloc, validate_http_url, validate_public_feed_url,
 )
 from .http_safety.peer import (
-    PROXY_TRUSTED_HOSTS, _proxy_for, _require_trusted_proxy_host, verify_response_ip,
+    PROXY_TRUSTED_HOSTS, _proxy_for, _require_trusted_proxy_host, is_address_allowed,
+    is_runner_proxy, verify_response_ip,
 )
 from .http_safety.adapters import (
     KEEPALIVE_SOCKET_OPTIONS, PinnedHTTPSAdapter, PinnedHTTPSConnection, SafeDNSAdapter,
@@ -71,7 +72,8 @@ __all__ = [
     "_resolve_hostname_safe", "_rebuild_netloc", "_has_embedded_credentials", "validate_http_url",
     "_PUBLIC_FEED_URL_TRUSTED_HOSTS", "_PUBLIC_FEED_URL_TRUSTED_SUFFIXES",
     "_PUBLIC_FEED_URL_GITHUB_PAGES_OWNER_RE", "validate_public_feed_url", "PROXY_TRUSTED_HOSTS",
-    "_require_trusted_proxy_host", "_proxy_for", "verify_response_ip", "read_response_safe",
+    "_require_trusted_proxy_host", "_proxy_for", "is_runner_proxy", "is_address_allowed",
+    "verify_response_ip", "read_response_safe",
     "_TimeoutT", "_merge_request_hooks", "_compute_total_time_budget",
     "_check_total_budget_or_raise", "_per_request_timeout", "_resolve_target_ip",
     "_send_http_pinned", "_send_https_pinned", "_strip_redirect_secrets", "_drop_body_for_get",
@@ -273,6 +275,8 @@ def _resolve_target_ip(parsed: Any, current_url: str) -> str:
     Mitigates: SSRF via DNS resolution returning a private/internal IP.
     Tries the literal-IP path first (so callers can pass numeric URLs
     without a DNS round-trip), then falls back to a safe DNS lookup.
+    GitHub's own proxy on a hosted runner counts as safe for a trusted host
+    (:func:`is_runner_proxy`).
     Raises ``ValueError`` with a sanitized URL if no safe IP is found.
     """
     target_ip: str | None = None
@@ -290,7 +294,7 @@ def _resolve_target_ip(parsed: Any, current_url: str) -> str:
     if target_ip is None:
         ips = _resolve_hostname_safe(parsed.hostname or "")
         for _, _, _, _, sockaddr in ips:
-            if is_ip_safe(str(sockaddr[0])):
+            if is_address_allowed(current_url, str(sockaddr[0])):
                 target_ip = str(sockaddr[0])
                 break
 
