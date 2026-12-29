@@ -3,6 +3,66 @@
  "description": "Display-board tickers (stoerungkurz) of Wiener-Linien incidents WL marked resolved. src/providers/wl_resolved.py drops them while WL still sends them; key = name|start|title. owners: name|start of each ticker -> the incident its start dates, the ticker's title then and, for a ticker rewritten for a newer incident, that incident's begin (rewritten_starts).",
  "tickers": [],
  "owners": {
+  "R116-136|2026-12-29T16:08:56.000+0100": {
+   "incident": "I20261229-0017",
+   "title": "Fahrtbehinderung\nVerkehrsunfall"
+  },
+  "R117-136|2026-12-29T16:08:56.000+0100": {
+   "incident": "I20261229-0017",
+   "title": "Fahrtbehinderung\nVerkehrsunfall"
+  },
+  "R14-101|2026-12-29T16:07:56.000+0100": {
+   "incident": "I20261229-0017",
+   "title": "Fahrtbehinderung\nVerkehrsunfall"
+  },
+  "R14-136|2026-12-29T16:08:56.000+0100": {
+   "incident": "I20261229-0017",
+   "title": "Fahrtbehinderung\nVerkehrsunfall"
+  },
+  "R14-171|2026-12-29T16:09:26.000+0100": {
+   "incident": "I20261229-0017",
+   "title": "Fahrtbehinderung\nVerkehrsunfall"
+  },
+  "R15-101|2026-12-29T16:07:56.000+0100": {
+   "incident": "I20261229-0017",
+   "title": "Fahrtbehinderung\nVerkehrsunfall"
+  },
+  "R15-136|2026-12-29T16:08:56.000+0100": {
+   "incident": "I20261229-0017",
+   "title": "Fahrtbehinderung\nVerkehrsunfall"
+  },
+  "R15-171|2026-12-29T16:09:26.000+0100": {
+   "incident": "I20261229-0017",
+   "title": "Fahrtbehinderung\nVerkehrsunfall"
+  },
+  "R17-101|2026-12-29T16:07:56.000+0100": {
+   "incident": "I20261229-0017",
+   "title": "Fahrtbehinderung\nVerkehrsunfall"
+  },
+  "R17-136|2026-12-29T16:08:56.000+0100": {
+   "incident": "I20261229-0017",
+   "title": "Fahrtbehinderung\nVerkehrsunfall"
+  },
+  "R17-171|2026-12-29T16:09:26.000+0100": {
+   "incident": "I20261229-0017",
+   "title": "Fahrtbehinderung\nVerkehrsunfall"
+  },
+  "R18-136|2026-12-29T16:08:56.000+0100": {
+   "incident": "I20261229-0017",
+   "title": "Fahrtbehinderung\nVerkehrsunfall"
+  },
+  "R18-171|2026-12-29T16:09:26.000+0100": {
+   "incident": "I20261229-0017",
+   "title": "Fahrtbehinderung\nVerkehrsunfall"
+  },
+  "R19-136|2026-12-29T16:08:56.000+0100": {
+   "incident": "I20261229-0017",
+   "title": "Fahrtbehinderung\nVerkehrsunfall"
+  },
+  "R19-171|2026-12-29T16:09:26.000+0100": {
+   "incident": "I20261229-0017",
+   "title": "Fahrtbehinderung\nVerkehrsunfall"
+  },
   "R1925-111|2026-12-29T11:52:31.000+0100": {
    "incident": "I20261229-0010",
    "title": "Fahrtbehinderung\nGleisschaden",
