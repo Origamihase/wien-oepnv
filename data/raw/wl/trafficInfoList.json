@@ -6,7 +6,7 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261229-0025-F01, I20261229-0026-F01, I20261229-0026-F02"
+    "trafficInfoNameList": "I20261229-0025-F01"
    },
    {
     "id": 3,
@@ -66,108 +66,11 @@
     "status": "active",
     "time": {
      "created": "2026-12-29T18:46:00.000+0100",
-     "lastUpdate": "2026-12-29T18:46:00.000+0100",
-     "resume": "2026-12-29T18:46:00.000+0100",
+     "end": "2026-12-29T20:10:00.000+0100",
+     "lastUpdate": "2026-12-29T19:54:00.000+0100",
      "start": "2026-12-29T18:31:00.000+0100"
     },
     "title": "U3: Rettungseinsatz"
-   },
-   {
-    "alertCause": "emergency medical services",
-    "alertCauseId": 14,
-    "attributes": {
-     "relatedLineTypes": {
-      "5": "ptTram"
-     }
-    },
-    "description": "Linie 5: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 5: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 5: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 5: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "5: Rettungseinsatz"
-      }
-     }
-    ],
-    "name": "I20261229-0026-F01",
-    "owner": "WL",
-    "parentName": "I20261229-0026",
-    "priority": "1",
-    "reasonId": 9,
-    "reasonName": "Rettungseinsatz",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "5"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 105,
-      "lineName": "5",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "relatedStops": [
-     354
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-29T19:15:00.000+0100",
-     "lastUpdate": "2026-12-29T19:15:00.000+0100",
-     "resume": "2026-12-29T19:15:00.000+0100",
-     "start": "2026-12-29T19:09:00.000+0100"
-    },
-    "title": "5: Rettungseinsatz"
-   },
-   {
-    "alertCause": "emergency medical services",
-    "alertCauseId": 14,
-    "attributes": {
-     "relatedLineTypes": {
-      "12": "ptTram"
-     }
-    },
-    "description": "Linie 12: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 12: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 12: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 12: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "12: Rettungseinsatz"
-      }
-     }
-    ],
-    "name": "I20261229-0026-F02",
-    "owner": "WL",
-    "parentName": "I20261229-0026",
-    "priority": "1",
-    "reasonId": 9,
-    "reasonName": "Rettungseinsatz",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "12"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 112,
-      "lineName": "12",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "relatedStops": [
-     354
-    ],
-    "status": "resolved",
-    "time": {
-     "created": "2026-12-29T19:15:00.000+0100",
-     "end": "2026-12-29T19:28:00.000+0100",
-     "lastUpdate": "2026-12-29T19:28:00.000+0100",
-     "resume": "2026-12-29T19:28:00.000+0100",
-     "start": "2026-12-29T19:09:00.000+0100"
-    },
-    "title": "12: Rettungseinsatz"
    },
    {
     "alertCause": "undefined alert cause",
