@@ -1,12 +1,12 @@
 {
  "version": 1,
  "description": "Feed-Wächter (scripts/feed_watch.py): the rules the last Update run broke, with the state the next run needs. A finding is a note; the feed is never changed. See docs/reference/feed_watch.md.",
- "updated": "2026-12-29T21:30:56.044217+00:00",
- "built": "2026-12-29T22:30:45+01:00",
+ "updated": "2026-12-29T22:01:13.339733+00:00",
+ "built": "2026-12-29T23:01:07+01:00",
  "findings": [],
  "rules": {},
  "previous_feed": {
-  "built": "2026-12-29T22:30:45+01:00",
+  "built": "2026-12-29T23:01:07+01:00",
   "items": [
    {
     "title": "11/O: Gleisschaden",
@@ -52,46 +52,6 @@
  },
  "seit_zu_frueh": [],
  "samples": [
-  {
-   "t": "2026-12-22T21:30:57.786261+00:00",
-   "raw": {
-    "wl-stoerungen": 11,
-    "wl-hinweise": 42,
-    "oebb": 135,
-    "baustellen-linien": 30,
-    "baustellen-punkte": 7
-   },
-   "discarded": {
-    "wl": 13,
-    "oebb": 112,
-    "baustellen": 33
-   },
-   "cache": {
-    "baustellen": 2,
-    "oebb": 11,
-    "wl": 37
-   }
-  },
-  {
-   "t": "2026-12-22T22:01:08.292319+00:00",
-   "raw": {
-    "wl-stoerungen": 7,
-    "wl-hinweise": 42,
-    "oebb": 135,
-    "baustellen-linien": 30,
-    "baustellen-punkte": 7
-   },
-   "discarded": {
-    "wl": 10,
-    "oebb": 112,
-    "baustellen": 33
-   },
-   "cache": {
-    "baustellen": 2,
-    "oebb": 11,
-    "wl": 36
-   }
-  },
   {
    "t": "2026-12-22T22:37:23.066127+00:00",
    "raw": {
@@ -6811,17 +6771,37 @@
     "oebb": 11,
     "wl": 43
    }
+  },
+  {
+   "t": "2026-12-29T22:01:13.339733+00:00",
+   "raw": {
+    "wl-stoerungen": 29,
+    "wl-hinweise": 42,
+    "oebb": 144,
+    "baustellen-linien": 27,
+    "baustellen-punkte": 7
+   },
+   "discarded": {
+    "wl": 8,
+    "oebb": 121,
+    "baustellen": 30
+   },
+   "cache": {
+    "baustellen": 2,
+    "oebb": 11,
+    "wl": 43
+   }
   }
  ],
  "fetch": {
   "wl": {
-   "last_ok": "2026-12-29T21:30:56.044217+00:00"
+   "last_ok": "2026-12-29T22:01:13.339733+00:00"
   },
   "oebb": {
-   "last_ok": "2026-12-29T21:30:56.044217+00:00"
+   "last_ok": "2026-12-29T22:01:13.339733+00:00"
   },
   "baustellen": {
-   "last_ok": "2026-12-29T21:30:56.044217+00:00"
+   "last_ok": "2026-12-29T22:01:13.339733+00:00"
   }
  }
 }
