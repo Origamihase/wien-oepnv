@@ -11,9 +11,10 @@ import re
 from ..utils.name_letters import latin_names
 
 __all__ = [
-    "_BRAND_ENTITIES", "_LINE_ENTITY_RE", "_TRAM_LETTER_LINE_RE", "_STREET_SUFFIX_RE", "_SPACED_STREET_NAME_RE",
-    "_PLACE_NAME_ENTITY_RE", "_PREPOSITION_NAME_RE", "_DIRECTION_NAME_RE", "_STATION_NOUN_NAME_RE", "_MAIN_STATION_RE",
-    "_GATE_SUFFIX_RE", "_DATE_ENTITY_RE",
+    "_BRAND_ENTITIES", "_LINE_ENTITY_RE", "_TRAM_LETTER_LINE_RE", "_STREET_ATTRIBUTE", "_STREET_SUFFIX_RE",
+    "_SPACED_STREET_NAME_RE", "_STREET_ADJECTIVE_NAME", "_ADJECTIVE_STREET_RE", "_PLACE_NAME_ENTITY_RE",
+    "_PREPOSITION_NAME_RE", "_DIRECTION_NAME_RE", "_STATION_NOUN_NAME_RE", "_MAIN_STATION_RE", "_GATE_SUFFIX_RE",
+    "_DATE_ENTITY_RE",
 ]
 
 
@@ -172,10 +173,13 @@ _STREET_SUFFIX_CORE = (
 )
 #: Deklinierte Adjektive, die in Wiener Straßennamen vor dem Namen stehen.
 #: Nur solche, die als eigenes Wort ein echtes englisches Wort ergeben —
-#: genau die, die das Modell übersetzt.
+#: genau die, die das Modell übersetzt. ``Breite``, ``Mittlere`` und
+#: ``Nördliche`` kamen am 29.12.2026 aus dem Vergleich mit den 7.044
+#: amtlichen Straßennamen Wiens dazu.
 _STREET_ATTRIBUTE = (
     r"Vordere|Hintere|Obere|Untere|Große|Grosse|Kleine|Alte|Neue"
     r"|Linke|Rechte|Lange|Kurze|Innere|Äußere|Aeussere"
+    r"|Breite|Mittlere|Nördliche"
 )
 #: Zusammengesetzt (``Zollamtsstraße``) oder abgekürzt (``Zollamtsstr.``).
 #: Beim abgekürzten Zweig sitzt ``\b`` VOR dem Punkt: Nach ``str.`` folgt
@@ -253,15 +257,27 @@ _STREET_ER_EXCLUDED = (
     r"|Weiter|Aber|Oder|Außer|Gegenüber|Hier|Seither|Bisher|Vorher|Nachher"
     r"|Daher|Leider|Später|Immer|Mehr|Sehr|Wer|Er|Ihr"
 )
-_STREET_ER_NAME = (
-    r"(?!(?:" + _STREET_ER_EXCLUDED + r")\s)[A-ZÄÖÜ][a-zäöüß]+er\s+"
-    r"(?:" + _STREET_NAME_BODY + r"|" + _STREET_WORD + r")"
-)
+_STREET_ER_WORD = r"(?!(?:" + _STREET_ER_EXCLUDED + r")\s)[A-ZÄÖÜ][a-zäöüß]+er\s+"
+_STREET_ER_NAME = _STREET_ER_WORD + r"(?:" + _STREET_NAME_BODY + r"|" + _STREET_WORD + r")"
+#: Hinter dem Adjektiv auch ein Ortsadjektiv (``Alte Laaer Straße``).
 _STREET_SUFFIX_RE: re.Pattern[str] = re.compile(latin_names(
-    r"\b(?:" + _STREET_ATTRIBUTE + r")\s+(?:" + _STREET_NAME_BODY + r")"
+    r"\b(?:" + _STREET_ATTRIBUTE + r")\s+(?:" + _STREET_NAME_BODY + r"|" + _STREET_ER_NAME + r")"
     r"|\b" + _STREET_ER_NAME
     + r"|\b(?:" + _STREET_NAME_BODY + r")"
 ))
+#: Ein Adjektiv vor einem bloßen Straßenwort: ``Breite Gasse`` (am 20.06.2026
+#: "Width alley 12" im EN-Feed), ``Mittlere Straße``, ``Maurer Lange Gasse``.
+#: Ein Name ist das nur, wenn die Schreibung es sagt: Mitten im Satz schreibt
+#: das Deutsche ein Adjektiv nur in einem Namen groß, und nur ein Name trägt
+#: eine Hausnummer. "Große Straße gesperrt" bleibt übersetzbar, ebenso hinter
+#: einem Doppelpunkt, wo ein neuer Satz beginnen kann.
+_STREET_ADJECTIVE_NAME: str = latin_names(
+    r"(?:" + _STREET_ER_WORD + r")?(?:" + _STREET_ATTRIBUTE + r")\s+(?:" + _STREET_WORD + r")"
+)
+_ADJECTIVE_STREET_RE: re.Pattern[str] = re.compile(
+    r"(?<=[^.!?…:\s][^\S\n])" + _STREET_ADJECTIVE_NAME
+    + r"|\b" + _STREET_ADJECTIVE_NAME + r"(?=\s+\d{1,3}[A-Za-z]?\b(?!:\d))"
+)
 
 # A street named after a person, written with spaces as WL's tickers do:
 # "Julius Raab Platz", "Victor Braun Platz". Neither word carries a street

@@ -35,6 +35,8 @@ same defect pointing the other way.
 
 from __future__ import annotations
 
+import re
+
 import pytest
 
 from src.build_feed import (
@@ -68,6 +70,9 @@ def _unprotected(text: str) -> str:
         "Alte Donaustraße",
         "Linke Wienzeile",
         "Rechte Wienzeile",
+        "Nördliche Randstraße",
+        # A place's adjective between them.
+        "Alte Laaer Straße",
         # Plain compounds must keep working.
         "Zollamtsstraße",
         "Marxerbrücke",
@@ -108,6 +113,7 @@ def test_the_shield_does_not_lean_on_the_station_directory() -> None:
         "Eine Gasse weiter",
         "Dieser Weg ist gesperrt",
         "Jeder Platz ist besetzt",
+        "Breite Fahrbahn, neue Straße",
         # Ordinary words that merely end in a street-ish syllable.
         "Entschuldigung.",
         # NB: no place names here. ``Mitterberg.`` looks like a good
@@ -162,6 +168,49 @@ def test_a_bare_suffix_never_stands_on_its_own() -> None:
         assert "□" not in _unprotected(phrase), (
             f"{phrase!r} was shielded: {_unprotected(phrase)!r}"
         )
+
+
+@pytest.mark.parametrize(
+    ("text", "unprotected"),
+    [
+        # "Reason: illegally parked vehicle in the area of Width alley 12"
+        # (EN feed, 20.06.2026). In a sentence German writes the adjective of
+        # a name with a capital, and no other one.
+        ("Falschparker im Bereich Breite Gasse 12.", "Falschparker im Bereich □ □."),
+        ("Umleitung über Mittlere Straße.", "Umleitung über □."),
+        ("Umleitung ab Augasse # Breite Gasse über Augasse.", "Umleitung ab □ # □ über □."),
+        # A house number says the same at the start of a sentence or behind a colon.
+        ("Von: Breite Gasse 12a", "Von: □ 12a"),
+        ("Breite Gasse 12: Bauarbeiten", "□ □: Bauarbeiten"),
+        # A preposition that opens the sentence is no part of the name.
+        ("Über Breite Gasse 12 umgeleitet.", "Über □ □ umgeleitet."),
+    ],
+)
+def test_an_adjective_with_a_bare_street_word_is_a_name_where_the_spelling_says_so(
+    text: str, unprotected: str
+) -> None:
+    assert _unprotected(text) == unprotected
+
+
+@pytest.mark.parametrize(
+    "text",
+    [
+        "Große Straße gesperrt",
+        "Umleitung. Neue Straße offen",
+        "Umleitung.  Neue Straße offen",
+        "Achtung! Neue Straße offen",
+        "Umleitung? Neue Straße offen",
+        "Umleitung … Neue Straße offen",
+        "Baustelle: Neue Brücke gesperrt",
+        "Umleitung\nNeue Straße offen",
+        "eine breite Gasse, über neue Straße",
+        # A clock time is no house number.
+        "Neue Straße 10:15 Uhr offen",
+    ],
+)
+def test_the_same_words_as_running_text_stay_translatable(text: str) -> None:
+    shown = _unprotected(text)
+    assert re.search(r"(?i)(?:große|neue|breite) (?:straße|brücke|gasse)", shown), shown
 
 
 def test_the_abbreviation_branch_survives_a_following_word() -> None:

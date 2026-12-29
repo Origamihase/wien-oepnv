@@ -4,6 +4,11 @@
 read "towards Laaer Berg, northeast entrance": the directory names the stop
 "Wien Kurpark Nordosteingang (WL)", WL "Laaer Berg, Kurpark Nordosteingang",
 and its direction drops "Kurpark". Only "Laaer Berg" was shielded.
+
+Since 29.12.2026 (issue #2285) the names of one part too: "über die Maurer
+Lange Gasse und Rodauner Straße" read "via the Lange Gasse and Rodauner Straße
+masons". The directory files the stop "Maurer Lange Gasse" under "Wien
+Valentingasse (WL)", and only "Lange Gasse", a stop of its own, was shielded.
 """
 
 from __future__ import annotations
@@ -43,6 +48,30 @@ _DIRECTORY: list[dict[str, Any]] = [
             {"stop_id": "1816", "name": "Liesing, Feuerwache"},
             {"stop_id": "1822", "name": "Liesing-Feuerwache"},
         ],
+    },
+    {
+        "name": "Wien Valentingasse (WL)",
+        "in_vienna": True,
+        "aliases": ["Wien Valentingasse (WL)"],
+        "wl_stops": [{"stop_id": "3416", "name": "Maurer Lange Gasse"}],
+    },
+    {
+        "name": "Wien Lange Gasse (WL)",
+        "in_vienna": True,
+        "aliases": ["Wien Lange Gasse (WL)"],
+        "wl_stops": [{"stop_id": "732", "name": "Lange Gasse"}],
+    },
+    {
+        "name": "Wien Messe-Prater (WL)",
+        "in_vienna": True,
+        "aliases": ["Wien Messe-Prater (WL)"],
+        "wl_stops": [{"stop_id": "860", "name": "Messe"}, {"stop_id": "9001", "name": "Pfarrgasse"}],
+    },
+    {
+        "name": "Baden Josefsplatz",
+        "in_vienna": False,
+        "aliases": [],
+        "wl_stops": [{"stop_id": "3501", "name": "Baden Viadukt"}],
     },
 ]
 
@@ -87,17 +116,80 @@ def test_the_short_form_keeps_its_place_in_front() -> None:
     assert _shielded("Der Nordosteingang ist gesperrt.") == []
 
 
-def test_markers_and_one_part_names_give_no_form() -> None:
+def test_markers_give_no_form_of_their_own() -> None:
     entry = {
         "wl_stops": [
             {"name": "Oper, Karlsplatz →"},
             {"name": "Parlament, U Volkstheater (Bedarfs-Hst.)"},
-            {"name": "Amongasse"},
             {"name": "A, Bahnstraße"},
+            {"name": "Schwechat, BHF S"},
         ]
     }
     assert _wl_stop_names(entry) == {
         "Oper, Karlsplatz",
+        "Schwechat, BHF S",
+        # As the feed shows it.
+        "Schwechat, BHF",
         "Parlament, U Volkstheater",
         "Parlament, Volkstheater",
     }
+
+
+def test_a_stop_filed_under_another_one_is_shielded_whole() -> None:
+    text = "Die Linie 60A wird über die Maurer Lange Gasse und Rodauner Straße umgeleitet."
+    shielded = _shielded(text)
+    assert "Maurer Lange Gasse" in shielded
+    assert "Lange Gasse" not in shielded
+
+
+def test_a_wl_stop_outside_vienna_is_shielded() -> None:
+    # The Badner Bahn runs to Baden; 38 WL stops lie outside Vienna.
+    assert _shielded("Betrieb nur bis Baden Viadukt.") == ["Baden Viadukt"]
+
+
+def test_an_adjective_in_front_of_a_stop_belongs_to_a_street() -> None:
+    # "Pfarrgasse" is a stop in Liesing, "Große Pfarrgasse" a street in the 2nd
+    # district: the model saw "Große" alone and wrote "Large Pfarrgasse".
+    assert _shielded("Falschparker im Bereich Große Pfarrgasse.") == ["Große Pfarrgasse"]
+    assert _shielded("Umleitung über Kleine Pfarrgasse und Pfarrgasse.") == ["Kleine Pfarrgasse", "Pfarrgasse"]
+
+
+def test_any_other_word_in_front_of_a_stop_stays_running_text() -> None:
+    assert _shielded("Falschparker im Haltestellenbereich Messe.") == ["Messe"]
+    assert _shielded("Große Messe, Betrieb ab Station Pfarrgasse.") == ["Messe", "Pfarrgasse"]
+    # Not every word on "-er" is a place's adjective.
+    assert _shielded("Bis Ende Oktober Pfarrgasse gesperrt.") == ["Pfarrgasse"]
+
+
+@pytest.mark.parametrize(
+    ("written", "shown"),
+    [
+        ("Amongasse", "Amongasse"),
+        # The feed's form, without WL's marker (operator decision 2026-11-04).
+        ("Westbahnhof S U", "Westbahnhof"),
+        ("Ottakring SU", "Ottakring"),
+        ("Messe ←→", "Messe"),
+    ],
+)
+def test_a_one_part_name_counts_as_the_feed_shows_it(written: str, shown: str) -> None:
+    assert _wl_stop_names({"wl_stops": [{"name": written}]}) == {shown}
+
+
+@pytest.mark.parametrize(
+    "written",
+    [
+        # A platform or a gate: the digit is the line's or the gate's.
+        "Kagran U 26A",
+        "Zentralfriedhof 2.Tor",
+        "Abstellplatz der Linie 74A",
+        # Two names, each shielded on its own.
+        "Kagraner Platz/Wagramer Straße",
+        # "Bahnhof" stays translatable (operator decision 2026-10-16).
+        "Bahnhof Heiligenstadt",
+        "Bhf. Liesing",
+        # Too short to be told from a word of running text.
+        "Oed",
+    ],
+)
+def test_what_is_no_name_of_one_part_gives_no_form(written: str) -> None:
+    assert _wl_stop_names({"wl_stops": [{"name": written}]}) == set()

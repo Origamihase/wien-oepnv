@@ -11,7 +11,7 @@ import re
 from ..feed.glossary import _GLOSSARY_BASE, _GLOSSARY_BY_CATEGORY, _GLOSSARY_BY_SOURCE
 
 from .base import _LINE_PREFIX_RE
-from .entities import _STREET_SUFFIX_RE
+from .entities import _STREET_ADJECTIVE_NAME, _STREET_SUFFIX_RE
 from .placeholders import _MASK_WORD_CHAR_RE, _UNMASK_PLACEHOLDER_RE
 
 __all__ = [
@@ -72,9 +72,11 @@ _ARTICLE_BEFORE_LINE_RE: re.Pattern[str] = re.compile(
 # reused rather than re-invented as a second suffix list that could drift
 # away from it. That is also what keeps the rule off the cases where the
 # article is defensible English: ``the Ernst-Happel-Stadion`` and ``the
-# Wiener Linien`` are not street names and stay untouched.
+# Wiener Linien`` are not street names and stay untouched. Its sibling
+# :data:`_STREET_ADJECTIVE_NAME` adds an adjective in front of a bare street
+# word ("via the Maurer Lange Gasse", 60A, 29.12.2026).
 _ARTICLE_BEFORE_STREET_RE: re.Pattern[str] = re.compile(
-    r"(?<!\w)[Tt]he\s+(?=" + _STREET_SUFFIX_RE.pattern + r")"
+    r"(?<!\w)[Tt]he\s+(?=" + _STREET_SUFFIX_RE.pattern + r"|" + _STREET_ADJECTIVE_NAME + r")"
 )
 
 
