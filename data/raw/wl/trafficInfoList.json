@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261229-0007"
+    "trafficInfoNameList": "I20261229-0007-F01, I20261229-0007-F02, I20261229-0008, I20261229-0009"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R293-474, R3886-480, R423-111, R2254-111, R1926-111, R1925-111, R2260-111, R2231-111, R2232-111, R2244-111, R2258-111, R2259-111, R1931-111, R1930-111, R1932-111, R1933-111, R343-170, R1925-170, R1926-170, R299-170, R1932-170, R1930-170, R1931-170, R1933-170, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R293-474, R3886-480, R423-111, R2254-111, R1925-111, R1926-111, R2244-111, R2258-111, R2259-111, R2260-111, R2232-111, R2231-111, R1931-111, R1930-111, R1932-111, R1933-111, R343-170, R1926-170, R1925-170, R299-170, R1930-170, R1931-170, R1932-170, R1933-170, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -29,22 +29,21 @@
     "alertCauseId": 67,
     "attributes": {
      "relatedLineTypes": {
-      "11": "ptTram",
       "O": "ptTram"
      }
     },
-    "description": "Linie 11: Betrieb nur zwischen Kaiserebersdorf, Zinnergasse und Quellenplatz. Linie O: Betrieb nur zwischen Bruno-Marek-Allee und Quellenplatz. Weiterfahrt bis Reumannplatz U. Voraussichtliche Dauer: 13:00 Uhr. Grund: Gleisschaden.",
-    "descriptionHTML": "<p><strong>Linie 11:</strong><br>Betrieb nur zwischen Kaiserebersdorf, Zinnergasse und Quellenplatz.<br>Linie O:<br>Betrieb nur zwischen Bruno-Marek-Allee und Quellenplatz.<br>Weiterfahrt bis Reumannplatz U.</p><p>Voraussichtliche Dauer: 13:00 Uhr.</p><p>Grund: Gleisschaden.</p>",
+    "description": "Linie O: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie O: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p><strong>Linie 11:</strong><br>Betrieb nur zwischen Kaiserebersdorf, Zinnergasse und Quellenplatz.<br>Linie O:<br>Betrieb nur zwischen Bruno-Marek-Allee und Quellenplatz.<br>Weiterfahrt bis Reumannplatz U.</p><p>Voraussichtliche Dauer: 13:00 Uhr.</p><p>Grund: Gleisschaden.</p>",
-       "descriptionPlain": "Linie 11: Betrieb nur zwischen Kaiserebersdorf, Zinnergasse und Quellenplatz. Linie O: Betrieb nur zwischen Bruno-Marek-Allee und Quellenplatz. Weiterfahrt bis Reumannplatz U. Voraussichtliche Dauer: 13:00 Uhr. Grund: Gleisschaden.",
-       "title": "O, 11: Gleisschaden"
+       "descriptionHtml": "<p>Linie O: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie O: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "O: Gleisschaden"
       }
      }
     ],
-    "name": "I20261229-0007",
+    "name": "I20261229-0007-F01",
     "owner": "WL",
     "parentName": "I20261229-0007",
     "priority": "1",
@@ -52,15 +51,9 @@
     "reasonName": "Gleisschaden",
     "refTrafficInfoCategoryId": 2,
     "relatedLines": [
-     "11",
      "O"
     ],
     "relatedLinesDetails": [
-     {
-      "lineId": 111,
-      "lineName": "11",
-      "vehicleType": "ptTram"
-     },
      {
       "lineId": 170,
       "lineName": "O",
@@ -69,11 +62,153 @@
     ],
     "status": "active",
     "time": {
-     "created": "2026-12-29T11:53:00.000+0100",
-     "lastUpdate": "2026-12-29T11:53:00.000+0100",
+     "created": "2026-12-29T12:33:00.000+0100",
+     "lastUpdate": "2026-12-29T12:33:00.000+0100",
+     "resume": "2026-12-29T12:33:00.000+0100",
      "start": "2026-12-29T11:51:00.000+0100"
     },
-    "title": "O, 11: Gleisschaden"
+    "title": "O: Gleisschaden"
+   },
+   {
+    "alertCause": "roadway damage",
+    "alertCauseId": 67,
+    "attributes": {
+     "relatedLineTypes": {
+      "11": "ptTram"
+     }
+    },
+    "description": "Linie 11: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 11: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 11: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 11: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "11: Gleisschaden"
+      }
+     }
+    ],
+    "name": "I20261229-0007-F02",
+    "owner": "WL",
+    "parentName": "I20261229-0007",
+    "priority": "1",
+    "reasonId": 28,
+    "reasonName": "Gleisschaden",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "11"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 111,
+      "lineName": "11",
+      "vehicleType": "ptTram"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-29T12:33:00.000+0100",
+     "lastUpdate": "2026-12-29T12:33:00.000+0100",
+     "resume": "2026-12-29T12:33:00.000+0100",
+     "start": "2026-12-29T11:51:00.000+0100"
+    },
+    "title": "11: Gleisschaden"
+   },
+   {
+    "alertCause": "police activity",
+    "alertCauseId": 3,
+    "attributes": {
+     "relatedLineTypes": {
+      "60A": "ptBusCity"
+     }
+    },
+    "description": "Die Linie 60A wird über die Maurer Lange Gasse und Rodauner Straße umgeleitet.Voraussichtliche Dauer: 13:45 UhrGrund dafür ist ein Polizeieinsatz.",
+    "descriptionHTML": "<p><span style=\"color: rgba(0, 0, 0, 0.87);\"><br>Die Linie 60A wird über die Maurer Lange Gasse und Rodauner Straße umgeleitet.<br><br>Voraussichtliche Dauer: 13:45 Uhr<br><br>Grund dafür ist ein Polizeieinsatz.</span></p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p><span style=\"color: rgba(0, 0, 0, 0.87);\"><br>Die Linie 60A wird über die Maurer Lange Gasse und Rodauner Straße umgeleitet.<br><br>Voraussichtliche Dauer: 13:45 Uhr<br><br>Grund dafür ist ein Polizeieinsatz.</span></p>",
+       "descriptionPlain": "Die Linie 60A wird über die Maurer Lange Gasse und Rodauner Straße umgeleitet.Voraussichtliche Dauer: 13:45 UhrGrund dafür ist ein Polizeieinsatz.",
+       "title": "60A: Polizeieinsatz"
+      }
+     }
+    ],
+    "name": "I20261229-0008",
+    "owner": "WL",
+    "parentName": "I20261229-0008",
+    "priority": "1",
+    "reasonId": 47,
+    "reasonName": "Polizeieinsatz",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "60A"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 460,
+      "lineName": "60A",
+      "vehicleType": "ptBusCity"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-29T12:47:00.000+0100",
+     "lastUpdate": "2026-12-29T12:47:00.000+0100",
+     "start": "2026-12-29T12:44:00.000+0100"
+    },
+    "title": "60A: Polizeieinsatz"
+   },
+   {
+    "alertCause": "vehicle on the line",
+    "alertCauseId": 71,
+    "attributes": {
+     "relatedLineTypes": {
+      "36A": "ptBusCity",
+      "36B": "ptBusCity"
+     }
+    },
+    "description": "Linie 36B: Unregelmäßige Intervalle in beiden Richtungen. Linie 36A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Falschparker.",
+    "descriptionHTML": "<p>Linie 36B:<br>Unregelmäßige Intervalle in beiden Richtungen.<br>Linie 36A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Falschparker.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 36B:<br>Unregelmäßige Intervalle in beiden Richtungen.<br>Linie 36A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Falschparker.</p>",
+       "descriptionPlain": "Linie 36B: Unregelmäßige Intervalle in beiden Richtungen. Linie 36A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Falschparker.",
+       "title": "36A, 36B: Falschparker"
+      }
+     }
+    ],
+    "name": "I20261229-0009",
+    "owner": "WL",
+    "parentName": "I20261229-0009",
+    "priority": "1",
+    "reasonId": 25,
+    "reasonName": "Falschparker",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "36B",
+     "36A"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 236,
+      "lineName": "36B",
+      "vehicleType": "ptBusCity"
+     },
+     {
+      "lineId": 436,
+      "lineName": "36A",
+      "vehicleType": "ptBusCity"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-29T12:52:00.000+0100",
+     "lastUpdate": "2026-12-29T12:52:00.000+0100",
+     "resume": "2026-12-29T12:52:00.000+0100",
+     "start": "2026-12-29T12:52:00.000+0100"
+    },
+    "title": "36A, 36B: Falschparker"
    },
    {
     "alertCause": "undefined alert cause",
