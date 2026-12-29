@@ -2,11 +2,18 @@
  "data": {
   "trafficInfoCategories": [
    {
+    "id": 2,
+    "name": "stoerunglang",
+    "refTrafficInfoCategoryGroupId": 1,
+    "title": "Störung Lang",
+    "trafficInfoNameList": "I20261229-0003, I20261229-0002"
+   },
+   {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R293-474, R3886-480, R1465-152, R1553-152, R1556-152, R571-152, R1558-152, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R293-474, R3886-480, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -18,96 +25,103 @@
   ],
   "trafficInfos": [
    {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nwegen Polizeieinsatz",
-    "name": "R1465-152",
-    "owner": "WL",
-    "parentName": "R1465-152",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "52"
-    ],
-    "relatedStops": [
-     1465
-    ],
-    "time": {
-     "end": "2026-12-29T07:32:00.000+0100",
-     "start": "2026-12-29T06:32:58.000+0100"
+    "alertCause": "police activity",
+    "alertCauseId": 3,
+    "attributes": {
+     "relatedLineTypes": {
+      "44": "ptTram"
+     }
     },
-    "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+    "description": "Linie 44: Unregelmäßige Intervalle in Richtung Ottakring, Maroltingergasse. Grund: Polizeieinsatz.",
+    "descriptionHTML": "<p><strong>Linie 44:</strong><br>Unregelmäßige Intervalle in Richtung Ottakring, Maroltingergasse.<br> <br><br>Grund: Polizeieinsatz.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p><strong>Linie 44:</strong><br>Unregelmäßige Intervalle in Richtung Ottakring, Maroltingergasse.<br> <br><br>Grund: Polizeieinsatz.</p>",
+       "descriptionPlain": "Linie 44: Unregelmäßige Intervalle in Richtung Ottakring, Maroltingergasse. Grund: Polizeieinsatz.",
+       "title": "44: Polizeieinsatz"
+      }
+     }
+    ],
+    "location": "Ottakringer Straße / Yppengasse",
+    "name": "I20261229-0002",
+    "owner": "WL",
+    "parentName": "I20261229-0002",
+    "priority": "1",
+    "reasonId": 47,
+    "reasonName": "Polizeieinsatz",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "44"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 144,
+      "lineName": "44",
+      "vehicleType": "ptTram"
+     }
+    ],
+    "status": "resolved",
+    "time": {
+     "created": "2026-12-29T07:44:00.000+0100",
+     "end": "2026-12-29T07:57:00.000+0100",
+     "lastUpdate": "2026-12-29T07:57:00.000+0100",
+     "resume": "2026-12-29T07:43:00.000+0100",
+     "start": "2026-12-29T07:43:00.000+0100"
+    },
+    "title": "44: Polizeieinsatz"
    },
    {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nwegen Polizeieinsatz",
-    "name": "R1553-152",
-    "owner": "WL",
-    "parentName": "R1553-152",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "52"
-    ],
-    "relatedStops": [
-     1553
-    ],
-    "time": {
-     "end": "2026-12-29T07:32:00.000+0100",
-     "start": "2026-12-29T06:32:59.000+0100"
+    "alertCause": "defective vehicle",
+    "alertCauseId": 53,
+    "attributes": {
+     "relatedLineTypes": {
+      "2A": "ptBusCity",
+      "3A": "ptBusCity"
+     }
     },
-    "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nwegen Polizeieinsatz",
-    "name": "R1556-152",
+    "description": "Linie 2A: Unregelmäßige Intervalle in beiden Richtungen. Linie 3A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
+    "descriptionHTML": "<p>Linie 2A:<br>Unregelmäßige Intervalle in beiden Richtungen.<br>Linie 3A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Schadhaftes Fahrzeug.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 2A:<br>Unregelmäßige Intervalle in beiden Richtungen.<br>Linie 3A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Schadhaftes Fahrzeug.</p>",
+       "descriptionPlain": "Linie 2A: Unregelmäßige Intervalle in beiden Richtungen. Linie 3A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
+       "title": "2A, 3A: Verspätungen"
+      }
+     }
+    ],
+    "name": "I20261229-0003",
     "owner": "WL",
-    "parentName": "R1556-152",
+    "parentName": "I20261229-0003",
     "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
+    "reasonId": 20,
+    "reasonName": "Schadhaftes Fahrzeug",
+    "refTrafficInfoCategoryId": 2,
     "relatedLines": [
-     "52"
+     "2A",
+     "3A"
     ],
-    "relatedStops": [
-     1556
+    "relatedLinesDetails": [
+     {
+      "lineId": 402,
+      "lineName": "2A",
+      "vehicleType": "ptBusCity"
+     },
+     {
+      "lineId": 403,
+      "lineName": "3A",
+      "vehicleType": "ptBusCity"
+     }
     ],
+    "status": "active",
     "time": {
-     "end": "2026-12-29T07:32:00.000+0100",
-     "start": "2026-12-29T06:32:59.000+0100"
+     "created": "2026-12-29T07:45:00.000+0100",
+     "lastUpdate": "2026-12-29T07:45:00.000+0100",
+     "resume": "2026-12-29T07:44:00.000+0100",
+     "start": "2026-12-29T07:44:00.000+0100"
     },
-    "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nwegen Polizeieinsatz",
-    "name": "R1558-152",
-    "owner": "WL",
-    "parentName": "R1558-152",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "52"
-    ],
-    "relatedStops": [
-     1558
-    ],
-    "time": {
-     "end": "2026-12-29T07:38:00.000+0100",
-     "start": "2026-12-29T06:38:29.000+0100"
-    },
-    "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+    "title": "2A, 3A: Verspätungen"
    },
    {
     "alertCause": "undefined alert cause",
@@ -154,29 +168,6 @@
      "start": "2026-12-29T00:00:04.000+0100"
     },
     "title": "Bauarbeiten\nBetrieb ab Vivariumstraße 2"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nwegen Polizeieinsatz",
-    "name": "R571-152",
-    "owner": "WL",
-    "parentName": "R571-152",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "52"
-    ],
-    "relatedStops": [
-     571
-    ],
-    "time": {
-     "end": "2026-12-29T07:38:00.000+0100",
-     "start": "2026-12-29T06:38:28.000+0100"
-    },
-    "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
    },
    {
     "alertCause": "undefined alert cause",
