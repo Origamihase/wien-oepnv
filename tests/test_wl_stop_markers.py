@@ -8,6 +8,7 @@ from __future__ import annotations
 
 import csv
 import re
+from pathlib import Path
 from typing import cast
 
 import pytest
@@ -54,6 +55,11 @@ from src.utils.wl_stop_markers import without_stop_markers
         ("in Richtung Kaisermühlen, V.I.C. U. …", "in Richtung Kaisermühlen, V.I.C. …"),
         ("in Richtung Kaisermühlen, V.I.C U: Umleitung", "in Richtung Kaisermühlen, V.I.C: Umleitung"),
         ("Betrieb nur bis Kledering, Bhf. S.", "Betrieb nur bis Kledering, Bhf."),
+        # The two letters glued, as the directory writes seven stops ("Ottakring SU").
+        ("Die Linie 46B fährt derzeit nur zwischen Ottakring SU und Predigtstuhl.",
+         "Die Linie 46B fährt derzeit nur zwischen Ottakring und Predigtstuhl."),
+        ("62A in Richtung Bahnhof Meidling SU, N61 in Richtung Maurer Hauptplatz",
+         "62A in Richtung Bahnhof Meidling, N61 in Richtung Maurer Hauptplatz"),
     ],
 )
 def test_a_stop_shows_without_its_marker(text: str, shown: str) -> None:
@@ -73,6 +79,7 @@ def test_a_stop_shows_without_its_marker(text: str, shown: str) -> None:
         "Matzleinsdorfer Plaz S",  # WL's typo stays (decision 2026-10-29, #2023)
         "Plan (A) und Test (S1)",  # a bracket with more than marker letters
         "S S",
+        "Der SU-Bahnhof und der SUV",
     ],
 )
 def test_no_stop_no_change(text: str) -> None:
@@ -82,7 +89,7 @@ def test_no_stop_no_change(text: str) -> None:
 def test_every_marked_stop_of_the_directory_loses_its_marker() -> None:
     # Guard for every directory refresh: each stop WL names with a marker
     # shows without it (a marker before a number, "Kagran U 26A", is none).
-    marker = re.compile(r"(?:^|\s)[SU](?=$|[\s,(])(?!\s*\d)")
+    marker = re.compile(r"(?:^|\s)(?:SU?|U)(?=$|[\s,(])(?!\s*\d)")
     path, column = wl_stop_markers._WL_STOP_LISTS[0]
     with path.open(encoding="utf-8-sig") as handle:
         names = {" ".join(row[column].split()) for row in csv.DictReader(handle, delimiter=";")}
@@ -90,6 +97,18 @@ def test_every_marked_stop_of_the_directory_loses_its_marker() -> None:
     assert len(marked) > 100
     for name in marked:
         assert not marker.search(without_stop_markers(name)), name
+
+
+def test_a_stop_the_directory_knows_only_with_the_letters_glued(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> None:
+    stops = tmp_path / "stops.csv"
+    stops.write_text("StopText\nNeudorf SU\n", encoding="utf-8")
+    monkeypatch.setattr(wl_stop_markers, "_WL_STOP_LISTS", ((stops, "StopText"),))
+    wl_stop_markers._marker_words.cache_clear()
+    try:
+        assert without_stop_markers("Betrieb nur bis Neudorf SU.") == "Betrieb nur bis Neudorf."
+    finally:
+        monkeypatch.undo()
+        wl_stop_markers._marker_words.cache_clear()
 
 
 def test_the_feed_item_reads_rennweg() -> None:
