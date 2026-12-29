@@ -2,13 +2,6 @@
  "data": {
   "trafficInfoCategories": [
    {
-    "id": 2,
-    "name": "stoerunglang",
-    "refTrafficInfoCategoryGroupId": 1,
-    "title": "Störung Lang",
-    "trafficInfoNameList": "I20261229-0003"
-   },
-   {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
@@ -24,59 +17,6 @@
    }
   ],
   "trafficInfos": [
-   {
-    "alertCause": "defective vehicle",
-    "alertCauseId": 53,
-    "attributes": {
-     "relatedLineTypes": {
-      "2A": "ptBusCity",
-      "3A": "ptBusCity"
-     }
-    },
-    "description": "Linie 2A: Unregelmäßige Intervalle in beiden Richtungen. Linie 3A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
-    "descriptionHTML": "<p>Linie 2A:<br>Unregelmäßige Intervalle in beiden Richtungen.<br>Linie 3A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Schadhaftes Fahrzeug.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 2A:<br>Unregelmäßige Intervalle in beiden Richtungen.<br>Linie 3A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Schadhaftes Fahrzeug.</p>",
-       "descriptionPlain": "Linie 2A: Unregelmäßige Intervalle in beiden Richtungen. Linie 3A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
-       "title": "2A, 3A: Verspätungen"
-      }
-     }
-    ],
-    "name": "I20261229-0003",
-    "owner": "WL",
-    "parentName": "I20261229-0003",
-    "priority": "1",
-    "reasonId": 20,
-    "reasonName": "Schadhaftes Fahrzeug",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "2A",
-     "3A"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 402,
-      "lineName": "2A",
-      "vehicleType": "ptBusCity"
-     },
-     {
-      "lineId": 403,
-      "lineName": "3A",
-      "vehicleType": "ptBusCity"
-     }
-    ],
-    "status": "resolved",
-    "time": {
-     "created": "2026-12-29T07:45:00.000+0100",
-     "end": "2026-12-29T08:37:00.000+0100",
-     "lastUpdate": "2026-12-29T08:37:00.000+0100",
-     "resume": "2026-12-29T07:44:00.000+0100",
-     "start": "2026-12-29T07:44:00.000+0100"
-    },
-    "title": "2A, 3A: Verspätungen"
-   },
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
