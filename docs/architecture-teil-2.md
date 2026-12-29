@@ -40,7 +40,8 @@ verdrängt eine andere Störung.
   findet `_reason_and_fragment` auf zwei Wegen: über `_TITLE_REASON_WORDS` oder,
   für Ursachen außerhalb der Liste („Schadhafter Zug“, „Signalstörung“, „PKW im
   Gleis“), über den Anfang der Folge (`_CONSEQUENCE_START_RE`: „Betrieb
-  ab/nur/über“, „Kein Betrieb“, „Züge/Busse halten“, „Umleitung“). Davor dürfen
+  ab/nur/über“, „Kein Betrieb“, „Züge/Busse halten“, „Umleitung“; das „Kein“ von
+  „Kein Betrieb zwischen …“ ist seit 2026-12-29 keine Ursache). Davor dürfen
   höchstens drei Wörter ohne Ziffer stehen. Kennen beide Wege die Hälften nicht,
   trennt WLs Zeilenumbruch der Anzeigetafel sie (`_board_split`,
   Betreiberentscheidung 2026-12-03 „erste Zeile Titel, Rest Text“): Die
@@ -50,7 +51,8 @@ verdrängt eine andere Störung.
   beginnt, auf einem Substantiv oder einer Zahl endet (nicht „Derzeit
   längere\nWartezeiten!“), nicht auf einem Bindewort und selbst keine Maßnahme
   oder Linie nennt („Züge halten bei\nLinie 31“ und „Linien 25 und 26\nBetrieb ab …“
-  bleiben eine Zeile). Das Satzzeichen am Ende zählt beim Vergleich von Titel
+  bleiben eine Zeile; WLs Überschriften „\*\*Störung U2\*\*“ und „Linie U4“ über
+  einer Sperre der U-Bahn heißen vorher schon „Störung“, §23). Das Satzzeichen am Ende zählt beim Vergleich von Titel
   und Tafel nicht: Der Titel hat es zu diesem Zeitpunkt schon verloren
   („38A: Wetterlage Derzeit kein Betrieb“ unter „Wetterlage\nDerzeit kein
   Betrieb!“, 08.12.2026, KI-Wächter #2258). Vorher stand der ganze Ticker im Titel und der Text nur

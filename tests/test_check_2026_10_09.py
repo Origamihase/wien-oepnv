@@ -364,7 +364,8 @@ def test_a_stop_with_its_line_is_rendered_with_its_preposition(german: str, engl
 
 
 def test_haelt_an_at_the_end_of_a_clause_is_no_stop() -> None:
-    assert _rendered("Die Störung hält an.") == "Die Störung dauert an."
+    # The WL glossary lists "Störung" since 2026-12-29; the model answers "The disruption continues."
+    assert _rendered("Die Störung hält an.") == "Die disruption dauert an."
 
 
 def test_translation_cache_epoch_was_bumped() -> None:

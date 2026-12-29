@@ -15,6 +15,7 @@ from ..providers.wl_title_context import INCOMPLETE_TITLE_TAIL_RE
 
 from .display_titles import _repair_baustellen_title
 from .oebb_single_trains import _oebb_single_trains_only
+from .wl_line_heading import plain_line_heading
 from .wl_measures import (
     _collapse_repeated_wl_line_segments, _strip_wl_description_line_prefix, _tidy_wl_dangling_location,
 )
@@ -143,7 +144,7 @@ def _post_filter_wl(items: list[Any]) -> list[Any]:
             continue
         if _is_empty_wl_notice(original):
             continue
-        item = _attribute_obb_replacement_bus(original)
+        item = _attribute_obb_replacement_bus(plain_line_heading(original))
         prefix_lines: list[str] = []
         title = item.get("title")
         if isinstance(title, str) and title:
@@ -152,9 +153,13 @@ def _post_filter_wl(items: list[Any]) -> list[Any]:
             # ``wl_name_typos``; some slips count only for a stop of the
             # item's own lines); a directory station "Bahnhof X" reads as
             # the timetable names it, "X" (``wl_station_names``, operator
-            # decision 2026-12-08).
+            # decision 2026-12-08). Title and text of a display message are
+            # one text at WL, so a missing space goes back in both: "Kein
+            # Betrieb zw.Heiligenstadt und Schottenring" (27.11.2026) stood
+            # over itself, with the space.
             cleaned = re.sub(r"\s+", " ", title).strip()
             cleaned = plain_station_names(repair_wl_typos(cleaned, _extract_prefix_lines(cleaned)[1]))
+            cleaned = repair_wl_spacing(cleaned)
             # Rebuild a stacked or non-canonical line prefix (e.g.
             # ``40: 40+41: Betrieb ab Gersthof`` →
             # ``40/41: Betrieb ab Gersthof``). Only touches items where

@@ -267,7 +267,13 @@ __all__ = [
 #       with "ab" for the model (``origin_en``). Cached under 38: "with the
 #       U6 of Floridsdorf", "Service only to Bhf. Favorites"; the source
 #       digests are unchanged, so only a bump evicts them.
-_TRANSLATION_CACHE_EPOCH = 39
+#  40 — WL's "Störung" is in the glossary ("disruption"): it is the title
+#       over a display text of the U-Bahn ("U2: Störung" over "Kein Betrieb
+#       zwischen …", ``wl_line_heading``), and the model read "U2:
+#       Disorder". Cached under 39: "The fault lasts …" for WL's "Die
+#       Störung dauert …"; the source digest is unchanged, so only a bump
+#       evicts it.
+_TRANSLATION_CACHE_EPOCH = 40
 
 
 # Fields whose correct English translation IS the German source, verified by

@@ -1,7 +1,8 @@
 """WL tickers: their parts, publication windows and groups, causes and line runs.
 
 Moved verbatim from ``src/build_feed.py`` (700-line rule, Etappe 8); ``src.build_feed``
-re-exports every name that src/, scripts/ or the tests read from it.
+re-exports every name that src/, scripts/ or the tests read from it. What a
+cause says stands in ``wl_causes`` since 2026-12-29.
 """
 
 from __future__ import annotations
@@ -12,22 +13,22 @@ from collections.abc import Sequence
 from datetime import datetime, UTC
 from typing import NamedTuple
 
-from ..feed.glossary import _GLOSSARY_BASE, _GLOSSARY_BY_SOURCE
 from ..feed_types import FeedItem
 from ..providers.wl_lines import line_order_key
-from ..utils.text import html_to_text, names_planned_measure
+from ..utils.text import html_to_text
 
 from .abbreviations import is_abbreviation_period
 from .base import _to_utc
 from .display_titles import _TITLE_BODY_RE
 from .title_words import _is_wl_ticker, _reason_and_fragment, _rendered_title
+from .wl_causes import _cause_key, _names_incident
 
 __all__ = [
     "_WL_STOCK_SENTENCE_RE", "_ticker_prefix", "_ticker_text", "_ticker_part", "_message_tokens",
     "_distinct_messages", "_shared_openings", "_without_cause", "_ticker_time", "_ticker_lines",
     "_publication_key", "_ticker_groups", "_ticker_line_tokens", "_union_prefix", "_twin_labels",
-    "_telling_long_message", "_cause_key", "_chosen_cause", "_group_span", "_spans_meet", "_MAX_LISTED_WORDS",
-    "_line_runs", "_run_incidents", "_names_incident", "_incident_cause",
+    "_telling_long_message", "_known_incident", "_chosen_cause", "_group_span", "_spans_meet", "_MAX_LISTED_WORDS",
+    "_line_runs", "_run_incidents", "_incident_cause",
 ]
 
 
@@ -146,27 +147,9 @@ def _ticker_part(item: FeedItem) -> _TickerPart:
     return _TickerPart("", body, body, text)
 
 
-# WL causes that name the measure, not a reason: "N71: Ersatzverkehr Busse
-# halten …", "31: Kein Betrieb …" (the parser reads "Kein"), "26E: Busse
-# halten Satzingerweg 41", "27: Linie 25 in Tokiostraße benützen", "40/41/42:
-# Derzeit kein Linienbetrieb", "12: Betrieb ab Franz-Josefs-Bahnhof" (a title
-# without a cause reads as one). Over the WL cache since July 2026 such
-# messages began on a full hour; they keep the clock rule
-# (:func:`time_line._scheduled_clock`).
-_MEASURE_CAUSE_RE = re.compile(
-    r"^(?:ersatz(?:verkehr|bus)|(?:derzeit\s+)?kein|(?:busse|züge)\s+halten|linie\b.*\bbenützen"
-    r"|betrieb\s+(?:ab|über|bis|nur|zwischen)|umleitung)\b",
-    re.IGNORECASE,
-)
 # The display text names the reason of a delay: "Unregelmäßige Intervalle in
 # beiden Richtungen. Grund: Schadhaftes Fahrzeug." under "U2: Verspätungen".
 _GRUND_RE = re.compile(r"\bGrund:\s*([^.#]+)")
-
-
-def _names_incident(cause: str) -> bool:
-    """Whether *cause* names an incident: set, no planned measure, no measure word."""
-    cause = cause.strip()
-    return bool(cause) and not names_planned_measure(cause) and not _MEASURE_CAUSE_RE.match(cause)
 
 
 def _incident_cause(item: FeedItem) -> bool:
@@ -403,104 +386,22 @@ def _telling_long_message(members: Sequence[FeedItem]) -> FeedItem | None:
     return None
 
 
-# WL names one incident differently on the display and in the long message.
-# Within one publication window, cache since September: "Schadhafter Zug"
-# beside "Schadhaftes Fahrzeug" 14 times, "Fremdunfall" or "Verkehrsunfall"
-# beside "Fremder Verkehrsunfall" 9, "Beschädigte Oberleitung" beside
-# "Oberleitungsgebrechen" 6, "Schadhafter Bus" beside "Schadhaftes
-# Fahrzeug" once, "Gasrohrbruch" beside "Gasrohrgebrechen" (2026-10-11).
-# Only what WL wrote side by side; "Bauarbeiten" and
-# "Gleisbauarbeiten" can be two sites and stay apart.
-_CAUSE_SYNONYMS: dict[str, str] = {
-    "schadhafter zug": "schadhaftes fahrzeug",
-    "schadhafter bus": "schadhaftes fahrzeug",
-    "fremdunfall": "fremder verkehrsunfall",
-    "verkehrsunfall": "fremder verkehrsunfall",
-    "beschädigte oberleitung": "oberleitungsgebrechen",
-    "oberleitungsgebr": "oberleitungsgebrechen",
-    "rettungseinatz": "rettungseinsatz",
-    "gasrohrbruch": "gasrohrgebrechen",
-    # "62: Beschädigte Oberleitung" beside "62: Fahrleitungsschaden Betrieb
-    # ab Hofwiesengasse" four minutes later (2026-10-28).
-    "fahrleitungsschaden": "oberleitungsgebrechen",
-}
+# WL's word for any disruption. As the first line of a display text ("Störung"
+# over "Kein Betrieb zwischen …", ``wl_line_heading``) it says that there is
+# an incident, not which one. Beside a message that names the incident it is
+# no second cause: "U2: Störung, Schadhaftes Fahrzeug" (11.12.2026) was one
+# broken train. Planned works are no incident, so beside them it stays a cause
+# of its own (operator decision 2026-11-03, an incident never joins them). The
+# WL glossary lists the word, which keeps ``_expanded_abbreviation`` from
+# reading it as a cut "Störung an einem Bahnübergang".
+_BARE_INCIDENT = "störung"
 
 
-def _same_translation() -> dict[str, str]:
-    """The causes the glossary renders with one English term, each mapped to the first term listed.
-
-    "13A: Wasserrohrbruch, Wasserrohrgebrechen" (2026-11-05 20:31 to 06.11.
-    05:30): the display wrote "Wasserrohrbruch", the long message
-    "Wasserrohrgebrechen", and the English title read "Burst water pipe,
-    burst water pipe" — ``src/feed/glossary.py`` renders both as "burst
-    water pipe". Two causes the English feed cannot tell apart are one
-    cause, and the glossary says which ("Reparaturarbeiten" and
-    "Instandsetzungsarbeiten", "Oberleitungsstörung" and
-    "Fahrleitungsgebrechen"). Operator decision 2026-11-06.
-    """
-    first_for: dict[str, str] = {}
-    alike: dict[str, str] = {}
-    for german, english in {**_GLOSSARY_BASE, **_GLOSSARY_BY_SOURCE.get("Wiener Linien", {})}.items():
-        key = " ".join(german.casefold().split())
-        first = first_for.setdefault(" ".join(english.casefold().split()), key)
-        if first != key:
-            alike[key] = first
-    return alike
-
-
-_SAME_TRANSLATION: dict[str, str] = _same_translation()
-
-
-def _cause_key(cause: str) -> str:
-    """*cause* for comparison: casefolded, one space, WL's synonyms and the glossary's resolved.
-
-    Both maps are applied twice: a synonym can lead into a glossary group
-    ("Fahrleitungsschaden" → "Oberleitungsgebrechen" → "Oberleitungsstörung")
-    and a glossary group into a synonym ("Schadhaftem Zug" → "Schadhafter
-    Zug" → "Schadhaftes Fahrzeug").
-    """
-    return _expanded_abbreviation(_resolved(" ".join(cause.casefold().split())))
-
-
-def _resolved(key: str) -> str:
-    """*key* with WL's synonyms and the glossary's groups resolved, twice (see above)."""
-    for _ in range(2):
-        key = _CAUSE_SYNONYMS.get(key, key)
-        key = _SAME_TRANSLATION.get(key, key)
-    return key
-
-
-# WL's display cuts a long cause to fit its line: "12: Fahrleitungsgebr."
-# and "2: Fahrleitungsgebr" stood beside the long message "2/12/31:
-# Beschädigte Oberleitung durch einen LKW" on 2026-11-09 from 12:30 to 14:30
-# Vienna time, and "12: Fahrleitungsgebr, Beschädigte Oberleitung" read as
-# two causes on 2026-11-05. A cause the synonyms and the glossary do not
-# know is written out when, without a closing period and with at least six
-# letters, it opens the causes of exactly one group ("fahrleitungsgebr" →
-# "fahrleitungsgebrechen" → "oberleitungsstörung"); one that opens two
-# groups stays as WL wrote it. A rule for every cut cause, not a list of
-# cut words (operator decision 2026-11-10, card "Zusammenfassen prüfen").
-_MIN_ABBREVIATION = 6
-
-
-def _known_causes() -> frozenset[str]:
-    """Every cause the synonyms and the glossary know, casefolded."""
-    glossary = {**_GLOSSARY_BASE, **_GLOSSARY_BY_SOURCE.get("Wiener Linien", {})}
-    return frozenset({*_CAUSE_SYNONYMS, *_CAUSE_SYNONYMS.values(), *(" ".join(g.casefold().split()) for g in glossary)})
-
-
-_KNOWN_CAUSES = _known_causes()
-
-
-def _expanded_abbreviation(key: str) -> str:
-    """*key* written out when WL's display cut it (see above)."""
-    if key in _KNOWN_CAUSES:
-        return key
-    stem = key.rstrip(". ")
-    if len(stem) < _MIN_ABBREVIATION:
-        return key
-    groups = {_resolved(name) for name in _KNOWN_CAUSES if name.startswith(stem)}
-    return groups.pop() if len(groups) == 1 else key
+def _known_incident(parts: Sequence[_TickerPart]) -> list[_TickerPart]:
+    """*parts*, a bare "Störung" without a cause where another part names the incident (see above)."""
+    if not any(_names_incident(part.cause) and part.cause.casefold() != _BARE_INCIDENT for part in parts):
+        return list(parts)
+    return [part._replace(cause="") if part.cause.casefold() == _BARE_INCIDENT else part for part in parts]
 
 
 def _chosen_cause(parts: Sequence[_TickerPart]) -> str:
@@ -563,7 +464,7 @@ def _group_cause(members: Sequence[FeedItem]) -> str:
     long_message = _telling_long_message(members)
     if long_message is not None:
         return _ticker_part(long_message).cause.casefold()
-    return _chosen_cause([_ticker_part(member) for member in members])
+    return _chosen_cause(_known_incident([_ticker_part(member) for member in members]))
 
 
 def _line_runs(items: Sequence[FeedItem], groups: Sequence[list[int]]) -> list[list[list[int]]]:
@@ -608,7 +509,9 @@ def _run_incidents(
     their incident (``wl_resolved.TICKER_LEAD``) share its group anyway
     (``WL_TICKER_CLUSTER_SECONDS``). One older than every incident belongs
     to none of them and comes back second (``_with_unowned``). Without any
-    incident, the groups without a cause are the one incident.
+    incident, the groups without a cause are the one incident. A group that
+    says only "Störung" (``_BARE_INCIDENT``) has no cause either where
+    another names the incident, and joins no planned works.
     """
     incidents: dict[str, list[list[int]]] = {}
     causeless: list[list[int]] = []
@@ -618,14 +521,16 @@ def _run_incidents(
             incidents.setdefault(cause, []).append(group)
         else:
             causeless.append(group)
+    named = [groups for cause, groups in incidents.items() if cause != _BARE_INCIDENT and _names_incident(cause)]
+    bare = incidents.pop(_BARE_INCIDENT, []) if named else []
     if not incidents:
         return ([causeless] if causeless else []), []
     alone: list[list[int]] = []
-    for group in causeless:
+    for group in [group for group in run if group in causeless or group in bare]:
         when = _publication_key(items, group[0])[0]
         begun = [
             groups
-            for groups in incidents.values()
+            for groups in (named if group in bare else incidents.values())
             if min(_publication_key(items, other[0])[0] for other in groups) <= when
         ]
         if not begun:

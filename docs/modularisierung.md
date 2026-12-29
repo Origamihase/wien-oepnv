@@ -318,6 +318,7 @@ Tests):
 | `item_meta` | Reihenfolge im Feed und Daten eines Eintrags: Links, Quellen, Bilder, Zustand |
 | `filters` | Alter, Duplikate, Themenbudget, Testmeldungen, Zurückstellungen |
 | `wl_tickers` | WL-Ticker: Teile, Veröffentlichungsfenster, Gruppen, Ursachen, Linienfolgen |
+| `wl_causes` | Seit 2026-12-29, vorher in `wl_tickers`: was eine WL-Ursache sagt, Störung oder Maßnahme, WLs Synonyme und die gekürzten Wörter der Anzeige |
 | `wl_ticker_text` | Text eines zusammengeführten WL-Eintrags: Folgen, Vorfälle, Ursachen |
 | `wl_joins` | Zusammenlegen von WL-Einträgen, Einstieg `_merge_wl_ticker_clusters` |
 | `wl_notices` | WL-Hinweise: Baustellen-Zwillinge, Tafel-Meldungen zu Bauarbeiten, Hinweise hinter Störungen |
@@ -328,6 +329,7 @@ Tests):
 | `translation_epoch` | Epoche des Übersetzungs-Caches, Verbatim- und Digest-Marken |
 | `line_routes` | Seit 2026-11-10: feste englische Form für „über die Strecke der Linien 43 und 9“ („the route of lines 43 and 9“) vor dem Modelllauf |
 | `origin_en` | Seit 2026-12-24: „mit der U6 von Floridsdorf“ als „mit der U6 ab Floridsdorf“ vor dem Modelllauf, damit die Herkunft englisch „from“ heißt |
+| `wl_line_heading` | Seit 2026-12-29: eine Überschrift über einem WL-Anzeigetext, die nur die Linie nennt („\*\*Störung U2\*\*“, „Linie U4“), heißt „Störung“; WLs Sternchen fallen weg |
 | `translation_cache` | Prüfung eines gecachten EN-Textes, Sprach-Overlay (`_apply_lang_overlay`) |
 | `item_format` | Titel und Beschreibung eines Eintrags (`_format_item_content`) mit Helfern |
 | `rss` | RSS-Dokument: GeoRSS, ein `<item>` (`_emit_item`), Kanal-Metadaten und Lizenzzeilen, `_make_rss` |
@@ -455,6 +457,7 @@ und Fußzeilen der Doku-Teile und in `cli_options.py` die Hülle
 | `tests/test_sentinel_clear_text_logging_drift_utils.py` (700) | dazu `test_sentinel_clear_text_logging_drift_walker.py` (der Inventar-Walker) |
 | `tests/test_sentinel_heroku_docker_token_drift.py` (692) | dazu `test_sentinel_heroku_docker_token_drift_invariants.py` (Abschnitte 6 bis 10) und `tests/_sentinel_heroku_docker_token_support.py` |
 | `tests/test_ki_waechter/test_teil_1.py` (698) | `test_eingabe.py`, `test_funde.py`, `test_bericht.py`, `test_gemini.py`, `test_prompt.py` im selben Paket |
+| `src/feed/glossary.py` (694), geteilt am 2026-12-29 | Wörter, Ursachen und die Tabellen je Betreiber; `src/feed/glossary_phrases.py` (ganze Wendungen, gehen am alten Platz in `_GLOSSARY_BASE` ein, Einträge und Reihenfolge gleich) |
 | `docs/architecture.md` und Teile 2 bis 8 (sechs davon 696 bis 700) | 16 Teile nach Abschnitten, höchstens 468 Zeilen; die Abschnitte 10 bis 12 stehen in Teil 15, 13 bis 15 in Teil 16. Ausnahme: Der Abschnitt „Titel und Beschreibung im deutschen Feed“ hat keine Zwischenüberschriften und rund 1.180 Zeilen; er läuft von Teil 2 bis in Teil 5 und ist dort an Aufzählungspunkten geschnitten. Teil 3 und Teil 4 haben deshalb keine eigene Überschrift und keinen Eintrag im Inhaltsverzeichnis |
 | `docs/development.md` (700) mit Teil 2 | vier Teile: Überblick, Setup und CLI; Konfiguration und lokaler Lauf; Provider, Datenquelle, Stationsverzeichnis; Workflows, Skripte, Qualitätssicherung, Betrieb |
 | `docs/reference/ki_waechter.md` (700) | drei Teile: Arbeitsweise; Betrieb; Probelauf im Pull Request |
