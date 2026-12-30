@@ -7,10 +7,8 @@ from collections.abc import Callable, Mapping
 from datetime import datetime
 from typing import Any
 
-from ..providers.wl_phases import on_separate_days, single_day
 from ..providers.wl_text import is_stop_notice
 from ..utils.text import html_to_text, names_planned_measure
-from ..utils.vienna_clock import VIENNA_TZ
 
 
 def _is_wl(item: Mapping[str, Any], category: str) -> bool:
@@ -52,24 +50,6 @@ def _keeps_apart(notice: Mapping[str, Any], disruption: Mapping[str, Any]) -> bo
     if not (_is_wl_notice(notice) and _is_wl_disruption(disruption)):
         return False
     return _is_wl_stop_notice(notice) or _is_running_wl_incident(disruption)
-
-
-def _of_another_day(notice: Mapping[str, Any], disruption: Mapping[str, Any]) -> bool:
-    """A WL notice of one day and a WL disruption that began on another Vienna day (see ``_may_merge``)."""
-    if not (_is_wl_notice(notice) and _is_wl_disruption(disruption)):
-        return False
-    day = single_day(notice)
-    start = disruption.get("starts_at")
-    if day is None or not isinstance(start, datetime) or start.tzinfo is None:
-        return False
-    return start.astimezone(VIENNA_TZ).date() != day
-
-
-def _on_other_days(a: Mapping[str, Any], b: Mapping[str, Any]) -> bool:
-    """Two WL messages that belong to different days (see ``_may_merge``)."""
-    if _is_wl_notice(a) and _is_wl_notice(b):
-        return on_separate_days(a, b)
-    return _of_another_day(a, b) or _of_another_day(b, a)
 
 
 def _may_merge(
@@ -126,26 +106,12 @@ def _may_merge(
     1 818 WL cache states of 04.10.–07.11.2026 this was the only running
     incident that went up in a notice; two stop notices of one stop still
     merge, as do a stop notice and a works notice of the same street.
-
-    A WL notice of one day merges only with WL messages of that day
-    (operator decision 2026-12-30, ``_on_other_days``): with no notice of
-    one other day (``providers.wl_phases.on_separate_days``) and with no
-    disruption that began on another day. The demonstrations of 28.11. and
-    29.11.2026 went up in one notice "[Ab Sa 28.11. bis So 29.11.]" with
-    Saturday's detours. On Friday 27.11. from 17:30 to 18:30 Vienna time
-    both also took WL's live disruption "1/2/71/D: Demonstration" of that
-    evening (17:23): at 17:30 place 10 showed Saturday's notice with
-    Saturday's detours and "[Seit heute]", and Friday's detours were
-    nowhere. On a Friday the preview reaches Monday, so the notices did not
-    count as announced and the rule above let them merge.
     """
     if line_overlap <= 0.3:
         return False
     if line_overlap >= 1.0 and _is_wl_disruption(existing) and _is_wl_disruption(item):
         return False
     if announced is not None and announced(existing) != announced(item):
-        return False
-    if _on_other_days(existing, item):
         return False
     return not (_keeps_apart(existing, item) or _keeps_apart(item, existing))
 

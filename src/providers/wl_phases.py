@@ -27,78 +27,32 @@ keeps for an announcement and what runs (``feed.merge_items._may_merge``,
 before. Disruptions keep their bundles: WL reuses old display tickers for
 a new incident.
 
+Two notices of one day each on consecutive days touch as well and stay
+one item, with the first title and text and a period over both days
+(operator decision 2026-12-30, "Nein, so lassen": on the first day the
+viewer sees at once that the next day is affected too): "Demonstration am
+01.01.2027" and "Demonstration am 02.01.2027" (N20261229-0001/-0002)
+read "[Ab Fr 01.01.2027 bis Sa 02.01.2027]".
+
 Of several separate items of one bundle key the earliest keeps the key as
 its GUID; a later one gets the key with its start date. When the earlier
 one leaves the source, the later one takes the key.
-
-Two notices of one day each touch only on the same day (2026-12-30). The
-day of slack is for phases of works, which run for days; it also joined
-two events on consecutive days into one notice. On 29.12.2026 WL announced
-two demonstrations on the Ring, "Demonstration am 01.01.2027" (Friday 12:45
-to 15:00, Ringstraße and Rennweg, N20261229-0001) and "Demonstration am
-02.01.2027" (Saturday 14:00 to 16:00, N20261229-0002). The bundle became
-one notice from 01.01. 00:00 to 02.01. 16:00 with the first title and
-text, and the feed would have read "1/2/71/D: Demonstration am 01.01.2027
-… [Ab Fr 01.01.2027 bis Sa 02.01.2027]" on 31.12. and "[Bis Sa 02.01.]"
-until 15:00 on 01.01.: one demonstration over two days, and the second one
-unseen. A period lies within one day when it begins and ends on the same
-Vienna date (an end at midnight belongs to the day before); a night from
-22:00 to 05:00 spans two. The feed's own merge keeps such notices apart as
-well (``on_separate_days`` in ``feed.merge_items._may_merge``): there the
-demonstrations of 09.10. and 10.10.2026 had become "Demonstration am
-09.10.2026, 10.10.2026 [Ab Fr 09.10. bis Sa 10.10.]" with the text of the
-first, and those of 28.11. and 29.11. "1/2/71/D/1A/2A/3A: Demonstration …
-[Ab Sa 28.11. bis So 29.11.]", Saturday's detours read as lasting until
-Sunday. Operator decision 2026-12-30: one notice for each day.
 """
 
 from __future__ import annotations
 
-from collections.abc import Mapping
-from datetime import date, datetime, timedelta
+from datetime import datetime, timedelta
 from typing import Any
 
 from ..utils.ids import make_guid
-from ..utils.vienna_clock import VIENNA_TZ
 
-__all__ = ["_phase_key", "_phase_guids", "on_separate_days", "single_day"]
+__all__ = ["_phase_key", "_phase_guids"]
 
 _PHASE_SLACK = timedelta(days=1)
-_LAST_MOMENT = timedelta(microseconds=1)
-
-
-def _one_day(start: object, end: object) -> date | None:
-    """The Vienna date of a period from *start* to *end* that lies within one day, else ``None``.
-
-    An end at midnight belongs to the day before ("01.01. 00:00 to 02.01. 00:00"
-    is Friday alone).
-    """
-    if not (isinstance(start, datetime) and isinstance(end, datetime)):
-        return None
-    first = start.astimezone(VIENNA_TZ).date()
-    last = (end - _LAST_MOMENT).astimezone(VIENNA_TZ).date() if end > start else first
-    return first if first == last else None
-
-
-def single_day(item: Mapping[str, Any]) -> date | None:
-    """The Vienna date of *item* when its period (``starts_at`` to ``ends_at``) lies within one day, else ``None``."""
-    return _one_day(item.get("starts_at"), item.get("ends_at"))
-
-
-def on_separate_days(a: Mapping[str, Any], b: Mapping[str, Any]) -> bool:
-    """Whether the periods of *a* and *b* (``starts_at`` to ``ends_at``) lie within one day each, on different days."""
-    day_a = single_day(a)
-    day_b = single_day(b)
-    return day_a is not None and day_b is not None and day_a != day_b
 
 
 def _touches(bucket: dict[str, Any], ev: dict[str, Any]) -> bool:
-    """Whether the period of *ev* touches that of *bucket*, give or take ``_PHASE_SLACK``.
-
-    Two periods of one day each touch only on the same day (see module doc).
-    """
-    if on_separate_days(bucket, ev):
-        return False
+    """Whether the period of *ev* touches that of *bucket*, give or take ``_PHASE_SLACK``."""
     start_a, end_a = bucket.get("starts_at"), bucket.get("ends_at")
     start_b, end_b = ev.get("starts_at"), ev.get("ends_at")
     if not (
