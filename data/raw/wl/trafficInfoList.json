@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261230-0008, I20261230-0004-F01, I20261230-0006-F01, I20261230-0007"
+    "trafficInfoNameList": "I20261230-0008, I20261230-0006-F01, I20261230-0007"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R293-474, R3886-480, R223-109, R556-109, R526-109, R530-109, R531-109, R533-109, R532-109, R1475-109, R1476-109, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R293-474, R3886-480, R223-109, R556-109, R530-109, R532-109, R533-109, R531-109, R526-109, R1475-109, R1476-109, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -24,54 +24,6 @@
    }
   ],
   "trafficInfos": [
-   {
-    "alertCause": "police activity",
-    "alertCauseId": 3,
-    "attributes": {
-     "relatedLineTypes": {
-      "U2": "ptMetro"
-     }
-    },
-    "description": "Linie U2: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie U2: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie U2: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie U2: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "U2: Polizeieinsatz"
-      }
-     }
-    ],
-    "name": "I20261230-0004-F01",
-    "owner": "WL",
-    "parentName": "I20261230-0004",
-    "priority": "1",
-    "reasonId": 47,
-    "reasonName": "Polizeieinsatz",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "U2"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 302,
-      "lineName": "U2",
-      "vehicleType": "ptMetro"
-     }
-    ],
-    "relatedStops": [
-     4252
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-30T06:40:00.000+0100",
-     "lastUpdate": "2026-12-30T06:40:00.000+0100",
-     "resume": "2026-12-30T06:40:00.000+0100",
-     "start": "2026-12-30T06:36:00.000+0100"
-    },
-    "title": "U2: Polizeieinsatz"
-   },
    {
     "alertCause": "vehicle on the line",
     "alertCauseId": 71,
