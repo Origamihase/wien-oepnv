@@ -1,7 +1,85 @@
 {
  "version": 1,
  "description": "Display-board tickers (stoerungkurz) of Wiener-Linien incidents WL marked resolved. src/providers/wl_resolved.py drops them while WL still sends them; key = name|start|title. owners: name|start of each ticker -> the incident its start dates, the ticker's title then and, for a ticker rewritten for a newer incident, that incident's begin (rewritten_starts).",
- "tickers": [],
+ "tickers": [
+  {
+   "key": "R1375-149|2026-12-30T10:49:29.000+0100|Schadhafter LKW\nBetrieb ab Urban-Loritz-Platz",
+   "name": "R1375-149",
+   "title": "Schadhafter LKW\nBetrieb ab Urban-Loritz-Platz",
+   "end": "2026-12-30T14:45:00.000+0100",
+   "incident": "I20261230-0009-F01"
+  },
+  {
+   "key": "R1441-149|2026-12-30T10:49:31.000+0100|Schadhafter LKW\nBetrieb ab Urban-Loritz-Platz",
+   "name": "R1441-149",
+   "title": "Schadhafter LKW\nBetrieb ab Urban-Loritz-Platz",
+   "end": "2026-12-30T14:45:00.000+0100",
+   "incident": "I20261230-0009-F01"
+  },
+  {
+   "key": "R1442-149|2026-12-30T10:49:31.000+0100|Schadhafter LKW\nBetrieb ab Urban-Loritz-Platz",
+   "name": "R1442-149",
+   "title": "Schadhafter LKW\nBetrieb ab Urban-Loritz-Platz",
+   "end": "2026-12-30T14:45:00.000+0100",
+   "incident": "I20261230-0009-F01"
+  },
+  {
+   "key": "R1443-149|2026-12-30T10:49:31.000+0100|Schadhafter LKW\nBetrieb ab Urban-Loritz-Platz",
+   "name": "R1443-149",
+   "title": "Schadhafter LKW\nBetrieb ab Urban-Loritz-Platz",
+   "end": "2026-12-30T14:45:00.000+0100",
+   "incident": "I20261230-0009-F01"
+  },
+  {
+   "key": "R1444-149|2026-12-30T10:49:31.000+0100|Schadhafter LKW\nBetrieb ab Urban-Loritz-Platz",
+   "name": "R1444-149",
+   "title": "Schadhafter LKW\nBetrieb ab Urban-Loritz-Platz",
+   "end": "2026-12-30T14:45:00.000+0100",
+   "incident": "I20261230-0009-F01"
+  },
+  {
+   "key": "R1477-149|2026-12-30T10:50:01.000+0100|Fahrtbehinderung\nSchadhafter LKW",
+   "name": "R1477-149",
+   "title": "Fahrtbehinderung\nSchadhafter LKW",
+   "end": "2026-12-30T14:15:00.000+0100",
+   "incident": "I20261230-0009-F01"
+  },
+  {
+   "key": "R1478-149|2026-12-30T10:50:01.000+0100|Fahrtbehinderung\nSchadhafter LKW",
+   "name": "R1478-149",
+   "title": "Fahrtbehinderung\nSchadhafter LKW",
+   "end": "2026-12-30T14:15:00.000+0100",
+   "incident": "I20261230-0009-F01"
+  },
+  {
+   "key": "R1479-149|2026-12-30T10:50:01.000+0100|Fahrtbehinderung\nSchadhafter LKW",
+   "name": "R1479-149",
+   "title": "Fahrtbehinderung\nSchadhafter LKW",
+   "end": "2026-12-30T14:15:00.000+0100",
+   "incident": "I20261230-0009-F01"
+  },
+  {
+   "key": "R1480-149|2026-12-30T10:50:01.000+0100|Fahrtbehinderung\nSchadhafter LKW",
+   "name": "R1480-149",
+   "title": "Fahrtbehinderung\nSchadhafter LKW",
+   "end": "2026-12-30T14:15:00.000+0100",
+   "incident": "I20261230-0009-F01"
+  },
+  {
+   "key": "R1486-149|2026-12-30T10:49:31.000+0100|Schadhafter LKW\nBetrieb ab Urban-Loritz-Platz",
+   "name": "R1486-149",
+   "title": "Schadhafter LKW\nBetrieb ab Urban-Loritz-Platz",
+   "end": "2026-12-30T14:45:00.000+0100",
+   "incident": "I20261230-0009-F01"
+  },
+  {
+   "key": "R1487-149|2026-12-30T10:50:01.000+0100|Fahrtbehinderung\nSchadhafter LKW",
+   "name": "R1487-149",
+   "title": "Fahrtbehinderung\nSchadhafter LKW",
+   "end": "2026-12-30T14:15:00.000+0100",
+   "incident": "I20261230-0009-F01"
+  }
+ ],
  "owners": {
   "R1375-149|2026-12-30T10:49:29.000+0100": {
    "incident": "I20261230-0009",
