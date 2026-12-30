@@ -455,6 +455,18 @@ _GLOSSARY_ADJECTIVES: dict[str, str] = {
     "Fremder …": "third-party …",
     "Fremdem …": "third-party …",
     "Fremden …": "third-party …",
+    # "polizeilich" in front of "gesperrt", with its auxiliary or modal as
+    # the base glossary has "gesperrt" (``_GLOSSED_PARTICIPLE`` in
+    # ``feed_build.pretranslate``): "Wegen Abhaltung des Silvesterlaufs wird
+    # die Ringstraße polizeilich gesperrt." read "Ringstraße police is
+    # closed" (feed of 30.12.2026). Here, not in the base: "Polizei…" at
+    # WL's cut display must keep meaning "Polizeieinsatz" (``wl_causes``).
+    "polizeilich gesperrt": "closed by the police",
+    **{f"{aux} polizeilich gesperrt": f"{en} closed by the police" for aux, en in (("wird", "is"), ("werden", "are"))},
+    **{
+        f"{modal} polizeilich gesperrt werden": f"{en} be closed by the police"
+        for modal, en in (("kann", "can"), ("können", "can"), ("muss", "must"), ("müssen", "must"))
+    },
 }
 
 
