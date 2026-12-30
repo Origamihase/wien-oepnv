@@ -2,7 +2,7 @@
   "archive_years": [],
   "ausfaelle": {
     "by_direction": {
-      "Meidling": 1168,
+      "Meidling": 1169,
       "Praterstern": 911
     },
     "by_hour": {
@@ -13,7 +13,7 @@
       "04": 40,
       "05": 80,
       "06": 94,
-      "07": 126,
+      "07": 127,
       "08": 157,
       "09": 99,
       "10": 97,
@@ -32,7 +32,7 @@
       "23": 88
     },
     "by_line": {
-      "CJX9": 481,
+      "CJX9": 482,
       "R3": 22,
       "R4": 1,
       "REX1": 156,
@@ -48,19 +48,19 @@
       "Di": 316,
       "Do": 356,
       "Fr": 413,
-      "Mi": 343,
+      "Mi": 344,
       "Mo": 306,
       "Sa": 165,
       "So": 180
     },
-    "total": 2079
+    "total": 2080
   },
-  "generated_at": "2026-12-30T07:04:25+01:00",
+  "generated_at": "2026-12-30T07:31:07+01:00",
   "schema_version": 1,
   "stammstrecke": {
     "avg_delay_minutes": 0.82,
     "by_direction": {
-      "Meidling": 9315,
+      "Meidling": 9316,
       "Praterstern": 3830
     },
     "by_hour_avg": {
@@ -71,7 +71,7 @@
       "04": 0.68,
       "05": 1.06,
       "06": 0.74,
-      "07": 0.73,
+      "07": 0.72,
       "08": 1.0,
       "09": 0.86,
       "10": 0.79,
@@ -102,19 +102,19 @@
       "corridor_silence_hours": 8.0,
       "directions": {
         "Meidling": {
-          "last_seen": "2026-12-30T06:55:00+01:00",
+          "last_seen": "2026-12-30T07:17:00+01:00",
           "peer_rows_since": 0,
           "rows_in_window": 1156
         },
         "Praterstern": {
           "last_seen": "2026-08-14T13:57:00+02:00",
-          "peer_rows_since": 5465,
+          "peer_rows_since": 5466,
           "rows_in_window": 0
         }
       },
       "peer_rows_required": 6,
       "poll": {
-        "last_success": "2026-12-30T07:04:13+01:00",
+        "last_success": "2026-12-30T07:30:54+01:00",
         "stale_hours": 3.0
       },
       "silence_hours": 1.0,
@@ -128,7 +128,7 @@
     "max_delay_minutes": 203.0,
     "threshold_exceedances": 167,
     "threshold_minutes": 9.0,
-    "total_observations": 13145
+    "total_observations": 13146
   },
   "stoerungen": {
     "by_hour": {
