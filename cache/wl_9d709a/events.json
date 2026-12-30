@@ -398,30 +398,18 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
-    "title": "1: Verkehrsunfall",
-    "description": "Linie 1: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "title": "25: Schadhaftes Fahrzeug",
+    "description": "Linie 25: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
     "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "6c9455b3b094392684c322ab8f2b761a9537a1a83acceaa982e1237d79b94be8",
-    "pubDate": "2026-12-30T15:01:00+01:00",
-    "starts_at": "2026-12-30T15:01:00+01:00",
-    "ends_at": "2026-12-30T18:01:00+01:00",
-    "_identity": "wl|störung|L=1|D=2026-12-30|TK=1 verkehrsunfall",
+    "guid": "76ec352854b559b2d1c07ec729df49b28debe6671b359e8312bc178e8f701468",
+    "pubDate": "2026-12-30T17:46:00+01:00",
+    "starts_at": "2026-12-30T17:46:00+01:00",
+    "ends_at": null,
+    "_identity": "wl|störung|L=25|D=2026-12-30|TK=25 schadhaftes fahrzeug",
     "_wl_ids": [
-      "I20261230-0015"
+      "I20261230-0019"
     ],
-    "_incident_start": "2026-12-30T15:01:00+01:00"
-  },
-  {
-    "source": "Wiener Linien",
-    "category": "Störung",
-    "title": "31: Fremdunfall Betrieb ab Friedrich-Engels-Platz",
-    "description": "Fremdunfall\nBetrieb ab Friedrich-Engels-Platz",
-    "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "c0233c57281e4f79c519cc4f38f4fa1091bde29c07d48f11dbe3969a2a0b01aa",
-    "pubDate": "2026-12-30T13:54:15+01:00",
-    "starts_at": "2026-12-30T13:54:16+01:00",
-    "ends_at": "2026-12-30T17:45:00+01:00",
-    "_identity": "wl|störung|L=31|D=2026-12-30|TK=fremdunfall betrieb ab friedrich engels platz"
+    "_incident_start": "2026-12-30T17:46:00+01:00"
   },
   {
     "source": "Wiener Linien",
