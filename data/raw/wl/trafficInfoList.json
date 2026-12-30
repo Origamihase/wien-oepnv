@@ -2,6 +2,13 @@
  "data": {
   "trafficInfoCategories": [
    {
+    "id": 2,
+    "name": "stoerunglang",
+    "refTrafficInfoCategoryGroupId": 1,
+    "title": "Störung Lang",
+    "trafficInfoNameList": "I20261230-0002, I20261230-0003-F01"
+   },
+   {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
@@ -17,6 +24,116 @@
    }
   ],
   "trafficInfos": [
+   {
+    "alertCause": "defective vehicle",
+    "alertCauseId": 53,
+    "attributes": {
+     "relatedLineTypes": {
+      "25": "ptTram",
+      "26": "ptTram",
+      "27": "ptTram"
+     }
+    },
+    "description": "Linie 25: Unregelmäßige Intervalle in beiden Richtungen. Linie 26: Unregelmäßige Intervalle in beiden Richtungen. Linie 27: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
+    "descriptionHTML": "<p><strong>Linie 25:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br>Linie 26:<br>Unregelmäßige Intervalle in beiden Richtungen.<br><strong>Linie 27:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br><br> <br><br>Grund: Schadhaftes Fahrzeug.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p><strong>Linie 25:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br>Linie 26:<br>Unregelmäßige Intervalle in beiden Richtungen.<br><strong>Linie 27:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br><br> <br><br>Grund: Schadhaftes Fahrzeug.</p>",
+       "descriptionPlain": "Linie 25: Unregelmäßige Intervalle in beiden Richtungen. Linie 26: Unregelmäßige Intervalle in beiden Richtungen. Linie 27: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
+       "title": "25, 26, 27: Verspätungen"
+      }
+     }
+    ],
+    "name": "I20261230-0002",
+    "owner": "WL",
+    "parentName": "I20261230-0002",
+    "priority": "1",
+    "reasonId": 20,
+    "reasonName": "Schadhaftes Fahrzeug",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "25",
+     "26",
+     "27"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 125,
+      "lineName": "25",
+      "vehicleType": "ptTram"
+     },
+     {
+      "lineId": 126,
+      "lineName": "26",
+      "vehicleType": "ptTram"
+     },
+     {
+      "lineId": 127,
+      "lineName": "27",
+      "vehicleType": "ptTram"
+     }
+    ],
+    "relatedStops": [
+     2379
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-30T06:09:00.000+0100",
+     "lastUpdate": "2026-12-30T06:09:00.000+0100",
+     "resume": "2026-12-30T06:08:00.000+0100",
+     "start": "2026-12-30T06:08:00.000+0100"
+    },
+    "title": "25, 26, 27: Verspätungen"
+   },
+   {
+    "alertCause": "emergency medical services",
+    "alertCauseId": 14,
+    "attributes": {
+     "relatedLineTypes": {
+      "U3": "ptMetro"
+     }
+    },
+    "description": "Linie U3: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie U3: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie U3: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie U3: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "U3: Rettungseinsatz"
+      }
+     }
+    ],
+    "name": "I20261230-0003-F01",
+    "owner": "WL",
+    "parentName": "I20261230-0003",
+    "priority": "1",
+    "reasonId": 9,
+    "reasonName": "Rettungseinsatz",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "U3"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 303,
+      "lineName": "U3",
+      "vehicleType": "ptMetro"
+     }
+    ],
+    "relatedStops": [
+     4916
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-30T06:26:00.000+0100",
+     "end": "2026-12-30T07:32:00.000+0100",
+     "lastUpdate": "2026-12-30T06:29:00.000+0100",
+     "start": "2026-12-30T06:10:00.000+0100"
+    },
+    "title": "U3: Rettungseinsatz"
+   },
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
