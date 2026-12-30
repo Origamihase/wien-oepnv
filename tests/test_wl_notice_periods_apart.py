@@ -106,10 +106,31 @@ def test_alone_the_later_run_takes_the_bundle_guid(monkeypatch: pytest.MonkeyPat
     assert later["starts_at"] == _day(9)
 
 
-def test_periods_a_day_apart_still_join(monkeypatch: pytest.MonkeyPatch) -> None:
-    (event,) = _fetch(monkeypatch, [_run(_day(2), _day(-10), 12), _run(_day(3), _day(-3), 13)])
-    assert event["starts_at"] == _day(2)
-    assert event["ends_at"] == _day(3).replace(hour=13)
+def test_runs_on_consecutive_days_stay_two_notices(monkeypatch: pytest.MonkeyPatch) -> None:
+    # Two notices of one day each touch only on the same day (2026-12-30,
+    # ``tests/test_wl_notices_on_separate_days.py``).
+    events = sorted(
+        _fetch(monkeypatch, [_run(_day(2), _day(-10), 12), _run(_day(3), _day(-3), 13)]), key=lambda e: e["starts_at"]
+    )
+    assert [(e["starts_at"], e["ends_at"]) for e in events] == [
+        (_day(2), _day(2).replace(hour=12)),
+        (_day(3), _day(3).replace(hour=13)),
+    ]
+
+
+def test_works_phases_a_day_apart_still_join(monkeypatch: pytest.MonkeyPatch) -> None:
+    def works(title: str, start: datetime, end: datetime) -> dict[str, Any]:
+        return {
+            "title": title,
+            "description": "Wegen Gleisbauarbeiten Umleitung der Linie 11.",
+            "time": {"start": start.isoformat(), "end": end.isoformat()},
+            "relatedLines": ["11"],
+            "attributes": {},
+        }
+
+    news = [works("Gleisbauarbeiten", _day(-30), _day(14)), works("Gleisbauarbeiten", _day(-5), _day(15).replace(hour=13))]
+    (event,) = _fetch(monkeypatch, news)
+    assert (event["starts_at"], event["ends_at"]) == (_day(-30), _day(15).replace(hour=13))
 
 
 def test_works_with_days_between_their_phases_are_two_items(monkeypatch: pytest.MonkeyPatch) -> None:
