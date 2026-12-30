@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261230-0011, I20261230-0012"
+    "trafficInfoNameList": "I20261230-0012, I20261230-0011, I20261230-0013"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R293-474, R3886-480, R1375-149, R1486-149, R1441-149, R1442-149, R1443-149, R1444-149, R1479-149, R1487-149, R1480-149, R1477-149, R1478-149, R2171-131, R2172-131, R2192-131, R2206-131, R2205-131, R2169-131, R2159-131, R2189-131, R2190-131, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R293-474, R3886-480, R1375-149, R1443-149, R1442-149, R1444-149, R1441-149, R1486-149, R2171-131, R2172-131, R2205-131, R2206-131, R2192-131, R2169-131, R2159-131, R2189-131, R2190-131, R588-102, R1363-102, R1365-102, R1364-102, R548-102, R1362-102, R1366-102, R1367-102, R1368-102, R560-102, R561-102, R562-102, R588-110, R587-110, R586-110, R562-110, R561-110, R3468-110, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -63,10 +63,11 @@
     "relatedStops": [
      4923
     ],
-    "status": "active",
+    "status": "resolved",
     "time": {
      "created": "2026-12-30T13:35:00.000+0100",
-     "lastUpdate": "2026-12-30T13:35:00.000+0100",
+     "end": "2026-12-30T14:27:00.000+0100",
+     "lastUpdate": "2026-12-30T14:27:00.000+0100",
      "resume": "2026-12-30T13:35:00.000+0100",
      "start": "2026-12-30T13:35:00.000+0100"
     },
@@ -112,10 +113,224 @@
     "status": "active",
     "time": {
      "created": "2026-12-30T13:56:00.000+0100",
-     "lastUpdate": "2026-12-30T13:56:00.000+0100",
+     "end": "2026-12-30T23:59:00.000+0100",
+     "lastUpdate": "2026-12-30T14:03:00.000+0100",
      "start": "2026-12-30T13:50:00.000+0100"
     },
     "title": "31: Verkehrsunfall"
+   },
+   {
+    "alertCause": "accident",
+    "alertCauseId": 77,
+    "attributes": {
+     "relatedLineTypes": {
+      "10": "ptTram",
+      "2": "ptTram"
+     }
+    },
+    "description": "Linie 2: Betrieb nur zwischen Friedrich-Engels-Platz und Johann-Nepomuk-Berger-Platz. Linie 10: Betrieb nur zwischen Unter St. Veit, Hummelgasse und Ottakring, Maroltingergasse. Voraussichtliche Dauer: 15:00 Uhr. Grund: Fremder Verkehrsunfall im Bereich Sandleitengasse.",
+    "descriptionHTML": "<p><strong>Linie 2: </strong><br>Betrieb nur zwischen Friedrich-Engels-Platz und Johann-Nepomuk-Berger-Platz.<br><strong>Linie 10:</strong><br>Betrieb nur zwischen Unter St. Veit, Hummelgasse und Ottakring, Maroltingergasse.</p><p>Voraussichtliche Dauer: 15:00 Uhr.</p><p>Grund: Fremder Verkehrsunfall im Bereich Sandleitengasse.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p><strong>Linie 2: </strong><br>Betrieb nur zwischen Friedrich-Engels-Platz und Johann-Nepomuk-Berger-Platz.<br><strong>Linie 10:</strong><br>Betrieb nur zwischen Unter St. Veit, Hummelgasse und Ottakring, Maroltingergasse.</p><p>Voraussichtliche Dauer: 15:00 Uhr.</p><p>Grund: Fremder Verkehrsunfall im Bereich Sandleitengasse.</p>",
+       "descriptionPlain": "Linie 2: Betrieb nur zwischen Friedrich-Engels-Platz und Johann-Nepomuk-Berger-Platz. Linie 10: Betrieb nur zwischen Unter St. Veit, Hummelgasse und Ottakring, Maroltingergasse. Voraussichtliche Dauer: 15:00 Uhr. Grund: Fremder Verkehrsunfall im Bereich Sandleitengasse.",
+       "title": "2, 10: Fremder Verkehrsunfall"
+      }
+     }
+    ],
+    "location": "Sandleitengasse",
+    "name": "I20261230-0013",
+    "owner": "WL",
+    "parentName": "I20261230-0013",
+    "priority": "1",
+    "reasonId": 13,
+    "reasonName": "Fremder Verkehrsunfall",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "2",
+     "10"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 102,
+      "lineName": "2",
+      "vehicleType": "ptTram"
+     },
+     {
+      "lineId": 110,
+      "lineName": "10",
+      "vehicleType": "ptTram"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-30T14:18:00.000+0100",
+     "lastUpdate": "2026-12-30T14:27:00.000+0100",
+     "start": "2026-12-30T14:17:00.000+0100"
+    },
+    "title": "2, 10: Fremder Verkehrsunfall"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nFremder Verkehrsunfall",
+    "name": "R1362-102",
+    "owner": "WL",
+    "parentName": "R1362-102",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "2"
+    ],
+    "relatedStops": [
+     1362
+    ],
+    "time": {
+     "end": "2026-12-30T16:45:00.000+0100",
+     "start": "2026-12-30T14:19:19.000+0100"
+    },
+    "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nFremder Verkehrsunfall",
+    "name": "R1363-102",
+    "owner": "WL",
+    "parentName": "R1363-102",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "2"
+    ],
+    "relatedStops": [
+     1363
+    ],
+    "time": {
+     "end": "2026-12-30T16:45:00.000+0100",
+     "start": "2026-12-30T14:19:19.000+0100"
+    },
+    "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nFremder Verkehrsunfall",
+    "name": "R1364-102",
+    "owner": "WL",
+    "parentName": "R1364-102",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "2"
+    ],
+    "relatedStops": [
+     1364
+    ],
+    "time": {
+     "end": "2026-12-30T16:45:00.000+0100",
+     "start": "2026-12-30T14:19:19.000+0100"
+    },
+    "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nFremder Verkehrsunfall",
+    "name": "R1365-102",
+    "owner": "WL",
+    "parentName": "R1365-102",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "2"
+    ],
+    "relatedStops": [
+     1365
+    ],
+    "time": {
+     "end": "2026-12-30T16:45:00.000+0100",
+     "start": "2026-12-30T14:19:19.000+0100"
+    },
+    "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fremdunfall\nBetrieb ab Johann-Nepomuk-Berger-Platz",
+    "name": "R1366-102",
+    "owner": "WL",
+    "parentName": "R1366-102",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "2"
+    ],
+    "relatedStops": [
+     1366
+    ],
+    "time": {
+     "end": "2026-12-30T17:30:00.000+0100",
+     "start": "2026-12-30T14:19:49.000+0100"
+    },
+    "title": "Fremdunfall\nBetrieb ab Johann-Nepomuk-Berger-Platz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fremdunfall\nBetrieb ab Johann-Nepomuk-Berger-Platz",
+    "name": "R1367-102",
+    "owner": "WL",
+    "parentName": "R1367-102",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "2"
+    ],
+    "relatedStops": [
+     1367
+    ],
+    "time": {
+     "end": "2026-12-30T17:30:00.000+0100",
+     "start": "2026-12-30T14:19:49.000+0100"
+    },
+    "title": "Fremdunfall\nBetrieb ab Johann-Nepomuk-Berger-Platz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fremdunfall\nBetrieb ab Johann-Nepomuk-Berger-Platz",
+    "name": "R1368-102",
+    "owner": "WL",
+    "parentName": "R1368-102",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "2"
+    ],
+    "relatedStops": [
+     1368
+    ],
+    "time": {
+     "end": "2026-12-30T17:30:00.000+0100",
+     "start": "2026-12-30T14:19:49.000+0100"
+    },
+    "title": "Fremdunfall\nBetrieb ab Johann-Nepomuk-Berger-Platz"
    },
    {
     "alertCause": "undefined alert cause",
@@ -235,98 +450,6 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nSchadhafter LKW",
-    "name": "R1477-149",
-    "owner": "WL",
-    "parentName": "R1477-149",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "49"
-    ],
-    "relatedStops": [
-     1477
-    ],
-    "time": {
-     "end": "2026-12-30T14:15:00.000+0100",
-     "start": "2026-12-30T10:50:01.000+0100"
-    },
-    "title": "Fahrtbehinderung\nSchadhafter LKW"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nSchadhafter LKW",
-    "name": "R1478-149",
-    "owner": "WL",
-    "parentName": "R1478-149",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "49"
-    ],
-    "relatedStops": [
-     1478
-    ],
-    "time": {
-     "end": "2026-12-30T14:15:00.000+0100",
-     "start": "2026-12-30T10:50:01.000+0100"
-    },
-    "title": "Fahrtbehinderung\nSchadhafter LKW"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nSchadhafter LKW",
-    "name": "R1479-149",
-    "owner": "WL",
-    "parentName": "R1479-149",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "49"
-    ],
-    "relatedStops": [
-     1479
-    ],
-    "time": {
-     "end": "2026-12-30T14:15:00.000+0100",
-     "start": "2026-12-30T10:50:01.000+0100"
-    },
-    "title": "Fahrtbehinderung\nSchadhafter LKW"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nSchadhafter LKW",
-    "name": "R1480-149",
-    "owner": "WL",
-    "parentName": "R1480-149",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "49"
-    ],
-    "relatedStops": [
-     1480
-    ],
-    "time": {
-     "end": "2026-12-30T14:15:00.000+0100",
-     "start": "2026-12-30T10:50:01.000+0100"
-    },
-    "title": "Fahrtbehinderung\nSchadhafter LKW"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
     "description": "Schadhafter LKW\nBetrieb ab Urban-Loritz-Platz",
     "name": "R1486-149",
     "owner": "WL",
@@ -346,29 +469,6 @@
      "start": "2026-12-30T10:49:31.000+0100"
     },
     "title": "Schadhafter LKW\nBetrieb ab Urban-Loritz-Platz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nSchadhafter LKW",
-    "name": "R1487-149",
-    "owner": "WL",
-    "parentName": "R1487-149",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "49"
-    ],
-    "relatedStops": [
-     1487
-    ],
-    "time": {
-     "end": "2026-12-30T14:15:00.000+0100",
-     "start": "2026-12-30T10:50:01.000+0100"
-    },
-    "title": "Fahrtbehinderung\nSchadhafter LKW"
    },
    {
     "alertCause": "undefined alert cause",
@@ -603,6 +703,29 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
+    "description": "Fremdunfall\nBetrieb ab Maroltingergasse",
+    "name": "R3468-110",
+    "owner": "WL",
+    "parentName": "R3468-110",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "10"
+    ],
+    "relatedStops": [
+     3468
+    ],
+    "time": {
+     "end": "2026-12-30T16:45:00.000+0100",
+     "start": "2026-12-30T14:25:50.000+0100"
+    },
+    "title": "Fremdunfall\nBetrieb ab Maroltingergasse"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
     "description": "Bauarbeiten\nBetrieb ab Vivariumstraße 2",
     "name": "R3886-480",
     "owner": "WL",
@@ -622,6 +745,236 @@
      "start": "2026-12-30T00:00:15.000+0100"
     },
     "title": "Bauarbeiten\nBetrieb ab Vivariumstraße 2"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nFremder Verkehrsunfall",
+    "name": "R548-102",
+    "owner": "WL",
+    "parentName": "R548-102",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "2"
+    ],
+    "relatedStops": [
+     548
+    ],
+    "time": {
+     "end": "2026-12-30T16:45:00.000+0100",
+     "start": "2026-12-30T14:19:19.000+0100"
+    },
+    "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fremdunfall\nBetrieb ab Johann-Nepomuk-Berger-Platz",
+    "name": "R560-102",
+    "owner": "WL",
+    "parentName": "R560-102",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "2"
+    ],
+    "relatedStops": [
+     560
+    ],
+    "time": {
+     "end": "2026-12-30T17:30:00.000+0100",
+     "start": "2026-12-30T14:19:49.000+0100"
+    },
+    "title": "Fremdunfall\nBetrieb ab Johann-Nepomuk-Berger-Platz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fremdunfall\nBetrieb ab Johann-Nepomuk-Berger-Platz",
+    "name": "R561-102",
+    "owner": "WL",
+    "parentName": "R561-102",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "2"
+    ],
+    "relatedStops": [
+     561
+    ],
+    "time": {
+     "end": "2026-12-30T17:30:00.000+0100",
+     "start": "2026-12-30T14:19:49.000+0100"
+    },
+    "title": "Fremdunfall\nBetrieb ab Johann-Nepomuk-Berger-Platz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fremdunfall\nBetrieb ab Maroltingergasse",
+    "name": "R561-110",
+    "owner": "WL",
+    "parentName": "R561-110",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "10"
+    ],
+    "relatedStops": [
+     561
+    ],
+    "time": {
+     "end": "2026-12-30T16:45:00.000+0100",
+     "start": "2026-12-30T14:25:50.000+0100"
+    },
+    "title": "Fremdunfall\nBetrieb ab Maroltingergasse"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fremdunfall\nBetrieb ab Johann-Nepomuk-Berger-Platz",
+    "name": "R562-102",
+    "owner": "WL",
+    "parentName": "R562-102",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "2"
+    ],
+    "relatedStops": [
+     562
+    ],
+    "time": {
+     "end": "2026-12-30T17:30:00.000+0100",
+     "start": "2026-12-30T14:19:49.000+0100"
+    },
+    "title": "Fremdunfall\nBetrieb ab Johann-Nepomuk-Berger-Platz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fremdunfall\nBetrieb ab Maroltingergasse",
+    "name": "R562-110",
+    "owner": "WL",
+    "parentName": "R562-110",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "10"
+    ],
+    "relatedStops": [
+     562
+    ],
+    "time": {
+     "end": "2026-12-30T16:45:00.000+0100",
+     "start": "2026-12-30T14:25:50.000+0100"
+    },
+    "title": "Fremdunfall\nBetrieb ab Maroltingergasse"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nFremder Verkehrsunfall",
+    "name": "R586-110",
+    "owner": "WL",
+    "parentName": "R586-110",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "10"
+    ],
+    "relatedStops": [
+     586
+    ],
+    "time": {
+     "end": "2026-12-30T16:30:00.000+0100",
+     "start": "2026-12-30T14:23:20.000+0100"
+    },
+    "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nFremder Verkehrsunfall",
+    "name": "R587-110",
+    "owner": "WL",
+    "parentName": "R587-110",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "10"
+    ],
+    "relatedStops": [
+     587
+    ],
+    "time": {
+     "end": "2026-12-30T16:30:00.000+0100",
+     "start": "2026-12-30T14:23:20.000+0100"
+    },
+    "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nFremder Verkehrsunfall",
+    "name": "R588-102",
+    "owner": "WL",
+    "parentName": "R588-102",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "2"
+    ],
+    "relatedStops": [
+     588
+    ],
+    "time": {
+     "end": "2026-12-30T16:45:00.000+0100",
+     "start": "2026-12-30T14:19:19.000+0100"
+    },
+    "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nFremder Verkehrsunfall",
+    "name": "R588-110",
+    "owner": "WL",
+    "parentName": "R588-110",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "10"
+    ],
+    "relatedStops": [
+     588
+    ],
+    "time": {
+     "end": "2026-12-30T16:30:00.000+0100",
+     "start": "2026-12-30T14:23:20.000+0100"
+    },
+    "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
    },
    {
     "alertCause": "undefined alert cause",
