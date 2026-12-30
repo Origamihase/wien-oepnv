@@ -270,12 +270,14 @@ _STOP_NOT_SERVED_RULES: tuple[
 # When the words between them open with an article, they are the subject
 # ("wird die Linie 5A kurzgeführt") and stay in front of the verb; otherwise
 # they are adverbs ("derzeit in beiden Fahrtrichtungen", "in der Zeit von …")
-# and follow it, which is where English puts them.
+# and follow it, which is where English puts them. "polizeilich gesperrt" is
+# one participle ("Ringstraße police is closed", feed of 30.12.2026).
 _GLOSSED_PARTICIPLE = (
-    r"kurz ?geführt|gesperrt|nicht angefahren|aufrecht ?gehalten|aufrecht ?erhalten|angepasst"
+    r"kurz ?geführt|polizeilich gesperrt|gesperrt|nicht angefahren|aufrecht ?gehalten|aufrecht ?erhalten"
+    r"|angepasst"
 )
 _GLOSSED_VERB_MIDDLE = (
-    r"((?:(?!\b(?:wird|werden|ist|sind|kann|können|muss|müssen|und|oder)\b)"
+    r"((?:(?!\b(?:wird|werden|ist|sind|kann|können|muss|müssen|und|oder|polizeilich)\b)"
     r"(?:[^.!?;:]|\.(?=\d))){1,90}?)"
 )
 _GLOSSED_PARTICIPLE_RE: re.Pattern[str] = re.compile(

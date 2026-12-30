@@ -27,6 +27,13 @@ keeps for an announcement and what runs (``feed.merge_items._may_merge``,
 before. Disruptions keep their bundles: WL reuses old display tickers for
 a new incident.
 
+Two notices of one day each on consecutive days touch as well and stay
+one item, with the first title and text and a period over both days
+(operator decision 2026-12-30, "Nein, so lassen": on the first day the
+viewer sees at once that the next day is affected too): "Demonstration am
+01.01.2027" and "Demonstration am 02.01.2027" (N20261229-0001/-0002)
+read "[Ab Fr 01.01.2027 bis Sa 02.01.2027]".
+
 Of several separate items of one bundle key the earliest keeps the key as
 its GUID; a later one gets the key with its start date. When the earlier
 one leaves the source, the later one takes the key.

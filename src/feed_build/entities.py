@@ -271,12 +271,16 @@ _STREET_SUFFIX_RE: re.Pattern[str] = re.compile(latin_names(
 #: das Deutsche ein Adjektiv nur in einem Namen groß, und nur ein Name trägt
 #: eine Hausnummer. "Große Straße gesperrt" bleibt übersetzbar, ebenso hinter
 #: einem Doppelpunkt, wo ein neuer Satz beginnen kann.
+#: Steht das Adjektiv mitten im Satz direkt vor der Kürzung, ist es der Anfang
+#: eines abgeschnittenen Namens ("Umleitung zwischen Hintere …" für die Hintere
+#: Zollamtsstraße, am 30.12.2026 "diversion between rear …").
 _STREET_ADJECTIVE_NAME: str = latin_names(
     r"(?:" + _STREET_ER_WORD + r")?(?:" + _STREET_ATTRIBUTE + r")\s+(?:" + _STREET_WORD + r")"
 )
 _ADJECTIVE_STREET_RE: re.Pattern[str] = re.compile(
     r"(?<=[^.!?…:\s][^\S\n])" + _STREET_ADJECTIVE_NAME
     + r"|\b" + _STREET_ADJECTIVE_NAME + r"(?=\s+\d{1,3}[A-Za-z]?\b(?!:\d))"
+    + r"|(?<=[^.!?…:\s][^\S\n])(?:" + _STREET_ATTRIBUTE + r")(?=[^\S\n]?…)"
 )
 
 # A street named after a person, written with spaces as WL's tickers do:

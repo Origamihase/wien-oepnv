@@ -168,6 +168,11 @@ Zwei Sorten, bewusst unterscheidbar:
   Namen keinen Artikel. Gemessen an 23.554 gespeicherten Texten aller Quellen
   und den 7.044 amtlichen Straßennamen Wiens. Epoche 41
   (`tests/test_wl_stop_names_masking.py`, `tests/test_street_name_masking.py`).
+  Seit 2026-12-30 auch direkt vor der Kürzung: Steht ein solches Adjektiv
+  großgeschrieben mitten im Satz vor „…“, ist es der Anfang eines
+  abgeschnittenen Namens („Linie 1: Umleitung zwischen Hintere …“ für die
+  Hintere Zollamtsstraße, vorher „diversion between rear …“, Silvesterlauf am
+  31.12.). Epoche 43 (`tests/test_en_silvesterlauf_2026_12_30.py`).
   Werden nach dem Modelllauf **wortgleich** zurückgesetzt. Ein Datum wird
   **vor** den Linienkennungen maskiert: sonst wäre nur sein Tag ein
   Platzhalter, der am Punkt klebt, und das Modell verliert den Punkt
@@ -209,6 +214,16 @@ Zwei Sorten, bewusst unterscheidbar:
   Ursache. Der deutsche Text bleibt nach Wörtern gekürzt
   (Betreiberentscheidung vom 05.11.2026). Epoche 42
   (`tests/test_disruption_vocabulary.py`).
+  „polizeilich gesperrt“ ist ein Verb („closed by the police“, mit „wird“
+  und den Modalverben wie „gesperrt“ selbst, `_GLOSSED_PARTICIPLE` in
+  `src/feed_build/pretranslate.py`), aus demselben Grund in
+  `_GLOSSARY_ADJECTIVES`: Im Grundglossar hätte „Polizei…“ an WLs gekürzter
+  Anzeige nicht mehr „Polizeieinsatz“ geheißen. Vorher blieb „polizeilich“ dem Modell,
+  und der englische Feed las am 30.12. „Due to holding the New Year's Eve
+  run, Ringstraße police is closed.“ Von 7.602 gespeicherten Texten (Feed
+  seit September, WL-Rohtexte seit Oktober) gehen nur drei anders ans
+  Modell: dieser, sein Rohtext und der Rohtext der Polizeiübung vom 23.11.,
+  den der Feed vor „polizeilich“ abschnitt. Epoche 43.
 
 Die Reihenfolge ist kein Zufall: **Glossar zuerst, Entitäten danach.** Nach
 dem Glossar-Durchlauf stehen dort `XGLO…`-Platzhalter, die der Entity-Masker

@@ -284,7 +284,13 @@ __all__ = [
 #       glossary (``_GLOSSARY_ADJECTIVES``). Cached under 41 in such a case:
 #       "Reason: Harmful …", "Reason: Foreigner …"; the source digest is
 #       unchanged, so only a bump evicts it.
-_TRANSLATION_CACHE_EPOCH = 42
+#  43 — "polizeilich gesperrt" is one term ("closed by the police",
+#       ``_GLOSSED_PARTICIPLE``), and a street's adjective in front of the
+#       cut stays a name ("zwischen Hintere …", ``_ADJECTIVE_STREET_RE``).
+#       Cached under 42: "Ringstraße police is closed", "diversion between
+#       rear …" (Silvesterlauf, 31.12.2026); the source digest is unchanged,
+#       so only a bump evicts it.
+_TRANSLATION_CACHE_EPOCH = 43
 
 
 # Fields whose correct English translation IS the German source, verified by

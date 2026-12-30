@@ -59,8 +59,19 @@ Zähltechnik.“):
   Verbindung zählt wie ein überlastetes Modell (seit 02.11.2026: an diesem
   Tag brach die Verbindung nach 261 Sekunden ab, während das Modell noch
   rechnete, und der Lauf endete ohne Bericht, obwohl er drei Anfragen
-  hatte). Die Anfrage zählt, sie kann Google erreicht haben. Eine Antwort,
-  die nach zehn Minuten noch fehlt (Lesezeitgrenze), wird nicht wiederholt.
+  hatte). Ebenso eine Verbindung, die abbricht, während die Antwort gelesen
+  wird (`ChunkedEncodingError`). Die Anfrage zählt, sie kann Google erreicht
+  haben. Fehlt die Antwort nach zehn Minuten noch (Lesezeitgrenze), fragt er
+  ebenso sofort das nächste Modell, das langsame aber in diesem Lauf nicht
+  noch einmal (seit 30.12.2026, wie der Jahresrückblick in
+  `src/markdown_stats/review_client.py`; Anlass: An diesem Tag ließ Gemini
+  3.8 Flash in zwei Probeläufen eines Pull Requests viermal zehn Minuten
+  ohne Antwort verstreichen, dreimal endete der Lauf ohne Bericht und rot,
+  einmal blieb die zweite Hälfte ungelesen, während die Lite-Modelle in
+  denselben Läufen binnen einer Minute antworteten; bis dahin beendete die
+  Lesezeitgrenze den Lauf). Die Frist von zwölf
+  Minuten (unten) gilt auch hier: Nach zehn Minuten ohne Antwort beginnt die
+  nächste Anfrage noch, nach zwanzig nicht mehr.
 - Die Verbindung zu Gemini sendet TCP-Keepalive (erste Probe nach
   60 Sekunden Stille, dann alle 30 Sekunden), damit kein NAT und keine
   Firewall auf dem Weg eine Verbindung vergisst, auf deren Antwort der
