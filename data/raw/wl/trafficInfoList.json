@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261230-0015-F02, I20261230-0015-F01"
+    "trafficInfoNameList": "I20261230-0015-F01, I20261230-0018-F01, I20261230-0018-F02"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R293-474, R3886-480, R2172-131, R2192-131, R2206-131, R2205-131, R2159-131, R2190-131, R2189-131, R560-102, R1368-102, R562-102, R1367-102, R1366-102, R561-102, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R293-474, R3886-480, R2159-131, R2190-131, R2189-131, R193-141, R192-141, R190-141, R190-140, R192-140, R521-140, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -73,121 +73,211 @@
     "title": "1: Verkehrsunfall"
    },
    {
-    "alertCause": "accident",
-    "alertCauseId": 77,
+    "alertCause": "vehicle on the line",
+    "alertCauseId": 71,
     "attributes": {
      "relatedLineTypes": {
-      "2": "ptTram"
+      "40": "ptTram"
      }
     },
-    "description": "Linie 2: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 2: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "description": "Linie 40: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 40: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p>Linie 2: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 2: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "2: Verkehrsunfall"
+       "descriptionHtml": "<p>Linie 40: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 40: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "40: Falschparker"
       }
      }
     ],
-    "name": "I20261230-0015-F02",
+    "location": "Währinger Straße 141",
+    "name": "I20261230-0018-F01",
     "owner": "WL",
-    "parentName": "I20261230-0015",
+    "parentName": "I20261230-0018",
     "priority": "1",
-    "reasonId": 12,
-    "reasonName": "Verkehrsunfall",
+    "reasonId": 25,
+    "reasonName": "Falschparker",
     "refTrafficInfoCategoryId": 2,
     "relatedLines": [
-     "2"
+     "40"
     ],
     "relatedLinesDetails": [
      {
-      "lineId": 102,
-      "lineName": "2",
+      "lineId": 140,
+      "lineName": "40",
       "vehicleType": "ptTram"
      }
     ],
-    "relatedStops": [
-     51
+    "status": "active",
+    "time": {
+     "created": "2026-12-30T17:14:00.000+0100",
+     "lastUpdate": "2026-12-30T17:14:00.000+0100",
+     "resume": "2026-12-30T17:14:00.000+0100",
+     "start": "2026-12-30T17:11:00.000+0100"
+    },
+    "title": "40: Falschparker"
+   },
+   {
+    "alertCause": "vehicle on the line",
+    "alertCauseId": 71,
+    "attributes": {
+     "relatedLineTypes": {
+      "41": "ptTram"
+     }
+    },
+    "description": "Linie 41: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 41: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 41: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 41: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "41: Falschparker"
+      }
+     }
+    ],
+    "location": "Währinger Straße 141",
+    "name": "I20261230-0018-F02",
+    "owner": "WL",
+    "parentName": "I20261230-0018",
+    "priority": "1",
+    "reasonId": 25,
+    "reasonName": "Falschparker",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "41"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 141,
+      "lineName": "41",
+      "vehicleType": "ptTram"
+     }
     ],
     "status": "active",
     "time": {
-     "created": "2026-12-30T15:16:00.000+0100",
-     "lastUpdate": "2026-12-30T15:16:00.000+0100",
-     "resume": "2026-12-30T15:16:00.000+0100",
-     "start": "2026-12-30T15:01:00.000+0100"
+     "created": "2026-12-30T17:14:00.000+0100",
+     "lastUpdate": "2026-12-30T17:14:00.000+0100",
+     "resume": "2026-12-30T17:14:00.000+0100",
+     "start": "2026-12-30T17:11:00.000+0100"
     },
-    "title": "2: Verkehrsunfall"
+    "title": "41: Falschparker"
    },
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Fremdunfall\nBetrieb ab Johann-Nepomuk-Berger-Platz",
-    "name": "R1366-102",
+    "description": "Fahrtbehinderung\nFalschparker",
+    "name": "R190-140",
     "owner": "WL",
-    "parentName": "R1366-102",
+    "parentName": "R190-140",
     "priority": "1",
     "reasonId": 0,
     "reasonName": "undefined",
     "refTrafficInfoCategoryId": 3,
     "relatedLines": [
-     "2"
+     "40"
     ],
     "relatedStops": [
-     1366
+     190
     ],
     "time": {
-     "end": "2026-12-30T17:30:00.000+0100",
-     "start": "2026-12-30T14:19:49.000+0100"
+     "end": "2026-12-30T18:13:00.000+0100",
+     "start": "2026-12-30T17:13:36.000+0100"
     },
-    "title": "Fremdunfall\nBetrieb ab Johann-Nepomuk-Berger-Platz"
+    "title": "Fahrtbehinderung\nFalschparker"
    },
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Fremdunfall\nBetrieb ab Johann-Nepomuk-Berger-Platz",
-    "name": "R1367-102",
+    "description": "Fahrtbehinderung\nFalschparker",
+    "name": "R190-141",
     "owner": "WL",
-    "parentName": "R1367-102",
+    "parentName": "R190-141",
     "priority": "1",
     "reasonId": 0,
     "reasonName": "undefined",
     "refTrafficInfoCategoryId": 3,
     "relatedLines": [
-     "2"
+     "41"
     ],
     "relatedStops": [
-     1367
+     190
     ],
     "time": {
-     "end": "2026-12-30T17:30:00.000+0100",
-     "start": "2026-12-30T14:19:49.000+0100"
+     "end": "2026-12-30T18:12:00.000+0100",
+     "start": "2026-12-30T17:13:06.000+0100"
     },
-    "title": "Fremdunfall\nBetrieb ab Johann-Nepomuk-Berger-Platz"
+    "title": "Fahrtbehinderung\nFalschparker"
    },
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Fremdunfall\nBetrieb ab Johann-Nepomuk-Berger-Platz",
-    "name": "R1368-102",
+    "description": "Fahrtbehinderung\nFalschparker",
+    "name": "R192-140",
     "owner": "WL",
-    "parentName": "R1368-102",
+    "parentName": "R192-140",
     "priority": "1",
     "reasonId": 0,
     "reasonName": "undefined",
     "refTrafficInfoCategoryId": 3,
     "relatedLines": [
-     "2"
+     "40"
     ],
     "relatedStops": [
-     1368
+     192
     ],
     "time": {
-     "end": "2026-12-30T17:30:00.000+0100",
-     "start": "2026-12-30T14:19:49.000+0100"
+     "end": "2026-12-30T18:13:00.000+0100",
+     "start": "2026-12-30T17:13:36.000+0100"
     },
-    "title": "Fremdunfall\nBetrieb ab Johann-Nepomuk-Berger-Platz"
+    "title": "Fahrtbehinderung\nFalschparker"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nFalschparker",
+    "name": "R192-141",
+    "owner": "WL",
+    "parentName": "R192-141",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "41"
+    ],
+    "relatedStops": [
+     192
+    ],
+    "time": {
+     "end": "2026-12-30T18:12:00.000+0100",
+     "start": "2026-12-30T17:13:06.000+0100"
+    },
+    "title": "Fahrtbehinderung\nFalschparker"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nFalschparker",
+    "name": "R193-141",
+    "owner": "WL",
+    "parentName": "R193-141",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "41"
+    ],
+    "relatedStops": [
+     193
+    ],
+    "time": {
+     "end": "2026-12-30T18:12:00.000+0100",
+     "start": "2026-12-30T17:13:06.000+0100"
+    },
+    "title": "Fahrtbehinderung\nFalschparker"
    },
    {
     "alertCause": "undefined alert cause",
@@ -211,29 +301,6 @@
      "start": "2026-12-30T13:54:15.000+0100"
     },
     "title": "Fremdunfall\nBetrieb ab Friedrich-Engels-Platz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nFremder Verkehrsunfall",
-    "name": "R2172-131",
-    "owner": "WL",
-    "parentName": "R2172-131",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "31"
-    ],
-    "relatedStops": [
-     2172
-    ],
-    "time": {
-     "end": "2026-12-30T17:30:00.000+0100",
-     "start": "2026-12-30T13:50:45.000+0100"
-    },
-    "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
    },
    {
     "alertCause": "undefined alert cause",
@@ -284,75 +351,6 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nFremder Verkehrsunfall",
-    "name": "R2192-131",
-    "owner": "WL",
-    "parentName": "R2192-131",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "31"
-    ],
-    "relatedStops": [
-     2192
-    ],
-    "time": {
-     "end": "2026-12-30T17:30:00.000+0100",
-     "start": "2026-12-30T13:50:46.000+0100"
-    },
-    "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nFremder Verkehrsunfall",
-    "name": "R2205-131",
-    "owner": "WL",
-    "parentName": "R2205-131",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "31"
-    ],
-    "relatedStops": [
-     2205
-    ],
-    "time": {
-     "end": "2026-12-30T17:30:00.000+0100",
-     "start": "2026-12-30T13:50:46.000+0100"
-    },
-    "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nFremder Verkehrsunfall",
-    "name": "R2206-131",
-    "owner": "WL",
-    "parentName": "R2206-131",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "31"
-    ],
-    "relatedStops": [
-     2206
-    ],
-    "time": {
-     "end": "2026-12-30T17:30:00.000+0100",
-     "start": "2026-12-30T13:50:46.000+0100"
-    },
-    "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
     "description": "Bauarbeiten\nEinstieg Leberstraße vor S-Bahn-Gebäude",
     "name": "R293-474",
     "owner": "WL",
@@ -399,71 +397,25 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Fremdunfall\nBetrieb ab Johann-Nepomuk-Berger-Platz",
-    "name": "R560-102",
+    "description": "Fahrtbehinderung\nFalschparker",
+    "name": "R521-140",
     "owner": "WL",
-    "parentName": "R560-102",
+    "parentName": "R521-140",
     "priority": "1",
     "reasonId": 0,
     "reasonName": "undefined",
     "refTrafficInfoCategoryId": 3,
     "relatedLines": [
-     "2"
+     "40"
     ],
     "relatedStops": [
-     560
+     521
     ],
     "time": {
-     "end": "2026-12-30T17:30:00.000+0100",
-     "start": "2026-12-30T14:19:49.000+0100"
+     "end": "2026-12-30T18:13:00.000+0100",
+     "start": "2026-12-30T17:13:39.000+0100"
     },
-    "title": "Fremdunfall\nBetrieb ab Johann-Nepomuk-Berger-Platz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fremdunfall\nBetrieb ab Johann-Nepomuk-Berger-Platz",
-    "name": "R561-102",
-    "owner": "WL",
-    "parentName": "R561-102",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "2"
-    ],
-    "relatedStops": [
-     561
-    ],
-    "time": {
-     "end": "2026-12-30T17:30:00.000+0100",
-     "start": "2026-12-30T14:19:49.000+0100"
-    },
-    "title": "Fremdunfall\nBetrieb ab Johann-Nepomuk-Berger-Platz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fremdunfall\nBetrieb ab Johann-Nepomuk-Berger-Platz",
-    "name": "R562-102",
-    "owner": "WL",
-    "parentName": "R562-102",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "2"
-    ],
-    "relatedStops": [
-     562
-    ],
-    "time": {
-     "end": "2026-12-30T17:30:00.000+0100",
-     "start": "2026-12-30T14:19:49.000+0100"
-    },
-    "title": "Fremdunfall\nBetrieb ab Johann-Nepomuk-Berger-Platz"
+    "title": "Fahrtbehinderung\nFalschparker"
    },
    {
     "alertCause": "undefined alert cause",
