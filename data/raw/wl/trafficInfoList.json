@@ -6,7 +6,7 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261230-0008, I20261230-0006-F01, I20261230-0009-F01, I20261230-0007"
+    "trafficInfoNameList": "I20261230-0008, I20261230-0009-F01, I20261230-0007"
    },
    {
     "id": 3,
@@ -24,52 +24,6 @@
    }
   ],
   "trafficInfos": [
-   {
-    "alertCause": "vehicle on the line",
-    "alertCauseId": 71,
-    "attributes": {
-     "relatedLineTypes": {
-      "9": "ptTram"
-     }
-    },
-    "description": "Linie 9: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 9: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 9: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 9: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "9: Falschparker"
-      }
-     }
-    ],
-    "location": "Hormayergasse 49",
-    "name": "I20261230-0006-F01",
-    "owner": "WL",
-    "parentName": "I20261230-0006",
-    "priority": "1",
-    "reasonId": 25,
-    "reasonName": "Falschparker",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "9"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 109,
-      "lineName": "9",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-30T09:55:00.000+0100",
-     "end": "2026-12-30T11:13:00.000+0100",
-     "lastUpdate": "2026-12-30T10:38:00.000+0100",
-     "start": "2026-12-30T09:40:00.000+0100"
-    },
-    "title": "9: Falschparker"
-   },
    {
     "alertCause": "miscellaneous",
     "alertCauseId": 137,
