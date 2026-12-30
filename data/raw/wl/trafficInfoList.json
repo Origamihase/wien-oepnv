@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261230-0018-F01, I20261230-0018-F02, I20261230-0019, I20261230-0022, I20261230-0020-F01, I20261230-0020"
+    "trafficInfoNameList": "I20261230-0019, I20261230-0020-F01, I20261230-0022"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R293-474, R3886-480, R253-474, R338-474, R281-474, R254-474, R296-474, R268-474, R297-474, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R293-474, R3886-480, R253-474, R254-474, R281-474, R296-474, R338-474, R268-474, R297-474, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -24,98 +24,6 @@
    }
   ],
   "trafficInfos": [
-   {
-    "alertCause": "vehicle on the line",
-    "alertCauseId": 71,
-    "attributes": {
-     "relatedLineTypes": {
-      "40": "ptTram"
-     }
-    },
-    "description": "Linie 40: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 40: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 40: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 40: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "40: Falschparker"
-      }
-     }
-    ],
-    "location": "Währinger Straße 141",
-    "name": "I20261230-0018-F01",
-    "owner": "WL",
-    "parentName": "I20261230-0018",
-    "priority": "1",
-    "reasonId": 25,
-    "reasonName": "Falschparker",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "40"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 140,
-      "lineName": "40",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-30T17:14:00.000+0100",
-     "lastUpdate": "2026-12-30T17:14:00.000+0100",
-     "resume": "2026-12-30T17:14:00.000+0100",
-     "start": "2026-12-30T17:11:00.000+0100"
-    },
-    "title": "40: Falschparker"
-   },
-   {
-    "alertCause": "vehicle on the line",
-    "alertCauseId": 71,
-    "attributes": {
-     "relatedLineTypes": {
-      "41": "ptTram"
-     }
-    },
-    "description": "Linie 41: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 41: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 41: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 41: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "41: Falschparker"
-      }
-     }
-    ],
-    "location": "Währinger Straße 141",
-    "name": "I20261230-0018-F02",
-    "owner": "WL",
-    "parentName": "I20261230-0018",
-    "priority": "1",
-    "reasonId": 25,
-    "reasonName": "Falschparker",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "41"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 141,
-      "lineName": "41",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-30T17:14:00.000+0100",
-     "lastUpdate": "2026-12-30T17:14:00.000+0100",
-     "resume": "2026-12-30T17:14:00.000+0100",
-     "start": "2026-12-30T17:11:00.000+0100"
-    },
-    "title": "41: Falschparker"
-   },
    {
     "alertCause": "defective vehicle",
     "alertCauseId": 53,
@@ -160,55 +68,6 @@
      "start": "2026-12-30T17:46:00.000+0100"
     },
     "title": "25: Schadhaftes Fahrzeug"
-   },
-   {
-    "alertCause": "accident",
-    "alertCauseId": 77,
-    "attributes": {
-     "relatedLineTypes": {
-      "74A": "ptBusCity"
-     }
-    },
-    "description": "Die Linie 74A fährt derzeit nur zwischen St. Marx S und Rochusgasse U. Voraussichtliche Dauer: 18:35 Uhr. Grund: Verkehrsunfall im Haltestellenbereich Landstraße S U.",
-    "descriptionHTML": "<p>Die Linie 74A fährt derzeit nur zwischen St. Marx S und Rochusgasse U.</p><p>Voraussichtliche Dauer: 18:35 Uhr.</p><p>Grund: Verkehrsunfall im Haltestellenbereich Landstraße S U.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Die Linie 74A fährt derzeit nur zwischen St. Marx S und Rochusgasse U.</p><p>Voraussichtliche Dauer: 18:35 Uhr.</p><p>Grund: Verkehrsunfall im Haltestellenbereich Landstraße S U.</p>",
-       "descriptionPlain": "Die Linie 74A fährt derzeit nur zwischen St. Marx S und Rochusgasse U. Voraussichtliche Dauer: 18:35 Uhr. Grund: Verkehrsunfall im Haltestellenbereich Landstraße S U.",
-       "title": "74A: Verkehrsunfall"
-      }
-     }
-    ],
-    "name": "I20261230-0020",
-    "owner": "WL",
-    "parentName": "I20261230-0020",
-    "priority": "1",
-    "reasonId": 12,
-    "reasonName": "Verkehrsunfall",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "74A"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 474,
-      "lineName": "74A",
-      "vehicleType": "ptBusCity"
-     }
-    ],
-    "relatedStops": [
-     253
-    ],
-    "status": "resolved",
-    "time": {
-     "created": "2026-12-30T18:13:00.000+0100",
-     "end": "2026-12-30T18:30:00.000+0100",
-     "lastUpdate": "2026-12-30T18:30:00.000+0100",
-     "resume": "2026-12-30T18:30:00.000+0100",
-     "start": "2026-12-30T18:10:00.000+0100"
-    },
-    "title": "74A: Verkehrsunfall"
    },
    {
     "alertCause": "accident",
@@ -266,13 +125,13 @@
       "U3": "ptMetro"
      }
     },
-    "description": "Die Linie U3 fährt derzeit nicht zwischen Kardinal-Nagl-Platz und Zippererstraße. Ersatz: Linien 71, 74A. Voraussichtliche Dauer: 18:40 Uhr. Grund: Polizeieinsatz im Haltestellenbereich Erdberg.",
-    "descriptionHTML": "<p>Die Linie U3 fährt derzeit nicht zwischen Kardinal-Nagl-Platz und Zippererstraße.</p><p>Ersatz: Linien 71, 74A.</p><p>Voraussichtliche Dauer: 18:40 Uhr.</p><p>Grund: Polizeieinsatz im Haltestellenbereich Erdberg.</p>",
+    "description": "Die Linie U3 fährt derzeit nicht zwischen Schlachthausgasse und Zippererstraße. Ersatz: Linien 71, 18. Voraussichtliche Dauer: 19:00 Uhr. Grund: Polizeieinsatz im Haltestellenbereich Erdberg.",
+    "descriptionHTML": "<p>Die Linie U3 fährt derzeit nicht zwischen Schlachthausgasse und Zippererstraße.</p><p>Ersatz: Linien 71, 18.</p><p>Voraussichtliche Dauer: 19:00 Uhr.</p><p>Grund: Polizeieinsatz im Haltestellenbereich Erdberg.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p>Die Linie U3 fährt derzeit nicht zwischen Kardinal-Nagl-Platz und Zippererstraße.</p><p>Ersatz: Linien 71, 74A.</p><p>Voraussichtliche Dauer: 18:40 Uhr.</p><p>Grund: Polizeieinsatz im Haltestellenbereich Erdberg.</p>",
-       "descriptionPlain": "Die Linie U3 fährt derzeit nicht zwischen Kardinal-Nagl-Platz und Zippererstraße. Ersatz: Linien 71, 74A. Voraussichtliche Dauer: 18:40 Uhr. Grund: Polizeieinsatz im Haltestellenbereich Erdberg.",
+       "descriptionHtml": "<p>Die Linie U3 fährt derzeit nicht zwischen Schlachthausgasse und Zippererstraße.</p><p>Ersatz: Linien 71, 18.</p><p>Voraussichtliche Dauer: 19:00 Uhr.</p><p>Grund: Polizeieinsatz im Haltestellenbereich Erdberg.</p>",
+       "descriptionPlain": "Die Linie U3 fährt derzeit nicht zwischen Schlachthausgasse und Zippererstraße. Ersatz: Linien 71, 18. Voraussichtliche Dauer: 19:00 Uhr. Grund: Polizeieinsatz im Haltestellenbereich Erdberg.",
        "title": "U3: Polizeieinsatz"
       }
      }
@@ -300,7 +159,7 @@
     "status": "active",
     "time": {
      "created": "2026-12-30T18:16:00.000+0100",
-     "lastUpdate": "2026-12-30T18:25:00.000+0100",
+     "lastUpdate": "2026-12-30T18:56:00.000+0100",
      "start": "2026-12-30T18:15:00.000+0100"
     },
     "title": "U3: Polizeieinsatz"
