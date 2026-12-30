@@ -6,7 +6,7 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261230-0027"
+    "trafficInfoNameList": "I20261230-0027-F01"
    },
    {
     "id": 3,
@@ -32,19 +32,19 @@
       "77A": "ptBusCity"
      }
     },
-    "description": "Linie 77A: Fahrtbehinderung in Richtung Rennweg S. Voraussichtliche Dauer: 21:00 Uhr. Grund: Falschparker im Bereich Rabengasse 1.",
-    "descriptionHTML": "<p>Linie 77A:<br>Fahrtbehinderung in Richtung Rennweg S.</p><p>Voraussichtliche Dauer: 21:00 Uhr.</p><p>Grund: Falschparker im Bereich Rabengasse 1.</p>",
+    "description": "Linie 77A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 77A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p>Linie 77A:<br>Fahrtbehinderung in Richtung Rennweg S.</p><p>Voraussichtliche Dauer: 21:00 Uhr.</p><p>Grund: Falschparker im Bereich Rabengasse 1.</p>",
-       "descriptionPlain": "Linie 77A: Fahrtbehinderung in Richtung Rennweg S. Voraussichtliche Dauer: 21:00 Uhr. Grund: Falschparker im Bereich Rabengasse 1.",
+       "descriptionHtml": "<p>Linie 77A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 77A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
        "title": "77A: Falschparker"
       }
      }
     ],
     "location": "Rabengasse 1",
-    "name": "I20261230-0027",
+    "name": "I20261230-0027-F01",
     "owner": "WL",
     "parentName": "I20261230-0027",
     "priority": "1",
@@ -63,8 +63,9 @@
     ],
     "status": "active",
     "time": {
-     "created": "2026-12-30T20:37:00.000+0100",
-     "lastUpdate": "2026-12-30T20:37:00.000+0100",
+     "created": "2026-12-30T21:15:00.000+0100",
+     "lastUpdate": "2026-12-30T21:15:00.000+0100",
+     "resume": "2026-12-30T21:15:00.000+0100",
      "start": "2026-12-30T20:36:00.000+0100"
     },
     "title": "77A: Falschparker"
