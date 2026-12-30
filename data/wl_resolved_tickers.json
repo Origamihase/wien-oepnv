@@ -3,41 +3,49 @@
  "description": "Display-board tickers (stoerungkurz) of Wiener-Linien incidents WL marked resolved. src/providers/wl_resolved.py drops them while WL still sends them; key = name|start|title. owners: name|start of each ticker -> the incident its start dates, the ticker's title then and, for a ticker rewritten for a newer incident, that incident's begin (rewritten_starts).",
  "tickers": [],
  "owners": {
-  "R1475-109|2026-12-30T09:50:56.000+0100": {
-   "incident": "I20261230-0006",
-   "title": "Fahrtbehinderung\nFalschparker"
+  "R1375-149|2026-12-30T10:49:29.000+0100": {
+   "incident": "I20261230-0009",
+   "title": "Schadhafter LKW\nBetrieb ab Urban-Loritz-Platz"
   },
-  "R1476-109|2026-12-30T09:50:56.000+0100": {
-   "incident": "I20261230-0006",
-   "title": "Fahrtbehinderung\nFalschparker"
+  "R1441-149|2026-12-30T10:49:31.000+0100": {
+   "incident": "I20261230-0009",
+   "title": "Schadhafter LKW\nBetrieb ab Urban-Loritz-Platz"
   },
-  "R223-109|2026-12-30T09:42:51.000+0100": {
-   "incident": "I20261230-0006",
-   "title": "Fahrtbehinderung\nFalschparker"
+  "R1442-149|2026-12-30T10:49:31.000+0100": {
+   "incident": "I20261230-0009",
+   "title": "Schadhafter LKW\nBetrieb ab Urban-Loritz-Platz"
   },
-  "R526-109|2026-12-30T09:42:55.000+0100": {
-   "incident": "I20261230-0006",
-   "title": "Fahrtbehinderung\nFalschparker"
+  "R1443-149|2026-12-30T10:49:31.000+0100": {
+   "incident": "I20261230-0009",
+   "title": "Schadhafter LKW\nBetrieb ab Urban-Loritz-Platz"
   },
-  "R530-109|2026-12-30T09:42:55.000+0100": {
-   "incident": "I20261230-0006",
-   "title": "Fahrtbehinderung\nFalschparker"
+  "R1444-149|2026-12-30T10:49:31.000+0100": {
+   "incident": "I20261230-0009",
+   "title": "Schadhafter LKW\nBetrieb ab Urban-Loritz-Platz"
   },
-  "R531-109|2026-12-30T09:42:55.000+0100": {
-   "incident": "I20261230-0006",
-   "title": "Fahrtbehinderung\nFalschparker"
+  "R1477-149|2026-12-30T10:50:01.000+0100": {
+   "incident": "I20261230-0009",
+   "title": "Fahrtbehinderung\nSchadhafter LKW"
   },
-  "R532-109|2026-12-30T09:42:55.000+0100": {
-   "incident": "I20261230-0006",
-   "title": "Fahrtbehinderung\nFalschparker"
+  "R1478-149|2026-12-30T10:50:01.000+0100": {
+   "incident": "I20261230-0009",
+   "title": "Fahrtbehinderung\nSchadhafter LKW"
   },
-  "R533-109|2026-12-30T09:42:55.000+0100": {
-   "incident": "I20261230-0006",
-   "title": "Fahrtbehinderung\nFalschparker"
+  "R1479-149|2026-12-30T10:50:01.000+0100": {
+   "incident": "I20261230-0009",
+   "title": "Fahrtbehinderung\nSchadhafter LKW"
   },
-  "R556-109|2026-12-30T09:42:52.000+0100": {
-   "incident": "I20261230-0006",
-   "title": "Fahrtbehinderung\nFalschparker"
+  "R1480-149|2026-12-30T10:50:01.000+0100": {
+   "incident": "I20261230-0009",
+   "title": "Fahrtbehinderung\nSchadhafter LKW"
+  },
+  "R1486-149|2026-12-30T10:49:31.000+0100": {
+   "incident": "I20261230-0009",
+   "title": "Schadhafter LKW\nBetrieb ab Urban-Loritz-Platz"
+  },
+  "R1487-149|2026-12-30T10:50:01.000+0100": {
+   "incident": "I20261230-0009",
+   "title": "Fahrtbehinderung\nSchadhafter LKW"
   }
  }
 }
