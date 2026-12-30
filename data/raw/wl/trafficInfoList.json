@@ -6,7 +6,7 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261230-0013-F02, I20261230-0014-F01, I20261230-0015-F01, I20261230-0015-F02, I20261230-0015-F03, I20261230-0015-F04"
+    "trafficInfoNameList": "I20261230-0013-F02, I20261230-0015-F02, I20261230-0015-F03, I20261230-0016-F01, I20261230-0015-F01"
    },
    {
     "id": 3,
@@ -71,54 +71,6 @@
     "title": "10: Fremder Verkehrsunfall"
    },
    {
-    "alertCause": "defective vehicle",
-    "alertCauseId": 53,
-    "attributes": {
-     "relatedLineTypes": {
-      "U1": "ptMetro"
-     }
-    },
-    "description": "Linie U1: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie U1: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie U1: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie U1: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "U1: Schadhaftes Fahrzeug"
-      }
-     }
-    ],
-    "name": "I20261230-0014-F01",
-    "owner": "WL",
-    "parentName": "I20261230-0014",
-    "priority": "1",
-    "reasonId": 20,
-    "reasonName": "Schadhaftes Fahrzeug",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "U1"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 301,
-      "lineName": "U1",
-      "vehicleType": "ptMetro"
-     }
-    ],
-    "relatedStops": [
-     4117
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-30T14:57:00.000+0100",
-     "end": "2026-12-30T15:35:00.000+0100",
-     "lastUpdate": "2026-12-30T14:59:00.000+0100",
-     "start": "2026-12-30T14:56:00.000+0100"
-    },
-    "title": "U1: Schadhaftes Fahrzeug"
-   },
-   {
     "alertCause": "accident",
     "alertCauseId": 77,
     "attributes": {
@@ -160,8 +112,8 @@
     "status": "active",
     "time": {
      "created": "2026-12-30T15:16:00.000+0100",
-     "lastUpdate": "2026-12-30T15:16:00.000+0100",
-     "resume": "2026-12-30T15:16:00.000+0100",
+     "end": "2026-12-30T18:01:00.000+0100",
+     "lastUpdate": "2026-12-30T15:55:00.000+0100",
      "start": "2026-12-30T15:01:00.000+0100"
     },
     "title": "1: Verkehrsunfall"
@@ -263,52 +215,52 @@
     "title": "D: Verkehrsunfall"
    },
    {
-    "alertCause": "accident",
-    "alertCauseId": 77,
+    "alertCause": "defective vehicle",
+    "alertCauseId": 53,
     "attributes": {
      "relatedLineTypes": {
-      "71": "ptTram"
+      "U2": "ptMetro"
      }
     },
-    "description": "Linie 71: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 71: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "description": "Linie U2: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie U2: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p>Linie 71: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 71: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "71: Verkehrsunfall"
+       "descriptionHtml": "<p>Linie U2: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie U2: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "U2: Schadhaftes Fahrzeug"
       }
      }
     ],
-    "name": "I20261230-0015-F04",
+    "name": "I20261230-0016-F01",
     "owner": "WL",
-    "parentName": "I20261230-0015",
+    "parentName": "I20261230-0016",
     "priority": "1",
-    "reasonId": 12,
-    "reasonName": "Verkehrsunfall",
+    "reasonId": 20,
+    "reasonName": "Schadhaftes Fahrzeug",
     "refTrafficInfoCategoryId": 2,
     "relatedLines": [
-     "71"
+     "U2"
     ],
     "relatedLinesDetails": [
      {
-      "lineId": 171,
-      "lineName": "71",
-      "vehicleType": "ptTram"
+      "lineId": 302,
+      "lineName": "U2",
+      "vehicleType": "ptMetro"
      }
     ],
     "relatedStops": [
-     51
+     4205
     ],
     "status": "active",
     "time": {
-     "created": "2026-12-30T15:16:00.000+0100",
-     "lastUpdate": "2026-12-30T15:16:00.000+0100",
-     "resume": "2026-12-30T15:16:00.000+0100",
-     "start": "2026-12-30T15:01:00.000+0100"
+     "created": "2026-12-30T15:40:00.000+0100",
+     "lastUpdate": "2026-12-30T15:40:00.000+0100",
+     "resume": "2026-12-30T15:40:00.000+0100",
+     "start": "2026-12-30T15:38:00.000+0100"
     },
-    "title": "71: Verkehrsunfall"
+    "title": "U2: Schadhaftes Fahrzeug"
    },
    {
     "alertCause": "undefined alert cause",
