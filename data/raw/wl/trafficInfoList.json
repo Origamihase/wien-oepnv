@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261230-0028"
+    "trafficInfoNameList": "I20261230-0028-F01"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R293-474, R3886-480, R109-136, R58-136, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R293-474, R3886-480, S16, S48, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -32,18 +32,18 @@
       "D": "ptTram"
      }
     },
-    "description": "Linie D: Betrieb nur zwischen Nußdorf und Quartier Belvedere S. Voraussichtliche Dauer: 00:00 Uhr. Grund: Rettungseinsatz im Haltestellenbereich Hauptbahnhof Ost.",
-    "descriptionHTML": "<p>Linie D:<br>Betrieb nur zwischen Nußdorf und Quartier Belvedere S.</p><p>Voraussichtliche Dauer: 00:00 Uhr.</p><p>Grund: Rettungseinsatz im Haltestellenbereich Hauptbahnhof Ost.</p>",
+    "description": "Linie D: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie D: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p>Linie D:<br>Betrieb nur zwischen Nußdorf und Quartier Belvedere S.</p><p>Voraussichtliche Dauer: 00:00 Uhr.</p><p>Grund: Rettungseinsatz im Haltestellenbereich Hauptbahnhof Ost.</p>",
-       "descriptionPlain": "Linie D: Betrieb nur zwischen Nußdorf und Quartier Belvedere S. Voraussichtliche Dauer: 00:00 Uhr. Grund: Rettungseinsatz im Haltestellenbereich Hauptbahnhof Ost.",
+       "descriptionHtml": "<p>Linie D: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie D: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
        "title": "D: Rettungseinsatz"
       }
      }
     ],
-    "name": "I20261230-0028",
+    "name": "I20261230-0028-F01",
     "owner": "WL",
     "parentName": "I20261230-0028",
     "priority": "1",
@@ -65,34 +65,12 @@
     ],
     "status": "active",
     "time": {
-     "created": "2026-12-30T23:28:00.000+0100",
-     "lastUpdate": "2026-12-30T23:31:00.000+0100",
+     "created": "2026-12-30T23:49:00.000+0100",
+     "lastUpdate": "2026-12-30T23:49:00.000+0100",
+     "resume": "2026-12-30T23:49:00.000+0100",
      "start": "2026-12-30T23:27:00.000+0100"
     },
     "title": "D: Rettungseinsatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nwegen Polizeieinsatz",
-    "name": "R109-136",
-    "owner": "WL",
-    "parentName": "R109-136",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "D"
-    ],
-    "relatedStops": [
-     109
-    ],
-    "time": {
-     "end": "2026-12-30T23:59:59.000+0100",
-     "start": "2026-12-30T23:31:17.000+0100"
-    },
-    "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
    },
    {
     "alertCause": "undefined alert cause",
@@ -112,7 +90,7 @@
      293
     ],
     "time": {
-     "end": "2026-12-30T23:59:59.000+0100",
+     "end": "2026-12-31T23:59:59.000+0100",
      "start": "2026-12-30T00:00:13.000+0100"
     },
     "title": "Bauarbeiten\nEinstieg Leberstraße vor S-Bahn-Gebäude"
@@ -135,33 +113,10 @@
      3886
     ],
     "time": {
-     "end": "2026-12-30T23:59:59.000+0100",
+     "end": "2026-12-31T23:59:59.000+0100",
      "start": "2026-12-30T00:00:15.000+0100"
     },
     "title": "Bauarbeiten\nBetrieb ab Vivariumstraße 2"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nwegen Polizeieinsatz",
-    "name": "R58-136",
-    "owner": "WL",
-    "parentName": "R58-136",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "D"
-    ],
-    "relatedStops": [
-     58
-    ],
-    "time": {
-     "end": "2026-12-30T23:59:59.000+0100",
-     "start": "2026-12-30T23:31:17.000+0100"
-    },
-    "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
    },
    {
     "alertCause": "undefined alert cause",
