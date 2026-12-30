@@ -1,31 +1,85 @@
 {
  "version": 1,
  "description": "Display-board tickers (stoerungkurz) of Wiener-Linien incidents WL marked resolved. src/providers/wl_resolved.py drops them while WL still sends them; key = name|start|title. owners: name|start of each ticker -> the incident its start dates, the ticker's title then and, for a ticker rewritten for a newer incident, that incident's begin (rewritten_starts).",
- "tickers": [],
+ "tickers": [
+  {
+   "key": "R253-474|2026-12-30T18:15:13.000+0100|Verkehrsunfall\nBetrieb ab Rochusgasse",
+   "name": "R253-474",
+   "title": "Verkehrsunfall\nBetrieb ab Rochusgasse",
+   "end": "2026-12-30T19:16:00.000+0100",
+   "incident": "I20261230-0020"
+  },
+  {
+   "key": "R254-474|2026-12-30T18:15:14.000+0100|Fahrtbehinderung\nVerkehrsunfall",
+   "name": "R254-474",
+   "title": "Fahrtbehinderung\nVerkehrsunfall",
+   "end": "2026-12-30T19:14:00.000+0100",
+   "incident": "I20261230-0020"
+  },
+  {
+   "key": "R268-474|2026-12-30T18:15:14.000+0100|Verkehrsunfall\nBetrieb ab Rochusgasse",
+   "name": "R268-474",
+   "title": "Verkehrsunfall\nBetrieb ab Rochusgasse",
+   "end": "2026-12-30T19:16:00.000+0100",
+   "incident": "I20261230-0020"
+  },
+  {
+   "key": "R281-474|2026-12-30T18:15:14.000+0100|Fahrtbehinderung\nVerkehrsunfall",
+   "name": "R281-474",
+   "title": "Fahrtbehinderung\nVerkehrsunfall",
+   "end": "2026-12-30T19:14:00.000+0100",
+   "incident": "I20261230-0020"
+  },
+  {
+   "key": "R296-474|2026-12-30T18:15:14.000+0100|Fahrtbehinderung\nVerkehrsunfall",
+   "name": "R296-474",
+   "title": "Fahrtbehinderung\nVerkehrsunfall",
+   "end": "2026-12-30T19:14:00.000+0100",
+   "incident": "I20261230-0020"
+  },
+  {
+   "key": "R297-474|2026-12-30T18:16:44.000+0100|Fahrtbehinderung\nVerkehrsunfall",
+   "name": "R297-474",
+   "title": "Fahrtbehinderung\nVerkehrsunfall",
+   "end": "2026-12-30T19:16:00.000+0100",
+   "incident": "I20261230-0020"
+  },
+  {
+   "key": "R338-474|2026-12-30T18:15:14.000+0100|Fahrtbehinderung\nVerkehrsunfall",
+   "name": "R338-474",
+   "title": "Fahrtbehinderung\nVerkehrsunfall",
+   "end": "2026-12-30T19:14:00.000+0100",
+   "incident": "I20261230-0020"
+  }
+ ],
  "owners": {
-  "R190-140|2026-12-30T17:13:36.000+0100": {
-   "incident": "I20261230-0018",
-   "title": "Fahrtbehinderung\nFalschparker"
+  "R253-474|2026-12-30T18:15:13.000+0100": {
+   "incident": "I20261230-0020",
+   "title": "Verkehrsunfall\nBetrieb ab Rochusgasse"
   },
-  "R190-141|2026-12-30T17:13:06.000+0100": {
-   "incident": "I20261230-0018",
-   "title": "Fahrtbehinderung\nFalschparker"
+  "R254-474|2026-12-30T18:15:14.000+0100": {
+   "incident": "I20261230-0020",
+   "title": "Fahrtbehinderung\nVerkehrsunfall"
   },
-  "R192-140|2026-12-30T17:13:36.000+0100": {
-   "incident": "I20261230-0018",
-   "title": "Fahrtbehinderung\nFalschparker"
+  "R268-474|2026-12-30T18:15:14.000+0100": {
+   "incident": "I20261230-0020",
+   "title": "Verkehrsunfall\nBetrieb ab Rochusgasse"
   },
-  "R192-141|2026-12-30T17:13:06.000+0100": {
-   "incident": "I20261230-0018",
-   "title": "Fahrtbehinderung\nFalschparker"
+  "R281-474|2026-12-30T18:15:14.000+0100": {
+   "incident": "I20261230-0020",
+   "title": "Fahrtbehinderung\nVerkehrsunfall"
   },
-  "R193-141|2026-12-30T17:13:06.000+0100": {
-   "incident": "I20261230-0018",
-   "title": "Fahrtbehinderung\nFalschparker"
+  "R296-474|2026-12-30T18:15:14.000+0100": {
+   "incident": "I20261230-0020",
+   "title": "Fahrtbehinderung\nVerkehrsunfall"
   },
-  "R521-140|2026-12-30T17:13:39.000+0100": {
-   "incident": "I20261230-0018",
-   "title": "Fahrtbehinderung\nFalschparker"
+  "R297-474|2026-12-30T18:16:44.000+0100": {
+   "incident": "I20261230-0020",
+   "title": "Fahrtbehinderung\nVerkehrsunfall"
+  },
+  "R338-474|2026-12-30T18:15:14.000+0100": {
+   "incident": "I20261230-0020",
+   "title": "Fahrtbehinderung\nVerkehrsunfall"
   }
  }
 }
