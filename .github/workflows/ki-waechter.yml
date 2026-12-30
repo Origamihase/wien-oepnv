@@ -87,9 +87,10 @@ env:
   # Gemini models of the audit, in the order they are asked: the newest
   # stable model in the free tier of the Gemini API
   # (https://aistudio.google.com/docs/pricing), its predecessor, then the two
-  # Lite models. An overloaded model (5xx, dropped connection) hands over to
-  # the next one at once; a chain without an answer is asked a second time
-  # after a minute (scripts/ki_waechter.py, MAX_ROUNDS). On 2026-10-31
+  # Lite models. An overloaded model (5xx, dropped connection, ten minutes
+  # without an answer) hands over to the next one at once; a chain without an
+  # answer is asked a second time after a minute (scripts/ki_waechter.py,
+  # MAX_ROUNDS). On 2026-10-31
   # Gemini 3.8 Flash answered 503 for hours; from 01.11. to 05.11.2026 both
   # Flash models did so every morning at 9:00, and the audit of the day hung
   # on the retry two hours later (Michael 2026-11-05: "Baue bitte auch einen

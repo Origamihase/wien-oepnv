@@ -124,9 +124,10 @@ GEMINI_TIMEOUT = (10.0, 600.0)
 # hier dafür, dass das API-Limit nicht überschritten wird": Google refuses a
 # request at the limit, and a key without billing cannot cost anything.
 # An overloaded model (500, 502, 503, 504; on 2026-10-31 all ten requests to
-# Gemini 3.8 Flash got "503 ... high demand" within an hour) or a dropped
-# connection hands over to the next model of the chain at once; the chain is
-# asked at most MAX_ROUNDS times, with OVERLOAD_WAIT_S in between.
+# Gemini 3.8 Flash got "503 ... high demand" within an hour), a dropped
+# connection or ten minutes without an answer hands over to the next model of
+# the chain at once; the chain is asked at most MAX_ROUNDS times, with
+# OVERLOAD_WAIT_S in between.
 # The input is capped below the token-per-minute limit; a larger input is not
 # sent (red run) instead of being cut silently. German feed text runs at
 # about 3.5 characters per token; 24 hours of 2026-10-31 were 94,000
@@ -277,8 +278,10 @@ def ask_gemini(
     at once and is asked again in the next pass over the chain, after
     :data:`OVERLOAD_WAIT_S`; ``max_rounds`` passes at most. A model whose
     quota Google reports as reached (429) is passed over for the rest of the
-    run: Google counts, the audit does not. Any other refusal (a rejected
-    key, an unknown model, a timeout) ends the run. No request after the
+    run: Google counts, the audit does not; so is one that gave no answer
+    within the read timeout (ten minutes), while the next one is asked at
+    once. Any other refusal (a rejected key, an unknown model) ends the
+    run. No request after the
     first starts later than *deadline_s* seconds after the call began (the
     second half of the input gets what the first left of
     :data:`NO_NEW_REQUEST_AFTER_S`). The key travels in a header, never in
@@ -298,7 +301,8 @@ def ask_gemini(
     headers = {"Content-Type": "application/json", "x-goog-api-key": key}
     started = time.monotonic()
     sent: dict[str, int] = {}
-    # Models whose quota Google reported as reached (429): not asked again in this run.
+    # Models whose quota Google reported as reached (429) or that let the read
+    # timeout pass: not asked again in this run.
     spent: set[str] = set()
     attempts: list[str] = []
     busy = False
@@ -334,19 +338,25 @@ def ask_gemini(
                     headers=headers, timeout=GEMINI_TIMEOUT, max_bytes=MAX_ANSWER_BYTES,
                     allowed_content_types=("application/json",), raise_for_status=False,
                 )
-            except requests.ConnectionError as exc:
+            except (requests.ConnectionError, requests.Timeout, requests.exceptions.ChunkedEncodingError) as exc:
                 # A dropped connection (2026-11-02: after 261 s, the model still
-                # thinking) is handled like an overloaded model: next model; the
-                # request may have reached Google.
+                # thinking; ChunkedEncodingError: while the body was read) and
+                # ten minutes without an answer (2026-12-30: Gemini 3.8 Flash
+                # four times, the Lite models answered within a minute) are
+                # handled like an overloaded model: next model, as in
+                # src/markdown_stats/review_client.py; the request may have
+                # reached Google. A model that let ten minutes pass is not asked
+                # again in this run.
                 answer = Answer(False, current, error=f"Gemini nicht erreichbar ({type(exc).__name__})")
                 attempts.append(_attempt(current, sent_at, answer.error))
                 busy = True
+                if isinstance(exc, requests.Timeout) and not isinstance(exc, requests.ConnectionError):
+                    spent.add(current)
                 continue
             except (requests.RequestException, ValueError) as exc:
                 answer = Answer(False, current, error=f"Gemini nicht erreichbar ({type(exc).__name__})")
                 attempts.append(_attempt(current, sent_at, answer.error))
-                # Ten minutes without an answer is Google being slow, too.
-                busy = isinstance(exc, requests.Timeout)
+                busy = False
                 break
             answer = _answer_from(response, current)
             status = response.status_code

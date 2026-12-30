@@ -192,11 +192,52 @@ def test_a_dropped_connection_hands_over_like_an_overloaded_model(monkeypatch: p
     assert not lost.ok and lost.overloaded and "nicht erreichbar (ConnectionError)" in lost.error
     assert lost.requests == 4 and waits == [kw.OVERLOAD_WAIT_S]
     assert [a.split(" ")[0] for a in lost.attempts] == ["gemini-3.8-flash", "gemini-3.6-flash"] * 2
-    # A timeout of the answer is not repeated: it already took ten minutes.
+    # A drop while the body is read is a dropped connection too.
+    replies[:] = [requests.exceptions.ChunkedEncodingError("x"), _Response(200, _ok_payload("{}"))]
+    calls.clear()
+    cut = kw.ask_gemini("Prompt", "gemini-3.8-flash,gemini-3.6-flash", "k", sleep=lambda s: None)
+    assert cut.ok and cut.model == "gemini-3.6-flash" and cut.requests == 2
+
+
+def test_ten_minutes_without_an_answer_hand_over_to_the_next_model(monkeypatch: pytest.MonkeyPatch) -> None:
+    """2026-12-30: Gemini 3.8 Flash let the read timeout pass, the run ended without asking the Lite models."""
+    busy = {"error": {"message": "This model is currently experiencing high demand."}}
+    calls: list[str] = []
+    replies: list[object] = []
+
+    def fake_request(session: object, url: str, **kwargs: Any) -> _Response:
+        calls.append(url.split("/models/")[1].split(":")[0])
+        reply = replies.pop(0)
+        if isinstance(reply, Exception):
+            raise reply
+        assert isinstance(reply, _Response)
+        return reply
+
+    monkeypatch.setattr(kw, "request_safe", fake_request)
+    # The run of 30.12.2026 15:54 (Vienna): 3.8 Flash silent for ten minutes;
+    # now 3.6 Flash (503) and then 3.5 Flash-Lite, which answers.
+    replies[:] = [requests.ReadTimeout("x"), _Response(503, busy), _Response(200, _ok_payload("{}"))]
+    answer = kw.ask_gemini("Prompt", CHAIN, "k", sleep=lambda s: None)
+    assert calls == ["gemini-3.8-flash", "gemini-3.6-flash", "gemini-3.5-flash-lite"]
+    assert answer.ok and answer.model == "gemini-3.5-flash-lite" and answer.requests == 3
+    assert "ReadTimeout" in answer.attempts[0] and answer.attempts[0].startswith("gemini-3.8-flash nach ")
+    # The silent model is not asked again in the second pass; the overloaded one is.
+    replies[:] = [requests.ReadTimeout("x"), _Response(503, busy), _Response(503, busy), _Response(200, _ok_payload("{}"))]
+    calls.clear()
+    waits: list[float] = []
+    again = kw.ask_gemini("Prompt", "gemini-3.8-flash,gemini-3.6-flash", "k", sleep=waits.append)
+    assert calls == ["gemini-3.8-flash", "gemini-3.6-flash", "gemini-3.6-flash"] and waits == [kw.OVERLOAD_WAIT_S]
+    assert not again.ok and again.overloaded and again.per_model == {"gemini-3.8-flash": 1, "gemini-3.6-flash": 2}
+    # A chain of one silent model: one request, and the day counts as overloaded.
     replies[:] = [requests.ReadTimeout("x"), _Response(200, _ok_payload("{}"))]
     calls.clear()
-    slow = kw.ask_gemini("Prompt", "gemini-3.8-flash,gemini-3.6-flash", "k", sleep=lambda s: None)
-    assert not slow.ok and "ReadTimeout" in slow.error and slow.requests == 1
+    slow = kw.ask_gemini("Prompt", "gemini-3.8-flash", "k", sleep=lambda s: None)
+    assert not slow.ok and slow.overloaded and "ReadTimeout" in slow.error and slow.requests == 1
+    # A connect timeout (ten seconds) is a dropped connection: asked again in the next pass.
+    replies[:] = [requests.ConnectTimeout("x"), _Response(200, _ok_payload("{}"))]
+    calls.clear()
+    late = kw.ask_gemini("Prompt", "gemini-3.8-flash", "k", sleep=lambda s: None)
+    assert late.ok and calls == ["gemini-3.8-flash", "gemini-3.8-flash"]
 
 
 def test_no_new_request_late_in_the_step(monkeypatch: pytest.MonkeyPatch) -> None:
