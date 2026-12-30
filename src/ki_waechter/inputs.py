@@ -9,6 +9,7 @@ from __future__ import annotations
 
 import glob
 import html
+import itertools
 import re
 import shutil
 import subprocess  # nosec B404
@@ -118,6 +119,8 @@ class Snapshot:
     at: str
     read: Reader
     listing: Callable[[str], list[str]]
+    code: str = ""
+    """The git tree of ``src/`` in this commit (empty outside git): a change marks a new feed code."""
 
 
 def git_snapshots(root: Path, rev: str, hours: float) -> list[Snapshot]:
@@ -130,13 +133,23 @@ def git_snapshots(root: Path, rev: str, hours: float) -> list[Snapshot]:
     """
     rows = _feed_log(root, rev)
     newest = rows[0][1]
+    rows = list(itertools.takewhile(lambda row: row[1] >= newest - hours * 3600, rows))
+    trees = _code_trees(root, [sha for sha, _ in rows])
     snapshots = []
     for sha, ct in rows:
-        if ct < newest - hours * 3600:
-            break
         read, listing = git_reader(root, sha)
-        snapshots.append(Snapshot(sha[:7], datetime.fromtimestamp(ct, UTC).isoformat(), read, listing))
+        snapshots.append(Snapshot(sha[:7], datetime.fromtimestamp(ct, UTC).isoformat(), read, listing, trees.get(sha, "")))
     return list(reversed(snapshots))
+
+
+def _code_trees(root: Path, shas: Sequence[str]) -> dict[str, str]:
+    """The tree id of ``src/`` in each commit, in one call; empty when git cannot name it."""
+    result = subprocess.run(  # nosec B603
+        [GIT, "rev-parse", *(f"{sha}:src" for sha in shas)],
+        cwd=root, check=False, capture_output=True, text=True,
+    )
+    trees = result.stdout.split()
+    return dict(zip(shas, trees, strict=True)) if result.returncode == 0 and len(trees) == len(shas) else {}
 
 
 def _feed_log(root: Path, rev: str) -> list[tuple[str, int]]:
@@ -203,6 +216,7 @@ class Version:
     built_de: str
     count_de: int
     count_en: int
+    code: str = ""
 
 
 @dataclass
@@ -335,7 +349,8 @@ def prepare(snapshots: Sequence[Snapshot], commit: str, hours: float = 0.0) -> P
         de_xml, en_xml = snap.read(FEED_DE), snap.read(FEED_EN)
         de_items = _items(de_xml)
         en_by_guid = {i.findtext("guid") or "": i for i in _items(en_xml)}
-        versions.append(Version(index + 1, snap.commit, snap.at, _built(de_xml), len(de_items), len(en_by_guid)))
+        versions.append(Version(index + 1, snap.commit, snap.at, _built(de_xml), len(de_items), len(en_by_guid),
+                                snap.code))
         for element in de_items:
             guid = element.findtext("guid") or ""
             en = en_by_guid.get(guid)

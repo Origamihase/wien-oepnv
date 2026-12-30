@@ -9,7 +9,7 @@ from __future__ import annotations
 
 import re
 from collections.abc import Mapping
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 from datetime import datetime
 from typing import Any
 
@@ -57,11 +57,20 @@ class Rejected:
 
 
 @dataclass
+class Fixed:
+    """A proven finding whose quote the newest text of the same item no longer shows."""
+
+    finding: Finding
+    newest: int
+
+
+@dataclass
 class Verdict:
     findings: list[Finding]
     rejected: list[Rejected]
     hypotheses: list[str]
     checked: list[int]
+    fixed: list[Fixed] = field(default_factory=list)
 
 
 def extract_answer(result_text: str) -> dict[str, Any]:
@@ -240,10 +249,60 @@ def _check_one(raw: Mapping[str, Any], prep: Prepared, items: Mapping[int, FeedI
     return finding
 
 
+def _texts_after(prep: Prepared, item: FeedItem) -> list[FeedItem]:
+    """The later texts of the item's GUID, oldest first."""
+    last = item.versions[-1]
+    later = [other for other in prep.items if other.guid == item.guid and other.versions[0] > last]
+    return sorted(later, key=lambda other: other.versions[0])
+
+
+def fixed_since(finding: Finding, prep: Prepared, items: Mapping[int, FeedItem]) -> FeedItem | None:
+    """The newest text of the finding's item when a code change took the quote away; None while the finding stands.
+
+    The prompt has the model report an error once, at the first text of an
+    item (rule 8), so a fix merged inside the 24 hours left the error in the
+    older texts only and the next day's run reported it again (#2290: „U6 of“
+    of 29.12. 15:11, fixed 15:26 by #2284; Michael's card 30.12.2026, „Ja,
+    als Klasse bauen“). A finding counts as fixed only when all of this holds:
+    the item still stands in the newest feed version with another text (and
+    with an English one for an EN finding); the quote, without its cut „…“,
+    stands in the title or text of the found text, not in its time line,
+    which changes on its own; no later text of the item shows it (title and
+    text, time line included); and ``src/`` changed between the found text's
+    last version and the next text's first. Without that code change the
+    source changed the text and the class stands (replay of 39 reports,
+    30.12.2026: four of seven findings whose quote was gone were such WL
+    rewrites, among them „13:50 uhr.“ and „Linie U1:Fahrtbehinderung“). A
+    duplicate (F1, two items) always stands.
+    """
+    if finding.klasse == "F1":
+        return None
+    item = items[finding.nr]
+    later = _texts_after(prep, item)
+    newest = later[-1] if later else None
+    if newest is None or len(prep.versions) not in newest.versions:
+        return None
+    if finding.feed == "EN" and newest.en_title is None:
+        return None
+    quote = finding.feed_zitat.strip().strip("…").strip()
+    title, description = (item.en_title or "", item.en_description or "") if finding.feed == "EN" else (
+        item.title, item.description)
+    if not _contains(f"{title} {_body_and_time_line(description)[0]}", quote):
+        return None
+    if any(_contains(_item_text(text, finding.feed), quote) for text in later):
+        return None
+    before = prep.versions[item.versions[-1] - 1].code
+    after = prep.versions[later[0].versions[0] - 1].code
+    if not before or not after or before == after:
+        return None
+    return newest
+
+
 def verify(answer: Mapping[str, Any], prep: Prepared) -> Verdict:
     items = {item.nr: item for item in prep.items}
     findings: list[Finding] = []
     rejected: list[Rejected] = []
+    fixed: dict[tuple[object, ...], Fixed] = {}
     # One finding per item (GUID), class and feed: one error in several texts
     # of the item (a time line changed in between), several places of one class
     # in one text and one error quoted at two lengths by the two answers. A
@@ -259,12 +318,17 @@ def verify(answer: Mapping[str, Any], prep: Prepared) -> Verdict:
         key: tuple[object, ...] = (items[result.nr].guid, result.klasse, result.feed)
         if result.klasse == "F1" and result.nr2 is not None:
             key = ("F1", frozenset({items[result.nr].guid, items[result.nr2].guid}))
-        if key not in seen:
+        newest = fixed_since(result, prep, items)
+        if newest is not None:
+            # Fixed during the day: in the report, no issue; a standing finding of the same key wins.
+            fixed.setdefault(key, Fixed(result, newest.nr))
+        elif key not in seen:
             seen.add(key)
             findings.append(result)
     hypotheses = [free_text(h) for h in answer.get("vermutungen") or [] if str(h).strip()][:3]
     checked = sorted({n for n in answer.get("geprueft") or [] if isinstance(n, int) and n in items})
-    return Verdict(findings, rejected, hypotheses, checked)
+    gone = [entry for key, entry in fixed.items() if key not in seen]
+    return Verdict(findings, rejected, hypotheses, checked, gone)
 
 
 # --- the audit file ----------------------------------------------------------------
@@ -284,10 +348,14 @@ def render_report(prep: Prepared, verdict: Verdict, now: datetime, model: str, r
         by_item.setdefault(finding.nr, []).append(f"Fund {n}")
         if finding.nr2 is not None:
             by_item.setdefault(finding.nr2, []).append(f"Fund {n}")
+    for n, entry in enumerate(verdict.fixed, 1):
+        by_item.setdefault(entry.finding.nr, []).append(f"behoben {n}")
     result = (
         "keine Funde" if not verdict.findings
         else f"{len(verdict.findings)} {'Fund' if len(verdict.findings) == 1 else 'Funde'}"
     )
+    if verdict.fixed:
+        result += f", {len(verdict.fixed)} inzwischen behoben"
     caches = ", ".join(f"{_CACHE_NAMES.get(k, k)} {v}" for k, v in sorted(prep.cache_counts.items()))
     first, last = prep.versions[0], prep.versions[-1]
     window = f"{_vienna(first.built_de, '%d.%m.%Y %H:%M')} bis {_vienna(last.built_de, '%d.%m.%Y %H:%M')}"
@@ -331,6 +399,26 @@ def render_report(prep: Prepared, verdict: Verdict, now: datetime, model: str, r
         if finding.quelle_zitat:
             out.append(f"- Quelle: „{finding.quelle_zitat}“")
         out += [f"- Erwartet: {finding.erwartet}", f"- Begründung: {finding.begruendung}", ""]
+    if verdict.fixed:
+        out += ["", "## Inzwischen behoben (kein Issue)", ""]
+    for n, entry in enumerate(verdict.fixed, 1):
+        finding, newest = entry.finding, prep.items[entry.newest - 1]
+        item = prep.items[finding.nr - 1]
+        out += [
+            f"### Behoben {n}: {CLASSES[finding.klasse]} ({finding.klasse}, {finding.feed}, Meldung {finding.nr})",
+            "",
+            f"- Meldung: {item.title} (GUID …{item.guid[-12:]}), im Feed {visible(prep, item)}",
+            f"- Im Feed ({finding.feed}): „{finding.feed_zitat}“",
+        ]
+        if finding.quelle_zitat:
+            out.append(f"- Quelle: „{finding.quelle_zitat}“")
+        out += [
+            f"- Erwartet: {finding.erwartet}",
+            f"- Begründung: {finding.begruendung}",
+            f"- Neuester Text derselben Meldung: Meldung {newest.nr}, im Feed {visible(prep, newest)}; "
+            "das Zitat steht dort nicht mehr",
+            "",
+        ]
     if verdict.rejected:
         out += ["", "## Nicht belegt (vom Skript verworfen, keine Funde)", ""]
         out += [

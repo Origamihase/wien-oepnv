@@ -184,6 +184,48 @@ Ein Fund, der eine Prüfung nicht besteht, steht unter „Nicht belegt“ im
 Bericht und öffnet kein Issue. Kopf, Zahlen, GUIDs, Zeiten und die Tabelle der
 geprüften Meldungen schreibt das Skript, nicht das Modell.
 
+## Inzwischen behoben
+
+Der Prompt lässt das Modell einen Fehler einmal melden, beim ersten Textstand
+einer Meldung (Regel 8). Behob ein Pull Request den Fehler im Lauf der 24
+Stunden, stand er nur noch in den älteren Textständen, und der Lauf am
+nächsten Tag öffnete trotzdem ein Issue: am 30.12.2026 #2290 mit „U6 of
+Floridsdorf“ aus der Fassung von 29.12. 15:11, obwohl #2284 um 15:26
+gemergt war. Betreiberentscheidung 2026-12-30 auf der Karte „Soll der
+Wächter schon behobene Funde ohne Issue melden?“: „Ja, als Klasse bauen“.
+
+Ein belegter Fund gilt als inzwischen behoben (`fixed_since` in
+`src/ki_waechter/audit.py`), wenn alles davon zutrifft:
+
+- Die Meldung (GUID) steht in der neuesten Fassung des Tages mit einem
+  anderen Text, bei einem EN-Fund auch mit englischem Text.
+- Das Zitat steht ohne seine Kürzung „…“ in Titel oder Text des gefundenen
+  Textstands, nicht in der Zeitzeile (die ändert sich von selbst).
+- Kein späterer Textstand der Meldung zeigt es noch (Titel und Text samt
+  Zeitzeile).
+- Zwischen der letzten Fassung des gefundenen Textstands und der ersten des
+  nächsten änderte sich `src/` (der Git-Baum von `src/`, den `prepare` je
+  Fassung als `code` festhält). Ohne diese Code-Änderung hat die Quelle den
+  Text geändert, und die Klasse besteht weiter.
+- Eine Dublette (F1, zwei Meldungen) gilt nie als behoben.
+
+Ein solcher Fund steht im Bericht unter „Inzwischen behoben (kein Issue)“ mit
+dem neuesten Text derselben Meldung, die Tabelle zeigt „behoben n“, und
+`ergebnis.json` zählt ihn unter `behoben`, nicht unter `funde`. Das Issue
+öffnet der Workflow nur für `funde`. Meldet das Modell an derselben Meldung
+in derselben Klasse und Sprache einen Fund, der noch steht, gilt dieser.
+
+Nachgespielt am 30.12.2026 über die 39 Berichte mit Funden seit 03.11.2026
+(77 Funde, Eingaben mit dem heutigen `prepare` neu gebaut): drei Funde wären
+„inzwischen behoben“ gewesen, alle drei von einem Pull Request behoben
+(„driveway zum“ am 14.11., „Krankenhauseinfahrt“ am 03.12., „U6 of“ am
+30.12.); die Issues #2216 und #2250 wären nicht entstanden, #2290 mit einem
+Fund statt zwei. Vier weitere Zitate fehlten im neuesten Text, weil WL den
+Text neu schrieb, ohne dass sich der Code änderte („Reason: Örtliche“
+24.11., „13:50 uhr.“ 27.11., „Linie U1:Fahrtbehinderung“ 01.12., „Trains were
+on“ 11.12.): sie bleiben Funde. Ohne die Bedingung der Code-Änderung wären
+sie ohne Issue geblieben, obwohl ihre Klasse noch bestand.
+
 <!-- {% raw %} -->
 
 GitHub Pages rendert jede Markdown-Datei unter `docs/` mit Jekyll, auch ohne
