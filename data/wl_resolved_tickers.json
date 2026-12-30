@@ -1,50 +1,7 @@
 {
  "version": 1,
  "description": "Display-board tickers (stoerungkurz) of Wiener-Linien incidents WL marked resolved. src/providers/wl_resolved.py drops them while WL still sends them; key = name|start|title. owners: name|start of each ticker -> the incident its start dates, the ticker's title then and, for a ticker rewritten for a newer incident, that incident's begin (rewritten_starts).",
- "tickers": [
-  {
-   "key": "R1375-149|2026-12-30T10:49:29.000+0100|Schadhafter LKW\nBetrieb ab Urban-Loritz-Platz",
-   "name": "R1375-149",
-   "title": "Schadhafter LKW\nBetrieb ab Urban-Loritz-Platz",
-   "end": "2026-12-30T14:45:00.000+0100",
-   "incident": "I20261230-0009-F01"
-  },
-  {
-   "key": "R1441-149|2026-12-30T10:49:31.000+0100|Schadhafter LKW\nBetrieb ab Urban-Loritz-Platz",
-   "name": "R1441-149",
-   "title": "Schadhafter LKW\nBetrieb ab Urban-Loritz-Platz",
-   "end": "2026-12-30T14:45:00.000+0100",
-   "incident": "I20261230-0009-F01"
-  },
-  {
-   "key": "R1442-149|2026-12-30T10:49:31.000+0100|Schadhafter LKW\nBetrieb ab Urban-Loritz-Platz",
-   "name": "R1442-149",
-   "title": "Schadhafter LKW\nBetrieb ab Urban-Loritz-Platz",
-   "end": "2026-12-30T14:45:00.000+0100",
-   "incident": "I20261230-0009-F01"
-  },
-  {
-   "key": "R1443-149|2026-12-30T10:49:31.000+0100|Schadhafter LKW\nBetrieb ab Urban-Loritz-Platz",
-   "name": "R1443-149",
-   "title": "Schadhafter LKW\nBetrieb ab Urban-Loritz-Platz",
-   "end": "2026-12-30T14:45:00.000+0100",
-   "incident": "I20261230-0009-F01"
-  },
-  {
-   "key": "R1444-149|2026-12-30T10:49:31.000+0100|Schadhafter LKW\nBetrieb ab Urban-Loritz-Platz",
-   "name": "R1444-149",
-   "title": "Schadhafter LKW\nBetrieb ab Urban-Loritz-Platz",
-   "end": "2026-12-30T14:45:00.000+0100",
-   "incident": "I20261230-0009-F01"
-  },
-  {
-   "key": "R1486-149|2026-12-30T10:49:31.000+0100|Schadhafter LKW\nBetrieb ab Urban-Loritz-Platz",
-   "name": "R1486-149",
-   "title": "Schadhafter LKW\nBetrieb ab Urban-Loritz-Platz",
-   "end": "2026-12-30T14:45:00.000+0100",
-   "incident": "I20261230-0009-F01"
-  }
- ],
+ "tickers": [],
  "owners": {
   "R1362-102|2026-12-30T14:19:19.000+0100": {
    "incident": "I20261230-0013",
@@ -73,30 +30,6 @@
   "R1368-102|2026-12-30T14:19:49.000+0100": {
    "incident": "I20261230-0013",
    "title": "Fremdunfall\nBetrieb ab Johann-Nepomuk-Berger-Platz"
-  },
-  "R1375-149|2026-12-30T10:49:29.000+0100": {
-   "incident": "I20261230-0009",
-   "title": "Schadhafter LKW\nBetrieb ab Urban-Loritz-Platz"
-  },
-  "R1441-149|2026-12-30T10:49:31.000+0100": {
-   "incident": "I20261230-0009",
-   "title": "Schadhafter LKW\nBetrieb ab Urban-Loritz-Platz"
-  },
-  "R1442-149|2026-12-30T10:49:31.000+0100": {
-   "incident": "I20261230-0009",
-   "title": "Schadhafter LKW\nBetrieb ab Urban-Loritz-Platz"
-  },
-  "R1443-149|2026-12-30T10:49:31.000+0100": {
-   "incident": "I20261230-0009",
-   "title": "Schadhafter LKW\nBetrieb ab Urban-Loritz-Platz"
-  },
-  "R1444-149|2026-12-30T10:49:31.000+0100": {
-   "incident": "I20261230-0009",
-   "title": "Schadhafter LKW\nBetrieb ab Urban-Loritz-Platz"
-  },
-  "R1486-149|2026-12-30T10:49:31.000+0100": {
-   "incident": "I20261230-0009",
-   "title": "Schadhafter LKW\nBetrieb ab Urban-Loritz-Platz"
   },
   "R2159-131|2026-12-30T13:54:15.000+0100": {
    "incident": "I20261230-0012",
