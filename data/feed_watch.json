@@ -1,13 +1,21 @@
 {
  "version": 1,
  "description": "Feed-Wächter (scripts/feed_watch.py): the rules the last Update run broke, with the state the next run needs. A finding is a note; the feed is never changed. See docs/reference/feed_watch.md.",
- "updated": "2026-12-30T18:01:31.598149+00:00",
- "built": "2026-12-30T19:01:14+01:00",
+ "updated": "2026-12-30T18:30:53.840483+00:00",
+ "built": "2026-12-30T19:30:42+01:00",
  "findings": [],
  "rules": {},
  "previous_feed": {
-  "built": "2026-12-30T19:01:14+01:00",
+  "built": "2026-12-30T19:30:42+01:00",
   "items": [
+   {
+    "title": "11A: Verkehrsunfall",
+    "time_line": "Seit 19:22"
+   },
+   {
+    "title": "49: Rettungseinsatz",
+    "time_line": "Seit 19:18"
+   },
    {
     "title": "74A: Verkehrsunfall",
     "time_line": "Seit 18:10"
@@ -39,14 +47,6 @@
    {
     "title": "S80: Wien Hütteldorf ↔ Wien Meidling",
     "time_line": "Bis 11.12.2027"
-   },
-   {
-    "title": "93A/96A/N91R: Haltestellenverlegung",
-    "time_line": "Bis 04.12.2027"
-   },
-   {
-    "title": "74A: Rabengasse",
-    "time_line": "Seit 16.11."
    }
   ]
  },
@@ -6771,17 +6771,37 @@
     "oebb": 11,
     "wl": 40
    }
+  },
+  {
+   "t": "2026-12-30T18:30:53.840483+00:00",
+   "raw": {
+    "wl-stoerungen": 17,
+    "wl-hinweise": 42,
+    "oebb": 149,
+    "baustellen-linien": 27,
+    "baustellen-punkte": 7
+   },
+   "discarded": {
+    "wl": 8,
+    "oebb": 126,
+    "baustellen": 30
+   },
+   "cache": {
+    "baustellen": 2,
+    "oebb": 11,
+    "wl": 42
+   }
   }
  ],
  "fetch": {
   "wl": {
-   "last_ok": "2026-12-30T18:01:31.598149+00:00"
+   "last_ok": "2026-12-30T18:30:53.840483+00:00"
   },
   "oebb": {
-   "last_ok": "2026-12-30T18:01:31.598149+00:00"
+   "last_ok": "2026-12-30T18:30:53.840483+00:00"
   },
   "baustellen": {
-   "last_ok": "2026-12-30T18:01:31.598149+00:00"
+   "last_ok": "2026-12-30T18:30:53.840483+00:00"
   }
  }
 }

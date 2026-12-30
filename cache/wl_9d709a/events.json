@@ -386,6 +386,22 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
+    "title": "11A: Verkehrsunfall",
+    "description": "Linie 11A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsunfall.",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "49173de64aa2215d87e8e544f1df8b7687c6e8172327e8cd9174b3c727005709",
+    "pubDate": "2026-12-30T19:22:00+01:00",
+    "starts_at": "2026-12-30T19:22:00+01:00",
+    "ends_at": null,
+    "_identity": "wl|störung|L=11A|D=2026-12-30|TK=11a verkehrsunfall",
+    "_wl_ids": [
+      "I20261230-0024"
+    ],
+    "_incident_start": "2026-12-30T19:22:00+01:00"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
     "title": "18: Haltestelle Stadionbrücke im Rahmen des Straßenbahn-Neubaus der Linie 18 aufgelassen. Bitte auf nahegelegene Haltestellen ausweichen.",
     "description": "Haltestelle Stadionbrücke im Rahmen des Straßenbahn-Neubaus der Linie 18 aufgelassen. Bitte auf nahegelegene Haltestellen ausweichen.",
     "link": "https://www.wienerlinien.at/betriebsinfo",
@@ -410,6 +426,22 @@
       "I20261230-0019"
     ],
     "_incident_start": "2026-12-30T17:46:00+01:00"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
+    "title": "49: Fahrtbehinderung wegen Rettungseinsatz",
+    "description": "Linie 49: Fahrtbehinderung in Richtung Hütteldorf, Bujattigasse. Voraussichtliche Dauer: 19:40 Uhr. Grund: Rettungseinsatz im Haltestellenbereich Waidhausenstraße.",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "cf8f02a0c1ead56a53f8dbdae00bb44eef624b39e9c526ac826dbb03b67ee34a",
+    "pubDate": "2026-12-30T19:18:00+01:00",
+    "starts_at": "2026-12-30T19:22:52+01:00",
+    "ends_at": null,
+    "_identity": "wl|störung|L=49|D=2026-12-30|TK=rettungseinsatz",
+    "_wl_ids": [
+      "I20261230-0023"
+    ],
+    "_incident_start": "2026-12-30T19:18:00+01:00"
   },
   {
     "source": "Wiener Linien",
@@ -455,7 +487,7 @@
     "source": "Wiener Linien",
     "category": "Störung",
     "title": "U3: Polizeieinsatz",
-    "description": "Die Linie U3 fährt derzeit nicht zwischen Schlachthausgasse und Zippererstraße. Ersatz: Linien 71, 18. Voraussichtliche Dauer: 19:00 Uhr. Grund: Polizeieinsatz im Haltestellenbereich Erdberg.",
+    "description": "Linie U3: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
     "link": "https://www.wienerlinien.at/betriebsinfo",
     "guid": "d9f09bd2a626f0dff4211f9bfe402f5b3537fd4fe8f424b4ebf56281b91f2182",
     "pubDate": "2026-12-30T18:15:00+01:00",
