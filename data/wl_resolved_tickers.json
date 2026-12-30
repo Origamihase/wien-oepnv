@@ -3,26 +3,6 @@
  "description": "Display-board tickers (stoerungkurz) of Wiener-Linien incidents WL marked resolved. src/providers/wl_resolved.py drops them while WL still sends them; key = name|start|title. owners: name|start of each ticker -> the incident its start dates, the ticker's title then and, for a ticker rewritten for a newer incident, that incident's begin (rewritten_starts).",
  "tickers": [],
  "owners": {
-  "R1362-102|2026-12-30T14:19:19.000+0100": {
-   "incident": "I20261230-0015",
-   "title": "Fahrtbehinderung\nFremder Verkehrsunfall",
-   "begin": "2026-12-30T15:01:00+01:00"
-  },
-  "R1363-102|2026-12-30T14:19:19.000+0100": {
-   "incident": "I20261230-0015",
-   "title": "Fahrtbehinderung\nFremder Verkehrsunfall",
-   "begin": "2026-12-30T15:01:00+01:00"
-  },
-  "R1364-102|2026-12-30T14:19:19.000+0100": {
-   "incident": "I20261230-0015",
-   "title": "Fahrtbehinderung\nFremder Verkehrsunfall",
-   "begin": "2026-12-30T15:01:00+01:00"
-  },
-  "R1365-102|2026-12-30T14:19:19.000+0100": {
-   "incident": "I20261230-0015",
-   "title": "Fahrtbehinderung\nFremder Verkehrsunfall",
-   "begin": "2026-12-30T15:01:00+01:00"
-  },
   "R1366-102|2026-12-30T14:19:49.000+0100": {
    "incident": "I20261230-0015",
    "title": "Fremdunfall\nBetrieb ab Johann-Nepomuk-Berger-Platz",
@@ -41,14 +21,6 @@
   "R2159-131|2026-12-30T13:54:15.000+0100": {
    "incident": "I20261230-0012",
    "title": "Fremdunfall\nBetrieb ab Friedrich-Engels-Platz"
-  },
-  "R2169-131|2026-12-30T13:54:15.000+0100": {
-   "incident": "I20261230-0012",
-   "title": "Fremdunfall\nBetrieb ab Floridsdorf"
-  },
-  "R2171-131|2026-12-30T13:50:45.000+0100": {
-   "incident": "I20261230-0012",
-   "title": "Fremdunfall\nBetrieb ab Floridsdorf"
   },
   "R2172-131|2026-12-30T13:50:45.000+0100": {
    "incident": "I20261230-0012",
@@ -74,15 +46,6 @@
    "incident": "I20261230-0012",
    "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
   },
-  "R3468-110|2026-12-30T14:25:50.000+0100": {
-   "incident": "I20261230-0013",
-   "title": "Fremdunfall\nBetrieb ab Maroltingergasse"
-  },
-  "R548-102|2026-12-30T14:19:19.000+0100": {
-   "incident": "I20261230-0015",
-   "title": "Fahrtbehinderung\nFremder Verkehrsunfall",
-   "begin": "2026-12-30T15:01:00+01:00"
-  },
   "R560-102|2026-12-30T14:19:49.000+0100": {
    "incident": "I20261230-0015",
    "title": "Fremdunfall\nBetrieb ab Johann-Nepomuk-Berger-Platz",
@@ -93,22 +56,9 @@
    "title": "Fremdunfall\nBetrieb ab Johann-Nepomuk-Berger-Platz",
    "begin": "2026-12-30T15:01:00+01:00"
   },
-  "R561-110|2026-12-30T14:25:50.000+0100": {
-   "incident": "I20261230-0013",
-   "title": "Fremdunfall\nBetrieb ab Maroltingergasse"
-  },
   "R562-102|2026-12-30T14:19:49.000+0100": {
    "incident": "I20261230-0015",
    "title": "Fremdunfall\nBetrieb ab Johann-Nepomuk-Berger-Platz",
-   "begin": "2026-12-30T15:01:00+01:00"
-  },
-  "R562-110|2026-12-30T14:25:50.000+0100": {
-   "incident": "I20261230-0013",
-   "title": "Fremdunfall\nBetrieb ab Maroltingergasse"
-  },
-  "R588-102|2026-12-30T14:19:19.000+0100": {
-   "incident": "I20261230-0015",
-   "title": "Fahrtbehinderung\nFremder Verkehrsunfall",
    "begin": "2026-12-30T15:01:00+01:00"
   }
  }
