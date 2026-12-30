@@ -580,6 +580,8 @@ def _cmd_verify(args: argparse.Namespace) -> int:
         "meldungen": prep.count_items,
         "fassungen": len(prep.versions),
         "titel": [f"{f.klasse} Meldung {f.nr}: {CLASSES[f.klasse]}" for f in verdict.findings],
+        # Proven findings the newest text of their item no longer shows: in the report, no issue.
+        "behoben": len(verdict.fixed),
         "tokens": raw.get("tokens") or {},
         "antworten": answers,
     }

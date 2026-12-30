@@ -171,6 +171,11 @@ Bedarf), und das API-Limit darf nicht überschritten werden.
   Englisch, F1 und F3 nur Deutsch, F1 mit zwei Meldungen, die gleichzeitig
   im Feed standen). Alles andere steht als „Nicht belegt“ im Bericht, zählt
   aber nicht (Michael, 2026-10-30: „Falsche Funde stören mich am meisten“).
+  Ein belegter Fund, den eine Änderung an `src/` im Lauf des Tages aus dem
+  neuesten Text seiner Meldung genommen hat, steht unter „Inzwischen
+  behoben“ und öffnet kein Issue (Betreiberentscheidung 2026-12-30, „Ja, als
+  Klasse bauen“; Bedingungen in `docs/reference/ki_waechter.md`,
+  „Inzwischen behoben“).
 * Gratis-Kontingent: Google zählt je Projekt und Modell und antwortet 429,
   sobald ein Kontingent erreicht ist; der Wächter zählt nicht selbst
   (Betreiberentscheidung 2026-11-05: „Zähle es bitte so wie Google. Wir
