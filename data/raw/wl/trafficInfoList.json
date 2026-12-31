@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261231-0025, I20261231-0029, I20261231-0030-F01"
+    "trafficInfoNameList": "I20261231-0025, I20261231-0029, I20261231-0031, I20261231-0030-F01"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R293-474, R3886-480, R15-136, R17-136, R13-136, R18-136, R14-136, R19-136, R45-136, R47-136, R46-136, R49-136, R50-136, R51-136, R44-171, R79-171, R51-171, R47-171, R46-171, R45-171, R49-171, R50-171, R17-171, R13-171, R81-171, R19-171, R18-171, R15-171, R14-171, R15-102, R49-102, R19-101, R20-101, R18-101, R17-101, R15-101, R14-101, R13-101, R1756-101, R42-101, R44-101, R45-101, R46-101, R43-101, R51-101, R50-101, R49-101, R47-101, R22-101, R1362-102, R1365-102, R1364-102, R1363-102, R548-102, R588-102, R274-102, R275-102, R547-109, R548-109, R556-109, R1476-109, R1475-109, R531-109, R532-109, R533-109, R530-109, R223-109, R1366-102, R1367-102, R1368-102, R560-102, R562-102, R561-102, R248-102, R556-102, R247-102, R249-102, R1387-144, R1371-144, R1372-144, R1373-144, R1345-144, R1361-144, R1360-144, R242-144, R246-144, R244-144, R241-144, R245-144, R237-144, R236-144, R218-144, R217-144, R219-144, R243-144, R555-144, R279-144, R278-144, R277-144, R276-144, S4644"
+    "trafficInfoNameList": "R293-474, R3886-480, R17-136, R14-136, R15-136, R18-136, R13-136, R19-136, R45-136, R46-136, R51-136, R47-136, R49-136, R50-136, R44-171, R46-171, R47-171, R49-171, R50-171, R51-171, R79-171, R45-171, R19-171, R13-171, R14-171, R15-171, R17-171, R18-171, R81-171, R15-102, R49-102, R19-101, R1756-101, R20-101, R13-101, R14-101, R17-101, R15-101, R18-101, R50-101, R51-101, R49-101, R46-101, R47-101, R42-101, R43-101, R44-101, R45-101, R22-101, R134-102"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -191,6 +191,50 @@
     "title": "U2: Polizeieinsatz"
    },
    {
+    "alertCause": "special event",
+    "alertCauseId": 120,
+    "attributes": {
+     "relatedLineTypes": {
+      "2": "ptTram"
+     }
+    },
+    "description": "Die Haltestellen Schwedenplatz und Gredlerstraße können derzeit von der Linie 2 in Richtung Friedrich-Engels-Platz nicht eingehalten werden.",
+    "descriptionHTML": "<p>Die Haltestellen Schwedenplatz und Gredlerstraße können derzeit von der Linie 2 in Richtung Friedrich-Engels-Platz nicht eingehalten werden.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Die Haltestellen Schwedenplatz und Gredlerstraße können derzeit von der Linie 2 in Richtung Friedrich-Engels-Platz nicht eingehalten werden.</p>",
+       "descriptionPlain": "Die Haltestellen Schwedenplatz und Gredlerstraße können derzeit von der Linie 2 in Richtung Friedrich-Engels-Platz nicht eingehalten werden.",
+       "title": "2: Veranstaltung"
+      }
+     }
+    ],
+    "name": "I20261231-0031",
+    "owner": "WL",
+    "parentName": "I20261231-0031",
+    "priority": "1",
+    "reasonId": 35,
+    "reasonName": "Veranstaltung",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "2"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 102,
+      "lineName": "2",
+      "vehicleType": "ptTram"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-31T23:54:00.000+0100",
+     "lastUpdate": "2026-12-31T23:54:00.000+0100",
+     "start": "2026-12-31T23:53:00.000+0100"
+    },
+    "title": "2: Veranstaltung"
+   },
+   {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
     "description": "Veranstaltung\nUmleitung bis Julius-Raab-Platz über Stubentor",
@@ -208,7 +252,7 @@
      13
     ],
     "time": {
-     "end": "2026-12-31T23:59:59.000+0100",
+     "end": "2027-01-01T02:25:00.000+0100",
      "start": "2026-12-31T19:26:37.000+0100"
     },
     "title": "Veranstaltung\nUmleitung bis Julius-Raab-Platz über Stubentor"
@@ -231,7 +275,7 @@
      13
     ],
     "time": {
-     "end": "2026-12-31T23:59:59.000+0100",
+     "end": "2027-01-01T23:59:59.000+0100",
      "start": "2026-12-31T19:19:06.000+0100"
     },
     "title": "Veranstaltung\nUmleitung bis Börse über Schwedenplatz"
@@ -254,7 +298,7 @@
      13
     ],
     "time": {
-     "end": "2026-12-31T23:59:59.000+0100",
+     "end": "2027-01-01T04:00:00.000+0100",
      "start": "2026-12-31T19:23:36.000+0100"
     },
     "title": "Veranstaltung\nKein Betrieb"
@@ -262,79 +306,10 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nGleisschaden",
-    "name": "R1345-144",
+    "description": "Betrieb ab\nKarmeliterplatz",
+    "name": "R134-102",
     "owner": "WL",
-    "parentName": "R1345-144",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "44"
-    ],
-    "relatedStops": [
-     1345
-    ],
-    "time": {
-     "end": "2026-12-31T23:49:00.000+0100",
-     "start": "2026-12-31T19:55:40.000+0100"
-    },
-    "title": "Fahrtbehinderung\nGleisschaden"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nGleisschaden",
-    "name": "R1360-144",
-    "owner": "WL",
-    "parentName": "R1360-144",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "44"
-    ],
-    "relatedStops": [
-     1360
-    ],
-    "time": {
-     "end": "2026-12-31T23:55:00.000+0100",
-     "start": "2026-12-31T19:55:40.000+0100"
-    },
-    "title": "Fahrtbehinderung\nGleisschaden"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nGleisschaden",
-    "name": "R1361-144",
-    "owner": "WL",
-    "parentName": "R1361-144",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "44"
-    ],
-    "relatedStops": [
-     1361
-    ],
-    "time": {
-     "end": "2026-12-31T23:55:00.000+0100",
-     "start": "2026-12-31T19:55:40.000+0100"
-    },
-    "title": "Fahrtbehinderung\nGleisschaden"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nGleisschaden",
-    "name": "R1362-102",
-    "owner": "WL",
-    "parentName": "R1362-102",
+    "parentName": "R134-102",
     "priority": "1",
     "reasonId": 0,
     "reasonName": "undefined",
@@ -343,243 +318,13 @@
      "2"
     ],
     "relatedStops": [
-     1362
+     134
     ],
     "time": {
-     "end": "2026-12-31T23:51:00.000+0100",
-     "start": "2026-12-31T19:52:09.000+0100"
+     "end": "2027-01-01T00:52:00.000+0100",
+     "start": "2026-12-31T23:53:32.000+0100"
     },
-    "title": "Fahrtbehinderung\nGleisschaden"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nGleisschaden",
-    "name": "R1363-102",
-    "owner": "WL",
-    "parentName": "R1363-102",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "2"
-    ],
-    "relatedStops": [
-     1363
-    ],
-    "time": {
-     "end": "2026-12-31T23:51:00.000+0100",
-     "start": "2026-12-31T19:52:09.000+0100"
-    },
-    "title": "Fahrtbehinderung\nGleisschaden"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nGleisschaden",
-    "name": "R1364-102",
-    "owner": "WL",
-    "parentName": "R1364-102",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "2"
-    ],
-    "relatedStops": [
-     1364
-    ],
-    "time": {
-     "end": "2026-12-31T23:51:00.000+0100",
-     "start": "2026-12-31T19:52:09.000+0100"
-    },
-    "title": "Fahrtbehinderung\nGleisschaden"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nGleisschaden",
-    "name": "R1365-102",
-    "owner": "WL",
-    "parentName": "R1365-102",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "2"
-    ],
-    "relatedStops": [
-     1365
-    ],
-    "time": {
-     "end": "2026-12-31T23:51:00.000+0100",
-     "start": "2026-12-31T19:52:09.000+0100"
-    },
-    "title": "Fahrtbehinderung\nGleisschaden"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Gleisschaden\nBetrieb ab Josefstädter Straße",
-    "name": "R1366-102",
-    "owner": "WL",
-    "parentName": "R1366-102",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "2"
-    ],
-    "relatedStops": [
-     1366
-    ],
-    "time": {
-     "end": "2026-12-31T23:53:00.000+0100",
-     "start": "2026-12-31T19:54:40.000+0100"
-    },
-    "title": "Gleisschaden\nBetrieb ab Josefstädter Straße"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Gleisschaden\nBetrieb ab Josefstädter Straße",
-    "name": "R1367-102",
-    "owner": "WL",
-    "parentName": "R1367-102",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "2"
-    ],
-    "relatedStops": [
-     1367
-    ],
-    "time": {
-     "end": "2026-12-31T23:53:00.000+0100",
-     "start": "2026-12-31T19:54:40.000+0100"
-    },
-    "title": "Gleisschaden\nBetrieb ab Josefstädter Straße"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Gleisschaden\nBetrieb ab Josefstädter Straße",
-    "name": "R1368-102",
-    "owner": "WL",
-    "parentName": "R1368-102",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "2"
-    ],
-    "relatedStops": [
-     1368
-    ],
-    "time": {
-     "end": "2026-12-31T23:53:00.000+0100",
-     "start": "2026-12-31T19:54:40.000+0100"
-    },
-    "title": "Gleisschaden\nBetrieb ab Josefstädter Straße"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nGleisschaden",
-    "name": "R1371-144",
-    "owner": "WL",
-    "parentName": "R1371-144",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "44"
-    ],
-    "relatedStops": [
-     1371
-    ],
-    "time": {
-     "end": "2026-12-31T23:44:00.000+0100",
-     "start": "2026-12-31T19:55:40.000+0100"
-    },
-    "title": "Fahrtbehinderung\nGleisschaden"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nGleisschaden",
-    "name": "R1372-144",
-    "owner": "WL",
-    "parentName": "R1372-144",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "44"
-    ],
-    "relatedStops": [
-     1372
-    ],
-    "time": {
-     "end": "2026-12-31T23:44:00.000+0100",
-     "start": "2026-12-31T19:55:40.000+0100"
-    },
-    "title": "Fahrtbehinderung\nGleisschaden"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nGleisschaden",
-    "name": "R1373-144",
-    "owner": "WL",
-    "parentName": "R1373-144",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "44"
-    ],
-    "relatedStops": [
-     1373
-    ],
-    "time": {
-     "end": "2026-12-31T23:44:00.000+0100",
-     "start": "2026-12-31T19:55:40.000+0100"
-    },
-    "title": "Fahrtbehinderung\nGleisschaden"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nGleisschaden",
-    "name": "R1387-144",
-    "owner": "WL",
-    "parentName": "R1387-144",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "44"
-    ],
-    "relatedStops": [
-     1387
-    ],
-    "time": {
-     "end": "2026-12-31T23:37:00.000+0100",
-     "start": "2026-12-31T19:55:40.000+0100"
-    },
-    "title": "Fahrtbehinderung\nGleisschaden"
+    "title": "Betrieb ab\nKarmeliterplatz"
    },
    {
     "alertCause": "undefined alert cause",
@@ -599,7 +344,7 @@
      14
     ],
     "time": {
-     "end": "2026-12-31T23:59:59.000+0100",
+     "end": "2027-01-01T02:25:00.000+0100",
      "start": "2026-12-31T19:26:37.000+0100"
     },
     "title": "Veranstaltung\nUmleitung bis Julius-Raab-Platz über Stubentor"
@@ -622,7 +367,7 @@
      14
     ],
     "time": {
-     "end": "2026-12-31T23:59:59.000+0100",
+     "end": "2027-01-01T23:59:59.000+0100",
      "start": "2026-12-31T19:19:06.000+0100"
     },
     "title": "Veranstaltung\nUmleitung bis Börse über Schwedenplatz"
@@ -645,56 +390,10 @@
      14
     ],
     "time": {
-     "end": "2026-12-31T23:59:59.000+0100",
+     "end": "2027-01-01T04:00:00.000+0100",
      "start": "2026-12-31T19:23:36.000+0100"
     },
     "title": "Veranstaltung\nKein Betrieb"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nGleisschaden",
-    "name": "R1475-109",
-    "owner": "WL",
-    "parentName": "R1475-109",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "9"
-    ],
-    "relatedStops": [
-     1475
-    ],
-    "time": {
-     "end": "2026-12-31T23:53:00.000+0100",
-     "start": "2026-12-31T19:53:15.000+0100"
-    },
-    "title": "Fahrtbehinderung\nGleisschaden"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nGleisschaden",
-    "name": "R1476-109",
-    "owner": "WL",
-    "parentName": "R1476-109",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "9"
-    ],
-    "relatedStops": [
-     1476
-    ],
-    "time": {
-     "end": "2026-12-31T23:53:00.000+0100",
-     "start": "2026-12-31T19:53:15.000+0100"
-    },
-    "title": "Fahrtbehinderung\nGleisschaden"
    },
    {
     "alertCause": "undefined alert cause",
@@ -714,7 +413,7 @@
      15
     ],
     "time": {
-     "end": "2026-12-31T23:59:59.000+0100",
+     "end": "2027-01-01T02:25:00.000+0100",
      "start": "2026-12-31T19:26:37.000+0100"
     },
     "title": "Veranstaltung\nUmleitung bis Julius-Raab-Platz über Stubentor"
@@ -737,7 +436,7 @@
      15
     ],
     "time": {
-     "end": "2026-12-31T23:59:59.000+0100",
+     "end": "2027-01-01T02:30:00.000+0100",
      "start": "2026-12-31T19:25:06.000+0100"
     },
     "title": "Veranstaltung\nZüge halten bei Linien 46, 49, 48A"
@@ -760,7 +459,7 @@
      15
     ],
     "time": {
-     "end": "2026-12-31T23:59:59.000+0100",
+     "end": "2027-01-01T23:59:59.000+0100",
      "start": "2026-12-31T19:19:06.000+0100"
     },
     "title": "Veranstaltung\nUmleitung bis Börse über Schwedenplatz"
@@ -783,7 +482,7 @@
      15
     ],
     "time": {
-     "end": "2026-12-31T23:59:59.000+0100",
+     "end": "2027-01-01T04:00:00.000+0100",
      "start": "2026-12-31T19:23:36.000+0100"
     },
     "title": "Veranstaltung\nKein Betrieb"
@@ -806,7 +505,7 @@
      17
     ],
     "time": {
-     "end": "2026-12-31T23:59:59.000+0100",
+     "end": "2027-01-01T02:25:00.000+0100",
      "start": "2026-12-31T19:26:37.000+0100"
     },
     "title": "Veranstaltung\nUmleitung bis Julius-Raab-Platz über Stubentor"
@@ -829,7 +528,7 @@
      17
     ],
     "time": {
-     "end": "2026-12-31T23:59:59.000+0100",
+     "end": "2027-01-01T23:59:59.000+0100",
      "start": "2026-12-31T19:19:06.000+0100"
     },
     "title": "Veranstaltung\nUmleitung bis Börse über Schwedenplatz"
@@ -852,7 +551,7 @@
      17
     ],
     "time": {
-     "end": "2026-12-31T23:59:59.000+0100",
+     "end": "2027-01-01T04:00:00.000+0100",
      "start": "2026-12-31T19:23:36.000+0100"
     },
     "title": "Veranstaltung\nKein Betrieb"
@@ -875,7 +574,7 @@
      1756
     ],
     "time": {
-     "end": "2026-12-31T23:59:59.000+0100",
+     "end": "2027-01-01T02:25:00.000+0100",
      "start": "2026-12-31T19:26:37.000+0100"
     },
     "title": "Veranstaltung\nUmleitung bis Julius-Raab-Platz über Stubentor"
@@ -898,7 +597,7 @@
      18
     ],
     "time": {
-     "end": "2026-12-31T23:59:59.000+0100",
+     "end": "2027-01-01T02:25:00.000+0100",
      "start": "2026-12-31T19:26:37.000+0100"
     },
     "title": "Veranstaltung\nUmleitung bis Julius-Raab-Platz über Stubentor"
@@ -921,7 +620,7 @@
      18
     ],
     "time": {
-     "end": "2026-12-31T23:59:59.000+0100",
+     "end": "2027-01-01T23:59:59.000+0100",
      "start": "2026-12-31T19:19:06.000+0100"
     },
     "title": "Veranstaltung\nUmleitung bis Börse über Schwedenplatz"
@@ -944,7 +643,7 @@
      18
     ],
     "time": {
-     "end": "2026-12-31T23:59:59.000+0100",
+     "end": "2027-01-01T04:00:00.000+0100",
      "start": "2026-12-31T19:23:36.000+0100"
     },
     "title": "Veranstaltung\nKein Betrieb"
@@ -967,7 +666,7 @@
      19
     ],
     "time": {
-     "end": "2026-12-31T23:59:59.000+0100",
+     "end": "2027-01-01T02:25:00.000+0100",
      "start": "2026-12-31T19:26:37.000+0100"
     },
     "title": "Veranstaltung\nUmleitung bis Julius-Raab-Platz über Stubentor"
@@ -990,7 +689,7 @@
      19
     ],
     "time": {
-     "end": "2026-12-31T23:59:59.000+0100",
+     "end": "2027-01-01T02:30:00.000+0100",
      "start": "2026-12-31T19:20:06.000+0100"
     },
     "title": "Züge Ri. Nußdorf\nHalten Schottenring 19"
@@ -1013,7 +712,7 @@
      19
     ],
     "time": {
-     "end": "2026-12-31T23:59:59.000+0100",
+     "end": "2027-01-01T04:00:00.000+0100",
      "start": "2026-12-31T19:23:36.000+0100"
     },
     "title": "Veranstaltung\nKein Betrieb"
@@ -1036,79 +735,10 @@
      20
     ],
     "time": {
-     "end": "2026-12-31T23:59:59.000+0100",
+     "end": "2027-01-01T02:25:00.000+0100",
      "start": "2026-12-31T19:26:37.000+0100"
     },
     "title": "Veranstaltung\nUmleitung bis Julius-Raab-Platz über Stubentor"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nGleisschaden",
-    "name": "R217-144",
-    "owner": "WL",
-    "parentName": "R217-144",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "44"
-    ],
-    "relatedStops": [
-     217
-    ],
-    "time": {
-     "end": "2026-12-31T23:55:00.000+0100",
-     "start": "2026-12-31T19:55:41.000+0100"
-    },
-    "title": "Fahrtbehinderung\nGleisschaden"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nGleisschaden",
-    "name": "R218-144",
-    "owner": "WL",
-    "parentName": "R218-144",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "44"
-    ],
-    "relatedStops": [
-     218
-    ],
-    "time": {
-     "end": "2026-12-31T23:55:00.000+0100",
-     "start": "2026-12-31T19:55:41.000+0100"
-    },
-    "title": "Fahrtbehinderung\nGleisschaden"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nGleisschaden",
-    "name": "R219-144",
-    "owner": "WL",
-    "parentName": "R219-144",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "44"
-    ],
-    "relatedStops": [
-     219
-    ],
-    "time": {
-     "end": "2026-12-31T23:55:00.000+0100",
-     "start": "2026-12-31T19:55:41.000+0100"
-    },
-    "title": "Fahrtbehinderung\nGleisschaden"
    },
    {
     "alertCause": "undefined alert cause",
@@ -1128,424 +758,10 @@
      22
     ],
     "time": {
-     "end": "2026-12-31T23:59:59.000+0100",
+     "end": "2027-01-01T02:20:00.000+0100",
      "start": "2026-12-31T19:39:38.000+0100"
     },
     "title": "Veranstaltung\nBetrieb ab Julius-Raab-Platz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nGleisschaden",
-    "name": "R223-109",
-    "owner": "WL",
-    "parentName": "R223-109",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "9"
-    ],
-    "relatedStops": [
-     223
-    ],
-    "time": {
-     "end": "2026-12-31T23:53:00.000+0100",
-     "start": "2026-12-31T19:53:41.000+0100"
-    },
-    "title": "Fahrtbehinderung\nGleisschaden"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nGleisschaden",
-    "name": "R236-144",
-    "owner": "WL",
-    "parentName": "R236-144",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "44"
-    ],
-    "relatedStops": [
-     236
-    ],
-    "time": {
-     "end": "2026-12-31T23:44:00.000+0100",
-     "start": "2026-12-31T19:55:41.000+0100"
-    },
-    "title": "Fahrtbehinderung\nGleisschaden"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nGleisschaden",
-    "name": "R237-144",
-    "owner": "WL",
-    "parentName": "R237-144",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "44"
-    ],
-    "relatedStops": [
-     237
-    ],
-    "time": {
-     "end": "2026-12-31T23:44:00.000+0100",
-     "start": "2026-12-31T19:55:41.000+0100"
-    },
-    "title": "Fahrtbehinderung\nGleisschaden"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nGleisschaden",
-    "name": "R241-144",
-    "owner": "WL",
-    "parentName": "R241-144",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "44"
-    ],
-    "relatedStops": [
-     241
-    ],
-    "time": {
-     "end": "2026-12-31T23:37:00.000+0100",
-     "start": "2026-12-31T19:55:41.000+0100"
-    },
-    "title": "Fahrtbehinderung\nGleisschaden"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nGleisschaden",
-    "name": "R242-144",
-    "owner": "WL",
-    "parentName": "R242-144",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "44"
-    ],
-    "relatedStops": [
-     242
-    ],
-    "time": {
-     "end": "2026-12-31T23:37:00.000+0100",
-     "start": "2026-12-31T19:55:41.000+0100"
-    },
-    "title": "Fahrtbehinderung\nGleisschaden"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nGleisschaden",
-    "name": "R243-144",
-    "owner": "WL",
-    "parentName": "R243-144",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "44"
-    ],
-    "relatedStops": [
-     243
-    ],
-    "time": {
-     "end": "2026-12-31T23:55:00.000+0100",
-     "start": "2026-12-31T19:55:41.000+0100"
-    },
-    "title": "Fahrtbehinderung\nGleisschaden"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nGleisschaden",
-    "name": "R244-144",
-    "owner": "WL",
-    "parentName": "R244-144",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "44"
-    ],
-    "relatedStops": [
-     244
-    ],
-    "time": {
-     "end": "2026-12-31T23:37:00.000+0100",
-     "start": "2026-12-31T19:55:41.000+0100"
-    },
-    "title": "Fahrtbehinderung\nGleisschaden"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nGleisschaden",
-    "name": "R245-144",
-    "owner": "WL",
-    "parentName": "R245-144",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "44"
-    ],
-    "relatedStops": [
-     245
-    ],
-    "time": {
-     "end": "2026-12-31T23:37:00.000+0100",
-     "start": "2026-12-31T19:55:41.000+0100"
-    },
-    "title": "Fahrtbehinderung\nGleisschaden"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nGleisschaden",
-    "name": "R246-144",
-    "owner": "WL",
-    "parentName": "R246-144",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "44"
-    ],
-    "relatedStops": [
-     246
-    ],
-    "time": {
-     "end": "2026-12-31T23:37:00.000+0100",
-     "start": "2026-12-31T19:55:41.000+0100"
-    },
-    "title": "Fahrtbehinderung\nGleisschaden"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Gleisschaden\nBetrieb ab Josefstädter Straße",
-    "name": "R247-102",
-    "owner": "WL",
-    "parentName": "R247-102",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "2"
-    ],
-    "relatedStops": [
-     247
-    ],
-    "time": {
-     "end": "2026-12-31T23:59:00.000+0100",
-     "start": "2026-12-31T19:54:41.000+0100"
-    },
-    "title": "Gleisschaden\nBetrieb ab Josefstädter Straße"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Gleisschaden\nBetrieb ab Josefstädter Straße",
-    "name": "R248-102",
-    "owner": "WL",
-    "parentName": "R248-102",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "2"
-    ],
-    "relatedStops": [
-     248
-    ],
-    "time": {
-     "end": "2026-12-31T23:59:00.000+0100",
-     "start": "2026-12-31T19:54:41.000+0100"
-    },
-    "title": "Gleisschaden\nBetrieb ab Josefstädter Straße"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Gleisschaden\nZüge halten bei Linie 12",
-    "name": "R249-102",
-    "owner": "WL",
-    "parentName": "R249-102",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "2"
-    ],
-    "relatedStops": [
-     249
-    ],
-    "time": {
-     "end": "2026-12-31T23:59:00.000+0100",
-     "start": "2026-12-31T19:55:11.000+0100"
-    },
-    "title": "Gleisschaden\nZüge halten bei Linie 12"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Gleisschaden\nBetrieb ab Johann-Nepomuk-Berger-Platz",
-    "name": "R274-102",
-    "owner": "WL",
-    "parentName": "R274-102",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "2"
-    ],
-    "relatedStops": [
-     274
-    ],
-    "time": {
-     "end": "2026-12-31T23:59:00.000+0100",
-     "start": "2026-12-31T19:52:11.000+0100"
-    },
-    "title": "Gleisschaden\nBetrieb ab Johann-Nepomuk-Berger-Platz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Gleisschaden\nBetrieb ab Johann-Nepomuk-Berger-Platz",
-    "name": "R275-102",
-    "owner": "WL",
-    "parentName": "R275-102",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "2"
-    ],
-    "relatedStops": [
-     275
-    ],
-    "time": {
-     "end": "2026-12-31T23:59:00.000+0100",
-     "start": "2026-12-31T19:52:11.000+0100"
-    },
-    "title": "Gleisschaden\nBetrieb ab Johann-Nepomuk-Berger-Platz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nGleisschaden",
-    "name": "R276-144",
-    "owner": "WL",
-    "parentName": "R276-144",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "44"
-    ],
-    "relatedStops": [
-     276
-    ],
-    "time": {
-     "end": "2026-12-31T23:55:00.000+0100",
-     "start": "2026-12-31T19:55:42.000+0100"
-    },
-    "title": "Fahrtbehinderung\nGleisschaden"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nGleisschaden",
-    "name": "R277-144",
-    "owner": "WL",
-    "parentName": "R277-144",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "44"
-    ],
-    "relatedStops": [
-     277
-    ],
-    "time": {
-     "end": "2026-12-31T23:55:00.000+0100",
-     "start": "2026-12-31T19:55:42.000+0100"
-    },
-    "title": "Fahrtbehinderung\nGleisschaden"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nGleisschaden",
-    "name": "R278-144",
-    "owner": "WL",
-    "parentName": "R278-144",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "44"
-    ],
-    "relatedStops": [
-     278
-    ],
-    "time": {
-     "end": "2026-12-31T23:55:00.000+0100",
-     "start": "2026-12-31T19:55:42.000+0100"
-    },
-    "title": "Fahrtbehinderung\nGleisschaden"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nGleisschaden",
-    "name": "R279-144",
-    "owner": "WL",
-    "parentName": "R279-144",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "44"
-    ],
-    "relatedStops": [
-     279
-    ],
-    "time": {
-     "end": "2026-12-31T23:55:00.000+0100",
-     "start": "2026-12-31T19:55:42.000+0100"
-    },
-    "title": "Fahrtbehinderung\nGleisschaden"
    },
    {
     "alertCause": "undefined alert cause",
@@ -1565,7 +781,7 @@
      293
     ],
     "time": {
-     "end": "2026-12-31T23:59:59.000+0100",
+     "end": "2027-01-01T23:59:59.000+0100",
      "start": "2026-12-30T00:00:13.000+0100"
     },
     "title": "Bauarbeiten\nEinstieg Leberstraße vor S-Bahn-Gebäude"
@@ -1588,7 +804,7 @@
      3886
     ],
     "time": {
-     "end": "2026-12-31T23:59:59.000+0100",
+     "end": "2027-01-01T23:59:59.000+0100",
      "start": "2026-12-30T00:00:15.000+0100"
     },
     "title": "Bauarbeiten\nBetrieb ab Vivariumstraße 2"
@@ -1611,7 +827,7 @@
      42
     ],
     "time": {
-     "end": "2026-12-31T23:59:59.000+0100",
+     "end": "2027-01-01T02:26:00.000+0100",
      "start": "2026-12-31T19:27:07.000+0100"
     },
     "title": "Veranstaltung\nUmleitung bis Karlsplatz über Stubentor"
@@ -1634,7 +850,7 @@
      43
     ],
     "time": {
-     "end": "2026-12-31T23:59:59.000+0100",
+     "end": "2027-01-01T02:26:00.000+0100",
      "start": "2026-12-31T19:27:07.000+0100"
     },
     "title": "Veranstaltung\nUmleitung bis Karlsplatz über Stubentor"
@@ -1657,7 +873,7 @@
      44
     ],
     "time": {
-     "end": "2026-12-31T23:59:59.000+0100",
+     "end": "2027-01-01T02:26:00.000+0100",
      "start": "2026-12-31T19:27:07.000+0100"
     },
     "title": "Veranstaltung\nUmleitung bis Karlsplatz über Stubentor"
@@ -1680,7 +896,7 @@
      44
     ],
     "time": {
-     "end": "2026-12-31T23:59:59.000+0100",
+     "end": "2027-01-01T04:22:00.000+0100",
      "start": "2026-12-31T19:23:06.000+0100"
     },
     "title": "Veranstaltung\nBetrieb ab Schwarzenbergplatz"
@@ -1703,7 +919,7 @@
      45
     ],
     "time": {
-     "end": "2026-12-31T23:59:59.000+0100",
+     "end": "2027-01-01T02:26:00.000+0100",
      "start": "2026-12-31T19:27:07.000+0100"
     },
     "title": "Veranstaltung\nUmleitung bis Karlsplatz über Stubentor"
@@ -1726,7 +942,7 @@
      45
     ],
     "time": {
-     "end": "2026-12-31T23:59:59.000+0100",
+     "end": "2027-01-01T02:30:00.000+0100",
      "start": "2026-12-31T19:20:36.000+0100"
     },
     "title": "Veranstaltung\nZüge halten gegenüber"
@@ -1749,7 +965,7 @@
      45
     ],
     "time": {
-     "end": "2026-12-31T23:59:59.000+0100",
+     "end": "2027-01-01T04:22:00.000+0100",
      "start": "2026-12-31T19:23:06.000+0100"
     },
     "title": "Veranstaltung\nBetrieb ab Schwarzenbergplatz"
@@ -1772,7 +988,7 @@
      46
     ],
     "time": {
-     "end": "2026-12-31T23:59:59.000+0100",
+     "end": "2027-01-01T02:26:00.000+0100",
      "start": "2026-12-31T19:27:07.000+0100"
     },
     "title": "Veranstaltung\nUmleitung bis Karlsplatz über Stubentor"
@@ -1795,7 +1011,7 @@
      46
     ],
     "time": {
-     "end": "2026-12-31T23:59:59.000+0100",
+     "end": "2027-01-01T02:30:00.000+0100",
      "start": "2026-12-31T19:21:06.000+0100"
     },
     "title": "Veranstaltung\nUmleitung bis Schwarzenbergplatz über Schwedenplatz"
@@ -1818,7 +1034,7 @@
      46
     ],
     "time": {
-     "end": "2026-12-31T23:59:59.000+0100",
+     "end": "2027-01-01T04:22:00.000+0100",
      "start": "2026-12-31T19:23:06.000+0100"
     },
     "title": "Veranstaltung\nBetrieb ab Schwarzenbergplatz"
@@ -1841,7 +1057,7 @@
      47
     ],
     "time": {
-     "end": "2026-12-31T23:59:59.000+0100",
+     "end": "2027-01-01T02:26:00.000+0100",
      "start": "2026-12-31T19:27:07.000+0100"
     },
     "title": "Veranstaltung\nUmleitung bis Karlsplatz über Stubentor"
@@ -1864,7 +1080,7 @@
      47
     ],
     "time": {
-     "end": "2026-12-31T23:59:59.000+0100",
+     "end": "2027-01-01T02:30:00.000+0100",
      "start": "2026-12-31T19:21:06.000+0100"
     },
     "title": "Veranstaltung\nUmleitung bis Schwarzenbergplatz über Schwedenplatz"
@@ -1887,7 +1103,7 @@
      47
     ],
     "time": {
-     "end": "2026-12-31T23:59:59.000+0100",
+     "end": "2027-01-01T04:22:00.000+0100",
      "start": "2026-12-31T19:23:06.000+0100"
     },
     "title": "Veranstaltung\nBetrieb ab Schwarzenbergplatz"
@@ -1910,7 +1126,7 @@
      49
     ],
     "time": {
-     "end": "2026-12-31T23:59:59.000+0100",
+     "end": "2027-01-01T02:26:00.000+0100",
      "start": "2026-12-31T19:27:07.000+0100"
     },
     "title": "Veranstaltung\nUmleitung bis Karlsplatz über Stubentor"
@@ -1933,7 +1149,7 @@
      49
     ],
     "time": {
-     "end": "2026-12-31T23:59:59.000+0100",
+     "end": "2027-01-01T02:24:00.000+0100",
      "start": "2026-12-31T19:25:36.000+0100"
     },
     "title": "Veranstaltung\nZüge halten nach Bellariastraße"
@@ -1956,7 +1172,7 @@
      49
     ],
     "time": {
-     "end": "2026-12-31T23:59:59.000+0100",
+     "end": "2027-01-01T02:30:00.000+0100",
      "start": "2026-12-31T19:21:06.000+0100"
     },
     "title": "Veranstaltung\nUmleitung bis Schwarzenbergplatz über Schwedenplatz"
@@ -1979,7 +1195,7 @@
      49
     ],
     "time": {
-     "end": "2026-12-31T23:59:59.000+0100",
+     "end": "2027-01-01T04:22:00.000+0100",
      "start": "2026-12-31T19:23:06.000+0100"
     },
     "title": "Veranstaltung\nBetrieb ab Schwarzenbergplatz"
@@ -2002,7 +1218,7 @@
      50
     ],
     "time": {
-     "end": "2026-12-31T23:59:59.000+0100",
+     "end": "2027-01-01T02:26:00.000+0100",
      "start": "2026-12-31T19:27:07.000+0100"
     },
     "title": "Veranstaltung\nUmleitung bis Karlsplatz über Stubentor"
@@ -2025,7 +1241,7 @@
      50
     ],
     "time": {
-     "end": "2026-12-31T23:59:59.000+0100",
+     "end": "2027-01-01T02:30:00.000+0100",
      "start": "2026-12-31T19:21:06.000+0100"
     },
     "title": "Veranstaltung\nUmleitung bis Schwarzenbergplatz über Schwedenplatz"
@@ -2048,7 +1264,7 @@
      50
     ],
     "time": {
-     "end": "2026-12-31T23:59:59.000+0100",
+     "end": "2027-01-01T04:22:00.000+0100",
      "start": "2026-12-31T19:23:06.000+0100"
     },
     "title": "Veranstaltung\nBetrieb ab Schwarzenbergplatz"
@@ -2071,7 +1287,7 @@
      51
     ],
     "time": {
-     "end": "2026-12-31T23:59:59.000+0100",
+     "end": "2027-01-01T02:26:00.000+0100",
      "start": "2026-12-31T19:27:07.000+0100"
     },
     "title": "Veranstaltung\nUmleitung bis Karlsplatz über Stubentor"
@@ -2094,7 +1310,7 @@
      51
     ],
     "time": {
-     "end": "2026-12-31T23:59:59.000+0100",
+     "end": "2027-01-01T02:30:00.000+0100",
      "start": "2026-12-31T19:21:06.000+0100"
     },
     "title": "Veranstaltung\nUmleitung bis Schwarzenbergplatz über Schwedenplatz"
@@ -2117,332 +1333,10 @@
      51
     ],
     "time": {
-     "end": "2026-12-31T23:59:59.000+0100",
+     "end": "2027-01-01T04:22:00.000+0100",
      "start": "2026-12-31T19:23:06.000+0100"
     },
     "title": "Veranstaltung\nBetrieb ab Schwarzenbergplatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nGleisschaden",
-    "name": "R530-109",
-    "owner": "WL",
-    "parentName": "R530-109",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "9"
-    ],
-    "relatedStops": [
-     530
-    ],
-    "time": {
-     "end": "2026-12-31T23:53:00.000+0100",
-     "start": "2026-12-31T19:53:39.000+0100"
-    },
-    "title": "Fahrtbehinderung\nGleisschaden"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nGleisschaden",
-    "name": "R531-109",
-    "owner": "WL",
-    "parentName": "R531-109",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "9"
-    ],
-    "relatedStops": [
-     531
-    ],
-    "time": {
-     "end": "2026-12-31T23:53:00.000+0100",
-     "start": "2026-12-31T19:53:39.000+0100"
-    },
-    "title": "Fahrtbehinderung\nGleisschaden"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nGleisschaden",
-    "name": "R532-109",
-    "owner": "WL",
-    "parentName": "R532-109",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "9"
-    ],
-    "relatedStops": [
-     532
-    ],
-    "time": {
-     "end": "2026-12-31T23:53:00.000+0100",
-     "start": "2026-12-31T19:53:39.000+0100"
-    },
-    "title": "Fahrtbehinderung\nGleisschaden"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nGleisschaden",
-    "name": "R533-109",
-    "owner": "WL",
-    "parentName": "R533-109",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "9"
-    ],
-    "relatedStops": [
-     533
-    ],
-    "time": {
-     "end": "2026-12-31T23:53:00.000+0100",
-     "start": "2026-12-31T19:53:39.000+0100"
-    },
-    "title": "Fahrtbehinderung\nGleisschaden"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Gleisschaden\nBetrieb ab Rosensteingasse",
-    "name": "R547-109",
-    "owner": "WL",
-    "parentName": "R547-109",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "9"
-    ],
-    "relatedStops": [
-     547
-    ],
-    "time": {
-     "end": "2026-12-31T23:52:00.000+0100",
-     "start": "2026-12-31T19:52:41.000+0100"
-    },
-    "title": "Gleisschaden\nBetrieb ab Rosensteingasse"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nGleisschaden",
-    "name": "R548-102",
-    "owner": "WL",
-    "parentName": "R548-102",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "2"
-    ],
-    "relatedStops": [
-     548
-    ],
-    "time": {
-     "end": "2026-12-31T23:51:00.000+0100",
-     "start": "2026-12-31T19:52:11.000+0100"
-    },
-    "title": "Fahrtbehinderung\nGleisschaden"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Gleisschaden\nBetrieb ab Rosensteingasse",
-    "name": "R548-109",
-    "owner": "WL",
-    "parentName": "R548-109",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "9"
-    ],
-    "relatedStops": [
-     548
-    ],
-    "time": {
-     "end": "2026-12-31T23:52:00.000+0100",
-     "start": "2026-12-31T19:52:41.000+0100"
-    },
-    "title": "Gleisschaden\nBetrieb ab Rosensteingasse"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nGleisschaden",
-    "name": "R555-144",
-    "owner": "WL",
-    "parentName": "R555-144",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "44"
-    ],
-    "relatedStops": [
-     555
-    ],
-    "time": {
-     "end": "2026-12-31T23:55:00.000+0100",
-     "start": "2026-12-31T19:55:42.000+0100"
-    },
-    "title": "Fahrtbehinderung\nGleisschaden"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Gleisschaden\nBetrieb ab Josefstädter Straße",
-    "name": "R556-102",
-    "owner": "WL",
-    "parentName": "R556-102",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "2"
-    ],
-    "relatedStops": [
-     556
-    ],
-    "time": {
-     "end": "2026-12-31T23:59:00.000+0100",
-     "start": "2026-12-31T19:54:41.000+0100"
-    },
-    "title": "Gleisschaden\nBetrieb ab Josefstädter Straße"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nGleisschaden",
-    "name": "R556-109",
-    "owner": "WL",
-    "parentName": "R556-109",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "9"
-    ],
-    "relatedStops": [
-     556
-    ],
-    "time": {
-     "end": "2026-12-31T23:53:00.000+0100",
-     "start": "2026-12-31T19:53:11.000+0100"
-    },
-    "title": "Fahrtbehinderung\nGleisschaden"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Gleisschaden\nBetrieb ab Josefstädter Straße",
-    "name": "R560-102",
-    "owner": "WL",
-    "parentName": "R560-102",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "2"
-    ],
-    "relatedStops": [
-     560
-    ],
-    "time": {
-     "end": "2026-12-31T23:53:00.000+0100",
-     "start": "2026-12-31T19:54:41.000+0100"
-    },
-    "title": "Gleisschaden\nBetrieb ab Josefstädter Straße"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Gleisschaden\nBetrieb ab Josefstädter Straße",
-    "name": "R561-102",
-    "owner": "WL",
-    "parentName": "R561-102",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "2"
-    ],
-    "relatedStops": [
-     561
-    ],
-    "time": {
-     "end": "2026-12-31T23:53:00.000+0100",
-     "start": "2026-12-31T19:54:41.000+0100"
-    },
-    "title": "Gleisschaden\nBetrieb ab Josefstädter Straße"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Gleisschaden\nBetrieb ab Josefstädter Straße",
-    "name": "R562-102",
-    "owner": "WL",
-    "parentName": "R562-102",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "2"
-    ],
-    "relatedStops": [
-     562
-    ],
-    "time": {
-     "end": "2026-12-31T23:53:00.000+0100",
-     "start": "2026-12-31T19:54:41.000+0100"
-    },
-    "title": "Gleisschaden\nBetrieb ab Josefstädter Straße"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nGleisschaden",
-    "name": "R588-102",
-    "owner": "WL",
-    "parentName": "R588-102",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "2"
-    ],
-    "relatedStops": [
-     588
-    ],
-    "time": {
-     "end": "2026-12-31T23:51:00.000+0100",
-     "start": "2026-12-31T19:52:11.000+0100"
-    },
-    "title": "Fahrtbehinderung\nGleisschaden"
    },
    {
     "alertCause": "undefined alert cause",
@@ -2462,7 +1356,7 @@
      79
     ],
     "time": {
-     "end": "2026-12-31T23:59:59.000+0100",
+     "end": "2027-01-01T04:22:00.000+0100",
      "start": "2026-12-31T19:23:06.000+0100"
     },
     "title": "Veranstaltung\nBetrieb ab Schwarzenbergplatz"
@@ -2485,30 +1379,10 @@
      81
     ],
     "time": {
-     "end": "2026-12-31T23:59:59.000+0100",
+     "end": "2027-01-01T04:00:00.000+0100",
      "start": "2026-12-31T19:23:36.000+0100"
     },
     "title": "Veranstaltung\nKein Betrieb"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Sperre Bahnsteig Richtung Floridsdorf",
-    "name": "S4644",
-    "owner": "WL",
-    "parentName": "S4644",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedStops": [
-     4644
-    ],
-    "time": {
-     "end": "2026-12-31T23:59:00.000+0100",
-     "start": "2026-09-14T04:00:00.000+0200"
-    },
-    "title": "Sperre Bahnsteig Richtung Floridsdorf"
    }
   ]
  },

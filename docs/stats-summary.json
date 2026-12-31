@@ -1,178 +1,64 @@
 {
-  "archive_years": [],
+  "archive_years": [
+    2026
+  ],
   "ausfaelle": {
-    "by_direction": {
-      "Meidling": 1174,
-      "Praterstern": 911
-    },
-    "by_hour": {
-      "00": 46,
-      "01": 10,
-      "02": 3,
-      "03": 2,
-      "04": 40,
-      "05": 80,
-      "06": 94,
-      "07": 127,
-      "08": 159,
-      "09": 101,
-      "10": 97,
-      "11": 87,
-      "12": 72,
-      "13": 76,
-      "14": 84,
-      "15": 127,
-      "16": 97,
-      "17": 119,
-      "18": 113,
-      "19": 141,
-      "20": 109,
-      "21": 113,
-      "22": 100,
-      "23": 88
-    },
-    "by_line": {
-      "CJX9": 485,
-      "R3": 22,
-      "R4": 1,
-      "REX1": 156,
-      "REX2": 6,
-      "REX3": 195,
-      "REX92": 3,
-      "S1": 513,
-      "S2": 304,
-      "S3": 251,
-      "S4": 149
-    },
-    "by_weekday": {
-      "Di": 316,
-      "Do": 361,
-      "Fr": 413,
-      "Mi": 344,
-      "Mo": 306,
-      "Sa": 165,
-      "So": 180
-    },
-    "total": 2085
+    "by_direction": {},
+    "by_hour": {},
+    "by_line": {},
+    "by_weekday": {},
+    "total": 0
   },
-  "generated_at": "2026-12-31T23:30:46+01:00",
+  "generated_at": "2027-01-01T00:01:08+01:00",
   "schema_version": 1,
   "stammstrecke": {
-    "avg_delay_minutes": 0.82,
-    "by_direction": {
-      "Meidling": 9383,
-      "Praterstern": 3830
-    },
-    "by_hour_avg": {
-      "00": 0.76,
-      "01": 2.03,
-      "02": 1.32,
-      "03": 0.92,
-      "04": 0.68,
-      "05": 1.06,
-      "06": 0.74,
-      "07": 0.72,
-      "08": 1.0,
-      "09": 0.86,
-      "10": 0.79,
-      "11": 0.67,
-      "12": 0.59,
-      "13": 0.5,
-      "14": 0.63,
-      "15": 1.07,
-      "16": 0.82,
-      "17": 0.96,
-      "18": 0.87,
-      "19": 0.86,
-      "20": 0.9,
-      "21": 0.47,
-      "22": 0.63,
-      "23": 0.8
-    },
-    "by_weekday_avg": {
-      "Di": 0.84,
-      "Do": 0.83,
-      "Fr": 0.88,
-      "Mi": 1.07,
-      "Mo": 0.94,
-      "Sa": 0.6,
-      "So": 0.61
-    },
+    "avg_delay_minutes": 0.0,
+    "by_direction": {},
+    "by_hour_avg": {},
+    "by_weekday_avg": {},
     "coverage": {
       "corridor_silence_hours": 8.0,
       "directions": {
         "Meidling": {
-          "last_seen": "2026-12-31T23:17:00+01:00",
+          "last_seen": "2026-12-31T23:47:00+01:00",
           "peer_rows_since": 0,
           "rows_in_window": 1152
         },
         "Praterstern": {
           "last_seen": "2026-08-14T13:57:00+02:00",
-          "peer_rows_since": 5533,
+          "peer_rows_since": 5534,
           "rows_in_window": 0
         }
       },
       "peer_rows_required": 6,
       "poll": {
-        "last_success": "2026-12-31T23:30:37+01:00",
+        "last_success": "2027-01-01T00:00:51+01:00",
         "stale_hours": 3.0
       },
       "silence_hours": 1.0,
       "window_days": 30
     },
     "live": {
-      "avg_delay_minutes": 0.0,
-      "observations": 2,
+      "avg_delay_minutes": null,
+      "observations": 0,
       "window_minutes": 60
     },
-    "max_delay_minutes": 203.0,
-    "threshold_exceedances": 167,
+    "max_delay_minutes": 0.0,
+    "threshold_exceedances": 0,
     "threshold_minutes": 9.0,
-    "total_observations": 13213
+    "total_observations": 0
   },
   "stoerungen": {
     "by_hour": {
-      "00": 303,
-      "01": 144,
-      "02": 48,
-      "03": 35,
-      "04": 100,
-      "05": 193,
-      "06": 231,
-      "07": 279,
-      "08": 395,
-      "09": 376,
-      "10": 397,
-      "11": 413,
-      "12": 442,
-      "13": 479,
-      "14": 494,
-      "15": 507,
-      "16": 527,
-      "17": 458,
-      "18": 479,
-      "19": 377,
-      "20": 296,
-      "21": 248,
-      "22": 225,
-      "23": 206
+      "00": 1
     },
     "by_provider": {
-      "Stadt Wien – Baustellen": 180,
-      "VOR/VAO": 13,
-      "Wiener Linien": 7092,
-      "ÖBB": 367
+      "Wiener Linien": 1
     },
     "by_weekday": {
-      "Di": 1131,
-      "Do": 1293,
-      "Fr": 1234,
-      "Mi": 1157,
-      "Mo": 1033,
-      "Sa": 981,
-      "So": 823
+      "Fr": 1
     },
-    "total": 7652
+    "total": 1
   },
-  "year": 2026
+  "year": 2027
 }

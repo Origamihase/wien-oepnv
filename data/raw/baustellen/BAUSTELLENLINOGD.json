@@ -26,6 +26,29 @@
   {
    "geometry": {
     "first_position": [
+     16.29053409,
+     48.20637498
+    ],
+    "type": "LineString"
+   },
+   "properties": {
+    "ANSPRECHPERSON": "Gerhard Baumann",
+    "ANSPRECHPERSON_TEL": "Tel.: 050128/32740",
+    "ANTRAGSTELLER": "Wiener Netze - Bereich Fernwärme",
+    "BEHINDERUNGSART": "Rohrlegung",
+    "BEZEICHNUNG": "Ameisbachzeile von Kreuzung Flötzersteig bis Kreuzung Demuthgasse und Hansl-Schmid-Weg",
+    "BEZIRK": 14,
+    "GISCODE": 1,
+    "GISCODE_TXT": "P90 Baustellen",
+    "OBJEKT_BEGINN": "2027-01-10Z",
+    "OBJEKT_ENDE": "2027-12-31Z",
+    "PRESSETEXT": "Die Arbeiten erfolgen bei Tag und Nacht. Es ist eine mind. 3,5m breite Restfahrbahn freizuhalten.<br>Bau einer Fernwärmeleitung",
+    "SE_ANNO_CAD_DATA": null
+   }
+  },
+  {
+   "geometry": {
+    "first_position": [
      16.40052808,
      48.21792973
     ],
@@ -89,29 +112,6 @@
     "OBJEKT_BEGINN": "2026-05-11Z",
     "OBJEKT_ENDE": "2027-05-26Z",
     "PRESSETEXT": "Bauphase 2b von 4 (07.09.2026 bis 21.09.2026): Bauabschnitt Brünner Straße zwischen Bahnsteggasse und Katsushikastraße: Der Individualverkehr wird über die fertiggestellte Fahrbahn geführt. Die Arbeiten erfolgen im Gehsteigbereich und im Parkstreifen.NEU Bauphase 3 von 4 (22.09.2026 bis Ende April 2027): Bauabschnitt Brünner Straße zwischen Schloßhofer Straße und Bahnsteggasse: In Fahrtrichtung stadtauswärts wird im Baustellenbereich der Verkehr über das richtungsführende Gleis umgeleitet. Die Arbeiten werden abschnittsweise durchgeführt.",
-    "SE_ANNO_CAD_DATA": null
-   }
-  },
-  {
-   "geometry": {
-    "first_position": [
-     16.29130902,
-     48.20685534
-    ],
-    "type": "LineString"
-   },
-   "properties": {
-    "ANSPRECHPERSON": "Gerhard Baumann",
-    "ANSPRECHPERSON_TEL": "Tel.: 050128/32740",
-    "ANTRAGSTELLER": "Wiener Netze - Bereich Fernwärme",
-    "BEHINDERUNGSART": "Rohrlegung",
-    "BEZEICHNUNG": "Flötzersteig von Ameisbachzeilebrücke bis Joachimsthalerplatz und Montleartstraße",
-    "BEZIRK": 16,
-    "GISCODE": 1,
-    "GISCODE_TXT": "P90 Baustellen",
-    "OBJEKT_BEGINN": "2026-06-09Z",
-    "OBJEKT_ENDE": "2026-12-31Z",
-    "PRESSETEXT": "Die Arbeiten erfolgen bei Tag und Nacht. Ein Fahrstreifen je Fahrtrichtung bleibt aufrecht.",
     "SE_ANNO_CAD_DATA": null
    }
   },
@@ -572,29 +572,6 @@
     "OBJEKT_BEGINN": "2026-07-05Z",
     "OBJEKT_ENDE": "2027-12-31Z",
     "PRESSETEXT": "Derrechte Fahrstreifen wird in Fahrtrichtung stadteinwärts gesperrt. Die restlichenFahrstreifen werden mittels Fahrbahnverschwenk aufrechtgehalten.",
-    "SE_ANNO_CAD_DATA": null
-   }
-  },
-  {
-   "geometry": {
-    "first_position": [
-     16.35392481,
-     48.18571978
-    ],
-    "type": "LineString"
-   },
-   "properties": {
-    "ANSPRECHPERSON": "Kundentelefon Wiener Linien",
-    "ANSPRECHPERSON_TEL": "Tel.: 01-7909/100",
-    "ANTRAGSTELLER": "Wiener Linien GmbH & Co KG",
-    "BEHINDERUNGSART": "U-Bahnbau",
-    "BEZEICHNUNG": "Siebenbrunnengasse von Kreuzung Siebenbrunnenplatz und Reinprechtsdorfer Straße bis 44",
-    "BEZIRK": 5,
-    "GISCODE": 1,
-    "GISCODE_TXT": "P90 Baustellen",
-    "OBJEKT_BEGINN": "2021-02-28Z",
-    "OBJEKT_ENDE": "2026-12-31Z",
-    "PRESSETEXT": "Die Siebenbrunnengasse wird zwischen der Reinprechtsdorfer Straße und der Spengergasse bei gleichzeitigerAufhebung der Einbahn im gegenständlichen Bereich für den Fahrzeugverkehr gesperrt, wobei die Zufahrt in die Siebenbrunnengasse von Seite der Spengergasse bis hin zu ON 44 gestattet ist. Die Stöbergasse wird auch zwischen der Högelmüllergasse und der Siebenbrunnengasse als Sackgasse ausgebildet. Detaillierte Informationen über das Bauvorhaben U2 / U5 können über die Ombudsstelle des jeweils betroffenen U-Bahnabschnittes eingeholt werden.",
     "SE_ANNO_CAD_DATA": null
    }
   },
