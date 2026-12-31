@@ -168,3 +168,32 @@ def test_one_error_in_two_texts_of_an_item_counts_once(tmp_path: Path) -> None:
            "begruendung": "y"}
     verdict = kw.verify(_answer({**one, "nr": 1}, {**one, "nr": 2}), prep)
     assert len(verdict.findings) == 1
+
+
+def test_a_time_line_alone_is_f2_only_under_a_title_without_a_measure(tmp_path: Path) -> None:
+    """Operator decision 2026-12-31 „Feed bleibt, Wächter schweigt“ (issue #2292)."""
+    _write_repo(tmp_path)
+    de = [("11: Züge halten bei Linie O Richtung Raxstraße", "[Seit 14:44]", "g1"),
+          ("5B: Bauarbeiten", "[Seit heute]", "g2"),
+          ("62A: Haltestelle verlegt zur Rosengasse 3", "[Heute]", "g3"),
+          ("U2: Kein Betrieb", "Wegen eines schadhaften Zuges zwischen … [Seit 14:16]", "g9")]
+    en = [("11: Trains stop at line O towards Raxstraße", "[Since 14:44]", "g1"),
+          ("5B: Construction works", "[Since today]", "g2"),
+          ("62A: Stop relocated to Rosengasse 3", "[Today]", "g3"),
+          ("U2: No service", "Due to a damaged train between … [Since 14:16]", "g9")]
+    _write_feeds(tmp_path, de, en)
+    read, listing = kw.working_tree_reader(tmp_path)
+    prep = kw.prepare([kw.Snapshot("abc1234", "", read, listing)], "abc1234")
+    base = {"klasse": "F2", "erwartet": "x", "begruendung": "y"}
+    for nr, feed, quote, word in ((1, "DE", "[Seit 14:44]", "halten"), (1, "EN", "[Since 14:44]", "stop"),
+                                  (3, "DE", "[Heute]", "verlegt"), (3, "EN", "[Today]", "relocated")):
+        verdict = kw.verify(_answer({**base, "nr": nr, "feed": feed, "feed_zitat": quote}, geprueft=(1, 2, 3, 4)), prep)
+        assert not verdict.findings, (nr, feed)
+        assert "Titel nennt die Maßnahme" in verdict.rejected[0].grund and word in verdict.rejected[0].grund
+    for feed, quote in (("DE", "[Seit heute]"), ("EN", "[Since today]")):
+        verdict = kw.verify(_answer({**base, "nr": 2, "feed": feed, "feed_zitat": quote}, geprueft=(1, 2, 3, 4)), prep)
+        assert [f.klasse for f in verdict.findings] == ["F2"], feed
+    # A title with a measure says nothing about a text that is more than the time line.
+    cut = kw.verify(_answer({**base, "nr": 4, "feed": "DE", "feed_zitat": "Zuges zwischen …"},
+                            geprueft=(1, 2, 3, 4)), prep)
+    assert [f.klasse for f in cut.findings] == ["F2"]

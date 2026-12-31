@@ -135,6 +135,28 @@ def _measure_before_cut(quote: str, description: str, feed: str) -> str:
     return ""
 
 
+# A relocation's measure is its new stop, which a title says with this word („Haltestelle verlegt zur …“).
+_TITLE_RELOCATION = {"DE": ("verleg",), "EN": ("relocat", "moved")}
+
+
+def _measure_in_title(title: str, description: str, feed: str) -> str:
+    """The measure word of a title over a text that is only its time line; empty when there is none or more text.
+
+    WL's display text whole in the title („11: Züge halten bei Linie O Richtung Raxstraße“) leaves the
+    text only its time line, since a text that repeats the title falls away (since 19.09.2026). Operator
+    decision 2026-12-31 „Feed bleibt, Wächter schweigt“: that is no F2 while the title names the measure;
+    „5B: Bauarbeiten“ over „[Seit heute]“ names none and stays one.
+    """
+    if _body_and_time_line(description)[0].strip():
+        return ""
+    head = title.split(": ", 1)[1] if ": " in title else title
+    for stem in (*CORE_WORDS[feed], *_TITLE_RELOCATION[feed]):
+        match = re.search(rf"\S*{re.escape(stem)}\S*", head, re.IGNORECASE)
+        if match:
+            return match.group(0).strip(".,;:*")
+    return ""
+
+
 def _contains(haystack: str, quote: str) -> bool:
     needle = normalize(quote).strip("„“\"' ")
     return len(needle) >= MIN_QUOTE_CHARS and needle in normalize(haystack)
@@ -176,6 +198,10 @@ def _quote_error(finding: Finding, item: FeedItem) -> str:
         word = _measure_before_cut(finding.feed_zitat, description, feed)
         if word:
             return f"Kernaussage „{word}“ steht vor der Kürzung; eine Kürzung dahinter ist entschieden"
+        title = item.title if feed == "DE" else item.en_title or ""
+        word = _measure_in_title(title, description, feed)
+        if word:
+            return f"Der Titel nennt die Maßnahme „{word}“; ein Text nur aus der Zeitzeile darunter ist entschieden"
     return ""
 
 

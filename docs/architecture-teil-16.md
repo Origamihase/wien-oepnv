@@ -101,7 +101,11 @@ Feed übersetzt das Ergebnis.
   Punkt im Feed. Verliert ein Titel nur sein Schlusszeichen, wiederholt der Text
   ihn nicht (`_summary_duplicates_title` in `src/feed_build/item_format.py`):
   WLs „18: Gasrohrgebr. Kein Halt!!!“ vom 04.05.2026 ergäbe sonst „18:
-  Gasrohrgebr. Kein Halt“ über „Gasrohrgebr. Kein Halt!!!“.
+  Gasrohrgebr. Kein Halt“ über „Gasrohrgebr. Kein Halt!!!“. Steht eine
+  WL-Anzeige so ganz im Titel, bleibt vom Text nur die Zeitzeile („11: Züge
+  halten bei Linie O Richtung Raxstraße“ über „[Seit 14:44]“);
+  Betreiberentscheidung 2026-12-31 „Feed bleibt, Wächter schweigt“: der
+  KI-Wächter meldet das nur, wenn der Titel keine Maßnahme nennt.
 * Der erste Satz eines Abschnitts, wenn wiederholte Linienabschnitte
   zusammengelegt werden (`_lead_end` in `src/feed_build/wl_measures.py`): Er
   endet nicht an „4.“. WLs Text vom 08.07.2026 („Linie 11: Kein Betrieb

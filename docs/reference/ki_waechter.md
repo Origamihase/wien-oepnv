@@ -72,7 +72,7 @@ Geschlossene Liste, gleich wie im letzten Jules-Prompt vom 2026-10-30:
 | Klasse | Inhalt | Feed |
 | --- | --- | --- |
 | F1 | dieselbe Sache zweimal (dieselben Linien vor dem Doppelpunkt; zwei Linien, die ein Vorfall trifft, sind zwei Meldungen) | DE, zwei Meldungen mit je einem Zitat, gleichzeitig im Feed |
-| F2 | Kernaussage abgeschnitten (nur bei einem gekürzten oder abgebrochenen Text; die Kernaussage ist die Maßnahme, bei einer Verlegung die neue Haltestelle jeder angefangenen Richtung), oder der Text besteht nur aus der Zeitzeile | DE oder EN |
+| F2 | Kernaussage abgeschnitten (nur bei einem gekürzten oder abgebrochenen Text; die Kernaussage ist die Maßnahme, bei einer Verlegung die neue Haltestelle jeder angefangenen Richtung), oder der Text besteht nur aus der Zeitzeile und der Titel nennt keine Maßnahme | DE oder EN |
 | F3 | eine Quelle nennt einen Fakt anders als der Feed (Titel und Text der Quelle zählen; ohne eigenes Ereignis kein F3; was der Feed weglässt oder was keine Quelle nennt, ist kein F3) | DE, mit wörtlichem Quellzitat |
 | F4 | Titel widerspricht dem Text (Folgen wie „Fahrtbehinderung“ sind keine Ursachen) | DE, zählt einmal für beide Sprachen (seit 05.11.2026) |
 | F5 | kaputter Text (geklebte Wörter und fehlende Leerzeichen, auch „46:Umleitung“ und auch, wenn die Quelle so schreibt; HTML-, Platzhalterreste, Doppelungen, deutsche Zahl mit Dezimalpunkt; ein anders geschriebenes Wort, das genauso in der Quelle steht, ist ein Tippfehler des Betreibers) | DE oder EN |
@@ -96,7 +96,7 @@ Stammstrecken-Meldung hat keine Quelle; woran WL-Störung, Ticker, Hinweis
 und Tafel zu erkennen sind), dann den Grundsatz (Zweifel ist eine fehlende
 Quelle oder ein mehrdeutiger Sinn, nicht ein bestandener Ja/Nein-Test), die
 Fundklassen mit Beispielen und die Zuordnung in fester Reihenfolge, wenn
-mehrere passen (ein Text nur aus der Zeitzeile ist F2; an der Kürzung gibt
+mehrere passen (ein Text nur aus der Zeitzeile unter einem Titel ohne Maßnahme ist F2; an der Kürzung gibt
 es nur F2 oder nichts, einzige Ausnahme ein vor dem „…“ falsch übersetztes
 Wort als F6; ein Abbruch ist F2 oder F5; eine Stelle, die nur im Englischen
 falsch ist, F5 oder F6; kaputtes Deutsch F5; Titel gegen Text F4 vor einem
@@ -163,6 +163,14 @@ bevor er zählt:
   entschieden („Wortweise bleibt“, 05.11.2026); das Modell meldete sie in vier
   von acht Fassungen des Prompts trotzdem. Ein Zitat auf „→ …“ bleibt F2, weil
   die neue Haltestelle einer angefangenen Richtung die Kernaussage ist.
+- Ein F2 zu einem Text nur aus der Zeitzeile ist verworfen, wenn der Titel
+  derselben Sprache ein Maßnahmenwort (`CORE_WORDS`) oder eine Verlegung
+  („verlegt“, englisch „relocated“/„moved“) nennt (`_measure_in_title`):
+  Eine WL-Anzeige steht dann ganz im Titel, und ihr gleicher Text fällt seit
+  19.09.2026 als Wiederholung weg („11: Züge halten bei Linie O Richtung
+  Raxstraße“ über „[Seit 14:44]“, Issue #2292). Betreiberentscheidung
+  2026-12-31: „Feed bleibt, Wächter schweigt“. „5B: Bauarbeiten“ über
+  „[Seit heute]“ (Issue #2170) nennt keine Maßnahme und bleibt F2.
 - F3: Das Quellzitat steht wörtlich in den Quellen dieser Meldung.
 - F1: Die zweite Meldung hat eine andere GUID, stand gleichzeitig im Feed,
   enthält ihr Zitat, und ihr Titel nennt dieselben Linien vor dem Doppelpunkt
