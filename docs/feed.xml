@@ -8,7 +8,7 @@
     <atom:link rel="self" type="application/rss+xml" href="https://origamihase.github.io/wien-oepnv/feed.xml" />
     <language>de</language>
     <copyright>Inoffizielles Projekt ohne Verbindung zu Wiener Linien, ÖBB, Stadt Wien und VOR/VAO; maßgeblich sind die verlinkten Originalmeldungen. Code: MIT-Lizenz. Die Meldungstexte bleiben bei ihren Quellen und sind für den Feed gekürzt und bearbeitet: Wiener Linien und Stadt Wien – data.wien.gv.at (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/), ÖBB (© ÖBB, keine offene Lizenz). GeoRSS-Koordinaten: Datenquelle: ÖBB-Infrastruktur AG (https://infrastruktur.oebb.at/de/; GeoNetz, CC BY 3.0 AT, https://creativecommons.org/licenses/by/3.0/at/deed.de), Wiener Linien (OGD-Haltestellen) und Stadt Wien – data.wien.gv.at (CC BY 4.0). Stammstrecken-Daten: Grundlage ist der VAO-„Start“-Zugang der Verkehrsauskunft Österreich VAO GmbH. Details: https://github.com/Origamihase/wien-oepnv/blob/main/NOTICE.md</copyright>
-    <lastBuildDate>Thu, 31 Dec 2026 12:01:09 +0100</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 12:32:18 +0100</lastBuildDate>
     <ttl>15</ttl>
     <item>
       <title><![CDATA[42: Falschparker]]></title>
@@ -72,24 +72,10 @@
       <enclosure url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" length="281823" type="image/jpeg" />
       <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
       <ext:first_seen>Thu, 31 Dec 2026 10:04:51 +0100</ext:first_seen>
-      <ext:starts_at>Thu, 31 Dec 2026 09:55:10 +0100</ext:starts_at>
+      <ext:starts_at>Thu, 31 Dec 2026 12:03:53 +0100</ext:starts_at>
       <ext:ends_at>Thu, 31 Dec 2026 14:00:00 +0100</ext:ends_at>
-      <description>Betrieb ab Karlsplatz, Hintere Zollamtsstraße. [Seit 09:50]</description>
-      <content:encoded><![CDATA[Betrieb ab Karlsplatz, Hintere Zollamtsstraße.<br/>[Seit 09:50]]]></content:encoded>
-    </item>
-    <item>
-      <title><![CDATA[D: Silvesterlauf, Silversterlauf]]></title>
-      <link>https://www.wienerlinien.at/betriebsinfo</link>
-      <guid isPermaLink="false">dde7002a68462d0f496a4ddac1223ee95364b7179d8bd37b538fa9a633f230e7</guid>
-      <pubDate>Thu, 31 Dec 2026 09:44:39 +0100</pubDate>
-      <source url="https://www.wienerlinien.at/betriebsinfo">Wiener Linien</source>
-      <enclosure url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" length="281823" type="image/jpeg" />
-      <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
-      <ext:first_seen>Thu, 31 Dec 2026 10:04:51 +0100</ext:first_seen>
-      <ext:starts_at>Thu, 31 Dec 2026 09:44:39 +0100</ext:starts_at>
-      <ext:ends_at>Thu, 31 Dec 2026 14:30:00 +0100</ext:ends_at>
-      <description>Silvesterlauf: Betrieb ab Schwarzenbergplatz. Silversterlauf: Züge halten gegenüber bei Schottenring 15; Betrieb ab Börse. [Seit 09:44]</description>
-      <content:encoded><![CDATA[Silvesterlauf: Betrieb ab Schwarzenbergplatz. Silversterlauf: Züge halten gegenüber bei Schottenring 15; Betrieb ab Börse.<br/>[Seit 09:44]]]></content:encoded>
+      <description>Betrieb ab Karlsplatz, Julius-Raab-Platz, Hintere Zollamtsstraße. [Seit 09:50]</description>
+      <content:encoded><![CDATA[Betrieb ab Karlsplatz, Julius-Raab-Platz, Hintere Zollamtsstraße.<br/>[Seit 09:50]]]></content:encoded>
     </item>
     <item>
       <title><![CDATA[2: Silvesterlauf]]></title>
@@ -106,6 +92,20 @@
       <content:encoded><![CDATA[Betrieb ab Parlament, Volkstheater; Züge halten bei Linien 46 und 49, bei Steig C, in der Heinestraße; Betrieb ab Schwedenplatz, Heinestraße.<br/>[Seit 09:42]]]></content:encoded>
     </item>
     <item>
+      <title><![CDATA[D: Silvesterlauf, Silversterlauf, Züge Richtung]]></title>
+      <link>https://www.wienerlinien.at/betriebsinfo</link>
+      <guid isPermaLink="false">dde7002a68462d0f496a4ddac1223ee95364b7179d8bd37b538fa9a633f230e7</guid>
+      <pubDate>Thu, 31 Dec 2026 09:40:38 +0100</pubDate>
+      <source url="https://www.wienerlinien.at/betriebsinfo">Wiener Linien</source>
+      <enclosure url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" length="281823" type="image/jpeg" />
+      <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
+      <ext:first_seen>Thu, 31 Dec 2026 10:04:51 +0100</ext:first_seen>
+      <ext:starts_at>Thu, 31 Dec 2026 09:40:38 +0100</ext:starts_at>
+      <ext:ends_at>Thu, 31 Dec 2026 14:30:00 +0100</ext:ends_at>
+      <description>Silvesterlauf: Betrieb ab Börse, Schwarzenbergplatz. Silversterlauf: Betrieb ab Börse. [Seit 09:40]</description>
+      <content:encoded><![CDATA[Silvesterlauf: Betrieb ab Börse, Schwarzenbergplatz. Silversterlauf: Betrieb ab Börse.<br/>[Seit 09:40]]]></content:encoded>
+    </item>
+    <item>
       <title><![CDATA[71/1A/2A/3A: Silvesterlauf]]></title>
       <link>https://www.wienerlinien.at/betriebsinfo</link>
       <guid isPermaLink="false">b94db03ee9c0620f7aea58ec10b72e1cd08e5bb930ecc38719f06163315081d6</guid>
@@ -120,20 +120,7 @@
       <content:encoded><![CDATA[Kein Betrieb; 71: Betrieb ab Schwarzenbergplatz.<br/>[Seit 07:35]]]></content:encoded>
     </item>
     <item>
-      <title><![CDATA[31: Veranstaltung]]></title>
-      <link>https://www.wienerlinien.at/betriebsinfo</link>
-      <guid isPermaLink="false">4d8a60fe376f247af6a41dbd1a06bce2249b16dff40bc1f34aea90550ae3bcb3</guid>
-      <pubDate>Thu, 31 Dec 2026 11:10:00 +0100</pubDate>
-      <source url="https://www.wienerlinien.at/betriebsinfo">Wiener Linien</source>
-      <enclosure url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" length="281823" type="image/jpeg" />
-      <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
-      <ext:first_seen>Thu, 31 Dec 2026 11:10:00 +0100</ext:first_seen>
-      <ext:starts_at>Thu, 31 Dec 2026 11:10:00 +0100</ext:starts_at>
-      <description>Unregelmäßige Intervalle in beiden Richtungen. Grund: Veranstaltung. [Seit heute]</description>
-      <content:encoded><![CDATA[Unregelmäßige Intervalle in beiden Richtungen. Grund: Veranstaltung.<br/>[Seit heute]]]></content:encoded>
-    </item>
-    <item>
-      <title><![CDATA[1/2/71/D/1A/2A/3A: Veranstaltung]]></title>
+      <title><![CDATA[1/71/D/1A/2A/3A: Veranstaltung]]></title>
       <link>https://www.wienerlinien.at/betriebsinfo</link>
       <guid isPermaLink="false">fb6443854147bd01e4fb821fe541dcf6264f0cb29de851d72e70e429557e1ed3</guid>
       <pubDate>Thu, 31 Dec 2026 09:46:00 +0100</pubDate>
@@ -142,8 +129,22 @@
       <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
       <ext:first_seen>Thu, 31 Dec 2026 10:04:51 +0100</ext:first_seen>
       <ext:starts_at>Thu, 31 Dec 2026 09:46:00 +0100</ext:starts_at>
-      <description>Umleitung in beiden Richtungen zwischen Julius-Raab-Platz und Karlsplatz über Stubentor und Schwarzenbergplatz. Linie 2: Kein Betrieb zwischen Parlament, Volkstheater … [Seit heute]</description>
-      <content:encoded><![CDATA[Umleitung in beiden Richtungen zwischen Julius-Raab-Platz und Karlsplatz über Stubentor und Schwarzenbergplatz. Linie 2: Kein Betrieb zwischen Parlament, Volkstheater …<br/>[Seit heute]]]></content:encoded>
+      <description>Umleitung in beiden Richtungen zwischen Julius-Raab-Platz und Karlsplatz über Stubentor und Schwarzenbergplatz. Linie D: Umleitung in beiden Richtungen … [Seit heute]</description>
+      <content:encoded><![CDATA[Umleitung in beiden Richtungen zwischen Julius-Raab-Platz und Karlsplatz über Stubentor und Schwarzenbergplatz. Linie D: Umleitung in beiden Richtungen …<br/>[Seit heute]]]></content:encoded>
+    </item>
+    <item>
+      <title><![CDATA[1/2/71/D: Demonstration am 01.01.2027]]></title>
+      <link>https://www.wienerlinien.at/betriebsinfo</link>
+      <guid isPermaLink="false">125a9a28397ed812a87e9c69d5980e66b2dd26810addf6935cae41707298b3e0</guid>
+      <pubDate>Tue, 29 Dec 2026 11:34:00 +0100</pubDate>
+      <source url="https://www.wienerlinien.at/betriebsinfo">Wiener Linien</source>
+      <enclosure url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" length="281823" type="image/jpeg" />
+      <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
+      <ext:first_seen>Thu, 31 Dec 2026 00:00:56 +0100</ext:first_seen>
+      <ext:starts_at>Fri, 01 Jan 2027 00:00:00 +0100</ext:starts_at>
+      <ext:ends_at>Sat, 02 Jan 2027 16:00:00 +0100</ext:ends_at>
+      <description>Wegen einer Demonstration auf der Ringstraße und am Rennweg kann es zu Verkehrsmaßnahmen kommen. [Ab Fr 01.01.2027 bis Sa 02.01.2027]</description>
+      <content:encoded><![CDATA[Wegen einer Demonstration auf der Ringstraße und am Rennweg kann es zu Verkehrsmaßnahmen kommen.<br/>[Ab Fr 01.01.2027 bis Sa 02.01.2027]]]></content:encoded>
     </item>
   </channel>
 </rss>

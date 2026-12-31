@@ -1,12 +1,12 @@
 {
  "version": 1,
  "description": "Feed-Wächter (scripts/feed_watch.py): the rules the last Update run broke, with the state the next run needs. A finding is a note; the feed is never changed. See docs/reference/feed_watch.md.",
- "updated": "2026-12-31T11:01:26.919975+00:00",
- "built": "2026-12-31T12:01:09+01:00",
+ "updated": "2026-12-31T11:32:30.015270+00:00",
+ "built": "2026-12-31T12:32:18+01:00",
  "findings": [],
  "rules": {},
  "previous_feed": {
-  "built": "2026-12-31T12:01:09+01:00",
+  "built": "2026-12-31T12:32:18+01:00",
   "items": [
    {
     "title": "42: Falschparker",
@@ -29,49 +29,29 @@
     "time_line": "Seit 09:50"
    },
    {
-    "title": "D: Silvesterlauf, Silversterlauf",
-    "time_line": "Seit 09:44"
-   },
-   {
     "title": "2: Silvesterlauf",
     "time_line": "Seit 09:42"
+   },
+   {
+    "title": "D: Silvesterlauf, Silversterlauf, Züge Richtung",
+    "time_line": "Seit 09:40"
    },
    {
     "title": "71/1A/2A/3A: Silvesterlauf",
     "time_line": "Seit 07:35"
    },
    {
-    "title": "31: Veranstaltung",
+    "title": "1/71/D/1A/2A/3A: Veranstaltung",
     "time_line": "Seit heute"
    },
    {
-    "title": "1/2/71/D/1A/2A/3A: Veranstaltung",
-    "time_line": "Seit heute"
+    "title": "1/2/71/D: Demonstration am 01.01.2027",
+    "time_line": "Ab Fr 01.01.2027 bis Sa 02.01.2027"
    }
   ]
  },
  "seit_zu_frueh": [],
  "samples": [
-  {
-   "t": "2026-12-24T11:05:21.070704+00:00",
-   "raw": {
-    "wl-stoerungen": 32,
-    "wl-hinweise": 41,
-    "oebb": 138,
-    "baustellen-linien": 27,
-    "baustellen-punkte": 7
-   },
-   "discarded": {
-    "wl": 9,
-    "oebb": 114,
-    "baustellen": 30
-   },
-   "cache": {
-    "baustellen": 2,
-    "oebb": 11,
-    "wl": 41
-   }
-  },
   {
    "t": "2026-12-24T11:56:01.413354+00:00",
    "raw": {
@@ -6791,17 +6771,39 @@
     "oebb": 11,
     "wl": 59
    }
+  },
+  {
+   "t": "2026-12-31T11:32:30.015270+00:00",
+   "raw": {
+    "wl-stoerungen": 99,
+    "wl-hinweise": 41,
+    "oebb": 150,
+    "baustellen-linien": 27,
+    "baustellen-punkte": 7
+   },
+   "discarded": {
+    "wl": 7,
+    "oebb": 127,
+    "baustellen": 30
+   },
+   "cache": {
+    "baustellen": 2,
+    "oebb": 11,
+    "wl": 61
+   }
   }
  ],
  "fetch": {
   "wl": {
-   "last_ok": "2026-12-31T11:01:26.919975+00:00"
+   "last_ok": "2026-12-31T11:32:30.015270+00:00"
   },
   "oebb": {
-   "last_ok": "2026-12-31T11:01:26.919975+00:00"
+   "last_ok": "2026-12-31T11:32:30.015270+00:00"
   },
   "baustellen": {
-   "last_ok": "2026-12-31T11:01:26.919975+00:00"
+   "last_ok": "2026-12-31T11:01:26.919975+00:00",
+   "last_exit": 124,
+   "failing_since": "2026-12-31T11:32:30.015270+00:00"
   }
  }
 }
