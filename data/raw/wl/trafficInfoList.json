@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261231-0014-F01, I20261231-0019-F01-F01"
+    "trafficInfoNameList": "I20261231-0014-F01"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R293-474, R3886-480, R2915-401, R2904-401, R2910-401, R2388-402, R2922-402, R2915-402, R2922-403, R2904-403, R2947-403, R2940-403, R2915-403, R2920-403, S4644"
+    "trafficInfoNameList": "R293-474, R3886-480, R2910-401, R2915-401, R2904-401, R2388-402, R2922-402, R2915-402, R2920-403, R2922-403, R2940-403, R2947-403, R2904-403, R2915-403, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -69,54 +69,6 @@
      "start": "2026-12-31T14:22:00.000+0100"
     },
     "title": "U6: Schadhaftes Fahrzeug"
-   },
-   {
-    "alertCause": "defective vehicle",
-    "alertCauseId": 53,
-    "attributes": {
-     "relatedLineTypes": {
-      "7A": "ptBusCity"
-     }
-    },
-    "description": "Linie 7A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 7A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 7A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 7A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "7A: Schadhafter LKW"
-      }
-     }
-    ],
-    "name": "I20261231-0019-F01-F01",
-    "owner": "WL",
-    "parentName": "I20261231-0019",
-    "priority": "1",
-    "reasonId": 19,
-    "reasonName": "Schadhafter LKW",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "7A"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 407,
-      "lineName": "7A",
-      "vehicleType": "ptBusCity"
-     }
-    ],
-    "relatedStops": [
-     713
-    ],
-    "status": "active",
-    "time": {
-     "created": "2026-12-31T16:12:00.000+0100",
-     "end": "2026-12-31T16:44:00.000+0100",
-     "lastUpdate": "2026-12-31T16:12:00.000+0100",
-     "start": "2026-12-31T15:14:00.000+0100"
-    },
-    "title": "7A: Schadhafter LKW"
    },
    {
     "alertCause": "undefined alert cause",
