@@ -1,6 +1,173 @@
 {
  "version": 1,
  "description": "Display-board tickers (stoerungkurz) of Wiener-Linien incidents WL marked resolved. src/providers/wl_resolved.py drops them while WL still sends them; key = name|start|title. owners: name|start of each ticker -> the incident its start dates, the ticker's title then and, for a ticker rewritten for a newer incident, that incident's begin (rewritten_starts).",
- "tickers": [],
- "owners": {}
+ "tickers": [
+  {
+   "key": "R105-171|2026-12-31T05:13:12.000+0100|Fahrtbehinderung\nwegen Polizeieinsatz",
+   "name": "R105-171",
+   "title": "Fahrtbehinderung\nwegen Polizeieinsatz",
+   "end": "2026-12-31T06:12:00.000+0100",
+   "incident": "I20261231-0002"
+  },
+  {
+   "key": "R2010-171|2026-12-31T05:13:14.000+0100|Fahrtbehinderung\nwegen Polizeieinsatz",
+   "name": "R2010-171",
+   "title": "Fahrtbehinderung\nwegen Polizeieinsatz",
+   "end": "2026-12-31T06:12:00.000+0100",
+   "incident": "I20261231-0002"
+  },
+  {
+   "key": "R2012-171|2026-12-31T05:13:14.000+0100|Fahrtbehinderung\nwegen Polizeieinsatz",
+   "name": "R2012-171",
+   "title": "Fahrtbehinderung\nwegen Polizeieinsatz",
+   "end": "2026-12-31T06:12:00.000+0100",
+   "incident": "I20261231-0002"
+  },
+  {
+   "key": "R2038-171|2026-12-31T05:13:14.000+0100|Fahrtbehinderung\nwegen Polizeieinsatz",
+   "name": "R2038-171",
+   "title": "Fahrtbehinderung\nwegen Polizeieinsatz",
+   "end": "2026-12-31T06:12:00.000+0100",
+   "incident": "I20261231-0002"
+  },
+  {
+   "key": "R2039-171|2026-12-31T05:13:14.000+0100|Fahrtbehinderung\nwegen Polizeieinsatz",
+   "name": "R2039-171",
+   "title": "Fahrtbehinderung\nwegen Polizeieinsatz",
+   "end": "2026-12-31T06:12:00.000+0100",
+   "incident": "I20261231-0002"
+  },
+  {
+   "key": "R2040-171|2026-12-31T05:13:14.000+0100|Fahrtbehinderung\nwegen Polizeieinsatz",
+   "name": "R2040-171",
+   "title": "Fahrtbehinderung\nwegen Polizeieinsatz",
+   "end": "2026-12-31T06:12:00.000+0100",
+   "incident": "I20261231-0002"
+  },
+  {
+   "key": "R2041-171|2026-12-31T05:13:14.000+0100|Fahrtbehinderung\nwegen Polizeieinsatz",
+   "name": "R2041-171",
+   "title": "Fahrtbehinderung\nwegen Polizeieinsatz",
+   "end": "2026-12-31T06:12:00.000+0100",
+   "incident": "I20261231-0002"
+  },
+  {
+   "key": "R2043-171|2026-12-31T05:13:14.000+0100|Fahrtbehinderung\nwegen Polizeieinsatz",
+   "name": "R2043-171",
+   "title": "Fahrtbehinderung\nwegen Polizeieinsatz",
+   "end": "2026-12-31T06:12:00.000+0100",
+   "incident": "I20261231-0002"
+  },
+  {
+   "key": "R2044-171|2026-12-31T05:13:14.000+0100|Fahrtbehinderung\nwegen Polizeieinsatz",
+   "name": "R2044-171",
+   "title": "Fahrtbehinderung\nwegen Polizeieinsatz",
+   "end": "2026-12-31T06:12:00.000+0100",
+   "incident": "I20261231-0002"
+  },
+  {
+   "key": "R2045-171|2026-12-31T05:13:14.000+0100|Fahrtbehinderung\nwegen Polizeieinsatz",
+   "name": "R2045-171",
+   "title": "Fahrtbehinderung\nwegen Polizeieinsatz",
+   "end": "2026-12-31T06:12:00.000+0100",
+   "incident": "I20261231-0002"
+  },
+  {
+   "key": "R2046-171|2026-12-31T05:13:14.000+0100|Fahrtbehinderung\nwegen Polizeieinsatz",
+   "name": "R2046-171",
+   "title": "Fahrtbehinderung\nwegen Polizeieinsatz",
+   "end": "2026-12-31T06:12:00.000+0100",
+   "incident": "I20261231-0002"
+  },
+  {
+   "key": "R2047-171|2026-12-31T05:13:14.000+0100|Fahrtbehinderung\nwegen Polizeieinsatz",
+   "name": "R2047-171",
+   "title": "Fahrtbehinderung\nwegen Polizeieinsatz",
+   "end": "2026-12-31T06:12:00.000+0100",
+   "incident": "I20261231-0002"
+  },
+  {
+   "key": "R2640-171|2026-12-31T05:12:45.000+0100|Fahrtbehinderung\nwegen Polizeieinsatz",
+   "name": "R2640-171",
+   "title": "Fahrtbehinderung\nwegen Polizeieinsatz",
+   "end": "2026-12-31T06:12:00.000+0100",
+   "incident": "I20261231-0002"
+  },
+  {
+   "key": "R2641-171|2026-12-31T05:12:45.000+0100|Fahrtbehinderung\nwegen Polizeieinsatz",
+   "name": "R2641-171",
+   "title": "Fahrtbehinderung\nwegen Polizeieinsatz",
+   "end": "2026-12-31T06:12:00.000+0100",
+   "incident": "I20261231-0002"
+  },
+  {
+   "key": "R81-171|2026-12-31T05:13:12.000+0100|Fahrtbehinderung\nwegen Polizeieinsatz",
+   "name": "R81-171",
+   "title": "Fahrtbehinderung\nwegen Polizeieinsatz",
+   "end": "2026-12-31T06:12:00.000+0100",
+   "incident": "I20261231-0002"
+  }
+ ],
+ "owners": {
+  "R105-171|2026-12-31T05:13:12.000+0100": {
+   "incident": "I20261231-0002",
+   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+  },
+  "R2010-171|2026-12-31T05:13:14.000+0100": {
+   "incident": "I20261231-0002",
+   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+  },
+  "R2012-171|2026-12-31T05:13:14.000+0100": {
+   "incident": "I20261231-0002",
+   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+  },
+  "R2038-171|2026-12-31T05:13:14.000+0100": {
+   "incident": "I20261231-0002",
+   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+  },
+  "R2039-171|2026-12-31T05:13:14.000+0100": {
+   "incident": "I20261231-0002",
+   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+  },
+  "R2040-171|2026-12-31T05:13:14.000+0100": {
+   "incident": "I20261231-0002",
+   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+  },
+  "R2041-171|2026-12-31T05:13:14.000+0100": {
+   "incident": "I20261231-0002",
+   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+  },
+  "R2043-171|2026-12-31T05:13:14.000+0100": {
+   "incident": "I20261231-0002",
+   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+  },
+  "R2044-171|2026-12-31T05:13:14.000+0100": {
+   "incident": "I20261231-0002",
+   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+  },
+  "R2045-171|2026-12-31T05:13:14.000+0100": {
+   "incident": "I20261231-0002",
+   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+  },
+  "R2046-171|2026-12-31T05:13:14.000+0100": {
+   "incident": "I20261231-0002",
+   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+  },
+  "R2047-171|2026-12-31T05:13:14.000+0100": {
+   "incident": "I20261231-0002",
+   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+  },
+  "R2640-171|2026-12-31T05:12:45.000+0100": {
+   "incident": "I20261231-0002",
+   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+  },
+  "R2641-171|2026-12-31T05:12:45.000+0100": {
+   "incident": "I20261231-0002",
+   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+  },
+  "R81-171|2026-12-31T05:13:12.000+0100": {
+   "incident": "I20261231-0002",
+   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+  }
+ }
 }
