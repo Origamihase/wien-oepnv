@@ -247,7 +247,11 @@ Nicht jeder Text gehört in ein NMT-Modell:
     Linie X).“ wird ohne Modell geschrieben (`_WL_SERVICE_CHANGES_RE`):
     „Due to <cause>, there are service changes.“ bzw. „…, the following
     service changes apply (to line X).“ (Wortwahl des Betreibers vom
-    08.10.; vorher „transport is taking place“). Ebenso WLs zwei Sätze zu
+    08.10.; vorher „transport is taking place“). Die Form mit „kann“
+    („… kann es zu Verkehrsmaßnahmen kommen.“, seit 31.12.2026, Epoche 44)
+    heißt „…, there may be service changes.“ bzw. „…, the following service
+    changes may apply.“; vorher „traffic can occur“ (KI-Wächter, Issue
+    #2292). Ebenso WLs zwei Sätze zu
     unregelmäßigen Intervallen (`_WL_IRREGULAR_INTERVALS_RE`): „Currently,
     there are irregular intervals on line N31 in both directions.“ und
     „After a service obstruction, there are irregular intervals.“

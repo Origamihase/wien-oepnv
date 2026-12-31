@@ -14,6 +14,7 @@ from typing import Any
 import pytest
 
 from src import build_feed
+from src.feed_build.en_templates import _WL_SERVICE_CHANGES_RE
 from tests._conftest.build_feed_bindings import setattr_all
 
 _WL = "Wiener Linien"
@@ -75,6 +76,23 @@ def _model_input(german: str) -> str:
             "Verkehrsmaßnahmen.",
             "Due to Demonstrationen in the area of Innenstadt, Währinger Straße, there "
             "are service changes.",
+        ),
+        # The "may" form (KI-Wächter issue #2292, demonstration of
+        # 01.01.2027): the model wrote "traffic can occur".
+        (
+            "Wegen einer Demonstration auf der Ringstraße und am Rennweg kann es zu "
+            "Verkehrsmaßnahmen kommen.",
+            "Due to a demonstration auf der Ringstraße und am Rennweg, there may be service "
+            "changes.",
+        ),
+        (
+            "Wegen einer Demonstration kann es zu folgenden Verkehrsmaßnahmen kommen.",
+            "Due to a demonstration, the following service changes may apply.",
+        ),
+        (
+            "Wegen einer Veranstaltung können es zu Verkehrsmaßnahmen bei den Linien "
+            "1 und 2 kommen.",
+            "Due to an event, there may be service changes on lines 1 and 2.",
         ),
     ],
 )
@@ -315,3 +333,17 @@ def test_a_category_word_in_front_keeps_the_cause(model: list[str]) -> None:
         source=_WL,
     )
     assert out == "Exit closure Due to a demonstration, there are service changes."
+
+
+@pytest.mark.parametrize(
+    "german",
+    [
+        # The modal verb needs its "kommen": without it the sentence is not the
+        # stock one and takes the ordinary path.
+        "Wegen einer Demonstration kann es zu Verkehrsmaßnahmen.",
+        # "kommt es … kommen" is no WL form either.
+        "Wegen einer Demonstration kommt es zu Verkehrsmaßnahmen kommen.",
+    ],
+)
+def test_wl_measures_may_form_needs_its_verb(german: str) -> None:
+    assert _WL_SERVICE_CHANGES_RE.fullmatch(german) is None

@@ -353,7 +353,7 @@ def _render_wl_lasts_until(match: re.Match[str], source: str | None, category: s
 def _render_wl_service_changes(
     match: re.Match[str], ident: str, source: str | None, category: str | None
 ) -> str | None:
-    """English for WL's "Wegen … kommt es zu (folgenden) Verkehrsmaßnahmen."."""
+    """English for WL's "Wegen … kommt es zu (folgenden) Verkehrsmaßnahmen." and its "kann es zu … kommen" form."""
     cause = _oebb_cause_en(match["cause"], ident, source, category)
     if cause is None:
         return None
@@ -362,6 +362,10 @@ def _render_wl_service_changes(
         noun = "lines" if match["noun"] == "Linien" else "line"
         listed = re.sub(r"\s+(?:und|sowie)\s+", " and ", match["lines"].strip())
         lines = f" to {noun} {listed}" if match["following"] else f" on {noun} {listed}"
+    if match["may"]:
+        if match["following"]:
+            return f"{cause}, the following service changes may apply{lines}."
+        return f"{cause}, there may be service changes{lines}."
     if match["following"]:
         return f"{cause}, the following service changes apply{lines}."
     return f"{cause}, there are service changes{lines}."
