@@ -619,7 +619,7 @@
     "source": "Wiener Linien",
     "category": "Störung",
     "title": "U3: Schadhaftes Fahrzeug",
-    "description": "Die Linie U3 fährt derzeit zwischen den Stationen Volkstheater und Zieglergasse in beiden Richtungen über Gleis 1 und fährt daher unregelmäßig. Voraussichtliche Dauer: 10:15 Uhr. Grund: Schadhaftes Fahrzeug im Bereich Neubaugasse.",
+    "description": "Die Linie U3 fährt derzeit zwischen den Stationen Volkstheater und Zieglergasse in beiden Richtungen über Gleis 1 und fährt daher unregelmäßig. Voraussichtliche Dauer: 10:45 Uhr. Grund: Schadhaftes Fahrzeug im Bereich Neubaugasse.",
     "link": "https://www.wienerlinien.at/betriebsinfo",
     "guid": "8e76790224576dfdae9b3e9aecc059199c8985a83a797cc102d6a192509bdbc3",
     "pubDate": "2026-12-31T09:58:00+01:00",
@@ -630,6 +630,22 @@
       "I20261231-0006"
     ],
     "_incident_start": "2026-12-31T09:58:00+01:00"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
+    "title": "U6: Polizeieinsatz",
+    "description": "Linie U6: Fahrtbehinderung in beiden Richtungen. Voraussichtliche Dauer: 10:50 Uhr. Grund: Polizeieinsatz im Bereich Tscherttegasse.",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "2b04e3e4c6e529165b35d8767e8c3d7174a5f1193f3ad3e7d30bf4b0c7b6cfab",
+    "pubDate": "2026-12-31T10:25:00+01:00",
+    "starts_at": "2026-12-31T10:25:00+01:00",
+    "ends_at": null,
+    "_identity": "wl|störung|L=U6|D=2026-12-31|TK=polizeieinsatz",
+    "_wl_ids": [
+      "I20261231-0007"
+    ],
+    "_incident_start": "2026-12-31T10:25:00+01:00"
   },
   {
     "source": "Wiener Linien",
