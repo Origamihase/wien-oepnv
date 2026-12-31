@@ -450,7 +450,10 @@ def _format_item_content(
     # to the title body after the line-prefix is stripped — surfacing
     # both gives the user the same text twice. We compare casefold so
     # ``Linie 11A: Verspätung.`` and ``Verspätung`` are not flagged
-    # as duplicates (different content).
+    # as duplicates (different content). A WL display text whole in the
+    # title is left only its time line ("11: Züge halten bei Linie O
+    # Richtung Raxstraße" over "[Seit 14:44]"): operator decision
+    # 2026-12-31 "Feed bleibt, Wächter schweigt" (issue #2292).
     if _summary_duplicates_title(summary, title_out):
         summary = _reason_only_summary(category_word)
     elif _summary_is_title_without_reason(summary, title_out, category_word):
