@@ -493,11 +493,14 @@ def _render_wl_irregular_intervals(match: re.Match[str], source: str | None) -> 
 # ("im Bereich Innenstadt, Währinger Straße"): the main clause is fixed, so
 # no verb can hide behind it. Twice in July WL ran the "Zeitraum:" record on
 # without a period; those sentences keep the ordinary path, since the
-# sentence split has already cut their record at its date.
+# sentence split has already cut their record at its date. WL also writes
+# the sentence with a modal verb, "… kann es zu Verkehrsmaßnahmen kommen."
+# (demonstration of 01.01.2027): the same main clause in the "may" form,
+# which the model rendered "traffic can occur" (KI-Wächter issue #2292).
 _WL_SERVICE_CHANGES_RE: re.Pattern[str] = re.compile(
-    r"Wegen (?P<cause>[^.!?]+?) (?:kommt|kommen) es zu (?P<following>folgenden )?"
+    r"Wegen (?P<cause>[^.!?]+?) (?:(?:kommt|kommen)|(?P<may>kann|können)) es zu (?P<following>folgenden )?"
     r"Verkehrsmaßnahmen(?: (?:für|bei) (?:die|der|den) (?P<noun>Linien?) (?P<lines>[^.!?]+?))?"
-    r"[.!]"
+    r"(?(may) kommen)[.!]"
 )
 
 

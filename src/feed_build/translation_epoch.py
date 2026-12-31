@@ -290,7 +290,13 @@ __all__ = [
 #       Cached under 42: "Ringstraße police is closed", "diversion between
 #       rear …" (Silvesterlauf, 31.12.2026); the source digest is unchanged,
 #       so only a bump evicts it.
-_TRANSLATION_CACHE_EPOCH = 43
+#  44 — WL's planned-measure sentence in its "may" form, "Wegen … kann es zu
+#       Verkehrsmaßnahmen kommen." (``_WL_SERVICE_CHANGES_RE``), is written
+#       out like "kommt es zu": "there may be service changes". Cached under
+#       43: "Due to a demonstration on Ringstraße and on Rennweg, traffic can
+#       occur." (KI-Wächter issue #2292, 31.12.2026); the source digest is
+#       unchanged, so only a bump evicts it.
+_TRANSLATION_CACHE_EPOCH = 44
 
 
 # Fields whose correct English translation IS the German source, verified by
