@@ -6,7 +6,7 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261231-0025, I20261231-0029, I20261231-0026, I20261231-0030-F01"
+    "trafficInfoNameList": "I20261231-0026, I20261231-0026-F03, I20261231-0025, I20261231-0029, I20261231-0030-F01"
    },
    {
     "id": 3,
@@ -127,10 +127,59 @@
       "vehicleType": "ptTram"
      }
     ],
-    "status": "active",
+    "status": "resolved",
     "time": {
      "created": "2026-12-31T19:53:00.000+0100",
-     "lastUpdate": "2026-12-31T21:05:00.000+0100",
+     "end": "2026-12-31T22:58:00.000+0100",
+     "lastUpdate": "2026-12-31T22:58:00.000+0100",
+     "resume": "2026-12-31T22:58:00.000+0100",
+     "start": "2026-12-31T19:51:00.000+0100"
+    },
+    "title": "2: Gleisschaden"
+   },
+   {
+    "alertCause": "roadway damage",
+    "alertCauseId": 67,
+    "attributes": {
+     "relatedLineTypes": {
+      "2": "ptTram"
+     }
+    },
+    "description": "Linie 2: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 2: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 2: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 2: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "2: Gleisschaden"
+      }
+     }
+    ],
+    "location": "Johann-Nepomuk-Berger-Platz",
+    "name": "I20261231-0026-F03",
+    "owner": "WL",
+    "parentName": "I20261231-0026",
+    "priority": "1",
+    "reasonId": 28,
+    "reasonName": "Gleisschaden",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "2"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 102,
+      "lineName": "2",
+      "vehicleType": "ptTram"
+     }
+    ],
+    "status": "resolved",
+    "time": {
+     "created": "2026-12-31T22:58:00.000+0100",
+     "end": "2026-12-31T22:58:00.000+0100",
+     "lastUpdate": "2026-12-31T22:58:00.000+0100",
+     "resume": "2026-12-31T22:58:00.000+0100",
      "start": "2026-12-31T19:51:00.000+0100"
     },
     "title": "2: Gleisschaden"

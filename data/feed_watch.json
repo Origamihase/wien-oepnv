@@ -1,12 +1,12 @@
 {
  "version": 1,
  "description": "Feed-Wächter (scripts/feed_watch.py): the rules the last Update run broke, with the state the next run needs. A finding is a note; the feed is never changed. See docs/reference/feed_watch.md.",
- "updated": "2026-12-31T21:31:08.072794+00:00",
- "built": "2026-12-31T22:30:51+01:00",
+ "updated": "2026-12-31T22:01:13.339366+00:00",
+ "built": "2026-12-31T23:00:58+01:00",
  "findings": [],
  "rules": {},
  "previous_feed": {
-  "built": "2026-12-31T22:30:51+01:00",
+  "built": "2026-12-31T23:00:58+01:00",
   "items": [
    {
     "title": "U2: Polizeieinsatz",
@@ -14,10 +14,6 @@
    },
    {
     "title": "9/44: Gleisschaden",
-    "time_line": "Seit 19:51"
-   },
-   {
-    "title": "2: Gleisschaden",
     "time_line": "Seit 19:51"
    },
    {
@@ -47,6 +43,10 @@
    {
     "title": "U6: Neue Donau Bahnsteigsanierung",
     "time_line": "Bis 15.03.2027"
+   },
+   {
+    "title": "S80: Wien Hütteldorf ↔ Wien Meidling",
+    "time_line": "Bis 11.12.2027"
    }
   ]
  },
@@ -6771,17 +6771,37 @@
     "oebb": 11,
     "wl": 47
    }
+  },
+  {
+   "t": "2026-12-31T22:01:13.339366+00:00",
+   "raw": {
+    "wl-stoerungen": 106,
+    "wl-hinweise": 40,
+    "oebb": 150,
+    "baustellen-linien": 27,
+    "baustellen-punkte": 7
+   },
+   "discarded": {
+    "wl": 12,
+    "oebb": 127,
+    "baustellen": 30
+   },
+   "cache": {
+    "baustellen": 2,
+    "oebb": 11,
+    "wl": 42
+   }
   }
  ],
  "fetch": {
   "wl": {
-   "last_ok": "2026-12-31T21:31:08.072794+00:00"
+   "last_ok": "2026-12-31T22:01:13.339366+00:00"
   },
   "oebb": {
-   "last_ok": "2026-12-31T21:31:08.072794+00:00"
+   "last_ok": "2026-12-31T22:01:13.339366+00:00"
   },
   "baustellen": {
-   "last_ok": "2026-12-31T21:31:08.072794+00:00"
+   "last_ok": "2026-12-31T22:01:13.339366+00:00"
   }
  }
 }
