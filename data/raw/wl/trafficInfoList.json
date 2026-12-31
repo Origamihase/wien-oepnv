@@ -6,7 +6,7 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261231-0025, I20261231-0029, I20261231-0031, I20261231-0030-F01"
+    "trafficInfoNameList": "I20270101-0001, I20261231-0025, I20261231-0029, I20261231-0031, I20261231-0030-F01"
    },
    {
     "id": 3,
@@ -233,6 +233,53 @@
      "start": "2026-12-31T23:53:00.000+0100"
     },
     "title": "2: Veranstaltung"
+   },
+   {
+    "alertCause": "defective vehicle",
+    "alertCauseId": 53,
+    "attributes": {
+     "relatedLineTypes": {
+      "U1": "ptMetro"
+     }
+    },
+    "description": "Linie U1: Fahrtbehinderung in Richtung Leopoldau S U. Grund: Schadhaftes Fahrzeug im Haltestellenbereich Aderklaaer Straße.",
+    "descriptionHTML": "<p><strong>Linie U1:</strong><br>Fahrtbehinderung in Richtung Leopoldau S U.<br></p><p>Grund: Schadhaftes Fahrzeug im Haltestellenbereich Aderklaaer Straße.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p><strong>Linie U1:</strong><br>Fahrtbehinderung in Richtung Leopoldau S U.<br></p><p>Grund: Schadhaftes Fahrzeug im Haltestellenbereich Aderklaaer Straße.</p>",
+       "descriptionPlain": "Linie U1: Fahrtbehinderung in Richtung Leopoldau S U. Grund: Schadhaftes Fahrzeug im Haltestellenbereich Aderklaaer Straße.",
+       "title": "U1: Schadhaftes Fahrzeug"
+      }
+     }
+    ],
+    "name": "I20270101-0001",
+    "owner": "WL",
+    "parentName": "I20270101-0001",
+    "priority": "1",
+    "reasonId": 20,
+    "reasonName": "Schadhaftes Fahrzeug",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "U1"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 301,
+      "lineName": "U1",
+      "vehicleType": "ptMetro"
+     }
+    ],
+    "relatedStops": [
+     4183
+    ],
+    "status": "active",
+    "time": {
+     "created": "2027-01-01T00:30:00.000+0100",
+     "lastUpdate": "2027-01-01T00:30:00.000+0100",
+     "start": "2027-01-01T00:30:00.000+0100"
+    },
+    "title": "U1: Schadhaftes Fahrzeug"
    },
    {
     "alertCause": "undefined alert cause",
