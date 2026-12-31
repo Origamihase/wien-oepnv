@@ -1,24 +1,28 @@
 {
  "version": 1,
  "description": "Feed-Wächter (scripts/feed_watch.py): the rules the last Update run broke, with the state the next run needs. A finding is a note; the feed is never changed. See docs/reference/feed_watch.md.",
- "updated": "2026-12-31T14:01:24.188926+00:00",
- "built": "2026-12-31T15:01:05+01:00",
+ "updated": "2026-12-31T14:30:54.727650+00:00",
+ "built": "2026-12-31T15:30:41+01:00",
  "findings": [],
  "rules": {},
  "previous_feed": {
-  "built": "2026-12-31T15:01:05+01:00",
+  "built": "2026-12-31T15:30:41+01:00",
   "items": [
    {
-    "title": "11: Züge halten bei Linie O Richtung Raxstraße",
-    "time_line": "Seit 14:44"
+    "title": "7A: Schadhafter PKW, Schadhafter LKW",
+    "time_line": "Seit 15:15"
    },
    {
-    "title": "6/11: Rettungseinsatz",
+    "title": "49: Rettungseinsatz",
+    "time_line": "Seit 15:08"
+   },
+   {
+    "title": "6: Rettungseinsatz",
     "time_line": "Seit 14:40"
    },
    {
-    "title": "40A: Rettungseinsatz",
-    "time_line": "Seit 14:31"
+    "title": "11: Rettungseinsatz",
+    "time_line": "Seit 14:40"
    },
    {
     "title": "60: Rettungseinsatz",
@@ -27,14 +31,6 @@
    {
     "title": "U6: Schadhaftes Fahrzeug",
     "time_line": "Seit 14:22"
-   },
-   {
-    "title": "10A: Schadhaftes Fahrzeug",
-    "time_line": "Seit 14:05"
-   },
-   {
-    "title": "10: Polizeieinsatz",
-    "time_line": "Seit 13:10"
    },
    {
     "title": "1A/2A/3A: Silvesterpfad",
@@ -47,51 +43,15 @@
    {
     "title": "1/2/71/D/1A/2A/3A/74A: Laufveranstaltung",
     "time_line": "Heute"
+   },
+   {
+    "title": "U1/U2/U3/U4/U6/1/2/6/11/18/25/27/31/38/41/43/46/49/60/62/D/7A/26A/29A/35A/62A/66A/68A/73A/N17R/N24R/29B/N61R/68B/N90R/N91R: Silvesternachtverkehr",
+    "time_line": "Bis Fr 01.01.2027"
    }
   ]
  },
  "seit_zu_frueh": [],
  "samples": [
-  {
-   "t": "2026-12-24T14:03:42.296062+00:00",
-   "raw": {
-    "wl-stoerungen": 16,
-    "wl-hinweise": 41,
-    "oebb": 139,
-    "baustellen-linien": 27,
-    "baustellen-punkte": 7
-   },
-   "discarded": {
-    "wl": 9,
-    "oebb": 115,
-    "baustellen": 30
-   },
-   "cache": {
-    "baustellen": 2,
-    "oebb": 11,
-    "wl": 40
-   }
-  },
-  {
-   "t": "2026-12-24T14:30:47.889046+00:00",
-   "raw": {
-    "wl-stoerungen": 15,
-    "wl-hinweise": 41,
-    "oebb": 140,
-    "baustellen-linien": 27,
-    "baustellen-punkte": 7
-   },
-   "discarded": {
-    "wl": 9,
-    "oebb": 116,
-    "baustellen": 30
-   },
-   "cache": {
-    "baustellen": 2,
-    "oebb": 11,
-    "wl": 39
-   }
-  },
   {
    "t": "2026-12-24T15:01:16.734538+00:00",
    "raw": {
@@ -6791,17 +6751,37 @@
     "oebb": 11,
     "wl": 45
    }
+  },
+  {
+   "t": "2026-12-31T14:30:54.727650+00:00",
+   "raw": {
+    "wl-stoerungen": 46,
+    "wl-hinweise": 41,
+    "oebb": 150,
+    "baustellen-linien": 27,
+    "baustellen-punkte": 7
+   },
+   "discarded": {
+    "wl": 7,
+    "oebb": 127,
+    "baustellen": 30
+   },
+   "cache": {
+    "baustellen": 2,
+    "oebb": 11,
+    "wl": 46
+   }
   }
  ],
  "fetch": {
   "wl": {
-   "last_ok": "2026-12-31T14:01:24.188926+00:00"
+   "last_ok": "2026-12-31T14:30:54.727650+00:00"
   },
   "oebb": {
-   "last_ok": "2026-12-31T14:01:24.188926+00:00"
+   "last_ok": "2026-12-31T14:30:54.727650+00:00"
   },
   "baustellen": {
-   "last_ok": "2026-12-31T14:01:24.188926+00:00"
+   "last_ok": "2026-12-31T14:30:54.727650+00:00"
   }
  }
 }
