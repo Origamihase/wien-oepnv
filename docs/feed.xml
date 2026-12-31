@@ -8,10 +8,23 @@
     <atom:link rel="self" type="application/rss+xml" href="https://origamihase.github.io/wien-oepnv/feed.xml" />
     <language>de</language>
     <copyright>Inoffizielles Projekt ohne Verbindung zu Wiener Linien, ÖBB, Stadt Wien und VOR/VAO; maßgeblich sind die verlinkten Originalmeldungen. Code: MIT-Lizenz. Die Meldungstexte bleiben bei ihren Quellen und sind für den Feed gekürzt und bearbeitet: Wiener Linien und Stadt Wien – data.wien.gv.at (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/), ÖBB (© ÖBB, keine offene Lizenz). GeoRSS-Koordinaten: Datenquelle: ÖBB-Infrastruktur AG (https://infrastruktur.oebb.at/de/; GeoNetz, CC BY 3.0 AT, https://creativecommons.org/licenses/by/3.0/at/deed.de), Wiener Linien (OGD-Haltestellen) und Stadt Wien – data.wien.gv.at (CC BY 4.0). Stammstrecken-Daten: Grundlage ist der VAO-„Start“-Zugang der Verkehrsauskunft Österreich VAO GmbH. Details: https://github.com/Origamihase/wien-oepnv/blob/main/NOTICE.md</copyright>
-    <lastBuildDate>Thu, 31 Dec 2026 22:00:42 +0100</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 22:30:51 +0100</lastBuildDate>
     <ttl>15</ttl>
     <item>
-      <title><![CDATA[9: Gleisschaden]]></title>
+      <title><![CDATA[U2: Polizeieinsatz]]></title>
+      <link>https://www.wienerlinien.at/betriebsinfo</link>
+      <guid isPermaLink="false">3dd0ec36f6dc8594c9e37e23580bdcf5f82555521c07875e9f83c718912578fc</guid>
+      <pubDate>Thu, 31 Dec 2026 22:22:00 +0100</pubDate>
+      <source url="https://www.wienerlinien.at/betriebsinfo">Wiener Linien</source>
+      <enclosure url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" length="281823" type="image/jpeg" />
+      <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
+      <ext:first_seen>Thu, 31 Dec 2026 22:22:00 +0100</ext:first_seen>
+      <ext:starts_at>Thu, 31 Dec 2026 22:22:00 +0100</ext:starts_at>
+      <description>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen. [Seit 22:22]</description>
+      <content:encoded><![CDATA[Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.<br/>[Seit 22:22]]]></content:encoded>
+    </item>
+    <item>
+      <title><![CDATA[9/44: Gleisschaden]]></title>
       <link>https://www.wienerlinien.at/betriebsinfo</link>
       <guid isPermaLink="false">57b561e2c980de4c6fa004690c4f264d8c3665685cc311649a44bad3308103c4</guid>
       <pubDate>Thu, 31 Dec 2026 19:51:00 +0100</pubDate>
@@ -19,22 +32,10 @@
       <enclosure url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" length="281823" type="image/jpeg" />
       <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
       <ext:first_seen>Thu, 31 Dec 2026 21:30:36 +0100</ext:first_seen>
-      <ext:starts_at>Thu, 31 Dec 2026 19:51:00 +0100</ext:starts_at>
-      <description>Betrieb ab Rosensteingasse. [Seit 19:51]</description>
-      <content:encoded><![CDATA[Betrieb ab Rosensteingasse.<br/>[Seit 19:51]]]></content:encoded>
-    </item>
-    <item>
-      <title><![CDATA[40/41: Feuerwehreinsatz]]></title>
-      <link>https://www.wienerlinien.at/betriebsinfo</link>
-      <guid isPermaLink="false">2b41c0446114b7a0c669ae71174b77015be45f1d64da34d7d439c75793be8c81</guid>
-      <pubDate>Thu, 31 Dec 2026 20:39:00 +0100</pubDate>
-      <source url="https://www.wienerlinien.at/betriebsinfo">Wiener Linien</source>
-      <enclosure url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" length="281823" type="image/jpeg" />
-      <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
-      <ext:first_seen>Thu, 31 Dec 2026 20:39:00 +0100</ext:first_seen>
-      <ext:starts_at>Thu, 31 Dec 2026 20:39:00 +0100</ext:starts_at>
-      <description>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen. [Seit 20:39]</description>
-      <content:encoded><![CDATA[Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.<br/>[Seit 20:39]]]></content:encoded>
+      <ext:starts_at>Thu, 31 Dec 2026 19:52:41 +0100</ext:starts_at>
+      <ext:ends_at>Thu, 31 Dec 2026 23:55:00 +0100</ext:ends_at>
+      <description>9: Betrieb ab Rosensteingasse; Fahrtbehinderung. [Seit 19:51]</description>
+      <content:encoded><![CDATA[9: Betrieb ab Rosensteingasse; Fahrtbehinderung.<br/>[Seit 19:51]]]></content:encoded>
     </item>
     <item>
       <title><![CDATA[2: Gleisschaden]]></title>
@@ -48,20 +49,6 @@
       <ext:starts_at>Thu, 31 Dec 2026 19:51:00 +0100</ext:starts_at>
       <description>Kein Betrieb zwischen Johann-Nepomuk-Berger-Platz und Josefstädter Straße. Ersatz: Linien U6, 46, 44; Züge halten bei Linie 12. Voraussichtliche Dauer: Nicht absehbar. [Seit 19:51]</description>
       <content:encoded><![CDATA[Kein Betrieb zwischen Johann-Nepomuk-Berger-Platz und Josefstädter Straße. Ersatz: Linien U6, 46, 44; Züge halten bei Linie 12. Voraussichtliche Dauer: Nicht absehbar.<br/>[Seit 19:51]]]></content:encoded>
-    </item>
-    <item>
-      <title><![CDATA[44: Gleisschaden]]></title>
-      <link>https://www.wienerlinien.at/betriebsinfo</link>
-      <guid isPermaLink="false">6e25dfd3d050e375ad5cfc00b7a2a28d272cfefc880dba24adb400574e2aa75a</guid>
-      <pubDate>Thu, 31 Dec 2026 19:51:00 +0100</pubDate>
-      <source url="https://www.wienerlinien.at/betriebsinfo">Wiener Linien</source>
-      <enclosure url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" length="281823" type="image/jpeg" />
-      <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
-      <ext:first_seen>Thu, 31 Dec 2026 19:51:00 +0100</ext:first_seen>
-      <ext:starts_at>Thu, 31 Dec 2026 19:55:42 +0100</ext:starts_at>
-      <ext:ends_at>Thu, 31 Dec 2026 23:55:00 +0100</ext:ends_at>
-      <description>Fahrtbehinderung. [Seit 19:51]</description>
-      <content:encoded><![CDATA[Fahrtbehinderung.<br/>[Seit 19:51]]]></content:encoded>
     </item>
     <item>
       <title><![CDATA[D: Züge Ri. Nußdorf]]></title>
@@ -144,6 +131,20 @@
       <ext:ends_at>Thu, 31 Dec 2026 23:59:00 +0100</ext:ends_at>
       <description>Geänderte Betriebszeiten. An Heiligabend und Silvester gelten für folgende Linien wegen geringer Nachfrage geänderte Betriebszeiten. [Heute]</description>
       <content:encoded><![CDATA[Geänderte Betriebszeiten. An Heiligabend und Silvester gelten für folgende Linien wegen geringer Nachfrage geänderte Betriebszeiten.<br/>[Heute]]]></content:encoded>
+    </item>
+    <item>
+      <title><![CDATA[U6: Neue Donau Bahnsteigsanierung]]></title>
+      <link>https://www.wienerlinien.at/betriebsinfo</link>
+      <guid isPermaLink="false">79321af5d18292e374a9cf754b8ffc6adbc9e3bf221d93858b17e113d5da2071</guid>
+      <pubDate>Mon, 30 Nov 2026 12:02:00 +0100</pubDate>
+      <source url="https://www.wienerlinien.at/betriebsinfo">Wiener Linien</source>
+      <enclosure url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" length="281823" type="image/jpeg" />
+      <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
+      <ext:first_seen>Mon, 14 Dec 2026 14:00:53 +0100</ext:first_seen>
+      <ext:starts_at>Mon, 30 Nov 2026 12:02:00 +0100</ext:starts_at>
+      <ext:ends_at>Mon, 15 Mar 2027 01:00:00 +0100</ext:ends_at>
+      <description>Wegen Sanierung des Bahnsteigs hält die Linie U6 die Station Neue Donau nur in Richtung Siebenhirten ein. Sie erreichen die Station Neue Donau mit der U6 von Floridsdorf. [Bis 15.03.2027]</description>
+      <content:encoded><![CDATA[Wegen Sanierung des Bahnsteigs hält die Linie U6 die Station Neue Donau nur in Richtung Siebenhirten ein. Sie erreichen die Station Neue Donau mit der U6 von Floridsdorf.<br/>[Bis 15.03.2027]]]></content:encoded>
     </item>
   </channel>
 </rss>
