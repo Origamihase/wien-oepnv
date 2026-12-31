@@ -386,22 +386,6 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
-    "title": "1/71/D/1A/2A/3A: Veranstaltung",
-    "description": "Linie 1: Umleitung in beiden Richtungen zwischen Julius-Raab-Platz und Karlsplatz U über Stubentor U und Schwarzenbergplatz. Linie D: Umleitung in beiden Richtungen zwischen Schwarzenbergplatz und Börse über Stubentor U und Schwedenplatz U. Linie 71: Betrieb nur zwischen Kaiserebersdorf und Schwarzenbergplatz. Derzeit ist ein Betrieb der Linie 1A nicht möglich. Derzeit ist ein Betrieb der Linie 2A nicht möglich. Derzeit ist ein Betrieb der Linie 3A nicht möglich. Ersatz: Linien U1, U2, U3, U4. Voraussichtliche Dauer: 13:00 Uhr. Grund: Veranstaltung im Bereich Ringstraße.",
-    "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "f016ea672bbb10ed392ea675b2822a119a1dce1a4106fe404d519acc45db340a",
-    "pubDate": "2026-12-31T09:46:00+01:00",
-    "starts_at": "2026-12-31T09:46:00+01:00",
-    "ends_at": null,
-    "_identity": "wl|störung|L=1,1A,2A,3A,71,D|D=2026-12-31|TK=veranstaltung",
-    "_wl_ids": [
-      "I20261231-0005"
-    ],
-    "_incident_start": "2026-12-31T09:46:00+01:00"
-  },
-  {
-    "source": "Wiener Linien",
-    "category": "Störung",
     "title": "18: Haltestelle Stadionbrücke im Rahmen des Straßenbahn-Neubaus der Linie 18 aufgelassen. Bitte auf nahegelegene Haltestellen ausweichen.",
     "description": "Haltestelle Stadionbrücke im Rahmen des Straßenbahn-Neubaus der Linie 18 aufgelassen. Bitte auf nahegelegene Haltestellen ausweichen.",
     "link": "https://www.wienerlinien.at/betriebsinfo",
@@ -414,14 +398,14 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
-    "title": "1A: Silvesterlauf Kein Betrieb",
-    "description": "Silvesterlauf\nKein Betrieb",
+    "title": "1A: Silvesterpfad Kein Betrieb",
+    "description": "Silvesterpfad\nKein Betrieb",
     "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "b94db03ee9c0620f7aea58ec10b72e1cd08e5bb930ecc38719f06163315081d6",
+    "guid": "3f59e5cd97efbcfbf408f205ce2202d801b8b5e501921606ea0c236c0e5db9bc",
     "pubDate": "2026-12-31T07:35:29+01:00",
     "starts_at": "2026-12-31T07:35:29+01:00",
     "ends_at": "2026-12-31T20:00:00+01:00",
-    "_identity": "wl|störung|L=1A|D=2026-12-31|TK=silvesterlauf kein betrieb"
+    "_identity": "wl|störung|L=1A|D=2026-12-31|TK=silvesterpfad kein betrieb"
   },
   {
     "source": "Wiener Linien",
@@ -462,14 +446,14 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
-    "title": "2A: Silvesterlauf Kein Betrieb",
-    "description": "Silvesterlauf\nKein Betrieb",
+    "title": "2A: Silvesterpfad Kein Betrieb",
+    "description": "Silvesterpfad\nKein Betrieb",
     "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "9ed4933a73f85fab97cc5acb5c5e360d98c86d162e2db5d2877a02f6375c8389",
+    "guid": "ee2ccf753b4d7518bc814fae109ab1a2d5731fce600a8d62b2ba43269b666c3f",
     "pubDate": "2026-12-31T07:36:28+01:00",
     "starts_at": "2026-12-31T07:36:29+01:00",
     "ends_at": "2026-12-31T20:00:00+01:00",
-    "_identity": "wl|störung|L=2A|D=2026-12-31|TK=silvesterlauf kein betrieb"
+    "_identity": "wl|störung|L=2A|D=2026-12-31|TK=silvesterpfad kein betrieb"
   },
   {
     "source": "Wiener Linien",
@@ -546,54 +530,30 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
-    "title": "3A: Silvesterlauf Kein Betrieb",
-    "description": "Silvesterlauf\nKein Betrieb",
+    "title": "3A: Silvesterpfad Kein Betrieb",
+    "description": "Silvesterpfad\nKein Betrieb",
     "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "f0757ed97d4a412f6cbb1f17a1c4265b126e1e0df5361c61c58025cc74a2bfe1",
+    "guid": "d1d23b148883b067a789d99d1dcd8b2c31e8a161191da9f804a0f655c1cfb5c6",
     "pubDate": "2026-12-31T07:36:59+01:00",
     "starts_at": "2026-12-31T07:36:59+01:00",
     "ends_at": "2026-12-31T20:00:00+01:00",
-    "_identity": "wl|störung|L=3A|D=2026-12-31|TK=silvesterlauf kein betrieb"
+    "_identity": "wl|störung|L=3A|D=2026-12-31|TK=silvesterpfad kein betrieb"
   },
   {
     "source": "Wiener Linien",
     "category": "Störung",
-    "title": "42: Fahrtbehinderung Falschparker",
+    "title": "42: Falschparker",
     "description": "Linie 42: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
     "link": "https://www.wienerlinien.at/betriebsinfo",
     "guid": "7f4e7478bc96a696c709e2e41742f066fa8bf7bf22aa3d9f4035d606ad94551c",
     "pubDate": "2026-12-31T11:40:00+01:00",
-    "starts_at": "2026-12-31T11:50:52+01:00",
+    "starts_at": "2026-12-31T11:40:00+01:00",
     "ends_at": null,
     "_identity": "wl|störung|L=42|D=2026-12-31|TK=falschparker",
     "_wl_ids": [
       "I20261231-0011"
     ],
     "_incident_start": "2026-12-31T11:40:00+01:00"
-  },
-  {
-    "source": "Wiener Linien",
-    "category": "Störung",
-    "title": "71: Silvesterlauf Betrieb ab Schwarzenbergplatz",
-    "description": "Silvesterlauf\nBetrieb ab Schwarzenbergplatz",
-    "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "e84e48f0a872c08913cf951787bffc9abac3df2455fe6f243ba24aacc879ff22",
-    "pubDate": "2026-12-31T07:38:56+01:00",
-    "starts_at": "2026-12-31T07:38:56+01:00",
-    "ends_at": "2026-12-31T13:00:00+01:00",
-    "_identity": "wl|störung|L=71|D=2026-12-31|TK=silvesterlauf betrieb ab schwarzenbergplatz"
-  },
-  {
-    "source": "Wiener Linien",
-    "category": "Störung",
-    "title": "71: Silvesterlauf Kein Betrieb",
-    "description": "Silvesterlauf\nKein Betrieb",
-    "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "70f081edb6e3c9196993220d71f155e783ba88741617200557417491e4b02509",
-    "pubDate": "2026-12-31T07:38:26+01:00",
-    "starts_at": "2026-12-31T07:38:26+01:00",
-    "ends_at": "2026-12-31T13:00:00+01:00",
-    "_identity": "wl|störung|L=71|D=2026-12-31|TK=silvesterlauf kein betrieb"
   },
   {
     "source": "Wiener Linien",
@@ -646,42 +606,6 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
-    "title": "D: Silvesterlauf Betrieb ab Börse",
-    "description": "Silvesterlauf\nBetrieb ab Börse",
-    "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "712543927bb10623fe4ed625860dffc3ddabb44fd23b954e91adc215438eda71",
-    "pubDate": "2026-12-31T09:40:38+01:00",
-    "starts_at": "2026-12-31T09:40:38+01:00",
-    "ends_at": "2026-12-31T13:00:00+01:00",
-    "_identity": "wl|störung|L=D|D=2026-12-31|TK=silvesterlauf betrieb ab börse"
-  },
-  {
-    "source": "Wiener Linien",
-    "category": "Störung",
-    "title": "D: Silvesterlauf Betrieb ab Schwarzenbergplatz",
-    "description": "Silvesterlauf\nBetrieb ab Schwarzenbergplatz",
-    "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "dde7002a68462d0f496a4ddac1223ee95364b7179d8bd37b538fa9a633f230e7",
-    "pubDate": "2026-12-31T09:44:39+01:00",
-    "starts_at": "2026-12-31T12:01:23+01:00",
-    "ends_at": "2026-12-31T13:00:00+01:00",
-    "_identity": "wl|störung|L=D|D=2026-12-31|TK=silvesterlauf betrieb ab schwarzenbergplatz"
-  },
-  {
-    "source": "Wiener Linien",
-    "category": "Störung",
-    "title": "D: Züge halten gegenüber",
-    "description": "Züge halten gegenüber",
-    "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "39a069d6b8bf5d1cf9556857a6bf249b6444bbbba7a6a49f7b3cbd42ba73cd96",
-    "pubDate": "2026-12-31T09:44:39+01:00",
-    "starts_at": "2026-12-31T09:44:39+01:00",
-    "ends_at": "2026-12-31T13:01:00+01:00",
-    "_identity": "wl|störung|L=D|D=2026-12-31|TK=züge halten gegenüber"
-  },
-  {
-    "source": "Wiener Linien",
-    "category": "Störung",
     "title": "D: Züge Richtung Nußdorf halten Schottenring 19",
     "description": "Züge Richtung\nNußdorf halten Schottenring 19",
     "link": "https://www.wienerlinien.at/betriebsinfo",
@@ -690,38 +614,6 @@
     "starts_at": "2026-12-31T09:40:08+01:00",
     "ends_at": "2026-12-31T13:02:00+01:00",
     "_identity": "wl|störung|L=D|D=2026-12-31|TK=züge richtung nussdorf halten schottenring 19"
-  },
-  {
-    "source": "Wiener Linien",
-    "category": "Störung",
-    "title": "U3: Rettungseinsatz",
-    "description": "Linie U3: Unregelmäßige Intervalle in beiden Richtungen. Grund: Rettungseinsatz.",
-    "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "789819d7ff7eabc6e3d9f853e2ceb777750bd2b2b6514c2643f63d14d5776fc6",
-    "pubDate": "2026-12-31T11:38:00+01:00",
-    "starts_at": "2026-12-31T11:38:00+01:00",
-    "ends_at": null,
-    "_identity": "wl|störung|L=U3|D=2026-12-31|TK=rettungseinsatz",
-    "_wl_ids": [
-      "I20261231-0010"
-    ],
-    "_incident_start": "2026-12-31T11:38:00+01:00"
-  },
-  {
-    "source": "Wiener Linien",
-    "category": "Störung",
-    "title": "U6: Polizeieinsatz",
-    "description": "Linie U6: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "2b04e3e4c6e529165b35d8767e8c3d7174a5f1193f3ad3e7d30bf4b0c7b6cfab",
-    "pubDate": "2026-12-31T10:25:00+01:00",
-    "starts_at": "2026-12-31T10:25:00+01:00",
-    "ends_at": null,
-    "_identity": "wl|störung|L=U6|D=2026-12-31|TK=polizeieinsatz",
-    "_wl_ids": [
-      "I20261231-0007"
-    ],
-    "_incident_start": "2026-12-31T10:25:00+01:00"
   },
   {
     "source": "Wiener Linien",
