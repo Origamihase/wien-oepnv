@@ -1,10 +1,18 @@
 {
-  "Meidling|S1|2026-12-31T09:17:00+01:00": {
-    "cancelled": false,
+  "Meidling|CJX9|2026-12-31T09:55:00+01:00": {
+    "cancelled": true,
     "direction": "Meidling",
-    "last_seen_at": "2026-12-31T09:00:51.631409+01:00",
+    "last_seen_at": "2026-12-31T09:30:46.916395+01:00",
+    "latest_delay_minutes": 0.0,
+    "name": "CJX9",
+    "scheduled": "2026-12-31T09:55:00+01:00"
+  },
+  "Meidling|S1|2026-12-31T09:47:00+01:00": {
+    "cancelled": true,
+    "direction": "Meidling",
+    "last_seen_at": "2026-12-31T09:30:46.916395+01:00",
     "latest_delay_minutes": 0.0,
     "name": "S1",
-    "scheduled": "2026-12-31T09:17:00+01:00"
+    "scheduled": "2026-12-31T09:47:00+01:00"
   }
 }
