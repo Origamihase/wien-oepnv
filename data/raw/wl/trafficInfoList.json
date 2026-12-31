@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261231-0005-F01, I20261231-0012, I20261231-0011-F01, I20261231-0005-F02, I20261231-0005-F03, I20261231-0005-F04"
+    "trafficInfoNameList": "I20261231-0005-F01, I20261231-0012-F01, I20261231-0012-F02, I20261231-0011-F01, I20261231-0005-F02, I20261231-0005-F03, I20261231-0005-F04"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R293-474, R3886-480, R2910-401, R2904-401, R2915-401, R2388-402, R2915-402, R2922-402, R2915-403, R2904-403, R2920-403, R2922-403, R2940-403, R2947-403, R81-136, R9-102, R22-102, R10-102, R11-102, R12-102, R13-102, R1019-102, R1020-102, R14-102, R15-102, R41-101, R43-101, R55-102, R49-102, R50-102, R51-102, R133-102, R134-102, R52-102, R53-102, R54-102, R1002-102, R1001-102, R1003-102, R23-101, R268-474, R579-110, R578-110, R577-110, R582-110, R581-110, R559-110, R580-110, R583-110, R584-110, R1559-160, R577-160, R1562-160, R585-110, R586-110, R1531-160, R1548-160, R1532-160, R561-110, R1535-160, R588-110, R587-110, R3468-110, S16, S48, S2108, S2131, S4644"
+    "trafficInfoNameList": "R293-474, R3886-480, R2904-401, R2910-401, R2915-401, R2388-402, R2922-402, R2915-402, R2904-403, R2920-403, R2922-403, R2940-403, R2947-403, R2915-403, R81-136, R1019-102, R13-102, R12-102, R11-102, R10-102, R22-102, R1020-102, R9-102, R580-110, R559-110, R577-110, R578-110, R579-110, R581-110, R582-110, R583-110, R584-110, R1559-160, R577-160, R1562-160, R585-110, R586-110, R1532-160, R1548-160, R1531-160, R588-110, R587-110, R1535-160, R561-110, R3468-110, R563-110, R562-110, R1537-160, R564-110, R1610-160, R565-110, S2108, S2131, S4644"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -259,22 +259,21 @@
     "alertCauseId": 3,
     "attributes": {
      "relatedLineTypes": {
-      "10": "ptTram",
-      "60": "ptTram"
+      "10": "ptTram"
      }
     },
-    "description": "Linie 10: Fahrtbehinderung in Richtung Dornbach. Linie 60: Fahrtbehinderung in Richtung Westbahnhof S U. Voraussichtliche Dauer: 13:35 Uhr. Grund: Polizeieinsatz im Haltestellenbereich Penzinger Straße.",
-    "descriptionHTML": "<p><strong>Linie 10:</strong><br>Fahrtbehinderung in Richtung Dornbach.<br><br><strong>Linie 60:</strong><br>Fahrtbehinderung in Richtung Westbahnhof S U.<br></p><p>Voraussichtliche Dauer: 13:35 Uhr.</p><p>Grund: Polizeieinsatz im Haltestellenbereich Penzinger Straße.</p>",
+    "description": "Linie 10: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 10: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p><strong>Linie 10:</strong><br>Fahrtbehinderung in Richtung Dornbach.<br><br><strong>Linie 60:</strong><br>Fahrtbehinderung in Richtung Westbahnhof S U.<br></p><p>Voraussichtliche Dauer: 13:35 Uhr.</p><p>Grund: Polizeieinsatz im Haltestellenbereich Penzinger Straße.</p>",
-       "descriptionPlain": "Linie 10: Fahrtbehinderung in Richtung Dornbach. Linie 60: Fahrtbehinderung in Richtung Westbahnhof S U. Voraussichtliche Dauer: 13:35 Uhr. Grund: Polizeieinsatz im Haltestellenbereich Penzinger Straße.",
-       "title": "10, 60: Polizeieinsatz"
+       "descriptionHtml": "<p>Linie 10: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 10: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "10: Polizeieinsatz"
       }
      }
     ],
-    "name": "I20261231-0012",
+    "name": "I20261231-0012-F01",
     "owner": "WL",
     "parentName": "I20261231-0012",
     "priority": "1",
@@ -282,15 +281,57 @@
     "reasonName": "Polizeieinsatz",
     "refTrafficInfoCategoryId": 2,
     "relatedLines": [
-     "10",
-     "60"
+     "10"
     ],
     "relatedLinesDetails": [
      {
       "lineId": 110,
       "lineName": "10",
       "vehicleType": "ptTram"
-     },
+     }
+    ],
+    "relatedStops": [
+     1537
+    ],
+    "status": "active",
+    "time": {
+     "created": "2026-12-31T13:41:00.000+0100",
+     "lastUpdate": "2026-12-31T13:41:00.000+0100",
+     "resume": "2026-12-31T13:41:00.000+0100",
+     "start": "2026-12-31T13:10:00.000+0100"
+    },
+    "title": "10: Polizeieinsatz"
+   },
+   {
+    "alertCause": "police activity",
+    "alertCauseId": 3,
+    "attributes": {
+     "relatedLineTypes": {
+      "60": "ptTram"
+     }
+    },
+    "description": "Linie 60: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 60: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 60: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 60: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "60: Polizeieinsatz"
+      }
+     }
+    ],
+    "name": "I20261231-0012-F02",
+    "owner": "WL",
+    "parentName": "I20261231-0012",
+    "priority": "1",
+    "reasonId": 47,
+    "reasonName": "Polizeieinsatz",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "60"
+    ],
+    "relatedLinesDetails": [
      {
       "lineId": 160,
       "lineName": "60",
@@ -302,11 +343,12 @@
     ],
     "status": "active",
     "time": {
-     "created": "2026-12-31T13:12:00.000+0100",
-     "lastUpdate": "2026-12-31T13:12:00.000+0100",
+     "created": "2026-12-31T13:41:00.000+0100",
+     "lastUpdate": "2026-12-31T13:41:00.000+0100",
+     "resume": "2026-12-31T13:41:00.000+0100",
      "start": "2026-12-31T13:10:00.000+0100"
     },
-    "title": "10, 60: Polizeieinsatz"
+    "title": "60: Polizeieinsatz"
    },
    {
     "alertCause": "undefined alert cause",
@@ -330,75 +372,6 @@
      "start": "2026-12-31T09:42:09.000+0100"
     },
     "title": "Silvesterlauf\nBetrieb ab Parlament, Volkstheater >"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Silvesterlauf\nBetrieb ab Heinestraße",
-    "name": "R1001-102",
-    "owner": "WL",
-    "parentName": "R1001-102",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "2"
-    ],
-    "relatedStops": [
-     1001
-    ],
-    "time": {
-     "end": "2026-12-31T14:00:00.000+0100",
-     "start": "2026-12-31T09:52:10.000+0100"
-    },
-    "title": "Silvesterlauf\nBetrieb ab Heinestraße"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Silvesterlauf\nBetrieb ab Heinestraße",
-    "name": "R1002-102",
-    "owner": "WL",
-    "parentName": "R1002-102",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "2"
-    ],
-    "relatedStops": [
-     1002
-    ],
-    "time": {
-     "end": "2026-12-31T14:00:00.000+0100",
-     "start": "2026-12-31T09:52:10.000+0100"
-    },
-    "title": "Silvesterlauf\nBetrieb ab Heinestraße"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Züge halten\nin der Heinestraße",
-    "name": "R1003-102",
-    "owner": "WL",
-    "parentName": "R1003-102",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "2"
-    ],
-    "relatedStops": [
-     1003
-    ],
-    "time": {
-     "end": "2026-12-31T14:00:00.000+0100",
-     "start": "2026-12-31T09:52:40.000+0100"
-    },
-    "title": "Züge halten\nin der Heinestraße"
    },
    {
     "alertCause": "undefined alert cause",
@@ -518,98 +491,6 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Silvesterlauf\nBetrieb ab Heinestraße",
-    "name": "R133-102",
-    "owner": "WL",
-    "parentName": "R133-102",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "2"
-    ],
-    "relatedStops": [
-     133
-    ],
-    "time": {
-     "end": "2026-12-31T14:00:00.000+0100",
-     "start": "2026-12-31T09:52:09.000+0100"
-    },
-    "title": "Silvesterlauf\nBetrieb ab Heinestraße"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Züge halten bei\nSteig C",
-    "name": "R134-102",
-    "owner": "WL",
-    "parentName": "R134-102",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "2"
-    ],
-    "relatedStops": [
-     134
-    ],
-    "time": {
-     "end": "2026-12-31T14:00:00.000+0100",
-     "start": "2026-12-31T09:52:09.000+0100"
-    },
-    "title": "Züge halten bei\nSteig C"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Silvesterlauf\nBetrieb ab Parlament, Volkstheater >",
-    "name": "R14-102",
-    "owner": "WL",
-    "parentName": "R14-102",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "2"
-    ],
-    "relatedStops": [
-     14
-    ],
-    "time": {
-     "end": "2026-12-31T14:00:00.000+0100",
-     "start": "2026-12-31T09:42:39.000+0100"
-    },
-    "title": "Silvesterlauf\nBetrieb ab Parlament, Volkstheater >"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Züge halten bei\nLinien 46 und 49",
-    "name": "R15-102",
-    "owner": "WL",
-    "parentName": "R15-102",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "2"
-    ],
-    "relatedStops": [
-     15
-    ],
-    "time": {
-     "end": "2026-12-31T14:00:00.000+0100",
-     "start": "2026-12-31T09:43:39.000+0100"
-    },
-    "title": "Züge halten bei\nLinien 46 und 49"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
     "description": "Fahrtbehinderung\nwegen Polizeieinsatz",
     "name": "R1531-160",
     "owner": "WL",
@@ -673,6 +554,29 @@
     "time": {
      "end": "2026-12-31T14:29:00.000+0100",
      "start": "2026-12-31T13:30:03.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Polizeieinsatz",
+    "name": "R1537-160",
+    "owner": "WL",
+    "parentName": "R1537-160",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "60"
+    ],
+    "relatedStops": [
+     1537
+    ],
+    "time": {
+     "end": "2026-12-31T14:33:00.000+0100",
+     "start": "2026-12-31T13:34:04.000+0100"
     },
     "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
    },
@@ -748,6 +652,29 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Polizeieinsatz",
+    "name": "R1610-160",
+    "owner": "WL",
+    "parentName": "R1610-160",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "60"
+    ],
+    "relatedStops": [
+     1610
+    ],
+    "time": {
+     "end": "2026-12-31T14:36:00.000+0100",
+     "start": "2026-12-31T13:37:04.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
     "description": "Silvesterlauf\nBetrieb ab Parlament, Volkstheater >",
     "name": "R22-102",
     "owner": "WL",
@@ -771,29 +698,6 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Silvesterlauf\nBetrieb ab Hintere Zollamtsstraße",
-    "name": "R23-101",
-    "owner": "WL",
-    "parentName": "R23-101",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "1"
-    ],
-    "relatedStops": [
-     23
-    ],
-    "time": {
-     "end": "2026-12-31T14:00:00.000+0100",
-     "start": "2026-12-31T10:02:41.000+0100"
-    },
-    "title": "Silvesterlauf\nBetrieb ab Hintere Zollamtsstraße"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
     "description": "Silvesterpfad\nKein Betrieb",
     "name": "R2388-402",
     "owner": "WL",
@@ -813,29 +717,6 @@
      "start": "2026-12-31T07:36:28.000+0100"
     },
     "title": "Silvesterpfad\nKein Betrieb"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Silvesterlauf\nBetrieb ab Landstraße <>",
-    "name": "R268-474",
-    "owner": "WL",
-    "parentName": "R268-474",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "74A"
-    ],
-    "relatedStops": [
-     268
-    ],
-    "time": {
-     "end": "2026-12-31T14:00:00.000+0100",
-     "start": "2026-12-31T10:37:45.000+0100"
-    },
-    "title": "Silvesterlauf\nBetrieb ab Landstraße <>"
    },
    {
     "alertCause": "undefined alert cause",
@@ -1162,213 +1043,6 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Silvesterlauf\nBetrieb ab Karlsplatz >",
-    "name": "R41-101",
-    "owner": "WL",
-    "parentName": "R41-101",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "1"
-    ],
-    "relatedStops": [
-     41
-    ],
-    "time": {
-     "end": "2026-12-31T14:00:00.000+0100",
-     "start": "2026-12-31T09:50:09.000+0100"
-    },
-    "title": "Silvesterlauf\nBetrieb ab Karlsplatz >"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Silvesterlauf\nBetrieb ab Karlsplatz >",
-    "name": "R43-101",
-    "owner": "WL",
-    "parentName": "R43-101",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "1"
-    ],
-    "relatedStops": [
-     43
-    ],
-    "time": {
-     "end": "2026-12-31T14:00:00.000+0100",
-     "start": "2026-12-31T09:50:09.000+0100"
-    },
-    "title": "Silvesterlauf\nBetrieb ab Karlsplatz >"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Silvesterlauf\nBetrieb ab Schwedenplatz >",
-    "name": "R49-102",
-    "owner": "WL",
-    "parentName": "R49-102",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "2"
-    ],
-    "relatedStops": [
-     49
-    ],
-    "time": {
-     "end": "2026-12-31T14:00:00.000+0100",
-     "start": "2026-12-31T09:52:09.000+0100"
-    },
-    "title": "Silvesterlauf\nBetrieb ab Schwedenplatz >"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Silvesterlauf\nBetrieb ab Schwedenplatz >",
-    "name": "R50-102",
-    "owner": "WL",
-    "parentName": "R50-102",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "2"
-    ],
-    "relatedStops": [
-     50
-    ],
-    "time": {
-     "end": "2026-12-31T14:00:00.000+0100",
-     "start": "2026-12-31T09:52:09.000+0100"
-    },
-    "title": "Silvesterlauf\nBetrieb ab Schwedenplatz >"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Silvesterlauf\nBetrieb ab Schwedenplatz >",
-    "name": "R51-102",
-    "owner": "WL",
-    "parentName": "R51-102",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "2"
-    ],
-    "relatedStops": [
-     51
-    ],
-    "time": {
-     "end": "2026-12-31T14:00:00.000+0100",
-     "start": "2026-12-31T09:52:09.000+0100"
-    },
-    "title": "Silvesterlauf\nBetrieb ab Schwedenplatz >"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Silvesterlauf\nBetrieb ab Schwedenplatz >",
-    "name": "R52-102",
-    "owner": "WL",
-    "parentName": "R52-102",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "2"
-    ],
-    "relatedStops": [
-     52
-    ],
-    "time": {
-     "end": "2026-12-31T14:00:00.000+0100",
-     "start": "2026-12-31T09:52:09.000+0100"
-    },
-    "title": "Silvesterlauf\nBetrieb ab Schwedenplatz >"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Silvesterlauf\nBetrieb ab Schwedenplatz >",
-    "name": "R53-102",
-    "owner": "WL",
-    "parentName": "R53-102",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "2"
-    ],
-    "relatedStops": [
-     53
-    ],
-    "time": {
-     "end": "2026-12-31T14:00:00.000+0100",
-     "start": "2026-12-31T09:52:09.000+0100"
-    },
-    "title": "Silvesterlauf\nBetrieb ab Schwedenplatz >"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Silvesterlauf\nBetrieb ab Schwedenplatz >",
-    "name": "R54-102",
-    "owner": "WL",
-    "parentName": "R54-102",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "2"
-    ],
-    "relatedStops": [
-     54
-    ],
-    "time": {
-     "end": "2026-12-31T14:00:00.000+0100",
-     "start": "2026-12-31T09:52:09.000+0100"
-    },
-    "title": "Silvesterlauf\nBetrieb ab Schwedenplatz >"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Silvesterlauf\nBetrieb ab Schwedenplatz >",
-    "name": "R55-102",
-    "owner": "WL",
-    "parentName": "R55-102",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "2"
-    ],
-    "relatedStops": [
-     55
-    ],
-    "time": {
-     "end": "2026-12-31T14:00:00.000+0100",
-     "start": "2026-12-31T09:52:09.000+0100"
-    },
-    "title": "Silvesterlauf\nBetrieb ab Schwedenplatz >"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
     "description": "Fahrtbehinderung\nwegen Polizeieinsatz",
     "name": "R559-110",
     "owner": "WL",
@@ -1409,6 +1083,98 @@
     "time": {
      "end": "2026-12-31T14:29:00.000+0100",
      "start": "2026-12-31T13:30:03.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Polizeieinsatz",
+    "name": "R562-110",
+    "owner": "WL",
+    "parentName": "R562-110",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "10"
+    ],
+    "relatedStops": [
+     562
+    ],
+    "time": {
+     "end": "2026-12-31T14:33:00.000+0100",
+     "start": "2026-12-31T13:34:04.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Polizeieinsatz",
+    "name": "R563-110",
+    "owner": "WL",
+    "parentName": "R563-110",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "10"
+    ],
+    "relatedStops": [
+     563
+    ],
+    "time": {
+     "end": "2026-12-31T14:33:00.000+0100",
+     "start": "2026-12-31T13:34:04.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Polizeieinsatz",
+    "name": "R564-110",
+    "owner": "WL",
+    "parentName": "R564-110",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "10"
+    ],
+    "relatedStops": [
+     564
+    ],
+    "time": {
+     "end": "2026-12-31T14:36:00.000+0100",
+     "start": "2026-12-31T13:37:04.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Polizeieinsatz",
+    "name": "R565-110",
+    "owner": "WL",
+    "parentName": "R565-110",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "10"
+    ],
+    "relatedStops": [
+     565
+    ],
+    "time": {
+     "end": "2026-12-31T14:36:00.000+0100",
+     "start": "2026-12-31T13:37:04.000+0100"
     },
     "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
    },
@@ -1760,26 +1526,6 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Haltestelle Parlament zur Beschleunigung der Straßenbahnlinien dauerhaft aufgelassen. Bitte auf nahegelegene Haltestellen ausweichen.",
-    "name": "S16",
-    "owner": "WL",
-    "parentName": "S16",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedStops": [
-     16
-    ],
-    "time": {
-     "end": "2026-12-31T13:56:00.000+0100",
-     "start": "2026-07-13T13:56:00.000+0200"
-    },
-    "title": "Haltestelle Parlament zur Beschleunigung der Straßenbahnlinien dauerhaft aufgelassen. Bitte auf nahegelegene Haltestellen ausweichen."
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
     "description": "Haltestelle Stadionbrücke im Rahmen des Straßenbahn-Neubaus der Linie 18 aufgelassen. Bitte auf nahegelegene Haltestellen ausweichen.",
     "name": "S2108",
     "owner": "WL",
@@ -1836,26 +1582,6 @@
      "start": "2026-09-14T04:00:00.000+0200"
     },
     "title": "Sperre Bahnsteig Richtung Floridsdorf"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Haltestelle Parlament zur Beschleunigung der Straßenbahnlinien dauerhaft aufgelassen. Bitte auf nahegelegene Haltestellen ausweichen.",
-    "name": "S48",
-    "owner": "WL",
-    "parentName": "S48",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedStops": [
-     48
-    ],
-    "time": {
-     "end": "2026-12-31T13:59:00.000+0100",
-     "start": "2026-07-13T13:59:00.000+0200"
-    },
-    "title": "Haltestelle Parlament zur Beschleunigung der Straßenbahnlinien dauerhaft aufgelassen. Bitte auf nahegelegene Haltestellen ausweichen."
    }
   ]
  },
