@@ -2,5 +2,210 @@
  "version": 1,
  "description": "Display-board tickers (stoerungkurz) of Wiener-Linien incidents WL marked resolved. src/providers/wl_resolved.py drops them while WL still sends them; key = name|start|title. owners: name|start of each ticker -> the incident its start dates, the ticker's title then and, for a ticker rewritten for a newer incident, that incident's begin (rewritten_starts).",
  "tickers": [],
- "owners": {}
+ "owners": {
+  "R1345-144|2026-12-31T19:55:40.000+0100": {
+   "incident": "I20261231-0026",
+   "title": "Fahrtbehinderung\nGleisschaden"
+  },
+  "R1360-144|2026-12-31T19:55:40.000+0100": {
+   "incident": "I20261231-0026",
+   "title": "Fahrtbehinderung\nGleisschaden"
+  },
+  "R1361-144|2026-12-31T19:55:40.000+0100": {
+   "incident": "I20261231-0026",
+   "title": "Fahrtbehinderung\nGleisschaden"
+  },
+  "R1362-102|2026-12-31T19:52:09.000+0100": {
+   "incident": "I20261231-0026",
+   "title": "Fahrtbehinderung\nGleisschaden"
+  },
+  "R1363-102|2026-12-31T19:52:09.000+0100": {
+   "incident": "I20261231-0026",
+   "title": "Fahrtbehinderung\nGleisschaden"
+  },
+  "R1364-102|2026-12-31T19:52:09.000+0100": {
+   "incident": "I20261231-0026",
+   "title": "Fahrtbehinderung\nGleisschaden"
+  },
+  "R1365-102|2026-12-31T19:52:09.000+0100": {
+   "incident": "I20261231-0026",
+   "title": "Fahrtbehinderung\nGleisschaden"
+  },
+  "R1366-102|2026-12-31T19:54:40.000+0100": {
+   "incident": "I20261231-0026",
+   "title": "Gleisschaden\nBetrieb ab Josefstädter Straße"
+  },
+  "R1367-102|2026-12-31T19:54:40.000+0100": {
+   "incident": "I20261231-0026",
+   "title": "Gleisschaden\nBetrieb ab Josefstädter Straße"
+  },
+  "R1368-102|2026-12-31T19:54:40.000+0100": {
+   "incident": "I20261231-0026",
+   "title": "Gleisschaden\nBetrieb ab Josefstädter Straße"
+  },
+  "R1371-144|2026-12-31T19:55:40.000+0100": {
+   "incident": "I20261231-0026",
+   "title": "Fahrtbehinderung\nGleisschaden"
+  },
+  "R1372-144|2026-12-31T19:55:40.000+0100": {
+   "incident": "I20261231-0026",
+   "title": "Fahrtbehinderung\nGleisschaden"
+  },
+  "R1373-144|2026-12-31T19:55:40.000+0100": {
+   "incident": "I20261231-0026",
+   "title": "Fahrtbehinderung\nGleisschaden"
+  },
+  "R1387-144|2026-12-31T19:55:40.000+0100": {
+   "incident": "I20261231-0026",
+   "title": "Fahrtbehinderung\nGleisschaden"
+  },
+  "R1475-109|2026-12-31T19:53:15.000+0100": {
+   "incident": "I20261231-0026",
+   "title": "Fahrtbehinderung\nGleisschaden"
+  },
+  "R1476-109|2026-12-31T19:53:15.000+0100": {
+   "incident": "I20261231-0026",
+   "title": "Fahrtbehinderung\nGleisschaden"
+  },
+  "R217-144|2026-12-31T19:55:41.000+0100": {
+   "incident": "I20261231-0026",
+   "title": "Fahrtbehinderung\nGleisschaden"
+  },
+  "R218-144|2026-12-31T19:55:41.000+0100": {
+   "incident": "I20261231-0026",
+   "title": "Fahrtbehinderung\nGleisschaden"
+  },
+  "R219-144|2026-12-31T19:55:41.000+0100": {
+   "incident": "I20261231-0026",
+   "title": "Fahrtbehinderung\nGleisschaden"
+  },
+  "R223-109|2026-12-31T19:53:41.000+0100": {
+   "incident": "I20261231-0026",
+   "title": "Fahrtbehinderung\nGleisschaden"
+  },
+  "R236-144|2026-12-31T19:55:41.000+0100": {
+   "incident": "I20261231-0026",
+   "title": "Fahrtbehinderung\nGleisschaden"
+  },
+  "R237-144|2026-12-31T19:55:41.000+0100": {
+   "incident": "I20261231-0026",
+   "title": "Fahrtbehinderung\nGleisschaden"
+  },
+  "R241-144|2026-12-31T19:55:41.000+0100": {
+   "incident": "I20261231-0026",
+   "title": "Fahrtbehinderung\nGleisschaden"
+  },
+  "R242-144|2026-12-31T19:55:41.000+0100": {
+   "incident": "I20261231-0026",
+   "title": "Fahrtbehinderung\nGleisschaden"
+  },
+  "R243-144|2026-12-31T19:55:41.000+0100": {
+   "incident": "I20261231-0026",
+   "title": "Fahrtbehinderung\nGleisschaden"
+  },
+  "R244-144|2026-12-31T19:55:41.000+0100": {
+   "incident": "I20261231-0026",
+   "title": "Fahrtbehinderung\nGleisschaden"
+  },
+  "R245-144|2026-12-31T19:55:41.000+0100": {
+   "incident": "I20261231-0026",
+   "title": "Fahrtbehinderung\nGleisschaden"
+  },
+  "R246-144|2026-12-31T19:55:41.000+0100": {
+   "incident": "I20261231-0026",
+   "title": "Fahrtbehinderung\nGleisschaden"
+  },
+  "R247-102|2026-12-31T19:54:41.000+0100": {
+   "incident": "I20261231-0026",
+   "title": "Gleisschaden\nBetrieb ab Josefstädter Straße"
+  },
+  "R248-102|2026-12-31T19:54:41.000+0100": {
+   "incident": "I20261231-0026",
+   "title": "Gleisschaden\nBetrieb ab Josefstädter Straße"
+  },
+  "R249-102|2026-12-31T19:55:11.000+0100": {
+   "incident": "I20261231-0026",
+   "title": "Gleisschaden\nZüge halten bei Linie 12"
+  },
+  "R274-102|2026-12-31T19:52:11.000+0100": {
+   "incident": "I20261231-0026",
+   "title": "Fahrtbehinderung\nGleisschaden"
+  },
+  "R275-102|2026-12-31T19:52:11.000+0100": {
+   "incident": "I20261231-0026",
+   "title": "Fahrtbehinderung\nGleisschaden"
+  },
+  "R276-144|2026-12-31T19:55:42.000+0100": {
+   "incident": "I20261231-0026",
+   "title": "Fahrtbehinderung\nGleisschaden"
+  },
+  "R277-144|2026-12-31T19:55:42.000+0100": {
+   "incident": "I20261231-0026",
+   "title": "Fahrtbehinderung\nGleisschaden"
+  },
+  "R278-144|2026-12-31T19:55:42.000+0100": {
+   "incident": "I20261231-0026",
+   "title": "Fahrtbehinderung\nGleisschaden"
+  },
+  "R279-144|2026-12-31T19:55:42.000+0100": {
+   "incident": "I20261231-0026",
+   "title": "Fahrtbehinderung\nGleisschaden"
+  },
+  "R530-109|2026-12-31T19:53:39.000+0100": {
+   "incident": "I20261231-0026",
+   "title": "Fahrtbehinderung\nGleisschaden"
+  },
+  "R531-109|2026-12-31T19:53:39.000+0100": {
+   "incident": "I20261231-0026",
+   "title": "Fahrtbehinderung\nGleisschaden"
+  },
+  "R532-109|2026-12-31T19:53:39.000+0100": {
+   "incident": "I20261231-0026",
+   "title": "Fahrtbehinderung\nGleisschaden"
+  },
+  "R533-109|2026-12-31T19:53:39.000+0100": {
+   "incident": "I20261231-0026",
+   "title": "Fahrtbehinderung\nGleisschaden"
+  },
+  "R547-109|2026-12-31T19:52:41.000+0100": {
+   "incident": "I20261231-0026",
+   "title": "Gleisschaden\nBetrieb ab Rosensteingasse"
+  },
+  "R548-102|2026-12-31T19:52:11.000+0100": {
+   "incident": "I20261231-0026",
+   "title": "Fahrtbehinderung\nGleisschaden"
+  },
+  "R548-109|2026-12-31T19:52:41.000+0100": {
+   "incident": "I20261231-0026",
+   "title": "Gleisschaden\nBetrieb ab Rosensteingasse"
+  },
+  "R555-144|2026-12-31T19:55:42.000+0100": {
+   "incident": "I20261231-0026",
+   "title": "Fahrtbehinderung\nGleisschaden"
+  },
+  "R556-102|2026-12-31T19:54:41.000+0100": {
+   "incident": "I20261231-0026",
+   "title": "Gleisschaden\nBetrieb ab Josefstädter Straße"
+  },
+  "R556-109|2026-12-31T19:53:11.000+0100": {
+   "incident": "I20261231-0026",
+   "title": "Fahrtbehinderung\nGleisschaden"
+  },
+  "R560-102|2026-12-31T19:54:41.000+0100": {
+   "incident": "I20261231-0026",
+   "title": "Gleisschaden\nBetrieb ab Josefstädter Straße"
+  },
+  "R561-102|2026-12-31T19:54:41.000+0100": {
+   "incident": "I20261231-0026",
+   "title": "Gleisschaden\nBetrieb ab Josefstädter Straße"
+  },
+  "R562-102|2026-12-31T19:54:41.000+0100": {
+   "incident": "I20261231-0026",
+   "title": "Gleisschaden\nBetrieb ab Josefstädter Straße"
+  },
+  "R588-102|2026-12-31T19:52:11.000+0100": {
+   "incident": "I20261231-0026",
+   "title": "Fahrtbehinderung\nGleisschaden"
+  }
+ }
 }
