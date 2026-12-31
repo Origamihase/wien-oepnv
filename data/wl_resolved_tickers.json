@@ -2,5 +2,62 @@
  "version": 1,
  "description": "Display-board tickers (stoerungkurz) of Wiener-Linien incidents WL marked resolved. src/providers/wl_resolved.py drops them while WL still sends them; key = name|start|title. owners: name|start of each ticker -> the incident its start dates, the ticker's title then and, for a ticker rewritten for a newer incident, that incident's begin (rewritten_starts).",
  "tickers": [],
- "owners": {}
+ "owners": {
+  "R2009-571|2026-12-31T02:34:35.000+0100": {
+   "incident": "I20261231-0001",
+   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+  },
+  "R2012-571|2026-12-31T02:34:35.000+0100": {
+   "incident": "I20261231-0001",
+   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+  },
+  "R2013-571|2026-12-31T02:34:35.000+0100": {
+   "incident": "I20261231-0001",
+   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+  },
+  "R2014-571|2026-12-31T02:34:35.000+0100": {
+   "incident": "I20261231-0001",
+   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+  },
+  "R2015-571|2026-12-31T02:34:35.000+0100": {
+   "incident": "I20261231-0001",
+   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+  },
+  "R2016-571|2026-12-31T02:34:35.000+0100": {
+   "incident": "I20261231-0001",
+   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+  },
+  "R2018-571|2026-12-31T02:34:35.000+0100": {
+   "incident": "I20261231-0001",
+   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+  },
+  "R2019-571|2026-12-31T02:34:35.000+0100": {
+   "incident": "I20261231-0001",
+   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+  },
+  "R2020-571|2026-12-31T02:34:35.000+0100": {
+   "incident": "I20261231-0001",
+   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+  },
+  "R2021-571|2026-12-31T02:34:35.000+0100": {
+   "incident": "I20261231-0001",
+   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+  },
+  "R2024-571|2026-12-31T02:34:35.000+0100": {
+   "incident": "I20261231-0001",
+   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+  },
+  "R2025-571|2026-12-31T02:34:35.000+0100": {
+   "incident": "I20261231-0001",
+   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+  },
+  "R2084-571|2026-12-31T02:34:31.000+0100": {
+   "incident": "I20261231-0001",
+   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+  },
+  "R5815-571|2026-12-31T02:34:37.000+0100": {
+   "incident": "I20261231-0001",
+   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+  }
+ }
 }
