@@ -8,8 +8,34 @@
     <atom:link rel="self" type="application/rss+xml" href="https://origamihase.github.io/wien-oepnv/feed.xml" />
     <language>de</language>
     <copyright>Inoffizielles Projekt ohne Verbindung zu Wiener Linien, ÖBB, Stadt Wien und VOR/VAO; maßgeblich sind die verlinkten Originalmeldungen. Code: MIT-Lizenz. Die Meldungstexte bleiben bei ihren Quellen und sind für den Feed gekürzt und bearbeitet: Wiener Linien und Stadt Wien – data.wien.gv.at (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/), ÖBB (© ÖBB, keine offene Lizenz). GeoRSS-Koordinaten: Datenquelle: ÖBB-Infrastruktur AG (https://infrastruktur.oebb.at/de/; GeoNetz, CC BY 3.0 AT, https://creativecommons.org/licenses/by/3.0/at/deed.de), Wiener Linien (OGD-Haltestellen) und Stadt Wien – data.wien.gv.at (CC BY 4.0). Stammstrecken-Daten: Grundlage ist der VAO-„Start“-Zugang der Verkehrsauskunft Österreich VAO GmbH. Details: https://github.com/Origamihase/wien-oepnv/blob/main/NOTICE.md</copyright>
-    <lastBuildDate>Fri, 01 Jan 2027 05:30:47 +0100</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 06:01:17 +0100</lastBuildDate>
     <ttl>15</ttl>
+    <item>
+      <title><![CDATA[U3: Rettungseinsatz]]></title>
+      <link>https://www.wienerlinien.at/betriebsinfo</link>
+      <guid isPermaLink="false">789819d7ff7eabc6e3d9f853e2ceb777750bd2b2b6514c2643f63d14d5776fc6</guid>
+      <pubDate>Fri, 01 Jan 2027 05:53:00 +0100</pubDate>
+      <source url="https://www.wienerlinien.at/betriebsinfo">Wiener Linien</source>
+      <enclosure url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" length="281823" type="image/jpeg" />
+      <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
+      <ext:first_seen>Fri, 01 Jan 2027 05:53:00 +0100</ext:first_seen>
+      <ext:starts_at>Fri, 01 Jan 2027 05:53:00 +0100</ext:starts_at>
+      <description>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen. [Seit 05:53]</description>
+      <content:encoded><![CDATA[Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.<br/>[Seit 05:53]]]></content:encoded>
+    </item>
+    <item>
+      <title><![CDATA[42: Polizeieinsatz]]></title>
+      <link>https://www.wienerlinien.at/betriebsinfo</link>
+      <guid isPermaLink="false">5d0479fbee24a6170595345617adac2832b089a4749522b366de941b72d82321</guid>
+      <pubDate>Fri, 01 Jan 2027 05:45:00 +0100</pubDate>
+      <source url="https://www.wienerlinien.at/betriebsinfo">Wiener Linien</source>
+      <enclosure url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" length="281823" type="image/jpeg" />
+      <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
+      <ext:first_seen>Fri, 01 Jan 2027 05:45:00 +0100</ext:first_seen>
+      <ext:starts_at>Fri, 01 Jan 2027 05:45:00 +0100</ext:starts_at>
+      <description>Unregelmäßige Intervalle in beiden Richtungen. Grund: Polizeieinsatz. [Seit 05:45]</description>
+      <content:encoded><![CDATA[Unregelmäßige Intervalle in beiden Richtungen. Grund: Polizeieinsatz.<br/>[Seit 05:45]]]></content:encoded>
+    </item>
     <item>
       <title><![CDATA[Wien Floridsdorf]]></title>
       <link>https://fahrplan.oebb.at/bin/help.exe/dn?L=vs_scotty&amp;tpl=showmap_external&amp;</link>
@@ -26,7 +52,7 @@
       <content:encoded><![CDATA[Wegen einer Oberleitungsstörung sind Zugfahrten derzeit nur eingeschränkt möglich. Es kommt zu vereinzelten Zugausfällen und Verspätungen bis zu 10 Minuten.<br/>[Seit 05:11]]]></content:encoded>
     </item>
     <item>
-      <title><![CDATA[U1: Rettungseinsatz]]></title>
+      <title><![CDATA[U1: Polizeieinsatz]]></title>
       <link>https://www.wienerlinien.at/betriebsinfo</link>
       <guid isPermaLink="false">06d928b6259b630b5aa902619b8ef0f371b59418c370690f3d2cb86245f9f945</guid>
       <pubDate>Fri, 01 Jan 2027 05:28:00 +0100</pubDate>
@@ -35,47 +61,8 @@
       <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
       <ext:first_seen>Fri, 01 Jan 2027 05:28:00 +0100</ext:first_seen>
       <ext:starts_at>Fri, 01 Jan 2027 05:28:00 +0100</ext:starts_at>
-      <description>Fahrtbehinderung in Richtung Leopoldau. Voraussichtlich bis 06:00 Uhr. Grund: Rettungseinsatz im Haltestellenbereich Keplerplatz. [Seit 05:28]</description>
-      <content:encoded><![CDATA[Fahrtbehinderung in Richtung Leopoldau. Voraussichtlich bis 06:00 Uhr. Grund: Rettungseinsatz im Haltestellenbereich Keplerplatz.<br/>[Seit 05:28]]]></content:encoded>
-    </item>
-    <item>
-      <title><![CDATA[59A: Verkehrsunfall]]></title>
-      <link>https://www.wienerlinien.at/betriebsinfo</link>
-      <guid isPermaLink="false">c1ce89fc07a31460a53947346c1d250614e6661635d844985802869cc35c9214</guid>
-      <pubDate>Fri, 01 Jan 2027 04:58:00 +0100</pubDate>
-      <source url="https://www.wienerlinien.at/betriebsinfo">Wiener Linien</source>
-      <enclosure url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" length="281823" type="image/jpeg" />
-      <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
-      <ext:first_seen>Fri, 01 Jan 2027 04:58:00 +0100</ext:first_seen>
-      <ext:starts_at>Fri, 01 Jan 2027 04:58:00 +0100</ext:starts_at>
-      <description>Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsunfall. [Seit 04:58]</description>
-      <content:encoded><![CDATA[Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsunfall.<br/>[Seit 04:58]]]></content:encoded>
-    </item>
-    <item>
-      <title><![CDATA[7A: Verkehrsunfall]]></title>
-      <link>https://www.wienerlinien.at/betriebsinfo</link>
-      <guid isPermaLink="false">d9c616ff8eaab98c987f46c03c04b116e60398ec5e67893f172fc419d4d258b5</guid>
-      <pubDate>Fri, 01 Jan 2027 04:49:00 +0100</pubDate>
-      <source url="https://www.wienerlinien.at/betriebsinfo">Wiener Linien</source>
-      <enclosure url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" length="281823" type="image/jpeg" />
-      <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
-      <ext:first_seen>Fri, 01 Jan 2027 04:49:00 +0100</ext:first_seen>
-      <ext:starts_at>Fri, 01 Jan 2027 04:49:00 +0100</ext:starts_at>
-      <description>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen. [Seit 04:49]</description>
-      <content:encoded><![CDATA[Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.<br/>[Seit 04:49]]]></content:encoded>
-    </item>
-    <item>
-      <title><![CDATA[U6: Gleisschaden]]></title>
-      <link>https://www.wienerlinien.at/betriebsinfo</link>
-      <guid isPermaLink="false">58ae8fe2c3d468e01085c0751954427ff26c47af5744e4f5f6f5abf23521d1b9</guid>
-      <pubDate>Fri, 01 Jan 2027 03:43:00 +0100</pubDate>
-      <source url="https://www.wienerlinien.at/betriebsinfo">Wiener Linien</source>
-      <enclosure url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" length="281823" type="image/jpeg" />
-      <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
-      <ext:first_seen>Fri, 01 Jan 2027 04:00:35 +0100</ext:first_seen>
-      <ext:starts_at>Fri, 01 Jan 2027 03:43:00 +0100</ext:starts_at>
-      <description>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen. [Seit 03:43]</description>
-      <content:encoded><![CDATA[Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.<br/>[Seit 03:43]]]></content:encoded>
+      <description>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen. [Seit 05:28]</description>
+      <content:encoded><![CDATA[Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.<br/>[Seit 05:28]]]></content:encoded>
     </item>
     <item>
       <title><![CDATA[1/2/71/D: Demonstration am 01.01.2027]]></title>
@@ -147,6 +134,20 @@
       <ext:ends_at>Sat, 04 Dec 2027 07:59:00 +0100</ext:ends_at>
       <description>Kanalstraße 59-61 → Kanalstraße 55-57. Haltestellenverlegung der Linien 93A in Richtung Kagran, 96A in Richtung Erzherzog-Karl-Straße und Rufbus N91 … [Bis 04.12.]</description>
       <content:encoded><![CDATA[Kanalstraße 59-61 → Kanalstraße 55-57. Haltestellenverlegung der Linien 93A in Richtung Kagran, 96A in Richtung Erzherzog-Karl-Straße und Rufbus N91 …<br/>[Bis 04.12.]]]></content:encoded>
+    </item>
+    <item>
+      <title><![CDATA[74A: Rabengasse]]></title>
+      <link>https://www.wienerlinien.at/betriebsinfo</link>
+      <guid isPermaLink="false">a283d0e2e437795796c0e7a743565b30ce8fddbc07070af76ea09899ed55a1e7</guid>
+      <pubDate>Wed, 11 Nov 2026 15:24:00 +0100</pubDate>
+      <source url="https://www.wienerlinien.at/betriebsinfo">Wiener Linien</source>
+      <enclosure url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" length="281823" type="image/jpeg" />
+      <media:content url="https://origamihase.github.io/wien-oepnv/assets/feed-item-raufaser.jpg" type="image/jpeg" medium="image" width="1920" height="1080" />
+      <ext:first_seen>Wed, 11 Nov 2026 15:24:00 +0100</ext:first_seen>
+      <ext:starts_at>Mon, 16 Nov 2026 00:00:00 +0100</ext:starts_at>
+      <georss:point>48.194051 16.397614</georss:point>
+      <description>Landstraßer Hauptstraße 140 -144 → Landstraßer Hauptstraße gegenüber 146. Haltestellenverlegung der Linie 74A in Richtung St. Marx. Grund: Straßenbau. [Seit 16.11.2026]</description>
+      <content:encoded><![CDATA[Landstraßer Hauptstraße 140 -144 → Landstraßer Hauptstraße gegenüber 146. Haltestellenverlegung der Linie 74A in Richtung St. Marx. Grund: Straßenbau.<br/>[Seit 16.11.2026]]]></content:encoded>
     </item>
   </channel>
 </rss>

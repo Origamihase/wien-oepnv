@@ -362,18 +362,18 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
-    "title": "59A: Verkehrsunfall",
-    "description": "Linie 59A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsunfall.",
+    "title": "42: Polizeieinsatz",
+    "description": "Linie 42: Unregelmäßige Intervalle in beiden Richtungen. Grund: Polizeieinsatz.",
     "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "c1ce89fc07a31460a53947346c1d250614e6661635d844985802869cc35c9214",
-    "pubDate": "2027-01-01T04:58:00+01:00",
-    "starts_at": "2027-01-01T04:58:00+01:00",
+    "guid": "5d0479fbee24a6170595345617adac2832b089a4749522b366de941b72d82321",
+    "pubDate": "2027-01-01T05:45:00+01:00",
+    "starts_at": "2027-01-01T05:45:00+01:00",
     "ends_at": null,
-    "_identity": "wl|störung|L=59A|D=2027-01-01|TK=59a verkehrsunfall",
+    "_identity": "wl|störung|L=42|D=2027-01-01|TK=polizeieinsatz",
     "_wl_ids": [
-      "I20270101-0010"
+      "I20270101-0012"
     ],
-    "_incident_start": "2027-01-01T04:58:00+01:00"
+    "_incident_start": "2027-01-01T05:45:00+01:00"
   },
   {
     "source": "Wiener Linien",
@@ -390,22 +390,6 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
-    "title": "7A: Verkehrsunfall",
-    "description": "Linie 7A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "d9c616ff8eaab98c987f46c03c04b116e60398ec5e67893f172fc419d4d258b5",
-    "pubDate": "2027-01-01T04:49:00+01:00",
-    "starts_at": "2027-01-01T04:49:00+01:00",
-    "ends_at": null,
-    "_identity": "wl|störung|L=7A|D=2027-01-01|TK=7a verkehrsunfall",
-    "_wl_ids": [
-      "I20270101-0009"
-    ],
-    "_incident_start": "2027-01-01T04:49:00+01:00"
-  },
-  {
-    "source": "Wiener Linien",
-    "category": "Störung",
     "title": "80A: Betrieb ab Vivariumstraße 2",
     "description": "Bauarbeiten\nBetrieb ab Vivariumstraße 2",
     "link": "https://www.wienerlinien.at/betriebsinfo",
@@ -418,14 +402,14 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
-    "title": "U1: Rettungseinsatz",
-    "description": "Linie U1: Fahrtbehinderung in Richtung Leopoldau S U. Voraussichtliche Dauer: 06:00 Uhr. Grund: Rettungseinsatz im Haltestellenbereich Keplerplatz.",
+    "title": "U1: Polizeieinsatz",
+    "description": "Linie U1: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
     "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "06d928b6259b630b5aa902619b8ef0f371b59418c370690f3d2cb86245f9f945",
+    "guid": "2fd34130689e264be35e2fe5c2a3b881400e4330803f8a22ce905e991a01ca49",
     "pubDate": "2027-01-01T05:28:00+01:00",
     "starts_at": "2027-01-01T05:28:00+01:00",
     "ends_at": null,
-    "_identity": "wl|störung|L=U1|D=2027-01-01|TK=rettungseinsatz",
+    "_identity": "wl|störung|L=U1|D=2027-01-01|TK=polizeieinsatz",
     "_wl_ids": [
       "I20270101-0011"
     ],
@@ -434,17 +418,17 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
-    "title": "U6: Gleisschaden",
-    "description": "Linie U6: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "title": "U3: Rettungseinsatz",
+    "description": "Linie U3: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
     "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "58ae8fe2c3d468e01085c0751954427ff26c47af5744e4f5f6f5abf23521d1b9",
-    "pubDate": "2027-01-01T03:43:00+01:00",
-    "starts_at": "2027-01-01T03:43:00+01:00",
+    "guid": "789819d7ff7eabc6e3d9f853e2ceb777750bd2b2b6514c2643f63d14d5776fc6",
+    "pubDate": "2027-01-01T05:53:00+01:00",
+    "starts_at": "2027-01-01T05:53:00+01:00",
     "ends_at": null,
-    "_identity": "wl|störung|L=U6|D=2027-01-01|TK=u6 gleisschaden",
+    "_identity": "wl|störung|L=U3|D=2027-01-01|TK=rettungseinsatz",
     "_wl_ids": [
-      "I20270101-0008"
+      "I20270101-0013"
     ],
-    "_incident_start": "2027-01-01T03:43:00+01:00"
+    "_incident_start": "2027-01-01T05:53:00+01:00"
   }
 ]
