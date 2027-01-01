@@ -1,6 +1,70 @@
 {
  "version": 1,
  "description": "Display-board tickers (stoerungkurz) of Wiener-Linien incidents WL marked resolved. src/providers/wl_resolved.py drops them while WL still sends them; key = name|start|title. owners: name|start of each ticker -> the incident its start dates, the ticker's title then and, for a ticker rewritten for a newer incident, that incident's begin (rewritten_starts).",
- "tickers": [],
+ "tickers": [
+  {
+   "key": "R13-101|2026-12-31T19:26:37.000+0100|Veranstaltung\nUmleitung bis Julius-Raab-Platz über Stubentor",
+   "name": "R13-101",
+   "title": "Veranstaltung\nUmleitung bis Julius-Raab-Platz über Stubentor",
+   "end": "2027-01-01T04:25:00.000+0100",
+   "incident": "I20261231-0025"
+  },
+  {
+   "key": "R14-101|2026-12-31T19:26:37.000+0100|Veranstaltung\nUmleitung bis Julius-Raab-Platz über Stubentor",
+   "name": "R14-101",
+   "title": "Veranstaltung\nUmleitung bis Julius-Raab-Platz über Stubentor",
+   "end": "2027-01-01T04:25:00.000+0100",
+   "incident": "I20261231-0025"
+  },
+  {
+   "key": "R15-101|2026-12-31T19:26:37.000+0100|Veranstaltung\nUmleitung bis Julius-Raab-Platz über Stubentor",
+   "name": "R15-101",
+   "title": "Veranstaltung\nUmleitung bis Julius-Raab-Platz über Stubentor",
+   "end": "2027-01-01T04:25:00.000+0100",
+   "incident": "I20261231-0025"
+  },
+  {
+   "key": "R17-101|2026-12-31T19:26:37.000+0100|Veranstaltung\nUmleitung bis Julius-Raab-Platz über Stubentor",
+   "name": "R17-101",
+   "title": "Veranstaltung\nUmleitung bis Julius-Raab-Platz über Stubentor",
+   "end": "2027-01-01T04:25:00.000+0100",
+   "incident": "I20261231-0025"
+  },
+  {
+   "key": "R1756-101|2026-12-31T19:26:37.000+0100|Veranstaltung\nUmleitung bis Julius-Raab-Platz über Stubentor",
+   "name": "R1756-101",
+   "title": "Veranstaltung\nUmleitung bis Julius-Raab-Platz über Stubentor",
+   "end": "2027-01-01T04:25:00.000+0100",
+   "incident": "I20261231-0025"
+  },
+  {
+   "key": "R18-101|2026-12-31T19:26:37.000+0100|Veranstaltung\nUmleitung bis Julius-Raab-Platz über Stubentor",
+   "name": "R18-101",
+   "title": "Veranstaltung\nUmleitung bis Julius-Raab-Platz über Stubentor",
+   "end": "2027-01-01T04:25:00.000+0100",
+   "incident": "I20261231-0025"
+  },
+  {
+   "key": "R19-101|2026-12-31T19:26:37.000+0100|Veranstaltung\nUmleitung bis Julius-Raab-Platz über Stubentor",
+   "name": "R19-101",
+   "title": "Veranstaltung\nUmleitung bis Julius-Raab-Platz über Stubentor",
+   "end": "2027-01-01T04:25:00.000+0100",
+   "incident": "I20261231-0025"
+  },
+  {
+   "key": "R20-101|2026-12-31T19:26:37.000+0100|Veranstaltung\nUmleitung bis Julius-Raab-Platz über Stubentor",
+   "name": "R20-101",
+   "title": "Veranstaltung\nUmleitung bis Julius-Raab-Platz über Stubentor",
+   "end": "2027-01-01T04:25:00.000+0100",
+   "incident": "I20261231-0025"
+  },
+  {
+   "key": "R45-136|2026-12-31T19:20:36.000+0100|Veranstaltung\nZüge halten gegenüber",
+   "name": "R45-136",
+   "title": "Veranstaltung\nZüge halten gegenüber",
+   "end": "2027-01-01T04:30:00.000+0100",
+   "incident": "I20261231-0025"
+  }
+ ],
  "owners": {}
 }
