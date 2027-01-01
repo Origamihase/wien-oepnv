@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20270101-0024, I20270101-0025"
+    "trafficInfoNameList": "I20270101-0025-F01"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R293-474, R3886-480, R1394-146, R1375-146, R1392-146, R1393-146, R1376-146, R1378-146, R1377-146"
+    "trafficInfoNameList": "R293-474, R3886-480, R1376-146, R1377-146, R1378-146"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -25,51 +25,6 @@
   ],
   "trafficInfos": [
    {
-    "alertCause": "vehicle on the line",
-    "alertCauseId": 71,
-    "attributes": {
-     "relatedLineTypes": {
-      "64A": "ptBusCity"
-     }
-    },
-    "description": "Linie 64A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Falschparker.",
-    "descriptionHTML": "<p>Linie 64A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Falschparker.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 64A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Falschparker.</p>",
-       "descriptionPlain": "Linie 64A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Falschparker.",
-       "title": "64A: Falschparker"
-      }
-     }
-    ],
-    "name": "I20270101-0024",
-    "owner": "WL",
-    "parentName": "I20270101-0024",
-    "priority": "1",
-    "reasonId": 25,
-    "reasonName": "Falschparker",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "64A"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 464,
-      "lineName": "64A",
-      "vehicleType": "ptBusCity"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2027-01-01T13:15:00.000+0100",
-     "lastUpdate": "2027-01-01T13:15:00.000+0100",
-     "resume": "2027-01-01T13:15:00.000+0100",
-     "start": "2027-01-01T13:15:00.000+0100"
-    },
-    "title": "64A: Falschparker"
-   },
-   {
     "alertCause": "fire",
     "alertCauseId": 5,
     "attributes": {
@@ -77,19 +32,19 @@
       "46": "ptTram"
      }
     },
-    "description": "Linie 46: Fahrtbehinderung in Richtung Parlament, U Volkstheater. Ersatz: Linien 2, 48A. Voraussichtliche Dauer: 15:00 Uhr. Grund: Feuerwehreinsatz im Bereich Thaliastraße 19.",
-    "descriptionHTML": "<p><strong>Linie 46:</strong><br>Fahrtbehinderung in Richtung Parlament, U Volkstheater.<br></p><p>Ersatz: Linien 2, 48A.</p><p>Voraussichtliche Dauer: 15:00 Uhr.</p><p>Grund: Feuerwehreinsatz im Bereich Thaliastraße 19.</p>",
+    "description": "Linie 46: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 46: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p><strong>Linie 46:</strong><br>Fahrtbehinderung in Richtung Parlament, U Volkstheater.<br></p><p>Ersatz: Linien 2, 48A.</p><p>Voraussichtliche Dauer: 15:00 Uhr.</p><p>Grund: Feuerwehreinsatz im Bereich Thaliastraße 19.</p>",
-       "descriptionPlain": "Linie 46: Fahrtbehinderung in Richtung Parlament, U Volkstheater. Ersatz: Linien 2, 48A. Voraussichtliche Dauer: 15:00 Uhr. Grund: Feuerwehreinsatz im Bereich Thaliastraße 19.",
+       "descriptionHtml": "<p>Linie 46: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 46: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
        "title": "46: Feuerwehreinsatz"
       }
      }
     ],
     "location": "Thaliastraße 19",
-    "name": "I20270101-0025",
+    "name": "I20270101-0025-F01",
     "owner": "WL",
     "parentName": "I20270101-0025",
     "priority": "1",
@@ -108,34 +63,12 @@
     ],
     "status": "active",
     "time": {
-     "created": "2027-01-01T14:21:00.000+0100",
-     "lastUpdate": "2027-01-01T14:25:00.000+0100",
+     "created": "2027-01-01T14:35:00.000+0100",
+     "lastUpdate": "2027-01-01T14:35:00.000+0100",
+     "resume": "2027-01-01T14:35:00.000+0100",
      "start": "2027-01-01T14:20:00.000+0100"
     },
     "title": "46: Feuerwehreinsatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nwegen Feuerwehreinsatz",
-    "name": "R1375-146",
-    "owner": "WL",
-    "parentName": "R1375-146",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "46"
-    ],
-    "relatedStops": [
-     1375
-    ],
-    "time": {
-     "end": "2027-01-01T15:26:00.000+0100",
-     "start": "2027-01-01T14:23:18.000+0100"
-    },
-    "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz"
    },
    {
     "alertCause": "undefined alert cause",
@@ -203,75 +136,6 @@
     "time": {
      "end": "2027-01-01T15:26:00.000+0100",
      "start": "2027-01-01T14:26:48.000+0100"
-    },
-    "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nwegen Feuerwehreinsatz",
-    "name": "R1392-146",
-    "owner": "WL",
-    "parentName": "R1392-146",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "46"
-    ],
-    "relatedStops": [
-     1392
-    ],
-    "time": {
-     "end": "2027-01-01T15:26:00.000+0100",
-     "start": "2027-01-01T14:23:18.000+0100"
-    },
-    "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nwegen Feuerwehreinsatz",
-    "name": "R1393-146",
-    "owner": "WL",
-    "parentName": "R1393-146",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "46"
-    ],
-    "relatedStops": [
-     1393
-    ],
-    "time": {
-     "end": "2027-01-01T15:26:00.000+0100",
-     "start": "2027-01-01T14:23:18.000+0100"
-    },
-    "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nwegen Feuerwehreinsatz",
-    "name": "R1394-146",
-    "owner": "WL",
-    "parentName": "R1394-146",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "46"
-    ],
-    "relatedStops": [
-     1394
-    ],
-    "time": {
-     "end": "2027-01-01T15:26:00.000+0100",
-     "start": "2027-01-01T14:23:16.000+0100"
     },
     "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz"
    },
