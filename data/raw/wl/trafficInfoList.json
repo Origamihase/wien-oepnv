@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20261231-0025-F03, I20261231-0025-F02, I20270101-0008"
+    "trafficInfoNameList": "I20270101-0010, I20270101-0008-F01, I20270101-0009-F01, I20270101-0009"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R293-474, R3886-480"
+    "trafficInfoNameList": "R293-474, R3886-480, R710-407, R711-407, R712-407, R713-407, R714-407, R715-407, R689-407, R701-407, R2578-407, R790-407, R1848-407, R1798-407, R1801-407, R1802-407, R807-407, R781-407, R2579-407, R2570-407, R3213-407, R517-407, R1847-407, R1850-407, R709-407, R719-407, R720-407, R721-407, R779-407, R780-407, R814-407, R717-407, R1797-407, R1832-407, R1837-407, R1838-407, R718-407, R2569-407"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -25,99 +25,6 @@
   ],
   "trafficInfos": [
    {
-    "alertCause": "special event",
-    "alertCauseId": 120,
-    "attributes": {
-     "relatedLineTypes": {
-      "2": "ptTram"
-     }
-    },
-    "description": "Linie 2: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 2: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 2: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 2: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "2: Veranstaltung"
-      }
-     }
-    ],
-    "location": "Ringstraße",
-    "name": "I20261231-0025-F02",
-    "owner": "WL",
-    "parentName": "I20261231-0025",
-    "priority": "1",
-    "reasonId": 35,
-    "reasonName": "Veranstaltung",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "2"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 102,
-      "lineName": "2",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2027-01-01T03:29:00.000+0100",
-     "lastUpdate": "2027-01-01T03:29:00.000+0100",
-     "resume": "2027-01-01T03:29:00.000+0100",
-     "start": "2026-12-31T19:13:00.000+0100"
-    },
-    "title": "2: Veranstaltung"
-   },
-   {
-    "alertCause": "special event",
-    "alertCauseId": 120,
-    "attributes": {
-     "relatedLineTypes": {
-      "D": "ptTram"
-     }
-    },
-    "description": "Linie D: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie D: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie D: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie D: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "D: Veranstaltung"
-      }
-     }
-    ],
-    "location": "Ringstraße",
-    "name": "I20261231-0025-F03",
-    "owner": "WL",
-    "parentName": "I20261231-0025",
-    "priority": "1",
-    "reasonId": 35,
-    "reasonName": "Veranstaltung",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "D"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 136,
-      "lineName": "D",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "status": "resolved",
-    "time": {
-     "created": "2027-01-01T03:29:00.000+0100",
-     "end": "2027-01-01T04:28:00.000+0100",
-     "lastUpdate": "2027-01-01T04:28:00.000+0100",
-     "resume": "2027-01-01T04:28:00.000+0100",
-     "start": "2026-12-31T19:13:00.000+0100"
-    },
-    "title": "D: Veranstaltung"
-   },
-   {
     "alertCause": "roadway damage",
     "alertCauseId": 67,
     "attributes": {
@@ -125,18 +32,18 @@
       "U6": "ptMetro"
      }
     },
-    "description": "Die Linie U6 fährt derzeit zwischen den Stationen Dresdner Straße und Handelskai in beiden Richtungen über Gleis 1 und fährt daher unregelmäßig. Die Station Neue Donau kann derzeit nicht eingehalten werden. Grund: Gleisschaden im Haltestellenbereich Neue Donau.",
-    "descriptionHTML": "<p>Die Linie U6 fährt derzeit zwischen den Stationen Dresdner Straße und Handelskai in beiden Richtungen über Gleis 1 und fährt daher unregelmäßig.</p><p>Die Station Neue Donau kann derzeit nicht eingehalten werden.</p><p>Grund: Gleisschaden im Haltestellenbereich Neue Donau.</p>",
+    "description": "Linie U6: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie U6: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p>Die Linie U6 fährt derzeit zwischen den Stationen Dresdner Straße und Handelskai in beiden Richtungen über Gleis 1 und fährt daher unregelmäßig.</p><p>Die Station Neue Donau kann derzeit nicht eingehalten werden.</p><p>Grund: Gleisschaden im Haltestellenbereich Neue Donau.</p>",
-       "descriptionPlain": "Die Linie U6 fährt derzeit zwischen den Stationen Dresdner Straße und Handelskai in beiden Richtungen über Gleis 1 und fährt daher unregelmäßig. Die Station Neue Donau kann derzeit nicht eingehalten werden. Grund: Gleisschaden im Haltestellenbereich Neue Donau.",
+       "descriptionHtml": "<p>Linie U6: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie U6: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
        "title": "U6: Gleisschaden"
       }
      }
     ],
-    "name": "I20270101-0008",
+    "name": "I20270101-0008-F01",
     "owner": "WL",
     "parentName": "I20270101-0008",
     "priority": "1",
@@ -158,11 +65,476 @@
     ],
     "status": "active",
     "time": {
-     "created": "2027-01-01T03:44:00.000+0100",
-     "lastUpdate": "2027-01-01T03:44:00.000+0100",
+     "created": "2027-01-01T04:49:00.000+0100",
+     "lastUpdate": "2027-01-01T04:49:00.000+0100",
+     "resume": "2027-01-01T04:49:00.000+0100",
      "start": "2027-01-01T03:43:00.000+0100"
     },
     "title": "U6: Gleisschaden"
+   },
+   {
+    "alertCause": "accident",
+    "alertCauseId": 77,
+    "attributes": {
+     "relatedLineTypes": {
+      "7A": "ptBusCity"
+     }
+    },
+    "description": "Linie 7A: Fahrtbehinderung in Richtung Reumannplatz U. Voraussichtliche Dauer: 05:10 Uhr. Grund: Verkehrsunfall im Haltestellenbereich Haschkagasse.",
+    "descriptionHTML": "<p>Linie 7A:<br>Fahrtbehinderung in Richtung Reumannplatz U.</p><p>Voraussichtliche Dauer: 05:10 Uhr.</p><p>Grund: Verkehrsunfall im Haltestellenbereich Haschkagasse.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 7A:<br>Fahrtbehinderung in Richtung Reumannplatz U.</p><p>Voraussichtliche Dauer: 05:10 Uhr.</p><p>Grund: Verkehrsunfall im Haltestellenbereich Haschkagasse.</p>",
+       "descriptionPlain": "Linie 7A: Fahrtbehinderung in Richtung Reumannplatz U. Voraussichtliche Dauer: 05:10 Uhr. Grund: Verkehrsunfall im Haltestellenbereich Haschkagasse.",
+       "title": "7A: Verkehrsunfall"
+      }
+     }
+    ],
+    "name": "I20270101-0009",
+    "owner": "WL",
+    "parentName": "I20270101-0009",
+    "priority": "1",
+    "reasonId": 12,
+    "reasonName": "Verkehrsunfall",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "7A"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 407,
+      "lineName": "7A",
+      "vehicleType": "ptBusCity"
+     }
+    ],
+    "relatedStops": [
+     3213
+    ],
+    "status": "resolved",
+    "time": {
+     "created": "2027-01-01T04:49:00.000+0100",
+     "end": "2027-01-01T05:02:00.000+0100",
+     "lastUpdate": "2027-01-01T05:02:00.000+0100",
+     "resume": "2027-01-01T05:02:00.000+0100",
+     "start": "2027-01-01T04:49:00.000+0100"
+    },
+    "title": "7A: Verkehrsunfall"
+   },
+   {
+    "alertCause": "accident",
+    "alertCauseId": 77,
+    "attributes": {
+     "relatedLineTypes": {
+      "7A": "ptBusCity"
+     }
+    },
+    "description": "Linie 7A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 7A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 7A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 7A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "7A: Verkehrsunfall"
+      }
+     }
+    ],
+    "name": "I20270101-0009-F01",
+    "owner": "WL",
+    "parentName": "I20270101-0009",
+    "priority": "1",
+    "reasonId": 12,
+    "reasonName": "Verkehrsunfall",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "7A"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 407,
+      "lineName": "7A",
+      "vehicleType": "ptBusCity"
+     }
+    ],
+    "relatedStops": [
+     3213
+    ],
+    "status": "active",
+    "time": {
+     "created": "2027-01-01T05:02:00.000+0100",
+     "lastUpdate": "2027-01-01T05:02:00.000+0100",
+     "resume": "2027-01-01T05:02:00.000+0100",
+     "start": "2027-01-01T04:49:00.000+0100"
+    },
+    "title": "7A: Verkehrsunfall"
+   },
+   {
+    "alertCause": "accident",
+    "alertCauseId": 77,
+    "attributes": {
+     "relatedLineTypes": {
+      "59A": "ptBusCity"
+     }
+    },
+    "description": "Linie 59A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsunfall.",
+    "descriptionHTML": "<p>Linie 59A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Verkehrsunfall.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 59A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Verkehrsunfall.</p>",
+       "descriptionPlain": "Linie 59A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsunfall.",
+       "title": "59A: Verkehrsunfall"
+      }
+     }
+    ],
+    "name": "I20270101-0010",
+    "owner": "WL",
+    "parentName": "I20270101-0010",
+    "priority": "1",
+    "reasonId": 12,
+    "reasonName": "Verkehrsunfall",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "59A"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 459,
+      "lineName": "59A",
+      "vehicleType": "ptBusCity"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2027-01-01T04:58:00.000+0100",
+     "lastUpdate": "2027-01-01T04:58:00.000+0100",
+     "resume": "2027-01-01T04:58:00.000+0100",
+     "start": "2027-01-01T04:58:00.000+0100"
+    },
+    "title": "59A: Verkehrsunfall"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nVerkehrsunfall",
+    "name": "R1797-407",
+    "owner": "WL",
+    "parentName": "R1797-407",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "7A"
+    ],
+    "relatedStops": [
+     1797
+    ],
+    "time": {
+     "end": "2027-01-01T05:53:00.000+0100",
+     "start": "2027-01-01T04:53:51.000+0100"
+    },
+    "title": "Fahrtbehinderung\nVerkehrsunfall"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nVerkehrsunfall",
+    "name": "R1798-407",
+    "owner": "WL",
+    "parentName": "R1798-407",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "7A"
+    ],
+    "relatedStops": [
+     1798
+    ],
+    "time": {
+     "end": "2027-01-01T05:49:00.000+0100",
+     "start": "2027-01-01T04:50:21.000+0100"
+    },
+    "title": "Fahrtbehinderung\nVerkehrsunfall"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nVerkehrsunfall",
+    "name": "R1801-407",
+    "owner": "WL",
+    "parentName": "R1801-407",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "7A"
+    ],
+    "relatedStops": [
+     1801
+    ],
+    "time": {
+     "end": "2027-01-01T05:49:00.000+0100",
+     "start": "2027-01-01T04:50:21.000+0100"
+    },
+    "title": "Fahrtbehinderung\nVerkehrsunfall"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nVerkehrsunfall",
+    "name": "R1802-407",
+    "owner": "WL",
+    "parentName": "R1802-407",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "7A"
+    ],
+    "relatedStops": [
+     1802
+    ],
+    "time": {
+     "end": "2027-01-01T05:49:00.000+0100",
+     "start": "2027-01-01T04:50:21.000+0100"
+    },
+    "title": "Fahrtbehinderung\nVerkehrsunfall"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nVerkehrsunfall",
+    "name": "R1832-407",
+    "owner": "WL",
+    "parentName": "R1832-407",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "7A"
+    ],
+    "relatedStops": [
+     1832
+    ],
+    "time": {
+     "end": "2027-01-01T05:53:00.000+0100",
+     "start": "2027-01-01T04:53:51.000+0100"
+    },
+    "title": "Fahrtbehinderung\nVerkehrsunfall"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nVerkehrsunfall",
+    "name": "R1837-407",
+    "owner": "WL",
+    "parentName": "R1837-407",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "7A"
+    ],
+    "relatedStops": [
+     1837
+    ],
+    "time": {
+     "end": "2027-01-01T05:53:00.000+0100",
+     "start": "2027-01-01T04:53:51.000+0100"
+    },
+    "title": "Fahrtbehinderung\nVerkehrsunfall"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nVerkehrsunfall",
+    "name": "R1838-407",
+    "owner": "WL",
+    "parentName": "R1838-407",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "7A"
+    ],
+    "relatedStops": [
+     1838
+    ],
+    "time": {
+     "end": "2027-01-01T05:53:00.000+0100",
+     "start": "2027-01-01T04:53:51.000+0100"
+    },
+    "title": "Fahrtbehinderung\nVerkehrsunfall"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nVerkehrsunfall",
+    "name": "R1847-407",
+    "owner": "WL",
+    "parentName": "R1847-407",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "7A"
+    ],
+    "relatedStops": [
+     1847
+    ],
+    "time": {
+     "end": "2027-01-01T05:53:00.000+0100",
+     "start": "2027-01-01T04:53:51.000+0100"
+    },
+    "title": "Fahrtbehinderung\nVerkehrsunfall"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nVerkehrsunfall",
+    "name": "R1848-407",
+    "owner": "WL",
+    "parentName": "R1848-407",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "7A"
+    ],
+    "relatedStops": [
+     1848
+    ],
+    "time": {
+     "end": "2027-01-01T05:49:00.000+0100",
+     "start": "2027-01-01T04:50:21.000+0100"
+    },
+    "title": "Fahrtbehinderung\nVerkehrsunfall"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nVerkehrsunfall",
+    "name": "R1850-407",
+    "owner": "WL",
+    "parentName": "R1850-407",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "7A"
+    ],
+    "relatedStops": [
+     1850
+    ],
+    "time": {
+     "end": "2027-01-01T05:53:00.000+0100",
+     "start": "2027-01-01T04:53:51.000+0100"
+    },
+    "title": "Fahrtbehinderung\nVerkehrsunfall"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nVerkehrsunfall",
+    "name": "R2569-407",
+    "owner": "WL",
+    "parentName": "R2569-407",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "7A"
+    ],
+    "relatedStops": [
+     2569
+    ],
+    "time": {
+     "end": "2027-01-01T05:53:00.000+0100",
+     "start": "2027-01-01T04:53:53.000+0100"
+    },
+    "title": "Fahrtbehinderung\nVerkehrsunfall"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nVerkehrsunfall",
+    "name": "R2570-407",
+    "owner": "WL",
+    "parentName": "R2570-407",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "7A"
+    ],
+    "relatedStops": [
+     2570
+    ],
+    "time": {
+     "end": "2027-01-01T05:49:00.000+0100",
+     "start": "2027-01-01T04:50:22.000+0100"
+    },
+    "title": "Fahrtbehinderung\nVerkehrsunfall"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nVerkehrsunfall",
+    "name": "R2578-407",
+    "owner": "WL",
+    "parentName": "R2578-407",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "7A"
+    ],
+    "relatedStops": [
+     2578
+    ],
+    "time": {
+     "end": "2027-01-01T05:49:00.000+0100",
+     "start": "2027-01-01T04:50:21.000+0100"
+    },
+    "title": "Fahrtbehinderung\nVerkehrsunfall"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nVerkehrsunfall",
+    "name": "R2579-407",
+    "owner": "WL",
+    "parentName": "R2579-407",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "7A"
+    ],
+    "relatedStops": [
+     2579
+    ],
+    "time": {
+     "end": "2027-01-01T05:53:00.000+0100",
+     "start": "2027-01-01T04:50:21.000+0100"
+    },
+    "title": "Fahrtbehinderung\nVerkehrsunfall"
    },
    {
     "alertCause": "undefined alert cause",
@@ -190,6 +562,29 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nVerkehrsunfall",
+    "name": "R3213-407",
+    "owner": "WL",
+    "parentName": "R3213-407",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "7A"
+    ],
+    "relatedStops": [
+     3213
+    ],
+    "time": {
+     "end": "2027-01-01T05:49:00.000+0100",
+     "start": "2027-01-01T04:50:22.000+0100"
+    },
+    "title": "Fahrtbehinderung\nVerkehrsunfall"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
     "description": "Bauarbeiten\nBetrieb ab Vivariumstraße 2",
     "name": "R3886-480",
     "owner": "WL",
@@ -209,6 +604,489 @@
      "start": "2026-12-30T00:00:15.000+0100"
     },
     "title": "Bauarbeiten\nBetrieb ab Vivariumstraße 2"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nVerkehrsunfall",
+    "name": "R517-407",
+    "owner": "WL",
+    "parentName": "R517-407",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "7A"
+    ],
+    "relatedStops": [
+     517
+    ],
+    "time": {
+     "end": "2027-01-01T05:53:00.000+0100",
+     "start": "2027-01-01T04:53:50.000+0100"
+    },
+    "title": "Fahrtbehinderung\nVerkehrsunfall"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nVerkehrsunfall",
+    "name": "R689-407",
+    "owner": "WL",
+    "parentName": "R689-407",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "7A"
+    ],
+    "relatedStops": [
+     689
+    ],
+    "time": {
+     "end": "2027-01-01T05:49:00.000+0100",
+     "start": "2027-01-01T04:50:20.000+0100"
+    },
+    "title": "Fahrtbehinderung\nVerkehrsunfall"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nVerkehrsunfall",
+    "name": "R701-407",
+    "owner": "WL",
+    "parentName": "R701-407",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "7A"
+    ],
+    "relatedStops": [
+     701
+    ],
+    "time": {
+     "end": "2027-01-01T05:49:00.000+0100",
+     "start": "2027-01-01T04:50:20.000+0100"
+    },
+    "title": "Fahrtbehinderung\nVerkehrsunfall"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nVerkehrsunfall",
+    "name": "R709-407",
+    "owner": "WL",
+    "parentName": "R709-407",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "7A"
+    ],
+    "relatedStops": [
+     709
+    ],
+    "time": {
+     "end": "2027-01-01T05:53:00.000+0100",
+     "start": "2027-01-01T04:53:51.000+0100"
+    },
+    "title": "Fahrtbehinderung\nVerkehrsunfall"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nVerkehrsunfall",
+    "name": "R710-407",
+    "owner": "WL",
+    "parentName": "R710-407",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "7A"
+    ],
+    "relatedStops": [
+     710
+    ],
+    "time": {
+     "end": "2027-01-01T05:49:00.000+0100",
+     "start": "2027-01-01T04:50:20.000+0100"
+    },
+    "title": "Fahrtbehinderung\nVerkehrsunfall"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nVerkehrsunfall",
+    "name": "R711-407",
+    "owner": "WL",
+    "parentName": "R711-407",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "7A"
+    ],
+    "relatedStops": [
+     711
+    ],
+    "time": {
+     "end": "2027-01-01T05:49:00.000+0100",
+     "start": "2027-01-01T04:50:20.000+0100"
+    },
+    "title": "Fahrtbehinderung\nVerkehrsunfall"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nVerkehrsunfall",
+    "name": "R712-407",
+    "owner": "WL",
+    "parentName": "R712-407",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "7A"
+    ],
+    "relatedStops": [
+     712
+    ],
+    "time": {
+     "end": "2027-01-01T05:49:00.000+0100",
+     "start": "2027-01-01T04:50:20.000+0100"
+    },
+    "title": "Fahrtbehinderung\nVerkehrsunfall"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nVerkehrsunfall",
+    "name": "R713-407",
+    "owner": "WL",
+    "parentName": "R713-407",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "7A"
+    ],
+    "relatedStops": [
+     713
+    ],
+    "time": {
+     "end": "2027-01-01T05:49:00.000+0100",
+     "start": "2027-01-01T04:50:20.000+0100"
+    },
+    "title": "Fahrtbehinderung\nVerkehrsunfall"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nVerkehrsunfall",
+    "name": "R714-407",
+    "owner": "WL",
+    "parentName": "R714-407",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "7A"
+    ],
+    "relatedStops": [
+     714
+    ],
+    "time": {
+     "end": "2027-01-01T05:49:00.000+0100",
+     "start": "2027-01-01T04:50:20.000+0100"
+    },
+    "title": "Fahrtbehinderung\nVerkehrsunfall"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nVerkehrsunfall",
+    "name": "R715-407",
+    "owner": "WL",
+    "parentName": "R715-407",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "7A"
+    ],
+    "relatedStops": [
+     715
+    ],
+    "time": {
+     "end": "2027-01-01T05:49:00.000+0100",
+     "start": "2027-01-01T04:50:20.000+0100"
+    },
+    "title": "Fahrtbehinderung\nVerkehrsunfall"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nVerkehrsunfall",
+    "name": "R717-407",
+    "owner": "WL",
+    "parentName": "R717-407",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "7A"
+    ],
+    "relatedStops": [
+     717
+    ],
+    "time": {
+     "end": "2027-01-01T05:53:00.000+0100",
+     "start": "2027-01-01T04:53:51.000+0100"
+    },
+    "title": "Fahrtbehinderung\nVerkehrsunfall"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nVerkehrsunfall",
+    "name": "R718-407",
+    "owner": "WL",
+    "parentName": "R718-407",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "7A"
+    ],
+    "relatedStops": [
+     718
+    ],
+    "time": {
+     "end": "2027-01-01T05:53:00.000+0100",
+     "start": "2027-01-01T04:53:51.000+0100"
+    },
+    "title": "Fahrtbehinderung\nVerkehrsunfall"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nVerkehrsunfall",
+    "name": "R719-407",
+    "owner": "WL",
+    "parentName": "R719-407",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "7A"
+    ],
+    "relatedStops": [
+     719
+    ],
+    "time": {
+     "end": "2027-01-01T05:53:00.000+0100",
+     "start": "2027-01-01T04:53:51.000+0100"
+    },
+    "title": "Fahrtbehinderung\nVerkehrsunfall"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nVerkehrsunfall",
+    "name": "R720-407",
+    "owner": "WL",
+    "parentName": "R720-407",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "7A"
+    ],
+    "relatedStops": [
+     720
+    ],
+    "time": {
+     "end": "2027-01-01T05:53:00.000+0100",
+     "start": "2027-01-01T04:53:51.000+0100"
+    },
+    "title": "Fahrtbehinderung\nVerkehrsunfall"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nVerkehrsunfall",
+    "name": "R721-407",
+    "owner": "WL",
+    "parentName": "R721-407",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "7A"
+    ],
+    "relatedStops": [
+     721
+    ],
+    "time": {
+     "end": "2027-01-01T05:53:00.000+0100",
+     "start": "2027-01-01T04:53:51.000+0100"
+    },
+    "title": "Fahrtbehinderung\nVerkehrsunfall"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nVerkehrsunfall",
+    "name": "R779-407",
+    "owner": "WL",
+    "parentName": "R779-407",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "7A"
+    ],
+    "relatedStops": [
+     779
+    ],
+    "time": {
+     "end": "2027-01-01T05:53:00.000+0100",
+     "start": "2027-01-01T04:53:51.000+0100"
+    },
+    "title": "Fahrtbehinderung\nVerkehrsunfall"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nVerkehrsunfall",
+    "name": "R780-407",
+    "owner": "WL",
+    "parentName": "R780-407",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "7A"
+    ],
+    "relatedStops": [
+     780
+    ],
+    "time": {
+     "end": "2027-01-01T05:53:00.000+0100",
+     "start": "2027-01-01T04:53:51.000+0100"
+    },
+    "title": "Fahrtbehinderung\nVerkehrsunfall"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nVerkehrsunfall",
+    "name": "R781-407",
+    "owner": "WL",
+    "parentName": "R781-407",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "7A"
+    ],
+    "relatedStops": [
+     781
+    ],
+    "time": {
+     "end": "2027-01-01T05:49:00.000+0100",
+     "start": "2027-01-01T04:50:21.000+0100"
+    },
+    "title": "Fahrtbehinderung\nVerkehrsunfall"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nVerkehrsunfall",
+    "name": "R790-407",
+    "owner": "WL",
+    "parentName": "R790-407",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "7A"
+    ],
+    "relatedStops": [
+     790
+    ],
+    "time": {
+     "end": "2027-01-01T05:49:00.000+0100",
+     "start": "2027-01-01T04:50:21.000+0100"
+    },
+    "title": "Fahrtbehinderung\nVerkehrsunfall"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nVerkehrsunfall",
+    "name": "R807-407",
+    "owner": "WL",
+    "parentName": "R807-407",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "7A"
+    ],
+    "relatedStops": [
+     807
+    ],
+    "time": {
+     "end": "2027-01-01T05:49:00.000+0100",
+     "start": "2027-01-01T04:50:21.000+0100"
+    },
+    "title": "Fahrtbehinderung\nVerkehrsunfall"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nVerkehrsunfall",
+    "name": "R814-407",
+    "owner": "WL",
+    "parentName": "R814-407",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "7A"
+    ],
+    "relatedStops": [
+     814
+    ],
+    "time": {
+     "end": "2027-01-01T05:53:00.000+0100",
+     "start": "2027-01-01T04:53:51.000+0100"
+    },
+    "title": "Fahrtbehinderung\nVerkehrsunfall"
    }
   ]
  },

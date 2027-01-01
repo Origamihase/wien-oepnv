@@ -1,6 +1,404 @@
 {
  "version": 1,
  "description": "Display-board tickers (stoerungkurz) of Wiener-Linien incidents WL marked resolved. src/providers/wl_resolved.py drops them while WL still sends them; key = name|start|title. owners: name|start of each ticker -> the incident its start dates, the ticker's title then and, for a ticker rewritten for a newer incident, that incident's begin (rewritten_starts).",
- "tickers": [],
- "owners": {}
+ "tickers": [
+  {
+   "key": "R1797-407|2027-01-01T04:53:51.000+0100|Fahrtbehinderung\nVerkehrsunfall",
+   "name": "R1797-407",
+   "title": "Fahrtbehinderung\nVerkehrsunfall",
+   "end": "2027-01-01T05:53:00.000+0100",
+   "incident": "I20270101-0009"
+  },
+  {
+   "key": "R1798-407|2027-01-01T04:50:21.000+0100|Fahrtbehinderung\nVerkehrsunfall",
+   "name": "R1798-407",
+   "title": "Fahrtbehinderung\nVerkehrsunfall",
+   "end": "2027-01-01T05:49:00.000+0100",
+   "incident": "I20270101-0009"
+  },
+  {
+   "key": "R1801-407|2027-01-01T04:50:21.000+0100|Fahrtbehinderung\nVerkehrsunfall",
+   "name": "R1801-407",
+   "title": "Fahrtbehinderung\nVerkehrsunfall",
+   "end": "2027-01-01T05:49:00.000+0100",
+   "incident": "I20270101-0009"
+  },
+  {
+   "key": "R1802-407|2027-01-01T04:50:21.000+0100|Fahrtbehinderung\nVerkehrsunfall",
+   "name": "R1802-407",
+   "title": "Fahrtbehinderung\nVerkehrsunfall",
+   "end": "2027-01-01T05:49:00.000+0100",
+   "incident": "I20270101-0009"
+  },
+  {
+   "key": "R1832-407|2027-01-01T04:53:51.000+0100|Fahrtbehinderung\nVerkehrsunfall",
+   "name": "R1832-407",
+   "title": "Fahrtbehinderung\nVerkehrsunfall",
+   "end": "2027-01-01T05:53:00.000+0100",
+   "incident": "I20270101-0009"
+  },
+  {
+   "key": "R1837-407|2027-01-01T04:53:51.000+0100|Fahrtbehinderung\nVerkehrsunfall",
+   "name": "R1837-407",
+   "title": "Fahrtbehinderung\nVerkehrsunfall",
+   "end": "2027-01-01T05:53:00.000+0100",
+   "incident": "I20270101-0009"
+  },
+  {
+   "key": "R1838-407|2027-01-01T04:53:51.000+0100|Fahrtbehinderung\nVerkehrsunfall",
+   "name": "R1838-407",
+   "title": "Fahrtbehinderung\nVerkehrsunfall",
+   "end": "2027-01-01T05:53:00.000+0100",
+   "incident": "I20270101-0009"
+  },
+  {
+   "key": "R1847-407|2027-01-01T04:53:51.000+0100|Fahrtbehinderung\nVerkehrsunfall",
+   "name": "R1847-407",
+   "title": "Fahrtbehinderung\nVerkehrsunfall",
+   "end": "2027-01-01T05:53:00.000+0100",
+   "incident": "I20270101-0009"
+  },
+  {
+   "key": "R1848-407|2027-01-01T04:50:21.000+0100|Fahrtbehinderung\nVerkehrsunfall",
+   "name": "R1848-407",
+   "title": "Fahrtbehinderung\nVerkehrsunfall",
+   "end": "2027-01-01T05:49:00.000+0100",
+   "incident": "I20270101-0009"
+  },
+  {
+   "key": "R1850-407|2027-01-01T04:53:51.000+0100|Fahrtbehinderung\nVerkehrsunfall",
+   "name": "R1850-407",
+   "title": "Fahrtbehinderung\nVerkehrsunfall",
+   "end": "2027-01-01T05:53:00.000+0100",
+   "incident": "I20270101-0009"
+  },
+  {
+   "key": "R2569-407|2027-01-01T04:53:53.000+0100|Fahrtbehinderung\nVerkehrsunfall",
+   "name": "R2569-407",
+   "title": "Fahrtbehinderung\nVerkehrsunfall",
+   "end": "2027-01-01T05:53:00.000+0100",
+   "incident": "I20270101-0009"
+  },
+  {
+   "key": "R2570-407|2027-01-01T04:50:22.000+0100|Fahrtbehinderung\nVerkehrsunfall",
+   "name": "R2570-407",
+   "title": "Fahrtbehinderung\nVerkehrsunfall",
+   "end": "2027-01-01T05:49:00.000+0100",
+   "incident": "I20270101-0009"
+  },
+  {
+   "key": "R2578-407|2027-01-01T04:50:21.000+0100|Fahrtbehinderung\nVerkehrsunfall",
+   "name": "R2578-407",
+   "title": "Fahrtbehinderung\nVerkehrsunfall",
+   "end": "2027-01-01T05:49:00.000+0100",
+   "incident": "I20270101-0009"
+  },
+  {
+   "key": "R2579-407|2027-01-01T04:50:21.000+0100|Fahrtbehinderung\nVerkehrsunfall",
+   "name": "R2579-407",
+   "title": "Fahrtbehinderung\nVerkehrsunfall",
+   "end": "2027-01-01T05:53:00.000+0100",
+   "incident": "I20270101-0009"
+  },
+  {
+   "key": "R3213-407|2027-01-01T04:50:22.000+0100|Fahrtbehinderung\nVerkehrsunfall",
+   "name": "R3213-407",
+   "title": "Fahrtbehinderung\nVerkehrsunfall",
+   "end": "2027-01-01T05:49:00.000+0100",
+   "incident": "I20270101-0009"
+  },
+  {
+   "key": "R517-407|2027-01-01T04:53:50.000+0100|Fahrtbehinderung\nVerkehrsunfall",
+   "name": "R517-407",
+   "title": "Fahrtbehinderung\nVerkehrsunfall",
+   "end": "2027-01-01T05:53:00.000+0100",
+   "incident": "I20270101-0009"
+  },
+  {
+   "key": "R689-407|2027-01-01T04:50:20.000+0100|Fahrtbehinderung\nVerkehrsunfall",
+   "name": "R689-407",
+   "title": "Fahrtbehinderung\nVerkehrsunfall",
+   "end": "2027-01-01T05:49:00.000+0100",
+   "incident": "I20270101-0009"
+  },
+  {
+   "key": "R701-407|2027-01-01T04:50:20.000+0100|Fahrtbehinderung\nVerkehrsunfall",
+   "name": "R701-407",
+   "title": "Fahrtbehinderung\nVerkehrsunfall",
+   "end": "2027-01-01T05:49:00.000+0100",
+   "incident": "I20270101-0009"
+  },
+  {
+   "key": "R709-407|2027-01-01T04:53:51.000+0100|Fahrtbehinderung\nVerkehrsunfall",
+   "name": "R709-407",
+   "title": "Fahrtbehinderung\nVerkehrsunfall",
+   "end": "2027-01-01T05:53:00.000+0100",
+   "incident": "I20270101-0009"
+  },
+  {
+   "key": "R710-407|2027-01-01T04:50:20.000+0100|Fahrtbehinderung\nVerkehrsunfall",
+   "name": "R710-407",
+   "title": "Fahrtbehinderung\nVerkehrsunfall",
+   "end": "2027-01-01T05:49:00.000+0100",
+   "incident": "I20270101-0009"
+  },
+  {
+   "key": "R711-407|2027-01-01T04:50:20.000+0100|Fahrtbehinderung\nVerkehrsunfall",
+   "name": "R711-407",
+   "title": "Fahrtbehinderung\nVerkehrsunfall",
+   "end": "2027-01-01T05:49:00.000+0100",
+   "incident": "I20270101-0009"
+  },
+  {
+   "key": "R712-407|2027-01-01T04:50:20.000+0100|Fahrtbehinderung\nVerkehrsunfall",
+   "name": "R712-407",
+   "title": "Fahrtbehinderung\nVerkehrsunfall",
+   "end": "2027-01-01T05:49:00.000+0100",
+   "incident": "I20270101-0009"
+  },
+  {
+   "key": "R713-407|2027-01-01T04:50:20.000+0100|Fahrtbehinderung\nVerkehrsunfall",
+   "name": "R713-407",
+   "title": "Fahrtbehinderung\nVerkehrsunfall",
+   "end": "2027-01-01T05:49:00.000+0100",
+   "incident": "I20270101-0009"
+  },
+  {
+   "key": "R714-407|2027-01-01T04:50:20.000+0100|Fahrtbehinderung\nVerkehrsunfall",
+   "name": "R714-407",
+   "title": "Fahrtbehinderung\nVerkehrsunfall",
+   "end": "2027-01-01T05:49:00.000+0100",
+   "incident": "I20270101-0009"
+  },
+  {
+   "key": "R715-407|2027-01-01T04:50:20.000+0100|Fahrtbehinderung\nVerkehrsunfall",
+   "name": "R715-407",
+   "title": "Fahrtbehinderung\nVerkehrsunfall",
+   "end": "2027-01-01T05:49:00.000+0100",
+   "incident": "I20270101-0009"
+  },
+  {
+   "key": "R717-407|2027-01-01T04:53:51.000+0100|Fahrtbehinderung\nVerkehrsunfall",
+   "name": "R717-407",
+   "title": "Fahrtbehinderung\nVerkehrsunfall",
+   "end": "2027-01-01T05:53:00.000+0100",
+   "incident": "I20270101-0009"
+  },
+  {
+   "key": "R718-407|2027-01-01T04:53:51.000+0100|Fahrtbehinderung\nVerkehrsunfall",
+   "name": "R718-407",
+   "title": "Fahrtbehinderung\nVerkehrsunfall",
+   "end": "2027-01-01T05:53:00.000+0100",
+   "incident": "I20270101-0009"
+  },
+  {
+   "key": "R719-407|2027-01-01T04:53:51.000+0100|Fahrtbehinderung\nVerkehrsunfall",
+   "name": "R719-407",
+   "title": "Fahrtbehinderung\nVerkehrsunfall",
+   "end": "2027-01-01T05:53:00.000+0100",
+   "incident": "I20270101-0009"
+  },
+  {
+   "key": "R720-407|2027-01-01T04:53:51.000+0100|Fahrtbehinderung\nVerkehrsunfall",
+   "name": "R720-407",
+   "title": "Fahrtbehinderung\nVerkehrsunfall",
+   "end": "2027-01-01T05:53:00.000+0100",
+   "incident": "I20270101-0009"
+  },
+  {
+   "key": "R721-407|2027-01-01T04:53:51.000+0100|Fahrtbehinderung\nVerkehrsunfall",
+   "name": "R721-407",
+   "title": "Fahrtbehinderung\nVerkehrsunfall",
+   "end": "2027-01-01T05:53:00.000+0100",
+   "incident": "I20270101-0009"
+  },
+  {
+   "key": "R779-407|2027-01-01T04:53:51.000+0100|Fahrtbehinderung\nVerkehrsunfall",
+   "name": "R779-407",
+   "title": "Fahrtbehinderung\nVerkehrsunfall",
+   "end": "2027-01-01T05:53:00.000+0100",
+   "incident": "I20270101-0009"
+  },
+  {
+   "key": "R780-407|2027-01-01T04:53:51.000+0100|Fahrtbehinderung\nVerkehrsunfall",
+   "name": "R780-407",
+   "title": "Fahrtbehinderung\nVerkehrsunfall",
+   "end": "2027-01-01T05:53:00.000+0100",
+   "incident": "I20270101-0009"
+  },
+  {
+   "key": "R781-407|2027-01-01T04:50:21.000+0100|Fahrtbehinderung\nVerkehrsunfall",
+   "name": "R781-407",
+   "title": "Fahrtbehinderung\nVerkehrsunfall",
+   "end": "2027-01-01T05:49:00.000+0100",
+   "incident": "I20270101-0009"
+  },
+  {
+   "key": "R790-407|2027-01-01T04:50:21.000+0100|Fahrtbehinderung\nVerkehrsunfall",
+   "name": "R790-407",
+   "title": "Fahrtbehinderung\nVerkehrsunfall",
+   "end": "2027-01-01T05:49:00.000+0100",
+   "incident": "I20270101-0009"
+  },
+  {
+   "key": "R807-407|2027-01-01T04:50:21.000+0100|Fahrtbehinderung\nVerkehrsunfall",
+   "name": "R807-407",
+   "title": "Fahrtbehinderung\nVerkehrsunfall",
+   "end": "2027-01-01T05:49:00.000+0100",
+   "incident": "I20270101-0009"
+  },
+  {
+   "key": "R814-407|2027-01-01T04:53:51.000+0100|Fahrtbehinderung\nVerkehrsunfall",
+   "name": "R814-407",
+   "title": "Fahrtbehinderung\nVerkehrsunfall",
+   "end": "2027-01-01T05:53:00.000+0100",
+   "incident": "I20270101-0009"
+  }
+ ],
+ "owners": {
+  "R1797-407|2027-01-01T04:53:51.000+0100": {
+   "incident": "I20270101-0009",
+   "title": "Fahrtbehinderung\nVerkehrsunfall"
+  },
+  "R1798-407|2027-01-01T04:50:21.000+0100": {
+   "incident": "I20270101-0009",
+   "title": "Fahrtbehinderung\nVerkehrsunfall"
+  },
+  "R1801-407|2027-01-01T04:50:21.000+0100": {
+   "incident": "I20270101-0009",
+   "title": "Fahrtbehinderung\nVerkehrsunfall"
+  },
+  "R1802-407|2027-01-01T04:50:21.000+0100": {
+   "incident": "I20270101-0009",
+   "title": "Fahrtbehinderung\nVerkehrsunfall"
+  },
+  "R1832-407|2027-01-01T04:53:51.000+0100": {
+   "incident": "I20270101-0009",
+   "title": "Fahrtbehinderung\nVerkehrsunfall"
+  },
+  "R1837-407|2027-01-01T04:53:51.000+0100": {
+   "incident": "I20270101-0009",
+   "title": "Fahrtbehinderung\nVerkehrsunfall"
+  },
+  "R1838-407|2027-01-01T04:53:51.000+0100": {
+   "incident": "I20270101-0009",
+   "title": "Fahrtbehinderung\nVerkehrsunfall"
+  },
+  "R1847-407|2027-01-01T04:53:51.000+0100": {
+   "incident": "I20270101-0009",
+   "title": "Fahrtbehinderung\nVerkehrsunfall"
+  },
+  "R1848-407|2027-01-01T04:50:21.000+0100": {
+   "incident": "I20270101-0009",
+   "title": "Fahrtbehinderung\nVerkehrsunfall"
+  },
+  "R1850-407|2027-01-01T04:53:51.000+0100": {
+   "incident": "I20270101-0009",
+   "title": "Fahrtbehinderung\nVerkehrsunfall"
+  },
+  "R2569-407|2027-01-01T04:53:53.000+0100": {
+   "incident": "I20270101-0009",
+   "title": "Fahrtbehinderung\nVerkehrsunfall"
+  },
+  "R2570-407|2027-01-01T04:50:22.000+0100": {
+   "incident": "I20270101-0009",
+   "title": "Fahrtbehinderung\nVerkehrsunfall"
+  },
+  "R2578-407|2027-01-01T04:50:21.000+0100": {
+   "incident": "I20270101-0009",
+   "title": "Fahrtbehinderung\nVerkehrsunfall"
+  },
+  "R2579-407|2027-01-01T04:50:21.000+0100": {
+   "incident": "I20270101-0009",
+   "title": "Fahrtbehinderung\nVerkehrsunfall"
+  },
+  "R3213-407|2027-01-01T04:50:22.000+0100": {
+   "incident": "I20270101-0009",
+   "title": "Fahrtbehinderung\nVerkehrsunfall"
+  },
+  "R517-407|2027-01-01T04:53:50.000+0100": {
+   "incident": "I20270101-0009",
+   "title": "Fahrtbehinderung\nVerkehrsunfall"
+  },
+  "R689-407|2027-01-01T04:50:20.000+0100": {
+   "incident": "I20270101-0009",
+   "title": "Fahrtbehinderung\nVerkehrsunfall"
+  },
+  "R701-407|2027-01-01T04:50:20.000+0100": {
+   "incident": "I20270101-0009",
+   "title": "Fahrtbehinderung\nVerkehrsunfall"
+  },
+  "R709-407|2027-01-01T04:53:51.000+0100": {
+   "incident": "I20270101-0009",
+   "title": "Fahrtbehinderung\nVerkehrsunfall"
+  },
+  "R710-407|2027-01-01T04:50:20.000+0100": {
+   "incident": "I20270101-0009",
+   "title": "Fahrtbehinderung\nVerkehrsunfall"
+  },
+  "R711-407|2027-01-01T04:50:20.000+0100": {
+   "incident": "I20270101-0009",
+   "title": "Fahrtbehinderung\nVerkehrsunfall"
+  },
+  "R712-407|2027-01-01T04:50:20.000+0100": {
+   "incident": "I20270101-0009",
+   "title": "Fahrtbehinderung\nVerkehrsunfall"
+  },
+  "R713-407|2027-01-01T04:50:20.000+0100": {
+   "incident": "I20270101-0009",
+   "title": "Fahrtbehinderung\nVerkehrsunfall"
+  },
+  "R714-407|2027-01-01T04:50:20.000+0100": {
+   "incident": "I20270101-0009",
+   "title": "Fahrtbehinderung\nVerkehrsunfall"
+  },
+  "R715-407|2027-01-01T04:50:20.000+0100": {
+   "incident": "I20270101-0009",
+   "title": "Fahrtbehinderung\nVerkehrsunfall"
+  },
+  "R717-407|2027-01-01T04:53:51.000+0100": {
+   "incident": "I20270101-0009",
+   "title": "Fahrtbehinderung\nVerkehrsunfall"
+  },
+  "R718-407|2027-01-01T04:53:51.000+0100": {
+   "incident": "I20270101-0009",
+   "title": "Fahrtbehinderung\nVerkehrsunfall"
+  },
+  "R719-407|2027-01-01T04:53:51.000+0100": {
+   "incident": "I20270101-0009",
+   "title": "Fahrtbehinderung\nVerkehrsunfall"
+  },
+  "R720-407|2027-01-01T04:53:51.000+0100": {
+   "incident": "I20270101-0009",
+   "title": "Fahrtbehinderung\nVerkehrsunfall"
+  },
+  "R721-407|2027-01-01T04:53:51.000+0100": {
+   "incident": "I20270101-0009",
+   "title": "Fahrtbehinderung\nVerkehrsunfall"
+  },
+  "R779-407|2027-01-01T04:53:51.000+0100": {
+   "incident": "I20270101-0009",
+   "title": "Fahrtbehinderung\nVerkehrsunfall"
+  },
+  "R780-407|2027-01-01T04:53:51.000+0100": {
+   "incident": "I20270101-0009",
+   "title": "Fahrtbehinderung\nVerkehrsunfall"
+  },
+  "R781-407|2027-01-01T04:50:21.000+0100": {
+   "incident": "I20270101-0009",
+   "title": "Fahrtbehinderung\nVerkehrsunfall"
+  },
+  "R790-407|2027-01-01T04:50:21.000+0100": {
+   "incident": "I20270101-0009",
+   "title": "Fahrtbehinderung\nVerkehrsunfall"
+  },
+  "R807-407|2027-01-01T04:50:21.000+0100": {
+   "incident": "I20270101-0009",
+   "title": "Fahrtbehinderung\nVerkehrsunfall"
+  },
+  "R814-407|2027-01-01T04:53:51.000+0100": {
+   "incident": "I20270101-0009",
+   "title": "Fahrtbehinderung\nVerkehrsunfall"
+  }
+ }
 }
