@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20270101-0024, I20270101-0023-F01"
+    "trafficInfoNameList": "I20270101-0024, I20270101-0025"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R293-474, R3886-480, R1338-142, R524-142, R1342-142, R150-142, R1213-142, R1212-142"
+    "trafficInfoNameList": "R293-474, R3886-480, R1394-146, R1375-146, R1392-146, R1393-146, R1376-146, R1378-146, R1377-146"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -24,55 +24,6 @@
    }
   ],
   "trafficInfos": [
-   {
-    "alertCause": "vehicle on the line",
-    "alertCauseId": 71,
-    "attributes": {
-     "relatedLineTypes": {
-      "42": "ptTram"
-     }
-    },
-    "description": "Linie 42: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 42: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 42: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 42: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "42: Falschparker"
-      }
-     }
-    ],
-    "location": "joh",
-    "name": "I20270101-0023-F01",
-    "owner": "WL",
-    "parentName": "I20270101-0023",
-    "priority": "1",
-    "reasonId": 25,
-    "reasonName": "Falschparker",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "42"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 142,
-      "lineName": "42",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "relatedStops": [
-     3875
-    ],
-    "status": "active",
-    "time": {
-     "created": "2027-01-01T13:27:00.000+0100",
-     "lastUpdate": "2027-01-01T13:27:00.000+0100",
-     "resume": "2027-01-01T13:27:00.000+0100",
-     "start": "2027-01-01T13:08:00.000+0100"
-    },
-    "title": "42: Falschparker"
-   },
    {
     "alertCause": "vehicle on the line",
     "alertCauseId": 71,
@@ -119,119 +70,210 @@
     "title": "64A: Falschparker"
    },
    {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nFalschparker",
-    "name": "R1212-142",
-    "owner": "WL",
-    "parentName": "R1212-142",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "42"
-    ],
-    "relatedStops": [
-     1212
-    ],
-    "time": {
-     "end": "2027-01-01T14:27:00.000+0100",
-     "start": "2027-01-01T13:27:40.000+0100"
+    "alertCause": "fire",
+    "alertCauseId": 5,
+    "attributes": {
+     "relatedLineTypes": {
+      "46": "ptTram"
+     }
     },
-    "title": "Fahrtbehinderung\nFalschparker"
+    "description": "Linie 46: Fahrtbehinderung in Richtung Parlament, U Volkstheater. Ersatz: Linien 2, 48A. Voraussichtliche Dauer: 15:00 Uhr. Grund: Feuerwehreinsatz im Bereich Thaliastraße 19.",
+    "descriptionHTML": "<p><strong>Linie 46:</strong><br>Fahrtbehinderung in Richtung Parlament, U Volkstheater.<br></p><p>Ersatz: Linien 2, 48A.</p><p>Voraussichtliche Dauer: 15:00 Uhr.</p><p>Grund: Feuerwehreinsatz im Bereich Thaliastraße 19.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p><strong>Linie 46:</strong><br>Fahrtbehinderung in Richtung Parlament, U Volkstheater.<br></p><p>Ersatz: Linien 2, 48A.</p><p>Voraussichtliche Dauer: 15:00 Uhr.</p><p>Grund: Feuerwehreinsatz im Bereich Thaliastraße 19.</p>",
+       "descriptionPlain": "Linie 46: Fahrtbehinderung in Richtung Parlament, U Volkstheater. Ersatz: Linien 2, 48A. Voraussichtliche Dauer: 15:00 Uhr. Grund: Feuerwehreinsatz im Bereich Thaliastraße 19.",
+       "title": "46: Feuerwehreinsatz"
+      }
+     }
+    ],
+    "location": "Thaliastraße 19",
+    "name": "I20270101-0025",
+    "owner": "WL",
+    "parentName": "I20270101-0025",
+    "priority": "1",
+    "reasonId": 11,
+    "reasonName": "Feuerwehreinsatz",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "46"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 146,
+      "lineName": "46",
+      "vehicleType": "ptTram"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2027-01-01T14:21:00.000+0100",
+     "lastUpdate": "2027-01-01T14:25:00.000+0100",
+     "start": "2027-01-01T14:20:00.000+0100"
+    },
+    "title": "46: Feuerwehreinsatz"
    },
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nFalschparker",
-    "name": "R1213-142",
+    "description": "Fahrtbehinderung\nwegen Feuerwehreinsatz",
+    "name": "R1375-146",
     "owner": "WL",
-    "parentName": "R1213-142",
+    "parentName": "R1375-146",
     "priority": "1",
     "reasonId": 0,
     "reasonName": "undefined",
     "refTrafficInfoCategoryId": 3,
     "relatedLines": [
-     "42"
+     "46"
     ],
     "relatedStops": [
-     1213
+     1375
     ],
     "time": {
-     "end": "2027-01-01T14:27:00.000+0100",
-     "start": "2027-01-01T13:27:40.000+0100"
+     "end": "2027-01-01T15:26:00.000+0100",
+     "start": "2027-01-01T14:23:18.000+0100"
     },
-    "title": "Fahrtbehinderung\nFalschparker"
+    "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz"
    },
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nFalschparker",
-    "name": "R1338-142",
+    "description": "Fahrtbehinderung\nwegen Feuerwehreinsatz",
+    "name": "R1376-146",
     "owner": "WL",
-    "parentName": "R1338-142",
+    "parentName": "R1376-146",
     "priority": "1",
     "reasonId": 0,
     "reasonName": "undefined",
     "refTrafficInfoCategoryId": 3,
     "relatedLines": [
-     "42"
+     "46"
     ],
     "relatedStops": [
-     1338
+     1376
     ],
     "time": {
-     "end": "2027-01-01T14:08:00.000+0100",
-     "start": "2027-01-01T13:09:10.000+0100"
+     "end": "2027-01-01T15:26:00.000+0100",
+     "start": "2027-01-01T14:26:48.000+0100"
     },
-    "title": "Fahrtbehinderung\nFalschparker"
+    "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz"
    },
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nFalschparker",
-    "name": "R1342-142",
+    "description": "Fahrtbehinderung\nwegen Feuerwehreinsatz",
+    "name": "R1377-146",
     "owner": "WL",
-    "parentName": "R1342-142",
+    "parentName": "R1377-146",
     "priority": "1",
     "reasonId": 0,
     "reasonName": "undefined",
     "refTrafficInfoCategoryId": 3,
     "relatedLines": [
-     "42"
+     "46"
     ],
     "relatedStops": [
-     1342
+     1377
     ],
     "time": {
-     "end": "2027-01-01T14:08:00.000+0100",
-     "start": "2027-01-01T13:15:11.000+0100"
+     "end": "2027-01-01T15:26:00.000+0100",
+     "start": "2027-01-01T14:26:48.000+0100"
     },
-    "title": "Fahrtbehinderung\nFalschparker"
+    "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz"
    },
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nFalschparker",
-    "name": "R150-142",
+    "description": "Fahrtbehinderung\nwegen Feuerwehreinsatz",
+    "name": "R1378-146",
     "owner": "WL",
-    "parentName": "R150-142",
+    "parentName": "R1378-146",
     "priority": "1",
     "reasonId": 0,
     "reasonName": "undefined",
     "refTrafficInfoCategoryId": 3,
     "relatedLines": [
-     "42"
+     "46"
     ],
     "relatedStops": [
-     150
+     1378
     ],
     "time": {
-     "end": "2027-01-01T14:27:00.000+0100",
-     "start": "2027-01-01T13:27:39.000+0100"
+     "end": "2027-01-01T15:26:00.000+0100",
+     "start": "2027-01-01T14:26:48.000+0100"
     },
-    "title": "Fahrtbehinderung\nFalschparker"
+    "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Feuerwehreinsatz",
+    "name": "R1392-146",
+    "owner": "WL",
+    "parentName": "R1392-146",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "46"
+    ],
+    "relatedStops": [
+     1392
+    ],
+    "time": {
+     "end": "2027-01-01T15:26:00.000+0100",
+     "start": "2027-01-01T14:23:18.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Feuerwehreinsatz",
+    "name": "R1393-146",
+    "owner": "WL",
+    "parentName": "R1393-146",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "46"
+    ],
+    "relatedStops": [
+     1393
+    ],
+    "time": {
+     "end": "2027-01-01T15:26:00.000+0100",
+     "start": "2027-01-01T14:23:18.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Feuerwehreinsatz",
+    "name": "R1394-146",
+    "owner": "WL",
+    "parentName": "R1394-146",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "46"
+    ],
+    "relatedStops": [
+     1394
+    ],
+    "time": {
+     "end": "2027-01-01T15:26:00.000+0100",
+     "start": "2027-01-01T14:23:16.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz"
    },
    {
     "alertCause": "undefined alert cause",
@@ -278,29 +320,6 @@
      "start": "2026-12-30T00:00:15.000+0100"
     },
     "title": "Bauarbeiten\nBetrieb ab Vivariumstraße 2"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nFalschparker",
-    "name": "R524-142",
-    "owner": "WL",
-    "parentName": "R524-142",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "42"
-    ],
-    "relatedStops": [
-     524
-    ],
-    "time": {
-     "end": "2027-01-01T14:08:00.000+0100",
-     "start": "2027-01-01T13:15:10.000+0100"
-    },
-    "title": "Fahrtbehinderung\nFalschparker"
    }
   ]
  },
