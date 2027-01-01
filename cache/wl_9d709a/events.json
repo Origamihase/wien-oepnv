@@ -362,6 +362,22 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
+    "title": "1/71/D: Fremder Verkehrsunfall",
+    "description": "Linie 1: Umleitung in Richtung Stefan-Fadinger-Platz zwischen Julius-Raab-Platz und Resselgasse über Stubentor U und Schwarzenbergplatz. Einstieg am Karlsplatz U (bei Linie 4A) möglich. Linie D: Umleitung in Richtung Nußdorf zwischen Schwarzenbergplatz und Börse über Stubentor U und Schwedenplatz U. Linie 71: Betrieb nur zwischen Kaiserebersdorf und Schwarzenbergplatz. Voraussichtliche Dauer: 07:15 Uhr. Grund: Fremder Verkehrsunfall im Haltestellenbereich Parlament, U Volkstheater.",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "9e87521e8fd4d47103c6923a34dfe971c01a3c41796d68a9d69731ab1e11ea1f",
+    "pubDate": "2027-01-01T06:49:00+01:00",
+    "starts_at": "2027-01-01T06:49:00+01:00",
+    "ends_at": null,
+    "_identity": "wl|störung|L=1,71,D|D=2027-01-01|TK=d 71 1 fremder verkehrsunfall",
+    "_wl_ids": [
+      "I20270101-0015"
+    ],
+    "_incident_start": "2027-01-01T06:49:00+01:00"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
     "title": "74A: Einstieg Leberstraße vor S-Bahn-Gebäude",
     "description": "Bauarbeiten\nEinstieg Leberstraße vor S-Bahn-Gebäude",
     "link": "https://www.wienerlinien.at/betriebsinfo",
@@ -402,17 +418,17 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
-    "title": "U3: Rettungseinsatz",
-    "description": "Linie U3: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "title": "U2: Fahrzeugausfall wegen Verunreinigung",
+    "description": "Linie U2: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verunreinigung.",
     "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "789819d7ff7eabc6e3d9f853e2ceb777750bd2b2b6514c2643f63d14d5776fc6",
-    "pubDate": "2027-01-01T05:53:00+01:00",
-    "starts_at": "2027-01-01T05:53:00+01:00",
+    "guid": "69720c76327cf8552dcddbf9844aaca66fbe8f474d7a292199a3ef91f3448831",
+    "pubDate": "2027-01-01T06:44:00+01:00",
+    "starts_at": "2027-01-01T06:44:00+01:00",
     "ends_at": null,
-    "_identity": "wl|störung|L=U3|D=2027-01-01|TK=rettungseinsatz",
+    "_identity": "wl|störung|L=U2|D=2027-01-01|TK=u2 fahrzeugausfall wegen verunreinigung",
     "_wl_ids": [
-      "I20270101-0013"
+      "I20270101-0014"
     ],
-    "_incident_start": "2027-01-01T05:53:00+01:00"
+    "_incident_start": "2027-01-01T06:44:00+01:00"
   }
 ]

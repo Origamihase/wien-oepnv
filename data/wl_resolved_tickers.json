@@ -2,5 +2,66 @@
  "version": 1,
  "description": "Display-board tickers (stoerungkurz) of Wiener-Linien incidents WL marked resolved. src/providers/wl_resolved.py drops them while WL still sends them; key = name|start|title. owners: name|start of each ticker -> the incident its start dates, the ticker's title then and, for a ticker rewritten for a newer incident, that incident's begin (rewritten_starts).",
  "tickers": [],
- "owners": {}
+ "owners": {
+  "R115-136|2027-01-01T06:49:32.000+0100": {
+   "incident": "I20270101-0015",
+   "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
+  },
+  "R116-136|2027-01-01T06:49:32.000+0100": {
+   "incident": "I20270101-0015",
+   "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
+  },
+  "R117-136|2027-01-01T06:49:32.000+0100": {
+   "incident": "I20270101-0015",
+   "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
+  },
+  "R118-136|2027-01-01T06:49:32.000+0100": {
+   "incident": "I20270101-0015",
+   "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
+  },
+  "R119-136|2027-01-01T06:49:32.000+0100": {
+   "incident": "I20270101-0015",
+   "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
+  },
+  "R120-136|2027-01-01T06:49:32.000+0100": {
+   "incident": "I20270101-0015",
+   "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
+  },
+  "R121-136|2027-01-01T06:49:32.000+0100": {
+   "incident": "I20270101-0015",
+   "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
+  },
+  "R123-136|2027-01-01T06:49:32.000+0100": {
+   "incident": "I20270101-0015",
+   "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
+  },
+  "R124-136|2027-01-01T06:49:32.000+0100": {
+   "incident": "I20270101-0015",
+   "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
+  },
+  "R125-136|2027-01-01T06:49:32.000+0100": {
+   "incident": "I20270101-0015",
+   "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
+  },
+  "R126-136|2027-01-01T06:49:32.000+0100": {
+   "incident": "I20270101-0015",
+   "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
+  },
+  "R15-136|2027-01-01T06:49:32.000+0100": {
+   "incident": "I20270101-0015",
+   "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
+  },
+  "R17-136|2027-01-01T06:49:32.000+0100": {
+   "incident": "I20270101-0015",
+   "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
+  },
+  "R18-136|2027-01-01T06:49:32.000+0100": {
+   "incident": "I20270101-0015",
+   "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
+  },
+  "R19-136|2027-01-01T06:49:32.000+0100": {
+   "incident": "I20270101-0015",
+   "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
+  }
+ }
 }

@@ -9,12 +9,12 @@
     "by_weekday": {},
     "total": 0
   },
-  "generated_at": "2027-01-01T06:31:12+01:00",
+  "generated_at": "2027-01-01T07:00:43+01:00",
   "schema_version": 1,
   "stammstrecke": {
     "avg_delay_minutes": 0.0,
     "by_direction": {
-      "Meidling": 4
+      "Meidling": 5
     },
     "by_hour_avg": {
       "00": 0.0,
@@ -28,19 +28,19 @@
       "corridor_silence_hours": 8.0,
       "directions": {
         "Meidling": {
-          "last_seen": "2027-01-01T06:17:00+01:00",
+          "last_seen": "2027-01-01T06:55:00+01:00",
           "peer_rows_since": 0,
           "rows_in_window": 1151
         },
         "Praterstern": {
           "last_seen": "2026-08-14T13:57:00+02:00",
-          "peer_rows_since": 5538,
+          "peer_rows_since": 5539,
           "rows_in_window": 0
         }
       },
       "peer_rows_required": 6,
       "poll": {
-        "last_success": "2027-01-01T06:30:58+01:00",
+        "last_success": "2027-01-01T07:00:30+01:00",
         "stale_hours": 3.0
       },
       "silence_hours": 1.0,
@@ -48,13 +48,13 @@
     },
     "live": {
       "avg_delay_minutes": 0.0,
-      "observations": 1,
+      "observations": 2,
       "window_minutes": 60
     },
     "max_delay_minutes": 0.0,
     "threshold_exceedances": 0,
     "threshold_minutes": 9.0,
-    "total_observations": 4
+    "total_observations": 5
   },
   "stoerungen": {
     "by_hour": {
@@ -64,16 +64,17 @@
       "03": 1,
       "04": 1,
       "05": 4,
-      "06": 2
+      "06": 2,
+      "07": 2
     },
     "by_provider": {
-      "Wiener Linien": 14,
+      "Wiener Linien": 16,
       "ÖBB": 1
     },
     "by_weekday": {
-      "Fr": 15
+      "Fr": 17
     },
-    "total": 15
+    "total": 17
   },
   "year": 2027
 }

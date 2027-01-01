@@ -1,16 +1,20 @@
 {
  "version": 1,
  "description": "Feed-Wächter (scripts/feed_watch.py): the rules the last Update run broke, with the state the next run needs. A finding is a note; the feed is never changed. See docs/reference/feed_watch.md.",
- "updated": "2027-01-01T05:31:16.636649+00:00",
- "built": "2027-01-01T06:31:00+01:00",
+ "updated": "2027-01-01T06:00:47.928580+00:00",
+ "built": "2027-01-01T07:00:32+01:00",
  "findings": [],
  "rules": {},
  "previous_feed": {
-  "built": "2027-01-01T06:31:00+01:00",
+  "built": "2027-01-01T07:00:32+01:00",
   "items": [
    {
-    "title": "U3: Rettungseinsatz",
-    "time_line": "Seit 05:53"
+    "title": "1/71/D: Fremder Verkehrsunfall",
+    "time_line": "Seit 06:49"
+   },
+   {
+    "title": "U2: Fahrzeugausfall wegen Verunreinigung",
+    "time_line": "Seit 06:44"
    },
    {
     "title": "Wien Floridsdorf",
@@ -42,10 +46,6 @@
    },
    {
     "title": "74A: Rabengasse",
-    "time_line": "Seit 16.11.2026"
-   },
-   {
-    "title": "74A: Viehmarktgasse",
     "time_line": "Seit 16.11.2026"
    }
   ]
@@ -6771,17 +6771,37 @@
     "oebb": 12,
     "wl": 34
    }
+  },
+  {
+   "t": "2027-01-01T06:00:47.928580+00:00",
+   "raw": {
+    "wl-stoerungen": 20,
+    "wl-hinweise": 38,
+    "oebb": 150,
+    "baustellen-linien": 26,
+    "baustellen-punkte": 7
+   },
+   "discarded": {
+    "wl": 7,
+    "oebb": 126,
+    "baustellen": 29
+   },
+   "cache": {
+    "baustellen": 2,
+    "oebb": 12,
+    "wl": 35
+   }
   }
  ],
  "fetch": {
   "wl": {
-   "last_ok": "2027-01-01T05:31:16.636649+00:00"
+   "last_ok": "2027-01-01T06:00:47.928580+00:00"
   },
   "oebb": {
-   "last_ok": "2027-01-01T05:31:16.636649+00:00"
+   "last_ok": "2027-01-01T06:00:47.928580+00:00"
   },
   "baustellen": {
-   "last_ok": "2027-01-01T05:31:16.636649+00:00"
+   "last_ok": "2027-01-01T06:00:47.928580+00:00"
   }
  }
 }
