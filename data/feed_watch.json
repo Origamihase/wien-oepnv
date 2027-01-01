@@ -1,27 +1,23 @@
 {
  "version": 1,
  "description": "Feed-Wächter (scripts/feed_watch.py): the rules the last Update run broke, with the state the next run needs. A finding is a note; the feed is never changed. See docs/reference/feed_watch.md.",
- "updated": "2027-01-01T22:30:46.731280+00:00",
- "built": "2027-01-01T23:30:34+01:00",
+ "updated": "2027-01-01T23:00:48.289598+00:00",
+ "built": "2027-01-02T00:00:41+01:00",
  "findings": [],
  "rules": {},
  "previous_feed": {
-  "built": "2027-01-01T23:30:34+01:00",
+  "built": "2027-01-02T00:00:41+01:00",
   "items": [
    {
     "title": "2: Polizeieinsatz",
-    "time_line": "Seit 22:57"
+    "time_line": "Seit 01.01."
    },
    {
     "title": "18: Rettungseinsatz",
-    "time_line": "Seit 22:44"
+    "time_line": "Seit 01.01."
    },
    {
     "title": "1/2/71/D: Demonstration am 02.01.2027",
-    "time_line": "Am Sa 02.01."
-   },
-   {
-    "title": "U1/U2/U3/U4/U6/1/2/6/11/18/25/27/31/38/41/43/46/49/60/62/D/7A/26A/29A/35A/62A/66A/68A/73A/N17R/N24R/29B/N61R/68B/N90R/N91R: Silvesternachtverkehr",
     "time_line": "Heute"
    },
    {
@@ -47,31 +43,15 @@
    {
     "title": "80A: ÖBB-Bauarbeiten",
     "time_line": "Seit 20.10.2026"
+   },
+   {
+    "title": "1A/3A: Schwertgasse",
+    "time_line": "Seit 09.10.2026"
    }
   ]
  },
  "seit_zu_frueh": [],
  "samples": [
-  {
-   "t": "2026-12-25T22:31:34.758989+00:00",
-   "raw": {
-    "wl-stoerungen": 7,
-    "wl-hinweise": 40,
-    "oebb": 140,
-    "baustellen-linien": 27,
-    "baustellen-punkte": 7
-   },
-   "discarded": {
-    "wl": 8,
-    "oebb": 116,
-    "baustellen": 30
-   },
-   "cache": {
-    "baustellen": 2,
-    "oebb": 11,
-    "wl": 36
-   }
-  },
   {
    "t": "2026-12-25T23:01:02.578969+00:00",
    "raw": {
@@ -6791,17 +6771,37 @@
     "oebb": 11,
     "wl": 34
    }
+  },
+  {
+   "t": "2027-01-01T23:00:48.289598+00:00",
+   "raw": {
+    "wl-stoerungen": 4,
+    "wl-hinweise": 36,
+    "oebb": 153,
+    "baustellen-linien": 26,
+    "baustellen-punkte": 7
+   },
+   "discarded": {
+    "wl": 7,
+    "oebb": 130,
+    "baustellen": 29
+   },
+   "cache": {
+    "baustellen": 2,
+    "oebb": 11,
+    "wl": 33
+   }
   }
  ],
  "fetch": {
   "wl": {
-   "last_ok": "2027-01-01T22:30:46.731280+00:00"
+   "last_ok": "2027-01-01T23:00:48.289598+00:00"
   },
   "oebb": {
-   "last_ok": "2027-01-01T22:30:46.731280+00:00"
+   "last_ok": "2027-01-01T23:00:48.289598+00:00"
   },
   "baustellen": {
-   "last_ok": "2027-01-01T22:30:46.731280+00:00"
+   "last_ok": "2027-01-01T23:00:48.289598+00:00"
   }
  }
 }
