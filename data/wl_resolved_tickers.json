@@ -3,39 +3,51 @@
  "description": "Display-board tickers (stoerungkurz) of Wiener-Linien incidents WL marked resolved. src/providers/wl_resolved.py drops them while WL still sends them; key = name|start|title. owners: name|start of each ticker -> the incident its start dates, the ticker's title then and, for a ticker rewritten for a newer incident, that incident's begin (rewritten_starts).",
  "tickers": [
   {
-   "key": "R221-143|2027-01-01T12:07:02.000+0100|Fahrtbehinderung\nwegen Rettungseinsatz",
-   "name": "R221-143",
-   "title": "Fahrtbehinderung\nwegen Rettungseinsatz",
-   "end": "2027-01-01T13:04:00.000+0100",
-   "incident": "I20270101-0020-F01"
+   "key": "R1338-142|2027-01-01T13:09:10.000+0100|Fahrtbehinderung\nFalschparker",
+   "name": "R1338-142",
+   "title": "Fahrtbehinderung\nFalschparker",
+   "end": "2027-01-01T14:08:00.000+0100",
+   "incident": "I20270101-0023"
   },
   {
-   "key": "R222-143|2027-01-01T12:07:02.000+0100|Fahrtbehinderung\nwegen Rettungseinsatz",
-   "name": "R222-143",
-   "title": "Fahrtbehinderung\nwegen Rettungseinsatz",
-   "end": "2027-01-01T13:04:00.000+0100",
-   "incident": "I20270101-0020-F01"
+   "key": "R1342-142|2027-01-01T13:15:11.000+0100|Fahrtbehinderung\nFalschparker",
+   "name": "R1342-142",
+   "title": "Fahrtbehinderung\nFalschparker",
+   "end": "2027-01-01T14:08:00.000+0100",
+   "incident": "I20270101-0023"
   },
   {
-   "key": "R223-143|2027-01-01T12:07:02.000+0100|Fahrtbehinderung\nwegen Rettungseinsatz",
-   "name": "R223-143",
-   "title": "Fahrtbehinderung\nwegen Rettungseinsatz",
-   "end": "2027-01-01T13:04:00.000+0100",
-   "incident": "I20270101-0020-F01"
+   "key": "R524-142|2027-01-01T13:15:10.000+0100|Fahrtbehinderung\nFalschparker",
+   "name": "R524-142",
+   "title": "Fahrtbehinderung\nFalschparker",
+   "end": "2027-01-01T14:08:00.000+0100",
+   "incident": "I20270101-0023"
   }
  ],
  "owners": {
-  "R221-143|2027-01-01T12:07:02.000+0100": {
-   "incident": "I20270101-0020",
-   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  "R1212-142|2027-01-01T13:27:40.000+0100": {
+   "incident": "I20270101-0023",
+   "title": "Fahrtbehinderung\nFalschparker"
   },
-  "R222-143|2027-01-01T12:07:02.000+0100": {
-   "incident": "I20270101-0020",
-   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  "R1213-142|2027-01-01T13:27:40.000+0100": {
+   "incident": "I20270101-0023",
+   "title": "Fahrtbehinderung\nFalschparker"
   },
-  "R223-143|2027-01-01T12:07:02.000+0100": {
-   "incident": "I20270101-0020",
-   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  "R1338-142|2027-01-01T13:09:10.000+0100": {
+   "incident": "I20270101-0023",
+   "title": "Fahrtbehinderung\nFalschparker"
+  },
+  "R1342-142|2027-01-01T13:15:11.000+0100": {
+   "incident": "I20270101-0023",
+   "title": "Fahrtbehinderung\nFalschparker"
+  },
+  "R150-142|2027-01-01T13:27:39.000+0100": {
+   "incident": "I20270101-0023",
+   "title": "Fahrtbehinderung\nFalschparker"
+  },
+  "R524-142|2027-01-01T13:15:10.000+0100": {
+   "incident": "I20270101-0023",
+   "title": "Fahrtbehinderung\nFalschparker"
   }
  }
 }
