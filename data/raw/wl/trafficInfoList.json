@@ -6,7 +6,7 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20270101-0015-F01, I20270101-0015-F02, I20270101-0015-F03, I20270101-0016-F01"
+    "trafficInfoNameList": "I20270101-0015-F03, I20270101-0016-F01"
    },
    {
     "id": 3,
@@ -24,102 +24,6 @@
    }
   ],
   "trafficInfos": [
-   {
-    "alertCause": "accident",
-    "alertCauseId": 77,
-    "attributes": {
-     "relatedLineTypes": {
-      "D": "ptTram"
-     }
-    },
-    "description": "Linie D: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie D: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie D: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie D: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "D: Fremder Verkehrsunfall"
-      }
-     }
-    ],
-    "name": "I20270101-0015-F01",
-    "owner": "WL",
-    "parentName": "I20270101-0015",
-    "priority": "1",
-    "reasonId": 13,
-    "reasonName": "Fremder Verkehrsunfall",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "D"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 136,
-      "lineName": "D",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "relatedStops": [
-     15
-    ],
-    "status": "active",
-    "time": {
-     "created": "2027-01-01T07:01:00.000+0100",
-     "lastUpdate": "2027-01-01T07:01:00.000+0100",
-     "resume": "2027-01-01T07:01:00.000+0100",
-     "start": "2027-01-01T06:49:00.000+0100"
-    },
-    "title": "D: Fremder Verkehrsunfall"
-   },
-   {
-    "alertCause": "accident",
-    "alertCauseId": 77,
-    "attributes": {
-     "relatedLineTypes": {
-      "71": "ptTram"
-     }
-    },
-    "description": "Linie 71: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 71: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 71: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 71: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "71: Fremder Verkehrsunfall"
-      }
-     }
-    ],
-    "name": "I20270101-0015-F02",
-    "owner": "WL",
-    "parentName": "I20270101-0015",
-    "priority": "1",
-    "reasonId": 13,
-    "reasonName": "Fremder Verkehrsunfall",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "71"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 171,
-      "lineName": "71",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "relatedStops": [
-     15
-    ],
-    "status": "active",
-    "time": {
-     "created": "2027-01-01T07:01:00.000+0100",
-     "lastUpdate": "2027-01-01T07:01:00.000+0100",
-     "resume": "2027-01-01T07:01:00.000+0100",
-     "start": "2027-01-01T06:49:00.000+0100"
-    },
-    "title": "71: Fremder Verkehrsunfall"
-   },
    {
     "alertCause": "accident",
     "alertCauseId": 77,
