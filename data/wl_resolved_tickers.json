@@ -2,5 +2,58 @@
  "version": 1,
  "description": "Display-board tickers (stoerungkurz) of Wiener-Linien incidents WL marked resolved. src/providers/wl_resolved.py drops them while WL still sends them; key = name|start|title. owners: name|start of each ticker -> the incident its start dates, the ticker's title then and, for a ticker rewritten for a newer incident, that incident's begin (rewritten_starts).",
  "tickers": [],
- "owners": {}
+ "owners": {
+  "R1345-143|2027-01-01T12:00:04.000+0100": {
+   "incident": "I20270101-0020",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  },
+  "R217-143|2027-01-01T12:00:01.000+0100": {
+   "incident": "I20270101-0020",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  },
+  "R218-143|2027-01-01T12:00:01.000+0100": {
+   "incident": "I20270101-0020",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  },
+  "R219-143|2027-01-01T12:00:01.000+0100": {
+   "incident": "I20270101-0020",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  },
+  "R220-143|2027-01-01T12:00:01.000+0100": {
+   "incident": "I20270101-0020",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  },
+  "R230-143|2027-01-01T11:49:30.000+0100": {
+   "incident": "I20270101-0020",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  },
+  "R231-143|2027-01-01T11:49:30.000+0100": {
+   "incident": "I20270101-0020",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  },
+  "R232-143|2027-01-01T11:49:30.000+0100": {
+   "incident": "I20270101-0020",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  },
+  "R233-143|2027-01-01T11:49:30.000+0100": {
+   "incident": "I20270101-0020",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  },
+  "R234-143|2027-01-01T11:49:30.000+0100": {
+   "incident": "I20270101-0020",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  },
+  "R235-143|2027-01-01T11:49:30.000+0100": {
+   "incident": "I20270101-0020",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  },
+  "R236-143|2027-01-01T11:51:30.000+0100": {
+   "incident": "I20270101-0020",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  },
+  "R237-143|2027-01-01T11:51:30.000+0100": {
+   "incident": "I20270101-0020",
+   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  }
+ }
 }
