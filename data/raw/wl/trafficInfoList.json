@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20270101-0037, I20270101-0036, I20270101-0038"
+    "trafficInfoNameList": "I20270101-0037, I20270101-0038-F01"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R293-474, R3886-480, R50-102, R51-102, R52-102, R134-102, R54-102, R55-102, R53-102, R49-102"
+    "trafficInfoNameList": "R293-474, R3886-480, R50-102, R51-102, R52-102, R53-102, R54-102, R55-102, R134-102, R49-102, R316-102, R315-102, R314-102, R1001-102, R1002-102, R1003-102"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -24,55 +24,6 @@
    }
   ],
   "trafficInfos": [
-   {
-    "alertCause": "miscellaneous",
-    "alertCauseId": 137,
-    "attributes": {
-     "relatedLineTypes": {
-      "U6": "ptMetro"
-     }
-    },
-    "description": "Linie U6: Unregelmäßige Intervalle in beiden Richtungen. Grund: Betriebsstörung im Haltestellenbereich Neue Donau.",
-    "descriptionHTML": "<p><strong>Linie U6:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br></p><p>Grund: Betriebsstörung im Haltestellenbereich Neue Donau.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p><strong>Linie U6:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br></p><p>Grund: Betriebsstörung im Haltestellenbereich Neue Donau.</p>",
-       "descriptionPlain": "Linie U6: Unregelmäßige Intervalle in beiden Richtungen. Grund: Betriebsstörung im Haltestellenbereich Neue Donau.",
-       "title": "U6: Betriebsstörung"
-      }
-     }
-    ],
-    "name": "I20270101-0036",
-    "owner": "WL",
-    "parentName": "I20270101-0036",
-    "priority": "1",
-    "reasonId": 14,
-    "reasonName": "Betriebsstörung",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "U6"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 306,
-      "lineName": "U6",
-      "vehicleType": "ptMetro"
-     }
-    ],
-    "relatedStops": [
-     4644
-    ],
-    "status": "resolved",
-    "time": {
-     "created": "2027-01-01T21:40:00.000+0100",
-     "end": "2027-01-01T22:57:00.000+0100",
-     "lastUpdate": "2027-01-01T22:57:00.000+0100",
-     "resume": "2027-01-01T21:39:00.000+0100",
-     "start": "2027-01-01T21:39:00.000+0100"
-    },
-    "title": "U6: Betriebsstörung"
-   },
    {
     "alertCause": "emergency medical services",
     "alertCauseId": 14,
@@ -126,19 +77,19 @@
       "2": "ptTram"
      }
     },
-    "description": "Linie 2: Fahrtbehinderung in Richtung Friedrich-Engels-Platz. Voraussichtliche Dauer: 23:15 Uhr. Grund: Polizeieinsatz im Bereich Josefstädter Straße 54.",
-    "descriptionHTML": "<p><strong>Linie 2:</strong><br>Fahrtbehinderung in Richtung Friedrich-Engels-Platz.</p><p>Voraussichtliche Dauer: 23:15 Uhr.</p><p>Grund: Polizeieinsatz im Bereich Josefstädter Straße 54.</p>",
+    "description": "Linie 2: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 2: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p><strong>Linie 2:</strong><br>Fahrtbehinderung in Richtung Friedrich-Engels-Platz.</p><p>Voraussichtliche Dauer: 23:15 Uhr.</p><p>Grund: Polizeieinsatz im Bereich Josefstädter Straße 54.</p>",
-       "descriptionPlain": "Linie 2: Fahrtbehinderung in Richtung Friedrich-Engels-Platz. Voraussichtliche Dauer: 23:15 Uhr. Grund: Polizeieinsatz im Bereich Josefstädter Straße 54.",
+       "descriptionHtml": "<p>Linie 2: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 2: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
        "title": "2: Polizeieinsatz"
       }
      }
     ],
     "location": "Josefstädter Straße 54",
-    "name": "I20270101-0038",
+    "name": "I20270101-0038-F01",
     "owner": "WL",
     "parentName": "I20270101-0038",
     "priority": "1",
@@ -157,11 +108,81 @@
     ],
     "status": "active",
     "time": {
-     "created": "2027-01-01T22:58:00.000+0100",
-     "lastUpdate": "2027-01-01T22:58:00.000+0100",
+     "created": "2027-01-01T23:16:00.000+0100",
+     "lastUpdate": "2027-01-01T23:16:00.000+0100",
+     "resume": "2027-01-01T23:16:00.000+0100",
      "start": "2027-01-01T22:57:00.000+0100"
     },
     "title": "2: Polizeieinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Polizeieinsatz",
+    "name": "R1001-102",
+    "owner": "WL",
+    "parentName": "R1001-102",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "2"
+    ],
+    "relatedStops": [
+     1001
+    ],
+    "time": {
+     "end": "2027-01-01T23:59:59.000+0100",
+     "start": "2027-01-01T23:05:39.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Polizeieinsatz",
+    "name": "R1002-102",
+    "owner": "WL",
+    "parentName": "R1002-102",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "2"
+    ],
+    "relatedStops": [
+     1002
+    ],
+    "time": {
+     "end": "2027-01-01T23:59:59.000+0100",
+     "start": "2027-01-01T23:05:39.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Polizeieinsatz",
+    "name": "R1003-102",
+    "owner": "WL",
+    "parentName": "R1003-102",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "2"
+    ],
+    "relatedStops": [
+     1003
+    ],
+    "time": {
+     "end": "2027-01-01T23:59:59.000+0100",
+     "start": "2027-01-01T23:05:39.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
    },
    {
     "alertCause": "undefined alert cause",
@@ -208,6 +229,75 @@
      "start": "2026-12-30T00:00:13.000+0100"
     },
     "title": "Bauarbeiten\nEinstieg Leberstraße vor S-Bahn-Gebäude"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Polizeieinsatz",
+    "name": "R314-102",
+    "owner": "WL",
+    "parentName": "R314-102",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "2"
+    ],
+    "relatedStops": [
+     314
+    ],
+    "time": {
+     "end": "2027-01-01T23:59:59.000+0100",
+     "start": "2027-01-01T23:05:38.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Polizeieinsatz",
+    "name": "R315-102",
+    "owner": "WL",
+    "parentName": "R315-102",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "2"
+    ],
+    "relatedStops": [
+     315
+    ],
+    "time": {
+     "end": "2027-01-01T23:59:59.000+0100",
+     "start": "2027-01-01T23:05:38.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Polizeieinsatz",
+    "name": "R316-102",
+    "owner": "WL",
+    "parentName": "R316-102",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "2"
+    ],
+    "relatedStops": [
+     316
+    ],
+    "time": {
+     "end": "2027-01-01T23:59:59.000+0100",
+     "start": "2027-01-01T23:05:38.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
    },
    {
     "alertCause": "undefined alert cause",
