@@ -6,7 +6,7 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20270101-0024, I20270101-0023-F01, I20270101-0023"
+    "trafficInfoNameList": "I20270101-0024, I20270101-0023-F01"
    },
    {
     "id": 3,
@@ -24,56 +24,6 @@
    }
   ],
   "trafficInfos": [
-   {
-    "alertCause": "vehicle on the line",
-    "alertCauseId": 71,
-    "attributes": {
-     "relatedLineTypes": {
-      "42": "ptTram"
-     }
-    },
-    "description": "Linie 42: Fahrtbehinderung in beiden Richtungen. Voraussichtliche Dauer: 13:50 Uhr. Grund: Falschparker im Haltestellenbereich Eduardgasse.",
-    "descriptionHTML": "<p><strong>Linie 42:</strong><br>Fahrtbehinderung in beiden Richtungen.<br></p><p>Voraussichtliche Dauer: 13:50 Uhr.</p><p>Grund: Falschparker im Haltestellenbereich Eduardgasse.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p><strong>Linie 42:</strong><br>Fahrtbehinderung in beiden Richtungen.<br></p><p>Voraussichtliche Dauer: 13:50 Uhr.</p><p>Grund: Falschparker im Haltestellenbereich Eduardgasse.</p>",
-       "descriptionPlain": "Linie 42: Fahrtbehinderung in beiden Richtungen. Voraussichtliche Dauer: 13:50 Uhr. Grund: Falschparker im Haltestellenbereich Eduardgasse.",
-       "title": "42: Falschparker"
-      }
-     }
-    ],
-    "location": "joh",
-    "name": "I20270101-0023",
-    "owner": "WL",
-    "parentName": "I20270101-0023",
-    "priority": "1",
-    "reasonId": 25,
-    "reasonName": "Falschparker",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "42"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 142,
-      "lineName": "42",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "relatedStops": [
-     3875
-    ],
-    "status": "resolved",
-    "time": {
-     "created": "2027-01-01T13:08:00.000+0100",
-     "end": "2027-01-01T13:27:00.000+0100",
-     "lastUpdate": "2027-01-01T13:27:00.000+0100",
-     "resume": "2027-01-01T13:27:00.000+0100",
-     "start": "2027-01-01T13:08:00.000+0100"
-    },
-    "title": "42: Falschparker"
-   },
    {
     "alertCause": "vehicle on the line",
     "alertCauseId": 71,
