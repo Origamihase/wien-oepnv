@@ -362,18 +362,58 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
-    "title": "1/71/D: Fremder Verkehrsunfall",
-    "description": "Linie 1: Umleitung in Richtung Stefan-Fadinger-Platz zwischen Julius-Raab-Platz und Resselgasse über Stubentor U und Schwarzenbergplatz. Einstieg am Karlsplatz U (bei Linie 4A) möglich. Linie D: Umleitung in Richtung Nußdorf zwischen Schwarzenbergplatz und Börse über Stubentor U und Schwedenplatz U. Linie 71: Betrieb nur zwischen Kaiserebersdorf und Schwarzenbergplatz. Voraussichtliche Dauer: 07:15 Uhr. Grund: Fremder Verkehrsunfall im Haltestellenbereich Parlament, U Volkstheater.",
+    "title": "1: Fremder Verkehrsunfall",
+    "description": "Linie 1: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
     "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "9e87521e8fd4d47103c6923a34dfe971c01a3c41796d68a9d69731ab1e11ea1f",
+    "guid": "85ef2a0baf69650a1a8085cc90d290ed25d87e7295927f37db4a458c23e43499",
     "pubDate": "2027-01-01T06:49:00+01:00",
     "starts_at": "2027-01-01T06:49:00+01:00",
     "ends_at": null,
-    "_identity": "wl|störung|L=1,71,D|D=2027-01-01|TK=d 71 1 fremder verkehrsunfall",
+    "_identity": "wl|störung|L=1|D=2027-01-01|TK=1 fremder verkehrsunfall",
     "_wl_ids": [
       "I20270101-0015"
     ],
     "_incident_start": "2027-01-01T06:49:00+01:00"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
+    "title": "1: Fremdunfall Betrieb ab Resselgasse",
+    "description": "Fremdunfall\nBetrieb ab Resselgasse",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "1aed1f99590ad57f7586500d95a2923b51e9b49ce95cb6623cb6a3bc66f80cff",
+    "pubDate": "2027-01-01T07:01:03+01:00",
+    "starts_at": "2027-01-01T07:01:03+01:00",
+    "ends_at": "2027-01-01T08:00:00+01:00",
+    "_identity": "wl|störung|L=1|D=2027-01-01|TK=fremdunfall betrieb ab resselgasse"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
+    "title": "71: Fremder Verkehrsunfall",
+    "description": "Linie 71: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "358388ed9cce33f9f3e1b29e2cd0946d5c73b2e74dc535752c3c8a6b57b85f25",
+    "pubDate": "2027-01-01T06:49:00+01:00",
+    "starts_at": "2027-01-01T06:49:00+01:00",
+    "ends_at": null,
+    "_identity": "wl|störung|L=71|D=2027-01-01|TK=71 fremder verkehrsunfall",
+    "_wl_ids": [
+      "I20270101-0015"
+    ],
+    "_incident_start": "2027-01-01T06:49:00+01:00"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
+    "title": "71: Fahrtbehinderung Fremder Verkehrsunfall",
+    "description": "Fahrtbehinderung\nFremder Verkehrsunfall",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "7baa8d9ff91217cb25c5f1e8cab870f11bf46d1017173d29193320738f5e79d6",
+    "pubDate": "2027-01-01T07:01:33+01:00",
+    "starts_at": "2027-01-01T07:01:33+01:00",
+    "ends_at": "2027-01-01T08:01:00+01:00",
+    "_identity": "wl|störung|L=71|D=2027-01-01|TK=fahrtbehinderung fremder verkehrsunfall"
   },
   {
     "source": "Wiener Linien",
@@ -402,18 +442,30 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
-    "title": "U1: Polizeieinsatz",
-    "description": "Linie U1: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "title": "D: Fremder Verkehrsunfall",
+    "description": "Linie D: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
     "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "2fd34130689e264be35e2fe5c2a3b881400e4330803f8a22ce905e991a01ca49",
-    "pubDate": "2027-01-01T05:28:00+01:00",
-    "starts_at": "2027-01-01T05:28:00+01:00",
+    "guid": "f0dde5821d03cb68c45830addd54ee8545c302f1154e3c7d1144448feb5546bd",
+    "pubDate": "2027-01-01T06:49:00+01:00",
+    "starts_at": "2027-01-01T06:49:00+01:00",
     "ends_at": null,
-    "_identity": "wl|störung|L=U1|D=2027-01-01|TK=polizeieinsatz",
+    "_identity": "wl|störung|L=D|D=2027-01-01|TK=d fremder verkehrsunfall",
     "_wl_ids": [
-      "I20270101-0011"
+      "I20270101-0015"
     ],
-    "_incident_start": "2027-01-01T05:28:00+01:00"
+    "_incident_start": "2027-01-01T06:49:00+01:00"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
+    "title": "D: Fahrtbehinderung Fremder Verkehrsunfall",
+    "description": "Fahrtbehinderung\nFremder Verkehrsunfall",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "c4d5ef0c25b44b7246d48ec4d938e77441185b7dcca81b50ad6b2cc945ac9595",
+    "pubDate": "2027-01-01T06:49:32+01:00",
+    "starts_at": "2027-01-01T06:49:32+01:00",
+    "ends_at": "2027-01-01T07:48:00+01:00",
+    "_identity": "wl|störung|L=D|D=2027-01-01|TK=fahrtbehinderung fremder verkehrsunfall"
   },
   {
     "source": "Wiener Linien",

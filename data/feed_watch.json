@@ -1,28 +1,24 @@
 {
  "version": 1,
  "description": "Feed-Wächter (scripts/feed_watch.py): the rules the last Update run broke, with the state the next run needs. A finding is a note; the feed is never changed. See docs/reference/feed_watch.md.",
- "updated": "2027-01-01T06:00:47.928580+00:00",
- "built": "2027-01-01T07:00:32+01:00",
+ "updated": "2027-01-01T06:30:47.549483+00:00",
+ "built": "2027-01-01T07:30:35+01:00",
  "findings": [],
  "rules": {},
  "previous_feed": {
-  "built": "2027-01-01T07:00:32+01:00",
+  "built": "2027-01-01T07:30:35+01:00",
   "items": [
    {
-    "title": "1/71/D: Fremder Verkehrsunfall",
+    "title": "1/71: Fremder Verkehrsunfall",
+    "time_line": "Seit 06:49"
+   },
+   {
+    "title": "D: Fremder Verkehrsunfall",
     "time_line": "Seit 06:49"
    },
    {
     "title": "U2: Fahrzeugausfall wegen Verunreinigung",
     "time_line": "Seit 06:44"
-   },
-   {
-    "title": "Wien Floridsdorf",
-    "time_line": "Seit 05:11"
-   },
-   {
-    "title": "U1: Polizeieinsatz",
-    "time_line": "Seit 05:28"
    },
    {
     "title": "1/2/71/D: Demonstration am 01.01.2027",
@@ -47,31 +43,15 @@
    {
     "title": "74A: Rabengasse",
     "time_line": "Seit 16.11.2026"
+   },
+   {
+    "title": "74A: Viehmarktgasse",
+    "time_line": "Seit 16.11.2026"
    }
   ]
  },
  "seit_zu_frueh": [],
  "samples": [
-  {
-   "t": "2026-12-25T06:01:27.760691+00:00",
-   "raw": {
-    "wl-stoerungen": 7,
-    "wl-hinweise": 40,
-    "oebb": 137,
-    "baustellen-linien": 27,
-    "baustellen-punkte": 7
-   },
-   "discarded": {
-    "wl": 8,
-    "oebb": 113,
-    "baustellen": 30
-   },
-   "cache": {
-    "baustellen": 2,
-    "oebb": 11,
-    "wl": 36
-   }
-  },
   {
    "t": "2026-12-25T06:31:00.568742+00:00",
    "raw": {
@@ -6791,17 +6771,37 @@
     "oebb": 12,
     "wl": 35
    }
+  },
+  {
+   "t": "2027-01-01T06:30:47.549483+00:00",
+   "raw": {
+    "wl-stoerungen": 35,
+    "wl-hinweise": 38,
+    "oebb": 149,
+    "baustellen-linien": 26,
+    "baustellen-punkte": 7
+   },
+   "discarded": {
+    "wl": 7,
+    "oebb": 126,
+    "baustellen": 29
+   },
+   "cache": {
+    "baustellen": 2,
+    "oebb": 11,
+    "wl": 39
+   }
   }
  ],
  "fetch": {
   "wl": {
-   "last_ok": "2027-01-01T06:00:47.928580+00:00"
+   "last_ok": "2027-01-01T06:30:47.549483+00:00"
   },
   "oebb": {
-   "last_ok": "2027-01-01T06:00:47.928580+00:00"
+   "last_ok": "2027-01-01T06:30:47.549483+00:00"
   },
   "baustellen": {
-   "last_ok": "2027-01-01T06:00:47.928580+00:00"
+   "last_ok": "2027-01-01T06:30:47.549483+00:00"
   }
  }
 }

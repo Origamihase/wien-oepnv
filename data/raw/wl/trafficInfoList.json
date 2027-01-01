@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20270101-0011-F01, I20270101-0014, I20270101-0015"
+    "trafficInfoNameList": "I20270101-0014, I20270101-0015-F01, I20270101-0015-F02, I20270101-0015-F03"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R293-474, R3886-480, R117-136, R118-136, R119-136, R120-136, R121-136, R123-136, R115-136, R125-136, R126-136, R15-136, R17-136, R18-136, R19-136, R124-136, R116-136"
+    "trafficInfoNameList": "R293-474, R3886-480, R117-136, R118-136, R119-136, R120-136, R121-136, R123-136, R124-136, R125-136, R126-136, R15-136, R17-136, R18-136, R19-136, R115-136, R116-136, R45-101, R46-101, R47-101, R49-101, R50-101, R51-101, R44-101, R42-101, R15-171, R17-171, R18-171, R19-171, R13-171, R14-171"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -24,54 +24,6 @@
    }
   ],
   "trafficInfos": [
-   {
-    "alertCause": "police activity",
-    "alertCauseId": 3,
-    "attributes": {
-     "relatedLineTypes": {
-      "U1": "ptMetro"
-     }
-    },
-    "description": "Linie U1: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie U1: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie U1: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie U1: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "U1: Polizeieinsatz"
-      }
-     }
-    ],
-    "name": "I20270101-0011-F01",
-    "owner": "WL",
-    "parentName": "I20270101-0011",
-    "priority": "1",
-    "reasonId": 47,
-    "reasonName": "Polizeieinsatz",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "U1"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 301,
-      "lineName": "U1",
-      "vehicleType": "ptMetro"
-     }
-    ],
-    "relatedStops": [
-     4103
-    ],
-    "status": "active",
-    "time": {
-     "created": "2027-01-01T05:49:00.000+0100",
-     "lastUpdate": "2027-01-01T05:49:00.000+0100",
-     "resume": "2027-01-01T05:49:00.000+0100",
-     "start": "2027-01-01T05:28:00.000+0100"
-    },
-    "title": "U1: Polizeieinsatz"
-   },
    {
     "alertCause": "vandalism",
     "alertCauseId": 16,
@@ -122,23 +74,21 @@
     "alertCauseId": 77,
     "attributes": {
      "relatedLineTypes": {
-      "1": "ptTram",
-      "71": "ptTram",
       "D": "ptTram"
      }
     },
-    "description": "Linie 1: Umleitung in Richtung Stefan-Fadinger-Platz zwischen Julius-Raab-Platz und Resselgasse über Stubentor U und Schwarzenbergplatz. Einstieg am Karlsplatz U (bei Linie 4A) möglich. Linie D: Umleitung in Richtung Nußdorf zwischen Schwarzenbergplatz und Börse über Stubentor U und Schwedenplatz U. Linie 71: Betrieb nur zwischen Kaiserebersdorf und Schwarzenbergplatz. Voraussichtliche Dauer: 07:15 Uhr. Grund: Fremder Verkehrsunfall im Haltestellenbereich Parlament, U Volkstheater.",
-    "descriptionHTML": "<p><strong>Linie 1:</strong><br>Umleitung in Richtung Stefan-Fadinger-Platz<br>zwischen Julius-Raab-Platz und Resselgasse <br>über Stubentor U und Schwarzenbergplatz.<br>Einstieg am Karlsplatz U (bei Linie 4A) möglich.<br>Linie D:<br>Umleitung in Richtung Nußdorf<br>zwischen Schwarzenbergplatz und Börse<br>über Stubentor U und Schwedenplatz U.<br><strong>Linie 71:</strong><br>Betrieb nur zwischen Kaiserebersdorf und Schwarzenbergplatz.</p><p>Voraussichtliche Dauer: 07:15 Uhr.</p><p>Grund: Fremder Verkehrsunfall im Haltestellenbereich Parlament, U Volkstheater.</p>",
+    "description": "Linie D: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie D: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p><strong>Linie 1:</strong><br>Umleitung in Richtung Stefan-Fadinger-Platz<br>zwischen Julius-Raab-Platz und Resselgasse <br>über Stubentor U und Schwarzenbergplatz.<br>Einstieg am Karlsplatz U (bei Linie 4A) möglich.<br>Linie D:<br>Umleitung in Richtung Nußdorf<br>zwischen Schwarzenbergplatz und Börse<br>über Stubentor U und Schwedenplatz U.<br><strong>Linie 71:</strong><br>Betrieb nur zwischen Kaiserebersdorf und Schwarzenbergplatz.</p><p>Voraussichtliche Dauer: 07:15 Uhr.</p><p>Grund: Fremder Verkehrsunfall im Haltestellenbereich Parlament, U Volkstheater.</p>",
-       "descriptionPlain": "Linie 1: Umleitung in Richtung Stefan-Fadinger-Platz zwischen Julius-Raab-Platz und Resselgasse über Stubentor U und Schwarzenbergplatz. Einstieg am Karlsplatz U (bei Linie 4A) möglich. Linie D: Umleitung in Richtung Nußdorf zwischen Schwarzenbergplatz und Börse über Stubentor U und Schwedenplatz U. Linie 71: Betrieb nur zwischen Kaiserebersdorf und Schwarzenbergplatz. Voraussichtliche Dauer: 07:15 Uhr. Grund: Fremder Verkehrsunfall im Haltestellenbereich Parlament, U Volkstheater.",
-       "title": "D, 71, 1: Fremder Verkehrsunfall"
+       "descriptionHtml": "<p>Linie D: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie D: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "D: Fremder Verkehrsunfall"
       }
      }
     ],
-    "name": "I20270101-0015",
+    "name": "I20270101-0015-F01",
     "owner": "WL",
     "parentName": "I20270101-0015",
     "priority": "1",
@@ -146,21 +96,57 @@
     "reasonName": "Fremder Verkehrsunfall",
     "refTrafficInfoCategoryId": 2,
     "relatedLines": [
-     "1",
-     "D",
-     "71"
+     "D"
     ],
     "relatedLinesDetails": [
-     {
-      "lineId": 101,
-      "lineName": "1",
-      "vehicleType": "ptTram"
-     },
      {
       "lineId": 136,
       "lineName": "D",
       "vehicleType": "ptTram"
-     },
+     }
+    ],
+    "relatedStops": [
+     15
+    ],
+    "status": "active",
+    "time": {
+     "created": "2027-01-01T07:01:00.000+0100",
+     "lastUpdate": "2027-01-01T07:01:00.000+0100",
+     "resume": "2027-01-01T07:01:00.000+0100",
+     "start": "2027-01-01T06:49:00.000+0100"
+    },
+    "title": "D: Fremder Verkehrsunfall"
+   },
+   {
+    "alertCause": "accident",
+    "alertCauseId": 77,
+    "attributes": {
+     "relatedLineTypes": {
+      "71": "ptTram"
+     }
+    },
+    "description": "Linie 71: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 71: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 71: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 71: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "71: Fremder Verkehrsunfall"
+      }
+     }
+    ],
+    "name": "I20270101-0015-F02",
+    "owner": "WL",
+    "parentName": "I20270101-0015",
+    "priority": "1",
+    "reasonId": 13,
+    "reasonName": "Fremder Verkehrsunfall",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "71"
+    ],
+    "relatedLinesDetails": [
      {
       "lineId": 171,
       "lineName": "71",
@@ -172,11 +158,60 @@
     ],
     "status": "active",
     "time": {
-     "created": "2027-01-01T06:54:00.000+0100",
-     "lastUpdate": "2027-01-01T06:54:00.000+0100",
+     "created": "2027-01-01T07:01:00.000+0100",
+     "lastUpdate": "2027-01-01T07:01:00.000+0100",
+     "resume": "2027-01-01T07:01:00.000+0100",
      "start": "2027-01-01T06:49:00.000+0100"
     },
-    "title": "D, 71, 1: Fremder Verkehrsunfall"
+    "title": "71: Fremder Verkehrsunfall"
+   },
+   {
+    "alertCause": "accident",
+    "alertCauseId": 77,
+    "attributes": {
+     "relatedLineTypes": {
+      "1": "ptTram"
+     }
+    },
+    "description": "Linie 1: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 1: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 1: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 1: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "1: Fremder Verkehrsunfall"
+      }
+     }
+    ],
+    "name": "I20270101-0015-F03",
+    "owner": "WL",
+    "parentName": "I20270101-0015",
+    "priority": "1",
+    "reasonId": 13,
+    "reasonName": "Fremder Verkehrsunfall",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "1"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 101,
+      "lineName": "1",
+      "vehicleType": "ptTram"
+     }
+    ],
+    "relatedStops": [
+     15
+    ],
+    "status": "active",
+    "time": {
+     "created": "2027-01-01T07:01:00.000+0100",
+     "lastUpdate": "2027-01-01T07:01:00.000+0100",
+     "resume": "2027-01-01T07:01:00.000+0100",
+     "start": "2027-01-01T06:49:00.000+0100"
+    },
+    "title": "1: Fremder Verkehrsunfall"
    },
    {
     "alertCause": "undefined alert cause",
@@ -435,6 +470,52 @@
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
     "description": "Fahrtbehinderung\nFremder Verkehrsunfall",
+    "name": "R13-171",
+    "owner": "WL",
+    "parentName": "R13-171",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "71"
+    ],
+    "relatedStops": [
+     13
+    ],
+    "time": {
+     "end": "2027-01-01T08:01:00.000+0100",
+     "start": "2027-01-01T07:01:33.000+0100"
+    },
+    "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nFremder Verkehrsunfall",
+    "name": "R14-171",
+    "owner": "WL",
+    "parentName": "R14-171",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "71"
+    ],
+    "relatedStops": [
+     14
+    ],
+    "time": {
+     "end": "2027-01-01T08:01:00.000+0100",
+     "start": "2027-01-01T07:01:33.000+0100"
+    },
+    "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nFremder Verkehrsunfall",
     "name": "R15-136",
     "owner": "WL",
     "parentName": "R15-136",
@@ -451,6 +532,29 @@
     "time": {
      "end": "2027-01-01T07:48:00.000+0100",
      "start": "2027-01-01T06:49:32.000+0100"
+    },
+    "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nFremder Verkehrsunfall",
+    "name": "R15-171",
+    "owner": "WL",
+    "parentName": "R15-171",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "71"
+    ],
+    "relatedStops": [
+     15
+    ],
+    "time": {
+     "end": "2027-01-01T08:01:00.000+0100",
+     "start": "2027-01-01T07:01:33.000+0100"
     },
     "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
    },
@@ -481,6 +585,29 @@
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
     "description": "Fahrtbehinderung\nFremder Verkehrsunfall",
+    "name": "R17-171",
+    "owner": "WL",
+    "parentName": "R17-171",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "71"
+    ],
+    "relatedStops": [
+     17
+    ],
+    "time": {
+     "end": "2027-01-01T08:01:00.000+0100",
+     "start": "2027-01-01T07:01:33.000+0100"
+    },
+    "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nFremder Verkehrsunfall",
     "name": "R18-136",
     "owner": "WL",
     "parentName": "R18-136",
@@ -504,6 +631,29 @@
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
     "description": "Fahrtbehinderung\nFremder Verkehrsunfall",
+    "name": "R18-171",
+    "owner": "WL",
+    "parentName": "R18-171",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "71"
+    ],
+    "relatedStops": [
+     18
+    ],
+    "time": {
+     "end": "2027-01-01T08:01:00.000+0100",
+     "start": "2027-01-01T07:01:33.000+0100"
+    },
+    "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nFremder Verkehrsunfall",
     "name": "R19-136",
     "owner": "WL",
     "parentName": "R19-136",
@@ -520,6 +670,29 @@
     "time": {
      "end": "2027-01-01T07:48:00.000+0100",
      "start": "2027-01-01T06:49:32.000+0100"
+    },
+    "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nFremder Verkehrsunfall",
+    "name": "R19-171",
+    "owner": "WL",
+    "parentName": "R19-171",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "71"
+    ],
+    "relatedStops": [
+     19
+    ],
+    "time": {
+     "end": "2027-01-01T08:01:00.000+0100",
+     "start": "2027-01-01T07:01:33.000+0100"
     },
     "title": "Fahrtbehinderung\nFremder Verkehrsunfall"
    },
@@ -568,6 +741,190 @@
      "start": "2026-12-30T00:00:15.000+0100"
     },
     "title": "Bauarbeiten\nBetrieb ab Vivariumstraße 2"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fremdunfall\nBetrieb ab Resselgasse",
+    "name": "R42-101",
+    "owner": "WL",
+    "parentName": "R42-101",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "1"
+    ],
+    "relatedStops": [
+     42
+    ],
+    "time": {
+     "end": "2027-01-01T08:00:00.000+0100",
+     "start": "2027-01-01T07:01:03.000+0100"
+    },
+    "title": "Fremdunfall\nBetrieb ab Resselgasse"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fremdunfall\nBetrieb ab Resselgasse",
+    "name": "R44-101",
+    "owner": "WL",
+    "parentName": "R44-101",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "1"
+    ],
+    "relatedStops": [
+     44
+    ],
+    "time": {
+     "end": "2027-01-01T08:00:00.000+0100",
+     "start": "2027-01-01T07:01:03.000+0100"
+    },
+    "title": "Fremdunfall\nBetrieb ab Resselgasse"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fremdunfall\nBetrieb ab Resselgasse",
+    "name": "R45-101",
+    "owner": "WL",
+    "parentName": "R45-101",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "1"
+    ],
+    "relatedStops": [
+     45
+    ],
+    "time": {
+     "end": "2027-01-01T08:00:00.000+0100",
+     "start": "2027-01-01T07:01:03.000+0100"
+    },
+    "title": "Fremdunfall\nBetrieb ab Resselgasse"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fremdunfall\nBetrieb ab Resselgasse",
+    "name": "R46-101",
+    "owner": "WL",
+    "parentName": "R46-101",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "1"
+    ],
+    "relatedStops": [
+     46
+    ],
+    "time": {
+     "end": "2027-01-01T08:00:00.000+0100",
+     "start": "2027-01-01T07:01:03.000+0100"
+    },
+    "title": "Fremdunfall\nBetrieb ab Resselgasse"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fremdunfall\nBetrieb ab Resselgasse",
+    "name": "R47-101",
+    "owner": "WL",
+    "parentName": "R47-101",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "1"
+    ],
+    "relatedStops": [
+     47
+    ],
+    "time": {
+     "end": "2027-01-01T08:00:00.000+0100",
+     "start": "2027-01-01T07:01:03.000+0100"
+    },
+    "title": "Fremdunfall\nBetrieb ab Resselgasse"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fremdunfall\nBetrieb ab Resselgasse",
+    "name": "R49-101",
+    "owner": "WL",
+    "parentName": "R49-101",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "1"
+    ],
+    "relatedStops": [
+     49
+    ],
+    "time": {
+     "end": "2027-01-01T08:00:00.000+0100",
+     "start": "2027-01-01T07:01:03.000+0100"
+    },
+    "title": "Fremdunfall\nBetrieb ab Resselgasse"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fremdunfall\nBetrieb ab Resselgasse",
+    "name": "R50-101",
+    "owner": "WL",
+    "parentName": "R50-101",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "1"
+    ],
+    "relatedStops": [
+     50
+    ],
+    "time": {
+     "end": "2027-01-01T08:00:00.000+0100",
+     "start": "2027-01-01T07:01:03.000+0100"
+    },
+    "title": "Fremdunfall\nBetrieb ab Resselgasse"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fremdunfall\nBetrieb ab Resselgasse",
+    "name": "R51-101",
+    "owner": "WL",
+    "parentName": "R51-101",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "1"
+    ],
+    "relatedStops": [
+     51
+    ],
+    "time": {
+     "end": "2027-01-01T08:00:00.000+0100",
+     "start": "2027-01-01T07:01:03.000+0100"
+    },
+    "title": "Fremdunfall\nBetrieb ab Resselgasse"
    }
   ]
  },
