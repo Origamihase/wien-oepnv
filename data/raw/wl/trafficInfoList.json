@@ -6,7 +6,7 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20270101-0010, I20270101-0008-F01, I20270101-0009-F01, I20270101-0009"
+    "trafficInfoNameList": "I20270101-0010, I20270101-0011, I20270101-0008-F01, I20270101-0009-F01"
    },
    {
     "id": 3,
@@ -71,55 +71,6 @@
      "start": "2027-01-01T03:43:00.000+0100"
     },
     "title": "U6: Gleisschaden"
-   },
-   {
-    "alertCause": "accident",
-    "alertCauseId": 77,
-    "attributes": {
-     "relatedLineTypes": {
-      "7A": "ptBusCity"
-     }
-    },
-    "description": "Linie 7A: Fahrtbehinderung in Richtung Reumannplatz U. Voraussichtliche Dauer: 05:10 Uhr. Grund: Verkehrsunfall im Haltestellenbereich Haschkagasse.",
-    "descriptionHTML": "<p>Linie 7A:<br>Fahrtbehinderung in Richtung Reumannplatz U.</p><p>Voraussichtliche Dauer: 05:10 Uhr.</p><p>Grund: Verkehrsunfall im Haltestellenbereich Haschkagasse.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 7A:<br>Fahrtbehinderung in Richtung Reumannplatz U.</p><p>Voraussichtliche Dauer: 05:10 Uhr.</p><p>Grund: Verkehrsunfall im Haltestellenbereich Haschkagasse.</p>",
-       "descriptionPlain": "Linie 7A: Fahrtbehinderung in Richtung Reumannplatz U. Voraussichtliche Dauer: 05:10 Uhr. Grund: Verkehrsunfall im Haltestellenbereich Haschkagasse.",
-       "title": "7A: Verkehrsunfall"
-      }
-     }
-    ],
-    "name": "I20270101-0009",
-    "owner": "WL",
-    "parentName": "I20270101-0009",
-    "priority": "1",
-    "reasonId": 12,
-    "reasonName": "Verkehrsunfall",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "7A"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 407,
-      "lineName": "7A",
-      "vehicleType": "ptBusCity"
-     }
-    ],
-    "relatedStops": [
-     3213
-    ],
-    "status": "resolved",
-    "time": {
-     "created": "2027-01-01T04:49:00.000+0100",
-     "end": "2027-01-01T05:02:00.000+0100",
-     "lastUpdate": "2027-01-01T05:02:00.000+0100",
-     "resume": "2027-01-01T05:02:00.000+0100",
-     "start": "2027-01-01T04:49:00.000+0100"
-    },
-    "title": "7A: Verkehrsunfall"
    },
    {
     "alertCause": "accident",
@@ -213,6 +164,53 @@
      "start": "2027-01-01T04:58:00.000+0100"
     },
     "title": "59A: Verkehrsunfall"
+   },
+   {
+    "alertCause": "emergency medical services",
+    "alertCauseId": 14,
+    "attributes": {
+     "relatedLineTypes": {
+      "U1": "ptMetro"
+     }
+    },
+    "description": "Linie U1: Fahrtbehinderung in Richtung Leopoldau S U. Voraussichtliche Dauer: 06:00 Uhr. Grund: Rettungseinsatz im Haltestellenbereich Keplerplatz.",
+    "descriptionHTML": "<p><strong>Linie U1:</strong><br>Fahrtbehinderung in Richtung Leopoldau S U.<br></p><p>Voraussichtliche Dauer: 06:00 Uhr.</p><p>Grund: Rettungseinsatz im Haltestellenbereich Keplerplatz.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p><strong>Linie U1:</strong><br>Fahrtbehinderung in Richtung Leopoldau S U.<br></p><p>Voraussichtliche Dauer: 06:00 Uhr.</p><p>Grund: Rettungseinsatz im Haltestellenbereich Keplerplatz.</p>",
+       "descriptionPlain": "Linie U1: Fahrtbehinderung in Richtung Leopoldau S U. Voraussichtliche Dauer: 06:00 Uhr. Grund: Rettungseinsatz im Haltestellenbereich Keplerplatz.",
+       "title": "U1: Rettungseinsatz"
+      }
+     }
+    ],
+    "name": "I20270101-0011",
+    "owner": "WL",
+    "parentName": "I20270101-0011",
+    "priority": "1",
+    "reasonId": 9,
+    "reasonName": "Rettungseinsatz",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "U1"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 301,
+      "lineName": "U1",
+      "vehicleType": "ptMetro"
+     }
+    ],
+    "relatedStops": [
+     4103
+    ],
+    "status": "active",
+    "time": {
+     "created": "2027-01-01T05:29:00.000+0100",
+     "lastUpdate": "2027-01-01T05:29:00.000+0100",
+     "start": "2027-01-01T05:28:00.000+0100"
+    },
+    "title": "U1: Rettungseinsatz"
    },
    {
     "alertCause": "undefined alert cause",
