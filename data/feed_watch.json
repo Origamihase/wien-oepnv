@@ -1,12 +1,27 @@
 {
  "version": 1,
  "description": "Feed-Wächter (scripts/feed_watch.py): the rules the last Update run broke, with the state the next run needs. A finding is a note; the feed is never changed. See docs/reference/feed_watch.md.",
- "updated": "2027-01-01T09:31:05.795751+00:00",
- "built": "2027-01-01T10:30:49+01:00",
- "findings": [],
- "rules": {},
+ "updated": "2027-01-01T10:01:05.431871+00:00",
+ "built": "2027-01-01T11:00:51+01:00",
+ "findings": [
+  {
+   "rule": "quelle-einbruch",
+   "title": "Quelle liefert deutlich weniger",
+   "rank": "Quelle",
+   "subject": "wl-stoerungen",
+   "text": "2 Meldungen, in schwachen Stunden sonst 7"
+  }
+ ],
+ "rules": {
+  "quelle-einbruch": {
+   "since": "2027-01-01T10:01:05.431871+00:00",
+   "last": "2027-01-01T10:01:05.431871+00:00",
+   "held_runs": 0,
+   "issue": 2300
+  }
+ },
  "previous_feed": {
-  "built": "2027-01-01T10:30:49+01:00",
+  "built": "2027-01-01T11:00:51+01:00",
   "items": [
    {
     "title": "1/2/71/D: Demonstration am 01.01.2027",
@@ -52,26 +67,6 @@
  },
  "seit_zu_frueh": [],
  "samples": [
-  {
-   "t": "2026-12-25T10:01:01.436688+00:00",
-   "raw": {
-    "wl-stoerungen": 7,
-    "wl-hinweise": 40,
-    "oebb": 141,
-    "baustellen-linien": 27,
-    "baustellen-punkte": 7
-   },
-   "discarded": {
-    "wl": 8,
-    "oebb": 116,
-    "baustellen": 30
-   },
-   "cache": {
-    "baustellen": 2,
-    "oebb": 12,
-    "wl": 36
-   }
-  },
   {
    "t": "2026-12-25T10:30:52.815793+00:00",
    "raw": {
@@ -6771,17 +6766,37 @@
     "oebb": 11,
     "wl": 32
    }
+  },
+  {
+   "t": "2027-01-01T10:01:05.431871+00:00",
+   "raw": {
+    "wl-stoerungen": 2,
+    "wl-hinweise": 38,
+    "oebb": 150,
+    "baustellen-linien": 26,
+    "baustellen-punkte": 7
+   },
+   "discarded": {
+    "wl": 7,
+    "oebb": 127,
+    "baustellen": 29
+   },
+   "cache": {
+    "baustellen": 2,
+    "oebb": 11,
+    "wl": 32
+   }
   }
  ],
  "fetch": {
   "wl": {
-   "last_ok": "2027-01-01T09:31:05.795751+00:00"
+   "last_ok": "2027-01-01T10:01:05.431871+00:00"
   },
   "oebb": {
-   "last_ok": "2027-01-01T09:31:05.795751+00:00"
+   "last_ok": "2027-01-01T10:01:05.431871+00:00"
   },
   "baustellen": {
-   "last_ok": "2027-01-01T09:31:05.795751+00:00"
+   "last_ok": "2027-01-01T10:01:05.431871+00:00"
   }
  }
 }
