@@ -6,7 +6,7 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20270101-0006, I20261231-0025-F01, I20261231-0025-F02, I20261231-0025-F03, I20261231-0025-F04, I20261231-0025"
+    "trafficInfoNameList": "I20261231-0025-F02, I20261231-0025-F03, I20261231-0025-F01, I20270101-0008"
    },
    {
     "id": 3,
@@ -24,74 +24,6 @@
    }
   ],
   "trafficInfos": [
-   {
-    "alertCause": "special event",
-    "alertCauseId": 120,
-    "attributes": {
-     "relatedLineTypes": {
-      "1": "ptTram",
-      "2": "ptTram",
-      "71": "ptTram",
-      "D": "ptTram"
-     }
-    },
-    "description": "Linie 1: Umleitung in beiden Richtungen zwischen Julius-Raab-Platz und Karlsplatz U über Stubentor U und Schwarzenbergplatz. Linie 2: Umleitung in beiden Richtungen zwischen Parlament, U Volkstheater und Rathaus U über die Reichsratsstraße. Richtung Dornbach: Haltestelle Parlament, U Volkstheater: Die Züge halten in der Haltestelle der Linie 46. Richtung Friedrich-Engels-Platz: Parlament, U Volkstheater: Die Züge halten in der Bedarfshaltestelle am Burgring nach der Bellariastraße. Linie D: Umleitung in beiden Richtungen zwischen Schwarzenbergplatz und Börse über Stubentor U und Schwedenplatz U. Linie 71: Betrieb nur zwischen Kaiserebersdorf und Schwarzenbergplatz. Ersatz: Linien U1, U2, U3, U4. Voraussichtliche Dauer: 04:00 Uhr. Grund: Veranstaltung im Bereich Ringstraße.",
-    "descriptionHTML": "<p><strong>Linie 1: </strong><br>Umleitung in beiden Richtungen <br>zwischen Julius-Raab-Platz und Karlsplatz U <br>über Stubentor U und Schwarzenbergplatz.<br><strong>Linie 2: </strong><br>Umleitung in beiden Richtungen <br>zwischen Parlament, U Volkstheater und Rathaus U <br>über die Reichsratsstraße.<br>Richtung Dornbach:<br>Haltestelle Parlament, U Volkstheater: Die Züge halten in der Haltestelle der Linie 46.<br>Richtung Friedrich-Engels-Platz:<br>Parlament, U Volkstheater: Die Züge halten in der Bedarfshaltestelle am Burgring nach der Bellariastraße.<br>Linie D:<br>Umleitung in beiden Richtungen<br>zwischen Schwarzenbergplatz und Börse<br>über Stubentor U und Schwedenplatz U.<br><strong>Linie 71:</strong><br>Betrieb nur zwischen Kaiserebersdorf und Schwarzenbergplatz.</p><p>Ersatz: Linien U1, U2, U3, U4.</p><p>Voraussichtliche Dauer: 04:00 Uhr.</p><p>Grund: Veranstaltung im Bereich Ringstraße.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p><strong>Linie 1: </strong><br>Umleitung in beiden Richtungen <br>zwischen Julius-Raab-Platz und Karlsplatz U <br>über Stubentor U und Schwarzenbergplatz.<br><strong>Linie 2: </strong><br>Umleitung in beiden Richtungen <br>zwischen Parlament, U Volkstheater und Rathaus U <br>über die Reichsratsstraße.<br>Richtung Dornbach:<br>Haltestelle Parlament, U Volkstheater: Die Züge halten in der Haltestelle der Linie 46.<br>Richtung Friedrich-Engels-Platz:<br>Parlament, U Volkstheater: Die Züge halten in der Bedarfshaltestelle am Burgring nach der Bellariastraße.<br>Linie D:<br>Umleitung in beiden Richtungen<br>zwischen Schwarzenbergplatz und Börse<br>über Stubentor U und Schwedenplatz U.<br><strong>Linie 71:</strong><br>Betrieb nur zwischen Kaiserebersdorf und Schwarzenbergplatz.</p><p>Ersatz: Linien U1, U2, U3, U4.</p><p>Voraussichtliche Dauer: 04:00 Uhr.</p><p>Grund: Veranstaltung im Bereich Ringstraße.</p>",
-       "descriptionPlain": "Linie 1: Umleitung in beiden Richtungen zwischen Julius-Raab-Platz und Karlsplatz U über Stubentor U und Schwarzenbergplatz. Linie 2: Umleitung in beiden Richtungen zwischen Parlament, U Volkstheater und Rathaus U über die Reichsratsstraße. Richtung Dornbach: Haltestelle Parlament, U Volkstheater: Die Züge halten in der Haltestelle der Linie 46. Richtung Friedrich-Engels-Platz: Parlament, U Volkstheater: Die Züge halten in der Bedarfshaltestelle am Burgring nach der Bellariastraße. Linie D: Umleitung in beiden Richtungen zwischen Schwarzenbergplatz und Börse über Stubentor U und Schwedenplatz U. Linie 71: Betrieb nur zwischen Kaiserebersdorf und Schwarzenbergplatz. Ersatz: Linien U1, U2, U3, U4. Voraussichtliche Dauer: 04:00 Uhr. Grund: Veranstaltung im Bereich Ringstraße.",
-       "title": "1, 2, D, 71: Veranstaltung"
-      }
-     }
-    ],
-    "location": "Ringstraße",
-    "name": "I20261231-0025",
-    "owner": "WL",
-    "parentName": "I20261231-0025",
-    "priority": "1",
-    "reasonId": 35,
-    "reasonName": "Veranstaltung",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "1",
-     "2",
-     "D",
-     "71"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 101,
-      "lineName": "1",
-      "vehicleType": "ptTram"
-     },
-     {
-      "lineId": 102,
-      "lineName": "2",
-      "vehicleType": "ptTram"
-     },
-     {
-      "lineId": 136,
-      "lineName": "D",
-      "vehicleType": "ptTram"
-     },
-     {
-      "lineId": 171,
-      "lineName": "71",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "status": "resolved",
-    "time": {
-     "created": "2026-12-31T19:30:00.000+0100",
-     "end": "2027-01-01T03:29:00.000+0100",
-     "lastUpdate": "2027-01-01T03:29:00.000+0100",
-     "resume": "2027-01-01T03:29:00.000+0100",
-     "start": "2026-12-31T19:13:00.000+0100"
-    },
-    "title": "1, 2, D, 71: Veranstaltung"
-   },
    {
     "alertCause": "special event",
     "alertCauseId": 120,
@@ -132,8 +64,8 @@
     "status": "active",
     "time": {
      "created": "2027-01-01T03:29:00.000+0100",
-     "lastUpdate": "2027-01-01T03:29:00.000+0100",
-     "resume": "2027-01-01T03:29:00.000+0100",
+     "end": "2027-01-01T04:19:00.000+0100",
+     "lastUpdate": "2027-01-01T03:33:00.000+0100",
      "start": "2026-12-31T19:13:00.000+0100"
     },
     "title": "1: Veranstaltung"
@@ -224,83 +156,37 @@
     "status": "active",
     "time": {
      "created": "2027-01-01T03:29:00.000+0100",
-     "lastUpdate": "2027-01-01T03:29:00.000+0100",
-     "resume": "2027-01-01T03:29:00.000+0100",
+     "end": "2027-01-01T04:28:00.000+0100",
+     "lastUpdate": "2027-01-01T03:32:00.000+0100",
      "start": "2026-12-31T19:13:00.000+0100"
     },
     "title": "D: Veranstaltung"
    },
    {
-    "alertCause": "special event",
-    "alertCauseId": 120,
-    "attributes": {
-     "relatedLineTypes": {
-      "71": "ptTram"
-     }
-    },
-    "description": "Linie 71: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 71: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 71: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 71: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "71: Veranstaltung"
-      }
-     }
-    ],
-    "location": "Ringstraße",
-    "name": "I20261231-0025-F04",
-    "owner": "WL",
-    "parentName": "I20261231-0025",
-    "priority": "1",
-    "reasonId": 35,
-    "reasonName": "Veranstaltung",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "71"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 171,
-      "lineName": "71",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2027-01-01T03:29:00.000+0100",
-     "lastUpdate": "2027-01-01T03:29:00.000+0100",
-     "resume": "2027-01-01T03:29:00.000+0100",
-     "start": "2026-12-31T19:13:00.000+0100"
-    },
-    "title": "71: Veranstaltung"
-   },
-   {
-    "alertCause": "police activity",
-    "alertCauseId": 3,
+    "alertCause": "roadway damage",
+    "alertCauseId": 67,
     "attributes": {
      "relatedLineTypes": {
       "U6": "ptMetro"
      }
     },
-    "description": "Linie U6: Unregelmäßige Intervalle in beiden Richtungen. Grund: Polizeieinsatz.",
-    "descriptionHTML": "<p><strong>Linie U6:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Polizeieinsatz.</p>",
+    "description": "Die Linie U6 fährt derzeit zwischen den Stationen Dresdner Straße und Handelskai in beiden Richtungen über Gleis 1 und fährt daher unregelmäßig. Die Station Neue Donau kann derzeit nicht eingehalten werden. Grund: Gleisschaden im Haltestellenbereich Neue Donau.",
+    "descriptionHTML": "<p>Die Linie U6 fährt derzeit zwischen den Stationen Dresdner Straße und Handelskai in beiden Richtungen über Gleis 1 und fährt daher unregelmäßig.</p><p>Die Station Neue Donau kann derzeit nicht eingehalten werden.</p><p>Grund: Gleisschaden im Haltestellenbereich Neue Donau.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p><strong>Linie U6:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Polizeieinsatz.</p>",
-       "descriptionPlain": "Linie U6: Unregelmäßige Intervalle in beiden Richtungen. Grund: Polizeieinsatz.",
-       "title": "U6: Polizeieinsatz"
+       "descriptionHtml": "<p>Die Linie U6 fährt derzeit zwischen den Stationen Dresdner Straße und Handelskai in beiden Richtungen über Gleis 1 und fährt daher unregelmäßig.</p><p>Die Station Neue Donau kann derzeit nicht eingehalten werden.</p><p>Grund: Gleisschaden im Haltestellenbereich Neue Donau.</p>",
+       "descriptionPlain": "Die Linie U6 fährt derzeit zwischen den Stationen Dresdner Straße und Handelskai in beiden Richtungen über Gleis 1 und fährt daher unregelmäßig. Die Station Neue Donau kann derzeit nicht eingehalten werden. Grund: Gleisschaden im Haltestellenbereich Neue Donau.",
+       "title": "U6: Gleisschaden"
       }
      }
     ],
-    "name": "I20270101-0006",
+    "name": "I20270101-0008",
     "owner": "WL",
-    "parentName": "I20270101-0006",
+    "parentName": "I20270101-0008",
     "priority": "1",
-    "reasonId": 47,
-    "reasonName": "Polizeieinsatz",
+    "reasonId": 28,
+    "reasonName": "Gleisschaden",
     "refTrafficInfoCategoryId": 2,
     "relatedLines": [
      "U6"
@@ -313,16 +199,15 @@
      }
     ],
     "relatedStops": [
-     4622
+     4644
     ],
     "status": "active",
     "time": {
-     "created": "2027-01-01T03:25:00.000+0100",
-     "lastUpdate": "2027-01-01T03:25:00.000+0100",
-     "resume": "2027-01-01T03:24:00.000+0100",
-     "start": "2027-01-01T03:24:00.000+0100"
+     "created": "2027-01-01T03:44:00.000+0100",
+     "lastUpdate": "2027-01-01T03:44:00.000+0100",
+     "start": "2027-01-01T03:43:00.000+0100"
     },
-    "title": "U6: Polizeieinsatz"
+    "title": "U6: Gleisschaden"
    },
    {
     "alertCause": "undefined alert cause",
@@ -340,52 +225,6 @@
     ],
     "relatedStops": [
      13
-    ],
-    "time": {
-     "end": "2027-01-01T04:25:00.000+0100",
-     "start": "2026-12-31T19:26:37.000+0100"
-    },
-    "title": "Veranstaltung\nUmleitung bis Julius-Raab-Platz über Stubentor"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Veranstaltung\nUmleitung bis Julius-Raab-Platz über Stubentor",
-    "name": "R13-101",
-    "owner": "WL",
-    "parentName": "R13-101",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "1"
-    ],
-    "relatedStops": [
-     13
-    ],
-    "time": {
-     "end": "2027-01-01T04:25:00.000+0100",
-     "start": "2026-12-31T19:26:37.000+0100"
-    },
-    "title": "Veranstaltung\nUmleitung bis Julius-Raab-Platz über Stubentor"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Veranstaltung\nUmleitung bis Julius-Raab-Platz über Stubentor",
-    "name": "R14-101",
-    "owner": "WL",
-    "parentName": "R14-101",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "1"
-    ],
-    "relatedStops": [
-     14
     ],
     "time": {
      "end": "2027-01-01T04:25:00.000+0100",
@@ -443,29 +282,6 @@
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
     "description": "Veranstaltung\nUmleitung bis Julius-Raab-Platz über Stubentor",
-    "name": "R15-101",
-    "owner": "WL",
-    "parentName": "R15-101",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "1"
-    ],
-    "relatedStops": [
-     15
-    ],
-    "time": {
-     "end": "2027-01-01T04:25:00.000+0100",
-     "start": "2026-12-31T19:26:37.000+0100"
-    },
-    "title": "Veranstaltung\nUmleitung bis Julius-Raab-Platz über Stubentor"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Veranstaltung\nUmleitung bis Julius-Raab-Platz über Stubentor",
     "name": "R17-101",
     "owner": "WL",
     "parentName": "R17-101",
@@ -478,52 +294,6 @@
     ],
     "relatedStops": [
      17
-    ],
-    "time": {
-     "end": "2027-01-01T04:25:00.000+0100",
-     "start": "2026-12-31T19:26:37.000+0100"
-    },
-    "title": "Veranstaltung\nUmleitung bis Julius-Raab-Platz über Stubentor"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Veranstaltung\nUmleitung bis Julius-Raab-Platz über Stubentor",
-    "name": "R17-101",
-    "owner": "WL",
-    "parentName": "R17-101",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "1"
-    ],
-    "relatedStops": [
-     17
-    ],
-    "time": {
-     "end": "2027-01-01T04:25:00.000+0100",
-     "start": "2026-12-31T19:26:37.000+0100"
-    },
-    "title": "Veranstaltung\nUmleitung bis Julius-Raab-Platz über Stubentor"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Veranstaltung\nUmleitung bis Julius-Raab-Platz über Stubentor",
-    "name": "R1756-101",
-    "owner": "WL",
-    "parentName": "R1756-101",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "1"
-    ],
-    "relatedStops": [
-     1756
     ],
     "time": {
      "end": "2027-01-01T04:25:00.000+0100",
@@ -581,29 +351,6 @@
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
     "description": "Veranstaltung\nUmleitung bis Julius-Raab-Platz über Stubentor",
-    "name": "R18-101",
-    "owner": "WL",
-    "parentName": "R18-101",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "1"
-    ],
-    "relatedStops": [
-     18
-    ],
-    "time": {
-     "end": "2027-01-01T04:25:00.000+0100",
-     "start": "2026-12-31T19:26:37.000+0100"
-    },
-    "title": "Veranstaltung\nUmleitung bis Julius-Raab-Platz über Stubentor"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Veranstaltung\nUmleitung bis Julius-Raab-Platz über Stubentor",
     "name": "R19-101",
     "owner": "WL",
     "parentName": "R19-101",
@@ -616,52 +363,6 @@
     ],
     "relatedStops": [
      19
-    ],
-    "time": {
-     "end": "2027-01-01T04:25:00.000+0100",
-     "start": "2026-12-31T19:26:37.000+0100"
-    },
-    "title": "Veranstaltung\nUmleitung bis Julius-Raab-Platz über Stubentor"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Veranstaltung\nUmleitung bis Julius-Raab-Platz über Stubentor",
-    "name": "R19-101",
-    "owner": "WL",
-    "parentName": "R19-101",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "1"
-    ],
-    "relatedStops": [
-     19
-    ],
-    "time": {
-     "end": "2027-01-01T04:25:00.000+0100",
-     "start": "2026-12-31T19:26:37.000+0100"
-    },
-    "title": "Veranstaltung\nUmleitung bis Julius-Raab-Platz über Stubentor"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Veranstaltung\nUmleitung bis Julius-Raab-Platz über Stubentor",
-    "name": "R20-101",
-    "owner": "WL",
-    "parentName": "R20-101",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "1"
-    ],
-    "relatedStops": [
-     20
     ],
     "time": {
      "end": "2027-01-01T04:25:00.000+0100",
@@ -718,29 +419,6 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Bauarbeiten\nEinstieg Leberstraße vor S-Bahn-Gebäude",
-    "name": "R293-474",
-    "owner": "WL",
-    "parentName": "R293-474",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "74A"
-    ],
-    "relatedStops": [
-     293
-    ],
-    "time": {
-     "end": "2027-01-01T23:59:59.000+0100",
-     "start": "2026-12-30T00:00:13.000+0100"
-    },
-    "title": "Bauarbeiten\nEinstieg Leberstraße vor S-Bahn-Gebäude"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
     "description": "Bauarbeiten\nBetrieb ab Vivariumstraße 2",
     "name": "R3886-480",
     "owner": "WL",
@@ -760,52 +438,6 @@
      "start": "2026-12-30T00:00:15.000+0100"
     },
     "title": "Bauarbeiten\nBetrieb ab Vivariumstraße 2"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Bauarbeiten\nBetrieb ab Vivariumstraße 2",
-    "name": "R3886-480",
-    "owner": "WL",
-    "parentName": "R3886-480",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "80A"
-    ],
-    "relatedStops": [
-     3886
-    ],
-    "time": {
-     "end": "2027-01-01T23:59:59.000+0100",
-     "start": "2026-12-30T00:00:15.000+0100"
-    },
-    "title": "Bauarbeiten\nBetrieb ab Vivariumstraße 2"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Veranstaltung\nZüge halten gegenüber",
-    "name": "R45-136",
-    "owner": "WL",
-    "parentName": "R45-136",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "D"
-    ],
-    "relatedStops": [
-     45
-    ],
-    "time": {
-     "end": "2027-01-01T04:30:00.000+0100",
-     "start": "2026-12-31T19:20:36.000+0100"
-    },
-    "title": "Veranstaltung\nZüge halten gegenüber"
    },
    {
     "alertCause": "undefined alert cause",

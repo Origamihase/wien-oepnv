@@ -368,7 +368,7 @@
     "guid": "8d5900ef92a574782fe74285eb66398ea813c767e512b8b79094aafaabb4d342",
     "pubDate": "2026-12-31T19:13:00+01:00",
     "starts_at": "2026-12-31T19:13:00+01:00",
-    "ends_at": null,
+    "ends_at": "2027-01-01T04:19:00+01:00",
     "_identity": "wl|störung|L=1|D=2026-12-31|TK=veranstaltung",
     "_wl_ids": [
       "I20261231-0025"
@@ -386,22 +386,6 @@
     "starts_at": "2026-12-31T19:13:00+01:00",
     "ends_at": null,
     "_identity": "wl|störung|L=2|D=2026-12-31|TK=veranstaltung",
-    "_wl_ids": [
-      "I20261231-0025"
-    ],
-    "_incident_start": "2026-12-31T19:13:00+01:00"
-  },
-  {
-    "source": "Wiener Linien",
-    "category": "Störung",
-    "title": "71: Veranstaltung",
-    "description": "Linie 71: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "eb5352749f5402b9be865827a7f6c82d7a9144a1198fd2eaa52624749c28d4eb",
-    "pubDate": "2026-12-31T19:13:00+01:00",
-    "starts_at": "2026-12-31T19:13:00+01:00",
-    "ends_at": null,
-    "_identity": "wl|störung|L=71|D=2026-12-31|TK=veranstaltung",
     "_wl_ids": [
       "I20261231-0025"
     ],
@@ -440,7 +424,7 @@
     "guid": "cbccd572c7698d5a413feb14d2019f15208b4d7edc264c044999337675e4f502",
     "pubDate": "2026-12-31T19:13:00+01:00",
     "starts_at": "2026-12-31T19:13:00+01:00",
-    "ends_at": null,
+    "ends_at": "2027-01-01T04:28:00+01:00",
     "_identity": "wl|störung|L=D|D=2026-12-31|TK=veranstaltung",
     "_wl_ids": [
       "I20261231-0025"
@@ -450,17 +434,17 @@
   {
     "source": "Wiener Linien",
     "category": "Störung",
-    "title": "U6: Polizeieinsatz",
-    "description": "Linie U6: Unregelmäßige Intervalle in beiden Richtungen. Grund: Polizeieinsatz.",
+    "title": "U6: Gleisschaden",
+    "description": "Die Linie U6 fährt derzeit zwischen den Stationen Dresdner Straße und Handelskai in beiden Richtungen über Gleis 1 und fährt daher unregelmäßig. Die Station Neue Donau kann derzeit nicht eingehalten werden. Grund: Gleisschaden im Haltestellenbereich Neue Donau.",
     "link": "https://www.wienerlinien.at/betriebsinfo",
-    "guid": "2b04e3e4c6e529165b35d8767e8c3d7174a5f1193f3ad3e7d30bf4b0c7b6cfab",
-    "pubDate": "2027-01-01T03:24:00+01:00",
-    "starts_at": "2027-01-01T03:24:00+01:00",
+    "guid": "58ae8fe2c3d468e01085c0751954427ff26c47af5744e4f5f6f5abf23521d1b9",
+    "pubDate": "2027-01-01T03:43:00+01:00",
+    "starts_at": "2027-01-01T03:43:00+01:00",
     "ends_at": null,
-    "_identity": "wl|störung|L=U6|D=2027-01-01|TK=polizeieinsatz",
+    "_identity": "wl|störung|L=U6|D=2027-01-01|TK=u6 gleisschaden",
     "_wl_ids": [
-      "I20270101-0006"
+      "I20270101-0008"
     ],
-    "_incident_start": "2027-01-01T03:24:00+01:00"
+    "_incident_start": "2027-01-01T03:43:00+01:00"
   }
 ]
