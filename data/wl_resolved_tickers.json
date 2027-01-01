@@ -3,73 +3,21 @@
  "description": "Display-board tickers (stoerungkurz) of Wiener-Linien incidents WL marked resolved. src/providers/wl_resolved.py drops them while WL still sends them; key = name|start|title. owners: name|start of each ticker -> the incident its start dates, the ticker's title then and, for a ticker rewritten for a newer incident, that incident's begin (rewritten_starts).",
  "tickers": [],
  "owners": {
-  "R2178-127|2027-01-01T00:36:09.000+0100": {
-   "incident": "I20270101-0002",
-   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
-  },
-  "R2179-127|2027-01-01T00:36:09.000+0100": {
-   "incident": "I20270101-0002",
-   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
-  },
-  "R2182-127|2027-01-01T00:36:08.000+0100": {
-   "incident": "I20270101-0002",
-   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
-  },
-  "R2183-127|2027-01-01T00:36:08.000+0100": {
-   "incident": "I20270101-0002",
-   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
-  },
-  "R2184-127|2027-01-01T00:36:08.000+0100": {
-   "incident": "I20270101-0002",
-   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
-  },
-  "R2185-127|2027-01-01T00:36:08.000+0100": {
-   "incident": "I20270101-0002",
-   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
-  },
-  "R2186-127|2027-01-01T00:36:08.000+0100": {
-   "incident": "I20270101-0002",
-   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
-  },
-  "R2187-127|2027-01-01T00:36:08.000+0100": {
-   "incident": "I20270101-0002",
-   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
-  },
-  "R2188-127|2027-01-01T00:36:08.000+0100": {
-   "incident": "I20270101-0002",
-   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
-  },
-  "R2343-127|2027-01-01T00:36:06.000+0100": {
-   "incident": "I20270101-0002",
-   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
-  },
-  "R2370-127|2027-01-01T00:43:06.000+0100": {
-   "incident": "I20270101-0002",
-   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
-  },
-  "R2371-127|2027-01-01T00:43:06.000+0100": {
-   "incident": "I20270101-0002",
-   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
-  },
-  "R2372-127|2027-01-01T00:43:06.000+0100": {
-   "incident": "I20270101-0002",
-   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
-  },
-  "R2373-127|2027-01-01T00:43:06.000+0100": {
-   "incident": "I20270101-0002",
-   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
-  },
-  "R2374-127|2027-01-01T00:43:36.000+0100": {
-   "incident": "I20270101-0002",
-   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
-  },
-  "R2375-127|2027-01-01T00:50:37.000+0100": {
-   "incident": "I20270101-0002",
+  "R13-102|2027-01-01T01:47:13.000+0100": {
+   "incident": "I20270101-0005",
    "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
   },
-  "R3473-127|2027-01-01T00:36:12.000+0100": {
-   "incident": "I20270101-0002",
-   "title": "Fahrtbehinderung\nwegen Rettungseinsatz"
+  "R14-102|2027-01-01T01:47:13.000+0100": {
+   "incident": "I20270101-0005",
+   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+  },
+  "R269-102|2027-01-01T01:47:16.000+0100": {
+   "incident": "I20270101-0005",
+   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+  },
+  "R270-102|2027-01-01T01:47:16.000+0100": {
+   "incident": "I20270101-0005",
+   "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
   }
  }
 }
