@@ -1,13 +1,17 @@
 {
  "version": 1,
  "description": "Feed-Wächter (scripts/feed_watch.py): the rules the last Update run broke, with the state the next run needs. A finding is a note; the feed is never changed. See docs/reference/feed_watch.md.",
- "updated": "2027-01-01T00:01:01.722581+00:00",
- "built": "2027-01-01T01:00:45+01:00",
+ "updated": "2027-01-01T00:31:00.882818+00:00",
+ "built": "2027-01-01T01:30:45+01:00",
  "findings": [],
  "rules": {},
  "previous_feed": {
-  "built": "2027-01-01T01:00:45+01:00",
+  "built": "2027-01-01T01:30:45+01:00",
   "items": [
+   {
+    "title": "U1: Verspätungen",
+    "time_line": "Seit 01:05"
+   },
    {
     "title": "U2: Betriebsstörung",
     "time_line": "Seit 00:55"
@@ -15,10 +19,6 @@
    {
     "title": "27: Polizeieinsatz, Rettungseinsatz",
     "time_line": "Seit 00:50"
-   },
-   {
-    "title": "U1: Schadhaftes Fahrzeug",
-    "time_line": "Seit 00:30"
    },
    {
     "title": "D: Züge Ri. Nußdorf",
@@ -6771,17 +6771,37 @@
     "oebb": 11,
     "wl": 40
    }
+  },
+  {
+   "t": "2027-01-01T00:31:00.882818+00:00",
+   "raw": {
+    "wl-stoerungen": 71,
+    "wl-hinweise": 39,
+    "oebb": 150,
+    "baustellen-linien": 26,
+    "baustellen-punkte": 7
+   },
+   "discarded": {
+    "wl": 7,
+    "oebb": 127,
+    "baustellen": 29
+   },
+   "cache": {
+    "baustellen": 2,
+    "oebb": 11,
+    "wl": 40
+   }
   }
  ],
  "fetch": {
   "wl": {
-   "last_ok": "2027-01-01T00:01:01.722581+00:00"
+   "last_ok": "2027-01-01T00:31:00.882818+00:00"
   },
   "oebb": {
-   "last_ok": "2027-01-01T00:01:01.722581+00:00"
+   "last_ok": "2027-01-01T00:31:00.882818+00:00"
   },
   "baustellen": {
-   "last_ok": "2027-01-01T00:01:01.722581+00:00"
+   "last_ok": "2027-01-01T00:31:00.882818+00:00"
   }
  }
 }
