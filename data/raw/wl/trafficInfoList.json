@@ -2,6 +2,13 @@
  "data": {
   "trafficInfoCategories": [
    {
+    "id": 2,
+    "name": "stoerunglang",
+    "refTrafficInfoCategoryGroupId": 1,
+    "title": "Störung Lang",
+    "trafficInfoNameList": "I20270101-0035"
+   },
+   {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
@@ -17,6 +24,54 @@
    }
   ],
   "trafficInfos": [
+   {
+    "alertCause": "roadway damage",
+    "alertCauseId": 67,
+    "attributes": {
+     "relatedLineTypes": {
+      "U2": "ptMetro"
+     }
+    },
+    "description": "Linie U2: Unregelmäßige Intervalle in beiden Richtungen. Grund: Gleisschaden im Haltestellenbereich Aspernstraße.",
+    "descriptionHTML": "<p><strong>Linie U2:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br></p><p>Grund: Gleisschaden im Haltestellenbereich Aspernstraße.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p><strong>Linie U2:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br></p><p>Grund: Gleisschaden im Haltestellenbereich Aspernstraße.</p>",
+       "descriptionPlain": "Linie U2: Unregelmäßige Intervalle in beiden Richtungen. Grund: Gleisschaden im Haltestellenbereich Aspernstraße.",
+       "title": "U2: Gleisschaden"
+      }
+     }
+    ],
+    "name": "I20270101-0035",
+    "owner": "WL",
+    "parentName": "I20270101-0035",
+    "priority": "1",
+    "reasonId": 28,
+    "reasonName": "Gleisschaden",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "U2"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 302,
+      "lineName": "U2",
+      "vehicleType": "ptMetro"
+     }
+    ],
+    "relatedStops": [
+     4251
+    ],
+    "status": "active",
+    "time": {
+     "created": "2027-01-01T20:40:00.000+0100",
+     "lastUpdate": "2027-01-01T20:40:00.000+0100",
+     "resume": "2027-01-01T20:40:00.000+0100",
+     "start": "2027-01-01T20:40:00.000+0100"
+    },
+    "title": "U2: Gleisschaden"
+   },
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,

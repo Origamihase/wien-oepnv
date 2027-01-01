@@ -382,5 +382,21 @@
     "starts_at": "2026-12-30T00:00:15+01:00",
     "ends_at": "2027-01-01T23:59:59+01:00",
     "_identity": "wl|störung|L=80A|D=2026-12-30|TK=betrieb ab vivariumstrasse 2"
+  },
+  {
+    "source": "Wiener Linien",
+    "category": "Störung",
+    "title": "U2: Gleisschaden",
+    "description": "Linie U2: Unregelmäßige Intervalle in beiden Richtungen. Grund: Gleisschaden im Haltestellenbereich Aspernstraße.",
+    "link": "https://www.wienerlinien.at/betriebsinfo",
+    "guid": "4f3b93e9db05fe5e11b66c39c80e1d6479c8763d2b2f564ceb1d3133b7e62e89",
+    "pubDate": "2027-01-01T20:40:00+01:00",
+    "starts_at": "2027-01-01T20:40:00+01:00",
+    "ends_at": null,
+    "_identity": "wl|störung|L=U2|D=2027-01-01|TK=u2 gleisschaden",
+    "_wl_ids": [
+      "I20270101-0035"
+    ],
+    "_incident_start": "2027-01-01T20:40:00+01:00"
   }
 ]
