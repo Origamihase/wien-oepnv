@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20270101-0028-F02, I20270101-0029"
+    "trafficInfoNameList": "I20270101-0030-F01, I20270101-0028-F02, I20270101-0029"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R293-474, R3886-480, R1532-0, R1535-0, R1548-0, R1559-0, R1562-0, R1531-0, R571-110, R1599-110, R1610-110, R1597-110"
+    "trafficInfoNameList": "R293-474, R3886-480, R253-474, R296-474, R281-474, R254-474, R268-474"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -120,191 +120,142 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nSchadhafter Zug\n\n",
-    "name": "R1531-0",
-    "owner": "WL",
-    "parentName": "R1531-0",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedStops": [
-     1531
-    ],
-    "time": {
-     "end": "2027-01-01T18:14:00.000+0100",
-     "start": "2027-01-01T17:15:35.000+0100"
+    "attributes": {
+     "relatedLineTypes": {
+      "74A": "ptBusCity"
+     }
     },
-    "title": "Fahrtbehinderung\nSchadhafter Zug\n\n"
+    "description": "Linie 74A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 74A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 74A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 74A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "74A: Ampelstörung"
+      }
+     }
+    ],
+    "name": "I20270101-0030-F01",
+    "owner": "WL",
+    "parentName": "I20270101-0030",
+    "priority": "1",
+    "reasonId": 30,
+    "reasonName": "Ampelstörung",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "74A"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 474,
+      "lineName": "74A",
+      "vehicleType": "ptBusCity"
+     }
+    ],
+    "relatedStops": [
+     253
+    ],
+    "status": "active",
+    "time": {
+     "created": "2027-01-01T18:08:00.000+0100",
+     "lastUpdate": "2027-01-01T18:08:00.000+0100",
+     "resume": "2027-01-01T18:08:00.000+0100",
+     "start": "2027-01-01T18:02:00.000+0100"
+    },
+    "title": "74A: Ampelstörung"
    },
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nSchadhafter Zug\n\n",
-    "name": "R1532-0",
+    "description": "Fahrtbehinderung\nwegen Ampelstörung",
+    "name": "R253-474",
     "owner": "WL",
-    "parentName": "R1532-0",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedStops": [
-     1532
-    ],
-    "time": {
-     "end": "2027-01-01T18:14:00.000+0100",
-     "start": "2027-01-01T17:15:35.000+0100"
-    },
-    "title": "Fahrtbehinderung\nSchadhafter Zug\n\n"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nSchadhafter Zug\n\n",
-    "name": "R1535-0",
-    "owner": "WL",
-    "parentName": "R1535-0",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedStops": [
-     1535
-    ],
-    "time": {
-     "end": "2027-01-01T18:14:00.000+0100",
-     "start": "2027-01-01T17:15:35.000+0100"
-    },
-    "title": "Fahrtbehinderung\nSchadhafter Zug\n\n"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nSchadhafter Zug\n\n",
-    "name": "R1548-0",
-    "owner": "WL",
-    "parentName": "R1548-0",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedStops": [
-     1548
-    ],
-    "time": {
-     "end": "2027-01-01T18:14:00.000+0100",
-     "start": "2027-01-01T17:15:35.000+0100"
-    },
-    "title": "Fahrtbehinderung\nSchadhafter Zug\n\n"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nSchadhafter Zug\n\n",
-    "name": "R1559-0",
-    "owner": "WL",
-    "parentName": "R1559-0",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedStops": [
-     1559
-    ],
-    "time": {
-     "end": "2027-01-01T18:14:00.000+0100",
-     "start": "2027-01-01T17:15:35.000+0100"
-    },
-    "title": "Fahrtbehinderung\nSchadhafter Zug\n\n"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nSchadhafter Zug\n\n",
-    "name": "R1562-0",
-    "owner": "WL",
-    "parentName": "R1562-0",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedStops": [
-     1562
-    ],
-    "time": {
-     "end": "2027-01-01T18:14:00.000+0100",
-     "start": "2027-01-01T17:15:35.000+0100"
-    },
-    "title": "Fahrtbehinderung\nSchadhafter Zug\n\n"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nSchadhafter Zug",
-    "name": "R1597-110",
-    "owner": "WL",
-    "parentName": "R1597-110",
+    "parentName": "R253-474",
     "priority": "1",
     "reasonId": 0,
     "reasonName": "undefined",
     "refTrafficInfoCategoryId": 3,
     "relatedLines": [
-     "10"
+     "74A"
     ],
     "relatedStops": [
-     1597
+     253
     ],
     "time": {
-     "end": "2027-01-01T18:17:00.000+0100",
-     "start": "2027-01-01T17:17:36.000+0100"
+     "end": "2027-01-01T19:02:00.000+0100",
+     "start": "2027-01-01T18:03:06.000+0100"
     },
-    "title": "Fahrtbehinderung\nSchadhafter Zug"
+    "title": "Fahrtbehinderung\nwegen Ampelstörung"
    },
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nSchadhafter Zug",
-    "name": "R1599-110",
+    "description": "Fahrtbehinderung\nwegen Ampelstörung",
+    "name": "R254-474",
     "owner": "WL",
-    "parentName": "R1599-110",
+    "parentName": "R254-474",
     "priority": "1",
     "reasonId": 0,
     "reasonName": "undefined",
     "refTrafficInfoCategoryId": 3,
     "relatedLines": [
-     "10"
+     "74A"
     ],
     "relatedStops": [
-     1599
+     254
     ],
     "time": {
-     "end": "2027-01-01T18:17:00.000+0100",
-     "start": "2027-01-01T17:17:36.000+0100"
+     "end": "2027-01-01T19:02:00.000+0100",
+     "start": "2027-01-01T18:03:09.000+0100"
     },
-    "title": "Fahrtbehinderung\nSchadhafter Zug"
+    "title": "Fahrtbehinderung\nwegen Ampelstörung"
    },
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nSchadhafter Zug",
-    "name": "R1610-110",
+    "description": "Fahrtbehinderung\nwegen Ampelstörung",
+    "name": "R268-474",
     "owner": "WL",
-    "parentName": "R1610-110",
+    "parentName": "R268-474",
     "priority": "1",
     "reasonId": 0,
     "reasonName": "undefined",
     "refTrafficInfoCategoryId": 3,
     "relatedLines": [
-     "10"
+     "74A"
     ],
     "relatedStops": [
-     1610
+     268
     ],
     "time": {
-     "end": "2027-01-01T18:17:00.000+0100",
-     "start": "2027-01-01T17:17:36.000+0100"
+     "end": "2027-01-01T19:02:00.000+0100",
+     "start": "2027-01-01T18:03:09.000+0100"
     },
-    "title": "Fahrtbehinderung\nSchadhafter Zug"
+    "title": "Fahrtbehinderung\nwegen Ampelstörung"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Ampelstörung",
+    "name": "R281-474",
+    "owner": "WL",
+    "parentName": "R281-474",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "74A"
+    ],
+    "relatedStops": [
+     281
+    ],
+    "time": {
+     "end": "2027-01-01T19:02:00.000+0100",
+     "start": "2027-01-01T18:03:09.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Ampelstörung"
    },
    {
     "alertCause": "undefined alert cause",
@@ -332,6 +283,29 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nwegen Ampelstörung",
+    "name": "R296-474",
+    "owner": "WL",
+    "parentName": "R296-474",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "74A"
+    ],
+    "relatedStops": [
+     296
+    ],
+    "time": {
+     "end": "2027-01-01T19:02:00.000+0100",
+     "start": "2027-01-01T18:03:09.000+0100"
+    },
+    "title": "Fahrtbehinderung\nwegen Ampelstörung"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
     "description": "Bauarbeiten\nBetrieb ab Vivariumstraße 2",
     "name": "R3886-480",
     "owner": "WL",
@@ -351,29 +325,6 @@
      "start": "2026-12-30T00:00:15.000+0100"
     },
     "title": "Bauarbeiten\nBetrieb ab Vivariumstraße 2"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nSchadhafter Zug",
-    "name": "R571-110",
-    "owner": "WL",
-    "parentName": "R571-110",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "10"
-    ],
-    "relatedStops": [
-     571
-    ],
-    "time": {
-     "end": "2027-01-01T18:17:00.000+0100",
-     "start": "2027-01-01T17:17:31.000+0100"
-    },
-    "title": "Fahrtbehinderung\nSchadhafter Zug"
    }
   ]
  },
