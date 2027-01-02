@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20270102-0004, I20270102-0003-F01, I20270102-0003"
+    "trafficInfoNameList": "I20270102-0003-F01, I20270102-0004-F01, I20270102-0004-F02, I20270102-0004-F03, I20270102-0005"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R293-474, R3886-480, R208-138, R1222-138, R1221-138, R1226-138, R1224-138, R1223-138, R1225-138, R1227-138, R2985-138, R149-138, R150-138, R209-138, R210-138, R211-138, R1212-138, R483-0, R464-118, R508-118, R462-118, R402-106, R401-106, R400-106, R399-106, R397-106, R396-106, R462-106, R398-106, R464-106, R482-106, R461-106, R407-106"
+    "trafficInfoNameList": "R293-474, R3886-480, R208-138, R1224-138, R1225-138, R1226-138, R1227-138, R1223-138, R1221-138, R1222-138, R2985-138, R209-138, R149-138, R211-138, R150-138, R210-138, R1212-138, R483-0, R462-118, R508-118, R464-118, R482-106, R396-106, R397-106, R398-106, R399-106, R400-106, R401-106, R402-106, R407-106, R461-106, R462-106, R464-106, R150-142, R148-142, R493-142, R1342-142"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -24,53 +24,6 @@
    }
   ],
   "trafficInfos": [
-   {
-    "alertCause": "miscellaneous",
-    "alertCauseId": 137,
-    "attributes": {
-     "relatedLineTypes": {
-      "38": "ptTram"
-     }
-    },
-    "description": "Linie 38: Fahrtbehinderung in Richtung Grinzing. Voraussichtliche Dauer: 05:30 Uhr. Grund: Betriebsstörung im Bereich Grinzinger Allee.",
-    "descriptionHTML": "<p><strong>Linie 38:</strong><br>Fahrtbehinderung in Richtung Grinzing.<br></p><p>Voraussichtliche Dauer: 05:30 Uhr.</p><p>Grund: Betriebsstörung im Bereich Grinzinger Allee.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p><strong>Linie 38:</strong><br>Fahrtbehinderung in Richtung Grinzing.<br></p><p>Voraussichtliche Dauer: 05:30 Uhr.</p><p>Grund: Betriebsstörung im Bereich Grinzinger Allee.</p>",
-       "descriptionPlain": "Linie 38: Fahrtbehinderung in Richtung Grinzing. Voraussichtliche Dauer: 05:30 Uhr. Grund: Betriebsstörung im Bereich Grinzinger Allee.",
-       "title": "38: Betriebsstörung"
-      }
-     }
-    ],
-    "location": "Grinzinger Allee",
-    "name": "I20270102-0003",
-    "owner": "WL",
-    "parentName": "I20270102-0003",
-    "priority": "1",
-    "reasonId": 14,
-    "reasonName": "Betriebsstörung",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "38"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 138,
-      "lineName": "38",
-      "vehicleType": "ptTram"
-     }
-    ],
-    "status": "resolved",
-    "time": {
-     "created": "2027-01-02T05:06:00.000+0100",
-     "end": "2027-01-02T05:28:00.000+0100",
-     "lastUpdate": "2027-01-02T05:28:00.000+0100",
-     "resume": "2027-01-02T05:28:00.000+0100",
-     "start": "2027-01-02T05:04:00.000+0100"
-    },
-    "title": "38: Betriebsstörung"
-   },
    {
     "alertCause": "miscellaneous",
     "alertCauseId": 137,
@@ -122,22 +75,21 @@
     "alertCauseId": 53,
     "attributes": {
      "relatedLineTypes": {
-      "18": "ptTram",
       "6": "ptTram"
      }
     },
-    "description": "Linie 6: Fahrtbehinderung in Richtung Burggasse, Stadthalle U. Linie 18: Fahrtbehinderung in Richtung Burggasse, Stadthalle U. Voraussichtliche Dauer: 05:45 Uhr. Grund: Schadhaftes Fahrzeug im Haltestellenbereich Westbahnhof S U.",
-    "descriptionHTML": "<p><strong>Linie 6:</strong><br>Fahrtbehinderung in Richtung Burggasse, Stadthalle U.<br><strong>Linie 18:</strong><br>Fahrtbehinderung in Richtung Burggasse, Stadthalle U.<br></p><p>Voraussichtliche Dauer: 05:45 Uhr.</p><p>Grund: Schadhaftes Fahrzeug im Haltestellenbereich Westbahnhof S U.</p>",
+    "description": "Linie 6: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 6: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p><strong>Linie 6:</strong><br>Fahrtbehinderung in Richtung Burggasse, Stadthalle U.<br><strong>Linie 18:</strong><br>Fahrtbehinderung in Richtung Burggasse, Stadthalle U.<br></p><p>Voraussichtliche Dauer: 05:45 Uhr.</p><p>Grund: Schadhaftes Fahrzeug im Haltestellenbereich Westbahnhof S U.</p>",
-       "descriptionPlain": "Linie 6: Fahrtbehinderung in Richtung Burggasse, Stadthalle U. Linie 18: Fahrtbehinderung in Richtung Burggasse, Stadthalle U. Voraussichtliche Dauer: 05:45 Uhr. Grund: Schadhaftes Fahrzeug im Haltestellenbereich Westbahnhof S U.",
-       "title": "6, 18: Schadhaftes Fahrzeug"
+       "descriptionHtml": "<p>Linie 6: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 6: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "6: Schadhaftes Fahrzeug"
       }
      }
     ],
-    "name": "I20270102-0004",
+    "name": "I20270102-0004-F01",
     "owner": "WL",
     "parentName": "I20270102-0004",
     "priority": "1",
@@ -145,15 +97,57 @@
     "reasonName": "Schadhaftes Fahrzeug",
     "refTrafficInfoCategoryId": 2,
     "relatedLines": [
-     "6",
-     "18"
+     "6"
     ],
     "relatedLinesDetails": [
      {
       "lineId": 106,
       "lineName": "6",
       "vehicleType": "ptTram"
-     },
+     }
+    ],
+    "relatedStops": [
+     464
+    ],
+    "status": "active",
+    "time": {
+     "created": "2027-01-02T05:40:00.000+0100",
+     "lastUpdate": "2027-01-02T05:40:00.000+0100",
+     "resume": "2027-01-02T05:40:00.000+0100",
+     "start": "2027-01-02T05:16:00.000+0100"
+    },
+    "title": "6: Schadhaftes Fahrzeug"
+   },
+   {
+    "alertCause": "defective vehicle",
+    "alertCauseId": 53,
+    "attributes": {
+     "relatedLineTypes": {
+      "18": "ptTram"
+     }
+    },
+    "description": "Linie 18: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 18: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 18: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 18: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "18: Schadhaftes Fahrzeug"
+      }
+     }
+    ],
+    "name": "I20270102-0004-F02",
+    "owner": "WL",
+    "parentName": "I20270102-0004",
+    "priority": "1",
+    "reasonId": 20,
+    "reasonName": "Schadhaftes Fahrzeug",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "18"
+    ],
+    "relatedLinesDetails": [
      {
       "lineId": 118,
       "lineName": "18",
@@ -165,11 +159,105 @@
     ],
     "status": "active",
     "time": {
-     "created": "2027-01-02T05:17:00.000+0100",
-     "lastUpdate": "2027-01-02T05:17:00.000+0100",
+     "created": "2027-01-02T05:40:00.000+0100",
+     "lastUpdate": "2027-01-02T05:40:00.000+0100",
+     "resume": "2027-01-02T05:40:00.000+0100",
      "start": "2027-01-02T05:16:00.000+0100"
     },
-    "title": "6, 18: Schadhaftes Fahrzeug"
+    "title": "18: Schadhaftes Fahrzeug"
+   },
+   {
+    "alertCause": "defective vehicle",
+    "alertCauseId": 53,
+    "attributes": {
+     "relatedLineTypes": {
+      "9": "ptTram"
+     }
+    },
+    "description": "Linie 9: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 9: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 9: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 9: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "9: Schadhaftes Fahrzeug"
+      }
+     }
+    ],
+    "name": "I20270102-0004-F03",
+    "owner": "WL",
+    "parentName": "I20270102-0004",
+    "priority": "1",
+    "reasonId": 20,
+    "reasonName": "Schadhaftes Fahrzeug",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "9"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 109,
+      "lineName": "9",
+      "vehicleType": "ptTram"
+     }
+    ],
+    "relatedStops": [
+     464
+    ],
+    "status": "active",
+    "time": {
+     "created": "2027-01-02T05:40:00.000+0100",
+     "lastUpdate": "2027-01-02T05:40:00.000+0100",
+     "resume": "2027-01-02T05:40:00.000+0100",
+     "start": "2027-01-02T05:16:00.000+0100"
+    },
+    "title": "9: Schadhaftes Fahrzeug"
+   },
+   {
+    "alertCause": "vehicle on the line",
+    "alertCauseId": 71,
+    "attributes": {
+     "relatedLineTypes": {
+      "42": "ptTram"
+     }
+    },
+    "description": "Linie 42: Fahrtbehinderung in Richtung Schottentor U. Voraussichtliche Dauer: 06:20 Uhr. Grund: Falschparker im Bereich Kreuzgasse 30.",
+    "descriptionHTML": "<p><strong>Linie 42:</strong><br>Fahrtbehinderung in Richtung Schottentor U.<br></p><p>Voraussichtliche Dauer: 06:20 Uhr.</p><p>Grund: Falschparker im Bereich Kreuzgasse 30.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p><strong>Linie 42:</strong><br>Fahrtbehinderung in Richtung Schottentor U.<br></p><p>Voraussichtliche Dauer: 06:20 Uhr.</p><p>Grund: Falschparker im Bereich Kreuzgasse 30.</p>",
+       "descriptionPlain": "Linie 42: Fahrtbehinderung in Richtung Schottentor U. Voraussichtliche Dauer: 06:20 Uhr. Grund: Falschparker im Bereich Kreuzgasse 30.",
+       "title": "42: Falschparker"
+      }
+     }
+    ],
+    "location": "Kreuzgasse 30",
+    "name": "I20270102-0005",
+    "owner": "WL",
+    "parentName": "I20270102-0005",
+    "priority": "1",
+    "reasonId": 25,
+    "reasonName": "Falschparker",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "42"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 142,
+      "lineName": "42",
+      "vehicleType": "ptTram"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2027-01-02T05:49:00.000+0100",
+     "lastUpdate": "2027-01-02T05:49:00.000+0100",
+     "start": "2027-01-02T05:48:00.000+0100"
+    },
+    "title": "42: Falschparker"
    },
    {
     "alertCause": "undefined alert cause",
@@ -358,6 +446,52 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nFalschparker",
+    "name": "R1342-142",
+    "owner": "WL",
+    "parentName": "R1342-142",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "42"
+    ],
+    "relatedStops": [
+     1342
+    ],
+    "time": {
+     "end": "2027-01-02T06:49:00.000+0100",
+     "start": "2027-01-02T05:50:07.000+0100"
+    },
+    "title": "Fahrtbehinderung\nFalschparker"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nFalschparker",
+    "name": "R148-142",
+    "owner": "WL",
+    "parentName": "R148-142",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "42"
+    ],
+    "relatedStops": [
+     148
+    ],
+    "time": {
+     "end": "2027-01-02T06:49:00.000+0100",
+     "start": "2027-01-02T05:50:05.000+0100"
+    },
+    "title": "Fahrtbehinderung\nFalschparker"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
     "description": "Fahrtbehinderung\nBetriebsstörung",
     "name": "R149-138",
     "owner": "WL",
@@ -400,6 +534,29 @@
      "start": "2027-01-02T05:15:02.000+0100"
     },
     "title": "Fahrtbehinderung\nBetriebsstörung"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nFalschparker",
+    "name": "R150-142",
+    "owner": "WL",
+    "parentName": "R150-142",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "42"
+    ],
+    "relatedStops": [
+     150
+    ],
+    "time": {
+     "end": "2027-01-02T06:49:00.000+0100",
+     "start": "2027-01-02T05:50:05.000+0100"
+    },
+    "title": "Fahrtbehinderung\nFalschparker"
    },
    {
     "alertCause": "undefined alert cause",
@@ -903,6 +1060,29 @@
      "start": "2027-01-02T05:16:33.000+0100"
     },
     "title": "Fahrtbehinderung\nSchadhafter Zug\n\n"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nFalschparker",
+    "name": "R493-142",
+    "owner": "WL",
+    "parentName": "R493-142",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "42"
+    ],
+    "relatedStops": [
+     493
+    ],
+    "time": {
+     "end": "2027-01-02T06:49:00.000+0100",
+     "start": "2027-01-02T05:50:06.000+0100"
+    },
+    "title": "Fahrtbehinderung\nFalschparker"
    },
    {
     "alertCause": "undefined alert cause",
