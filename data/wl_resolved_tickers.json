@@ -1,145 +1,19 @@
 {
  "version": 1,
  "description": "Display-board tickers (stoerungkurz) of Wiener-Linien incidents WL marked resolved. src/providers/wl_resolved.py drops them while WL still sends them; key = name|start|title. owners: name|start of each ticker -> the incident its start dates, the ticker's title then and, for a ticker rewritten for a newer incident, that incident's begin (rewritten_starts).",
- "tickers": [
-  {
-   "key": "R1212-138|2027-01-02T05:15:04.000+0100|Fahrtbehinderung\nBetriebsstörung",
-   "name": "R1212-138",
-   "title": "Fahrtbehinderung\nBetriebsstörung",
-   "end": "2027-01-02T06:14:00.000+0100",
-   "incident": "I20270102-0003"
-  },
-  {
-   "key": "R1221-138|2027-01-02T05:08:03.000+0100|Fahrtbehinderung\nBetriebsstörung",
-   "name": "R1221-138",
-   "title": "Fahrtbehinderung\nBetriebsstörung",
-   "end": "2027-01-02T06:07:00.000+0100",
-   "incident": "I20270102-0003"
-  },
-  {
-   "key": "R1222-138|2027-01-02T05:08:03.000+0100|Fahrtbehinderung\nBetriebsstörung",
-   "name": "R1222-138",
-   "title": "Fahrtbehinderung\nBetriebsstörung",
-   "end": "2027-01-02T06:07:00.000+0100",
-   "incident": "I20270102-0003"
-  },
-  {
-   "key": "R1223-138|2027-01-02T05:08:03.000+0100|Fahrtbehinderung\nBetriebsstörung",
-   "name": "R1223-138",
-   "title": "Fahrtbehinderung\nBetriebsstörung",
-   "end": "2027-01-02T06:07:00.000+0100",
-   "incident": "I20270102-0003"
-  },
-  {
-   "key": "R1224-138|2027-01-02T05:08:03.000+0100|Fahrtbehinderung\nBetriebsstörung",
-   "name": "R1224-138",
-   "title": "Fahrtbehinderung\nBetriebsstörung",
-   "end": "2027-01-02T06:07:00.000+0100",
-   "incident": "I20270102-0003"
-  },
-  {
-   "key": "R1225-138|2027-01-02T05:08:03.000+0100|Fahrtbehinderung\nBetriebsstörung",
-   "name": "R1225-138",
-   "title": "Fahrtbehinderung\nBetriebsstörung",
-   "end": "2027-01-02T06:07:00.000+0100",
-   "incident": "I20270102-0003"
-  },
-  {
-   "key": "R1226-138|2027-01-02T05:08:03.000+0100|Fahrtbehinderung\nBetriebsstörung",
-   "name": "R1226-138",
-   "title": "Fahrtbehinderung\nBetriebsstörung",
-   "end": "2027-01-02T06:07:00.000+0100",
-   "incident": "I20270102-0003"
-  },
-  {
-   "key": "R1227-138|2027-01-02T05:08:03.000+0100|Fahrtbehinderung\nBetriebsstörung",
-   "name": "R1227-138",
-   "title": "Fahrtbehinderung\nBetriebsstörung",
-   "end": "2027-01-02T06:07:00.000+0100",
-   "incident": "I20270102-0003"
-  },
-  {
-   "key": "R149-138|2027-01-02T05:15:02.000+0100|Fahrtbehinderung\nBetriebsstörung",
-   "name": "R149-138",
-   "title": "Fahrtbehinderung\nBetriebsstörung",
-   "end": "2027-01-02T06:14:00.000+0100",
-   "incident": "I20270102-0003"
-  },
-  {
-   "key": "R150-138|2027-01-02T05:15:02.000+0100|Fahrtbehinderung\nBetriebsstörung",
-   "name": "R150-138",
-   "title": "Fahrtbehinderung\nBetriebsstörung",
-   "end": "2027-01-02T06:14:00.000+0100",
-   "incident": "I20270102-0003"
-  },
-  {
-   "key": "R208-138|2027-01-02T05:08:01.000+0100|Fahrtbehinderung\nBetriebsstörung",
-   "name": "R208-138",
-   "title": "Fahrtbehinderung\nBetriebsstörung",
-   "end": "2027-01-02T06:14:00.000+0100",
-   "incident": "I20270102-0003"
-  },
-  {
-   "key": "R209-138|2027-01-02T05:15:02.000+0100|Fahrtbehinderung\nBetriebsstörung",
-   "name": "R209-138",
-   "title": "Fahrtbehinderung\nBetriebsstörung",
-   "end": "2027-01-02T06:14:00.000+0100",
-   "incident": "I20270102-0003"
-  },
-  {
-   "key": "R210-138|2027-01-02T05:15:02.000+0100|Fahrtbehinderung\nBetriebsstörung",
-   "name": "R210-138",
-   "title": "Fahrtbehinderung\nBetriebsstörung",
-   "end": "2027-01-02T06:14:00.000+0100",
-   "incident": "I20270102-0003"
-  },
-  {
-   "key": "R211-138|2027-01-02T05:15:02.000+0100|Fahrtbehinderung\nBetriebsstörung",
-   "name": "R211-138",
-   "title": "Fahrtbehinderung\nBetriebsstörung",
-   "end": "2027-01-02T06:14:00.000+0100",
-   "incident": "I20270102-0003"
-  },
-  {
-   "key": "R2985-138|2027-01-02T05:08:04.000+0100|Fahrtbehinderung\nBetriebsstörung",
-   "name": "R2985-138",
-   "title": "Fahrtbehinderung\nBetriebsstörung",
-   "end": "2027-01-02T06:07:00.000+0100",
-   "incident": "I20270102-0003"
-  }
- ],
+ "tickers": [],
  "owners": {
-  "R1212-138|2027-01-02T05:15:04.000+0100": {
-   "incident": "I20270102-0003",
-   "title": "Fahrtbehinderung\nBetriebsstörung"
+  "R1212-142|2027-01-02T06:02:08.000+0100": {
+   "incident": "I20270102-0005",
+   "title": "Fahrtbehinderung\nFalschparker"
   },
-  "R1221-138|2027-01-02T05:08:03.000+0100": {
-   "incident": "I20270102-0003",
-   "title": "Fahrtbehinderung\nBetriebsstörung"
+  "R1213-142|2027-01-02T06:02:08.000+0100": {
+   "incident": "I20270102-0005",
+   "title": "Fahrtbehinderung\nFalschparker"
   },
-  "R1222-138|2027-01-02T05:08:03.000+0100": {
-   "incident": "I20270102-0003",
-   "title": "Fahrtbehinderung\nBetriebsstörung"
-  },
-  "R1223-138|2027-01-02T05:08:03.000+0100": {
-   "incident": "I20270102-0003",
-   "title": "Fahrtbehinderung\nBetriebsstörung"
-  },
-  "R1224-138|2027-01-02T05:08:03.000+0100": {
-   "incident": "I20270102-0003",
-   "title": "Fahrtbehinderung\nBetriebsstörung"
-  },
-  "R1225-138|2027-01-02T05:08:03.000+0100": {
-   "incident": "I20270102-0003",
-   "title": "Fahrtbehinderung\nBetriebsstörung"
-  },
-  "R1226-138|2027-01-02T05:08:03.000+0100": {
-   "incident": "I20270102-0003",
-   "title": "Fahrtbehinderung\nBetriebsstörung"
-  },
-  "R1227-138|2027-01-02T05:08:03.000+0100": {
-   "incident": "I20270102-0003",
-   "title": "Fahrtbehinderung\nBetriebsstörung"
+  "R1336-142|2027-01-02T06:02:08.000+0100": {
+   "incident": "I20270102-0005",
+   "title": "Fahrtbehinderung\nFalschparker"
   },
   "R1342-142|2027-01-02T05:50:07.000+0100": {
    "incident": "I20270102-0005",
@@ -149,101 +23,17 @@
    "incident": "I20270102-0005",
    "title": "Fahrtbehinderung\nFalschparker"
   },
-  "R149-138|2027-01-02T05:15:02.000+0100": {
-   "incident": "I20270102-0003",
-   "title": "Fahrtbehinderung\nBetriebsstörung"
-  },
-  "R150-138|2027-01-02T05:15:02.000+0100": {
-   "incident": "I20270102-0003",
-   "title": "Fahrtbehinderung\nBetriebsstörung"
-  },
   "R150-142|2027-01-02T05:50:05.000+0100": {
    "incident": "I20270102-0005",
    "title": "Fahrtbehinderung\nFalschparker"
   },
-  "R208-138|2027-01-02T05:08:01.000+0100": {
-   "incident": "I20270102-0003",
-   "title": "Fahrtbehinderung\nBetriebsstörung"
-  },
-  "R209-138|2027-01-02T05:15:02.000+0100": {
-   "incident": "I20270102-0003",
-   "title": "Fahrtbehinderung\nBetriebsstörung"
-  },
-  "R210-138|2027-01-02T05:15:02.000+0100": {
-   "incident": "I20270102-0003",
-   "title": "Fahrtbehinderung\nBetriebsstörung"
-  },
-  "R211-138|2027-01-02T05:15:02.000+0100": {
-   "incident": "I20270102-0003",
-   "title": "Fahrtbehinderung\nBetriebsstörung"
-  },
-  "R2985-138|2027-01-02T05:08:04.000+0100": {
-   "incident": "I20270102-0003",
-   "title": "Fahrtbehinderung\nBetriebsstörung"
-  },
-  "R396-106|2027-01-02T05:18:33.000+0100": {
-   "incident": "I20270102-0004",
-   "title": "Fahrtbehinderung\nSchadhafter Zug"
-  },
-  "R397-106|2027-01-02T05:18:33.000+0100": {
-   "incident": "I20270102-0004",
-   "title": "Fahrtbehinderung\nSchadhafter Zug"
-  },
-  "R398-106|2027-01-02T05:18:33.000+0100": {
-   "incident": "I20270102-0004",
-   "title": "Fahrtbehinderung\nSchadhafter Zug"
-  },
-  "R399-106|2027-01-02T05:18:33.000+0100": {
-   "incident": "I20270102-0004",
-   "title": "Fahrtbehinderung\nSchadhafter Zug"
-  },
-  "R400-106|2027-01-02T05:18:33.000+0100": {
-   "incident": "I20270102-0004",
-   "title": "Fahrtbehinderung\nSchadhafter Zug"
-  },
-  "R401-106|2027-01-02T05:18:33.000+0100": {
-   "incident": "I20270102-0004",
-   "title": "Fahrtbehinderung\nSchadhafter Zug"
-  },
-  "R402-106|2027-01-02T05:18:33.000+0100": {
-   "incident": "I20270102-0004",
-   "title": "Fahrtbehinderung\nSchadhafter Zug"
-  },
-  "R407-106|2027-01-02T05:18:33.000+0100": {
-   "incident": "I20270102-0004",
-   "title": "Fahrtbehinderung\nSchadhafter Zug"
-  },
-  "R461-106|2027-01-02T05:18:33.000+0100": {
-   "incident": "I20270102-0004",
-   "title": "Fahrtbehinderung\nSchadhafter Zug"
-  },
-  "R462-106|2027-01-02T05:18:33.000+0100": {
-   "incident": "I20270102-0004",
-   "title": "Fahrtbehinderung\nSchadhafter Zug"
-  },
-  "R462-118|2027-01-02T05:18:03.000+0100": {
-   "incident": "I20270102-0004",
-   "title": "Fahrtbehinderung\nSchadhafter Zug"
-  },
-  "R464-106|2027-01-02T05:18:33.000+0100": {
-   "incident": "I20270102-0004",
-   "title": "Fahrtbehinderung\nSchadhafter Zug"
-  },
-  "R464-118|2027-01-02T05:18:03.000+0100": {
-   "incident": "I20270102-0004",
-   "title": "Fahrtbehinderung\nSchadhafter Zug"
-  },
-  "R482-106|2027-01-02T05:18:33.000+0100": {
-   "incident": "I20270102-0004",
-   "title": "Fahrtbehinderung\nSchadhafter Zug"
+  "R188-142|2027-01-02T06:02:07.000+0100": {
+   "incident": "I20270102-0005",
+   "title": "Fahrtbehinderung\nFalschparker"
   },
   "R493-142|2027-01-02T05:50:06.000+0100": {
    "incident": "I20270102-0005",
    "title": "Fahrtbehinderung\nFalschparker"
-  },
-  "R508-118|2027-01-02T05:18:03.000+0100": {
-   "incident": "I20270102-0004",
-   "title": "Fahrtbehinderung\nSchadhafter Zug"
   }
  }
 }
