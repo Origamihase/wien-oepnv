@@ -9,7 +9,7 @@
     "by_weekday": {},
     "total": 0
   },
-  "generated_at": "2027-01-02T02:00:47+01:00",
+  "generated_at": "2027-01-02T02:30:52+01:00",
   "schema_version": 1,
   "stammstrecke": {
     "avg_delay_minutes": 0.0,
@@ -58,7 +58,7 @@
       },
       "peer_rows_required": 6,
       "poll": {
-        "last_success": "2027-01-02T02:00:42+01:00",
+        "last_success": "2027-01-02T02:30:39+01:00",
         "stale_hours": 3.0
       },
       "silence_hours": 1.0,
@@ -78,7 +78,7 @@
     "by_hour": {
       "00": 2,
       "01": 3,
-      "02": 2,
+      "02": 3,
       "03": 1,
       "04": 1,
       "05": 4,
@@ -97,13 +97,14 @@
       "23": 2
     },
     "by_provider": {
-      "Wiener Linien": 41,
+      "Wiener Linien": 42,
       "ÖBB": 1
     },
     "by_weekday": {
-      "Fr": 42
+      "Fr": 42,
+      "Sa": 1
     },
-    "total": 42
+    "total": 43
   },
   "year": 2027
 }
