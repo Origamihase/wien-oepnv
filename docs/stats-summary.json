@@ -9,12 +9,12 @@
     "by_weekday": {},
     "total": 0
   },
-  "generated_at": "2027-01-02T09:30:50+01:00",
+  "generated_at": "2027-01-02T10:00:53+01:00",
   "schema_version": 1,
   "stammstrecke": {
     "avg_delay_minutes": 0.0,
     "by_direction": {
-      "Meidling": 49
+      "Meidling": 50
     },
     "by_hour_avg": {
       "00": 0.0,
@@ -46,19 +46,19 @@
       "corridor_silence_hours": 8.0,
       "directions": {
         "Meidling": {
-          "last_seen": "2027-01-02T09:17:00+01:00",
+          "last_seen": "2027-01-02T09:55:00+01:00",
           "peer_rows_since": 0,
           "rows_in_window": 1149
         },
         "Praterstern": {
           "last_seen": "2026-08-14T13:57:00+02:00",
-          "peer_rows_since": 5583,
+          "peer_rows_since": 5584,
           "rows_in_window": 0
         }
       },
       "peer_rows_required": 6,
       "poll": {
-        "last_success": "2027-01-02T09:30:38+01:00",
+        "last_success": "2027-01-02T10:00:48+01:00",
         "stale_hours": 3.0
       },
       "silence_hours": 1.0,
@@ -72,7 +72,7 @@
     "max_delay_minutes": 0.0,
     "threshold_exceedances": 0,
     "threshold_minutes": 9.0,
-    "total_observations": 49
+    "total_observations": 50
   },
   "stoerungen": {
     "by_hour": {
