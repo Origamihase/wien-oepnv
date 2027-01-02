@@ -7,6 +7,13 @@
     "refPoiCategoryGroupId": 61,
     "title": "Aktuelles",
     "trafficInfoNameList": "N20260209-0049, N20260209-3802, N20260209-4915, N20260211-5254, N20260210-5248, N20260223-5335, N20260224-5338, N20260513-5839, N20260610-5908, N20260610-5910, N20260610-5909, N20260623-5935, N20260625-5942, N20260702-5991, N20260817-6129, N20260820-6141, N20260821-6143, N20260831-6162, N20260831-6164, N20260831-6161, N20260918-6191, N20260923-6203, N20261006-6258, N20261007-6260, N20261105-0002, N20261111-0004, N20261130-0001, N20261204-0001, N20261211-0003, N20261211-0002, N20261211-0004, N20261209-0003, N20261202-0001, N20261201-0003, N20261218-0001, N20261229-0002"
+   },
+   {
+    "id": -1,
+    "name": "aufzugsservice",
+    "refPoiCategoryGroupId": -1,
+    "title": "Aufzugsservice",
+    "trafficInfoNameList": "ftazW_1031289"
    }
   ],
   "poiCategoryGroups": [
@@ -1748,6 +1755,45 @@
      "validFrom": "2027-01-02T14:00:00.000+0100"
     },
     "title": "1, 2, D, 71: Demonstration am 02.01.2027"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "attributes": {
+     "ausBis": "05.01.2027 00:45",
+     "ausVon": "04.01.2027 20:45",
+     "location": "U2 Mittelbahnsteig - Ausgang Aspernstraße",
+     "rbls": [
+      4251,
+      4272
+     ],
+     "reason": "",
+     "relatedLines": [
+      "U2"
+     ],
+     "station": "Aspernstraße",
+     "status": "geplante Wartung",
+     "towards": "U2 beide Richtungen"
+    },
+    "description": "U2 Mittelbahnsteig - Ausgang Aspernstraße",
+    "elevatorId": "AP 01",
+    "name": "ftazW_1031289",
+    "parentName": "ftazW_1031289",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refPoiCategoryId": -1,
+    "relatedLines": [
+     "U2"
+    ],
+    "relatedStops": [
+     4251,
+     4272
+    ],
+    "time": {
+     "end": "2027-01-05T00:45:00.000+0100",
+     "start": "2027-01-04T20:45:00.000+0100"
+    },
+    "title": "Aspernstraße"
    }
   ]
  },
