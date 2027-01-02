@@ -9,7 +9,7 @@
     "by_weekday": {},
     "total": 0
   },
-  "generated_at": "2027-01-02T04:00:53+01:00",
+  "generated_at": "2027-01-02T04:31:14+01:00",
   "schema_version": 1,
   "stammstrecke": {
     "avg_delay_minutes": 0.0,
@@ -48,7 +48,7 @@
         "Meidling": {
           "last_seen": "2027-01-02T00:47:00+01:00",
           "peer_rows_since": 0,
-          "rows_in_window": 1152
+          "rows_in_window": 1151
         },
         "Praterstern": {
           "last_seen": "2026-08-14T13:57:00+02:00",
@@ -58,7 +58,7 @@
       },
       "peer_rows_required": 6,
       "poll": {
-        "last_success": "2027-01-02T04:00:50+01:00",
+        "last_success": "2027-01-02T04:31:10+01:00",
         "stale_hours": 3.0
       },
       "silence_hours": 1.0,

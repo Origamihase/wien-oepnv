@@ -2,13 +2,6 @@
  "data": {
   "trafficInfoCategories": [
    {
-    "id": 2,
-    "name": "stoerunglang",
-    "refTrafficInfoCategoryGroupId": 1,
-    "title": "Störung Lang",
-    "trafficInfoNameList": "I20270102-0001-F01"
-   },
-   {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
@@ -24,55 +17,6 @@
    }
   ],
   "trafficInfos": [
-   {
-    "alertCause": "police activity",
-    "alertCauseId": 3,
-    "attributes": {
-     "relatedLineTypes": {
-      "N60": "ptBusNight"
-     }
-    },
-    "description": "Linie N60: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie N60: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie N60: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie N60: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "N60: Polizeieinsatz"
-      }
-     }
-    ],
-    "name": "I20270102-0001-F01",
-    "owner": "WL",
-    "parentName": "I20270102-0001",
-    "priority": "1",
-    "reasonId": 47,
-    "reasonName": "Polizeieinsatz",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "N60"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 560,
-      "lineName": "N60",
-      "vehicleType": "ptBusNight"
-     }
-    ],
-    "relatedStops": [
-     1616
-    ],
-    "status": "resolved",
-    "time": {
-     "created": "2027-01-02T03:01:00.000+0100",
-     "end": "2027-01-02T03:58:00.000+0100",
-     "lastUpdate": "2027-01-02T03:58:00.000+0100",
-     "resume": "2027-01-02T03:58:00.000+0100",
-     "start": "2027-01-02T02:18:00.000+0100"
-    },
-    "title": "N60: Polizeieinsatz"
-   },
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
