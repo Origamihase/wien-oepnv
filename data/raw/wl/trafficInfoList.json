@@ -6,7 +6,7 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20270102-0007, I20270102-0008"
+    "trafficInfoNameList": "I20270102-0007"
    },
    {
     "id": 3,
@@ -68,51 +68,6 @@
      "start": "2027-01-02T08:31:00.000+0100"
     },
     "title": "U2: Verspätungen"
-   },
-   {
-    "alertCause": "emergency medical services",
-    "alertCauseId": 14,
-    "attributes": {
-     "relatedLineTypes": {
-      "16A": "ptBusCity"
-     }
-    },
-    "description": "Linie 16A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Rettungseinsatz.",
-    "descriptionHTML": "<p>Linie 16A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Rettungseinsatz.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Linie 16A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Rettungseinsatz.</p>",
-       "descriptionPlain": "Linie 16A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Rettungseinsatz.",
-       "title": "16A: Rettungseinsatz"
-      }
-     }
-    ],
-    "name": "I20270102-0008",
-    "owner": "WL",
-    "parentName": "I20270102-0008",
-    "priority": "1",
-    "reasonId": 9,
-    "reasonName": "Rettungseinsatz",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "16A"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 416,
-      "lineName": "16A",
-      "vehicleType": "ptBusCity"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2027-01-02T09:13:00.000+0100",
-     "lastUpdate": "2027-01-02T09:13:00.000+0100",
-     "resume": "2027-01-02T09:12:00.000+0100",
-     "start": "2027-01-02T09:12:00.000+0100"
-    },
-    "title": "16A: Rettungseinsatz"
    },
    {
     "alertCause": "undefined alert cause",
