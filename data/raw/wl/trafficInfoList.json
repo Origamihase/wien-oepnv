@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20270102-0005-F01"
+    "trafficInfoNameList": "I20270102-0006"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R293-474, R3886-480, R188-142, R1336-142, R1212-142, R1213-142"
+    "trafficInfoNameList": "R293-474, R3886-480"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -25,142 +25,51 @@
   ],
   "trafficInfos": [
    {
-    "alertCause": "vehicle on the line",
-    "alertCauseId": 71,
+    "alertCause": "emergency medical services",
+    "alertCauseId": 14,
     "attributes": {
      "relatedLineTypes": {
-      "42": "ptTram"
+      "U6": "ptMetro"
      }
     },
-    "description": "Linie 42: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-    "descriptionHTML": "<p>Linie 42: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "description": "Die Linie U6 fährt derzeit zwischen den Stationen Michelbeuern - AKH und Währinger Straße - Volksoper in beiden Richtungen über Gleis 2 und fährt daher unregelmäßig. Voraussichtliche Dauer: 08:00 Uhr. Grund: Rettungseinsatz im Haltestellenbereich Michelbeuern - AKH.",
+    "descriptionHTML": "<p>Die Linie U6 fährt derzeit zwischen den Stationen Michelbeuern - AKH und Währinger Straße - Volksoper in beiden Richtungen über Gleis 2 und fährt daher unregelmäßig.</p><p>Voraussichtliche Dauer: 08:00 Uhr.</p><p>Grund: Rettungseinsatz im Haltestellenbereich Michelbeuern - AKH.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p>Linie 42: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-       "descriptionPlain": "Linie 42: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-       "title": "42: Falschparker"
+       "descriptionHtml": "<p>Die Linie U6 fährt derzeit zwischen den Stationen Michelbeuern - AKH und Währinger Straße - Volksoper in beiden Richtungen über Gleis 2 und fährt daher unregelmäßig.</p><p>Voraussichtliche Dauer: 08:00 Uhr.</p><p>Grund: Rettungseinsatz im Haltestellenbereich Michelbeuern - AKH.</p>",
+       "descriptionPlain": "Die Linie U6 fährt derzeit zwischen den Stationen Michelbeuern - AKH und Währinger Straße - Volksoper in beiden Richtungen über Gleis 2 und fährt daher unregelmäßig. Voraussichtliche Dauer: 08:00 Uhr. Grund: Rettungseinsatz im Haltestellenbereich Michelbeuern - AKH.",
+       "title": "U6: Rettungseinsatz"
       }
      }
     ],
-    "location": "Kreuzgasse 30",
-    "name": "I20270102-0005-F01",
+    "name": "I20270102-0006",
     "owner": "WL",
-    "parentName": "I20270102-0005",
+    "parentName": "I20270102-0006",
     "priority": "1",
-    "reasonId": 25,
-    "reasonName": "Falschparker",
+    "reasonId": 9,
+    "reasonName": "Rettungseinsatz",
     "refTrafficInfoCategoryId": 2,
     "relatedLines": [
-     "42"
+     "U6"
     ],
     "relatedLinesDetails": [
      {
-      "lineId": 142,
-      "lineName": "42",
-      "vehicleType": "ptTram"
+      "lineId": 306,
+      "lineName": "U6",
+      "vehicleType": "ptMetro"
      }
+    ],
+    "relatedStops": [
+     4624
     ],
     "status": "active",
     "time": {
-     "created": "2027-01-02T06:08:00.000+0100",
-     "end": "2027-01-02T07:10:00.000+0100",
-     "lastUpdate": "2027-01-02T06:38:00.000+0100",
-     "start": "2027-01-02T05:48:00.000+0100"
+     "created": "2027-01-02T07:28:00.000+0100",
+     "lastUpdate": "2027-01-02T07:29:00.000+0100",
+     "start": "2027-01-02T07:27:00.000+0100"
     },
-    "title": "42: Falschparker"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nFalschparker",
-    "name": "R1212-142",
-    "owner": "WL",
-    "parentName": "R1212-142",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "42"
-    ],
-    "relatedStops": [
-     1212
-    ],
-    "time": {
-     "end": "2027-01-02T07:01:00.000+0100",
-     "start": "2027-01-02T06:02:08.000+0100"
-    },
-    "title": "Fahrtbehinderung\nFalschparker"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nFalschparker",
-    "name": "R1213-142",
-    "owner": "WL",
-    "parentName": "R1213-142",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "42"
-    ],
-    "relatedStops": [
-     1213
-    ],
-    "time": {
-     "end": "2027-01-02T07:01:00.000+0100",
-     "start": "2027-01-02T06:02:08.000+0100"
-    },
-    "title": "Fahrtbehinderung\nFalschparker"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nFalschparker",
-    "name": "R1336-142",
-    "owner": "WL",
-    "parentName": "R1336-142",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "42"
-    ],
-    "relatedStops": [
-     1336
-    ],
-    "time": {
-     "end": "2027-01-02T07:01:00.000+0100",
-     "start": "2027-01-02T06:02:08.000+0100"
-    },
-    "title": "Fahrtbehinderung\nFalschparker"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nFalschparker",
-    "name": "R188-142",
-    "owner": "WL",
-    "parentName": "R188-142",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "42"
-    ],
-    "relatedStops": [
-     188
-    ],
-    "time": {
-     "end": "2027-01-02T07:01:00.000+0100",
-     "start": "2027-01-02T06:02:07.000+0100"
-    },
-    "title": "Fahrtbehinderung\nFalschparker"
+    "title": "U6: Rettungseinsatz"
    },
    {
     "alertCause": "undefined alert cause",
