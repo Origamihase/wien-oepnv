@@ -6,7 +6,7 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20270102-0009, I20270102-0010"
+    "trafficInfoNameList": "I20270102-0010, I20270102-0009"
    },
    {
     "id": 3,
@@ -60,10 +60,11 @@
       "vehicleType": "ptMetro"
      }
     ],
-    "status": "active",
+    "status": "resolved",
     "time": {
      "created": "2027-01-02T11:03:00.000+0100",
-     "lastUpdate": "2027-01-02T11:03:00.000+0100",
+     "end": "2027-01-02T13:28:00.000+0100",
+     "lastUpdate": "2027-01-02T13:28:00.000+0100",
      "resume": "2027-01-02T11:02:00.000+0100",
      "start": "2027-01-02T11:02:00.000+0100"
     },
