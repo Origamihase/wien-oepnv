@@ -6,7 +6,7 @@
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R293-474, R3886-480, R1633-560, R1630-560, R1631-560, R1632-560"
+    "trafficInfoNameList": "R293-474, R3886-480"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -17,98 +17,6 @@
    }
   ],
   "trafficInfos": [
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Polizeieinsatz\nUmleitung ab Franz-Asenb.-Gasse über Rosenhügelstraße",
-    "name": "R1630-560",
-    "owner": "WL",
-    "parentName": "R1630-560",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "N60"
-    ],
-    "relatedStops": [
-     1630
-    ],
-    "time": {
-     "end": "2027-01-02T05:00:00.000+0100",
-     "start": "2027-01-02T02:29:29.000+0100"
-    },
-    "title": "Polizeieinsatz\nUmleitung ab Franz-Asenb.-Gasse über Rosenhügelstraße"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Polizeieinsatz\nBetrieb ab Hofwiesengasse",
-    "name": "R1631-560",
-    "owner": "WL",
-    "parentName": "R1631-560",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "N60"
-    ],
-    "relatedStops": [
-     1631
-    ],
-    "time": {
-     "end": "2027-01-02T05:00:00.000+0100",
-     "start": "2027-01-02T02:39:00.000+0100"
-    },
-    "title": "Polizeieinsatz\nBetrieb ab Hofwiesengasse"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Polizeieinsatz\nBetrieb ab Hofwiesengasse",
-    "name": "R1632-560",
-    "owner": "WL",
-    "parentName": "R1632-560",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "N60"
-    ],
-    "relatedStops": [
-     1632
-    ],
-    "time": {
-     "end": "2027-01-02T05:00:00.000+0100",
-     "start": "2027-01-02T02:39:00.000+0100"
-    },
-    "title": "Polizeieinsatz\nBetrieb ab Hofwiesengasse"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Polizeieinsatz\nBetrieb ab Hofwiesengasse",
-    "name": "R1633-560",
-    "owner": "WL",
-    "parentName": "R1633-560",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "N60"
-    ],
-    "relatedStops": [
-     1633
-    ],
-    "time": {
-     "end": "2027-01-02T05:00:00.000+0100",
-     "start": "2027-01-02T02:20:58.000+0100"
-    },
-    "title": "Polizeieinsatz\nBetrieb ab Hofwiesengasse"
-   },
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
