@@ -2,11 +2,18 @@
  "data": {
   "trafficInfoCategories": [
    {
+    "id": 2,
+    "name": "stoerunglang",
+    "refTrafficInfoCategoryGroupId": 1,
+    "title": "Störung Lang",
+    "trafficInfoNameList": "I20270102-0004, I20270102-0003-F01, I20270102-0003"
+   },
+   {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R293-474, R3886-480"
+    "trafficInfoNameList": "R293-474, R3886-480, R208-138, R1222-138, R1221-138, R1226-138, R1224-138, R1223-138, R1225-138, R1227-138, R2985-138, R149-138, R150-138, R209-138, R210-138, R211-138, R1212-138, R483-0, R464-118, R508-118, R462-118, R402-106, R401-106, R400-106, R399-106, R397-106, R396-106, R462-106, R398-106, R464-106, R482-106, R461-106, R407-106"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -17,6 +24,475 @@
    }
   ],
   "trafficInfos": [
+   {
+    "alertCause": "miscellaneous",
+    "alertCauseId": 137,
+    "attributes": {
+     "relatedLineTypes": {
+      "38": "ptTram"
+     }
+    },
+    "description": "Linie 38: Fahrtbehinderung in Richtung Grinzing. Voraussichtliche Dauer: 05:30 Uhr. Grund: Betriebsstörung im Bereich Grinzinger Allee.",
+    "descriptionHTML": "<p><strong>Linie 38:</strong><br>Fahrtbehinderung in Richtung Grinzing.<br></p><p>Voraussichtliche Dauer: 05:30 Uhr.</p><p>Grund: Betriebsstörung im Bereich Grinzinger Allee.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p><strong>Linie 38:</strong><br>Fahrtbehinderung in Richtung Grinzing.<br></p><p>Voraussichtliche Dauer: 05:30 Uhr.</p><p>Grund: Betriebsstörung im Bereich Grinzinger Allee.</p>",
+       "descriptionPlain": "Linie 38: Fahrtbehinderung in Richtung Grinzing. Voraussichtliche Dauer: 05:30 Uhr. Grund: Betriebsstörung im Bereich Grinzinger Allee.",
+       "title": "38: Betriebsstörung"
+      }
+     }
+    ],
+    "location": "Grinzinger Allee",
+    "name": "I20270102-0003",
+    "owner": "WL",
+    "parentName": "I20270102-0003",
+    "priority": "1",
+    "reasonId": 14,
+    "reasonName": "Betriebsstörung",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "38"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 138,
+      "lineName": "38",
+      "vehicleType": "ptTram"
+     }
+    ],
+    "status": "resolved",
+    "time": {
+     "created": "2027-01-02T05:06:00.000+0100",
+     "end": "2027-01-02T05:28:00.000+0100",
+     "lastUpdate": "2027-01-02T05:28:00.000+0100",
+     "resume": "2027-01-02T05:28:00.000+0100",
+     "start": "2027-01-02T05:04:00.000+0100"
+    },
+    "title": "38: Betriebsstörung"
+   },
+   {
+    "alertCause": "miscellaneous",
+    "alertCauseId": 137,
+    "attributes": {
+     "relatedLineTypes": {
+      "38": "ptTram"
+     }
+    },
+    "description": "Linie 38: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+    "descriptionHTML": "<p>Linie 38: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Linie 38: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+       "descriptionPlain": "Linie 38: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+       "title": "38: Betriebsstörung"
+      }
+     }
+    ],
+    "location": "Grinzinger Allee",
+    "name": "I20270102-0003-F01",
+    "owner": "WL",
+    "parentName": "I20270102-0003",
+    "priority": "1",
+    "reasonId": 14,
+    "reasonName": "Betriebsstörung",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "38"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 138,
+      "lineName": "38",
+      "vehicleType": "ptTram"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2027-01-02T05:28:00.000+0100",
+     "lastUpdate": "2027-01-02T05:28:00.000+0100",
+     "resume": "2027-01-02T05:28:00.000+0100",
+     "start": "2027-01-02T05:04:00.000+0100"
+    },
+    "title": "38: Betriebsstörung"
+   },
+   {
+    "alertCause": "defective vehicle",
+    "alertCauseId": 53,
+    "attributes": {
+     "relatedLineTypes": {
+      "18": "ptTram",
+      "6": "ptTram"
+     }
+    },
+    "description": "Linie 6: Fahrtbehinderung in Richtung Burggasse, Stadthalle U. Linie 18: Fahrtbehinderung in Richtung Burggasse, Stadthalle U. Voraussichtliche Dauer: 05:45 Uhr. Grund: Schadhaftes Fahrzeug im Haltestellenbereich Westbahnhof S U.",
+    "descriptionHTML": "<p><strong>Linie 6:</strong><br>Fahrtbehinderung in Richtung Burggasse, Stadthalle U.<br><strong>Linie 18:</strong><br>Fahrtbehinderung in Richtung Burggasse, Stadthalle U.<br></p><p>Voraussichtliche Dauer: 05:45 Uhr.</p><p>Grund: Schadhaftes Fahrzeug im Haltestellenbereich Westbahnhof S U.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p><strong>Linie 6:</strong><br>Fahrtbehinderung in Richtung Burggasse, Stadthalle U.<br><strong>Linie 18:</strong><br>Fahrtbehinderung in Richtung Burggasse, Stadthalle U.<br></p><p>Voraussichtliche Dauer: 05:45 Uhr.</p><p>Grund: Schadhaftes Fahrzeug im Haltestellenbereich Westbahnhof S U.</p>",
+       "descriptionPlain": "Linie 6: Fahrtbehinderung in Richtung Burggasse, Stadthalle U. Linie 18: Fahrtbehinderung in Richtung Burggasse, Stadthalle U. Voraussichtliche Dauer: 05:45 Uhr. Grund: Schadhaftes Fahrzeug im Haltestellenbereich Westbahnhof S U.",
+       "title": "6, 18: Schadhaftes Fahrzeug"
+      }
+     }
+    ],
+    "name": "I20270102-0004",
+    "owner": "WL",
+    "parentName": "I20270102-0004",
+    "priority": "1",
+    "reasonId": 20,
+    "reasonName": "Schadhaftes Fahrzeug",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "6",
+     "18"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 106,
+      "lineName": "6",
+      "vehicleType": "ptTram"
+     },
+     {
+      "lineId": 118,
+      "lineName": "18",
+      "vehicleType": "ptTram"
+     }
+    ],
+    "relatedStops": [
+     464
+    ],
+    "status": "active",
+    "time": {
+     "created": "2027-01-02T05:17:00.000+0100",
+     "lastUpdate": "2027-01-02T05:17:00.000+0100",
+     "start": "2027-01-02T05:16:00.000+0100"
+    },
+    "title": "6, 18: Schadhaftes Fahrzeug"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nBetriebsstörung",
+    "name": "R1212-138",
+    "owner": "WL",
+    "parentName": "R1212-138",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "38"
+    ],
+    "relatedStops": [
+     1212
+    ],
+    "time": {
+     "end": "2027-01-02T06:14:00.000+0100",
+     "start": "2027-01-02T05:15:04.000+0100"
+    },
+    "title": "Fahrtbehinderung\nBetriebsstörung"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nBetriebsstörung",
+    "name": "R1221-138",
+    "owner": "WL",
+    "parentName": "R1221-138",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "38"
+    ],
+    "relatedStops": [
+     1221
+    ],
+    "time": {
+     "end": "2027-01-02T06:07:00.000+0100",
+     "start": "2027-01-02T05:08:03.000+0100"
+    },
+    "title": "Fahrtbehinderung\nBetriebsstörung"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nBetriebsstörung",
+    "name": "R1222-138",
+    "owner": "WL",
+    "parentName": "R1222-138",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "38"
+    ],
+    "relatedStops": [
+     1222
+    ],
+    "time": {
+     "end": "2027-01-02T06:07:00.000+0100",
+     "start": "2027-01-02T05:08:03.000+0100"
+    },
+    "title": "Fahrtbehinderung\nBetriebsstörung"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nBetriebsstörung",
+    "name": "R1223-138",
+    "owner": "WL",
+    "parentName": "R1223-138",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "38"
+    ],
+    "relatedStops": [
+     1223
+    ],
+    "time": {
+     "end": "2027-01-02T06:07:00.000+0100",
+     "start": "2027-01-02T05:08:03.000+0100"
+    },
+    "title": "Fahrtbehinderung\nBetriebsstörung"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nBetriebsstörung",
+    "name": "R1224-138",
+    "owner": "WL",
+    "parentName": "R1224-138",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "38"
+    ],
+    "relatedStops": [
+     1224
+    ],
+    "time": {
+     "end": "2027-01-02T06:07:00.000+0100",
+     "start": "2027-01-02T05:08:03.000+0100"
+    },
+    "title": "Fahrtbehinderung\nBetriebsstörung"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nBetriebsstörung",
+    "name": "R1225-138",
+    "owner": "WL",
+    "parentName": "R1225-138",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "38"
+    ],
+    "relatedStops": [
+     1225
+    ],
+    "time": {
+     "end": "2027-01-02T06:07:00.000+0100",
+     "start": "2027-01-02T05:08:03.000+0100"
+    },
+    "title": "Fahrtbehinderung\nBetriebsstörung"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nBetriebsstörung",
+    "name": "R1226-138",
+    "owner": "WL",
+    "parentName": "R1226-138",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "38"
+    ],
+    "relatedStops": [
+     1226
+    ],
+    "time": {
+     "end": "2027-01-02T06:07:00.000+0100",
+     "start": "2027-01-02T05:08:03.000+0100"
+    },
+    "title": "Fahrtbehinderung\nBetriebsstörung"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nBetriebsstörung",
+    "name": "R1227-138",
+    "owner": "WL",
+    "parentName": "R1227-138",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "38"
+    ],
+    "relatedStops": [
+     1227
+    ],
+    "time": {
+     "end": "2027-01-02T06:07:00.000+0100",
+     "start": "2027-01-02T05:08:03.000+0100"
+    },
+    "title": "Fahrtbehinderung\nBetriebsstörung"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nBetriebsstörung",
+    "name": "R149-138",
+    "owner": "WL",
+    "parentName": "R149-138",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "38"
+    ],
+    "relatedStops": [
+     149
+    ],
+    "time": {
+     "end": "2027-01-02T06:14:00.000+0100",
+     "start": "2027-01-02T05:15:02.000+0100"
+    },
+    "title": "Fahrtbehinderung\nBetriebsstörung"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nBetriebsstörung",
+    "name": "R150-138",
+    "owner": "WL",
+    "parentName": "R150-138",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "38"
+    ],
+    "relatedStops": [
+     150
+    ],
+    "time": {
+     "end": "2027-01-02T06:14:00.000+0100",
+     "start": "2027-01-02T05:15:02.000+0100"
+    },
+    "title": "Fahrtbehinderung\nBetriebsstörung"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nBetriebsstörung",
+    "name": "R208-138",
+    "owner": "WL",
+    "parentName": "R208-138",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "38"
+    ],
+    "relatedStops": [
+     208
+    ],
+    "time": {
+     "end": "2027-01-02T06:14:00.000+0100",
+     "start": "2027-01-02T05:08:01.000+0100"
+    },
+    "title": "Fahrtbehinderung\nBetriebsstörung"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nBetriebsstörung",
+    "name": "R209-138",
+    "owner": "WL",
+    "parentName": "R209-138",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "38"
+    ],
+    "relatedStops": [
+     209
+    ],
+    "time": {
+     "end": "2027-01-02T06:14:00.000+0100",
+     "start": "2027-01-02T05:15:02.000+0100"
+    },
+    "title": "Fahrtbehinderung\nBetriebsstörung"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nBetriebsstörung",
+    "name": "R210-138",
+    "owner": "WL",
+    "parentName": "R210-138",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "38"
+    ],
+    "relatedStops": [
+     210
+    ],
+    "time": {
+     "end": "2027-01-02T06:14:00.000+0100",
+     "start": "2027-01-02T05:15:02.000+0100"
+    },
+    "title": "Fahrtbehinderung\nBetriebsstörung"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nBetriebsstörung",
+    "name": "R211-138",
+    "owner": "WL",
+    "parentName": "R211-138",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "38"
+    ],
+    "relatedStops": [
+     211
+    ],
+    "time": {
+     "end": "2027-01-02T06:14:00.000+0100",
+     "start": "2027-01-02T05:15:02.000+0100"
+    },
+    "title": "Fahrtbehinderung\nBetriebsstörung"
+   },
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
@@ -43,6 +519,29 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nBetriebsstörung",
+    "name": "R2985-138",
+    "owner": "WL",
+    "parentName": "R2985-138",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "38"
+    ],
+    "relatedStops": [
+     2985
+    ],
+    "time": {
+     "end": "2027-01-02T06:07:00.000+0100",
+     "start": "2027-01-02T05:08:04.000+0100"
+    },
+    "title": "Fahrtbehinderung\nBetriebsstörung"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
     "description": "Bauarbeiten\nBetrieb ab Vivariumstraße 2",
     "name": "R3886-480",
     "owner": "WL",
@@ -62,6 +561,371 @@
      "start": "2026-12-30T00:00:15.000+0100"
     },
     "title": "Bauarbeiten\nBetrieb ab Vivariumstraße 2"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nSchadhafter Zug",
+    "name": "R396-106",
+    "owner": "WL",
+    "parentName": "R396-106",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "6"
+    ],
+    "relatedStops": [
+     396
+    ],
+    "time": {
+     "end": "2027-01-02T06:18:00.000+0100",
+     "start": "2027-01-02T05:18:33.000+0100"
+    },
+    "title": "Fahrtbehinderung\nSchadhafter Zug"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nSchadhafter Zug",
+    "name": "R397-106",
+    "owner": "WL",
+    "parentName": "R397-106",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "6"
+    ],
+    "relatedStops": [
+     397
+    ],
+    "time": {
+     "end": "2027-01-02T06:18:00.000+0100",
+     "start": "2027-01-02T05:18:33.000+0100"
+    },
+    "title": "Fahrtbehinderung\nSchadhafter Zug"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nSchadhafter Zug",
+    "name": "R398-106",
+    "owner": "WL",
+    "parentName": "R398-106",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "6"
+    ],
+    "relatedStops": [
+     398
+    ],
+    "time": {
+     "end": "2027-01-02T06:18:00.000+0100",
+     "start": "2027-01-02T05:18:33.000+0100"
+    },
+    "title": "Fahrtbehinderung\nSchadhafter Zug"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nSchadhafter Zug",
+    "name": "R399-106",
+    "owner": "WL",
+    "parentName": "R399-106",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "6"
+    ],
+    "relatedStops": [
+     399
+    ],
+    "time": {
+     "end": "2027-01-02T06:18:00.000+0100",
+     "start": "2027-01-02T05:18:33.000+0100"
+    },
+    "title": "Fahrtbehinderung\nSchadhafter Zug"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nSchadhafter Zug",
+    "name": "R400-106",
+    "owner": "WL",
+    "parentName": "R400-106",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "6"
+    ],
+    "relatedStops": [
+     400
+    ],
+    "time": {
+     "end": "2027-01-02T06:18:00.000+0100",
+     "start": "2027-01-02T05:18:33.000+0100"
+    },
+    "title": "Fahrtbehinderung\nSchadhafter Zug"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nSchadhafter Zug",
+    "name": "R401-106",
+    "owner": "WL",
+    "parentName": "R401-106",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "6"
+    ],
+    "relatedStops": [
+     401
+    ],
+    "time": {
+     "end": "2027-01-02T06:18:00.000+0100",
+     "start": "2027-01-02T05:18:33.000+0100"
+    },
+    "title": "Fahrtbehinderung\nSchadhafter Zug"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nSchadhafter Zug",
+    "name": "R402-106",
+    "owner": "WL",
+    "parentName": "R402-106",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "6"
+    ],
+    "relatedStops": [
+     402
+    ],
+    "time": {
+     "end": "2027-01-02T06:18:00.000+0100",
+     "start": "2027-01-02T05:18:33.000+0100"
+    },
+    "title": "Fahrtbehinderung\nSchadhafter Zug"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nSchadhafter Zug",
+    "name": "R407-106",
+    "owner": "WL",
+    "parentName": "R407-106",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "6"
+    ],
+    "relatedStops": [
+     407
+    ],
+    "time": {
+     "end": "2027-01-02T06:18:00.000+0100",
+     "start": "2027-01-02T05:18:33.000+0100"
+    },
+    "title": "Fahrtbehinderung\nSchadhafter Zug"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nSchadhafter Zug",
+    "name": "R461-106",
+    "owner": "WL",
+    "parentName": "R461-106",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "6"
+    ],
+    "relatedStops": [
+     461
+    ],
+    "time": {
+     "end": "2027-01-02T06:18:00.000+0100",
+     "start": "2027-01-02T05:18:33.000+0100"
+    },
+    "title": "Fahrtbehinderung\nSchadhafter Zug"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nSchadhafter Zug",
+    "name": "R462-106",
+    "owner": "WL",
+    "parentName": "R462-106",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "6"
+    ],
+    "relatedStops": [
+     462
+    ],
+    "time": {
+     "end": "2027-01-02T06:18:00.000+0100",
+     "start": "2027-01-02T05:18:33.000+0100"
+    },
+    "title": "Fahrtbehinderung\nSchadhafter Zug"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nSchadhafter Zug",
+    "name": "R462-118",
+    "owner": "WL",
+    "parentName": "R462-118",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "18"
+    ],
+    "relatedStops": [
+     462
+    ],
+    "time": {
+     "end": "2027-01-02T06:17:00.000+0100",
+     "start": "2027-01-02T05:18:03.000+0100"
+    },
+    "title": "Fahrtbehinderung\nSchadhafter Zug"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nSchadhafter Zug",
+    "name": "R464-106",
+    "owner": "WL",
+    "parentName": "R464-106",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "6"
+    ],
+    "relatedStops": [
+     464
+    ],
+    "time": {
+     "end": "2027-01-02T06:18:00.000+0100",
+     "start": "2027-01-02T05:18:33.000+0100"
+    },
+    "title": "Fahrtbehinderung\nSchadhafter Zug"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nSchadhafter Zug",
+    "name": "R464-118",
+    "owner": "WL",
+    "parentName": "R464-118",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "18"
+    ],
+    "relatedStops": [
+     464
+    ],
+    "time": {
+     "end": "2027-01-02T06:17:00.000+0100",
+     "start": "2027-01-02T05:18:03.000+0100"
+    },
+    "title": "Fahrtbehinderung\nSchadhafter Zug"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nSchadhafter Zug",
+    "name": "R482-106",
+    "owner": "WL",
+    "parentName": "R482-106",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "6"
+    ],
+    "relatedStops": [
+     482
+    ],
+    "time": {
+     "end": "2027-01-02T06:18:00.000+0100",
+     "start": "2027-01-02T05:18:33.000+0100"
+    },
+    "title": "Fahrtbehinderung\nSchadhafter Zug"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nSchadhafter Zug\n\n",
+    "name": "R483-0",
+    "owner": "WL",
+    "parentName": "R483-0",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedStops": [
+     483
+    ],
+    "time": {
+     "end": "2027-01-02T06:16:00.000+0100",
+     "start": "2027-01-02T05:16:33.000+0100"
+    },
+    "title": "Fahrtbehinderung\nSchadhafter Zug\n\n"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Fahrtbehinderung\nSchadhafter Zug",
+    "name": "R508-118",
+    "owner": "WL",
+    "parentName": "R508-118",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "18"
+    ],
+    "relatedStops": [
+     508
+    ],
+    "time": {
+     "end": "2027-01-02T06:17:00.000+0100",
+     "start": "2027-01-02T05:18:03.000+0100"
+    },
+    "title": "Fahrtbehinderung\nSchadhafter Zug"
    }
   ]
  },

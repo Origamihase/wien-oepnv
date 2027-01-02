@@ -9,7 +9,7 @@
     "by_weekday": {},
     "total": 0
   },
-  "generated_at": "2027-01-02T05:00:57+01:00",
+  "generated_at": "2027-01-02T05:30:51+01:00",
   "schema_version": 1,
   "stammstrecke": {
     "avg_delay_minutes": 0.0,
@@ -48,7 +48,7 @@
         "Meidling": {
           "last_seen": "2027-01-02T04:55:00+01:00",
           "peer_rows_since": 0,
-          "rows_in_window": 1151
+          "rows_in_window": 1150
         },
         "Praterstern": {
           "last_seen": "2026-08-14T13:57:00+02:00",
@@ -58,7 +58,7 @@
       },
       "peer_rows_required": 6,
       "poll": {
-        "last_success": "2027-01-02T05:00:53+01:00",
+        "last_success": "2027-01-02T05:30:41+01:00",
         "stale_hours": 3.0
       },
       "silence_hours": 1.0,
@@ -81,7 +81,7 @@
       "02": 3,
       "03": 2,
       "04": 1,
-      "05": 4,
+      "05": 6,
       "06": 2,
       "07": 3,
       "08": 1,
@@ -97,14 +97,14 @@
       "23": 2
     },
     "by_provider": {
-      "Wiener Linien": 43,
+      "Wiener Linien": 45,
       "ÖBB": 1
     },
     "by_weekday": {
       "Fr": 42,
-      "Sa": 2
+      "Sa": 4
     },
-    "total": 44
+    "total": 46
   },
   "year": 2027
 }
