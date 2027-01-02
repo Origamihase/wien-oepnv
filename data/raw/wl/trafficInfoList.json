@@ -2,18 +2,11 @@
  "data": {
   "trafficInfoCategories": [
    {
-    "id": 2,
-    "name": "stoerunglang",
-    "refTrafficInfoCategoryGroupId": 1,
-    "title": "Störung Lang",
-    "trafficInfoNameList": "I20270102-0013, I20270102-0010"
-   },
-   {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R293-474, R3886-480, R533-109, R1475-109, R1476-109"
+    "trafficInfoNameList": "R293-474, R3886-480"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -24,142 +17,6 @@
    }
   ],
   "trafficInfos": [
-   {
-    "alertCause": "vandalism",
-    "alertCauseId": 16,
-    "attributes": {
-     "relatedLineTypes": {
-      "U1": "ptMetro"
-     }
-    },
-    "description": "Linie U1: Unregelmäßige Intervalle in beiden Richtungen. Grund: Vandalismus.",
-    "descriptionHTML": "<p><strong>Linie U1:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Vandalismus.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p><strong>Linie U1:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Vandalismus.</p>",
-       "descriptionPlain": "Linie U1: Unregelmäßige Intervalle in beiden Richtungen. Grund: Vandalismus.",
-       "title": "U1: Fahrzeugausfall wegen Vandalismus"
-      }
-     }
-    ],
-    "name": "I20270102-0010",
-    "owner": "WL",
-    "parentName": "I20270102-0010",
-    "priority": "1",
-    "reasonId": 52,
-    "reasonName": "Vandalismus",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "U1"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 301,
-      "lineName": "U1",
-      "vehicleType": "ptMetro"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2027-01-02T12:56:00.000+0100",
-     "lastUpdate": "2027-01-02T12:56:00.000+0100",
-     "resume": "2027-01-02T12:55:00.000+0100",
-     "start": "2027-01-02T12:55:00.000+0100"
-    },
-    "title": "U1: Fahrzeugausfall wegen Vandalismus"
-   },
-   {
-    "alertCause": "emergency medical services",
-    "alertCauseId": 14,
-    "attributes": {
-     "relatedLineTypes": {
-      "U4": "ptMetro"
-     }
-    },
-    "description": "Die Linie U4 fährt derzeit in der Station Meidling, Hauptstraße in beiden Richtungen über Gleis 2 und fährt daher unregelmäßig. Voraussichtliche Dauer: 15:30 Uhr. Grund: Rettungseinsatz im Bereich Meidling, Hauptstraße.",
-    "descriptionHTML": "<p>Die Linie U4 fährt derzeit in der Station Meidling, Hauptstraße in beiden Richtungen über Gleis 2 und fährt daher unregelmäßig.</p><p>Voraussichtliche Dauer: 15:30 Uhr.</p><p>Grund: Rettungseinsatz im Bereich Meidling, Hauptstraße.</p>",
-    "languages": [
-     {
-      "de": {
-       "descriptionHtml": "<p>Die Linie U4 fährt derzeit in der Station Meidling, Hauptstraße in beiden Richtungen über Gleis 2 und fährt daher unregelmäßig.</p><p>Voraussichtliche Dauer: 15:30 Uhr.</p><p>Grund: Rettungseinsatz im Bereich Meidling, Hauptstraße.</p>",
-       "descriptionPlain": "Die Linie U4 fährt derzeit in der Station Meidling, Hauptstraße in beiden Richtungen über Gleis 2 und fährt daher unregelmäßig. Voraussichtliche Dauer: 15:30 Uhr. Grund: Rettungseinsatz im Bereich Meidling, Hauptstraße.",
-       "title": "U4: Rettungseinsatz"
-      }
-     }
-    ],
-    "location": "Meidling, Hauptstraße",
-    "name": "I20270102-0013",
-    "owner": "WL",
-    "parentName": "I20270102-0013",
-    "priority": "1",
-    "reasonId": 9,
-    "reasonName": "Rettungseinsatz",
-    "refTrafficInfoCategoryId": 2,
-    "relatedLines": [
-     "U4"
-    ],
-    "relatedLinesDetails": [
-     {
-      "lineId": 304,
-      "lineName": "U4",
-      "vehicleType": "ptMetro"
-     }
-    ],
-    "status": "active",
-    "time": {
-     "created": "2027-01-02T14:52:00.000+0100",
-     "lastUpdate": "2027-01-02T14:52:00.000+0100",
-     "start": "2027-01-02T14:51:00.000+0100"
-    },
-    "title": "U4: Rettungseinsatz"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nFalschparker",
-    "name": "R1475-109",
-    "owner": "WL",
-    "parentName": "R1475-109",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "9"
-    ],
-    "relatedStops": [
-     1475
-    ],
-    "time": {
-     "end": "2027-01-02T15:30:00.000+0100",
-     "start": "2027-01-02T14:30:59.000+0100"
-    },
-    "title": "Fahrtbehinderung\nFalschparker"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nFalschparker",
-    "name": "R1476-109",
-    "owner": "WL",
-    "parentName": "R1476-109",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "9"
-    ],
-    "relatedStops": [
-     1476
-    ],
-    "time": {
-     "end": "2027-01-02T15:30:00.000+0100",
-     "start": "2027-01-02T14:30:59.000+0100"
-    },
-    "title": "Fahrtbehinderung\nFalschparker"
-   },
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
@@ -205,29 +62,6 @@
      "start": "2026-12-30T00:00:15.000+0100"
     },
     "title": "Bauarbeiten\nBetrieb ab Vivariumstraße 2"
-   },
-   {
-    "alertCause": "undefined alert cause",
-    "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nFalschparker",
-    "name": "R533-109",
-    "owner": "WL",
-    "parentName": "R533-109",
-    "priority": "1",
-    "reasonId": 0,
-    "reasonName": "undefined",
-    "refTrafficInfoCategoryId": 3,
-    "relatedLines": [
-     "9"
-    ],
-    "relatedStops": [
-     533
-    ],
-    "time": {
-     "end": "2027-01-02T15:30:00.000+0100",
-     "start": "2027-01-02T14:30:58.000+0100"
-    },
-    "title": "Fahrtbehinderung\nFalschparker"
    }
   ]
  },
