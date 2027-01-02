@@ -1,28 +1,24 @@
 {
  "version": 1,
  "description": "Feed-Wächter (scripts/feed_watch.py): the rules the last Update run broke, with the state the next run needs. A finding is a note; the feed is never changed. See docs/reference/feed_watch.md.",
- "updated": "2027-01-02T07:30:55.410638+00:00",
- "built": "2027-01-02T08:30:49+01:00",
- "findings": [
-  {
-   "rule": "quelle-einbruch",
-   "title": "Quelle liefert deutlich weniger",
-   "rank": "Quelle",
-   "subject": "wl-stoerungen",
-   "text": "3 Meldungen, in schwachen Stunden sonst 7"
-  }
- ],
+ "updated": "2027-01-02T08:01:11.682999+00:00",
+ "built": "2027-01-02T09:01:06+01:00",
+ "findings": [],
  "rules": {
   "quelle-einbruch": {
    "since": "2027-01-02T06:31:11.851015+00:00",
    "last": "2027-01-02T07:30:55.410638+00:00",
-   "held_runs": 0,
+   "held_runs": 1,
    "issue": 2300
   }
  },
  "previous_feed": {
-  "built": "2027-01-02T08:30:49+01:00",
+  "built": "2027-01-02T09:01:06+01:00",
   "items": [
+   {
+    "title": "U2: Verspätungen",
+    "time_line": "Seit 08:31"
+   },
    {
     "title": "U6: Rettungseinsatz",
     "time_line": "Seit 07:27"
@@ -58,35 +54,11 @@
    {
     "title": "1A/3A: Schwertgasse",
     "time_line": "Seit 09.10.2026"
-   },
-   {
-    "title": "N31: Stammersdorf ersatzlos aufgelassen",
-    "time_line": "Seit 30.09.2026"
    }
   ]
  },
  "seit_zu_frueh": [],
  "samples": [
-  {
-   "t": "2026-12-26T07:31:01.825283+00:00",
-   "raw": {
-    "wl-stoerungen": 13,
-    "wl-hinweise": 40,
-    "oebb": 140,
-    "baustellen-linien": 27,
-    "baustellen-punkte": 7
-   },
-   "discarded": {
-    "wl": 10,
-    "oebb": 116,
-    "baustellen": 30
-   },
-   "cache": {
-    "baustellen": 2,
-    "oebb": 11,
-    "wl": 37
-   }
-  },
   {
    "t": "2026-12-26T08:01:42.496172+00:00",
    "raw": {
@@ -6806,17 +6778,37 @@
     "oebb": 11,
     "wl": 32
    }
+  },
+  {
+   "t": "2027-01-02T08:01:11.682999+00:00",
+   "raw": {
+    "wl-stoerungen": 4,
+    "wl-hinweise": 38,
+    "oebb": 155,
+    "baustellen-linien": 26,
+    "baustellen-punkte": 7
+   },
+   "discarded": {
+    "wl": 8,
+    "oebb": 132,
+    "baustellen": 29
+   },
+   "cache": {
+    "baustellen": 2,
+    "oebb": 11,
+    "wl": 33
+   }
   }
  ],
  "fetch": {
   "wl": {
-   "last_ok": "2027-01-02T07:30:55.410638+00:00"
+   "last_ok": "2027-01-02T08:01:11.682999+00:00"
   },
   "oebb": {
-   "last_ok": "2027-01-02T07:30:55.410638+00:00"
+   "last_ok": "2027-01-02T08:01:11.682999+00:00"
   },
   "baustellen": {
-   "last_ok": "2027-01-02T07:30:55.410638+00:00"
+   "last_ok": "2027-01-02T08:01:11.682999+00:00"
   }
  }
 }
