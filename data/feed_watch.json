@@ -1,12 +1,12 @@
 {
  "version": 1,
  "description": "Feed-Wächter (scripts/feed_watch.py): the rules the last Update run broke, with the state the next run needs. A finding is a note; the feed is never changed. See docs/reference/feed_watch.md.",
- "updated": "2027-01-02T02:01:12.522686+00:00",
- "built": "2027-01-02T03:00:55+01:00",
+ "updated": "2027-01-02T02:30:54.406319+00:00",
+ "built": "2027-01-02T03:30:40+01:00",
  "findings": [],
  "rules": {},
  "previous_feed": {
-  "built": "2027-01-02T03:00:55+01:00",
+  "built": "2027-01-02T03:30:40+01:00",
   "items": [
    {
     "title": "N66: Rettungseinsatz",
@@ -6771,17 +6771,37 @@
     "oebb": 11,
     "wl": 34
    }
+  },
+  {
+   "t": "2027-01-02T02:30:54.406319+00:00",
+   "raw": {
+    "wl-stoerungen": 14,
+    "wl-hinweise": 37,
+    "oebb": 151,
+    "baustellen-linien": 26,
+    "baustellen-punkte": 7
+   },
+   "discarded": {
+    "wl": 8,
+    "oebb": 128,
+    "baustellen": 29
+   },
+   "cache": {
+    "baustellen": 2,
+    "oebb": 11,
+    "wl": 34
+   }
   }
  ],
  "fetch": {
   "wl": {
-   "last_ok": "2027-01-02T02:01:12.522686+00:00"
+   "last_ok": "2027-01-02T02:30:54.406319+00:00"
   },
   "oebb": {
-   "last_ok": "2027-01-02T02:01:12.522686+00:00"
+   "last_ok": "2027-01-02T02:30:54.406319+00:00"
   },
   "baustellen": {
-   "last_ok": "2027-01-02T02:01:12.522686+00:00"
+   "last_ok": "2027-01-02T02:30:54.406319+00:00"
   }
  }
 }
