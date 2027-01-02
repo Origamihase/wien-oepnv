@@ -6,14 +6,14 @@
     "name": "stoerunglang",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Lang",
-    "trafficInfoNameList": "I20270102-0001"
+    "trafficInfoNameList": "I20270102-0001, I20270102-0002"
    },
    {
     "id": 3,
     "name": "stoerungkurz",
     "refTrafficInfoCategoryGroupId": 1,
     "title": "Störung Kurz",
-    "trafficInfoNameList": "R293-474, R3886-480, R1635-560, R1636-560, R1639-560, R1616-560, R1633-560, R1618-560, R1619-560, R1617-560, R1634-560, R1630-560"
+    "trafficInfoNameList": "R293-474, R3886-480, R1618-560, R1619-560, R1616-560, R1617-560, R1634-560, R1635-560, R1636-560, R1639-560, R1633-560, R1630-560, R1632-560, R1631-560"
    }
   ],
   "trafficInfoCategoryGroups": [
@@ -32,13 +32,13 @@
       "N60": "ptBusNight"
      }
     },
-    "description": "Die Linie N60 wird in Richtung Burgring zwischen Franz-Asenbauer-Gasse und Hofwiesengasse über Rosenhügelstraße, Atzgersdorfer Straße und Hetzendorfer Straße umgeleitet. Voraussichtliche Dauer: Nicht absehbar. Grund: Polizeieinsatz im Haltestellenbereich Speising, Hermesstraße.",
-    "descriptionHTML": "<p>Die Linie N60 wird in Richtung Burgring zwischen Franz-Asenbauer-Gasse und Hofwiesengasse über Rosenhügelstraße, Atzgersdorfer Straße und Hetzendorfer Straße umgeleitet.</p><p>Voraussichtliche Dauer: Nicht absehbar.</p><p>Grund: Polizeieinsatz im Haltestellenbereich Speising, Hermesstraße.</p>",
+    "description": "Die Linie N60 wird in beiden Richtungen zwischen Franz-Asenbauer-Gasse und Hofwiesengasse über Rosenhügelstraße, Atzgersdorfer Straße und Hetzendorfer Straße umgeleitet. Voraussichtliche Dauer: Nicht absehbar. Grund: Polizeieinsatz im Haltestellenbereich Speising, Hermesstraße.",
+    "descriptionHTML": "<p>Die Linie N60 wird in beiden Richtungen zwischen Franz-Asenbauer-Gasse und Hofwiesengasse über Rosenhügelstraße, Atzgersdorfer Straße und Hetzendorfer Straße umgeleitet.</p><p>Voraussichtliche Dauer: Nicht absehbar.</p><p>Grund: Polizeieinsatz im Haltestellenbereich Speising, Hermesstraße.</p>",
     "languages": [
      {
       "de": {
-       "descriptionHtml": "<p>Die Linie N60 wird in Richtung Burgring zwischen Franz-Asenbauer-Gasse und Hofwiesengasse über Rosenhügelstraße, Atzgersdorfer Straße und Hetzendorfer Straße umgeleitet.</p><p>Voraussichtliche Dauer: Nicht absehbar.</p><p>Grund: Polizeieinsatz im Haltestellenbereich Speising, Hermesstraße.</p>",
-       "descriptionPlain": "Die Linie N60 wird in Richtung Burgring zwischen Franz-Asenbauer-Gasse und Hofwiesengasse über Rosenhügelstraße, Atzgersdorfer Straße und Hetzendorfer Straße umgeleitet. Voraussichtliche Dauer: Nicht absehbar. Grund: Polizeieinsatz im Haltestellenbereich Speising, Hermesstraße.",
+       "descriptionHtml": "<p>Die Linie N60 wird in beiden Richtungen zwischen Franz-Asenbauer-Gasse und Hofwiesengasse über Rosenhügelstraße, Atzgersdorfer Straße und Hetzendorfer Straße umgeleitet.</p><p>Voraussichtliche Dauer: Nicht absehbar.</p><p>Grund: Polizeieinsatz im Haltestellenbereich Speising, Hermesstraße.</p>",
+       "descriptionPlain": "Die Linie N60 wird in beiden Richtungen zwischen Franz-Asenbauer-Gasse und Hofwiesengasse über Rosenhügelstraße, Atzgersdorfer Straße und Hetzendorfer Straße umgeleitet. Voraussichtliche Dauer: Nicht absehbar. Grund: Polizeieinsatz im Haltestellenbereich Speising, Hermesstraße.",
        "title": "N60: Polizeieinsatz"
       }
      }
@@ -66,10 +66,55 @@
     "status": "active",
     "time": {
      "created": "2027-01-02T02:19:00.000+0100",
-     "lastUpdate": "2027-01-02T02:26:00.000+0100",
+     "lastUpdate": "2027-01-02T02:57:00.000+0100",
      "start": "2027-01-02T02:18:00.000+0100"
     },
     "title": "N60: Polizeieinsatz"
+   },
+   {
+    "alertCause": "emergency medical services",
+    "alertCauseId": 14,
+    "attributes": {
+     "relatedLineTypes": {
+      "N66": "ptBusNight"
+     }
+    },
+    "description": "Derzeit kommt es bei der Linie N66 in beiden Richtungen zu unterschiedlichen Intervallen. Grund: Rettungseinsatz.",
+    "descriptionHTML": "<p>Derzeit kommt es bei der Linie N66 in beiden Richtungen zu unterschiedlichen Intervallen.</p><p>Grund: Rettungseinsatz.</p>",
+    "languages": [
+     {
+      "de": {
+       "descriptionHtml": "<p>Derzeit kommt es bei der Linie N66 in beiden Richtungen zu unterschiedlichen Intervallen.</p><p>Grund: Rettungseinsatz.</p>",
+       "descriptionPlain": "Derzeit kommt es bei der Linie N66 in beiden Richtungen zu unterschiedlichen Intervallen. Grund: Rettungseinsatz.",
+       "title": "N66: Rettungseinsatz"
+      }
+     }
+    ],
+    "name": "I20270102-0002",
+    "owner": "WL",
+    "parentName": "I20270102-0002",
+    "priority": "1",
+    "reasonId": 9,
+    "reasonName": "Rettungseinsatz",
+    "refTrafficInfoCategoryId": 2,
+    "relatedLines": [
+     "N66"
+    ],
+    "relatedLinesDetails": [
+     {
+      "lineId": 566,
+      "lineName": "N66",
+      "vehicleType": "ptBusNight"
+     }
+    ],
+    "status": "active",
+    "time": {
+     "created": "2027-01-02T03:00:00.000+0100",
+     "lastUpdate": "2027-01-02T03:00:00.000+0100",
+     "resume": "2027-01-02T03:00:00.000+0100",
+     "start": "2027-01-02T03:00:00.000+0100"
+    },
+    "title": "N66: Rettungseinsatz"
    },
    {
     "alertCause": "undefined alert cause",
@@ -181,7 +226,7 @@
      1630
     ],
     "time": {
-     "end": "2027-01-02T04:45:00.000+0100",
+     "end": "2027-01-02T05:00:00.000+0100",
      "start": "2027-01-02T02:29:29.000+0100"
     },
     "title": "Polizeieinsatz\nUmleitung ab Franz-Asenb.-Gasse über Rosenhügelstraße"
@@ -189,7 +234,53 @@
    {
     "alertCause": "undefined alert cause",
     "alertCauseId": 255,
-    "description": "Fahrtbehinderung\nwegen Polizeieinsatz",
+    "description": "Polizeieinsatz\nBetrieb ab Hofwiesengasse",
+    "name": "R1631-560",
+    "owner": "WL",
+    "parentName": "R1631-560",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "N60"
+    ],
+    "relatedStops": [
+     1631
+    ],
+    "time": {
+     "end": "2027-01-02T05:00:00.000+0100",
+     "start": "2027-01-02T02:39:00.000+0100"
+    },
+    "title": "Polizeieinsatz\nBetrieb ab Hofwiesengasse"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Polizeieinsatz\nBetrieb ab Hofwiesengasse",
+    "name": "R1632-560",
+    "owner": "WL",
+    "parentName": "R1632-560",
+    "priority": "1",
+    "reasonId": 0,
+    "reasonName": "undefined",
+    "refTrafficInfoCategoryId": 3,
+    "relatedLines": [
+     "N60"
+    ],
+    "relatedStops": [
+     1632
+    ],
+    "time": {
+     "end": "2027-01-02T05:00:00.000+0100",
+     "start": "2027-01-02T02:39:00.000+0100"
+    },
+    "title": "Polizeieinsatz\nBetrieb ab Hofwiesengasse"
+   },
+   {
+    "alertCause": "undefined alert cause",
+    "alertCauseId": 255,
+    "description": "Polizeieinsatz\nBetrieb ab Hofwiesengasse",
     "name": "R1633-560",
     "owner": "WL",
     "parentName": "R1633-560",
@@ -204,10 +295,10 @@
      1633
     ],
     "time": {
-     "end": "2027-01-02T03:20:00.000+0100",
+     "end": "2027-01-02T05:00:00.000+0100",
      "start": "2027-01-02T02:20:58.000+0100"
     },
-    "title": "Fahrtbehinderung\nwegen Polizeieinsatz"
+    "title": "Polizeieinsatz\nBetrieb ab Hofwiesengasse"
    },
    {
     "alertCause": "undefined alert cause",
